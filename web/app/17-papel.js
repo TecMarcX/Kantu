@@ -19,7 +19,7 @@ function explicarEnPdf(f,n,intentoActual){
  const [tituloVisible,cadena]=pareja;
  const tuRespuesta=intentoActual.answers[n],aciertos=f.key[n];
  let rotuloVisible=tuRespuesta?'Elegiste '+tuRespuesta:'Sin respuesta';
- const numeroPregunta=n+1,competencia=etiquetaHoja(f,n);
+ const numeroPregunta=numeroDelCuadernillo(f,n),competencia=etiquetaHoja(f,n);
  const indicaciones=`Enséñame «${tituloVisible}» para una práctica de ${competencia.toLowerCase()} en el Perú. Mi referencia es la pregunta ${numeroPregunta} de ${f.name}. Propón un ejercicio nuevo sin dar la respuesta. Espera mi intento, revisa mi razonamiento y señala el primer paso que necesite corregir. Al final dame otra forma de verificarlo.`;
  dialogo('Pregunta '+numeroPregunta+' · '+competencia,`
  <div class="line">${crearEtiqueta('Clave '+aciertos,'circle-check')}<span class="fine">${rotuloVisible}</span></div>
@@ -56,6 +56,7 @@ function accesoHoja(d,local){
   guardarProgreso();mostrar('paper',{zone:'A',id:d.id,scale:1});
  }
  return `<div class="paper-help"><b>${crearIcono('notebook-tabs',19)} Hoja de respuestas</b><p>${f.length} preguntas · ${f.labels.map(r=>escapar(r[1])).join(' y ')}. Puedes dejar preguntas en blanco o marcarlas para revisar.</p>
+ ${f.renumerar?'<p class="fine">El PDF numera cada parte del 1 al 50. La hoja usa del 1 al 100. Por ejemplo, la marca 51 corresponde a la primera pregunta de la segunda parte.</p>':''}
  ${local?crearBoton(crearIcono('pen-line',17)+(sesion?'Continuar · '+Object.keys(sesion.answers).length+'/'+f.length:'Empezar práctica'),comienzo,'solid wide'):'<p class="fine">Descarga el cuadernillo o elige el original para activar la práctica.</p>'}
  </div>${cuadernoSoluciones(f)}${historialEnPdf(2,d.id)}`;
 }
@@ -63,6 +64,12 @@ function estadisticasHoja(f,a,primero=0,ultimo=f.length){
  const salientes={right:0,wrong:0,blank:0};
  for(let j=primero;j<ultimo;j++)salientes[!a.answers[j]?'blank':f.key[j]===a.answers[j]?'right':'wrong']++;
  return salientes
+}
+function numeroDelCuadernillo(f,indice){
+ if(!f.renumerar)return indice+1;
+ let primera=1;
+ for(const [numero] of f.labels)if(indice+1>=numero)primera=numero;
+ return indice+2-primera;
 }
 function etiquetaHoja(f,posicion){
  let t=f.labels[0][1];
@@ -123,6 +130,7 @@ function pruebaEnHoja(){
     $('.pb-track').innerHTML=barraAvance(guardados,f.length);
  }
  const bloque=etiquetaHoja(f,n);
+ const marcador=f.renumerar?'N.º '+numeroDelCuadernillo(f,n)+' del PDF · ':'';
  const enfocar=numeroPagina===punto[0]?`<span class="pb-pointer" style="top:${punto[1]/10}%" aria-hidden="true"></span>`:'';
  const tituloVisible=repaso?'Revisar · '+(n+1):f.name;
  const volverHoja=()=>{if(!repaso){guardarProgreso();mensajeCorto('Tus marcas se guardaron en este dispositivo.');}volver()};
@@ -151,10 +159,10 @@ function pruebaEnHoja(){
   }
  }
  return {bar:barraInterior(tituloVisible,utensilios,volverHoja),cls:'pb-practice',hideNav:true,after:alFinalizar,body:`
- <div class="pb-header"><span>${escapar(bloque)} · <b>${n+1}/${f.length}</b></span>${estado}</div>
+ <div class="pb-header"><span>${escapar(bloque)} · ${marcador}<b>${n+1}/${f.length}</b></span>${estado}</div>
  <div class="pb-track">${barraAvance(repaso?n+1:guardados,f.length)}</div>
  <div class="pb-stage"><div id="pb-page" tabindex="0" aria-label="Página del cuadernillo" class="pb-page">
- <div class="pb-scroll" style="width:${[100,117,172,253][vistaActual.scale||0]}%">${enfocar}<img id="pb-img" alt="Página ${numeroPagina} de ${escapar(f.name)}" src="hoja/${foto}/${numeroPagina}.png" style="width:100%"></div>
+ <div class="pb-scroll" style="width:${[100,f.renumerar?134:117,172,253][vistaActual.scale||0]}%">${enfocar}<img id="pb-img" alt="Página ${numeroPagina} de ${escapar(f.name)}" src="hoja/${foto}/${numeroPagina}.png" style="width:100%"></div>
  <div id="pb-error" hidden>${aviso('No se pudo abrir esta página. Comprueba el PDF en la biblioteca.') }${crearBoton('Volver a cargar',reintentar,'plain wide')}</div>
  </div></div>
  <div class="pb-folio">
@@ -195,7 +203,7 @@ function resultadoEnHoja(){
  ${grupoFiltros([['all','Todas'],['wrong','Errores'],['blank','En blanco'],['marked','Con duda']],filtro,elegirOpcion)}
  <div class="lines">${identificadores.map(i=>{
   let ok=a.answers[i]===f.key[i];
-  return crearBoton(`<span class="pb-chip ${ok?'good':a.answers[i]?'bad':''}">${i+1}</span><span class="grow"><b>${a.answers[i]?'Marcaste '+a.answers[i]:'En blanco'} · Clave ${f.key[i]}</b><small>${escapar(etiquetaHoja(f,i))} · Pág. ${f.points[i][0]}${a.flags[i]?' · Con duda':''}</small></span>${crearIcono(ok?'circle-check':'chevron-right',20)}`,()=>listo?abrir(i):f.solutions&&f.solutions[i]?explicarEnPdf(f,i,a):abrirRecurso(d.id),'list-row');
+  return crearBoton(`<span class="pb-chip ${ok?'good':a.answers[i]?'bad':''}">${i+1}</span><span class="grow"><b>${a.answers[i]?'Marcaste '+a.answers[i]:'En blanco'} · Clave ${f.key[i]}</b><small>${escapar(etiquetaHoja(f,i))}${f.renumerar?' · N.º '+numeroDelCuadernillo(f,i):''} · Pág. ${f.points[i][0]}${a.flags[i]?' · Con duda':''}</small></span>${crearIcono(ok?'circle-check':'chevron-right',20)}`,()=>listo?abrir(i):f.solutions&&f.solutions[i]?explicarEnPdf(f,i,a):abrirRecurso(d.id),'list-row');
  }).join('')||'<p>No hay preguntas en este grupo.</p>'}</div>`};
 }
 

@@ -63,8 +63,31 @@ try:
  assert len(state()['paperHistory'])==3
  button('Mi avance');part('Beca 18 · 2025')
  assert page.locator('main').inner_text().find('1 de 60 aciertos')>=0
+ button('Inicio');button('Admisión');part('Pruebas y temarios oficiales')
+ part('Científica del Sur · Examen modelo 2023.1')
+ part('Descargar PDF');button('Descargar y abrir')
+ page.evaluate('wakeKantu()')
+ button('Empezar práctica')
+ check()
+ assert page.locator('.pb-answer').count()==5
+ button('D');button('Hoja de respuestas');part('Pregunta 51,')
+ check()
+ assert 'N.º 1 del PDF' in page.locator('.pb-header').inner_text()
+ for w,h in [(320,656),(844,390),(768,1024),(390,844)]:
+  page.set_viewport_size({'width':w,'height':h});page.wait_for_timeout(140);check()
+ screenshot('modelo-ucsur')
+ button('A');button('Volver');part('Continuar · 2/100')
+ button('Hoja de respuestas');part('Pregunta 71,')
+ check()
+ assert 'N.º 21 del PDF' in page.locator('.pb-header').inner_text()
+ button('Hoja de respuestas');part('Pregunta 100,')
+ button('E')
+ button('Terminar');button('Corregir')
+ registro=state()['paperHistory'][0]
+ assert registro['right']==3 and registro['wrong']==0 and registro['blank']==97,registro
+ screenshot('modelo-resultado')
  assert not errors,errors
- print('Formularios 2023–25, corrección, estados, historial y lectura validados.')
+ print('Formularios Pronabec 2023–25 y Científica 2023.1, corrección, estados, historial y lectura validados.')
 finally:
  browser.close();p.stop()
 

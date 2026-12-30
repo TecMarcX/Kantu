@@ -1,0 +1,29 @@
+.tiempo-intro{background:var(--soft);padding:17px;border-radius:20px;margin:3px 0 20px}
+.tiempo-intro h1{font-size:1.5rem;line-height:1.22;letter-spacing:-.04em;margin:7px 0}
+.tiempo-intro p,.tiempo-intro b{font-size:.94rem;line-height:1.42;margin:8px 0 13px}
+.tiempo-intro b{display:block;margin:10px 0 0}
+.tiempo-opciones{display:grid;gap:11px;margin:14px 0 18px}
+.tiempo-tarjeta,.tiempo-hecho{display:flex;gap:13px;align-items:center;min-width:0;max-width:100%;text-align:left;line-height:1.32;min-height:66px;border:1px solid var(--mid);border-radius:17px;padding:13px 14px;font-size:1rem}
+.tiempo-tarjeta{padding:11px;gap:12px}
+.tiempo-tarjeta img{width:72px;height:88px;object-fit:cover;object-position:50% 28%;border-radius:11px;background:var(--shade)}
+.tiempo-tarjeta>span,.tiempo-hecho>span:nth-child(2){flex:1;min-width:0}
+.tiempo-tarjeta b,.tiempo-hecho b{display:block;font-weight:720}
+.tiempo-tarjeta b{margin:3px 0 6px}
+.tiempo-tarjeta span span,.tiempo-tarjeta small,.tiempo-hecho small,.tiempo-linea small{display:block;font-size:.825rem;color:var(--muted);font-weight:560}
+.tiempo-tarjeta small,.tiempo-tarjeta>.icon,.tiempo-turno,.tiempo-linea strong{color:var(--accent)}
+.tiempo-hecho small{margin-top:5px}
+.tiempo-turno{font-weight:760}
+.tiempo-num,.tiempo-marca{border-radius:50%;width:34px;height:34px;display:flex;align-items:center;justify-content:center;font-weight:800;background:var(--shade);color:var(--muted);border:1px solid var(--mid);flex-shrink:0}
+.con-num .tiempo-num,.tiempo-marca{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.tiempo-hecho.con-num{background:var(--soft);border-color:var(--accent)}
+.tiempo-linea{list-style:none;margin:21px 0 0;padding:0 0 0 16px}
+.tiempo-linea li{position:relative;padding:4px 0 23px 29px;border-left:2px solid var(--mid)}
+.tiempo-linea .tiempo-marca{position:absolute;left:-18px;top:0}
+.tiempo-linea .corregir .tiempo-marca{background:var(--shade);color:var(--ink);border-color:var(--mid)}
+.tiempo-linea h3{margin:5px 0 4px;font-size:1.1rem;line-height:1.3}
+.tiempo-linea .acierto small{color:var(--accent)}
+.tiempo-linea p{margin:7px 0 2px}
+.tiempo-linea li:last-child{border-color:transparent;padding-bottom:9px}
+.tiempo-ficha{padding-left:0;min-height:44px}
+@media(min-width:680px){body[data-page="cronologia"] .tiempo-opciones{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:360px){.tiempo-tarjeta img{width:56px;height:77px}.tiempo-hecho,.tiempo-tarjeta{padding:10px;gap:9px}}

@@ -46,7 +46,19 @@ try:
  assert page.locator('#compare-B').input_value()=='p218'
  button('Ficha y créditos de Una reconstrucción del Señor de Sipán')
  assert page.locator('.title').first.inner_text()=='Una reconstrucción del Señor de Sipán'
- assert page.evaluate("KQ.atlasPairs.length>=74&&KQ.atlasPairs.every(p=>Array.isArray(p)&&p.length===3&&p[0]!==p[1]&&KQ.db.has(p[0])&&KQ.db.has(p[1]))")
+ assert page.evaluate("KQ.atlasPairs.length>=120&&Array.from(KQ.atlasPairs).every(p=>Array.isArray(p)&&p.length===3&&p[0]!==p[1]&&KQ.db.has(p[0])&&KQ.db.has(p[1]))")
+ parejas=page.evaluate("KQ.atlasPairs")
+ assert len({tuple(sorted((a,b)))for a,b,_ in parejas})==len(parejas)
+ for foto,otra,pregunta in parejas:
+  if max(int(foto[1:]),int(otra[1:]))<1200:continue
+  page.evaluate("""([a,b])=>KQ.show('comparePhotos',{id:a,second:b,zone:'C'},true)""",[foto,otra])
+  load();fit()
+  assert pregunta in page.locator('body').inner_text(),foto
+  assert page.locator('#compare-A').input_value()==foto
+  assert page.locator('#compare-B').input_value()==otra
+  if foto=='p1206':screenshot('puertas-antiguas')
+  if foto=='p1212':screenshot('acropolis')
+ print('Comparaciones guiadas',len(parejas))
  for width,height in ((320,720),(420,770),(680,452),(865,655)):
   page.set_viewport_size(dict(width=width,height=height))
   page.evaluate("""()=>{KQ.S.size=1.16;KQ.show('comparePhotos',{id:'p296',second:'p257',zone:'C'},true)}""")

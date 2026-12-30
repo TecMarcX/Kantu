@@ -1,4 +1,4 @@
-from figures import emofile
+from figures import emofile, PICTOS
 from catalog import *
 import shutil
 def copywords():
@@ -16,6 +16,12 @@ def copywords():
    items.append(dict(id=id,en=en.replace('_',' '),es=es.replace('_',' '),image='palabras/'+image.name))
   assert len({x['en'] for x in items})==len(items)
   vocab.append(dict(title=theme,items=items))
+ # El material de cada edición solo incluye pictogramas todavía en uso.
+ usados={Path(f['image']).name for t in vocab for f in t['items']}
+ for imagen in gallery.glob('*.svg'):
+  original=PICTOS/imagen.name
+  if imagen.name not in usados and original.is_file() and not imagen.is_symlink() and imagen.read_bytes()==original.read_bytes():
+   imagen.unlink()
  return vocab
 if __name__=='__main__':print('Total',sum(len(d['items']) for d in copywords()))
 def audio_examples(school):

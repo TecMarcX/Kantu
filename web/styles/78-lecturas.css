@@ -1,0 +1,55 @@
+.biblioteca-letras,.lector-peru{--tinta-libro:#184949}
+.coleccion-literaria{margin:3px 0 17px}
+.resumen-obras{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:.88rem;font-weight:650;margin-bottom:13px}
+.cubierta{width:51px;height:auto;display:block;flex:none;border-radius:3px 6px 6px 3px;box-shadow:1px 2px 4px #14303325,0 1px 0 #14282f30;background:#184949;overflow:hidden;transform:translateZ(0)}
+.libro-elegido{display:flex;align-items:center;gap:23px;background:linear-gradient(107deg,#173e40,#20574f);color:#f5fffa;width:100%;padding:22px 22px 23px;border-radius:21px;text-align:left}
+.libro-elegido .cubierta{width:27%;max-width:100px;transform:rotate(-6deg);box-shadow:3px 4px 0 #efe4cd,5px 7px 0 #0e302c,10px 10px 16px #071e1e52}
+.libro-elegido span{min-width:0;display:block;font-size:.9rem;line-height:1.3}
+.libro-elegido small,.rotulo-obra{font-weight:700;letter-spacing:.06em;color:#acddda;text-transform:uppercase;font-size:.74rem}
+.libro-elegido b{display:block;font:700 1.54rem/1.14 Georgia,serif;margin:7px 0 5px;overflow-wrap:anywhere}
+.libro-elegido em{display:flex;align-items:center;gap:6px;color:#ffde95;font-size:.9rem;font-style:normal;font-weight:750;margin-top:12px}
+.criterios-libro{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:11px}
+.criterios-libro>div{min-width:0}
+.criterios-libro select{max-width:100%;text-overflow:ellipsis}
+.fila-libro{padding-block:14px;column-gap:15px;align-items:center}
+.fila-libro b{font:750 1rem/1.28 Jakarta,DM,sans-serif;margin-block:4px}
+.fila-libro .grow small:first-child{font-size:.775rem;font-weight:700;color:var(--accent)}
+.fila-libro .autor-peru{font-size:.88rem}
+.mini-libro{display:flex;align-items:center;gap:18px;margin:9px 0 15px}
+.mini-libro .cubierta{width:19%;max-width:83px}
+.mini-libro>div{min-width:0;overflow-wrap:anywhere}
+.mini-libro .title{font:700 1.8rem/1.12 Georgia,serif;letter-spacing:-.018em;margin:5px 0 6px}
+.mini-libro small,.rotulo-capitulo small{font:500 .85rem/1.3 DM,sans-serif;color:var(--muted)}
+.rotulo-obra{color:var(--accent)}
+.navega-libro{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;margin:2px 0 11px}
+.navega-libro .plain{font-size:.92rem;min-height:43px}
+.avance-lector{height:5px;border-radius:20px;background:var(--line);overflow:hidden;margin:16px 0}
+.avance-lector span{display:block;border-radius:20px;height:100%;background:var(--accent);min-width:4px}
+.introduccion-obra{margin:16px 0 24px;line-height:1.55;padding:0 0 18px;border-bottom:1px solid var(--line)}
+.rotulo-capitulo{margin:22px 0 14px;font:700 1.28rem/1.35 Georgia,serif}
+@font-face{font-family:Lora;src:url('fonts/lora.ttf') format('truetype');font-weight:400 700;font-display:swap}
+.edicion-pdf{margin:15px 0 4px}
+.edicion-pdf .fine{margin-bottom:6px}
+.edicion-pdf>.plain{font-size:.94rem;line-height:1.32}
+.lector-peru .book-reading p{font-family:Lora,Georgia,"Noto Serif",serif;font-size:1.19rem;line-height:1.66;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+.lector-peru .book-reading.verso p{font-size:1.12rem;line-height:1.63;white-space:pre-wrap;hyphens:manual}
+.lector-peru .book-reading.letra-simple p{font-family:DM,sans-serif;font-size:1.105rem}
+.lector-peru .pasa-hoja{margin:29px 0 15px}
+.ir-parte{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:16px 0}
+.ir-parte label{font-weight:700;font-size:.94rem}
+.ir-parte input{max-width:102px;min-height:46px;flex:1;background:var(--shade);color:var(--ink);font:inherit;font-size:1rem;padding:7px 12px;border:1px solid var(--mid);border-radius:12px}
+.ir-parte .solid{min-width:60px}
+@media(min-width:750px){.lista-libros{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.libro-elegido{gap:35px;padding:27px 38px}.libro-elegido b{font-size:1.94rem}.libro-elegido .cubierta{width:96px}}
+@media(max-width:335px){.libro-elegido{padding:17px;gap:17px}.mini-libro .title{font-size:1.6rem}.fila-libro .cubierta{width:42px}.criterios-libro{grid-template-columns:1fr}}
+.biblioteca-letras .pills{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;padding-bottom:2px;margin-bottom:7px}
+.biblioteca-letras .pills::-webkit-scrollbar{display:none}
+.biblioteca-letras .pills .chip{flex:none}
+.biblioteca-letras .select-label{margin:3px 0 5px}
+.biblioteca-letras .section-heading{margin-top:14px}
+.biblioteca-letras .criterios-libro select{padding-block:10px;min-height:45px}
+.mas-bibliotecas{margin-block:6px 14px}
+.mas-bibliotecas .list-row{padding-block:10px}
+.rutas-lectura .list-row small{display:block;white-space:normal;line-height:1.43;overflow:visible;overflow-wrap:anywhere;-webkit-line-clamp:unset}
+.rutas-lectura .fine{margin-block:22px 6px}
+.rutas-lectura .list-icon{align-self:flex-start}
+

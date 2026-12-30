@@ -77,7 +77,7 @@ function vistaGuardados(){
 function vistaDocumentoOficial(){
  const d=db.get(vistaActual.id),registro=D.shelf.find(e=>e.zone==='A'&&e.url===d.url);
  return {bar:barraInterior(d.university,botonGuardar(d.id)),body:`${crearEtiqueta(d.type,'external-link')}<h1 class="title">${escapar(d.title)}</h1><p>${escapar(d.description)}</p>
- ${registro?accionDocumento(registro):''}
+ ${registro?accesoHoja(registro,registro.pdf||esAndroid&&window.Kantu.hasPack(registro.ref))+accionDocumento(registro):''}
  ${aviso('Recurso externo de la institución. Las convocatorias cambian. Verifica la fecha y la modalidad en el documento original.','globe')}
  ${crearBoton(crearIcono('external-link',19)+'Abrir en línea',()=>abrirEnlace(d.url),registro?'outline wide':'solid wide')}
  ${crearBoton(crearIcono('copy',18)+'Copiar enlace',()=>copiarTexto(d.url),'plain wide')}
@@ -198,27 +198,6 @@ function vistaVideo(){
  ${d.task?aviso('<b>Prueba tú</b><br>'+escapar(d.task),'lightbulb','idea'):''}
  ${d.answer?`<details class="details"><summary>Comprobar respuesta${crearIcono('chevron-down',18)}</summary><p>${escapar(d.answer)}</p></details>`:''}
  ${mostrarFuentes(d.sources)}${bloqueApuntes(d)}${siguienteRecurso(d,D.videos)}`};
-}
-function vistaLecturas(){
- return {bar:barraInterior('Lecturas peruanas'),body:`<p class="muted small">Biblioteca de obras clásicas. La ortografía y algunas expresiones corresponden a la época de cada texto.</p>`+grillaRecursos(D.readings,'Título o autor','author')};
-}
-function vistaLectura(){
- const d=db.get(vistaActual.id);
- const partes=d.text.split('\n\n').filter(Boolean),capitulos=[];let longitud=0;
- for(let p of partes){if(!capitulos.length||longitud+p.length>5000){capitulos.push([]);longitud=0}capitulos[capitulos.length-1].push(p);longitud+=p.length;}
- let indiceActual=Math.min(S.reading[d.id]||0,capitulos.length-1);
- const caracter=capitulos[indiceActual];
- function voltear(v){S.reading[d.id]=v;guardarProgreso();actualizarVista(0);}
- return {bar:barraInterior(d.author,botonGuardar(d.id)),cls:'article',body:`<div class="line read-meta">${crearEtiqueta('Parte '+(indiceActual+1)+' de '+capitulos.length)}${controlLectura(caracter.join('\n'))}</div>
- <h1 class="title">${escapar(d.title)}</h1>${!indiceActual?`<p class="muted small">${escapar(d.intro)}</p>`:''}
- <div class="book-reading">${caracter.map(p=>`<p>${escapar(p)}</p>`).join('')}</div>
- ${capitulos.length>1?`<div class="row-buttons">${crearBoton('Anterior',()=>voltear(indiceActual-1),'outline wide',indiceActual===0?'disabled':'')}${crearBoton('Siguiente',()=>voltear(indiceActual+1),'solid wide',indiceActual+1===capitulos.length?'disabled':'')}</div>`:''}
- ${encabezado('Después de leer')}
- ${aviso(escapar(d.challenge),'feather','idea')}
- ${d.guide?`<details class="details"><summary>Guía de lectura${crearIcono('chevron-down',18)}</summary><p>${escapar(d.guide)}</p></details>`:''}
- ${bloqueApuntes(d)}${bloqueIA(d,'Acompáñame a leer «'+d.title+'», de '+d.author+'. Hazme una pregunta literal y luego una inferencial sobre el fragmento que te pegaré. Espera mi respuesta en cada caso. No inventes citas.')}
- <p class="fine">${escapar(d.credits)}</p>${enlaceExterno('Ver fuente del texto',d.url)}
- ${siguienteRecurso(d,D.readings)}`};
 }
 function catalogoInvestigaciones(){return {bar:barraInterior('Investiga el Perú'),body:`<p class="muted small">Fichas de análisis con preguntas, datos y enlaces a las publicaciones peruanas originales.</p>`+grillaRecursos(D.peru,'Tema o institución','org')};}
 function vistaInvestigacion(){

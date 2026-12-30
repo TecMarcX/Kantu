@@ -1595,7 +1595,7 @@
           "Cuatro a la izquierda, tres abajo y dos a la derecha."
         ],
         "correct": 1,
-        "explanation": "La primera ruta invierte tanto el orden como la dirección de los tres tramos de ida.",
+        "explanation": "Para regresar se deshace el último tramo antes que los demás. Invierte tanto el orden como la dirección. El regreso es dos a la derecha, tres abajo y cuatro a la izquierda.",
         "type": "choice",
         "hint": "Empieza deshaciendo el tramo que terminó en la meta."
       }

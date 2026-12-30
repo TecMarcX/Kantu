@@ -4,7 +4,7 @@ App para aprender muchas más cosas gratis.
 
 **Kantu Perú** reúne Colegio, Admisión y Universidad en una sola aplicación para Android. La interfaz está en español del Perú. Los estudiantes pueden practicar sin crear una cuenta.
 
-[Descargar Kantu.apk](https://github.com/TecMarcX/Kantu/releases/download/0.0.1/Kantu.apk) · [Ver la versión 0.0.1](https://github.com/TecMarcX/Kantu/releases/tag/0.0.1) · [Temas y preguntas por grado](COBERTURA.md) · [Cómo compilar](COMPILAR.md)
+[Descargar Kantu.apk](https://github.com/TecMarcX/Kantu/releases/download/0.0.1%2B3/Kantu.apk) · [Ver la versión 0.0.1](https://github.com/TecMarcX/Kantu/releases/tag/0.0.1%2B3) · [Temas y preguntas por grado](COBERTURA.md) · [Cómo compilar](COMPILAR.md)
 
 <p align="center">
   <img src="docs/colegio.png" width="23%" alt="Inicio de Colegio y selección de grado">
@@ -15,7 +15,8 @@ App para aprender muchas más cosas gratis.
 
 ## Qué incluye esta edición
 
-- **Colegio.** La primera entrega desarrolla los seis grados de primaria. Elige el nivel, el grado, el curso y luego el tema. En primaria, puedes activar Inglés o Castellano de apoyo dentro de los cursos opcionales del grado. El material de secundaria está en preparación.
+- **Colegio.** Esta edición desarrolla los seis grados de primaria. Elige el nivel, el grado, el curso y luego el tema. En primaria, puedes activar Inglés o Castellano de apoyo dentro de los cursos opcionales del grado. En 1.º de secundaria se ampliaron Matemática, Comunicación, Ciencia y Tecnología, Ciencias Sociales, Desarrollo Personal, Ciudadanía y Cívica, y Educación para el Trabajo. El resto de 1.º y los 32 temas iniciales de 2.º son un avance.
+- **Lecturas.** La biblioteca incluye 101 lecturas con PDF, entre ellas *Paco Yunque*, *Trilce* y *Aves sin nido*. También da acceso a 15 bibliotecas y repositorios en línea.
 - **Admisión.** Hay perfiles universitarios, un banco original con soluciones, simulacros configurables y acceso a exámenes publicados por las instituciones. Los documentos oficiales y las prácticas de Kantu se señalan por separado. Las fechas, modalidades y ponderaciones vigentes deben consultarse en cada convocatoria.
 - **Universidad.** Encuentra rutas orientativas de carreras, cursos, casos desarrollados y libros abiertos en español. Los ciclos son sugeridos y la cobertura cambia de una carrera a otra.
 - **Estudio personal.** Las prácticas permiten marcar alternativas, resolver cálculos y completar respuestas. Puedes pedir pistas, revisar errores, retomar una prueba y guardar un informe escolar en PDF. La meta semanal organiza el repaso del curso elegido y registra los temas resueltos sin pistas. El glosario propone rondas de vocabulario y ejemplos en contexto. Las propuestas para estudiar con IA son instrucciones que decides copiar y usar en otro servicio.
@@ -24,7 +25,7 @@ La selección y el orden de los temas son una propuesta educativa propia basada 
 
 ## Instalar y estudiar
 
-1. Descarga `Kantu.apk` desde los archivos de la [versión publicada](https://github.com/TecMarcX/Kantu/releases/tag/0.0.1). El código fuente comprimido que ofrece GitHub es para desarrollo.
+1. Descarga `Kantu.apk` desde los archivos de la [versión publicada](https://github.com/TecMarcX/Kantu/releases/tag/0.0.1%2B3). El código fuente comprimido que ofrece GitHub es para desarrollo.
 2. Usa Android 8.0 o superior y reserva espacio tanto para la descarga como para la instalación. Es preferible contar con Android System WebView actualizado. Si el teléfono pide autorización, permite instalar desde la aplicación que usaste para abrir el APK y retira ese permiso al terminar.
 3. En **Colegio**, abre un tema y alterna entre la explicación, la ficha y el caso resuelto. En **Práctica** puedes ensayar antes de una prueba. En **Mi avance** encontrarás el informe por grado y tus repasos.
 

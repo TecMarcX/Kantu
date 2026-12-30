@@ -73,6 +73,63 @@ class SVG:
  def out(self):return '<svg xmlns="http://www.w3.org/2000/svg" width="720" height="344" viewBox="0 0 720 344">'+''.join(self.it)+'</svg>'
 def sizeoffset(sz):return sz*.33
 def math1(d,fig):
+ if fig.startswith('indicador7 '):
+  from indicadores_secundaria_uno import ind7
+  return ind7(fig.split()[1])
+ if fig.startswith('propuesta7 '):
+  from propuestas_secundaria_uno import propuesta7
+  return propuesta7(fig.split()[1])
+ if fig.startswith('prod7 '):
+  from produccion_secundaria_uno import produccion_uno
+  return produccion_uno(fig.split()[1])
+ if fig.startswith('conv7 '):
+  from convivencia_secundaria_uno import convivencia_uno
+  return convivencia_uno(fig.split()[1])
+ if fig.startswith('identidad7 '):
+  from identidad_secundaria_uno import identidad7
+  return identidad7(fig.split()[1])
+ if fig.startswith('part7 '):
+  from participacion_secundaria_uno import part7
+  return part7(fig.split()[1])
+ if fig.startswith('etica7 '):
+  from decisiones_secundaria_uno import etica7
+  return etica7(fig)
+ if fig.startswith('mapa7 '):
+  from geografia_secundaria_uno import geografia_uno
+  return geografia_uno(fig.split()[1])
+ if fig.startswith('eco7 '):
+  from economia_secundaria_uno import eco7
+  return eco7(fig.split()[1])
+ if fig.startswith('andes7 '):
+  from andes_secundaria_uno import andes7
+  return andes7(fig.split()[1])
+ if fig.startswith('mundo7 '):
+  from historia_secundaria_uno import mundo7
+  return mundo7(fig)
+ if fig.startswith('vida7 '):
+  from vida_secundaria_uno import vida7
+  return vida7(fig.split()[1])
+ if fig.startswith('ind7 '):
+  from indagacion_secundaria import indaga7
+  return indaga7(fig.split()[1])
+ if fig.startswith('fis7 '):
+  from fisica_secundaria_uno import fis7
+  return fis7(fig.split()[1])
+ if fig.startswith('tec7 '):
+  from tecnologia_secundaria_uno import tec7
+  return tec7(fig)
+ if fig.startswith('cant7 '):
+  from cantidad_secundaria import cantidad7
+  return cantidad7(fig)
+ if fig.startswith('reg7 '):
+  from regularidad_secundaria import regularidad7
+  return regularidad7(fig.split()[1])
+ if fig.startswith('datos7 '):
+  from datos_secundaria_uno import datos7
+  return datos7(fig)
+ if fig.startswith('geo7 '):
+  from geometria_secundaria_uno import geo7
+  return geo7(fig.split()[1])
  if fig.startswith('tic6 '):
   from tic_sexto import tic6
   return tic6(fig.split()[1])

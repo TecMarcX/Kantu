@@ -1,0 +1,5198 @@
+[
+ {
+  "id": "g07mar01",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Patrones en el plano",
+  "title": "Un sello que avanza con dos desplazamientos",
+  "intro": "Una traslación mueve todos los puntos de una figura la misma distancia en la misma dirección. En el par (x, y), x indica la posición horizontal e y la vertical.",
+  "sections": [
+   {
+    "title": "La regla de un sello",
+    "text": "En una guarda, la siguiente copia avanza dos casillas a la derecha y una arriba. Cada punto (x, y) pasa a (x + 2, y + 1). La orientación del sello se conserva."
+   },
+   {
+    "title": "Repetir sin dibujar todo",
+    "text": "Después de k traslados, el cambio es (2k, k). Una coordenada negativa indica que el punto está a la izquierda del eje vertical o debajo del eje horizontal, según corresponda."
+   }
+  ],
+  "problem": "En la primera copia, la punta del sello está en (−3, −1). Si cada copia avanza dos casillas a la derecha y una arriba, ¿dónde está la punta de la cuarta?",
+  "steps": [
+   "De la primera a la cuarta hay tres traslados.",
+   "El desplazamiento horizontal suma 3 × 2 = 6. La nueva x es −3 + 6 = 3.",
+   "El vertical suma 3 × 1 = 3. La nueva y es −1 + 3 = 2."
+  ],
+  "answer": "Llega a (3, 2). Puedes comprobarlo pasando por (−1, 0) y (1, 1).",
+  "quiz": {
+   "q": "Un punto (4, −3) se traslada cinco casillas a la izquierda y dos arriba. ¿Adónde llega?",
+   "options": [
+    "(9, −1)",
+    "(−1, −5)",
+    "(−1, −1)"
+   ],
+   "correct": 2,
+   "explanation": "Resta 5 a la coordenada horizontal y suma 2 a la vertical. Así, 4 − 5 = −1 y −3 + 2 = −1."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "La primera marca está en (7, 3). Cada copia se desplaza tres casillas a la izquierda y dos abajo. ¿Cuál es la coordenada x de la sexta marca?",
+    "answers": [
+     "-8"
+    ],
+    "explanation": "Hay cinco pasos a la izquierda de tres casillas cada uno. Se obtiene 7 − 15 = −8.",
+    "hint": "Cuenta los cambios entre las posiciones 1 y 6."
+   },
+   {
+    "q": "Un traslado lleva A(1, 2) hasta (4, 0). ¿Cuál será la imagen de B(−1, 5) en esa misma figura?",
+    "options": [
+     "(−4, 7)",
+     "(3, 3)",
+     "(2, 3)"
+    ],
+    "correct": 2,
+    "explanation": "A cambió en (+3, −2). Aplica ese mismo cambio a B y obtendrás (−1 + 3, 5 − 2).",
+    "type": "choice",
+    "hint": "Averigua lo que se suma a cada coordenada de A."
+   }
+  ],
+  "research": "Dibuja un sello triangular en papel cuadriculado. Trasládalo tres veces y comprueba las longitudes de dos lados en cada copia.",
+  "diagram": {
+   "title": "Un sello que avanza con dos desplazamientos",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "Ubica el punto en el plano."
+    },
+    {
+     "label": "Traslado",
+     "detail": "Suma el mismo par de cambios."
+    },
+    {
+     "label": "Control",
+     "detail": "Revisa cada vértice."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Patrones gráficos, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Matemática 1, secundaria en el ámbito rural (2023)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Matem"
+   },
+   {
+    "name": "PhET · Adición de Vectores",
+    "url": "https://phet.colorado.edu/es/simulations/vector-addition"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Propón un motivo de tres vértices y una traslación que cruce un eje. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "📍",
+   "➡️",
+   "⬆️"
+  ],
+  "icono": "➡️",
+  "fig": "reg7 01",
+  "table": {
+   "headers": [
+    "Copia",
+    "x",
+    "y"
+   ],
+   "rows": [
+    [
+     "1",
+     "−3",
+     "−1"
+    ],
+    [
+     "2",
+     "−1",
+     "0"
+    ],
+    [
+     "3",
+     "1",
+     "1"
+    ],
+    [
+     "4",
+     "3",
+     "2"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07mar02",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Patrones en el plano",
+  "title": "Cuartos de vuelta y coordenadas",
+  "intro": "Al girar 90° en sentido contrario a las agujas del reloj alrededor del origen, el punto (x, y) llega a (−y, x). La distancia al centro se conserva.",
+  "sections": [
+   {
+    "title": "De dónde sale la regla",
+    "text": "Un avance horizontal hacia la derecha pasa a apuntar hacia arriba. Un avance hacia arriba pasa a apuntar a la izquierda. Así se intercambian los papeles de las coordenadas y aparece el signo menos."
+   },
+   {
+    "title": "Giros sucesivos",
+    "text": "Dos cuartos de vuelta llevan (x, y) hasta (−x, −y). Cuatro devuelven el punto al comienzo. Para girar una figura completa, usa el mismo centro para todos sus vértices."
+   }
+  ],
+  "problem": "Desde (3, 1) se realizan 15 giros de 90° antihorarios con centro en (0, 0). ¿Dónde queda el punto?",
+  "steps": [
+   "Separa 15 = 3 × 4 + 3. Las primeras tres vueltas completas devuelven el punto a (3, 1).",
+   "En el giro que sigue, (3, 1) pasa a (−1, 3). El siguiente lo lleva a (−3, −1).",
+   "Al girar una vez más, el opuesto de −1 se coloca primero y −3 queda segundo."
+  ],
+  "answer": "El punto termina en (1, −3). Un giro adicional devuelve (3, 1) y completa la cuarta vuelta.",
+  "quiz": {
+   "q": "¿Qué punto se obtiene al girar (−4, 2) un cuarto de vuelta antihorario alrededor del origen?",
+   "options": [
+    "(−2, −4)",
+    "(4, −2)",
+    "(2, 4)"
+   ],
+   "correct": 0,
+   "explanation": "La nueva x es el opuesto de 2 y la nueva y es la x anterior, −4. El par (4, −2) correspondería a media vuelta."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Desde (−2, −5) se dan 13 cuartos de vuelta antihorarios alrededor del origen. ¿Cuál es la nueva x?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "Doce giros completan tres vueltas. Un giro más lleva a (5, −2).",
+    "hint": "Divide la cantidad de giros entre cuatro y usa el residuo."
+   },
+   {
+    "q": "Con centro en (0, 0), ¿qué cambio lleva (2, −6) a (−2, 6)?",
+    "options": [
+     "Un cuarto antihorario",
+     "Un cuarto horario",
+     "Media vuelta"
+    ],
+    "correct": 2,
+    "explanation": "La media vuelta cambia los signos de las dos coordenadas. Un cuarto de vuelta intercambiaría sus valores absolutos.",
+    "type": "choice",
+    "hint": "Compara el valor absoluto de cada coordenada antes y después."
+   }
+  ],
+  "research": "Recorta un cuadrado de papel, marca el centro y ubica un punto fuera de los ejes. Compara tus predicciones con cuatro giros del papel.",
+  "diagram": {
+   "title": "Cuartos de vuelta y coordenadas",
+   "items": [
+    {
+     "label": "Centro",
+     "detail": "El origen queda fijo."
+    },
+    {
+     "label": "Giro",
+     "detail": "Cambia el orden y un signo."
+    },
+    {
+     "label": "Periodo",
+     "detail": "Cuatro giros completan la vuelta."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Patrones gráficos, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Adición de Vectores",
+    "url": "https://phet.colorado.edu/es/simulations/vector-addition"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame coordenadas con signos variados y pídeme explicar los efectos de un cuarto de vuelta y de media vuelta. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🧭",
+   "🔄",
+   "📍"
+  ],
+  "icono": "🔄",
+  "fig": "reg7 02",
+  "table": {
+   "headers": [
+    "Giros",
+    "x",
+    "y"
+   ],
+   "rows": [
+    [
+     "0",
+     "3",
+     "1"
+    ],
+    [
+     "1",
+     "−1",
+     "3"
+    ],
+    [
+     "2",
+     "−3",
+     "−1"
+    ],
+    [
+     "3",
+     "1",
+     "−3"
+    ],
+    [
+     "4",
+     "3",
+     "1"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07mar03",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Patrones en el plano",
+  "title": "Una ampliación respeta las proporciones",
+  "intro": "Una ampliación con centro en el origen y factor k mayor que 1 lleva (x, y) a (kx, ky). Cada longitud se multiplica por k y los ángulos mantienen su medida.",
+  "sections": [
+   {
+    "title": "Un modelo para un mural",
+    "text": "Una diseñadora traza un triángulo en una cuadrícula. Para ampliarlo al triple, recorre desde el origen tres veces el desplazamiento hacia cada vértice."
+   },
+   {
+    "title": "Una prueba de fidelidad",
+    "text": "Al comparar la base y la altura del dibujo con las de la copia, ambas razones deben dar el mismo factor. Aumentar solo el ancho deforma la figura."
+   }
+  ],
+  "problem": "Un triángulo tiene vértices en (0, 0), (2, 0) y (2, 1). Se triplica con centro en el origen. ¿Qué vértices tiene la copia y qué ocurre con el área?",
+  "steps": [
+   "El origen queda fijo. Multiplica las otras coordenadas por 3 para obtener (6, 0) y (6, 3).",
+   "Al comienzo, base 2 y altura 1 dan un área de 2 × 1 ÷ 2 = 1 unidad cuadrada.",
+   "En la copia, base 6 y altura 3 dan 6 × 3 ÷ 2 = 9 unidades cuadradas."
+  ],
+  "answer": "Los vértices son (0, 0), (6, 0) y (6, 3). El área se multiplicó por 9 porque se triplicaron dos dimensiones.",
+  "quiz": {
+   "q": "¿Qué imagen de (−3, 2) corresponde a una ampliación de factor 4 con centro en el origen?",
+   "options": [
+    "(−7, 6)",
+    "(−12, 8)",
+    "(12, 8)"
+   ],
+   "correct": 1,
+   "explanation": "Multiplica cada coordenada por 4. El factor positivo mantiene la coordenada horizontal negativa."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un rectángulo de área 6 cm² se amplía con factor 3 en todas sus longitudes. ¿Cuántos cm² tiene la copia?",
+    "answers": [
+     "54"
+    ],
+    "explanation": "La base y la altura se triplican. El área queda multiplicada por 3 × 3 = 9, así que mide 54 cm².",
+    "hint": "Escribe el área como producto de dos longitudes."
+   },
+   {
+    "q": "Un afiche de 12 cm por 8 cm debe conservar su forma. ¿Qué medidas corresponden a una copia ampliada?",
+    "options": [
+     "24 cm por 20 cm",
+     "30 cm por 20 cm",
+     "18 cm por 14 cm"
+    ],
+    "correct": 1,
+    "explanation": "En 30 ÷ 12 y 20 ÷ 8 se obtiene el mismo factor, 2,5. En los otros pares las razones difieren.",
+    "type": "choice",
+    "hint": "Compara cada nueva medida con su medida original."
+   }
+  ],
+  "research": "Dibuja el mismo triángulo con factores 2 y 4. Registra la base, la altura y el área. Propón una regla para otro factor entero.",
+  "diagram": {
+   "title": "Una ampliación respeta las proporciones",
+   "items": [
+    {
+     "label": "Centro",
+     "detail": "El origen se conserva."
+    },
+    {
+     "label": "Factor",
+     "detail": "Multiplica ambas coordenadas."
+    },
+    {
+     "label": "Prueba",
+     "detail": "Compara las longitudes."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Patrones gráficos, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Matemática 1, secundaria en el ámbito rural (2023)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Matem"
+   },
+   {
+    "name": "PhET · Constructor de Áreas",
+    "url": "https://phet.colorado.edu/es/simulations/area-builder"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Guíame para descubrir cómo cambian las longitudes y las áreas al ampliar un dibujo. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "📐",
+   "🔍",
+   "📏"
+  ],
+  "icono": "🔍",
+  "fig": "reg7 03"
+ },
+ {
+  "id": "g07mar04",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Patrones en el plano",
+  "title": "Reconstruyo las partes perdidas de una guarda",
+  "intro": "Si se conoce la ubicación de dos copias alejadas en una guarda de traslaciones iguales, se puede recuperar el movimiento de un solo paso.",
+  "sections": [
+   {
+    "title": "Diferencias con signo",
+    "text": "La posición final menos la inicial indica cuánto cambió cada coordenada. Una diferencia vertical negativa significa que el motivo bajó."
+   },
+   {
+    "title": "Pasos entre copias",
+    "text": "Entre las copias inicial i y final f hay f − i pasos si f es posterior. Divide cada diferencia entre esa cantidad. Para retroceder una copia, resta el desplazamiento de un paso."
+   }
+  ],
+  "problem": "En una guarda, el centro de la segunda figura está en (−1, 3) y el de la quinta en (5, −3). Las traslaciones son iguales. ¿Dónde se inició la guarda?",
+  "steps": [
+   "Hay 5 − 2 = 3 pasos. Los cambios totales son 5 − (−1) = 6 y −3 − 3 = −6.",
+   "Divide ambos cambios entre 3. Cada paso suma 2 a x y resta 2 a y.",
+   "Desde (−1, 3), retrocede un paso. Calcula −1 − 2 y 3 − (−2)."
+  ],
+  "answer": "El primer centro es (−3, 5). Cuatro pasos desde allí suman (8, −8) y llevan al quinto centro, (5, −3).",
+  "quiz": {
+   "q": "Las copias 3 y 7 de un sello están en (2, 9) y (14, 1). ¿Qué cambio constante se realiza por copia?",
+   "options": [
+    "(3, −2)",
+    "(12, −8)",
+    "(4, −2)"
+   ],
+   "correct": 0,
+   "explanation": "El cambio (12, −8) se reparte en 7 − 3 = 4 traslados, lo que da (3, −2)."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un motivo baja siempre lo mismo. En la copia 4 la coordenada vertical vale 1 y en la 9 vale −14. ¿Cuánto valía esa coordenada en la primera copia?",
+    "answers": [
+     "10"
+    ],
+    "explanation": "Bajó 15 en cinco cambios, es decir, 3 en cada uno. Al retroceder tres desde la copia 4, resulta 1 + 9 = 10.",
+    "hint": "Halla primero el cambio entre copias seguidas."
+   },
+   {
+    "q": "En una cuadrícula, todos los centros deben tener coordenadas enteras. Si el primero es (0, 0) y el cuarto es (8, 6), ¿qué impide repetir un mismo traslado entre copias?",
+    "options": [
+     "El avance horizontal sería 8/4",
+     "El avance horizontal sería 8/3",
+     "El avance vertical sería 6/3"
+    ],
+    "correct": 1,
+    "explanation": "El cuarto centro está a tres pasos del primero. La coordenada x de la segunda copia sería 8/3, que queda entre dos líneas verticales de la cuadrícula.",
+    "type": "choice",
+    "hint": "Cuenta intervalos y exige que ambas diferencias por paso sean enteras."
+   }
+  ],
+  "research": "Inventa una guarda de seis copias y muestra solo la segunda y la sexta. Intercambia el reto y comprueba las reconstrucciones.",
+  "diagram": {
+   "title": "Reconstruyo las partes perdidas de una guarda",
+   "items": [
+    {
+     "label": "Huellas",
+     "detail": "Dos copias conocidas."
+    },
+    {
+     "label": "Saltos",
+     "detail": "Divide dos cambios entre los mismos pasos."
+    },
+    {
+     "label": "Retorno",
+     "detail": "Invierte el desplazamiento."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Patrones gráficos, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Matemática 1, secundaria en el ámbito rural (2023)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Matem"
+   },
+   {
+    "name": "PhET · Adición de Vectores",
+    "url": "https://phet.colorado.edu/es/simulations/vector-addition"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Esconde los extremos de una guarda y dame dos posiciones interiores para deducir su traslación. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🧩",
+   "🗺️",
+   "📍"
+  ],
+  "icono": "🗺️",
+  "fig": "reg7 04"
+ },
+ {
+  "id": "g07mar05",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Patrones en el plano",
+  "title": "Las cuatro esquinas de un marco",
+  "intro": "Un patrón de marcos cuadrados tiene una fila de piezas de ancho alrededor de un hueco de n por n. Expresar el total en función de n permite presupuestar las piezas sin dibujar cada marco.",
+  "sections": [
+   {
+    "title": "Filas y columnas",
+    "text": "Cuenta completas las filas superior e inferior. Cada una mide n + 2. Entre ellas quedan dos columnas de n piezas porque las esquinas ya se contaron."
+   },
+   {
+    "title": "Dos cuadrados",
+    "text": "El total también es (n + 2)² − n². Se cuentan todas las casillas del cuadrado exterior y se retiran las del hueco. Los dos métodos describen exactamente el mismo borde."
+   }
+  ],
+  "problem": "¿Cuántas piezas rodean un hueco de 20 por 20 casillas si el borde tiene una sola pieza de ancho?",
+  "steps": [
+   "Suma las dos filas completas y las dos columnas interiores. Obtienes 2(n + 2) + 2n.",
+   "Desarrolla los paréntesis. Se obtiene 2n + 4 + 2n = 4n + 4.",
+   "Sustituye n por 20. El cálculo da 4 × 20 + 4 = 84."
+  ],
+  "answer": "Se requieren 84 piezas. También se obtiene 22 × 22 − 20 × 20 = 484 − 400 = 84.",
+  "quiz": {
+   "q": "Un marco de una pieza de ancho rodea un hueco de 7 por 7. ¿Cuántas piezas tiene el borde?",
+   "options": [
+    "36",
+    "32",
+    "28"
+   ],
+   "correct": 1,
+   "explanation": "El cuadrado exterior mide 9 por 9. Por diferencia quedan 81 − 49 = 32 piezas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un marco cuadrado de una pieza de ancho contiene 100 piezas en el borde. ¿Cuántas casillas mide cada lado del hueco interior?",
+    "answers": [
+     "24"
+    ],
+    "explanation": "Al quitar las cuatro esquinas quedan 96 piezas. Repartidas entre cuatro lados dan 24 por lado.",
+    "hint": "Separa las esquinas antes de repartir."
+   },
+   {
+    "q": "Ana cuenta cuatro lados de n + 2 piezas cada uno en un marco de ancho 1 que rodea un hueco de lado n. ¿Cómo corrige su total?",
+    "options": [
+     "Resta 4",
+     "Resta 8",
+     "Suma 4"
+    ],
+    "correct": 0,
+    "explanation": "Cada una de las cuatro esquinas se contó dos veces. Hay que descontar una aparición en cada esquina.",
+    "type": "choice",
+    "hint": "Observa dónde se cruzan los lados."
+   }
+  ],
+  "research": "Haz marcos de lado interior 2, 3 y 4. Colorea las esquinas y explica por qué el borde aumenta siempre en cuatro piezas.",
+  "diagram": {
+   "title": "Las cuatro esquinas de un marco",
+   "items": [
+    {
+     "label": "Hueco",
+     "detail": "El lado interior mide n."
+    },
+    {
+     "label": "Exterior",
+     "detail": "Cada lado mide n + 2."
+    },
+    {
+     "label": "Borde",
+     "detail": "Hay 4n + 4 piezas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Patrones gráficos, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Matemática 1, secundaria en el ámbito rural (2023)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Matem"
+   },
+   {
+    "name": "PhET · Constructor de Áreas",
+    "url": "https://phet.colorado.edu/es/simulations/area-builder"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame dos maneras de dividir un marco y pídeme demostrar que llevan a la misma expresión. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🟦",
+   "🖼️",
+   "📏"
+  ],
+  "icono": "🖼️",
+  "fig": "reg7 05",
+  "table": {
+   "headers": [
+    "Lado del hueco",
+    "Lado exterior",
+    "Borde"
+   ],
+   "rows": [
+    [
+     "1",
+     "3",
+     "8"
+    ],
+    [
+     "2",
+     "4",
+     "12"
+    ],
+    [
+     "3",
+     "5",
+     "16"
+    ],
+    [
+     "20",
+     "22",
+     "84"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07mar06",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Progresiones de números enteros",
+  "title": "Retroceder en una progresión decreciente",
+  "intro": "En una progresión aritmética la diferencia d entre un término y el anterior permanece constante. Si d es negativa, los términos disminuyen al avanzar. Para retroceder un paso se resta d.",
+  "sections": [
+   {
+    "title": "Dos sentidos de lectura",
+    "text": "Si el cuarto término es 1 y la diferencia es −5, el quinto es 1 + (−5) = −4. El tercero es 1 − (−5) = 6."
+   },
+   {
+    "title": "Una fórmula para volver",
+    "text": "Llama a₁ al inicio y aₙ al término n. De aₙ = a₁ + (n − 1)d se obtiene a₁ = aₙ − (n − 1)d. El signo de d es parte del dato."
+   }
+  ],
+  "problem": "Un registro simulado de temperatura baja 3 °C entre lecturas. La séptima indica −4 °C. ¿Qué indicó la primera?",
+  "steps": [
+   "De la primera lectura a la séptima transcurrieron seis cambios.",
+   "Al avanzar se acumularon 6 × (−3) = −18 °C de variación.",
+   "Al volver al inicio, calcula −4 − (−18) = −4 + 18."
+  ],
+  "answer": "La primera indicó 14 °C. Al descontar 18 °C se recuperan los −4 °C de la séptima.",
+  "quiz": {
+   "q": "El quinto término de una progresión aritmética vale −7 y d = −4. ¿Cuánto vale el cuarto?",
+   "options": [
+    "−3",
+    "−11",
+    "3"
+   ],
+   "correct": 0,
+   "explanation": "El cuarto más −4 debe ser −7. Por eso el cuarto es −7 + 4 = −3."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En una progresión aritmética, el décimo término es −26 y la diferencia es −5. ¿Cuánto vale el primero?",
+    "answers": [
+     "19"
+    ],
+    "explanation": "Nueve retrocesos suman 45. Desde −26 se llega a 19.",
+    "hint": "Hay un paso menos que el número de posición."
+   },
+   {
+    "q": "Un tablero baja 6 puntos por turno. En el turno 8 marca −20. ¿Qué operación reconstruye la marca del turno 3?",
+    "options": [
+     "−20 + 6 × 6",
+     "−20 − 5 × 6",
+     "−20 + 5 × 6"
+    ],
+    "correct": 2,
+    "explanation": "Entre los turnos 3 y 8 hay cinco cambios. Se recuperan seis puntos por cada uno al leer hacia atrás.",
+    "type": "choice",
+    "hint": "Cuenta las transiciones 3 a 4, 4 a 5 y las que siguen."
+   }
+  ],
+  "research": "Construye dos registros de cinco lecturas que terminen en −8 °C con distintas diferencias negativas. Justifica por qué los inicios difieren.",
+  "diagram": {
+   "title": "Retroceder en una progresión decreciente",
+   "items": [
+    {
+     "label": "Dato",
+     "detail": "El séptimo término vale −4."
+    },
+    {
+     "label": "Diferencia",
+     "detail": "Cada avance resta 3."
+    },
+    {
+     "label": "Retroceso",
+     "detail": "Cada regreso suma 3."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Progresiones de enteros, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Resolvamos problemas 1, secundaria (2021)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Resolvamos"
+   },
+   {
+    "name": "PhET · Recta Numérica · Enteros",
+    "url": "https://phet.colorado.edu/es/simulations/number-line-integers"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame el término final y una diferencia negativa para reconstruir un registro. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🌡️",
+   "⬅️",
+   "📉"
+  ],
+  "icono": "⬅️",
+  "fig": "reg7 06"
+ },
+ {
+  "id": "g07mar07",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Progresiones de números enteros",
+  "title": "Tres valores ocultos entre dos enteros",
+  "intro": "Intercalar términos es completar los espacios entre dos datos. Para que el resultado sea una progresión aritmética, distribuye el cambio total en partes iguales.",
+  "sections": [
+   {
+    "title": "Del cambio total a la diferencia",
+    "text": "Calcula el extremo final menos el inicial. Si el inicio es negativo, restarlo equivale a sumar su opuesto."
+   },
+   {
+    "title": "Un salto adicional",
+    "text": "Al colocar tres números entre dos extremos hay cinco términos y cuatro intervalos. Con h huecos hay h + 1 saltos."
+   }
+  ],
+  "problem": "¿Qué tres enteros se intercalan entre −11 y 9 para formar una progresión aritmética?",
+  "steps": [
+   "La variación total es 9 − (−11) = 20.",
+   "Reparte el cambio en cuatro intervalos. La diferencia es 20 ÷ 4 = 5.",
+   "Suma 5 tres veces desde −11. Aparecen −6, −1 y 4."
+  ],
+  "answer": "Los términos ocultos son −6, −1 y 4. Un último salto de 5 lleva de 4 a 9.",
+  "quiz": {
+   "q": "¿Qué pareja completa 14, __, __, −1 con diferencia constante?",
+   "options": [
+    "8 y 2",
+    "9 y 4",
+    "10 y 6"
+   ],
+   "correct": 1,
+   "explanation": "La variación es −15 en tres pasos. La diferencia −5 lleva de 14 a 9, a 4 y a −1."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Entre −18 y 12 se colocan cuatro términos para formar una progresión aritmética. ¿Cuánto vale el segundo de los cuatro términos insertados?",
+    "answers": [
+     "-6"
+    ],
+    "explanation": "Hay cinco saltos de 30 ÷ 5 = 6. El segundo número insertado está dos saltos después de −18. Vale −18 + 12 = −6.",
+    "hint": "Distingue el segundo hueco de la segunda posición de toda la lista."
+   },
+   {
+    "q": "Para intercalar cinco términos entre 3 y 45, ¿qué divisor corresponde al calcular la diferencia?",
+    "options": [
+     "5",
+     "6",
+     "7"
+    ],
+    "correct": 1,
+    "explanation": "Con ambos extremos hay siete términos. Seis intervalos comparten el aumento de 42.",
+    "type": "choice",
+    "hint": "Traza rayas para los huecos y cuenta los espacios entre números consecutivos."
+   }
+  ],
+  "research": "Entre −24 y 12 intercala primero dos números y después cinco. Compara las diferencias y explica cuándo obtendrás solo enteros.",
+  "diagram": {
+   "title": "Tres valores ocultos entre dos enteros",
+   "items": [
+    {
+     "label": "Extremos",
+     "detail": "De −11 a 9."
+    },
+    {
+     "label": "Intervalos",
+     "detail": "Tres huecos forman cuatro saltos."
+    },
+    {
+     "label": "Paso",
+     "detail": "Cada cambio vale 5."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Progresiones de enteros, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Resolvamos problemas 1, secundaria (2021)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Resolvamos"
+   },
+   {
+    "name": "PhET · Recta Numérica · Enteros",
+    "url": "https://phet.colorado.edu/es/simulations/number-line-integers"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame progresiones ascendentes y descendentes con dos o más huecos interiores. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🧮",
+   "📈",
+   "🔢"
+  ],
+  "icono": "📈",
+  "fig": "reg7 07"
+ },
+ {
+  "id": "g07mar08",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Progresiones de números enteros",
+  "title": "¿Cabe una progresión de enteros?",
+  "intro": "Al exigir que todos los términos sean enteros, la diferencia entre dos consecutivos también tiene que ser entera. Esto permite detectar retos imposibles antes de completarlos.",
+  "sections": [
+   {
+    "title": "La condición de divisibilidad",
+    "text": "Para unir extremos enteros con m saltos iguales, el cambio total debe ser múltiplo de m. Si lo es, la división da una diferencia entera que sí funciona."
+   },
+   {
+    "title": "Modificar una condición",
+    "text": "Conservar el inicio y la cantidad de saltos permite buscar finales cercanos. Para cuatro saltos desde 3, los finales se escriben 3 + 4d."
+   }
+  ],
+  "problem": "Una tira debe mostrar cinco enteros en progresión aritmética. Empieza en 3 y termina en 16. ¿Es posible y qué final permitido queda más cerca de 16?",
+  "steps": [
+   "Cinco términos requieren cuatro saltos. Los extremos propuestos exigen un cambio de 16 − 3 = 13.",
+   "El cociente 13 ÷ 4 es 3,25. Ese salto produce valores intermedios no enteros.",
+   "Con salto 3 se termina en 15 y con salto 4 en 19. Sus distancias a 16 son 1 y 3."
+  ],
+  "answer": "La propuesta es imposible con enteros. El final más cercano es 15, para la tira 3, 6, 9, 12, 15.",
+  "quiz": {
+   "q": "Una progresión aritmética de seis enteros empieza en −2. ¿Cuál puede ser su final?",
+   "options": [
+    "20",
+    "21",
+    "18"
+   ],
+   "correct": 2,
+   "explanation": "Cinco saltos deben sumar un múltiplo de 5. Solo 18 − (−2) = 20 lo es entre los tres cambios."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Siete términos enteros en progresión aritmética empiezan en 4. ¿Cuál es el menor final posible estrictamente mayor que 35?",
+    "answers": [
+     "40"
+    ],
+    "explanation": "Seis saltos generan finales 4 + 6d. Con d = 5 se obtiene 34 y con d = 6 se llega a 40.",
+    "hint": "Busca dos múltiplos consecutivos de 6 alrededor de 35 − 4."
+   },
+   {
+    "q": "De 2 a 12 en cuatro saltos, Lucía propone sumar 2, 3, 2, 3. ¿Qué condición falta para obtener una progresión aritmética de enteros?",
+    "options": [
+     "Que los cuatro saltos sean iguales",
+     "Que los saltos sumen 10",
+     "Que haya cinco valores enteros"
+    ],
+    "correct": 0,
+    "explanation": "La suma y el número de valores ya se cumplen. Las diferencias 2 y 3 alternan, y el salto constante sería 2,5.",
+    "type": "choice",
+    "hint": "Calcula las diferencias sucesivas de la propuesta."
+   }
+  ],
+  "research": "En una recta marca todos los finales posibles entre −10 y 20 para seis términos enteros que empiezan en 2. Describe la separación.",
+  "diagram": {
+   "title": "¿Cabe una progresión de enteros?",
+   "items": [
+    {
+     "label": "Extremos",
+     "detail": "Del 3 al 16."
+    },
+    {
+     "label": "Saltos",
+     "detail": "Se exigen cuatro iguales."
+    },
+    {
+     "label": "Prueba",
+     "detail": "13 no es múltiplo de 4."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Progresiones de enteros, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Resolvamos problemas 1, secundaria (2021)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Resolvamos"
+   },
+   {
+    "name": "PhET · Recta Numérica · Enteros",
+    "url": "https://phet.colorado.edu/es/simulations/number-line-integers"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Pídeme descartar o construir progresiones enteras a partir de sus extremos. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🧮",
+   "📋",
+   "🔍"
+  ],
+  "icono": "📋",
+  "fig": "reg7 08"
+ },
+ {
+  "id": "g07mar09",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Progresiones de números enteros",
+  "title": "Un error altera dos diferencias",
+  "intro": "Cuando se cambia un término interior de una progresión aritmética, se altera la diferencia que llega a ese término y también la que sale de él.",
+  "sections": [
+   {
+    "title": "Buscar el dato común",
+    "text": "Anota las diferencias consecutivas. Si dos saltos vecinos rompen una regularidad conocida, revisa el término que comparten."
+   },
+   {
+    "title": "Reconstruir desde los extremos",
+    "text": "Cuando el primer y último dato son correctos, el cambio total dividido entre los intervalos determina la diferencia. El error interior debe corregirse sin cambiar los otros registros."
+   }
+  ],
+  "problem": "Los extremos de 31, 25, 20, 13, 7 son correctos y hay un único error interior. ¿Qué dato corrige la progresión?",
+  "steps": [
+   "Las diferencias observadas son −6, −5, −7 y −6. Las dos distintas comparten el 20.",
+   "Con los extremos, calcula (7 − 31) ÷ 4 = −6.",
+   "Desde 25 se obtiene 25 − 6 = 19. Desde 13 se vuelve a 13 + 6 = 19."
+  ],
+  "answer": "Reemplaza 20 por 19. Las cuatro diferencias quedan en −6.",
+  "quiz": {
+   "q": "Si solo un término interior está mal en −8, −3, 2, 6, 12, ¿qué corrección recupera la progresión?",
+   "options": [
+    "Cambiar 6 por 7",
+    "Cambiar −3 por −4",
+    "Cambiar 2 por 1"
+   ],
+   "correct": 0,
+   "explanation": "Los extremos exigen un aumento de 5. Desde 2 corresponde 7 y de 7 a 12 se suman otros 5."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Corrige el único error interior de 22, 15, 8, 0, −6, −13. ¿Qué número reemplaza al 0?",
+    "answers": [
+     "1"
+    ],
+    "explanation": "Entre 22 y −13 hay cinco saltos de −7. Por ambos lados se llega a 8 − 7 = −6 + 7 = 1.",
+    "hint": "Calcula el salto a partir de los extremos."
+   },
+   {
+    "q": "En una lista de siete números con diferencia 4 se sumó 2 al cuarto término. ¿Qué diferencias aparecen al llegar al cuarto y al salir de él, en ese orden?",
+    "options": [
+     "2 y 6",
+     "6 y 2",
+     "6 y 6"
+    ],
+    "correct": 1,
+    "explanation": "Al elevar el cuarto dato, el salto de entrada crece en 2 y el de salida disminuye en 2. El cambio total se mantiene.",
+    "type": "choice",
+    "hint": "Prueba con tres términos consecutivos de tu elección."
+   }
+  ],
+  "research": "En una progresión de ocho términos altera un dato interior y luego, en otra copia, solo el último. Explica por qué la señal del error cambia.",
+  "diagram": {
+   "title": "Un error altera dos diferencias",
+   "items": [
+    {
+     "label": "Registro",
+     "detail": "Un dato interior se copió mal."
+    },
+    {
+     "label": "Señales",
+     "detail": "Dos saltos vecinos se alteraron."
+    },
+    {
+     "label": "Control",
+     "detail": "Comprueba ambos lados."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Progresiones de enteros, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Resolvamos problemas 1, secundaria (2021)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Resolvamos"
+   },
+   {
+    "name": "PhET · Recta Numérica · Enteros",
+    "url": "https://phet.colorado.edu/es/simulations/number-line-integers"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Muéstrame un registro con una sola alteración y pídeme demostrar la corrección desde ambos lados. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🔍",
+   "🧾",
+   "✏️"
+  ],
+  "icono": "🧾",
+  "fig": "reg7 09"
+ },
+ {
+  "id": "g07mar10",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Progresiones de números enteros",
+  "title": "El término equidistante de dos posiciones",
+  "intro": "En una progresión aritmética, un término situado a igual número de pasos de otros dos es su promedio. El aumento que lo separa del primero es igual al que lo separa del segundo.",
+  "sections": [
+   {
+    "title": "Una igualdad útil",
+    "text": "Si el término del centro vale c y cada extremo dista m pasos, sus valores son c − md y c + md. Al sumarlos queda 2c."
+   },
+   {
+    "title": "Revisa las posiciones",
+    "text": "El promedio de las posiciones tiene que ser entero para señalar un término de la lista. Entre las posiciones 4 y 9, el punto medio 6,5 cae entre dos términos."
+   }
+  ],
+  "problem": "El tercer término vale −2 y el noveno vale 16. ¿Cuánto vale el sexto y cómo lo compruebas?",
+  "steps": [
+   "La posición media es (3 + 9) ÷ 2 = 6.",
+   "Promedia los valores. El sexto vale (−2 + 16) ÷ 2 = 7.",
+   "Como control, el cambio de 18 en seis saltos da una diferencia de 3."
+  ],
+  "answer": "El sexto vale 7. Desde −2 se añaden tres saltos de 3 y desde 16 se descuentan los mismos tres.",
+  "quiz": {
+   "q": "En una progresión aritmética, los términos 4 y 12 valen 17 y −7. ¿Qué valor tiene el octavo?",
+   "options": [
+    "12",
+    "5",
+    "8"
+   ],
+   "correct": 1,
+   "explanation": "La posición 8 está a cuatro pasos de cada extremo. Su valor es (17 − 7) ÷ 2 = 5."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En una progresión aritmética, el segundo término vale −13 y el quinto vale 2. ¿Cuánto vale el octavo?",
+    "answers": [
+     "17"
+    ],
+    "explanation": "El sexto, séptimo y octavo completan tres saltos desde el quinto. El cambio es igual a 2 − (−13) = 15, por lo que 2 + 15 = 17.",
+    "hint": "Usa el quinto como centro entre el segundo y el octavo."
+   },
+   {
+    "q": "¿Qué par de posiciones tiene siempre valores cuyo promedio coincide con el término 10 de una progresión aritmética?",
+    "options": [
+     "8 y 13",
+     "6 y 14",
+     "5 y 14"
+    ],
+    "correct": 1,
+    "explanation": "Las posiciones 6 y 14 se separan cuatro pasos de la posición 10. Las otras parejas tienen distancias distintas.",
+    "type": "choice",
+    "hint": "Calcula primero el promedio de las posiciones."
+   }
+  ],
+  "research": "Elige nueve enteros en progresión y calcula tres sumas de parejas simétricas respecto de la posición 5. Justifica tu hallazgo con letras.",
+  "diagram": {
+   "title": "El término equidistante de dos posiciones",
+   "items": [
+    {
+     "label": "Posiciones",
+     "detail": "3, 6 y 9."
+    },
+    {
+     "label": "Separación",
+     "detail": "Hay tres pasos a cada lado."
+    },
+    {
+     "label": "Valor",
+     "detail": "El centro es el promedio."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Progresiones de enteros, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Resolvamos problemas 1, secundaria (2021)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Resolvamos"
+   },
+   {
+    "name": "PhET · Recta Numérica · Enteros",
+    "url": "https://phet.colorado.edu/es/simulations/number-line-integers"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Hazme distinguir el promedio de dos posiciones del promedio de los valores que contienen. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "⚖️",
+   "📏",
+   "🔢"
+  ],
+  "icono": "📏",
+  "fig": "reg7 10"
+ },
+ {
+  "id": "g07mar11",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Progresiones de números enteros",
+  "title": "Dos listas alcanzan el mismo valor",
+  "intro": "Dos progresiones coinciden en una posición si sus valores allí son iguales. Conviene comparar cuánto cambia la distancia entre ellas en cada avance.",
+  "sections": [
+   {
+    "title": "Un tablero de dos equipos",
+    "text": "El equipo A comienza con 10 puntos y suma 4. El B comienza con 40 y pierde 2 por ronda. Mientras A va detrás, la distancia se reduce 4 + 2 = 6 por ronda."
+   },
+   {
+    "title": "Una misma variable",
+    "text": "Si t cuenta las rondas ya jugadas, A tiene 10 + 4t y B tiene 40 − 2t. La posición inicial del registro es la 1 y corresponde a t = 0."
+   }
+  ],
+  "problem": "¿En qué posición del registro coinciden los equipos y cuántos puntos tienen entonces?",
+  "steps": [
+   "La distancia inicial es 40 − 10 = 30 puntos.",
+   "Cada ronda la reduce en 6. Se necesitan 30 ÷ 6 = 5 rondas.",
+   "El registro ocupa entonces la posición 1 + 5 = 6. Calcula 10 + 4 × 5 y 40 − 2 × 5."
+  ],
+  "answer": "Ambos tienen 30 puntos en la posición 6. Una ronda más tarde, A tiene 34 y B tiene 28.",
+  "quiz": {
+   "q": "A empieza en 8 y gana 3 por ronda. B empieza en 28 y pierde 2. ¿Después de cuántas rondas empatan?",
+   "options": [
+    "4",
+    "5",
+    "10"
+   ],
+   "correct": 0,
+   "explanation": "La diferencia inicial de 20 baja en 5 por ronda. Después de cuatro rondas tienen 20 cada uno."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Dos listas empiezan en 5 y 23 en su posición 1. La primera aumenta 5 y la segunda 2 por paso. ¿En qué posición coinciden?",
+    "answers": [
+     "7"
+    ],
+    "explanation": "La primera recupera 3 por paso. La distancia de 18 se anula en seis cambios y se llega a la posición 7.",
+    "hint": "Cuando ambas crecen, calcula la diferencia de sus aumentos."
+   },
+   {
+    "q": "Una lista empieza en 4 y aumenta 3. Otra empieza en 15 y disminuye 1. ¿Por qué no hay empate en una posición entera?",
+    "options": [
+     "La distancia inicial es 12 y el salto es 5",
+     "La distancia de 11 no se anula en pasos de 4",
+     "La distancia aumenta en 2 por paso"
+    ],
+    "correct": 1,
+    "explanation": "La distancia inicial es 11 y se reduce en 4. Tras dos pasos vale 3 y en el tercer paso la primera ya supera a la otra.",
+    "type": "choice",
+    "hint": "Calcula cuánto se aproximan por paso."
+   }
+  ],
+  "research": "Cambia el inicio de B a 41 y conserva las demás reglas. Investiga si los equipos pueden empatar al acabar una ronda completa.",
+  "diagram": {
+   "title": "Dos listas alcanzan el mismo valor",
+   "items": [
+    {
+     "label": "Diferencia inicial",
+     "detail": "Hay 30 puntos de distancia."
+    },
+    {
+     "label": "Acercamiento",
+     "detail": "Se reducen 6 por paso."
+    },
+    {
+     "label": "Encuentro",
+     "detail": "Cinco cambios, posición 6."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Progresiones de enteros, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Resolvamos problemas 1, secundaria (2021)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Resolvamos"
+   },
+   {
+    "name": "PhET · Recta Numérica · Enteros",
+    "url": "https://phet.colorado.edu/es/simulations/number-line-integers"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame dos registros que se acercan y pídeme decidir si llegan a igualarse en una ronda entera. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "📈",
+   "📉",
+   "🤝"
+  ],
+  "icono": "📉",
+  "fig": "reg7 11",
+  "table": {
+   "headers": [
+    "Rondas",
+    "Equipo A",
+    "Equipo B"
+   ],
+   "rows": [
+    [
+     "0",
+     "10",
+     "40"
+    ],
+    [
+     "2",
+     "18",
+     "36"
+    ],
+    [
+     "4",
+     "26",
+     "32"
+    ],
+    [
+     "5",
+     "30",
+     "30"
+    ],
+    [
+     "6",
+     "34",
+     "28"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07mar12",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Progresiones de números enteros",
+  "title": "Qué se puede afirmar con cuatro datos",
+  "intro": "Un inicio corto puede coincidir con varias reglas de formación. Para afirmar que un término futuro está determinado hace falta conocer la regla o contar con condiciones suficientes.",
+  "sections": [
+   {
+    "title": "Dos hipótesis",
+    "text": "A partir de 2, la regla A suma siempre 3. La regla B repite el ciclo de aumentos 3, 3, 3, 5. Por eso ambas producen 2, 5, 8 y 11 al comienzo."
+   },
+   {
+    "title": "Una prueba que distingue",
+    "text": "Calcula en qué posición las predicciones difieren. Si la consigna exige una progresión aritmética, esa condición descarta de inmediato una regla con saltos variables."
+   }
+  ],
+  "problem": "Al observar 2, 5, 8, 11, ¿cuál es el primer dato adicional que permitiría distinguir las reglas A y B?",
+  "steps": [
+   "Hasta el cuarto término las dos reglas han dado tres saltos de 3.",
+   "Con la regla A el cuarto salto vale 3 y el quinto término sería 14.",
+   "En la regla B toca un salto de 5 y el quinto término sería 16."
+  ],
+  "answer": "Basta pedir el quinto término para distinguir estas dos hipótesis. Un 14 por sí solo tampoco demuestra que todos los saltos futuros sean de 3.",
+  "quiz": {
+   "q": "Se sabe que 13, 9, 5 son términos iniciales de una progresión aritmética. ¿Cuál sigue necesariamente?",
+   "options": [
+    "1",
+    "−1",
+    "3"
+   ],
+   "correct": 0,
+   "explanation": "La condición de progresión aritmética exige repetir la diferencia −4. Así se llega a 5 − 4 = 1."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Desde 4 se repiten los saltos +2, +2, +2, −1. ¿Qué valor tiene el sexto término?",
+    "answers": [
+     "11"
+    ],
+    "explanation": "Los cinco saltos producen 6, 8, 10, 9 y 11. Tras el cuarto salto se reinicia el ciclo.",
+    "hint": "Escribe la posición 1 antes de sumar."
+   },
+   {
+    "q": "Desde 1, una regla suma siempre 2 y otra repite los saltos 2, 2, 4. ¿En qué posición se distinguen por primera vez?",
+    "options": [
+     "3",
+     "4",
+     "5"
+    ],
+    "correct": 1,
+    "explanation": "Coinciden en 1, 3 y 5. El tercer salto produce el cuarto valor, 7 en una lista y 9 en la otra.",
+    "type": "choice",
+    "hint": "Identifica el primer salto que cambia y cuenta la posición de llegada."
+   }
+  ],
+  "research": "Escribe dos reglas que coincidan en seis valores pero difieran al séptimo. Indica qué dato pedirías para poner a prueba cada regla.",
+  "diagram": {
+   "title": "Qué se puede afirmar con cuatro datos",
+   "items": [
+    {
+     "label": "Observación",
+     "detail": "Se ven tres saltos de 3."
+    },
+    {
+     "label": "Hipótesis",
+     "detail": "Puede haber otra regla."
+    },
+    {
+     "label": "Decisión",
+     "detail": "Busca una predicción distinta."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Progresiones de enteros, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Resolvamos problemas 1, secundaria (2021)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Resolvamos"
+   },
+   {
+    "name": "PhET · Recta Numérica · Enteros",
+    "url": "https://phet.colorado.edu/es/simulations/number-line-integers"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Propón dos reglas sencillas que empiecen igual y pídeme idear una prueba que permita distinguirlas. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🔎",
+   "🧠",
+   "📝"
+  ],
+  "icono": "🧠",
+  "fig": "reg7 12"
+ },
+ {
+  "id": "g07mar13",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Expresiones que representan relaciones",
+  "title": "Sustituir cantidades con signo",
+  "intro": "Evaluar una expresión consiste en reemplazar cada variable por un valor y efectuar las operaciones indicadas. Un coeficiente junto a una letra indica multiplicación.",
+  "sections": [
+   {
+    "title": "Un marcador con dos registros",
+    "text": "El valor T = 3x − 2y combina dos cambios con signo. Si y es negativo, 2y también lo es. Restar ese producto aumenta el resultado."
+   },
+   {
+    "title": "Orden del cálculo",
+    "text": "Escribe cada número negativo entre paréntesis. Efectúa los productos antes de la resta. Dos apariciones de una misma variable reciben siempre el mismo valor."
+   }
+  ],
+  "problem": "Un tablero calcula T = 3x − 2y con x = −2 e y = −5. ¿Cuánto muestra?",
+  "steps": [
+   "Sustituye las dos variables, T = 3(−2) − 2(−5).",
+   "Los productos son −6 y −10. Queda T = −6 − (−10).",
+   "Restar −10 es sumar 10. Desde −6 avanza diez unidades."
+  ],
+  "answer": "El tablero muestra 4. Comprueba la resta sumando al resultado el sustraendo, 4 + (−10) = −6.",
+  "quiz": {
+   "q": "Si a = −3 y b = 4, ¿cuánto vale 2a − 3b?",
+   "options": [
+    "6",
+    "−6",
+    "−18"
+   ],
+   "correct": 2,
+   "explanation": "Los productos valen −6 y 12. Restar 12 a −6 da −18."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Calcula 5u − 4v + u cuando u = −2 y v = −6.",
+    "answers": [
+     "12"
+    ],
+    "explanation": "El resultado es 5(−2) − 4(−6) + (−2) = −10 + 24 − 2 = 12.",
+    "hint": "Reemplaza las dos apariciones de u por el mismo valor."
+   },
+   {
+    "q": "Al evaluar 7 − 3b para b = −4, ¿qué línea conserva los signos?",
+    "options": [
+     "7 − (−12)",
+     "7 + (−12)",
+     "7 − 12"
+    ],
+    "correct": 0,
+    "explanation": "Se está restando el producto de 3 por −4. Ese producto vale −12 y queda 7 + 12 = 19.",
+    "type": "choice",
+    "hint": "Calcula primero 3b."
+   }
+  ],
+  "research": "Para T = 3x − 2y fija x en 2 y cambia y de −3 a 3 en pasos de uno. Explica cuánto y por qué varía T.",
+  "diagram": {
+   "title": "Sustituir cantidades con signo",
+   "items": [
+    {
+     "label": "Regla",
+     "detail": "T = 3x − 2y."
+    },
+    {
+     "label": "Valores",
+     "detail": "Usa paréntesis para los negativos."
+    },
+    {
+     "label": "Resultado",
+     "detail": "Restar −10 equivale a sumar 10."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Simplificación de expresiones, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Modelo de Áreas · Álgebra",
+    "url": "https://phet.colorado.edu/es/simulations/area-model-algebra"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Proponme un marcador con dos variables y pídeme explicar el signo de cada producto antes de calcular. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🔢",
+   "➖",
+   "🧮"
+  ],
+  "icono": "➖",
+  "fig": "reg7 13"
+ },
+ {
+  "id": "g07mar14",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Expresiones que representan relaciones",
+  "title": "Reunir términos sin perder el signo",
+  "intro": "Los términos semejantes tienen la misma parte literal, con los mismos exponentes. Se pueden sumar sus coeficientes. Los números sin letras son constantes y se agrupan entre sí.",
+  "sections": [
+   {
+    "title": "Cajas y piezas sueltas",
+    "text": "Si cada caja contiene x piezas, seis cajas menos cuatro cajas dejan dos cajas. Dos y siete piezas sueltas forman nueve piezas. Para conocer el total de piezas hace falta saber cuánto vale x."
+   },
+   {
+    "title": "El signo viaja con el término",
+    "text": "Al reordenar 5x + 3 − 2x, considera −2x como un sumando. Así obtienes 5x − 2x + 3. Cambiarlo a +2x aumentaría el inventario."
+   }
+  ],
+  "problem": "Un taller registra 6x + 2 − 4x + 7 piezas. ¿Qué expresión corta describe el saldo para cualquier contenido x de una caja?",
+  "steps": [
+   "Agrupa los términos semejantes, 6x − 4x + 2 + 7.",
+   "Usa la propiedad distributiva en sentido inverso, 6x − 4x = (6 − 4)x.",
+   "Suma las piezas sueltas y conserva separado el producto por x."
+  ],
+  "answer": "El saldo es 2x + 9. Con cajas de 5 piezas, la cuenta larga da 30 + 2 − 20 + 7 = 19 y la corta da 10 + 9 = 19.",
+  "quiz": {
+   "q": "¿Qué forma simplificada corresponde a 9a − 5 + 2 − 3a?",
+   "options": [
+    "6a + 3",
+    "12a − 3",
+    "6a − 3"
+   ],
+   "correct": 2,
+   "explanation": "Los términos con a suman (9 − 3)a y las constantes dan −5 + 2 = −3."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuál es el coeficiente de x después de simplificar 3x + 8 − 9x + 2x − 5?",
+    "answers": [
+     "-4"
+    ],
+    "explanation": "El coeficiente es 3 − 9 + 2 = −4. Las constantes suman 3 y quedan aparte.",
+    "hint": "Lee solo los números que multiplican a x con sus signos."
+   },
+   {
+    "q": "¿Qué términos se pueden reunir directamente en 4x + 2y − x + 3?",
+    "options": [
+     "4x y 2y",
+     "4x y −x",
+     "2y y 3"
+    ],
+    "correct": 1,
+    "explanation": "El término −x equivale a −1x. Al agruparlo con 4x resulta 3x. El término con y y la constante quedan separados.",
+    "type": "choice",
+    "hint": "Comprueba que coincidan las letras."
+   }
+  ],
+  "research": "Diseña tres movimientos de inventario con paquetes iguales y piezas sueltas. Registra el saldo de dos maneras y compruébalo con dos tamaños de paquete.",
+  "diagram": {
+   "title": "Reunir términos sin perder el signo",
+   "items": [
+    {
+     "label": "Términos con x",
+     "detail": "6x y −4x."
+    },
+    {
+     "label": "Constantes",
+     "detail": "2 y 7."
+    },
+    {
+     "label": "Resultado",
+     "detail": "2x + 9."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Simplificación de expresiones, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Modelo de Áreas · Álgebra",
+    "url": "https://phet.colorado.edu/es/simulations/area-model-algebra"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Propón un inventario y pídeme agrupar cantidades semejantes explicando cada signo. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "📦",
+   "🧮",
+   "🖊️"
+  ],
+  "icono": "🧮",
+  "fig": "reg7 14"
+ },
+ {
+  "id": "g07mar15",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Expresiones que representan relaciones",
+  "title": "Un factor negativo delante del paréntesis",
+  "intro": "La propiedad distributiva permite multiplicar cada término dentro del paréntesis por el mismo factor. Al restar un grupo, el signo menos también afecta a cada término del grupo.",
+  "sections": [
+   {
+    "title": "Traducir una resta",
+    "text": "La expresión 7 − 2(3x − 4) se puede leer como 7 + (−2)(3x − 4). Ahora se ve que el factor completo es −2."
+   },
+   {
+    "title": "Una verificación rápida",
+    "text": "Elegir x = 0 deja solo las constantes. Si al desarrollar se escribió −8 en lugar de +8, la diferencia se descubre de inmediato."
+   }
+  ],
+  "problem": "¿Cómo se simplifica 7 − 2(3x − 4) y qué valor toma en x = 2?",
+  "steps": [
+   "Multiplica −2 por 3x y por −4. Se obtienen −6x y +8.",
+   "Escribe 7 − 6x + 8 y reúne 7 + 8 para obtener 15 − 6x.",
+   "En x = 2 queda 15 − 12 = 3."
+  ],
+  "answer": "La forma es 15 − 6x. En la original, 7 − 2(6 − 4) = 7 − 4 = 3.",
+  "quiz": {
+   "q": "¿Qué expresión equivale a 9 − 3(2x + 1)?",
+   "options": [
+    "12 − 6x",
+    "6 − 6x",
+    "8 − 6x"
+   ],
+   "correct": 1,
+   "explanation": "El factor −3 produce −6x y −3. Al sumar 9 − 3 queda 6 − 6x."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Al desarrollar 4 − 5(2a − 3), ¿qué término constante queda después de simplificar?",
+    "answers": [
+     "19"
+    ],
+    "explanation": "El producto (−5)(−3) vale 15. La constante es 4 + 15 = 19.",
+    "hint": "Evalúa la expresión en a = 0 para comprobar la parte constante."
+   },
+   {
+    "q": "Se escribió −(x − 6) = −x − 6. ¿Qué corrección corresponde?",
+    "options": [
+     "x + 6",
+     "−x + 6",
+     "x − 6"
+    ],
+    "correct": 1,
+    "explanation": "El signo equivale al factor −1. Multiplica −1 por x y por −6 para obtener −x + 6.",
+    "type": "choice",
+    "hint": "Prueba primero con x = 0."
+   }
+  ],
+  "research": "Compara 5 − (2x − 3) con 5 − (2x + 3) para tres enteros. Explica por qué los resultados mantienen la misma distancia.",
+  "diagram": {
+   "title": "Un factor negativo delante del paréntesis",
+   "items": [
+    {
+     "label": "Factor",
+     "detail": "Se distribuye −2."
+    },
+    {
+     "label": "Primer producto",
+     "detail": "−2 por 3x da −6x."
+    },
+    {
+     "label": "Segundo producto",
+     "detail": "−2 por −4 da 8."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Simplificación de expresiones, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Modelo de Áreas · Álgebra",
+    "url": "https://phet.colorado.edu/es/simulations/area-model-algebra"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Muéstrame dos desarrollos de un paréntesis y pídeme hallar y corregir un error de signo. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "➖",
+   "🧩",
+   "✍️"
+  ],
+  "icono": "🧩",
+  "fig": "reg7 15"
+ },
+ {
+  "id": "g07mar16",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Expresiones que representan relaciones",
+  "title": "El perímetro como expresión variable",
+  "intro": "Una expresión algebraica puede describir una familia de rectángulos. Sus medidas dependen de la variable elegida y deben cumplir las condiciones de una figura real.",
+  "sections": [
+   {
+    "title": "Rodear un huerto",
+    "text": "En un plano, dos lados opuestos miden x + 4 metros cada uno. Los otros dos miden 2x − 1 metros cada uno. Para calcular la longitud del cerco se suman los cuatro lados."
+   },
+   {
+    "title": "Valores admisibles",
+    "text": "Con x = 0 el segundo lado mediría −1 m. Para obtener dos longitudes positivas se necesita x mayor que 0,5, pues entonces 2x supera a 1 y x + 4 también es positivo."
+   }
+  ],
+  "problem": "¿Qué regla da el perímetro de ese huerto y cuántos metros se necesitan si x = 3?",
+  "steps": [
+   "Cuenta los lados de cada tipo. El perímetro en metros es P = 2(x + 4) + 2(2x − 1).",
+   "Distribuye los factores y combina, P = 2x + 8 + 4x − 2 = 6x + 6.",
+   "Al reemplazar x por 3, obtienes 6 × 3 + 6 = 24."
+  ],
+  "answer": "La regla es P = 6x + 6. Con lados de 7 m y 5 m, se comprueba 7 + 5 + 7 + 5 = 24 m.",
+  "quiz": {
+   "q": "Los lados de un rectángulo miden a + 5 y 3a metros. ¿Qué expresión da el perímetro en metros?",
+   "options": [
+    "4a + 5",
+    "8a + 5",
+    "8a + 10"
+   ],
+   "correct": 2,
+   "explanation": "Al duplicar ambos lados se obtiene 2a + 10 + 6a = 8a + 10."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En un marco rectangular, los lados miden 3x − 2 y x + 1 centímetros. Si x = 4, ¿cuántos centímetros mide el perímetro?",
+    "answers": [
+     "30"
+    ],
+    "explanation": "Los lados miden 10 cm y 5 cm. El perímetro es 2 × (10 + 5) = 30 cm.",
+    "hint": "Cada tipo de lado aparece dos veces."
+   },
+   {
+    "q": "Si un rectángulo tiene lados x − 3 y x + 2, ¿cuál de estos valores de x permite construirlo?",
+    "options": [
+     "3",
+     "4",
+     "2"
+    ],
+    "correct": 1,
+    "explanation": "Con 4 se obtienen lados de 1 y 6. Con 3 el primer lado es cero y con 2 sería negativo.",
+    "type": "choice",
+    "hint": "Revisa cada longitud por separado."
+   }
+  ],
+  "research": "Dibuja los huertos para x = 1, 2 y 3 con una escala fija. Explica a partir de los lados el cambio de perímetro por unidad de x.",
+  "diagram": {
+   "title": "El perímetro como expresión variable",
+   "items": [
+    {
+     "label": "Lados",
+     "detail": "x + 4 y 2x − 1."
+    },
+    {
+     "label": "Perímetro",
+     "detail": "Duplica ambas medidas."
+    },
+    {
+     "label": "Condición",
+     "detail": "Las dos longitudes deben ser positivas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Simplificación de expresiones, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Matemática 1, secundaria en el ámbito rural (2023)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Matem"
+   },
+   {
+    "name": "PhET · Constructor de Áreas",
+    "url": "https://phet.colorado.edu/es/simulations/area-builder"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Plantea un rectángulo con lados variables y pídeme decidir si un valor propuesto permite construirlo. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "📐",
+   "🏡",
+   "📏"
+  ],
+  "icono": "🏡",
+  "fig": "reg7 16",
+  "table": {
+   "headers": [
+    "x",
+    "Lado A (m)",
+    "Lado B (m)",
+    "Cerco (m)"
+   ],
+   "rows": [
+    [
+     "1",
+     "5",
+     "1",
+     "12"
+    ],
+    [
+     "2",
+     "6",
+     "3",
+     "18"
+    ],
+    [
+     "3",
+     "7",
+     "5",
+     "24"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07mar17",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Expresiones que representan relaciones",
+  "title": "Una coincidencia y un contraejemplo",
+  "intro": "Dos expresiones son equivalentes cuando dan el mismo valor para toda sustitución admisible. Basta encontrar un solo valor donde difieran para descartar esa equivalencia. Se llama contraejemplo.",
+  "sections": [
+   {
+    "title": "Ejemplos y demostración",
+    "text": "Probar números ayuda a buscar errores. Para demostrar una identidad pueden emplearse la distributiva y la agrupación de términos hasta obtener exactamente la misma expresión en ambos lados."
+   },
+   {
+    "title": "Elegir bien una prueba",
+    "text": "En expresiones de la forma ax + b, probar x = 0 revela el término constante. Si las constantes coinciden, x = 1 permite comparar los coeficientes."
+   }
+  ],
+  "problem": "Diego prueba x = 1 y afirma que 2x + 3 y 4x + 1 representan siempre lo mismo. ¿Cómo evaluar su argumento?",
+  "steps": [
+   "Con x = 1 se obtiene 2 + 3 = 5 y 4 + 1 = 5. Su cálculo es correcto.",
+   "Prueba ahora x = 0. Los productos por x se anulan.",
+   "La primera expresión da 3 y la segunda da 1. Los resultados son distintos."
+  ],
+  "answer": "La afirmación general es falsa. El valor 0 es un contraejemplo, aunque Diego sí encontró una coincidencia.",
+  "quiz": {
+   "q": "¿Cuál de estas expresiones coincide con 3(x + 2) para todo x?",
+   "options": [
+    "2x + 7",
+    "5x + 4",
+    "3x + 6"
+   ],
+   "correct": 2,
+   "explanation": "La distributiva produce 3x + 6. Las otras dos dan el mismo 9 al poner x = 1, pero fallan en x = 0."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Al evaluar 7x + 2 y 4x + 8 en x = 0, ¿cuál es la distancia positiva entre los resultados?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "Se obtienen 2 y 8. Su distancia en la recta es 8 − 2 = 6.",
+    "hint": "En cero solo quedan las constantes."
+   },
+   {
+    "q": "Para comparar 6x + 5 y 2x + 5, ¿qué dato basta para descartar que sean idénticas?",
+    "options": [
+     "Ambas dan 5 en cero",
+     "Las dos tienen una sola letra",
+     "En x = 1 dan 11 y 7"
+    ],
+    "correct": 2,
+    "explanation": "Un valor que produce resultados distintos contradice la igualdad para todo x. Compartir la constante solo garantiza la coincidencia en cero.",
+    "type": "choice",
+    "hint": "Busca una prueba de diferencia."
+   }
+  ],
+  "research": "Propón dos reglas lineales que coincidan cuando x = 2 y difieran cuando x = 3. Justifica por qué la coincidencia resulta insuficiente.",
+  "diagram": {
+   "title": "Una coincidencia y un contraejemplo",
+   "items": [
+    {
+     "label": "Coincidencia",
+     "detail": "Para x = 1 ambas dan 5."
+    },
+    {
+     "label": "Diferencia",
+     "detail": "Para x = 0 dan 3 y 1."
+    },
+    {
+     "label": "Conclusión",
+     "detail": "Las reglas son distintas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Simplificación de expresiones, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Explorador de Igualdades",
+    "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame una afirmación sobre dos expresiones para que elija entre demostrarla o buscar un contraejemplo. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "⚖️",
+   "🔍",
+   "📝"
+  ],
+  "icono": "🔍",
+  "fig": "reg7 17",
+  "table": {
+   "headers": [
+    "x",
+    "2x + 3",
+    "4x + 1"
+   ],
+   "rows": [
+    [
+     "0",
+     "3",
+     "1"
+    ],
+    [
+     "1",
+     "5",
+     "5"
+    ],
+    [
+     "2",
+     "7",
+     "9"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07mar18",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Ecuaciones con incógnita en ambos miembros",
+  "title": "Dos reglas y una misma solución",
+  "intro": "Una ecuación pide los valores que hacen verdadera una igualdad. Sus dos miembros se pueden transformar sumando o restando la misma cantidad o dividiendo ambos entre un mismo número distinto de cero.",
+  "sections": [
+   {
+    "title": "Una estrategia para ax + b = cx + d",
+    "text": "Si los coeficientes de x difieren, reúne los términos con x en un miembro y las constantes en el otro. Cada transformación debe conservar las soluciones."
+   },
+   {
+    "title": "Qué significa verificar",
+    "text": "Sustituye la respuesta en cada miembro original por separado. Si los resultados coinciden, el número es solución de la igualdad planteada."
+   }
+  ],
+  "problem": "Dos juegos asignan puntajes 7x − 5 y 3x + 23 por x rondas. ¿Después de cuántas rondas dan el mismo puntaje?",
+  "steps": [
+   "Iguala 7x − 5 = 3x + 23. Resta 3x a ambos miembros y queda 4x − 5 = 23.",
+   "Suma 5 a ambos lados para obtener 4x = 28.",
+   "Divide ambos lados entre 4 y obtén x = 7."
+  ],
+  "answer": "Después de 7 rondas ambos dan 44 puntos, pues 49 − 5 = 21 + 23.",
+  "quiz": {
+   "q": "¿Qué ecuación resulta de restar 2x a ambos lados de 9x + 4 = 2x + 32?",
+   "options": [
+    "9x + 4 = 32",
+    "7x + 4 = 32",
+    "7x + 4 = 30"
+   ],
+   "correct": 1,
+   "explanation": "En la izquierda quedan 7x y en la derecha se anulan los 2x. Las constantes se mantienen."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuánto vale x si 8x − 7 = 5x + 17?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "Resta 5x y suma 7 a los dos lados. Se obtiene 3x = 24, así que x = 8. Ambos miembros dan 57.",
+    "hint": "Reúne los términos con x en la izquierda."
+   },
+   {
+    "q": "Para 5x + 9 = 2x + 30, ¿qué comprobación corresponde a la solución?",
+    "options": [
+     "5 × 7 + 9 = 2 × 5 + 30",
+     "5 × 7 + 9 = 2 × 7 + 30",
+     "5 × 6 + 9 = 2 × 6 + 30"
+    ],
+    "correct": 1,
+    "explanation": "Al despejar se obtiene 3x = 21. En ambos miembros debe reemplazarse x por el mismo 7 y se obtiene 44.",
+    "type": "choice",
+    "hint": "Verifica los dos resultados por separado."
+   }
+  ],
+  "research": "Resuelve la misma igualdad empezando por sumar 5. Compara cada línea con el otro método y explica por qué coinciden.",
+  "diagram": {
+   "title": "Dos reglas y una misma solución",
+   "items": [
+    {
+     "label": "Igualdad",
+     "detail": "Compara dos expresiones."
+    },
+    {
+     "label": "Equilibrio",
+     "detail": "Haz la misma operación en ambos lados."
+    },
+    {
+     "label": "Prueba",
+     "detail": "Sustituye en la ecuación inicial."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Ecuaciones lineales, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Resolvamos problemas 1, secundaria (2021)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Resolvamos"
+   },
+   {
+    "name": "PhET · Explorador de Igualdades",
+    "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Guíame para igualar dos puntajes y pídeme nombrar la operación aplicada en ambos miembros. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "⚖️",
+   "🔢",
+   "✅"
+  ],
+  "icono": "🔢",
+  "fig": "reg7 18"
+ },
+ {
+  "id": "g07mar19",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Ecuaciones con incógnita en ambos miembros",
+  "title": "Una solución al otro lado de cero",
+  "intro": "Cuando una incógnita representa un cambio con signo, un resultado negativo puede tener sentido. El procedimiento conserva la igualdad aun cuando se obtengan cantidades menores que cero.",
+  "sections": [
+   {
+    "title": "Elegir el lado de la incógnita",
+    "text": "Si hay −3x en el primer miembro y 2x en el segundo, sumar 3x a los dos elimina el primero y produce 5x en el segundo."
+   },
+   {
+    "title": "Interpretar el signo",
+    "text": "En una recta orientada, una variación negativa indica el sentido contrario al elegido como positivo. Por ejemplo, −4 puede representar retroceder cuatro unidades."
+   }
+  ],
+  "problem": "Dos registros coinciden cuando 14 − 3x = 2x + 34. Si x es un desplazamiento con signo, ¿cuál es su valor?",
+  "steps": [
+   "Suma 3x a cada lado. Obtienes 14 = 5x + 34.",
+   "Resta 34 a los dos miembros. Queda 14 − 34 = 5x, es decir, −20 = 5x.",
+   "Divide entre 5. El desplazamiento es x = −4."
+  ],
+  "answer": "En el primer registro resulta 14 − 3(−4) = 26 y en el segundo 2(−4) + 34 = 26. La solución es válida.",
+  "quiz": {
+   "q": "¿Qué operación elimina el término −4x del lado izquierdo de 6 − 4x = x + 21?",
+   "options": [
+    "Restar 4x a ambos lados",
+    "Sumar 4 a ambos lados",
+    "Sumar 4x a ambos lados"
+   ],
+   "correct": 2,
+   "explanation": "El opuesto de −4x es 4x. Al sumarlo quedan 6 = 5x + 21."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Resuelve 7 − 2x = 4x + 37. ¿Qué valor tiene x?",
+    "answers": [
+     "-5"
+    ],
+    "explanation": "Sumar 2x y restar 37 conduce a −30 = 6x. Al dividir entre 6 se obtiene −5 y ambos lados dan 17.",
+    "hint": "Lleva los términos con x a la derecha."
+   },
+   {
+    "q": "Una estudiante obtiene −3 para 10 − 5x = 2x + 31. ¿Qué valor común confirma la solución?",
+    "options": [
+     "25",
+     "37",
+     "−5"
+    ],
+    "correct": 0,
+    "explanation": "La primera parte da 10 − (−15) = 25 y la segunda −6 + 31 = 25.",
+    "type": "choice",
+    "hint": "Escribe −3 entre paréntesis al sustituirlo."
+   }
+  ],
+  "research": "Representa en una recta el cambio x y el cambio −3x de este problema. Explica por qué señalan direcciones contrarias.",
+  "diagram": {
+   "title": "Una solución al otro lado de cero",
+   "items": [
+    {
+     "label": "Incógnita",
+     "detail": "Puede ser negativa."
+    },
+    {
+     "label": "Decisión",
+     "detail": "Suma 3x para cancelar −3x."
+    },
+    {
+     "label": "Control",
+     "detail": "Comprueba el producto de signos."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Ecuaciones lineales, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Resolvamos problemas 1, secundaria (2021)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Resolvamos"
+   },
+   {
+    "name": "PhET · Explorador de Igualdades",
+    "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame una ecuación cuya solución pueda ser negativa y pídeme comparar dos caminos de despeje. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🌡️",
+   "➖",
+   "⚖️"
+  ],
+  "icono": "➖",
+  "fig": "reg7 19"
+ },
+ {
+  "id": "g07mar20",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Ecuaciones con incógnita en ambos miembros",
+  "title": "Una medida puede ser fraccionaria",
+  "intro": "Una ecuación con coeficientes enteros puede tener una solución fraccionaria. Para interpretarla, revisa qué se está midiendo y en qué unidad se expresa.",
+  "sections": [
+   {
+    "title": "Dos adornos de la feria",
+    "text": "El primero usa cinco cintas iguales y una tira de 2 m. El segundo usa una de las mismas cintas y una tira de 12 m. Ambos adornos requieren la misma longitud total."
+   },
+   {
+    "title": "La división exacta como fracción",
+    "text": "Si 4x = 10, entonces x = 10/4 = 5/2. La medida se puede escribir también como 2,5 m o 250 cm."
+   }
+  ],
+  "problem": "En los adornos de 5x + 2 y x + 12 metros, ¿cuánto mide cada cinta para que los totales sean iguales?",
+  "steps": [
+   "Escribe 5x + 2 = x + 12 y resta x en ambos miembros.",
+   "Resta 2 a cada lado de 4x + 2 = 12 para obtener 4x = 10.",
+   "Divide entre 4. Se obtiene x = 2,5 metros."
+  ],
+  "answer": "Con cintas de 2,5 m los adornos miden 5 × 2,5 + 2 = 14,5 m y 2,5 + 12 = 14,5 m.",
+  "quiz": {
+   "q": "Dos caminos de 3x + 1 y x + 8 metros miden igual. ¿Cuánto mide x?",
+   "options": [
+    "3,5 m",
+    "4,5 m",
+    "7 m"
+   ],
+   "correct": 0,
+   "explanation": "Al restar x y 1 en ambos miembros queda 2x = 7. La mitad de 7 m es 3,5 m."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Dos rollos tienen longitudes iguales de 6x + 3 y 2x + 16 metros. ¿Cuánto mide x en metros?",
+    "answers": [
+     "3,25"
+    ],
+    "explanation": "La igualdad se reduce a 4x = 13. La cuarta parte de 13 es 3,25 y ambos rollos miden 22,5 m.",
+    "hint": "Calcula 13 dividido entre el coeficiente que queda al reunir las x."
+   },
+   {
+    "q": "La medida exacta de una pieza es 7/4 de metro. ¿Qué valor en centímetros conserva esa medida?",
+    "options": [
+     "175 cm",
+     "75 cm",
+     "140 cm"
+    ],
+    "correct": 0,
+    "explanation": "Multiplica 7/4 por 100 cm. Se obtiene 7 × 25 cm = 175 cm.",
+    "type": "choice",
+    "hint": "Convierte un cuarto de metro a centímetros."
+   }
+  ],
+  "research": "Transforma todos los datos del problema a centímetros y resuelve otra vez. Explica por qué cambia el número y se conserva la longitud.",
+  "diagram": {
+   "title": "Una medida puede ser fraccionaria",
+   "items": [
+    {
+     "label": "Cintas",
+     "detail": "Todas miden x metros."
+    },
+    {
+     "label": "Diferencia",
+     "detail": "Cuatro cintas suman 10 m."
+    },
+    {
+     "label": "Medida",
+     "detail": "Cada una mide 2,5 m."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Ecuaciones lineales, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Matemática 1, secundaria en el ámbito rural (2023)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Matem"
+   },
+   {
+    "name": "PhET · Explorador de Igualdades",
+    "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Plantea dos longitudes iguales y dame oportunidad de elegir entre fracciones y decimales para despejar. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🧵",
+   "📏",
+   "⚖️"
+  ],
+  "icono": "📏",
+  "fig": "reg7 20"
+ },
+ {
+  "id": "g07mar21",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Ecuaciones con incógnita en ambos miembros",
+  "title": "¿Se puede comprar medio paquete?",
+  "intro": "Un modelo debe cumplir la ecuación y también las condiciones del problema. El conjunto de valores que admite una cantidad depende de lo que representa.",
+  "sections": [
+   {
+    "title": "Una compra por paquetes",
+    "text": "Dos proveedores cotizan en soles la misma cantidad x de paquetes completos. Uno cobra S/ 4 por paquete y S/ 3 por envío. Otro cobra S/ 2 por paquete y S/ 20 por envío."
+   },
+   {
+    "title": "Probar los vecinos",
+    "text": "Si la igualdad exige un valor entre dos enteros consecutivos, conviene calcular los dos presupuestos vecinos. Redondear puede cambiar cuál proveedor cobra menos."
+   }
+  ],
+  "problem": "¿Para cuántos paquetes enteros se cumple 4x + 3 = 2x + 20?",
+  "steps": [
+   "Resta 2x y luego 3 en ambos miembros. Queda 2x = 17.",
+   "Al dividir entre 2 se obtiene 8,5. Esta es la única solución numérica de la ecuación.",
+   "Con 8 paquetes se pagan S/ 35 y S/ 36. Con 9 se pagan S/ 39 y S/ 38."
+  ],
+  "answer": "No hay empate para paquetes enteros. La opción más barata cambia entre 8 y 9 paquetes.",
+  "quiz": {
+   "q": "Una igualdad de costos por x entradas completas se reduce a 3x = 20. ¿Qué se concluye?",
+   "options": [
+    "El empate ocurre con 6 entradas",
+    "El empate ocurre con 7 entradas",
+    "No hay empate para entradas enteras"
+   ],
+   "correct": 2,
+   "explanation": "20/3 queda entre 6 y 7. Con 6 el producto es 18 y con 7 es 21. Ninguno cumple la igualdad."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Dos planes cuestan 5x + 1 y 3x + 18 soles por x cajas completas. ¿Con cuántas cajas empieza a costar más el primer plan?",
+    "answers": [
+     "9"
+    ],
+    "explanation": "Se igualan en 2x = 17, es decir, 8,5. Con 9 el primer costo es 46 y el segundo 45. La diferencia aumenta 2 soles por caja.",
+    "hint": "Ubica el punto de igualdad y revisa el entero siguiente."
+   },
+   {
+    "q": "¿Qué cambio haría posible un empate con x entero positivo en 4x + 3 = 2x + 20?",
+    "options": [
+     "Cambiar 20 por 18",
+     "Cambiar 20 por 22",
+     "Cambiar 20 por 19"
+    ],
+    "correct": 2,
+    "explanation": "Al restar 3, las diferencias serían 16, 19 y 15. Solo 16 se reparte en dos partes enteras iguales y da x = 8.",
+    "type": "choice",
+    "hint": "La diferencia de los costos fijos debe ser múltiplo de 2."
+   }
+  ],
+  "research": "Cambia el segundo envío de S/ 20 a S/ 21 y averigua si ahora hay empate. Busca otros tres envíos enteros que lo permitan.",
+  "diagram": {
+   "title": "¿Se puede comprar medio paquete?",
+   "items": [
+    {
+     "label": "Condición",
+     "detail": "Se venden paquetes enteros."
+    },
+    {
+     "label": "Cálculo",
+     "detail": "La igualdad exige x = 8,5."
+    },
+    {
+     "label": "Decisión",
+     "detail": "No existe una cantidad admisible."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Ecuaciones lineales, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Matemática 1, secundaria en el ámbito rural (2023)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Matem"
+   },
+   {
+    "name": "PhET · Explorador de Igualdades",
+    "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame situaciones en las que una solución fraccionaria pueda aceptarse o deba descartarse y pídeme justificarlo. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "📦",
+   "🧾",
+   "🔍"
+  ],
+  "icono": "🧾",
+  "fig": "reg7 21",
+  "table": {
+   "headers": [
+    "Paquetes",
+    "Costo A (S/)",
+    "Costo B (S/)"
+   ],
+   "rows": [
+    [
+     "7",
+     "31",
+     "34"
+    ],
+    [
+     "8",
+     "35",
+     "36"
+    ],
+    [
+     "9",
+     "39",
+     "38"
+    ],
+    [
+     "10",
+     "43",
+     "40"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07mar22",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Ecuaciones con incógnita en ambos miembros",
+  "title": "Grupos a ambos lados de la igualdad",
+  "intro": "Los paréntesis permiten expresar cantidades que se repiten en grupos. Antes de reunir la incógnita, distribuye el número de grupos sobre todos los términos de su contenido.",
+  "sections": [
+   {
+    "title": "Un intercambio de libros",
+    "text": "El primer lote contiene tres cajas de x − 2 libros y siete libros aparte. El segundo contiene dos cajas de x + 3 libros. La igualdad se refiere al total de libros."
+   },
+   {
+    "title": "Qué se repite",
+    "text": "En 3(x − 2) + 7 se quitan dos de cada grupo de x. El 7 queda afuera porque se añade una sola vez al lote completo."
+   }
+  ],
+  "problem": "Si 3(x − 2) + 7 = 2(x + 3), ¿cuál es el valor de x y cuántos libros hay en cada lote?",
+  "steps": [
+   "Al desarrollar se obtiene 3x − 6 + 7 = 2x + 6.",
+   "Reduce las constantes, 3x + 1 = 2x + 6. Resta 2x para llegar a x + 1 = 6.",
+   "Resta 1 a cada lado para obtener x = 5. Las cajas contienen 3 y 8 libros, respectivamente."
+  ],
+  "answer": "Cada lote tiene 16 libros. El primero suma 3 × 3 + 7 y el segundo 2 × 8.",
+  "quiz": {
+   "q": "Cuatro bolsas tienen x + 2 fichas cada una y se agregan 3 fichas sueltas al total. ¿Qué expresión se obtiene?",
+   "options": [
+    "4x + 11",
+    "4x + 5",
+    "4x + 20"
+   ],
+   "correct": 0,
+   "explanation": "Las cuatro bolsas aportan 4x + 8. Las tres fichas extra se agregan una sola vez y se obtiene 4x + 11."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Resuelve 4(x − 1) + 2 = 3(x + 2). ¿Cuánto vale x?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "Al desarrollar se obtiene 4x − 2 = 3x + 6. Restar 3x y sumar 2 deja x = 8. En ambos lados se obtiene 30.",
+    "hint": "Distribuye el 4 y el 3 antes de juntar las x."
+   },
+   {
+    "q": "¿Qué paso conserva la igualdad de 5(x + 1) = 3(x − 2) + 19?",
+    "options": [
+     "5x + 1 = 3x + 17",
+     "5x + 5 = 3x + 13",
+     "5x + 5 = 3x + 51"
+    ],
+    "correct": 1,
+    "explanation": "El primer grupo da 5x + 5 y el segundo 3x − 6. El 19 se suma una vez, por lo que quedan 13 unidades en la derecha.",
+    "type": "choice",
+    "hint": "Revisa dónde termina cada paréntesis."
+   }
+  ],
+  "research": "Dibuja las cajas y las unidades sueltas antes y después de conocer x. Explica cuál sería el efecto de colocar el 7 dentro del paréntesis.",
+  "diagram": {
+   "title": "Grupos a ambos lados de la igualdad",
+   "items": [
+    {
+     "label": "Grupos",
+     "detail": "Tres de x − 2 y dos de x + 3."
+    },
+    {
+     "label": "Ajuste",
+     "detail": "Hay siete unidades sueltas."
+    },
+    {
+     "label": "Control",
+     "detail": "El total común es 16."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Ecuaciones lineales, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Explorador de Igualdades",
+    "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Crea dos lotes de útiles con grupos y piezas sueltas para que traduzca el enunciado a una ecuación. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "📚",
+   "📦",
+   "⚖️"
+  ],
+  "icono": "📦",
+  "fig": "reg7 22"
+ },
+ {
+  "id": "g07mar23",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Ecuaciones con incógnita en ambos miembros",
+  "title": "La suma de tres impares consecutivos",
+  "intro": "Entre números impares consecutivos hay una diferencia de 2. Una sola variable permite representar toda la terna y traducir su suma a una ecuación.",
+  "sections": [
+   {
+    "title": "Una condición adicional",
+    "text": "Escribir x, x + 2, x + 4 garantiza el salto, pero también podría producir tres pares. Después de resolver, comprueba la paridad del resultado."
+   },
+   {
+    "title": "Elegir el centro",
+    "text": "Si m es el término central, los números son m − 2, m y m + 2. Su suma es 3m porque los cambios de −2 y +2 se compensan."
+   }
+  ],
+  "problem": "Tres números impares consecutivos suman 75. ¿Cuáles son?",
+  "steps": [
+   "Representa el menor por x y plantea x + (x + 2) + (x + 4) = 75.",
+   "Reúne 3x + 6 = 75. Al restar 6 se obtiene 3x = 69.",
+   "Divide entre 3. El menor es 23. Los siguientes son 25 y 27."
+  ],
+  "answer": "La terna 23, 25, 27 cumple la suma y la paridad. Además, el centro coincide con 75 ÷ 3 = 25.",
+  "quiz": {
+   "q": "Si el mayor de tres impares consecutivos es p, ¿cómo se expresa la suma?",
+   "options": [
+    "3p + 6",
+    "3p − 6",
+    "3p − 3"
+   ],
+   "correct": 1,
+   "explanation": "Los otros dos son p − 2 y p − 4. Al reunirlos con p queda 3p − 6."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Tres impares consecutivos suman 105. ¿Cuál es el mayor?",
+    "answers": [
+     "37"
+    ],
+    "explanation": "El central es 105 ÷ 3 = 35 y el mayor vale 35 + 2 = 37. La suma de 33, 35 y 37 confirma el resultado.",
+    "hint": "Calcula el promedio y ubícalo en el centro."
+   },
+   {
+    "q": "¿Por qué tres impares consecutivos no pueden sumar 66?",
+    "options": [
+     "66 no es divisible entre 3",
+     "Los tres términos tendrían que ser iguales",
+     "El término central sería 22, que es par"
+    ],
+    "correct": 2,
+    "explanation": "El centro debe ser 66 ÷ 3 = 22. La terna de salto 2 sería 20, 22, 24, formada por pares.",
+    "type": "choice",
+    "hint": "Analiza la paridad del promedio."
+   }
+  ],
+  "research": "Elige tres totales múltiplos de 3 y determina cuáles admiten una terna de impares consecutivos. Explica cómo lo sabes sin hallar el menor.",
+  "diagram": {
+   "title": "La suma de tres impares consecutivos",
+   "items": [
+    {
+     "label": "Menor",
+     "detail": "Se representa con x."
+    },
+    {
+     "label": "Siguientes",
+     "detail": "Se suman 2 y 4."
+    },
+    {
+     "label": "Total",
+     "detail": "La suma vale 3x + 6."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Ecuaciones lineales, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Resolvamos problemas 1, secundaria (2021)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Resolvamos"
+   },
+   {
+    "name": "PhET · Explorador de Igualdades",
+    "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Guíame para resolver una terna usando primero el menor y luego el término central. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🔢",
+   "🧮",
+   "🧩"
+  ],
+  "icono": "🧮",
+  "fig": "reg7 23"
+ },
+ {
+  "id": "g07mar24",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Ecuaciones con incógnita en ambos miembros",
+  "title": "Qué conserva una ecuación equivalente",
+  "intro": "Dos ecuaciones son equivalentes si tienen exactamente las mismas soluciones en el conjunto considerado. Una transformación reversible permite recorrer el camino en los dos sentidos.",
+  "sections": [
+   {
+    "title": "Dividir por un número fijo",
+    "text": "Al dividir entre 3 el miembro 6x + 15 se obtiene (6x + 15)/3 = 2x + 5. Si solo divides 6x, alteras la expresión de manera diferente."
+   },
+   {
+    "title": "Recuperar el inicio",
+    "text": "Multiplica la nueva ecuación por 3. Si recuperas cada término inicial, el paso es reversible. Multiplicar ambos miembros por cero borraría la información."
+   }
+  ],
+  "problem": "¿Son equivalentes 6x + 15 = 39 y 2x + 5 = 13? ¿Qué ocurre si se deja el 15 intacto?",
+  "steps": [
+   "Divide los dos miembros completos de la primera entre 3. Obtienes 2x + 5 = 13.",
+   "Al restar 5 y dividir entre 2 sale x = 4. Comprueba 6 × 4 + 15 = 39.",
+   "El paso incorrecto 2x + 15 = 13 daría x = −1. Con ese valor la expresión original da 9."
+  ],
+  "answer": "Las dos primeras son equivalentes. Dejar el 15 intacto cambia la solución.",
+  "quiz": {
+   "q": "¿Qué ecuación se obtiene al dividir ambos miembros de 8x − 12 = 28 entre 4?",
+   "options": [
+    "2x − 12 = 7",
+    "2x − 3 = 7",
+    "2x − 3 = 28"
+   ],
+   "correct": 1,
+   "explanation": "Todos los términos se dividen entre 4. Al multiplicar de nuevo por 4 se recupera la ecuación inicial."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuál es la solución común de 12x + 18 = 90 y 2x + 3 = 15?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "La segunda se obtiene dividiendo la primera entre 6. Al restar 3 y dividir entre 2 queda x = 6.",
+    "hint": "Resuelve la más sencilla y comprueba en la otra."
+   },
+   {
+    "q": "¿Por qué multiplicar x = 4 por cero en ambos lados no produce una ecuación equivalente?",
+    "options": [
+     "0 = 0 solo admite x = 0",
+     "0 = 0 admite cualquier valor",
+     "0 = 0 no admite ningún valor"
+    ],
+    "correct": 1,
+    "explanation": "La ecuación de partida admite únicamente el 4. Después de multiplicar por cero, incluso x = 3 da la igualdad verdadera 0 = 0.",
+    "type": "choice",
+    "hint": "Busca un valor diferente de 4 que cumpla la nueva igualdad."
+   }
+  ],
+  "research": "Inventa tres ecuaciones equivalentes a x = −2 con operaciones reversibles. Entrega una versión con error y explica cómo se detecta.",
+  "diagram": {
+   "title": "Qué conserva una ecuación equivalente",
+   "items": [
+    {
+     "label": "Punto de partida",
+     "detail": "6x + 15 = 39."
+    },
+    {
+     "label": "Operación",
+     "detail": "Divide cada miembro completo."
+    },
+    {
+     "label": "Soluciones",
+     "detail": "El conjunto se conserva."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Equivalencia y existencia de soluciones, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Explorador de Igualdades",
+    "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Pídeme justificar la reversibilidad de cada transformación y encontrar un paso que cambie las soluciones. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "⚖️",
+   "➗",
+   "🔎"
+  ],
+  "icono": "➗",
+  "fig": "reg7 24"
+ },
+ {
+  "id": "g07mar25",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Ecuaciones con incógnita en ambos miembros",
+  "title": "Cuando se cancelan todas las incógnitas",
+  "intro": "Si una ecuación lineal tiene el mismo coeficiente de x en ambos miembros, al restar los términos variables queda una igualdad numérica. Esa igualdad puede ser verdadera o falsa.",
+  "sections": [
+   {
+    "title": "Identidad",
+    "text": "Cuando los términos que quedan coinciden, la igualdad vale para cada número permitido. La letra desaparece porque ambos miembros expresan la misma cantidad."
+   },
+   {
+    "title": "Contradicción",
+    "text": "Si las constantes difieren, ningún valor de la incógnita puede salvar esa diferencia fija. Esta situación se distingue de tener x = 0 como única solución."
+   }
+  ],
+  "problem": "Compara las soluciones de 4(x − 2) = 4x − 8 y 4(x − 2) = 4x + 1 considerando todos los números reales.",
+  "steps": [
+   "Distribuye el 4 en el miembro izquierdo de ambas. Se obtiene 4x − 8.",
+   "En la primera resta 4x a ambos lados. Queda −8 = −8, que siempre es cierto.",
+   "En la segunda resta también 4x. Queda −8 = 1, que es falso."
+  ],
+  "answer": "Todos los números reales cumplen la primera. Ninguno cumple la segunda porque el segundo miembro siempre supera al primero en 9.",
+  "quiz": {
+   "q": "¿Cuál se cumple para todo valor real de x?",
+   "options": [
+    "3(x + 4) = 4x + 12",
+    "3(x + 4) = 3x + 4",
+    "3(x + 4) = 3x + 12"
+   ],
+   "correct": 2,
+   "explanation": "Distribuye el 3 sobre x y sobre 4. El producto 3 × x da 3x, y 3 × 4 da 12. El resultado 3x + 12 es una identidad válida para todo valor de x."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas soluciones reales tiene 7x − 9 = 7x + 9?",
+    "answers": [
+     "0"
+    ],
+    "explanation": "Al restar 7x se exigiría −9 = 9. Es imposible, por eso la cantidad de soluciones es cero.",
+    "hint": "Se pregunta cuántas soluciones hay, no el valor de x."
+   },
+   {
+    "q": "Al resolver una ecuación, queda 0 = 0 tras pasos reversibles. ¿Qué se concluye?",
+    "options": [
+     "Todo valor permitido es solución",
+     "El único valor de x es cero",
+     "No hay solución"
+    ],
+    "correct": 0,
+    "explanation": "La igualdad final es verdadera con cualquier valor de la incógnita. La reversibilidad garantiza la misma respuesta en la ecuación original.",
+    "type": "choice",
+    "hint": "Distingue 0 = 0 de x = 0."
+   }
+  ],
+  "research": "Crea tres ecuaciones con el mismo miembro izquierdo 2x + 6. Haz que una tenga solución única, otra infinitas y otra ninguna. Explica la diferencia.",
+  "diagram": {
+   "title": "Cuando se cancelan todas las incógnitas",
+   "items": [
+    {
+     "label": "Identidad",
+     "detail": "Se cumple para todos los valores."
+    },
+    {
+     "label": "Contradicción",
+     "detail": "Ningún valor funciona."
+    },
+    {
+     "label": "Criterio",
+     "detail": "Compara las constantes."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Equivalencia y existencia de soluciones, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Explorador de Igualdades",
+    "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame ecuaciones para clasificar antes de resolver y pídeme justificar el caso en que la letra desaparece. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🧩",
+   "⚖️",
+   "🔍"
+  ],
+  "icono": "⚖️",
+  "fig": "reg7 25"
+ },
+ {
+  "id": "g07mar26",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Ecuaciones con incógnita en ambos miembros",
+  "title": "Diseño una ecuación con la solución pedida",
+  "intro": "Diseñar una ecuación invierte la tarea habitual. Se fija el valor de x y se busca un coeficiente o una constante que haga verdadera la igualdad.",
+  "sections": [
+   {
+    "title": "La incógnita cambia",
+    "text": "En 5x + k = 2x + 9, si ya sabemos que x debe valer −2, la cantidad desconocida pasa a ser k. Sustituye el dato conocido antes de operar."
+   },
+   {
+    "title": "Garantizar una única solución",
+    "text": "Tras encontrar k, revisa los coeficientes de x. Si son distintos, al reunir los términos queda un múltiplo no nulo de x y se obtiene una sola solución."
+   }
+  ],
+  "problem": "¿Qué constante k hace que 5x + k = 2x + 9 tenga como única solución x = −2?",
+  "steps": [
+   "Sustituye x por −2. Resulta 5(−2) + k = 2(−2) + 9.",
+   "Simplifica hasta −10 + k = 5 y suma 10 en ambos miembros.",
+   "Se obtiene k = 15. Regresa a 5x + 15 = 2x + 9 y resta 2x y 15."
+  ],
+  "answer": "Queda 3x = −6. La única solución es x = −2, tal como se pidió.",
+  "quiz": {
+   "q": "Si 4x + k = x + 12 debe cumplirse para x = 3, ¿cuánto vale k?",
+   "options": [
+    "9",
+    "3",
+    "15"
+   ],
+   "correct": 1,
+   "explanation": "Sustituye x = 3 para obtener 12 + k = 15. Entonces k = 3."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Qué valor de b permite que x = −4 sea solución de 3x − 2 = 5x + b?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "Al reemplazar queda −14 = −20 + b. Suma 20 a ambos lados y resulta b = 6.",
+    "hint": "Primero evalúa el miembro izquierdo."
+   },
+   {
+    "q": "¿Qué ecuación tiene como única solución x = 2?",
+    "options": [
+     "6x + 1 = 3x + 9",
+     "6x + 1 = 6x + 1",
+     "6x + 1 = 3x + 7"
+    ],
+    "correct": 2,
+    "explanation": "En 6x + 1 = 3x + 7, resta 3x y luego 1 en ambos lados. Queda 3x = 6 y se obtiene x = 2. Con 3x + 9 quedaría 3x = 8, y una igualdad de expresiones idénticas admite cualquier x.",
+    "type": "choice",
+    "hint": "Sustituye el valor y después verifica si admite otros."
+   }
+  ],
+  "research": "Cambia el coeficiente 5 por 2. Investiga si algún valor de k puede dejar a −2 como única solución. Explica qué se modifica.",
+  "diagram": {
+   "title": "Diseño una ecuación con la solución pedida",
+   "items": [
+    {
+     "label": "Meta",
+     "detail": "Se busca la solución x = −2."
+    },
+    {
+     "label": "Dato pendiente",
+     "detail": "La constante k."
+    },
+    {
+     "label": "Comprobación",
+     "detail": "Ambos lados deben dar 5."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Equivalencia y existencia de soluciones, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Explorador de Igualdades",
+    "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Pídeme completar una constante para obtener una solución dada y verificar si es única. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🎯",
+   "🧮",
+   "📝"
+  ],
+  "icono": "🧮",
+  "fig": "reg7 26"
+ },
+ {
+  "id": "g07mar27",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Desigualdades y conjuntos de soluciones",
+  "title": "A cada lado de un límite negativo",
+  "intro": "Una desigualdad estricta compara cantidades mediante < o >. Su solución puede incluir muchos valores. En la recta, un círculo abierto marca un extremo excluido y una flecha señala hacia dónde continúa el conjunto.",
+  "sections": [
+   {
+    "title": "Orden con negativos",
+    "text": "En una recta horizontal que aumenta hacia la derecha, −5 está a la izquierda de −2. Por eso −5 < −2. En cambio, −1 está a su derecha y cumple −1 > −2."
+   },
+   {
+    "title": "El dato fronterizo",
+    "text": "El mismo límite puede separar dos condiciones distintas. En x < −2 y en x > −2 el valor exacto −2 está excluido porque ninguna admite la igualdad."
+   }
+  ],
+  "problem": "En un registro simulado de −5, −2, −1, 0 y 3 grados Celsius, ¿qué datos son menores que −2 °C y cuáles son mayores?",
+  "steps": [
+   "Ubica −2 y márcalo con círculo abierto para las dos comparaciones.",
+   "A su izquierda solo se encuentra −5. A la derecha están −1, 0 y 3.",
+   "Compara el dato −2 con el límite. Es igual, por lo que queda fuera de los dos grupos."
+  ],
+  "answer": "Hay un registro menor y tres mayores. El registro igual al límite completa los cinco datos.",
+  "quiz": {
+   "q": "¿Qué valor cumple x > −6?",
+   "options": [
+    "−7",
+    "−5",
+    "−6"
+   ],
+   "correct": 1,
+   "explanation": "−5 está a la derecha de −6. El −6 es la frontera y −7 queda al lado opuesto."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuál es el mayor entero que cumple x < −8?",
+    "answers": [
+     "-9"
+    ],
+    "explanation": "El entero inmediato a la izquierda de −8 es −9. El extremo −8 queda excluido.",
+    "hint": "Retrocede una unidad desde el límite."
+   },
+   {
+    "q": "¿Cómo se representa x < −4 en una recta creciente hacia la derecha?",
+    "options": [
+     "Círculo abierto en −4 y flecha a la derecha",
+     "Punto cerrado en −4 y flecha a la izquierda",
+     "Círculo abierto en −4 y flecha a la izquierda"
+    ],
+    "correct": 2,
+    "explanation": "Los menores están a la izquierda. El símbolo < deja fuera la igualdad y exige un círculo abierto.",
+    "type": "choice",
+    "hint": "Prueba si cumplen −5 y −4."
+   }
+  ],
+  "research": "Diseña dos condiciones estrictas con el mismo límite y seis datos de prueba. Incluye un dato que quede fuera de los dos conjuntos.",
+  "diagram": {
+   "title": "A cada lado de un límite negativo",
+   "items": [
+    {
+     "label": "Límite",
+     "detail": "El valor −2 queda fuera."
+    },
+    {
+     "label": "Menores",
+     "detail": "Se leen a la izquierda."
+    },
+    {
+     "label": "Mayores",
+     "detail": "Se leen a la derecha."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desigualdades, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Recta Numérica · Enteros",
+    "url": "https://phet.colorado.edu/es/simulations/number-line-integers"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame condiciones con extremos negativos y pídeme indicar qué valores entran, cuáles quedan fuera y cómo dibujarlos. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🌡️",
+   "↔️",
+   "📍"
+  ],
+  "icono": "↔️",
+  "fig": "reg7 27"
+ },
+ {
+  "id": "g07mar28",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Desigualdades y conjuntos de soluciones",
+  "title": "Enteros entre dos fronteras abiertas",
+  "intro": "La escritura a < x < b reúne dos condiciones. El número x debe ser mayor que el límite a y menor que el límite b. Si se piden enteros, solo se conservan los puntos enteros de esa franja.",
+  "sections": [
+   {
+    "title": "La primera y la última posibilidad",
+    "text": "Con extremos enteros, el primer candidato es una unidad mayor que el extremo inferior. El último es una unidad menor que el superior."
+   },
+   {
+    "title": "Contar sin olvidar el cero",
+    "text": "Entre un entero inicial y otro final, contando ambos, hay final menos inicial más uno, siempre que el inicial sea menor o igual al final."
+   }
+  ],
+  "problem": "Un juego admite puntajes enteros x que cumplan −2 < x < 3. ¿Cuáles son y cuántos hay?",
+  "steps": [
+   "El entero más pequeño mayor que −2 es −1.",
+   "El mayor entero menor que 3 es 2. Recorre ambos extremos permitidos y sus intermedios.",
+   "La lista es −1, 0, 1 y 2. Verifica el conteo, 2 − (−1) + 1 = 4."
+  ],
+  "answer": "Hay cuatro puntajes posibles y se incluye el cero. Ni −2 ni 3 cumplen las dos condiciones.",
+  "quiz": {
+   "q": "¿Cuáles son todos los enteros que cumplen −4 < x < 0?",
+   "options": [
+    "−3, −2, −1 y 0",
+    "−3, −2 y −1",
+    "−4, −3, −2 y −1"
+   ],
+   "correct": 1,
+   "explanation": "Se excluyen −4 y 0. Solo quedan los tres enteros situados entre ambos."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos enteros cumplen −12 < x < 7?",
+    "answers": [
+     "18"
+    ],
+    "explanation": "Van desde −11 hasta 6, ambos incluidos. El conteo da 6 − (−11) + 1 = 18.",
+    "hint": "Cuenta los negativos, el cero y los positivos por separado."
+   },
+   {
+    "q": "¿Cuál es el mayor entero que cumple −1 < x < 4,2?",
+    "options": [
+     "5",
+     "3",
+     "4"
+    ],
+    "correct": 2,
+    "explanation": "El entero 4 queda debajo de 4,2 y supera −1. El siguiente, 5, ya excede el límite.",
+    "type": "choice",
+    "hint": "Ubica 4,2 entre dos enteros consecutivos."
+   }
+  ],
+  "research": "Busca tres pares de límites enteros que dejen exactamente cinco enteros en el interior. Investiga qué distancia separa siempre a los límites.",
+  "diagram": {
+   "title": "Enteros entre dos fronteras abiertas",
+   "items": [
+    {
+     "label": "Límite inferior",
+     "detail": "x es mayor que −2."
+    },
+    {
+     "label": "Límite superior",
+     "detail": "x es menor que 3."
+    },
+    {
+     "label": "Conjunto",
+     "detail": "Hay cuatro enteros admitidos."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desigualdades, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Recta Numérica · Enteros",
+    "url": "https://phet.colorado.edu/es/simulations/number-line-integers"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Pídeme contar los enteros entre dos extremos abiertos, primero por listado y luego por diferencia. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "📏",
+   "🔢",
+   "🧮"
+  ],
+  "icono": "🔢",
+  "fig": "reg7 28"
+ },
+ {
+  "id": "g07mar29",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Desigualdades y conjuntos de soluciones",
+  "title": "Despejar una resta con incógnita",
+  "intro": "Sumar o restar la misma cantidad a los dos miembros de una desigualdad conserva su orden. Se puede usar esta propiedad para reunir la incógnita con signo positivo.",
+  "sections": [
+   {
+    "title": "Una comparación que se mantiene",
+    "text": "Si 8 > 5, entonces 8 − 10 > 5 − 10 porque −2 sigue estando a la derecha de −5. Los dos puntos se trasladaron la misma distancia."
+   },
+   {
+    "title": "Leer la relación al revés",
+    "text": "Escribir 6 > x dice lo mismo que x < 6. Al intercambiar el orden de lectura, la abertura sigue mirando a la cantidad mayor."
+   }
+  ],
+  "problem": "¿Qué valores de x hacen que 4 − x sea mayor que 9?",
+  "steps": [
+   "Suma x en ambos lados de 4 − x > 9. Queda 4 > 9 + x.",
+   "Resta 9 a ambos miembros. Se obtiene −5 > x, que también se lee x < −5.",
+   "Con x = −6 se cumple 4 − (−6) = 10 > 9. Con x = −5 solo se alcanza 9."
+  ],
+  "answer": "La solución es x < −5. En la recta corresponde al lado izquierdo de −5 sin incluir el extremo.",
+  "quiz": {
+   "q": "¿Cuál es la solución de 10 − x > 14?",
+   "options": [
+    "x < −4",
+    "x > −4",
+    "x < 4"
+   ],
+   "correct": 0,
+   "explanation": "Suma x y resta 14 en los dos lados. Queda −4 > x, o sea, x < −4."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuál es el menor entero que satisface 2 − x < 11?",
+    "answers": [
+     "-8"
+    ],
+    "explanation": "La condición equivale a 2 < 11 + x y luego a −9 < x. El menor entero que la cumple es −8.",
+    "hint": "Primero lleva la x al lado derecho mediante una suma."
+   },
+   {
+    "q": "Para 3 − x > 8 se propuso x > −5. ¿Qué valor contradice esa propuesta porque la cumple y falla en la original?",
+    "options": [
+     "0",
+     "−5",
+     "−6"
+    ],
+    "correct": 0,
+    "explanation": "Cero es mayor que −5 pero 3 − 0 = 3 no supera 8. Por eso la propuesta admite un valor incorrecto.",
+    "type": "choice",
+    "hint": "Sustituye cada valor tanto en la propuesta como en el enunciado original."
+   }
+  ],
+  "research": "Representa 4 − x > 9 y 4 − x < 9 en rectas separadas. Explica qué sucede justo en la frontera.",
+  "diagram": {
+   "title": "Despejar una resta con incógnita",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "4 − x > 9."
+    },
+    {
+     "label": "Transformación",
+     "detail": "Suma x a ambos lados."
+    },
+    {
+     "label": "Conclusión",
+     "detail": "x queda a la izquierda de −5."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desigualdades, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Recta Numérica · Operaciones",
+    "url": "https://phet.colorado.edu/es/simulations/number-line-operations"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Guíame para resolver una desigualdad con un término −x sumando cantidades iguales a ambos miembros. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "⚖️",
+   "↔️",
+   "➕"
+  ],
+  "icono": "↔️",
+  "fig": "reg7 29"
+ },
+ {
+  "id": "g07mar30",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Desigualdades y conjuntos de soluciones",
+  "title": "¿Hay una primera cantidad mayor que el límite?",
+  "intro": "Una desigualdad puede tener o dejar de tener un menor valor según las cantidades admitidas. La pregunta cambia si contamos envases indivisibles o usamos un modelo de medición continua.",
+  "sections": [
+   {
+    "title": "Contar envases",
+    "text": "Si cada botella completa aporta un litro y se requieren más de 20 litros, veinte botellas llegan justo al límite. La primera cantidad entera suficiente es 21."
+   },
+   {
+    "title": "Un modelo continuo",
+    "text": "Si se admiten todas las fracciones de litro, 20,5 cumple. También cumplen 20,25 y 20,125. Entre 20 y cualquier volumen mayor se puede elegir su promedio con 20."
+   }
+  ],
+  "problem": "Para reunir más de 20 L, ¿existe un mínimo si se usan botellas completas de 1 L? ¿Y si el volumen se modela con cualquier número real positivo?",
+  "steps": [
+   "Con botellas completas busca el primer entero superior a 20. Es 21.",
+   "Si se propone 20,5 como mínimo continuo, 20,25 también supera 20 y es menor.",
+   "En general, para v > 20, la cantidad (v + 20)/2 está entre 20 y v."
+  ],
+  "answer": "Con botellas completas el mínimo es 21. En el modelo continuo, cualquier propuesta se puede reducir y seguir por encima de 20 L.",
+  "quiz": {
+   "q": "Si la venta es en bolsas completas de medio kilo, ¿cuál es la menor masa que supera 7 kg?",
+   "options": [
+    "7,5 kg",
+    "7,1 kg",
+    "7 kg"
+   ],
+   "correct": 0,
+   "explanation": "Catorce bolsas suman 7 kg. Se necesita una más y el siguiente múltiplo de 0,5 es 7,5 kg."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Se necesitan más de 30 litros en bidones completos de 4 litros. ¿Cuál es el menor número de bidones que cumple?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "Siete contienen 28 L y ocho contienen 32 L. El primer total superior a 30 es 32 L.",
+    "hint": "Compara los múltiplos de cuatro a ambos lados de 30."
+   },
+   {
+    "q": "En un modelo continuo, ¿qué valor descarta que 5,01 sea el menor número mayor que 5?",
+    "options": [
+     "5",
+     "5,005",
+     "5,02"
+    ],
+    "correct": 1,
+    "explanation": "Se cumple 5 < 5,005 < 5,01. El 5 es la frontera y 5,02 está por encima de la propuesta.",
+    "type": "choice",
+    "hint": "Busca un valor estrictamente intermedio."
+   }
+  ],
+  "research": "Compara el menor volumen mayor que 8 L usando solo litros completos, medios litros y cuartos de litro. Describe qué pasa al reducir la unidad.",
+  "diagram": {
+   "title": "¿Hay una primera cantidad mayor que el límite?",
+   "items": [
+    {
+     "label": "Condición",
+     "detail": "Más de 20 L."
+    },
+    {
+     "label": "Litros enteros",
+     "detail": "El primero es 21."
+    },
+    {
+     "label": "Medida continua",
+     "detail": "Siempre cabe una medida intermedia."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desigualdades, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Recta Numérica · Operaciones",
+    "url": "https://phet.colorado.edu/es/simulations/number-line-operations"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame una frontera y cambia las unidades disponibles para que explique cuándo existe una primera cantidad permitida. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🪣",
+   "💧",
+   "📐"
+  ],
+  "icono": "💧",
+  "fig": "reg7 30"
+ },
+ {
+  "id": "g07mar31",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Desigualdades y conjuntos de soluciones",
+  "title": "Dos condiciones que coinciden solo al contar",
+  "intro": "El símbolo ≤ incluye la igualdad. Al contar enteros, pedir menos de 20 equivale a permitir como máximo 19. Si se admiten decimales, las dos condiciones pueden dar conjuntos diferentes.",
+  "sections": [
+   {
+    "title": "Un límite de asistentes",
+    "text": "Un grupo con menos de veinte personas puede tener diecinueve. Entre diecinueve y veinte personas no hay otra cantidad entera. En una recta de enteros ambas instrucciones seleccionan los mismos puntos."
+   },
+   {
+    "title": "Un límite de masa",
+    "text": "Un equipaje de 19,5 kg pesa menos de 20 kg pero supera el máximo de 19 kg. El intervalo entre los dos límites ahora contiene medidas posibles."
+   }
+  ],
+  "problem": "¿En qué casos se puede reemplazar x < 20 por x ≤ 19 sin cambiar la solución?",
+  "steps": [
+   "En los enteros, todo número menor que 20 es como máximo 19.",
+   "En sentido inverso, todo número menor o igual que 19 es menor que 20.",
+   "En los reales, prueba 19,5. Cumple la primera condición y falla en la segunda."
+  ],
+  "answer": "El reemplazo conserva las soluciones enteras. Si se admiten todos los números reales, excluye valores que antes sí cumplían.",
+  "quiz": {
+   "q": "Para un número entero de entradas n, ¿qué condición equivale a n < 35?",
+   "options": [
+    "n < 34",
+    "n ≤ 35",
+    "n ≤ 34"
+   ],
+   "correct": 2,
+   "explanation": "Como n es entero, el mayor valor inferior a 35 es 34. La condición n ≤ 34 lo incluye. Con n < 34 se perdería ese valor y con n ≤ 35 se incluiría uno de más."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuál es el menor entero que cumple x > −12?",
+    "answers": [
+     "-11"
+    ],
+    "explanation": "El siguiente entero a la derecha de −12 es −11. Para enteros se puede decir también x ≥ −11.",
+    "hint": "Recuerda que el extremo no se admite."
+   },
+   {
+    "q": "¿Qué medida cumple x < 3 m pero incumple x ≤ 2 m?",
+    "options": [
+     "2,4 m",
+     "2 m",
+     "3 m"
+    ],
+    "correct": 0,
+    "explanation": "La medida 2,4 es mayor que 2 y menor que 3. La de 2 cumple ambas y la de 3 falla en ambas.",
+    "type": "choice",
+    "hint": "Compara primero con el límite que incluye el igual."
+   }
+  ],
+  "research": "Escribe dos carteles para aforo y dos para peso permitido. Compara los conjuntos de respuestas cuando uses un límite abierto y otro cerrado.",
+  "diagram": {
+   "title": "Dos condiciones que coinciden solo al contar",
+   "items": [
+    {
+     "label": "Primera",
+     "detail": "x < 20."
+    },
+    {
+     "label": "Segunda",
+     "detail": "x ≤ 19."
+    },
+    {
+     "label": "Testigo",
+     "detail": "19,5 separa ambas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desigualdades, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Resolvamos problemas 1, secundaria (2021)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Resolvamos"
+   },
+   {
+    "name": "PhET · Recta Numérica · Operaciones",
+    "url": "https://phet.colorado.edu/es/simulations/number-line-operations"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Hazme revisar dos restricciones equivalentes para cantidades enteras y encontrar un contraejemplo decimal. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🪑",
+   "📏",
+   "🔎"
+  ],
+  "icono": "📏",
+  "fig": "reg7 31",
+  "table": {
+   "headers": [
+    "Valor",
+    "x < 20",
+    "x ≤ 19"
+   ],
+   "rows": [
+    [
+     "18",
+     "Sí",
+     "Sí"
+    ],
+    [
+     "19",
+     "Sí",
+     "Sí"
+    ],
+    [
+     "19,5",
+     "Sí",
+     "No"
+    ],
+    [
+     "20",
+     "No",
+     "No"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07mar32",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Desigualdades y conjuntos de soluciones",
+  "title": "Condiciones simultáneas y soluciones vacías",
+  "intro": "Cuando se exige una condición y otra al mismo tiempo se busca la intersección, es decir, los valores que pertenecen a ambos conjuntos. Puede ocurrir que no haya ninguno.",
+  "sections": [
+   {
+    "title": "Buscar una zona común",
+    "text": "Traza las dos soluciones en la misma escala y marca la parte compartida. Si se piden cantidades enteras, revisa qué enteros se ubican allí."
+   },
+   {
+    "title": "Distinguir dos motivos",
+    "text": "Con x > 3 y x < 2 no hay zona común. Con x > 2 y x < 3 sí existe una franja común, aunque no contiene enteros."
+   }
+  ],
+  "problem": "¿Se puede cumplir a la vez x > 2 y x < 3 si x mide metros de tela? ¿Y si cuenta piezas completas?",
+  "steps": [
+   "Las dos condiciones piden quedar entre 2 y 3 sin tocar los extremos.",
+   "Una tela de 2,5 m satisface ambas desigualdades, pues supera 2 y queda debajo de 3.",
+   "Si x cuenta piezas enteras, el primer entero mayor que 2 es 3 y ya no cumple el segundo filtro."
+  ],
+  "answer": "El problema de la tela sí tiene soluciones. El de las piezas completas tiene conjunto solución vacío.",
+  "quiz": {
+   "q": "¿Qué par de condiciones carece de solución incluso entre los números reales?",
+   "options": [
+    "x > −3 y x < −2",
+    "x > 7 y x < 4",
+    "x > 4 y x < 5"
+   ],
+   "correct": 1,
+   "explanation": "Un valor mayor que 7 supera también a 4. Los otros intervalos admiten, por ejemplo, 4,5 y −2,5."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos enteros cumplen a la vez x > 2,4 y x < 5,1?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "Los enteros 3, 4 y 5 están en la zona común. El 2 no supera 2,4 y 6 sobrepasa 5,1.",
+    "hint": "Ubica primero los enteros vecinos de cada límite."
+   },
+   {
+    "q": "Un grupo exige más de ocho asistentes y la sala admite como máximo nueve. ¿Qué conteo cumple ambos requisitos?",
+    "options": [
+     "10",
+     "9",
+     "8"
+    ],
+    "correct": 1,
+    "explanation": "La primera condición admite desde 9 en adelante y la segunda llega hasta 9 inclusive. Solo comparten el 9.",
+    "type": "choice",
+    "hint": "Traduce «como máximo» como un límite que incluye la igualdad."
+   }
+  ],
+  "research": "Diseña un par de condiciones con exactamente dos soluciones enteras y otro sin soluciones reales. Justifica tus ejemplos con una recta.",
+  "diagram": {
+   "title": "Condiciones simultáneas y soluciones vacías",
+   "items": [
+    {
+     "label": "Primer filtro",
+     "detail": "Se exige x > 2."
+    },
+    {
+     "label": "Segundo filtro",
+     "detail": "También x < 3."
+    },
+    {
+     "label": "Valores posibles",
+     "detail": "Dependen del conjunto elegido."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desigualdades, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Recta Numérica · Operaciones",
+    "url": "https://phet.colorado.edu/es/simulations/number-line-operations"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Plantea dos restricciones simultáneas y pídeme indicar qué cambia si la variable es discreta o continua. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🔍",
+   "⛓️",
+   "📏"
+  ],
+  "icono": "⛓️",
+  "fig": "reg7 32"
+ },
+ {
+  "id": "g07mar33",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Funciones, tablas y planos cartesianos",
+  "title": "Una sola salida para cada entrada",
+  "intro": "Una función asigna a cada valor permitido de entrada exactamente un valor de salida. En un plano cartesiano el par (x, y) registra la entrada en el eje horizontal y su salida en el vertical.",
+  "sections": [
+   {
+    "title": "Qué puede repetirse",
+    "text": "Dos entradas diferentes pueden producir la misma salida. También se puede anotar dos veces el mismo par sin cambiar la relación. El problema aparece cuando una entrada recibe dos resultados distintos."
+   },
+   {
+    "title": "La prueba vertical",
+    "text": "Todos los puntos con la misma x quedan alineados en vertical. Si una recta vertical toca dos puntos distintos del gráfico, la relación dibujada falla como función de x."
+   }
+  ],
+  "problem": "Un registro muestra (1, 3), (2, 6), (2, 7) y (3, 9). ¿Permite determinar un resultado único según la entrada? ¿Qué habría que revisar?",
+  "steps": [
+   "Ordena los pares por el primer número. Para 1 aparece 3 y para 3 aparece 9.",
+   "La entrada 2 figura con salidas 6 y 7. La vertical x = 2 encuentra dos puntos.",
+   "Si se esperaba la regla y = 3x, el valor calculado para 2 es 6. El registro (2, 7) requiere revisión."
+  ],
+  "answer": "Los datos originales no forman una función de x. Antes de corregirlos, comprueba la regla con la fuente del registro.",
+  "quiz": {
+   "q": "¿Qué lista define una función de la primera coordenada sobre las entradas indicadas?",
+   "options": [
+    "(1, 4), (1, 5), (3, 6)",
+    "(1, 4), (2, 4), (3, 5)",
+    "(2, 3), (3, 4), (2, 5)"
+   ],
+   "correct": 1,
+   "explanation": "Las entradas 1 y 2 pueden compartir la salida 4. La entrada 3 tiene salida 5. Cada entrada se asocia a un único resultado, condición que define una función."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En los pares (1, 8), (2, 8), (3, 9), (4, 9), ¿cuántos valores de salida diferentes aparecen?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "Las salidas observadas son 8 y 9. Aunque cada una se repite dos veces, hay dos valores distintos.",
+    "hint": "Mira solamente las segundas coordenadas y elimina repeticiones."
+   },
+   {
+    "q": "Si (5, 2) ya pertenece a una función de x, ¿qué punto no puede pertenecer a esa misma función?",
+    "options": [
+     "(5, 8)",
+     "(2, 5)",
+     "(8, 2)"
+    ],
+    "correct": 0,
+    "explanation": "El punto (5, 8) asignaría un nuevo resultado a la entrada 5, que ya tiene el 2.",
+    "type": "choice",
+    "hint": "Busca la pareja que comparte la primera coordenada y cambia la segunda."
+   }
+  ],
+  "research": "Inventa una tabla con dos entradas distintas que tengan la misma salida. Representa los puntos y aplica la prueba vertical. Luego añade un par que sí impida definir una función.",
+  "diagram": {
+   "title": "Una sola salida para cada entrada",
+   "items": [
+    {
+     "label": "Entrada",
+     "detail": "La coordenada x."
+    },
+    {
+     "label": "Salida",
+     "detail": "La coordenada y."
+    },
+    {
+     "label": "Prueba",
+     "detail": "Una vertical detecta salidas distintas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Funciones lineales, 1.º de secundaria (PDF, página digital 158)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Generador de Funciones",
+    "url": "https://phet.colorado.edu/es/simulations/function-builder"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame relaciones mediante pares ordenados y pídeme identificar entradas con resultados incompatibles. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🎟️",
+   "🗂️",
+   "🔎"
+  ],
+  "icono": "🗂️",
+  "fig": "reg7 33",
+  "table": {
+   "headers": [
+    "Entrada x",
+    "Salida y"
+   ],
+   "rows": [
+    [
+     "1",
+     "3"
+    ],
+    [
+     "2",
+     "6"
+    ],
+    [
+     "2",
+     "7"
+    ],
+    [
+     "3",
+     "9"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07mar34",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Funciones, tablas y planos cartesianos",
+  "title": "Una recta que atraviesa el origen",
+  "intro": "Una función lineal de la forma y = mx multiplica cada entrada por un mismo número m. Si el dominio abarca todos los números reales, su gráfica es una recta que pasa por (0, 0).",
+  "sections": [
+   {
+    "title": "De la regla al dibujo",
+    "text": "Elige entradas positivas, cero y negativas. Para y = 3x, cada salida tiene el triple del valor de entrada. Los pares se alinean y muestran una recta creciente."
+   },
+   {
+    "title": "Intersecciones con los ejes",
+    "text": "Al poner x = 0 se obtiene y = 0. Al exigir y = 0 en 3x = 0 se obtiene x = 0. Por eso esta recta corta ambos ejes en el origen."
+   }
+  ],
+  "problem": "Una función de la forma y = mx pasa por (−2, −6). ¿Qué regla sigue, qué salida da para x = 2 y dónde corta los ejes?",
+  "steps": [
+   "Sustituye el punto dado. Se cumple −6 = m(−2).",
+   "Divide −6 entre −2. Obtienes m = 3 y la regla y = 3x.",
+   "Para x = 2 calcula 3 × 2 = 6. Para x = 0 se obtiene 0 y solo allí se anula y."
+  ],
+  "answer": "La salida pedida es 6 y los interceptos coinciden en (0, 0). Los puntos (−2, −6) y (2, 6) están en lados opuestos del origen.",
+  "quiz": {
+   "q": "Si una función lineal y = mx contiene el punto (−4, −20), ¿cuánto vale m?",
+   "options": [
+    "−5",
+    "0,2",
+    "5"
+   ],
+   "correct": 2,
+   "explanation": "Como x es distinta de cero se puede dividir y entre x. El cociente de −20 entre −4 es 5."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En la función y = 7x, ¿qué entrada x produce la salida −42?",
+    "answers": [
+     "-6"
+    ],
+    "explanation": "Resuelve −42 = 7x dividiendo por 7. La entrada −6 da exactamente −42.",
+    "hint": "Se conoce la salida. Usa la operación inversa de multiplicar por siete."
+   },
+   {
+    "q": "¿Por qué el punto (0, 0) por sí solo no determina m en una regla y = mx?",
+    "options": [
+     "Cualquier m multiplicado por 0 da 0",
+     "En el origen m siempre es 1",
+     "En el origen m siempre es 0"
+    ],
+    "correct": 0,
+    "explanation": "Tanto y = 2x como y = 9x pasan por el origen. Para hallar m hace falta una entrada distinta de cero y su salida.",
+    "type": "choice",
+    "hint": "Compara dos multiplicadores distintos con la entrada 0."
+   }
+  ],
+  "research": "Grafica en el mismo plano las dos rectas, una de ecuación y = 3x y otra de ecuación y = x. Compara sus alturas para x = 2 y para x = −2 y explica el cambio de orden.",
+  "diagram": {
+   "title": "Una recta que atraviesa el origen",
+   "items": [
+    {
+     "label": "Regla",
+     "detail": "y = 3x."
+    },
+    {
+     "label": "Origen",
+     "detail": "A 0 le corresponde 0."
+    },
+    {
+     "label": "Razón",
+     "detail": "Si x es distinto de 0, y/x vale 3."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Funciones lineales, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Generador de Funciones",
+    "url": "https://phet.colorado.edu/es/simulations/function-builder"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame un punto distinto del origen y la condición y = mx para reconstruir la recta y sus cortes. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "📈",
+   "🔢",
+   "📍"
+  ],
+  "icono": "🔢",
+  "fig": "reg7 34",
+  "table": {
+   "headers": [
+    "x",
+    "3x",
+    "Punto"
+   ],
+   "rows": [
+    [
+     "−2",
+     "−6",
+     "(−2, −6)"
+    ],
+    [
+     "−1",
+     "−3",
+     "(−1, −3)"
+    ],
+    [
+     "0",
+     "0",
+     "(0, 0)"
+    ],
+    [
+     "1",
+     "3",
+     "(1, 3)"
+    ],
+    [
+     "2",
+     "6",
+     "(2, 6)"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07mar35",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Funciones, tablas y planos cartesianos",
+  "title": "Pendiente con escalas diferentes",
+  "intro": "La pendiente de una recta indica cuánto cambia y por cada unidad que aumenta x. Se calcula dividiendo el cambio de y entre el cambio de x para dos puntos con distintas abscisas.",
+  "sections": [
+   {
+    "title": "Leer unidades en vez de cuadros",
+    "text": "En una escala que avanza de 2 en 2 horizontalmente y de 8 en 8 verticalmente, una casilla de ancho y otra de alto representan cambios numéricos distintos."
+   },
+   {
+    "title": "Orden coherente",
+    "text": "Para los puntos A y B usa m = (y de B − y de A) ÷ (x de B − x de A). Si inviertes el recorrido, cambia el signo en ambas restas y el cociente queda igual."
+   }
+  ],
+  "problem": "Una recta de proporcionalidad pasa por (2, 8) y (6, 24). ¿Cuál es la pendiente y qué regla corresponde?",
+  "steps": [
+   "Calcula el avance horizontal, 6 − 2 = 4.",
+   "Calcula el cambio vertical en el mismo sentido, 24 − 8 = 16.",
+   "Divide los cambios, m = 16 ÷ 4 = 4. La regla proporcional es y = 4x."
+  ],
+  "answer": "La pendiente es 4. El cálculo al revés da (8 − 24) ÷ (2 − 6) = (−16) ÷ (−4) = 4.",
+  "quiz": {
+   "q": "Una recta pasa por (3, 15) y (7, 35). ¿Qué cociente calcula su pendiente?",
+   "options": [
+    "20 ÷ 4",
+    "35 ÷ 4",
+    "4 ÷ 20"
+   ],
+   "correct": 0,
+   "explanation": "Entre los puntos, y cambia en 35 − 15 = 20 y x cambia en 7 − 3 = 4. Se divide el primero entre el segundo."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En un gráfico cada cuadro horizontal vale 3 unidades y cada cuadro vertical vale 5. Una recta sube 6 cuadros al avanzar 2 cuadros. ¿Cuál es su pendiente?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "La subida vale 6 × 5 = 30 unidades y el avance 2 × 3 = 6 unidades. El cociente es 30 ÷ 6 = 5.",
+    "hint": "Convierte ambos desplazamientos a unidades de los ejes."
+   },
+   {
+    "q": "Al recorrer una recta desde (5, 10) hasta (2, 4), ¿qué pendiente se calcula?",
+    "options": [
+     "0,5",
+     "2",
+     "−2"
+    ],
+    "correct": 1,
+    "explanation": "La variación vertical es 4 − 10 = −6 y la horizontal es 2 − 5 = −3. La razón es 2.",
+    "type": "choice",
+    "hint": "Mantén el mismo punto de partida en las dos restas."
+   }
+  ],
+  "research": "Grafica y = 4x con dos escalas verticales distintas. Explica por qué la inclinación aparente puede variar aunque el cociente de los cambios se mantenga.",
+  "diagram": {
+   "title": "Pendiente con escalas diferentes",
+   "items": [
+    {
+     "label": "Cambio horizontal",
+     "detail": "De 2 a 6 hay 4."
+    },
+    {
+     "label": "Cambio vertical",
+     "detail": "De 8 a 24 hay 16."
+    },
+    {
+     "label": "Pendiente",
+     "detail": "16 entre 4 es 4."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Funciones lineales, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Graficando Rectas",
+    "url": "https://phet.colorado.edu/es/simulations/graphing-lines"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame dos puntos en ejes con escalas distintas y pídeme calcular la pendiente en los dos sentidos. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "📐",
+   "📈",
+   "🔎"
+  ],
+  "icono": "📈",
+  "fig": "reg7 35"
+ },
+ {
+  "id": "g07mar36",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Funciones, tablas y planos cartesianos",
+  "title": "Pasar por cero no basta para ser proporcional",
+  "intro": "En una proporcionalidad directa la razón y/x es constante para cada entrada no nula. El par (0, 0) encaja con esa relación, pero también con otras reglas en que el cociente cambia.",
+  "sections": [
+   {
+    "title": "Dos modelos para comparar",
+    "text": "El costo de x artículos a S/ 2 cada uno es 2x soles. El área de un cuadrado de lado x es x² unidades cuadradas. Al duplicar x, el costo se duplica y el área se cuadruplica."
+   },
+   {
+    "title": "Una forma de refutar",
+    "text": "Dos pares con entradas distintas de cero y cocientes diferentes bastan para descartar que exista un único multiplicador. Nunca dividas entre la entrada cero."
+   }
+  ],
+  "problem": "La tabla A usa y = 2x y la tabla B usa y = x² para x = 0, 1, 2, 3 y 4. ¿Qué regla representa una proporcionalidad directa?",
+  "steps": [
+   "Ambas contienen (0, 0). En x = 2 coinciden además en la salida 4.",
+   "En A, para entradas no nulas, 2x ÷ x siempre vale 2.",
+   "En B, las salidas para 1 y 3 son 1 y 9. Los cocientes son 1 ÷ 1 = 1 y 9 ÷ 3 = 3."
+  ],
+  "answer": "Solo A tiene razón constante. La coincidencia en dos puntos no convierte los otros puntos de B en parte de la misma recta.",
+  "quiz": {
+   "q": "¿Qué lista de pares puede corresponder a y = mx?",
+   "options": [
+    "(0, 0), (2, 4), (4, 12)",
+    "(0, 0), (2, 6), (4, 10)",
+    "(0, 0), (2, 6), (4, 12)"
+   ],
+   "correct": 2,
+   "explanation": "La lista incluye el origen y en sus otros puntos se obtiene el mismo multiplicador, 6 ÷ 2 = 12 ÷ 4 = 3. Por eso todos los pares cumplen y = 3x."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una relación directamente proporcional tiene el par (4, 18). ¿Cuál debe ser la salida para x = 10?",
+    "answers": [
+     "45"
+    ],
+    "explanation": "El factor es 18 ÷ 4 = 4,5. Al multiplicar por 10 se obtiene 45.",
+    "hint": "Busca el valor correspondiente a una sola unidad."
+   },
+   {
+    "q": "Una tabla contiene (1, 5), (2, 8) y (3, 11). ¿Qué impide afirmar proporcionalidad directa?",
+    "options": [
+     "Los cocientes 5/1 y 8/2 difieren",
+     "Las salidas crecen en 3",
+     "Las entradas crecen de uno en uno"
+    ],
+    "correct": 0,
+    "explanation": "Un aumento constante puede darse sin pasar por el origen. Las razones 5 y 4 ya son distintas.",
+    "type": "choice",
+    "hint": "Compara salidas por unidad de entrada."
+   }
+  ],
+  "research": "Construye una tabla de perímetros y áreas de cuadrados de lados 1 a 5. Determina cuál magnitud es directamente proporcional al lado y defiende tu respuesta.",
+  "diagram": {
+   "title": "Pasar por cero no basta para ser proporcional",
+   "items": [
+    {
+     "label": "Primer filtro",
+     "detail": "La regla incluye el origen."
+    },
+    {
+     "label": "Segundo filtro",
+     "detail": "Compara cocientes."
+    },
+    {
+     "label": "Conclusión",
+     "detail": "Un cambio de razón descarta la regla."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Funciones lineales, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Graficando Rectas",
+    "url": "https://phet.colorado.edu/es/simulations/graphing-lines"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame una tabla que incluya el origen y pídeme comprobar la constancia de las razones sin dividir por cero. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "📊",
+   "🔍",
+   "📉"
+  ],
+  "icono": "🔍",
+  "fig": "reg7 36",
+  "table": {
+   "headers": [
+    "x",
+    "A = 2x",
+    "B = x²"
+   ],
+   "rows": [
+    [
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "1",
+     "2",
+     "1"
+    ],
+    [
+     "2",
+     "4",
+     "4"
+    ],
+    [
+     "3",
+     "6",
+     "9"
+    ],
+    [
+     "4",
+     "8",
+     "16"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07mar37",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Funciones, tablas y planos cartesianos",
+  "title": "Dominio y rango de paquetes completos",
+  "intro": "El dominio reúne las entradas permitidas de una función. El rango reúne las salidas que realmente se obtienen. Las restricciones del contexto determinan cuáles puntos se pueden representar.",
+  "sections": [
+   {
+    "title": "Una entrega para el taller",
+    "text": "Cada paquete cerrado contiene 6 fichas. Se pueden entregar a un grupo hasta 5 paquetes, incluida la posibilidad de no entregar ninguno. La cantidad de paquetes solo toma valores enteros."
+   },
+   {
+    "title": "Un gráfico de puntos aislados",
+    "text": "Unir las marcas sugeriría que se aceptan fracciones de paquete. La regla y = 6x se usa aquí solo para las entradas permitidas por el reparto."
+   }
+  ],
+  "problem": "Con hasta cinco paquetes de seis fichas sin abrir, ¿cuáles son el dominio y el rango? ¿Se pueden entregar exactamente 21 fichas?",
+  "steps": [
+   "El dominio tiene las entradas 0, 1, 2, 3, 4 y 5.",
+   "Multiplica cada una por 6. El rango es 0, 6, 12, 18, 24 y 30.",
+   "Para tener 21 fichas se necesitarían 21 ÷ 6 = 3,5 paquetes."
+  ],
+  "answer": "Esa entrada queda fuera del dominio. Aunque 21 está entre 18 y 24, no pertenece al rango.",
+  "quiz": {
+   "q": "Una función cuenta lápices en cajas completas de 8 lápices cada una. Se admiten 1, 2, 3 o 4 cajas. ¿Qué valor está en el rango?",
+   "options": [
+    "24",
+    "20",
+    "0"
+   ],
+   "correct": 0,
+   "explanation": "Al multiplicar las entradas por 8 se obtienen 8, 16, 24 y 32. El cero exigiría permitir cero cajas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Se pueden entregar de 2 a 9 paquetes completos, ambos incluidos. Cada uno tiene 5 tarjetas. ¿Cuántos valores distintos tiene el rango?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "Hay 9 − 2 + 1 = 8 entradas y cada una produce un múltiplo diferente de 5. Por eso se obtienen ocho salidas.",
+    "hint": "Cuenta las posibilidades de paquetes. La cantidad máxima de tarjetas es otra pregunta."
+   },
+   {
+    "q": "¿Qué representa el punto (4, 28) en un gráfico de paquetes x con siete hojas cada uno y total de hojas y?",
+    "options": [
+     "Veintiocho paquetes aportan 4 hojas",
+     "Cuatro paquetes aportan 28 hojas",
+     "Cuatro hojas vienen en cada paquete"
+    ],
+    "correct": 1,
+    "explanation": "La primera coordenada cuenta paquetes. La segunda indica el total que se obtiene con 4 × 7.",
+    "type": "choice",
+    "hint": "Lee el significado de cada eje antes de interpretar el punto."
+   }
+  ],
+  "research": "Cambia el reparto para exigir al menos dos paquetes y permitir hasta siete. Construye el nuevo dominio y rango y compara los puntos de las dos gráficas.",
+  "diagram": {
+   "title": "Dominio y rango de paquetes completos",
+   "items": [
+    {
+     "label": "Entradas",
+     "detail": "Desde 0 hasta 5 paquetes."
+    },
+    {
+     "label": "Regla",
+     "detail": "Seis fichas en cada paquete."
+    },
+    {
+     "label": "Salidas",
+     "detail": "Múltiplos de 6 hasta 30."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Funciones lineales, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Resolvamos problemas 1, secundaria (2021)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Resolvamos"
+   },
+   {
+    "name": "PhET · Graficando Rectas",
+    "url": "https://phet.colorado.edu/es/simulations/graphing-lines"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame una situación de conteo con un mínimo y un máximo para separar la regla de sus entradas y salidas admitidas. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "📦",
+   "🔢",
+   "🎟️"
+  ],
+  "icono": "🔢",
+  "fig": "reg7 37",
+  "table": {
+   "headers": [
+    "Paquetes",
+    "Fichas"
+   ],
+   "rows": [
+    [
+     "0",
+     "0"
+    ],
+    [
+     "1",
+     "6"
+    ],
+    [
+     "2",
+     "12"
+    ],
+    [
+     "3",
+     "18"
+    ],
+    [
+     "4",
+     "24"
+    ],
+    [
+     "5",
+     "30"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07mar38",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Funciones, tablas y planos cartesianos",
+  "title": "Una venta por peso y una gráfica continua",
+  "intro": "En un modelo continuo se admiten todas las medidas entre dos límites. Con precio fijo por kilogramo, el costo es proporcional a la masa y la gráfica puede formar un segmento completo.",
+  "sections": [
+   {
+    "title": "Un supuesto explícito",
+    "text": "Un puesto dispone de 8 kg y vende cualquier fracción en el modelo, sin cobro adicional. Se considera el costo exacto antes de cualquier redondeo de pago."
+   },
+   {
+    "title": "Del dominio al rango",
+    "text": "Si x es la masa en kilogramos e y el costo en soles, los extremos del dominio son 0 y 8. Las salidas mínima y máxima corresponden a esos dos extremos porque el precio unitario es positivo."
+   }
+  ],
+  "problem": "En una feria simulada, 8 kg de camote cuestan S/ 20. ¿Cuál es el rango de costos al comprar entre 0 y 8 kg? ¿Cuánto cuestan 5 kg?",
+  "steps": [
+   "Halla el precio por kilo, 20 ÷ 8 = 2,5 soles. Así y = 2,5x.",
+   "Con 0 kg el costo es 0. Con 8 kg el costo es 20. Las medidas intermedias dan costos intermedios.",
+   "Sustituye x = 5 para obtener y = 2,5 × 5 = 12,5."
+  ],
+  "answer": "El rango va de S/ 0 a S/ 20, incluidos los extremos. Por 5 kg se pagan S/ 12,50.",
+  "quiz": {
+   "q": "Se vende a S/ 4 por kg cualquier cantidad entre 0 y 6 kg. ¿Qué punto de la gráfica describe una compra posible?",
+   "options": [
+    "(3 kg, S/ 9)",
+    "(2,5 kg, S/ 10)",
+    "(7 kg, S/ 28)"
+   ],
+   "correct": 1,
+   "explanation": "La compra de 2,5 kg respeta el límite y cuesta 2,5 × 4 = 10 soles. Siete kilos exceden lo disponible y tres cuestan S/ 12."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Si 6 kg cuestan S/ 21 sin cargo adicional, ¿cuántos soles cuestan 2,4 kg al mismo precio por kilo?",
+    "answers": [
+     "8,4"
+    ],
+    "explanation": "El precio por kilogramo es 21 ÷ 6 = 3,5 soles. Multiplica por 2,4 para obtener 8,4 soles.",
+    "hint": "Calcula el costo de 1 kg antes de multiplicar."
+   },
+   {
+    "q": "Si se vende solo entre 0 y 5 kg a S/ 3 por kilo, ¿cuál es el rango del costo exacto para cantidades continuas?",
+    "options": [
+     "Solo los múltiplos de 3 de S/ 0 a S/ 15",
+     "Todos los valores entre S/ 0 y S/ 15, incluidos ambos",
+     "Todos los valores entre S/ 0 y S/ 5, incluidos ambos"
+    ],
+    "correct": 1,
+    "explanation": "Cada masa entre 0 y 5 se multiplica por 3. Por ejemplo, 0,5 kg cuesta S/ 1,50, que queda entre dos múltiplos enteros de 3.",
+    "type": "choice",
+    "hint": "El rango se expresa en soles y admite precios intermedios."
+   }
+  ],
+  "research": "Representa la venta por peso libre y una venta del mismo producto solo en bolsas de 1 kg. Indica qué puntos conserva el segundo modelo.",
+  "diagram": {
+   "title": "Una venta por peso y una gráfica continua",
+   "items": [
+    {
+     "label": "Oferta",
+     "detail": "8 kg cuestan S/ 20."
+    },
+    {
+     "label": "Precio unitario",
+     "detail": "S/ 2,50 por kg."
+    },
+    {
+     "label": "Límite",
+     "detail": "Hay hasta 8 kg."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Funciones lineales, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Matemática 1, secundaria en el ámbito rural (2023)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Matem"
+   },
+   {
+    "name": "PhET · Razón y Proporción",
+    "url": "https://phet.colorado.edu/es/simulations/ratio-and-proportion"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Propón un precio y una cantidad de producto disponible para que determine dominio, rango y una compra fraccionaria. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "⚖️",
+   "🛒",
+   "📈"
+  ],
+  "icono": "🛒",
+  "fig": "reg7 38",
+  "table": {
+   "headers": [
+    "Masa (kg)",
+    "Costo (S/)"
+   ],
+   "rows": [
+    [
+     "0",
+     "0,00"
+    ],
+    [
+     "1",
+     "2,50"
+    ],
+    [
+     "2,5",
+     "6,25"
+    ],
+    [
+     "5",
+     "12,50"
+    ],
+    [
+     "8",
+     "20,00"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07mar39",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Funciones, tablas y planos cartesianos",
+  "title": "Una pendiente negativa describe un descenso",
+  "intro": "Una pendiente negativa indica que y disminuye a medida que aumenta x. Cuando la salida mide un cambio respecto del inicio, y = 0 significa ausencia de cambio acumulado.",
+  "sections": [
+   {
+    "title": "Un registro simulado",
+    "text": "En un modelo de cinco horas, el cambio de temperatura respecto de la inicial es y = −2x, con x en horas e y en grados Celsius. El descenso se supone constante durante ese intervalo."
+   },
+   {
+    "title": "Cambio y temperatura final",
+    "text": "Si se empieza con 9 °C y se acumula un cambio de −4 °C, la temperatura alcanza 5 °C. La altura de la gráfica indica el cambio y se suma a la lectura inicial para obtener la temperatura."
+   }
+  ],
+  "problem": "Con una lectura inicial de 9 °C y cambios y = −2x durante cinco horas, ¿qué indican el punto (3, −6) y el rango de la gráfica?",
+  "steps": [
+   "Para tres horas se obtiene y = −2 × 3 = −6. La temperatura ha disminuido 6 °C.",
+   "Suma el cambio a la lectura inicial. El registro a las tres horas es 9 + (−6) = 3 °C.",
+   "Al inicio el cambio es cero y a las cinco horas es −10 °C. En el modelo continuo se recorren los valores intermedios."
+  ],
+  "answer": "El punto señala un cambio de −6 °C, con una lectura de 3 °C. El rango del cambio va de −10 °C a 0 °C, incluidos los extremos.",
+  "quiz": {
+   "q": "Un cambio de altura cumple y = −3x metros tras x minutos. ¿Qué significa la pendiente?",
+   "options": [
+    "Se tarda 3 minutos en bajar 1 m",
+    "Se pierden 3 m de altura por minuto",
+    "La altura inicial es −3 m"
+   ],
+   "correct": 1,
+   "explanation": "Al aumentar x en uno, y disminuye en tres. La regla indica el cambio y no informa por sí sola la altura inicial."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una temperatura inicial de 7 °C varía según y = −3x, donde y es el cambio en °C tras x horas. ¿Qué temperatura en °C se alcanza a las cuatro horas?",
+    "answers": [
+     "-5"
+    ],
+    "explanation": "El cambio es −3 × 4 = −12 °C. La temperatura final es 7 + (−12) = −5 °C.",
+    "hint": "Calcula primero el cambio y después súmalo al valor inicial."
+   },
+   {
+    "q": "Una recta representa variaciones y contiene los puntos (2, −8) y (5, −20). ¿Cuál es su pendiente?",
+    "options": [
+     "−12",
+     "4",
+     "−4"
+    ],
+    "correct": 2,
+    "explanation": "El cambio vertical es −20 − (−8) = −12. El tiempo avanza 3 unidades. Al dividir −12 entre 3 resulta −4.",
+    "type": "choice",
+    "hint": "Conserva el signo del cambio vertical."
+   }
+  ],
+  "research": "Construye dos tablas con la misma caída por hora y temperaturas iniciales diferentes. Explica por qué coinciden las columnas de cambios aunque difieran las lecturas.",
+  "diagram": {
+   "title": "Una pendiente negativa describe un descenso",
+   "items": [
+    {
+     "label": "Tiempo",
+     "detail": "De 0 a 5 horas."
+    },
+    {
+     "label": "Variación",
+     "detail": "Cada hora hay un cambio de −2 °C."
+    },
+    {
+     "label": "Referencia",
+     "detail": "El cero marca el inicio del cambio."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Funciones lineales, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Fichas de Matemática 1, secundaria (2024)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Fichas%20de%20Matem"
+   },
+   {
+    "name": "PhET · Graficando Rectas",
+    "url": "https://phet.colorado.edu/es/simulations/graphing-lines"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame una gráfica de variaciones negativas y pídeme distinguir el cambio acumulado de la cantidad final. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🌡️",
+   "📉",
+   "⏱️"
+  ],
+  "icono": "📉",
+  "fig": "reg7 39",
+  "table": {
+   "headers": [
+    "Horas",
+    "Cambio (°C)",
+    "Lectura (°C)"
+   ],
+   "rows": [
+    [
+     "0",
+     "0",
+     "9"
+    ],
+    [
+     "1",
+     "−2",
+     "7"
+    ],
+    [
+     "3",
+     "−6",
+     "3"
+    ],
+    [
+     "5",
+     "−10",
+     "−1"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07mar40",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Funciones, tablas y planos cartesianos",
+  "title": "Tres puestos y el costo de la misma compra",
+  "intro": "Para comparar tres precios proporcionales en una misma gráfica, fija la cantidad de compra en el eje horizontal y lee los costos en el vertical. La pendiente expresa soles por kilogramo.",
+  "sections": [
+   {
+    "title": "Una feria de práctica",
+    "text": "Tres puestos del mismo producto ofrecen precios simulados sin costo de envío. A vende a S/ 2 por kilo, B a S/ 3 y C a S/ 4. Todas las comparaciones suponen la misma calidad."
+   },
+   {
+    "title": "Dos maneras de comparar",
+    "text": "Con la misma masa, la recta más baja da el costo menor. Con un presupuesto fijo, la recta que llega a ese costo más a la derecha ofrece mayor masa, si hay suficiente producto."
+   }
+  ],
+  "problem": "Para una compra de 3 kg, ¿cuánto se ahorra al elegir A en vez de C? Si se dispone de S/ 6, ¿cuántos kilos se obtienen en B?",
+  "steps": [
+   "Traza una vertical en x = 3. Las alturas corresponden a 2 × 3 = 6, 3 × 3 = 9 y 4 × 3 = 12 soles.",
+   "La diferencia entre C y A es 12 − 6 = 6 soles.",
+   "Ahora fija y = 6 y usa la regla de B. Resuelve 3x = 6 y obtén x = 2."
+  ],
+  "answer": "Se ahorran S/ 6 por 3 kg en A frente a C. En B, S/ 6 alcanzan para 2 kg.",
+  "quiz": {
+   "q": "Dos puestos cobran S/ 3,20 y S/ 2,80 por kilo. ¿Cuánto se ahorra por 5 kg al elegir el segundo?",
+   "options": [
+    "S/ 2,00",
+    "S/ 0,40",
+    "S/ 4,00"
+   ],
+   "correct": 0,
+   "explanation": "La diferencia por kilogramo es S/ 0,40. Para cinco kilogramos se multiplica por 5 y se obtiene S/ 2."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En tres puestos los costos en soles son 4x, 5x y 6x para x kg. Si puedes comprar fracciones de kilo, ¿cuántos kilogramos más puedes comprar con S/ 24 en el más barato respecto al más caro?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "Con el precio menor se compran 24 ÷ 4 = 6 kg. Con el mayor se compran 24 ÷ 6 = 4 kg. La diferencia es 2 kg.",
+    "hint": "Usa el mismo presupuesto en ambas divisiones."
+   },
+   {
+    "q": "¿Qué prueba muestra que dos puestos con costos 2,7x y 3x soles solo empatan al comprar cero kilos?",
+    "options": [
+     "La diferencia 0,3x es positiva para todo x > 0",
+     "Los precios están en soles",
+     "Las dos rectas pasan por el origen"
+    ],
+    "correct": 0,
+    "explanation": "Si x es positiva, 3x − 2,7x = 0,3x es mayor que cero. Solo se anula cuando x = 0. Compartir el origen por sí solo no excluye que dos reglas sean idénticas.",
+    "type": "choice",
+    "hint": "Resta los dos costos para la misma masa."
+   }
+  ],
+  "research": "Inventa tres puestos con un mismo producto y precios decimales distintos. Compara una compra de 2 kg y otra de 4 kg. Justifica por qué se duplica el ahorro.",
+  "diagram": {
+   "title": "Tres puestos y el costo de la misma compra",
+   "items": [
+    {
+     "label": "Puesto A",
+     "detail": "y = 2x."
+    },
+    {
+     "label": "Puesto B",
+     "detail": "y = 3x."
+    },
+    {
+     "label": "Puesto C",
+     "detail": "y = 4x."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Funciones lineales, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Matemática 1, secundaria en el ámbito rural (2023)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Matem"
+   },
+   {
+    "name": "PhET · Razón y Proporción",
+    "url": "https://phet.colorado.edu/es/simulations/ratio-and-proportion"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Muéstrame tres precios simulados por kilogramo y alterna preguntas de presupuesto fijo y de masa fija. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🛒",
+   "⚖️",
+   "📊"
+  ],
+  "icono": "⚖️",
+  "fig": "reg7 40",
+  "table": {
+   "headers": [
+    "kg",
+    "A (S/)",
+    "B (S/)",
+    "C (S/)"
+   ],
+   "rows": [
+    [
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    [
+     "2",
+     "4",
+     "6",
+     "8"
+    ],
+    [
+     "3",
+     "6",
+     "9",
+     "12"
+    ],
+    [
+     "4",
+     "8",
+     "12",
+     "16"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07mar41",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Magnitudes que cambian juntas",
+  "title": "Repartos exactos con producto constante",
+  "intro": "Dos magnitudes positivas son inversamente proporcionales cuando su producto se mantiene constante. Si se duplica una, la otra se reduce a la mitad. En un reparto exacto, ese producto es la cantidad repartida.",
+  "sections": [
+   {
+    "title": "El material del aula",
+    "text": "Hay 24 fichas para distribuir por igual entre x grupos. Si cada grupo recibe y fichas completas y no sobra ninguna, se cumple x × y = 24. Por tanto, y = 24/x."
+   },
+   {
+    "title": "Qué entradas admitir",
+    "text": "Descarta x = 0 porque no se puede dividir entre cero. Para que las cantidades sean enteras, solo se aceptan divisores positivos de 24. La gráfica muestra puntos separados."
+   }
+  ],
+  "problem": "Con 24 fichas y grupos iguales, ¿qué repartos exactos hay y cómo cambia la cantidad por grupo al pasar de tres grupos a seis?",
+  "steps": [
+   "Busca las parejas de factores de 24. Son 1 y 24, 2 y 12, 3 y 8, 4 y 6.",
+   "Intercambiar cada pareja también da un reparto. Los números de grupos permitidos son 1, 2, 3, 4, 6, 8, 12 y 24.",
+   "Con tres grupos se reparten 8 fichas a cada uno. Con seis se reparten 4."
+  ],
+  "answer": "Hay ocho repartos posibles. Al duplicarse los grupos de tres a seis, cada uno recibe la mitad. El producto sigue siendo 24.",
+  "quiz": {
+   "q": "Se distribuyen 72 tarjetas por igual sin sobrantes. Si se pasa de 6 a 9 grupos, ¿cuántas recibe ahora cada grupo?",
+   "options": [
+    "18",
+    "12",
+    "8"
+   ],
+   "correct": 2,
+   "explanation": "El nuevo reparto se calcula como 72 ÷ 9 = 8. El anterior era de 12 por grupo. En ambos casos el producto es 72."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Siete grupos reciben 12 fichas cada uno. Al redistribuir el mismo total en cuatro grupos iguales, ¿cuántas fichas recibe cada grupo?",
+    "answers": [
+     "21"
+    ],
+    "explanation": "El material total es 7 × 12 = 84. Al repartir 84 entre 4 se obtienen 21 fichas para cada grupo.",
+    "hint": "Recupera primero el producto constante."
+   },
+   {
+    "q": "¿Qué pareja se puede añadir a (2, 30) y (5, 12) para conservar la proporcionalidad inversa?",
+    "options": [
+     "(10, 6)",
+     "(10, 24)",
+     "(10, 7)"
+    ],
+    "correct": 0,
+    "explanation": "Los dos productos dados valen 60. La pareja (10, 6) conserva el producto. La de (10, 7) muestra una disminución insuficiente.",
+    "type": "choice",
+    "hint": "Que una magnitud baje cuando la otra sube no basta. Multiplica cada pareja."
+   }
+  ],
+  "research": "Repite el estudio con 30 y con 36 fichas. Cuenta las parejas en ambos órdenes y explica por qué un reparto de 36 no debe contarse dos veces al intercambiar los factores iguales.",
+  "diagram": {
+   "title": "Repartos exactos con producto constante",
+   "items": [
+    {
+     "label": "Total",
+     "detail": "Hay 24 fichas."
+    },
+    {
+     "label": "Grupos",
+     "detail": "x debe dividir a 24."
+    },
+    {
+     "label": "Reparto",
+     "detail": "Cada grupo recibe 24/x."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Proporcionalidad directa e inversa, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Matemática 1, secundaria en el ámbito rural (2023)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Matem"
+   },
+   {
+    "name": "PhET · Pista de juego de proporciones",
+    "url": "https://phet.colorado.edu/es/simulations/proportion-playground"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Dame un reparto exacto para encontrar todos los divisores y explicar qué se conserva. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🔢",
+   "🎲",
+   "🤝"
+  ],
+  "icono": "🎲",
+  "fig": "reg7 41",
+  "table": {
+   "headers": [
+    "Grupos",
+    "Fichas por grupo",
+    "Total"
+   ],
+   "rows": [
+    [
+     "2",
+     "12",
+     "24"
+    ],
+    [
+     "3",
+     "8",
+     "24"
+    ],
+    [
+     "4",
+     "6",
+     "24"
+    ],
+    [
+     "6",
+     "4",
+     "24"
+    ],
+    [
+     "8",
+     "3",
+     "24"
+    ],
+    [
+     "12",
+     "2",
+     "24"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07mar42",
+  "subject": "Matemática",
+  "grade": 7,
+  "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+  "unit": "Magnitudes que cambian juntas",
+  "title": "Un centro de acopio de quinua en Puno",
+  "intro": "El Midagri informó el 27 de octubre de 2026 que un centro de acopio en Vizcachani, Puno, tiene capacidad para 35 toneladas. Usaremos ese dato para comparar dos modelos. Los pesos de los sacos son supuestos del ejercicio.",
+  "sections": [
+   {
+    "title": "Si se fija la capacidad",
+    "text": "Una tonelada equivale a 1 000 kg. Supón que se aprovechan exactamente 35 000 kg de capacidad en sacos iguales y se ignora la masa del envase. Con x kilogramos de grano por saco e y sacos completos, xy = 35 000."
+   },
+   {
+    "title": "Si se fija el peso de cada saco",
+    "text": "Con sacos de 50 kg se puede estudiar otra relación. Para n sacos, la masa total M es 50n kg. Ahora se conserva el cociente M/n, para n positivo, y la relación es directa."
+   }
+  ],
+  "problem": "Al llenar exactamente la capacidad, ¿cuántos sacos se necesitan si cada uno contiene 25 kg o 50 kg? Con sacos de 50 kg, ¿qué masa contienen 300 sacos?",
+  "steps": [
+   "Convierte 35 toneladas en 35 × 1 000 = 35 000 kg.",
+   "Divide la masa fija entre cada peso supuesto. Resultan 35 000 ÷ 25 = 1 400 sacos y 35 000 ÷ 50 = 700 sacos.",
+   "Para 300 sacos de 50 kg usa M = 50 × 300 = 15 000 kg."
+  ],
+  "answer": "Al duplicar los kilos por saco, la cantidad necesaria se reduce a la mitad. En cambio, 300 sacos de 50 kg contienen 15 toneladas, menos que la capacidad indicada.",
+  "quiz": {
+   "q": "Para repartir 18 toneladas de grano en sacos completos de 40 kg sin pérdida, ¿cuántos sacos se requieren?",
+   "options": [
+    "45",
+    "450",
+    "720"
+   ],
+   "correct": 1,
+   "explanation": "Convierte a 18 000 kg y divide entre 40 kg por saco. La comprobación es 450 × 40 = 18 000 kg."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un almacén con capacidad para 35 toneladas recibe 420 sacos de 50 kg de grano cada uno. Ignora los envases. ¿Cuántas toneladas de capacidad quedan libres?",
+    "answers": [
+     "14"
+    ],
+    "explanation": "Se reciben 420 × 50 = 21 000 kg, que son 21 toneladas. Restan 35 − 21 = 14 toneladas de capacidad.",
+    "hint": "Convierte la carga a la unidad de la capacidad antes de restar."
+   },
+   {
+    "q": "¿Qué pareja de magnitudes es inversamente proporcional si se empaca una masa fija sin sobrantes?",
+    "options": [
+     "Masa de un lote en kilogramos y su medida en toneladas",
+     "Número de sacos de 50 kg y masa total variable",
+     "Kilogramos por saco y número de sacos"
+    ],
+    "correct": 2,
+    "explanation": "Al multiplicar los kilogramos de cada saco por la cantidad de sacos se recupera la masa fija. Si se duplica el contenido de cada saco, se necesita la mitad de sacos cuando el reparto es exacto.",
+    "type": "choice",
+    "hint": "Averigua en qué pareja se mantiene un producto constante."
+   }
+  ],
+  "research": "Consulta la nota del Midagri y distingue capacidad de cantidad realmente almacenada. Prepara dos tablas, una con 35 toneladas fijas y otra con sacos de 50 kg, e identifica qué producto o cociente se mantiene.",
+  "diagram": {
+   "title": "Un centro de acopio de quinua en Puno",
+   "items": [
+    {
+     "label": "Dato público",
+     "detail": "Capacidad de 35 toneladas."
+    },
+    {
+     "label": "Modelo",
+     "detail": "35 000 kg repartidos en sacos."
+    },
+    {
+     "label": "Comparación",
+     "detail": "Masa por saco o masa total fija."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Proporcionalidad directa e inversa, 1.º de secundaria (PDF, página digital 159)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   },
+   {
+    "name": "MINEDU · Catálogo de Matemática 1, secundaria en el ámbito rural (2023)",
+    "url": "https://repositorio.minedu.gob.pe/browse?type=title&starts_with=Matem"
+   },
+   {
+    "name": "PhET · Pista de juego de proporciones",
+    "url": "https://phet.colorado.edu/es/simulations/proportion-playground"
+   },
+   {
+    "name": "MIDAGRI · Quinua en Puno (2026)",
+    "url": "https://www.gob.pe/institucion/midagri/noticias/1464689-midagri-instala-centro-para-almacenar-y-mejorar-la-venta-de-quinua-en-puno"
+   }
+  ],
+  "prompt": "Practica conmigo Matemática de 1.º de secundaria del Perú. Crea un caso agrícola hipotético en toneladas y kilogramos. Pídeme distinguir los datos fijos, elegir un modelo y comprobarlo con otra unidad. Haz una pregunta a la vez y espera mi intento. Si me equivoco, dame una pista. Al final pídeme justificar el resultado con otro cálculo o un dibujo.",
+  "iconos": [
+   "🌾",
+   "⚖️",
+   "🏠"
+  ],
+  "icono": "⚖️",
+  "fig": "reg7 42",
+  "table": {
+   "headers": [
+    "kg por saco",
+    "Sacos",
+    "Grano (kg)"
+   ],
+   "rows": [
+    [
+     "25",
+     "1 400",
+     "35 000"
+    ],
+    [
+     "35",
+     "1 000",
+     "35 000"
+    ],
+    [
+     "50",
+     "700",
+     "35 000"
+    ],
+    [
+     "70",
+     "500",
+     "35 000"
+    ],
+    [
+     "100",
+     "350",
+     "35 000"
+    ]
+   ]
+  }
+ }
+]

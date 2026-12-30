@@ -14,6 +14,9 @@ content={
  'paths':'peru/rutas','pdfindex':'peru/pdfindex','experiments':'peru/experimentos','printed':'peru/laminas','downloads':'peru/descargas'
 }
 data={k:load(Path('content')/(p+'.json')) for k,p in content.items()}
+from ediciones import lectores,comprobar_obras
+data['readings']=lectores()
+data['bibliotecas']=load(base/'content/peru/bibliotecas.json')
 from glosario import glosario
 data["glosario"]=glosario(data["photos"])
 from colecciones import attach
@@ -35,6 +38,7 @@ data['school']+=data.pop('extra')
 data['school']+=data.pop('math')
 from catalog import merge_school, guides
 data["school"]=merge_school(data["school"])
+comprobar_obras(data["school"],data["readings"])
 from edicion_peru import referencias_en_espanol
 for clave in ("college","bank"):referencias_en_espanol(data[clave])
 from idiomas import copywords, audio_examples
@@ -51,7 +55,7 @@ for d in data['school']:
         st=standards[d['competency']]
         refs=st['grades'].setdefault(str(d['grade']),[])
         if d['id'] not in refs:refs.append(d['id'])
-data['licenses']=[[n,Path(p).read_text()] for n,p in [('Lucide','node_modules/lucide-static/LICENSE'),('DM Sans','web/fonts/dmsans-OFL.txt'),('Plus Jakarta Sans','web/fonts/plusjakartasans-OFL.txt')]]
+data['licenses']=[[n,Path(p).read_text()] for n,p in [('Lucide','node_modules/lucide-static/LICENSE'),('DM Sans','web/fonts/dmsans-OFL.txt'),('Lora','web/fonts/lora-OFL.txt'),('Plus Jakarta Sans','web/fonts/plusjakartasans-OFL.txt')]]
 from fragmentos import write_packs
 print('Bloques locales',write_packs(data,out))
 from indice_inicial import compactar,desplegar
@@ -60,7 +64,7 @@ assert desplegar(inicio)==data,'Pérdida de datos en el índice de inicio'
 (out/'data.js').write_text('window.KD='+js(inicio)+';')
 print('Datos',','.join(f'{k}={len(v)}' for k,v in data.items()),'KB',round((out/'data.js').stat().st_size/1000))
 icons={};missing=set()
-for n in set(Path('web/app/icons.txt').read_text().split()):
+for n in sorted(set(Path('web/app/icons.txt').read_text().split())):
     path=Path('node_modules/lucide-static/icons')/(n+'.svg')
     if path.exists():icons[n]=re.sub(r'\s+',' ',path.read_text().split('<svg',1)[1].split('>',1)[1].split('</svg>',1)[0].strip())
     else:missing.add(n)

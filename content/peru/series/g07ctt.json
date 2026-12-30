@@ -1,0 +1,4343 @@
+[
+ {
+  "id": "g07ctt01",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un visor para seguir la lectura",
+  "title": "Cuando se pierde el renglón",
+  "intro": "Un problema de diseño empieza con algo que una persona desea hacer y la dificultad concreta que encuentra. Una conjetura sobre la causa debe poder ponerse a prueba.",
+  "sections": [
+   {
+    "title": "Punto de partida",
+    "text": "En el club de lectura de Chiclayo se puede pedir permiso para observar cómo se retoma un párrafo tras una pausa. Describe la acción sin dar un diagnóstico ni calificar al lector."
+   },
+   {
+    "title": "Qué conviene registrar",
+    "text": "Anota cuántas veces se salta de línea y en qué parte. Una tira opaca que cubre el texto inferior es una posible ayuda. El lector decide si le resulta cómoda."
+   }
+  ],
+  "problem": "Al retomar un cuento diez veces se perdió la línea cuatro veces en una página de renglones juntos y una en otra página. ¿Qué se investigaría?",
+  "steps": [
+   "Define la tarea como volver al renglón después de una pausa.",
+   "Propón que la cercanía de las líneas dificulta ubicar el punto de retorno. Los textos también pudieron ser distintos.",
+   "Prepara dos copias del mismo pasaje en las que solo varíe el espaciado. Compara errores sin nombres."
+  ],
+  "answer": "La separación merece una prueba. Las primeras cuentas por sí solas no demuestran la causa.",
+  "quiz": {
+   "q": "¿Qué frase identifica una necesidad que podemos atender?",
+   "options": [
+    "Comprar cartulina brillante",
+    "Leer más porque sí",
+    "Retomar el renglón después de una pausa"
+   ],
+   "correct": 2,
+   "explanation": "Retomar una línea es una tarea observable. Comprar algo anticipa una solución sin comprobarla.",
+   "type": "choice",
+   "hint": "Piensa en lo que intenta hacer el lector."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En 12 pausas hubo 3 saltos y ningún otro error. ¿Cuántos retornos fueron correctos?",
+    "answers": [
+     "9"
+    ],
+    "explanation": "Se cuentan los retornos restantes. De 12 se retiran los 3 con salto y quedan 9.",
+    "hint": "Resta los saltos al total."
+   },
+   {
+    "q": "¿Qué dato permitiría comparar el efecto del espaciado?",
+    "options": [
+     "Edad de todos los lectores del colegio",
+     "Precio de dos cuadernos",
+     "Saltos en el mismo pasaje con igual número de pausas"
+    ],
+    "correct": 2,
+    "explanation": "Mantener el pasaje y las oportunidades evita mezclar cambios de texto o de cantidad de intentos.",
+    "type": "choice",
+    "hint": "Cambia una sola característica del papel."
+   }
+  ],
+  "research": "Elige un párrafo de Paco Yunque y marca en una copia propia tres puntos de pausa. Propón cómo contar los retornos correctos con dos separaciones de línea.",
+  "diagram": {
+   "title": "Cuando se pierde el renglón",
+   "items": [
+    {
+     "label": "Tarea",
+     "detail": "Retomar una línea"
+    },
+    {
+     "label": "Señal",
+     "detail": "Cuatro saltos en diez pausas"
+    },
+    {
+     "label": "Hipótesis",
+     "detail": "Influye el espaciado"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "Ministerio de Cultura · Festival Perú Lee Lambayeque (2026)",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/1409834-ministerio-de-cultura-hoy-empieza-la-fiesta-del-libro-y-la-lectura-en-el-3-festival-peru-lee-lambayeque"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Cuando se pierde el renglón». Elige un párrafo de Paco Yunque y marca en una copia propia tres puntos de pausa. Propón cómo contar los retornos correctos con dos separaciones de línea. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 ventana 2 0 Observa_dónde_se_reanuda_la_lectura",
+  "iconos": [
+   "📗",
+   "📏",
+   "🔍"
+  ],
+  "readingId": "lecpaco",
+  "table": {
+   "headers": [
+    "Página",
+    "Pausas",
+    "Saltos"
+   ],
+   "rows": [
+    [
+     "A",
+     "10",
+     "4"
+    ],
+    [
+     "B",
+     "10",
+     "1"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07ctt02",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un visor para seguir la lectura",
+  "title": "Márgenes de una ventana de lectura",
+  "intro": "Una ventana de papel deja ver una franja de texto entre dos tiras. La medida interior tiene una función distinta al tamaño de la pieza completa.",
+  "sections": [
+   {
+    "title": "Decisiones de diseño",
+    "text": "Dibuja primero el ancho del texto. Reserva una zona doble a los lados para que los dedos sujeten el visor sin tapar letras. Añade esas dos zonas al calcular el ancho exterior."
+   },
+   {
+    "title": "Una medida de control",
+    "text": "Una regla mide desde la marca cero. Si falta el extremo, la longitud es la diferencia de las lecturas final e inicial. Revisa que las palabras de ambos bordes queden visibles."
+   }
+  ],
+  "problem": "El texto ocupa 124 mm de ancho. Se dejan 8 mm por lado para sujetarlo. ¿Qué ancho debe tener el marco?",
+  "steps": [
+   "Traza un rectángulo interior de 124 mm y señala una pestaña izquierda y otra derecha.",
+   "Suma las dos pestañas. Hay 8 + 8 = 16 mm adicionales.",
+   "El ancho exterior es 124 + 16 = 140 mm. Verifica que 140 − 16 devuelva los 124 mm útiles."
+  ],
+  "answer": "El marco mide 140 mm, equivalentes a 14 cm. El espacio útil mide 124 mm.",
+  "quiz": {
+   "q": "¿Qué medida corresponde al espacio para las letras en el ejemplo?",
+   "options": [
+    "140 mm",
+    "16 mm",
+    "124 mm"
+   ],
+   "correct": 2,
+   "explanation": "La franja interior permite leer. Los otros 16 mm quedan repartidos en los bordes de sujeción.",
+   "type": "choice",
+   "hint": "Identifica la zona entre los dos bordes."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Si el texto ocupa 116 mm y se reservan 7 mm por lado, ¿cuántos milímetros medirá el exterior?",
+    "answers": [
+     "130"
+    ],
+    "explanation": "Cada lado añade 7 mm. El total se obtiene sumando 116 + 7 + 7 = 130 mm.",
+    "hint": "Incluye izquierda y derecha."
+   },
+   {
+    "q": "La regla muestra 2 cm en un extremo y 16 cm en el otro. ¿Cuál es el ancho?",
+    "options": [
+     "16 cm",
+     "18 cm",
+     "14 cm"
+    ],
+    "correct": 2,
+    "explanation": "Las dos marcas son posiciones. Su diferencia da la longitud recorrida, que es 16 − 2 = 14 cm.",
+    "type": "choice",
+    "hint": "Ubica la distancia entre las marcas."
+   }
+  ],
+  "research": "Dibuja una ventana para una columna de tu cuaderno. Acota el texto y las dos pestañas, mide otra vez y registra cualquier diferencia.",
+  "diagram": {
+   "title": "Márgenes de una ventana de lectura",
+   "items": [
+    {
+     "label": "Interior",
+     "detail": "124 mm"
+    },
+    {
+     "label": "Dos pestañas",
+     "detail": "8 + 8 mm"
+    },
+    {
+     "label": "Exterior",
+     "detail": "140 mm"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "Ministerio de Cultura · Festival Perú Lee Lambayeque (2026)",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/1409834-ministerio-de-cultura-hoy-empieza-la-fiesta-del-libro-y-la-lectura-en-el-3-festival-peru-lee-lambayeque"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Márgenes de una ventana de lectura». Dibuja una ventana para una columna de tu cuaderno. Acota el texto y las dos pestañas, mide otra vez y registra cualquier diferencia. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 ventana 3 8 El_ancho_interior_excluye_las_dos_pestañas",
+  "iconos": [
+   "📗",
+   "📏",
+   "🔍"
+  ]
+ },
+ {
+  "id": "g07ctt03",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un visor para seguir la lectura",
+  "title": "Contraste de la señal de avance",
+  "intro": "La posición, la forma y la claridad de un símbolo ayudan a identificar el siguiente renglón. El color por sí solo puede dejar dudas al cambiar de luz o fotocopiar la pieza.",
+  "sections": [
+   {
+    "title": "Cómo elegir",
+    "text": "Compara una marca amarilla sobre blanco con una flecha oscura acompañada por una palabra breve. Mantén el tamaño y la ubicación. Pide que otra persona explique qué haría al verla."
+   },
+   {
+    "title": "Haz una comparación justa",
+    "text": "En una copia en grises, comprueba si aún distingue la indicación. Un resultado favorable en un grupo pequeño se comunica como un dato de ese grupo."
+   }
+  ],
+  "problem": "Seis personas ensayan dos señales. Dos entienden el punto claro y cinco la flecha con la palabra «baja». ¿Cuál conviene volver a ensayar?",
+  "steps": [
+   "Cuenta aciertos sobre las mismas seis oportunidades para cada señal.",
+   "La diferencia es 5 − 2 = 3 aciertos. Flecha y palabra cambiaron juntas, por lo que la mejora corresponde al conjunto.",
+   "Prepara una tercera versión con la misma flecha sin palabra para explorar qué aporta el texto."
+  ],
+  "answer": "Pasa a otra ronda la flecha rotulada y conserva la duda sobre el aporte de cada elemento.",
+  "quiz": {
+   "q": "¿Qué comparación permite estudiar solo el aporte de la palabra?",
+   "options": [
+    "Dos personas que leen cuentos distintos",
+    "Un círculo verde y una flecha negra",
+    "La misma flecha con y sin «baja»"
+   ],
+   "correct": 2,
+   "explanation": "La figura y el lugar se conservan. El cambio controlado es la presencia de la palabra.",
+   "type": "choice",
+   "hint": "Deja fija la forma."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Si 8 de 10 reconocen una señal, ¿cuántas personas no la reconocen?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "Las dos posibilidades completan el total. Restar ocho reconocimientos a diez intentos deja dos.",
+    "hint": "Completa el total de diez."
+   },
+   {
+    "q": "¿Qué ayuda a quien recibe una fotocopia en escala de grises?",
+    "options": [
+     "Ocultar la indicación en el borde",
+     "Mantener una forma distinguible y una palabra",
+     "Usar dos tonos muy parecidos como único código"
+    ],
+    "correct": 1,
+    "explanation": "Al perderse el color, la dirección de la flecha y la indicación escrita pueden seguir disponibles.",
+    "type": "choice",
+    "hint": "Imagina el papel sin color."
+   }
+  ],
+  "research": "Prueba tres indicaciones en papel y elabora una tabla de aciertos anónimos. Explica qué conclusión permitiría una copia en grises.",
+  "diagram": {
+   "title": "Contraste de la señal de avance",
+   "items": [
+    {
+     "label": "Punto claro",
+     "detail": "2 de 6"
+    },
+    {
+     "label": "Flecha y palabra",
+     "detail": "5 de 6"
+    },
+    {
+     "label": "Próxima ronda",
+     "detail": "Aislar el aporte del texto"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "Ministerio de Cultura · Festival Perú Lee Lambayeque (2026)",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/1409834-ministerio-de-cultura-hoy-empieza-la-fiesta-del-libro-y-la-lectura-en-el-3-festival-peru-lee-lambayeque"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Contraste de la señal de avance». Prueba tres indicaciones en papel y elabora una tabla de aciertos anónimos. Explica qué conclusión permitiría una copia en grises. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 senales 2 5 Seis_intentos_con_cada_señal",
+  "iconos": [
+   "📗",
+   "📏",
+   "🔍"
+  ],
+  "table": {
+   "headers": [
+    "Señal",
+    "Aciertos",
+    "Ensayos"
+   ],
+   "rows": [
+    [
+     "Punto",
+     "2",
+     "6"
+    ],
+    [
+     "Flecha y palabra",
+     "5",
+     "6"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07ctt04",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un visor para seguir la lectura",
+  "title": "Topes que mantienen paralelas dos tiras",
+  "intro": "Un tope es una pieza que limita el movimiento o fija una separación. Dos separadores iguales permiten formar una abertura de altura constante sin abrir una ranura con una cuchilla.",
+  "sections": [
+   {
+    "title": "Antes de armar",
+    "text": "Prepara tiras de cartulina limpia ya cortadas, cinta de papel y dos topes del mismo grosor y altura. Trabaja sobre una mesa despejada. La cinta queda en los extremos y se retira si deja adhesivo expuesto."
+   },
+   {
+    "title": "Durante el montaje",
+    "text": "Sujeta primero sin pegar. Compara la abertura a la izquierda, al centro y a la derecha con la altura requerida. Al final revisa que el visor se deslice sin manchar el cuento."
+   }
+  ],
+  "problem": "El visor debe dejar 7 mm libres. A la izquierda mide 7 mm, al centro 8 mm y a la derecha 9 mm. ¿Cómo ubicar el fallo?",
+  "steps": [
+   "Identifica el borde con mayor diferencia frente a la meta de 7 mm. A la derecha sobran 2 mm.",
+   "Revisa si el tope derecho es más alto o se movió. Alinea ambas tiras desde la misma base con dos topes de 7 mm.",
+   "Fija provisionalmente y mide de nuevo en los tres puntos antes de pegar."
+  ],
+  "answer": "Hay que corregir la abertura hacia la derecha y volver a medir también en el centro y a la izquierda.",
+  "quiz": {
+   "q": "¿Cuál es el mejor momento para revisar la separación por primera vez?",
+   "options": [
+    "Después de entregar el visor",
+    "Con las tiras aún sujetas de manera provisional",
+    "Solo después de pegar cinco copias"
+   ],
+   "correct": 1,
+   "explanation": "Una unión provisional permite corregir la posición sin desperdiciar material ni dejar cinta sobre la página.",
+   "type": "choice",
+   "hint": "Piensa cuándo se puede ajustar sin dañar la pieza."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "La abertura requerida es 6 mm y se miden 9 mm. ¿Cuántos milímetros sobran?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "El exceso es la medida obtenida menos la requerida. Al calcular 9 − 6 quedan 3 mm.",
+    "hint": "Compara lo medido con la meta."
+   },
+   {
+    "q": "¿Por qué medir también el centro aunque ambos extremos coincidan?",
+    "options": [
+     "Una tira podría estar arqueada",
+     "El centro siempre mide la mitad",
+     "La tinta cambia la unidad de la regla"
+    ],
+    "correct": 0,
+    "explanation": "Una deformación local puede cerrar o abrir el espacio en medio pese a que los dos topes coincidan.",
+    "type": "choice",
+    "hint": "Imagina una tira curvada."
+   }
+  ],
+  "research": "Arma un visor provisional con dos tiras limpias. Pruébalo sobre una copia de un párrafo y registra la abertura en tres lugares antes y después de un ajuste.",
+  "diagram": {
+   "title": "Topes que mantienen paralelas dos tiras",
+   "items": [
+    {
+     "label": "Preparar",
+     "detail": "Tiras y dos topes"
+    },
+    {
+     "label": "Alinear",
+     "detail": "Medir en tres puntos"
+    },
+    {
+     "label": "Fijar",
+     "detail": "Comprobar el deslizamiento"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "Ministerio de Cultura · Festival Perú Lee Lambayeque (2026)",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/1409834-ministerio-de-cultura-hoy-empieza-la-fiesta-del-libro-y-la-lectura-en-el-3-festival-peru-lee-lambayeque"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Topes que mantienen paralelas dos tiras». Arma un visor provisional con dos tiras limpias. Pruébalo sobre una copia de un párrafo y registra la abertura en tres lugares antes y después de un ajuste. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 regla 7 8 9 7 Abertura_medida_en_tres_puntos",
+  "iconos": [
+   "📗",
+   "📏",
+   "🔍"
+  ],
+  "readingId": "lecpaco"
+ },
+ {
+  "id": "g07ctt05",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un visor para seguir la lectura",
+  "title": "Orden de prueba y aprendizaje por repetición",
+  "intro": "En una comparación de diseños, el segundo intento puede beneficiarse de haber practicado el primero. Cambiar el orden entre participantes ayuda a reconocer ese efecto.",
+  "sections": [
+   {
+    "title": "Verifica el resultado",
+    "text": "Llama A y B a dos visores. Prepara pasajes de dificultad similar. Acuerda cuántas pausas tendrá cada ensayo y qué cuenta como un error antes de comenzar."
+   },
+   {
+    "title": "Cómo interpretar los datos",
+    "text": "Con participación voluntaria, reparte por igual los órdenes AB y BA. Si cambias de pasaje, alterna también cuál recibe cada visor. Guarda solo los totales y respeta si alguien prefiere parar."
+   }
+  ],
+  "problem": "Cuatro lectores voluntarios prueban A y B una vez cada uno. ¿Cómo evitar que B quede siempre para el final?",
+  "steps": [
+   "Entrega A primero a dos personas y B primero a las otras dos.",
+   "Cada persona completa un intento con cada diseño. Son cuatro intentos de A y cuatro de B.",
+   "Cuenta los saltos por diseño y revisa si disminuyen en los segundos intentos cualquiera que sea el visor."
+  ],
+  "answer": "Se obtienen ocho ensayos con el orden equilibrado. Todavía puede influir la dificultad del texto.",
+  "quiz": {
+   "q": "Si todos usan B después de A, ¿qué puede parecer una ventaja de B?",
+   "options": [
+    "La fecha en la carátula",
+    "La cantidad de letras de su nombre",
+    "La práctica adquirida en el intento previo"
+   ],
+   "correct": 2,
+   "explanation": "Haber practicado la misma tarea puede reducir tropiezos en el segundo intento aunque cambie muy poco el material.",
+   "type": "choice",
+   "hint": "Revisa qué sucede entre el primer y segundo uso."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Ocho lectores ensayan ambos visores una vez. ¿Cuántos ensayos se hacen en total?",
+    "answers": [
+     "16"
+    ],
+    "explanation": "Cada persona participa en dos ensayos. Se multiplica 8 por 2 y se obtienen 16.",
+    "hint": "Cuenta dos diseños por lector."
+   },
+   {
+    "q": "¿Qué condición ayuda a comparar los saltos al leer?",
+    "options": [
+     "Cinco pausas con A y una con B sin ajustar el conteo",
+     "El mismo número de pausas planificadas",
+     "Registrar solo la mejor sesión"
+    ],
+    "correct": 1,
+    "explanation": "Las pausas son las oportunidades de equivocarse. Igualarlas permite comparar los conteos directamente.",
+    "type": "choice",
+    "hint": "Iguala las oportunidades."
+   }
+  ],
+  "research": "Organiza en el papel cuatro ensayos con dos párrafos comparables y dos visores. Comprueba que cada visor aparezca primero tantas veces como segundo.",
+  "diagram": {
+   "title": "Orden de prueba y aprendizaje por repetición",
+   "items": [
+    {
+     "label": "Grupo 1",
+     "detail": "A y luego B"
+    },
+    {
+     "label": "Grupo 2",
+     "detail": "B y luego A"
+    },
+    {
+     "label": "Revisión",
+     "detail": "Efecto de practicar"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "Ministerio de Cultura · Festival Perú Lee Lambayeque (2026)",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/1409834-ministerio-de-cultura-hoy-empieza-la-fiesta-del-libro-y-la-lectura-en-el-3-festival-peru-lee-lambayeque"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Orden de prueba y aprendizaje por repetición». Organiza en el papel cuatro ensayos con dos párrafos comparables y dos visores. Comprueba que cada visor aparezca primero tantas veces como segundo. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 orden A B Dos_órdenes_para_comparar_los_visores",
+  "iconos": [
+   "📗",
+   "📏",
+   "🔍"
+  ],
+  "readingId": "lecpaco",
+  "table": {
+   "headers": [
+    "Grupo",
+    "Primer visor",
+    "Segundo visor"
+   ],
+   "rows": [
+    [
+     "Dos lectores",
+     "A",
+     "B"
+    ],
+    [
+     "Dos lectores",
+     "B",
+     "A"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07ctt06",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un visor para seguir la lectura",
+  "title": "Reparar un visor y volver a evaluarlo",
+  "intro": "Una mejora se justifica al contrastar su resultado con los requisitos iniciales. Importan la lectura, el estado del libro y los materiales que quedarán como residuo.",
+  "sections": [
+   {
+    "title": "Evalúa el impacto",
+    "text": "Si una pestaña levanta una esquina, considera reparar solo esa parte. Averigua si el defecto proviene del tamaño o de una unión floja y registra qué cambiaste."
+   },
+   {
+    "title": "Hasta dónde llega la evidencia",
+    "text": "Vuelve a hacer las mismas comprobaciones. Incluye observaciones que obligarían a retirar la pieza, por ejemplo que deje marcas en una página de prueba."
+   }
+  ],
+  "problem": "La meta es al menos 9 retornos correctos en 10 y cero marcas. A logra 10 pero deja una marca. Una pestaña corregida logra 9 y deja cero. ¿Qué se informa?",
+  "steps": [
+   "Revisa el requisito de lectura. Tanto 10 como 9 alcanzan al menos nueve.",
+   "Revisa el estado del papel. A incumple porque dejó una marca y la pieza ajustada no dejó ninguna.",
+   "Conserva el dato de los dos intentos y especifica la cantidad de pruebas. Falta evaluar cuánto dura la reparación."
+  ],
+  "answer": "La versión ajustada cumple ambas metas en esta ronda. Todavía hay que probarla tras varios usos.",
+  "quiz": {
+   "q": "Un visor logra 8 retornos correctos y cero marcas. ¿Qué queda pendiente?",
+   "options": [
+    "Eliminar una marca que apareció",
+    "Mejorar la recuperación de la línea",
+    "Reducir a cero los intentos"
+   ],
+   "correct": 1,
+   "explanation": "La segunda condición se cumple, pero ocho aciertos quedan por debajo del mínimo de nueve.",
+   "type": "choice",
+   "hint": "Revisa los dos requisitos por separado."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una reparación requiere 2 tiras y hacer otro visor usa 6. ¿Cuántas tiras se ahorran reparando?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "Para el mismo servicio se emplean cuatro tiras menos, pues 6 − 2 = 4.",
+    "hint": "Compara con fabricar otro."
+   },
+   {
+    "q": "¿Qué afirmación es fiel a una única ronda de diez ensayos?",
+    "options": [
+     "Funcionará igual para cada lector",
+     "El visor ajustado cumplió las dos metas en esos ensayos",
+     "Durará un año en cualquier biblioteca"
+    ],
+    "correct": 1,
+    "explanation": "Una ronda pequeña sustenta un resultado acotado. La duración y el uso en otros lugares requieren pruebas adicionales.",
+    "type": "choice",
+    "hint": "Delimita el alcance de los datos."
+   }
+  ],
+  "research": "Escribe un aviso para el club de lectura con una mejora, dos resultados numéricos y la siguiente prueba de duración.",
+  "diagram": {
+   "title": "Reparar un visor y volver a evaluarlo",
+   "items": [
+    {
+     "label": "Comodidad",
+     "detail": "9 o más aciertos"
+    },
+    {
+     "label": "Cuidado",
+     "detail": "Ninguna marca"
+    },
+    {
+     "label": "Duración",
+     "detail": "Pendiente de comprobar"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "Ministerio de Cultura · Festival Perú Lee Lambayeque (2026)",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/1409834-ministerio-de-cultura-hoy-empieza-la-fiesta-del-libro-y-la-lectura-en-el-3-festival-peru-lee-lambayeque"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Reparar un visor y volver a evaluarlo». Escribe un aviso para el club de lectura con una mejora, dos resultados numéricos y la siguiente prueba de duración. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 pasos Lectura 9_de_10 Papel 0_marcas Pendiente Ensayar_el_desgaste Las_dos_condiciones_se_evalúan_juntas",
+  "iconos": [
+   "📗",
+   "📏",
+   "🔍"
+  ]
+ },
+ {
+  "id": "g07ctt07",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Una caja de cartón para una fruta de papel",
+  "title": "La huella de una fruta en el empaque",
+  "intro": "Un modelo representa solo algunas características de un objeto. Una bola liviana de papel sirve para comprobar dimensiones y espacio libre en una caja de ensayo.",
+  "sections": [
+   {
+    "title": "Punto de partida",
+    "text": "En el aula se simula una mandarina con papel limpio. Deja constancia de qué aspecto representa, por ejemplo su ancho. La resistencia a golpes de una fruta real no se deduce de este modelo."
+   },
+   {
+    "title": "Qué conviene registrar",
+    "text": "En una vista desde arriba, dibuja la mayor extensión de la bola y el contorno interior del envase. La distancia entre ambos dibujos representa espacio libre."
+   }
+  ],
+  "problem": "Una bola de 6 cm de diámetro debe tener 1 cm de holgura a cada lado al quedar centrada. ¿Qué ancho interior mínimo se requiere?",
+  "steps": [
+   "Marca el extremo izquierdo y derecho de la bola. Entre ellos hay 6 cm.",
+   "Reserva 1 cm antes del primer punto y otro después del último. La suma es 1 + 6 + 1.",
+   "Dibuja un cuadrado interior de 8 cm por lado y centra la huella circular de 6 cm."
+  ],
+  "answer": "La caja necesita 8 cm de ancho interior para este modelo. Un ensayo con papel solo comprueba el ajuste.",
+  "quiz": {
+   "q": "¿Qué puede comprobarse con una bola de papel de tamaño conocido?",
+   "options": [
+    "Si cabe con el espacio previsto",
+    "Cuántos días durará una fruta real",
+    "Su contenido de vitamina C"
+   ],
+   "correct": 0,
+   "explanation": "La muestra conserva la dimensión que interesa. La duración y la composición dependen de otras propiedades.",
+   "type": "choice",
+   "hint": "Piensa qué característica comparte con la fruta."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una muestra mide 7 cm y se pide 1 cm libre a cada lado. ¿Cuántos centímetros de ancho interior se necesitan?",
+    "answers": [
+     "9"
+    ],
+    "explanation": "Se agregan los espacios izquierdo y derecho al diámetro. Así, 1 + 7 + 1 = 9 cm.",
+    "hint": "Cuenta los dos bordes."
+   },
+   {
+    "q": "Al medir el exterior de una caja de paredes gruesas, ¿qué falta saber?",
+    "options": [
+     "El color de la fruta",
+     "Cuánto espacio útil queda por dentro",
+     "La altura del estante de la tienda"
+    ],
+    "correct": 1,
+    "explanation": "Las paredes ocupan parte de la distancia exterior. El objeto se acomoda en el espacio que queda en el interior.",
+    "type": "choice",
+    "hint": "Ubica la superficie que toca el modelo."
+   }
+  ],
+  "research": "Dibuja dos huellas circulares de distinto diámetro dentro de un cuadrado. Compara sus márgenes e indica qué no podrías deducir sobre una fruta verdadera.",
+  "diagram": {
+   "title": "La huella de una fruta en el empaque",
+   "items": [
+    {
+     "label": "Modelo",
+     "detail": "Bola de papel"
+    },
+    {
+     "label": "Dimensión",
+     "detail": "6 cm de diámetro"
+    },
+    {
+     "label": "Espacio",
+     "detail": "1 cm a cada lado"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/minam/noticias/914415-con-estas-recomendaciones-el-retorno-de-tus-hijos-a-la-escuela-sera-una-experiencia-ecoamigable",
+    "name": "MINAM · Escuela y lonchera con menos residuos (2024)"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/minam/noticias/1168738-minam-el-reciclaje-es-clave-para-conservar-el-ambiente-y-motor-del-desarrollo-sostenible-del-pais",
+    "name": "MINAM · Reciclaje y conservación del ambiente (2025)"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «La huella de una fruta en el empaque». Dibuja dos huellas circulares de distinto diámetro dentro de un cuadrado. Compara sus márgenes e indica qué no podrías deducir sobre una fruta verdadera. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 fruta 6 1 Vista_superior_de_la_muestra_centrada",
+  "iconos": [
+   "📦",
+   "🍊",
+   "📐"
+  ]
+ },
+ {
+  "id": "g07ctt08",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Una caja de cartón para una fruta de papel",
+  "title": "Desarrollo plano de una bandeja",
+  "intro": "El desarrollo plano permite prever qué se convierte en base y qué se levanta para formar las paredes. Las líneas de doblez pueden cambiar de función al girar la pieza.",
+  "sections": [
+   {
+    "title": "Decisiones de diseño",
+    "text": "Ensaya con una cruz de papel formada por una base cuadrada y cuatro alas rectangulares. Cada ala comparte con la base un lado completo. Es un modelo sin tapa ni pestañas de unión."
+   },
+   {
+    "title": "Una medida de control",
+    "text": "Comprueba la continuidad de las aristas enfrentadas. Distingue el rectángulo que contiene la plantilla del área efectiva de la cruz, donde faltan las esquinas."
+   }
+  ],
+  "problem": "Se desea una base de 8 cm por 8 cm y paredes de 3 cm de altura. ¿Qué superficie de papel forma la cruz?",
+  "steps": [
+   "La base ocupa 8 × 8 = 64 cm². Cada una de las cuatro alas ocupa 8 × 3 = 24 cm².",
+   "Las cuatro paredes requieren 4 × 24 = 96 cm². Añade la base para obtener 160 cm².",
+   "Comprueba con el cuadrado de 14 × 14 y descuenta cuatro esquinas de 3 × 3. Resulta 196 − 36 = 160 cm²."
+  ],
+  "answer": "La cruz ocupa 160 cm² antes de añadir uniones o tapa. Su ancho máximo es de 14 cm.",
+  "quiz": {
+   "q": "¿Qué parte de la plantilla queda horizontal al levantar las cuatro paredes?",
+   "options": [
+    "Dos esquinas retiradas",
+    "El cuadrado central",
+    "Solo el ala de arriba"
+   ],
+   "correct": 1,
+   "explanation": "Las cuatro alas giran alrededor de los lados del cuadrado, que funciona como base de la bandeja.",
+   "type": "choice",
+   "hint": "Busca la pieza común a las cuatro alas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una base de 10 cm por lado lleva alas de 2 cm a izquierda y derecha. ¿Cuántos centímetros abarca de extremo a extremo?",
+    "answers": [
+     "14"
+    ],
+    "explanation": "El ancho de la plantilla recorre un ala, la base y otra ala. La suma es 2 + 10 + 2 = 14 cm.",
+    "hint": "Traza una línea de lado a lado."
+   },
+   {
+    "q": "¿Por qué un cuadrado completo de 14 por 14 supera el área de la cruz del ejemplo?",
+    "options": [
+     "Le falta la base de 8 por 8",
+     "Todas las alas se miden dos veces",
+     "Contiene cuatro esquinas adicionales"
+    ],
+    "correct": 2,
+    "explanation": "Las cuatro esquinas de 3 por 3 quedan fuera de las alas y suman 36 cm² que se deben descontar.",
+    "type": "choice",
+    "hint": "Revisa las esquinas de la figura."
+   }
+  ],
+  "research": "Representa una bandeja de base rectangular en papel cuadriculado. Sombrea la base y separa los dobleces del contorno exterior usando dos tipos de línea.",
+  "diagram": {
+   "title": "Desarrollo plano de una bandeja",
+   "items": [
+    {
+     "label": "Base",
+     "detail": "64 cm²"
+    },
+    {
+     "label": "Alas",
+     "detail": "4 por 24 cm²"
+    },
+    {
+     "label": "Desarrollo",
+     "detail": "160 cm²"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/minam/noticias/914415-con-estas-recomendaciones-el-retorno-de-tus-hijos-a-la-escuela-sera-una-experiencia-ecoamigable",
+    "name": "MINAM · Escuela y lonchera con menos residuos (2024)"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/minam/noticias/1168738-minam-el-reciclaje-es-clave-para-conservar-el-ambiente-y-motor-del-desarrollo-sostenible-del-pais",
+    "name": "MINAM · Reciclaje y conservación del ambiente (2025)"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Desarrollo plano de una bandeja». Representa una bandeja de base rectangular en papel cuadriculado. Sombrea la base y separa los dobleces del contorno exterior usando dos tipos de línea. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 cruz 8 3 Las_cuatro_alas_suben_por_los_dobleces",
+  "iconos": [
+   "📦",
+   "🍊",
+   "📐"
+  ],
+  "table": {
+   "headers": [
+    "Pieza",
+    "Cantidad",
+    "Área total"
+   ],
+   "rows": [
+    [
+     "Base",
+     "1",
+     "64 cm²"
+    ],
+    [
+     "Alas",
+     "4",
+     "96 cm²"
+    ],
+    [
+     "Cruz",
+     "1",
+     "160 cm²"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07ctt09",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Una caja de cartón para una fruta de papel",
+  "title": "La dirección de los pliegues",
+  "intro": "Al plegar una lámina cambia su forma y puede cambiar su rigidez ante una fuerza en cierta dirección. La orientación de los pliegues respecto de los apoyos también influye.",
+  "sections": [
+   {
+    "title": "Cómo elegir",
+    "text": "La práctica de doblar bordes de una caja de mercado sugiere una prueba. Dos piezas de igual papel se colocan sobre el mismo espacio entre apoyos bajos, en una mesa, con fichas livianas de papel."
+   },
+   {
+    "title": "Haz una comparación justa",
+    "text": "Registra la distancia que baja el centro con la misma carga de papel. Llama a esa distancia deformación. Una deformación menor en estas condiciones indica mayor rigidez en esa dirección."
+   }
+  ],
+  "problem": "En un ensayo simulado, con tres fichas la pieza lisa baja 8 mm, la plegada a lo largo baja 3 mm y la plegada a lo ancho baja 6 mm. ¿Qué orientación probarías en la cubierta?",
+  "steps": [
+   "Revisa que el material, el largo entre apoyos y las tres fichas coincidan.",
+   "Compara las caídas del centro. La menor es 3 mm y corresponde al pliegue longitudinal.",
+   "Respecto de la pieza lisa, el centro bajó 8 − 3 = 5 mm menos. Harían falta nuevas rondas para comprobar la diferencia."
+  ],
+  "answer": "Elige el pliegue longitudinal como candidato según esta prueba. Su ventaja depende del montaje ensayado.",
+  "quiz": {
+   "q": "¿Qué observación indica mayor rigidez con la misma carga de papel?",
+   "options": [
+    "Una etiqueta más grande",
+    "Un descenso menor",
+    "Una caída mayor del centro"
+   ],
+   "correct": 1,
+   "explanation": "Una pieza rígida resiste mejor el cambio de forma. Bajo las mismas condiciones su desplazamiento será menor.",
+   "type": "choice",
+   "hint": "Compara la distancia que se deformó cada pieza."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una tira baja 9 mm y otra 4 mm. ¿Cuántos milímetros menos baja la segunda?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "La comparación usa las dos medidas en milímetros. Se calcula 9 − 4 = 5 mm.",
+    "hint": "Calcula la diferencia entre ambos descensos."
+   },
+   {
+    "q": "¿Qué cambio impediría atribuir la diferencia solo a la orientación?",
+    "options": [
+     "Usar además un papel más grueso en una pieza",
+     "Medir siempre en el centro",
+     "Usar las mismas tres fichas"
+    ],
+    "correct": 0,
+    "explanation": "El grosor también altera la respuesta al doblarse. Si cambia a la vez, se mezclan dos explicaciones.",
+    "type": "choice",
+    "hint": "Busca un segundo factor que cambie la rigidez."
+   }
+  ],
+  "research": "Pregunta por una técnica local de doblado de empaques. Propón una comparación con fichas de papel, apoyos bajos y un registro de deformación en milímetros.",
+  "diagram": {
+   "title": "La dirección de los pliegues",
+   "items": [
+    {
+     "label": "Constantes",
+     "detail": "Papel y apoyos"
+    },
+    {
+     "label": "Cambio",
+     "detail": "Dirección del pliegue"
+    },
+    {
+     "label": "Lectura",
+     "detail": "Descenso en milímetros"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/minam/noticias/914415-con-estas-recomendaciones-el-retorno-de-tus-hijos-a-la-escuela-sera-una-experiencia-ecoamigable",
+    "name": "MINAM · Escuela y lonchera con menos residuos (2024)"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/minam/noticias/1168738-minam-el-reciclaje-es-clave-para-conservar-el-ambiente-y-motor-del-desarrollo-sostenible-del-pais",
+    "name": "MINAM · Reciclaje y conservación del ambiente (2025)"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «La dirección de los pliegues». Pregunta por una técnica local de doblado de empaques. Propón una comparación con fichas de papel, apoyos bajos y un registro de deformación en milímetros. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 barras Lisa 8 A_lo_largo 3 A_lo_ancho 6 mm Descenso_del_centro_con_tres_fichas",
+  "iconos": [
+   "📦",
+   "🍊",
+   "📐"
+  ],
+  "table": {
+   "headers": [
+    "Diseño",
+    "Fichas",
+    "Descenso"
+   ],
+   "rows": [
+    [
+     "Liso",
+     "3",
+     "8 mm"
+    ],
+    [
+     "Longitudinal",
+     "3",
+     "3 mm"
+    ],
+    [
+     "Transversal",
+     "3",
+     "6 mm"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07ctt10",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Una caja de cartón para una fruta de papel",
+  "title": "Dependencias en la secuencia de armado",
+  "intro": "Algunas tareas pueden cambiar de orden y otras requieren una pieza anterior ya revisada. Ordenarlas evita rehacer uniones y permite prever el tiempo de trabajo.",
+  "sections": [
+   {
+    "title": "Antes de armar",
+    "text": "Utiliza una plantilla ya preparada y materiales de uso escolar en buen estado. Marca con lápiz, pliega sobre la mesa y aproxima los bordes con las manos. Guarda la cinta hasta comprobar el ajuste."
+   },
+   {
+    "title": "Durante el montaje",
+    "text": "Una verificación antes del cierre permite descubrir una base invertida o una pared muy corta. La supervisión del docente guía la elección de materiales y el orden seguro de trabajo."
+   }
+  ],
+  "problem": "Una persona tarda 4 minutos en revisar y marcar, 3 en plegar, 2 en comprobar con la bola y 3 en unir. ¿En qué momento puede empezar a unir?",
+  "steps": [
+   "La marca guía al pliegue, de modo que se necesitan 4 + 3 = 7 minutos hasta acabar de plegar.",
+   "La comprobación requiere todavía 2 minutos. Si el ajuste resulta correcto, a los 9 minutos se puede unir.",
+   "Añade 3 minutos para la unión. Sin correcciones ni pausas, el proceso completo toma 12 minutos."
+  ],
+  "answer": "La unión empieza al cumplirse 9 minutos y termina a los 12. Un ajuste adicional modifica el cronograma.",
+  "quiz": {
+   "q": "¿Por qué se comprueba el encaje antes de cerrar los bordes?",
+   "options": [
+    "Para omitir todas las medidas",
+    "Para corregir dobleces aún móviles",
+    "Para que el cartón se haga más grueso"
+   ],
+   "correct": 1,
+   "explanation": "La prueba permite desplazar un pliegue antes de sujetarlo de forma definitiva y evita desperdiciar cinta.",
+   "type": "choice",
+   "hint": "Piensa qué paso hace difícil un cambio."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "La estimación era de 12 minutos y una corrección tomó 4 minutos más. ¿Cuántos minutos duró el proceso?",
+    "answers": [
+     "16"
+    ],
+    "explanation": "La corrección es un trabajo adicional. En total transcurren 12 + 4 = 16 minutos.",
+    "hint": "Añade la demora a lo previsto."
+   },
+   {
+    "q": "¿Qué material conviene elegir para la maqueta de mesa?",
+    "options": [
+     "Cartulina limpia con bordes lisos",
+     "Un envase con residuos en su interior",
+     "Cartón húmedo con grapas expuestas"
+    ],
+    "correct": 0,
+    "explanation": "Una cartulina limpia y sin puntas permite plegar la maqueta con menor riesgo para las manos y el material de lectura.",
+    "type": "choice",
+    "hint": "Inspecciona limpieza y bordes."
+   }
+  ],
+  "research": "Prepara un cronograma de una bandeja a partir de piezas ya listas. Señala en qué paso conviene detenerse si las dos paredes no coinciden.",
+  "diagram": {
+   "title": "Dependencias en la secuencia de armado",
+   "items": [
+    {
+     "label": "Marcar y plegar",
+     "detail": "7 min"
+    },
+    {
+     "label": "Probar encaje",
+     "detail": "2 min más"
+    },
+    {
+     "label": "Fijar",
+     "detail": "3 min más"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/minam/noticias/914415-con-estas-recomendaciones-el-retorno-de-tus-hijos-a-la-escuela-sera-una-experiencia-ecoamigable",
+    "name": "MINAM · Escuela y lonchera con menos residuos (2024)"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/minam/noticias/1168738-minam-el-reciclaje-es-clave-para-conservar-el-ambiente-y-motor-del-desarrollo-sostenible-del-pais",
+    "name": "MINAM · Reciclaje y conservación del ambiente (2025)"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Dependencias en la secuencia de armado». Prepara un cronograma de una bandeja a partir de piezas ya listas. Señala en qué paso conviene detenerse si las dos paredes no coinciden. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 tiempo Marcar 4 Plegar 3 Revisar 2 Unir 3 Tiempo_acumulado_sin_pausas",
+  "iconos": [
+   "📦",
+   "🍊",
+   "📐"
+  ]
+ },
+ {
+  "id": "g07ctt11",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Una caja de cartón para una fruta de papel",
+  "title": "Costo de una tanda de empaques",
+  "intro": "Un presupuesto distingue insumos que se consumen por unidad y gastos compartidos. Las compras por paquetes completos pueden dejar material para una tanda futura.",
+  "sections": [
+   {
+    "title": "Verifica el resultado",
+    "text": "Haz la lista de cantidades antes de sumar soles. Si las unidades de venta son paquetes, compara lo necesario con el rendimiento de cada paquete y redondea hacia arriba si falta material."
+   },
+   {
+    "title": "Cómo interpretar los datos",
+    "text": "Registra el dinero que hay que desembolsar y los sobrantes utilizables. El material recuperado puede costar cero soles en caja y aun así requerir tiempo de preparación."
+   }
+  ],
+  "problem": "Cinco maquetas requieren dos tiras de cinta cada una. Una bolsita trae cuatro tiras y cuesta S/ 2. El cartón recuperado no requiere compra. ¿Alcanzan S/ 5?",
+  "steps": [
+   "Se necesitan 5 × 2 = 10 tiras. Dos bolsitas solo ofrecen 8, así que hay que comprar tres.",
+   "Tres bolsitas cuestan 3 × 2 = S/ 6 y contienen 12 tiras. Sobran dos para otro uso.",
+   "Compara los 6 soles con los 5 disponibles. Antes de comprar, busca dos tiras reutilizables aptas o ajusta la cantidad de maquetas."
+  ],
+  "answer": "Falta S/ 1 para la compra completa si se parte sin materiales de reserva.",
+  "quiz": {
+   "q": "Si hay dos tiras aptas disponibles al inicio, ¿cuántos paquetes deben comprarse para las diez tiras?",
+   "options": [
+    "Tres paquetes",
+    "Un paquete",
+    "Dos paquetes"
+   ],
+   "correct": 2,
+   "explanation": "Con las dos tiras guardadas faltan ocho, que se cubren exactamente con dos paquetes de cuatro.",
+   "type": "choice",
+   "hint": "Descuenta primero la reserva."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un taller necesita 17 tiras y cada paquete trae 5. ¿Cuántos paquetes completos debe conseguir como mínimo?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "Tres paquetes ofrecen quince tiras. La cuarta bolsa permite llegar a veinte y cubrir el pedido.",
+    "hint": "Comprueba si tres paquetes alcanzan."
+   },
+   {
+    "q": "¿Qué dato conviene informar además del precio del cartón recuperado?",
+    "options": [
+     "El nombre de cada comprador anterior",
+     "El color de la moneda",
+     "El tiempo de seleccionar y preparar las piezas"
+    ],
+    "correct": 2,
+    "explanation": "Seleccionar, revisar y marcar ocupa tiempo aunque el cartón se haya conseguido sin hacer un pago.",
+    "type": "choice",
+    "hint": "Piensa en el trabajo previo al armado."
+   }
+  ],
+  "research": "Cotiza con precios ficticios una tanda para seis compañeros. Separa el dinero necesario, el tiempo y el sobrante que podría aprovecharse en otro proyecto.",
+  "diagram": {
+   "title": "Costo de una tanda de empaques",
+   "items": [
+    {
+     "label": "Pedido",
+     "detail": "10 tiras"
+    },
+    {
+     "label": "Compra",
+     "detail": "3 paquetes completos"
+    },
+    {
+     "label": "Pago",
+     "detail": "S/ 6"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/minam/noticias/914415-con-estas-recomendaciones-el-retorno-de-tus-hijos-a-la-escuela-sera-una-experiencia-ecoamigable",
+    "name": "MINAM · Escuela y lonchera con menos residuos (2024)"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/minam/noticias/1168738-minam-el-reciclaje-es-clave-para-conservar-el-ambiente-y-motor-del-desarrollo-sostenible-del-pais",
+    "name": "MINAM · Reciclaje y conservación del ambiente (2025)"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Costo de una tanda de empaques». Cotiza con precios ficticios una tanda para seis compañeros. Separa el dinero necesario, el tiempo y el sobrante que podría aprovecharse en otro proyecto. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 paquetes 3 4 10 Diez_tiras_necesarias_y_dos_en_reserva",
+  "iconos": [
+   "📦",
+   "🍊",
+   "📐"
+  ]
+ },
+ {
+  "id": "g07ctt12",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Una caja de cartón para una fruta de papel",
+  "title": "¿Cambiar la tapa o la caja completa?",
+  "intro": "Comparar una reparación con un reemplazo exige definir qué servicio debe cumplir la caja. Un diseño que gasta poco material pierde utilidad si deja de proteger el modelo demasiado pronto.",
+  "sections": [
+   {
+    "title": "Evalúa el impacto",
+    "text": "Mide el consumo de cartón nuevo para mantener la misma cantidad de cajas utilizables durante igual periodo. Incluye también lo que hubo que descartar al corregir errores."
+   },
+   {
+    "title": "Hasta dónde llega la evidencia",
+    "text": "Para decidir qué hacer con las piezas recuperadas, verifica su limpieza, el estado de los pliegues y las opciones locales de segregación. Evita prometer reciclaje sin conocer su destino."
+   }
+  ],
+  "problem": "Después de una semana, dos tapas fallan y las bases están bien. Una tapa usa 60 cm² y la caja completa 220 cm². ¿Cuánto cartón nuevo se evita si se reparan ambas?",
+  "steps": [
+   "Dos reemplazos completos requieren 2 × 220 = 440 cm².",
+   "Cambiar dos tapas requiere 2 × 60 = 120 cm² si las uniones siguen sirviendo.",
+   "La diferencia es 440 − 120 = 320 cm². Falta repetir el ensayo de encaje y apertura con las tapas nuevas."
+  ],
+  "answer": "En la reparación inmediata se evitan 320 cm² de cartón nuevo. La duración futura sigue en evaluación.",
+  "quiz": {
+   "q": "Una base está rota y ya no sostiene la muestra. ¿Qué corresponde hacer?",
+   "options": [
+    "Revisar su reparación antes de volver a usarla",
+    "Contarla como si funcionara",
+    "Cambiar solo su etiqueta"
+   ],
+   "correct": 0,
+   "explanation": "La tapa nueva no resuelve la pérdida de apoyo de la base. Debe verificarse la función de cada parte.",
+   "type": "choice",
+   "hint": "Identifica la pieza que debe sostener el modelo."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Tres tapas consumen 50 cm² cada una. ¿Cuántos centímetros cuadrados consumen juntas?",
+    "answers": [
+     "150"
+    ],
+    "explanation": "Las tres piezas iguales requieren 3 × 50 = 150 cm² en total.",
+    "hint": "Multiplica el área por el número de tapas."
+   },
+   {
+    "q": "¿Qué registro ayudaría a comparar duración además de material?",
+    "options": [
+     "Solo el precio del primer día",
+     "El tono elegido para el título",
+     "Aperturas completadas hasta que falle la unión"
+    ],
+    "correct": 2,
+    "explanation": "Contar aperturas hasta una falla relaciona el servicio prestado con el material que se usó para conseguirlo.",
+    "type": "choice",
+    "hint": "Necesitas una medida de uso repetido."
+   }
+  ],
+  "research": "Elabora un informe breve con dos opciones de reparación, el área que consume cada una y la prueba que exigirías para aceptar la alternativa.",
+  "diagram": {
+   "title": "¿Cambiar la tapa o la caja completa?",
+   "items": [
+    {
+     "label": "Inspección",
+     "detail": "Dos bases útiles"
+    },
+    {
+     "label": "Intervención",
+     "detail": "Dos tapas nuevas"
+    },
+    {
+     "label": "Seguimiento",
+     "detail": "Ensayar nueva apertura"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/minam/noticias/914415-con-estas-recomendaciones-el-retorno-de-tus-hijos-a-la-escuela-sera-una-experiencia-ecoamigable",
+    "name": "MINAM · Escuela y lonchera con menos residuos (2024)"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/minam/noticias/1168738-minam-el-reciclaje-es-clave-para-conservar-el-ambiente-y-motor-del-desarrollo-sostenible-del-pais",
+    "name": "MINAM · Reciclaje y conservación del ambiente (2025)"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «¿Cambiar la tapa o la caja completa?». Elabora un informe breve con dos opciones de reparación, el área que consume cada una y la prueba que exigirías para aceptar la alternativa. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 pasos Reemplazar 440_cm² Reparar 120_cm² Diferencia 320_cm² Dos_bases_siguen_en_buen_estado",
+  "iconos": [
+   "📦",
+   "🍊",
+   "📐"
+  ]
+ },
+ {
+  "id": "g07ctt13",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un tablero que representa el reparto de agua",
+  "title": "Entradas y salidas en el croquis de un canal",
+  "intro": "Un diagrama de flujo representa el recorrido de una cantidad mediante flechas. En un tablero se pueden usar fichas azules para simular un turno de reparto sin gastar agua.",
+  "sections": [
+   {
+    "title": "Punto de partida",
+    "text": "Los turnos de riego sugieren distinguir el punto de entrada, las derivaciones y el final del tramo. El reto escolar es que se entienda dónde se contó cada ficha. Las cantidades de esta serie son ficticias."
+   },
+   {
+    "title": "Qué conviene registrar",
+    "text": "Asigna una unidad por ficha y delimita un único turno. Si una ficha cruza dos puntos, evita sumarla dos veces al calcular el total que salió de todo el sistema."
+   }
+  ],
+  "problem": "Entran 30 fichas a un tablero vacío. Una rama entrega 12 y otra 15. Al cierre quedan 3 dentro. ¿Se ha explicado el destino de todas?",
+  "steps": [
+   "Ubica el inicio antes de la separación y las dos salidas después de ella.",
+   "Se entregan 12 + 15 = 27 fichas en total. Las tres restantes se observan aún en el canal.",
+   "Comprueba la igualdad 30 = 27 + 3. Si se omite lo almacenado aparecería una diferencia ficticia."
+  ],
+  "answer": "Sí. Se explica el total con 27 fichas entregadas y 3 que quedaron en el tablero.",
+  "quiz": {
+   "q": "¿Por qué conviene indicar el final de un turno?",
+   "options": [
+    "Permite saber cuándo contar las fichas que quedan",
+    "Hace crecer la cantidad de fichas",
+    "Convierte el croquis en un plano a escala"
+   ],
+   "correct": 0,
+   "explanation": "Con un instante de corte común se pueden comparar entradas, salidas y existencias del mismo periodo.",
+   "type": "choice",
+   "hint": "Ubica el momento del recuento."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Entran 24 fichas y salen 10 por cada una de dos ramas. Si no faltan fichas, ¿cuántas quedan dentro?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "Las ramas suman 20 salidas. De 24 entradas se restan 20 y quedan 4 en el tablero.",
+    "hint": "Suma las dos salidas antes de restar."
+   },
+   {
+    "q": "Una ficha pasa por el inicio y luego por la salida A. ¿Cuántas veces se cuenta como entrega?",
+    "options": [
+     "Dos",
+     "Una",
+     "Ninguna"
+    ],
+    "correct": 1,
+    "explanation": "El paso por la entrada se usa para el balance inicial. Solo al cruzar la salida A se registra como entrega.",
+    "type": "choice",
+    "hint": "Distingue el ingreso de la entrega."
+   }
+  ],
+  "research": "Dibuja un tablero con dos derivaciones y una zona de espera. Escribe la regla que evita duplicar fichas y comprueba un turno con veinte unidades.",
+  "diagram": {
+   "title": "Entradas y salidas en el croquis de un canal",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "30 fichas"
+    },
+    {
+     "label": "Entregas",
+     "detail": "12 y 15"
+    },
+    {
+     "label": "Dentro",
+     "detail": "3 al cierre"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/midagri/noticias/1481488-midagri-y-juntas-de-usuarios-impulsan-mejoras-en-canales-y-sistemas-de-riego-con-una-inversion-prevista-de-s-150-millones",
+    "name": "MIDAGRI · Canales y sistemas de riego (2026)"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/sunass/noticias/1491684-sunass-evita-fugas-del-agua-potable-antes-de-viajar-cano-malogrado-puede-desperdiciar-22-mil-litros-al-mes",
+    "name": "Sunass · Prevención de fugas de agua potable (2026)"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Entradas y salidas en el croquis de un canal». Dibuja un tablero con dos derivaciones y una zona de espera. Escribe la regla que evita duplicar fichas y comprueba un turno con veinte unidades. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 canal 30 12 15 3 Seguimiento_de_un_turno_completo",
+  "iconos": [
+   "💧",
+   "📝",
+   "📊"
+  ]
+ },
+ {
+  "id": "g07ctt14",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un tablero que representa el reparto de agua",
+  "title": "Escala graduada para contar grupos de fichas",
+  "intro": "Una escala convierte una posición en una lectura. Importa saber cuánto representa cada intervalo, en especial cuando hay marcas sin número.",
+  "sections": [
+   {
+    "title": "Decisiones de diseño",
+    "text": "En una banda de papel fija posiciones igualmente espaciadas y decide cuántas fichas representa cada espacio. Escribe el cero, dos referencias numéricas y la unidad en la leyenda."
+   },
+   {
+    "title": "Una medida de control",
+    "text": "Intercambia la banda con alguien y compara la lectura de una marca intermedia. Si hay diferencias, revisa si contaron espacios o líneas y si reconocieron la unidad."
+   }
+  ],
+  "problem": "Entre 0 y 20 hay cinco intervalos iguales. ¿Qué número se escribe en la tercera marca después de cero?",
+  "steps": [
+   "Calcula cuánto aumenta el valor total. Desde 0 hasta 20 hay veinte unidades.",
+   "Divide 20 entre los cinco intervalos. Cada uno vale 4 fichas, aunque veas seis rayas en total.",
+   "Avanza tres intervalos desde cero. Las marcas sucesivas indican 4, 8 y 12."
+  ],
+  "answer": "La tercera marca después del cero representa 12 fichas.",
+  "quiz": {
+   "q": "¿Cuántas rayas limitan cinco espacios seguidos en una escala recta?",
+   "options": [
+    "Cuatro",
+    "Cinco",
+    "Seis"
+   ],
+   "correct": 2,
+   "explanation": "Hace falta una marca de inicio y luego una nueva por cada espacio. Con cinco espacios hay seis marcas.",
+   "type": "choice",
+   "hint": "Cuenta también la marca cero."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una banda va de 0 a 30 en seis intervalos iguales. ¿Qué valor tiene cada intervalo?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "La diferencia de los extremos se distribuye en seis pasos. Por eso 30 dividido entre 6 es 5.",
+    "hint": "Divide el recorrido por el número de espacios."
+   },
+   {
+    "q": "¿Qué leyenda evita confundir el conteo de fichas con una medición real de agua?",
+    "options": [
+     "Cantidad exacta de agua del distrito",
+     "Cada espacio equivale a cuatro fichas del modelo",
+     "Lectura sin unidad"
+    ],
+    "correct": 1,
+    "explanation": "Indicar la unidad del modelo comunica qué se contó y evita extrapolar una escala de aula a un caudal real.",
+    "type": "choice",
+    "hint": "Identifica qué se está midiendo en el tablero."
+   }
+  ],
+  "research": "Construye en papel una banda que indique de 0 a 36 fichas en nueve pasos. Pon a prueba su lectura en dos marcas sin rotular.",
+  "diagram": {
+   "title": "Escala graduada para contar grupos de fichas",
+   "items": [
+    {
+     "label": "Extremos",
+     "detail": "0 y 20"
+    },
+    {
+     "label": "Un intervalo",
+     "detail": "4 fichas"
+    },
+    {
+     "label": "Tercera marca",
+     "detail": "3 por 4"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/midagri/noticias/1481488-midagri-y-juntas-de-usuarios-impulsan-mejoras-en-canales-y-sistemas-de-riego-con-una-inversion-prevista-de-s-150-millones",
+    "name": "MIDAGRI · Canales y sistemas de riego (2026)"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/sunass/noticias/1491684-sunass-evita-fugas-del-agua-potable-antes-de-viajar-cano-malogrado-puede-desperdiciar-22-mil-litros-al-mes",
+    "name": "Sunass · Prevención de fugas de agua potable (2026)"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Escala graduada para contar grupos de fichas». Construye en papel una banda que indique de 0 a 36 fichas en nueve pasos. Pon a prueba su lectura en dos marcas sin rotular. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 escala 5 4 3 Cinco_intervalos_y_seis_marcas",
+  "iconos": [
+   "💧",
+   "📝",
+   "📊"
+  ]
+ },
+ {
+  "id": "g07ctt15",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un tablero que representa el reparto de agua",
+  "title": "Regla de reparto y bifurcación",
+  "intro": "Una regla de reparto define la proporción que recibirá cada rama. Al representarla con fichas se puede examinar si quien maneja el tablero entiende el criterio acordado.",
+  "sections": [
+   {
+    "title": "Cómo elegir",
+    "text": "Para un reparto de dos a uno usa ciclos de tres fichas. Dos van a la primera rama y la siguiente a la segunda. Marca los grupos completos y reserva aparte cualquier resto."
+   },
+   {
+    "title": "Haz una comparación justa",
+    "text": "El tablero explica una regla hipotética. Un acuerdo real de riego necesita información, normas y participación de los usuarios de agua de la zona."
+   }
+  ],
+  "problem": "Un turno simulado envía 18 fichas y se requieren dos a la rama A por cada una a B. ¿Cómo se configura la tarjeta de reparto?",
+  "steps": [
+   "Dibuja una tarjeta de tres posiciones con la secuencia A, A y B.",
+   "Las 18 fichas forman 18 ÷ 3 = 6 ciclos. En cada ciclo se envían dos a A y una a B.",
+   "Calcula A = 6 × 2 = 12 y B = 6 × 1 = 6. Comprueba la suma 12 + 6 = 18."
+  ],
+  "answer": "La tarjeta se repite seis veces. La primera rama recibe doce fichas y la segunda seis.",
+  "quiz": {
+   "q": "¿Qué tarjeta conserva una proporción de dos fichas para A por cada una para B?",
+   "options": [
+    "A, B",
+    "B, B, A",
+    "A, B, A"
+   ],
+   "correct": 2,
+   "explanation": "En cada ciclo A aparece dos veces y B una. El orden interior puede variar si se conserva el conteo al cerrar el ciclo.",
+   "type": "choice",
+   "hint": "Cuenta las letras de un ciclo completo."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En 21 fichas repartidas en proporción 2 a 1, ¿cuántas recibe la rama de menor cantidad?",
+    "answers": [
+     "7"
+    ],
+    "explanation": "Hay 21 ÷ 3 = 7 ciclos. La rama pequeña recibe una por cada ciclo completo.",
+    "hint": "Forma grupos de tres."
+   },
+   {
+    "q": "Si quedan dos fichas tras los ciclos completos y la regla solo describe ciclos enteros, ¿qué procede?",
+    "options": [
+     "Separarlas y acordar cómo tratar el resto",
+     "Iniciar un ciclo y anotarlo como completo",
+     "Anotarlas como si nunca hubieran entrado"
+    ],
+    "correct": 0,
+    "explanation": "El criterio inicial no determina el destino del sobrante. Reservarlo permite conservar el total y discutir otra regla.",
+    "type": "choice",
+    "hint": "Revisa qué casos cubre el acuerdo."
+   }
+  ],
+  "research": "Diseña una tarjeta para una proporción de tres a dos. Ensaya con veinte fichas y luego con veintidós, anotando qué falta decidir al final.",
+  "diagram": {
+   "title": "Regla de reparto y bifurcación",
+   "items": [
+    {
+     "label": "Patrón",
+     "detail": "A, A, B"
+    },
+    {
+     "label": "Repeticiones",
+     "detail": "Seis ciclos"
+    },
+    {
+     "label": "Control",
+     "detail": "12 más 6 es 18"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/midagri/noticias/1481488-midagri-y-juntas-de-usuarios-impulsan-mejoras-en-canales-y-sistemas-de-riego-con-una-inversion-prevista-de-s-150-millones",
+    "name": "MIDAGRI · Canales y sistemas de riego (2026)"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/sunass/noticias/1491684-sunass-evita-fugas-del-agua-potable-antes-de-viajar-cano-malogrado-puede-desperdiciar-22-mil-litros-al-mes",
+    "name": "Sunass · Prevención de fugas de agua potable (2026)"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Regla de reparto y bifurcación». Diseña una tarjeta para una proporción de tres a dos. Ensaya con veinte fichas y luego con veintidós, anotando qué falta decidir al final. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 ciclo 6 A A B Un_ciclo_agrupa_tres_fichas",
+  "iconos": [
+   "💧",
+   "📝",
+   "📊"
+  ]
+ },
+ {
+  "id": "g07ctt16",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un tablero que representa el reparto de agua",
+  "title": "Un registro para descubrir diferencias",
+  "intro": "Una diferencia en las cuentas es una señal que pide revisión. Puede deberse a un elemento omitido, a una lectura doble o a una salida sin marcar.",
+  "sections": [
+   {
+    "title": "Antes de armar",
+    "text": "Marca cada entrada en una columna y las entregas de cada rama en otras dos. Añade una columna para lo que permanece dentro del tablero. Parte de un tablero vacío en cada ronda."
+   },
+   {
+    "title": "Durante el montaje",
+    "text": "Si las cantidades no cuadran, repite el conteo con otra persona. En un sistema real, una sospecha de fuga corresponde a los responsables del servicio. El tablero solo simula registros."
+   }
+  ],
+  "problem": "En una ronda se anotan 40 entradas, salidas de 16 y 19, y 3 dentro. ¿Cuánto queda sin explicar y dónde empezar a revisar?",
+  "steps": [
+   "Suma lo observado al cierre. Hay 16 + 19 + 3 = 38 fichas localizadas.",
+   "Resta ese total a las 40 entradas. Quedan 2 fichas por explicar.",
+   "Contrasta la hoja con el tablero y pide un recuento independiente. Si se omitieron dos fichas en la segunda salida, su valor corregido sería 21."
+  ],
+  "answer": "La diferencia inicial es de dos fichas. Una omisión es una hipótesis que debe comprobarse.",
+  "quiz": {
+   "q": "¿Qué afirmación se puede sostener con la primera cuenta?",
+   "options": [
+    "La rama A recibió exactamente dos de más",
+    "Se probó una fuga real en el barrio",
+    "Dos fichas todavía no están explicadas"
+   ],
+   "correct": 2,
+   "explanation": "La resta detecta una diferencia. Para identificar una causa se necesitan comprobaciones adicionales.",
+   "type": "choice",
+   "hint": "Distingue el resultado numérico de su causa."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Entran 32 fichas. Las salidas son 14 y 13, y quedan 4 dentro. ¿Cuántas están sin explicar?",
+    "answers": [
+     "1"
+    ],
+    "explanation": "El recuento suma 14 + 13 + 4 = 31. La diferencia con 32 es una ficha.",
+    "hint": "Incluye lo que quedó dentro."
+   },
+   {
+    "q": "Si la segunda salida del ejemplo fue 21 y se anotó 19, ¿qué cambio corrige el registro?",
+    "options": [
+     "Reducir la otra salida en dos",
+     "Anotar 21 y explicar la corrección",
+     "Borrar todas las entradas"
+    ],
+    "correct": 1,
+    "explanation": "El ajuste documenta el recuento y permite verificar que 16 + 21 + 3 = 40 fichas.",
+    "type": "choice",
+    "hint": "Conserva el origen de la corrección."
+   }
+  ],
+  "research": "Escribe dos rondas, una equilibrada y otra con un error deliberado de anotación. Diseña una verificación independiente sin mirar la respuesta.",
+  "diagram": {
+   "title": "Un registro para descubrir diferencias",
+   "items": [
+    {
+     "label": "Ingresan",
+     "detail": "40 fichas"
+    },
+    {
+     "label": "Se explican",
+     "detail": "38 fichas"
+    },
+    {
+     "label": "Revisión",
+     "detail": "Dos por ubicar"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/midagri/noticias/1481488-midagri-y-juntas-de-usuarios-impulsan-mejoras-en-canales-y-sistemas-de-riego-con-una-inversion-prevista-de-s-150-millones",
+    "name": "MIDAGRI · Canales y sistemas de riego (2026)"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/sunass/noticias/1491684-sunass-evita-fugas-del-agua-potable-antes-de-viajar-cano-malogrado-puede-desperdiciar-22-mil-litros-al-mes",
+    "name": "Sunass · Prevención de fugas de agua potable (2026)"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Un registro para descubrir diferencias». Escribe dos rondas, una equilibrada y otra con un error deliberado de anotación. Diseña una verificación independiente sin mirar la respuesta. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 canal 40 16 19 3 Localiza_la_diferencia_entre_ingreso_y_recuento",
+  "iconos": [
+   "💧",
+   "📝",
+   "📊"
+  ],
+  "table": {
+   "headers": [
+    "Registro",
+    "Ingreso",
+    "A",
+    "B",
+    "Dentro"
+   ],
+   "rows": [
+    [
+     "Inicial",
+     "40",
+     "16",
+     "19",
+     "3"
+    ],
+    [
+     "Si se confirma",
+     "40",
+     "16",
+     "21",
+     "3"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07ctt17",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un tablero que representa el reparto de agua",
+  "title": "Repeticiones y tolerancia de un indicador",
+  "intro": "Una tolerancia fija el desvío aceptable de una lectura respecto del valor de referencia. Se define antes del ensayo según el uso del indicador.",
+  "sections": [
+   {
+    "title": "Verifica el resultado",
+    "text": "Para un tablero de práctica se permite una ficha de diferencia en cualquier dirección. La distancia al valor de referencia se mide sin signo. Anota tanto los excesos como los defectos."
+   },
+   {
+    "title": "Cómo interpretar los datos",
+    "text": "Un promedio cercano al objetivo puede esconder errores grandes que se compensan. Si la condición debe cumplirse en cada ronda, revisa las observaciones una por una."
+   }
+  ],
+  "problem": "Se colocan 20 fichas contadas y el indicador marca 19, 22 y 19 en tres pruebas. Se permite como máximo una ficha de error por ronda. ¿Pasa la prueba?",
+  "steps": [
+   "Las distancias al 20 son 1, 2 y 1. La primera y tercera están en el límite permitido.",
+   "La segunda lectura se aleja dos fichas y supera la tolerancia.",
+   "Aunque el promedio es (19 + 22 + 19) ÷ 3 = 20, el objetivo se aplicaba a cada ensayo."
+  ],
+  "answer": "El indicador falla en la segunda ronda. Revisa la separación de las marcas y vuelve a comprobar las tres lecturas.",
+  "quiz": {
+   "q": "Con referencia 20 y tolerancia de una ficha, ¿qué intervalo se acepta?",
+   "options": [
+    "Solo de 20 a 21",
+    "Desde 18 hasta 22",
+    "Desde 19 hasta 21"
+   ],
+   "correct": 2,
+   "explanation": "Se admite una ficha menos o más que la referencia. Los dos extremos, 19 y 21, se incluyen.",
+   "type": "choice",
+   "hint": "Aplica el margen en las dos direcciones."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un indicador muestra 27 y la referencia es 24. ¿Cuántas fichas mide el error absoluto?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "La distancia entre 27 y 24 es 3. El error absoluto indica tamaño sin distinguir el sentido.",
+    "hint": "Calcula la distancia entre las lecturas."
+   },
+   {
+    "q": "¿Por qué conviene conservar todas las rondas?",
+    "options": [
+     "Un valor grande siempre mejora el indicador",
+     "El promedio puede ocultar una lectura fuera del límite",
+     "La referencia cambia en cada suma"
+    ],
+    "correct": 1,
+    "explanation": "Los errores a favor y en contra pueden compensarse al calcular el promedio. Ver cada dato permite evaluar el requisito individual.",
+    "type": "choice",
+    "hint": "Compara promediar con evaluar una ronda."
+   }
+  ],
+  "research": "Prepara dos listas de cuatro lecturas con promedio 10. Haz que una cumpla una tolerancia de una unidad en todas las rondas y la otra falle.",
+  "diagram": {
+   "title": "Repeticiones y tolerancia de un indicador",
+   "items": [
+    {
+     "label": "Referencia",
+     "detail": "20 fichas"
+    },
+    {
+     "label": "Margen",
+     "detail": "Una ficha por ensayo"
+    },
+    {
+     "label": "Segunda ronda",
+     "detail": "Dos de exceso"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/midagri/noticias/1481488-midagri-y-juntas-de-usuarios-impulsan-mejoras-en-canales-y-sistemas-de-riego-con-una-inversion-prevista-de-s-150-millones",
+    "name": "MIDAGRI · Canales y sistemas de riego (2026)"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/sunass/noticias/1491684-sunass-evita-fugas-del-agua-potable-antes-de-viajar-cano-malogrado-puede-desperdiciar-22-mil-litros-al-mes",
+    "name": "Sunass · Prevención de fugas de agua potable (2026)"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Repeticiones y tolerancia de un indicador». Prepara dos listas de cuatro lecturas con promedio 10. Haz que una cumpla una tolerancia de una unidad en todas las rondas y la otra falle. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 regla 19 22 19 20 Compara_cada_lectura_con_20_fichas",
+  "iconos": [
+   "💧",
+   "📝",
+   "📊"
+  ],
+  "table": {
+   "headers": [
+    "Ronda",
+    "Lectura",
+    "Error absoluto"
+   ],
+   "rows": [
+    [
+     "1",
+     "19",
+     "1"
+    ],
+    [
+     "2",
+     "22",
+     "2"
+    ],
+    [
+     "3",
+     "19",
+     "1"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07ctt18",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un tablero que representa el reparto de agua",
+  "title": "Señal para pedir una revisión del tablero",
+  "intro": "Un aviso útil identifica qué ocurrió, qué dato lo sustenta y a quién corresponde revisar. La señal tiene que ser comprensible incluso cuando no se reconocen los colores.",
+  "sections": [
+   {
+    "title": "Evalúa el impacto",
+    "text": "En el modelo, una tarjeta con una marca de verificación indica cuenta completa y otra con signo de pregunta pide recuento. Añade texto para que el símbolo no quede abierto a interpretaciones."
+   },
+   {
+    "title": "Hasta dónde llega la evidencia",
+    "text": "Mide aciertos antes y después del cambio con casos de dificultad similar. Una mejora de interpretación no demuestra por sí misma ahorro de agua en una comunidad."
+   }
+  ],
+  "problem": "De diez registros, seis se clasifican correctamente con luces de color dibujadas. Con texto e iconos se clasifican nueve. ¿Qué resultado se comunicaría?",
+  "steps": [
+   "Expresa los dos totales sobre diez registros comparables. Se pasa de 6 a 9 aciertos.",
+   "Calcula 9 − 6 = 3 aciertos adicionales. Hay todavía una clasificación equivocada.",
+   "Muestra el registro que generó dudas y prueba una indicación más precisa. Conserva la alerta como solicitud de revisión."
+  ],
+  "answer": "La segunda versión permitió tres clasificaciones correctas más en esta simulación. Falta observar si el resultado se repite.",
+  "quiz": {
+   "q": "¿Qué mensaje es más apropiado ante una cuenta que no cierra?",
+   "options": [
+    "Todo funciona perfectamente",
+    "Se demostró que alguien desperdicia agua",
+    "Revisar el conteo de este turno"
+   ],
+   "correct": 2,
+   "explanation": "La señal debe orientar una acción respaldada por el dato. Una cuenta incompleta pide verificar y aún no señala una causa.",
+   "type": "choice",
+   "hint": "Piensa en lo que puede hacer quien recibe el aviso."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Con 12 registros y 10 clasificados correctamente, ¿cuántos necesitan corrección?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "El total se divide en aciertos y errores. De doce se descuentan diez y quedan dos.",
+    "hint": "Usa el total ensayado."
+   },
+   {
+    "q": "¿Qué conclusión excede los resultados del ensayo de tarjetas?",
+    "options": [
+     "Se clasificaron nueve registros con acierto",
+     "Quedó un caso por revisar",
+     "Se ahorraron litros de agua en la ciudad"
+    ],
+    "correct": 2,
+    "explanation": "El ensayo midió la comprensión de un aviso en un modelo. La cantidad real de agua requiere datos de otro tipo.",
+    "type": "choice",
+    "hint": "Comprueba qué se llegó a medir."
+   }
+  ],
+  "research": "Haz dos tarjetas con símbolos y palabras. Define un conjunto de registros de prueba y redacta un informe que distinga una mejora en la lectura de un efecto real sobre el agua.",
+  "diagram": {
+   "title": "Señal para pedir una revisión del tablero",
+   "items": [
+    {
+     "label": "Observación",
+     "detail": "Diez casos"
+    },
+    {
+     "label": "Resultado",
+     "detail": "Tres aciertos más"
+    },
+    {
+     "label": "Límite",
+     "detail": "Simulación de aula"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/midagri/noticias/1481488-midagri-y-juntas-de-usuarios-impulsan-mejoras-en-canales-y-sistemas-de-riego-con-una-inversion-prevista-de-s-150-millones",
+    "name": "MIDAGRI · Canales y sistemas de riego (2026)"
+   },
+   {
+    "url": "https://www.gob.pe/institucion/sunass/noticias/1491684-sunass-evita-fugas-del-agua-potable-antes-de-viajar-cano-malogrado-puede-desperdiciar-22-mil-litros-al-mes",
+    "name": "Sunass · Prevención de fugas de agua potable (2026)"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Señal para pedir una revisión del tablero». Haz dos tarjetas con símbolos y palabras. Define un conjunto de registros de prueba y redacta un informe que distinga una mejora en la lectura de un efecto real sobre el agua. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 ruta Registro 10_casos Primera 6_aciertos Segunda 9_aciertos Una_alerta_pide_verificar_el_registro",
+  "iconos": [
+   "💧",
+   "📝",
+   "📊"
+  ]
+ },
+ {
+  "id": "g07ctt19",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Sombra en el patio a escala",
+  "title": "De una queja sobre el patio a un requisito",
+  "intro": "Para diseñar una zona de sombra hay que precisar qué lugar se quiere cubrir, a qué hora y con qué criterio se decidirá si se logró. La actividad se realiza en un plano de mesa.",
+  "sections": [
+   {
+    "title": "Punto de partida",
+    "text": "Un mapa del patio permite ubicar la espera de estudiantes y los espacios que se deben mantener libres. Se pueden usar croquis o fotos ya tomadas por adultos, sin pedir a nadie que se exponga al sol."
+   },
+   {
+    "title": "Qué conviene registrar",
+    "text": "En la maqueta cada casilla representa una parte igual de la zona de espera. Define cuántas deben quedar completamente sombreadas en la proyección del horario elegido."
+   }
+  ],
+  "problem": "La zona de espera ocupa 20 casillas y se pide cubrir por completo al menos tres cuartas partes a la hora del recreo. ¿Cuántas se requieren?",
+  "steps": [
+   "Identifica la zona de interés. Son veinte casillas de la espera, no todas las del patio.",
+   "Divide 20 entre cuatro para saber cuánto es un cuarto. Resultan 5 casillas.",
+   "Toma tres grupos de cinco. Son 15 casillas que deben quedar enteras dentro de la proyección."
+  ],
+  "answer": "El mínimo son 15 casillas completas en ese horario. También hay que mantener libre la ruta de paso.",
+  "quiz": {
+   "q": "¿Qué dato convierte la idea de dar más sombra en una meta comprobable?",
+   "options": [
+    "Cubrir 15 de 20 casillas a la hora acordada",
+    "Hacer algo vistoso cuanto antes",
+    "Que el patio parezca agradable"
+   ],
+   "correct": 0,
+   "explanation": "Una cantidad, una zona y un horario permiten preparar un ensayo y decidir si se alcanzó el requisito.",
+   "type": "choice",
+   "hint": "Busca una medida y un momento."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Si la zona tuviera 24 casillas, ¿cuántas forman tres cuartos?",
+    "answers": [
+     "18"
+    ],
+    "explanation": "Cada cuarto contiene 24 ÷ 4 = 6 casillas. Tres cuartos reúnen 18.",
+    "hint": "Primero halla un cuarto."
+   },
+   {
+    "q": "¿Qué recurso permite comenzar el estudio sin exponerse al sol?",
+    "options": [
+     "Pedir a un compañero que permanezca al sol",
+     "Un croquis y registros previos tomados de forma segura",
+     "Mirar directamente el disco solar"
+    ],
+    "correct": 1,
+    "explanation": "El plano y los datos disponibles permiten construir el modelo sin poner en riesgo a las personas.",
+    "type": "choice",
+    "hint": "Prefiere un documento que ya exista."
+   }
+  ],
+  "research": "Dibuja una zona de espera en papel cuadriculado. Escribe un requisito de cobertura, una hora y un espacio que deba mantenerse libre.",
+  "diagram": {
+   "title": "De una queja sobre el patio a un requisito",
+   "items": [
+    {
+     "label": "Área de espera",
+     "detail": "20 casillas"
+    },
+    {
+     "label": "Requisito",
+     "detail": "Tres cuartos"
+    },
+    {
+     "label": "Umbral",
+     "detail": "15 completas"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "SENAMHI · Radiación ultravioleta en el Perú",
+    "url": "https://www.senamhi.gob.pe/?p=radiacion-uv"
+   },
+   {
+    "name": "INACAL · Medición y metrología",
+    "url": "https://www.inacal.gob.pe/metrologia"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «De una queja sobre el patio a un requisito». Dibuja una zona de espera en papel cuadriculado. Escribe un requisito de cobertura, una hora y un espacio que deba mantenerse libre. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 cuadros 5 4 15 Meta_de_cobertura_en_la_zona_de_espera",
+  "iconos": [
+   "☀️",
+   "📐",
+   "🏫"
+  ]
+ },
+ {
+  "id": "g07ctt20",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Sombra en el patio a escala",
+  "title": "Reducir las medidas del patio sin deformarlo",
+  "intro": "En una escala 1 a 50, cada unidad del dibujo representa cincuenta unidades iguales en la realidad. Con la misma reducción en ambos ejes se conservan las proporciones del patio.",
+  "sections": [
+   {
+    "title": "Decisiones de diseño",
+    "text": "Convierte las longitudes a centímetros antes de dividir. La razón de escala compara dos longitudes en la misma unidad. Usa una regla para comprobar que el rectángulo cabe en el papel."
+   },
+   {
+    "title": "Una medida de control",
+    "text": "Para revisar, multiplica una longitud del dibujo por el factor y conviértela de nuevo a metros. Mantén esa escala también para la zona de espera."
+   }
+  ],
+  "problem": "Un patio rectangular del caso mide 6 m por 4 m. ¿Qué dimensiones tendrá en un plano a escala 1 a 50?",
+  "steps": [
+   "Convierte 6 m en 600 cm y 4 m en 400 cm.",
+   "Divide 600 entre 50 y 400 entre 50. Obtienes 12 cm y 8 cm respectivamente.",
+   "Multiplica 12 y 8 por 50. Vuelven a aparecer los 600 cm y 400 cm del inicio."
+  ],
+  "answer": "Dibuja 12 cm por 8 cm. Un metro del patio ocuparía 2 cm del dibujo.",
+  "quiz": {
+   "q": "Un metro real se representa en esta escala mediante…",
+   "options": [
+    "50 cm",
+    "2 cm",
+    "0,5 cm"
+   ],
+   "correct": 1,
+   "explanation": "Un metro equivale a 100 cm. Al reducirlo cincuenta veces, 100 ÷ 50 = 2 cm.",
+   "type": "choice",
+   "hint": "Usa centímetros en ambos lados."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un lado real mide 750 cm. A escala 1 a 50, ¿cuántos centímetros dibujas?",
+    "answers": [
+     "15"
+    ],
+    "explanation": "La medida sobre el papel es 750 ÷ 50 = 15 cm. La multiplicación inversa devuelve 750.",
+    "hint": "Divide la longitud real entre el factor."
+   },
+   {
+    "q": "Una ruta ocupa 3 cm en el plano a escala 1 a 50. ¿Cuánto representa en la realidad?",
+    "options": [
+     "3 m",
+     "1,5 m",
+     "50 m"
+    ],
+    "correct": 1,
+    "explanation": "Multiplicar 3 cm por 50 da 150 cm, que equivalen a 1,5 m reales.",
+    "type": "choice",
+    "hint": "Esta vez vuelves del papel a la realidad."
+   }
+  ],
+  "research": "Traza el mismo patio a escalas 1 a 50 y 1 a 100. Explica por qué la forma se conserva aunque cambie la superficie del dibujo.",
+  "diagram": {
+   "title": "Reducir las medidas del patio sin deformarlo",
+   "items": [
+    {
+     "label": "Medidas reales",
+     "detail": "6 m por 4 m"
+    },
+    {
+     "label": "Reducción",
+     "detail": "Dividir entre 50"
+    },
+    {
+     "label": "Dibujo",
+     "detail": "12 cm por 8 cm"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "SENAMHI · Radiación ultravioleta en el Perú",
+    "url": "https://www.senamhi.gob.pe/?p=radiacion-uv"
+   },
+   {
+    "name": "INACAL · Medición y metrología",
+    "url": "https://www.inacal.gob.pe/metrologia"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Reducir las medidas del patio sin deformarlo». Traza el mismo patio a escalas 1 a 50 y 1 a 100. Explica por qué la forma se conserva aunque cambie la superficie del dibujo. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 plano 12 8 50 Cada_centímetro_equivale_a_50_cm_reales",
+  "iconos": [
+   "☀️",
+   "📐",
+   "🏫"
+  ]
+ },
+ {
+  "id": "g07ctt21",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Sombra en el patio a escala",
+  "title": "Proyección de sombra en un perfil lateral",
+  "intro": "Una vista lateral permite representar cómo cambia la posición de una sombra al variar la dirección de la luz. En un esquema simplificado se dibujan rayos rectos y paralelos.",
+  "sections": [
+   {
+    "title": "Cómo elegir",
+    "text": "Traza en papel una línea de suelo, un segmento vertical y dos direcciones de rayo que pasen por su extremo alto. Marca cada encuentro con el suelo y mide desde la base."
+   },
+   {
+    "title": "Haz una comparación justa",
+    "text": "Al llegar con menor inclinación respecto del suelo, un rayo recorre más distancia horizontal antes de alcanzarlo. El largo de la sombra también depende de la altura del objeto."
+   }
+  ],
+  "problem": "En un dibujo, un segmento de 4 cm da una sombra de 3 cm en la situación A y de 7 cm en B. ¿Qué dirección está más cerca de la horizontal?",
+  "steps": [
+   "Mantén los 4 cm de altura y la misma línea de piso en ambos trazos.",
+   "Compara las distancias desde la base hasta cada extremo de sombra. B se extiende 7 − 3 = 4 cm más.",
+   "Une el extremo alto con cada punto del piso. El trazo que llega más lejos baja la misma altura en mayor recorrido horizontal."
+  ],
+  "answer": "En B, el rayo forma un ángulo menor con el suelo. El modelo no asigna una hora exacta a cada dibujo.",
+  "quiz": {
+   "q": "¿Qué debe permanecer igual para comparar solo la dirección de los rayos?",
+   "options": [
+    "La longitud de ambas sombras por obligación",
+    "La altura del segmento y la línea de suelo",
+    "La hora escrita como título"
+   ],
+   "correct": 1,
+   "explanation": "Al fijar altura y suelo, la diferencia horizontal del esquema puede asociarse a la dirección de los rayos.",
+   "type": "choice",
+   "hint": "Conserva la geometría del objeto."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Dos sombras del dibujo miden 11 y 6 cm. ¿Cuántos centímetros difieren?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "La distancia adicional resulta de restar 6 a 11, que da 5 cm.",
+    "hint": "Compara las longitudes con la misma unidad."
+   },
+   {
+    "q": "Si el rayo se dibuja vertical sobre un segmento vertical sin grosor, ¿cómo queda su proyección sobre el piso?",
+    "options": [
+     "Abarca siempre la mitad del patio",
+     "Crece sin límite",
+     "Coincide con la base"
+    ],
+    "correct": 2,
+    "explanation": "En ese modelo ideal, el trazo baja sin desplazarse a los lados y alcanza el piso en la base.",
+    "type": "choice",
+    "hint": "Sigue una línea que desciende recta."
+   }
+  ],
+  "research": "Representa tres direcciones de luz con regla y lápiz en una hoja. Compara las longitudes de sombra sin observar el sol ni hacer mediciones al aire libre.",
+  "diagram": {
+   "title": "Proyección de sombra en un perfil lateral",
+   "items": [
+    {
+     "label": "Altura",
+     "detail": "4 cm en ambos"
+    },
+    {
+     "label": "Situación A",
+     "detail": "3 cm de sombra"
+    },
+    {
+     "label": "Situación B",
+     "detail": "7 cm de sombra"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "SENAMHI · Radiación ultravioleta en el Perú",
+    "url": "https://www.senamhi.gob.pe/?p=radiacion-uv"
+   },
+   {
+    "name": "INACAL · Medición y metrología",
+    "url": "https://www.inacal.gob.pe/metrologia"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Proyección de sombra en un perfil lateral». Representa tres direcciones de luz con regla y lápiz en una hoja. Compara las longitudes de sombra sin observar el sol ni hacer mediciones al aire libre. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 perfil 4 3 7 Dos_direcciones_con_la_misma_altura",
+  "iconos": [
+   "☀️",
+   "📐",
+   "🏫"
+  ]
+ },
+ {
+  "id": "g07ctt22",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Sombra en el patio a escala",
+  "title": "Una plantilla móvil para comparar ubicaciones",
+  "intro": "Mover una plantilla translúcida sobre una cuadrícula permite ensayar ubicaciones sin modificar el tamaño de la cubierta. Marca una esquina de referencia para repetir cada posición.",
+  "sections": [
+   {
+    "title": "Antes de armar",
+    "text": "Prepara una base de papel, una plantilla reutilizable o un contorno dibujado y dos marcas de posición. Conserva el mismo horario representado y el tamaño del contorno en cada ensayo."
+   },
+   {
+    "title": "Durante el montaje",
+    "text": "Revisa que la base permanezca inmóvil. Anota cuántas casillas objetivo se cubren por completo y si la ubicación de las piezas invade la ruta reservada para circular."
+   }
+  ],
+  "problem": "El mínimo es de 15 casillas y ningún apoyo dibujado puede ocupar el paso. A cubre 17 con un apoyo dentro. B cubre 16 sin invadir. ¿Qué ubicación avanza?",
+  "steps": [
+   "Evalúa por separado la cobertura. Con 17 y 16 casillas, ambas opciones llegan al mínimo de 15.",
+   "Revisa la segunda condición en el plano. A ocupa un lugar reservado y B deja el paso libre.",
+   "Marca la ubicación B para poder repetirla y registra los datos de A por si se estudia una corrección."
+  ],
+  "answer": "B cumple los dos requisitos del modelo. Cualquier intervención real requiere revisión de especialistas y del colegio.",
+  "quiz": {
+   "q": "Si una ubicación deja el paso libre pero solo cubre 14 casillas, ¿qué condición falta?",
+   "options": [
+    "Aumentar las casillas descubiertas",
+    "Disminuir el ancho del paso",
+    "Alcanzar la cobertura mínima"
+   ],
+   "correct": 2,
+   "explanation": "El paso cumple, pero la cobertura queda una casilla por debajo de la meta de quince.",
+   "type": "choice",
+   "hint": "Comprueba el valor mínimo acordado."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "La meta sube a 18 casillas y se cubren 16. ¿Cuántas casillas completas faltan como mínimo?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "La diferencia entre el nuevo mínimo y la cobertura conseguida es 18 − 16 = 2.",
+    "hint": "Resta la cobertura de la meta."
+   },
+   {
+    "q": "¿Qué ayuda a que otra persona repita la ubicación de la plantilla?",
+    "options": [
+     "Borrar todas las marcas",
+     "Anotar las coordenadas de una esquina y la orientación",
+     "Cambiar de escala al terminar"
+    ],
+    "correct": 1,
+    "explanation": "Una referencia de posición y orientación permite colocar el contorno como en el primer ensayo y verificar los resultados.",
+    "type": "choice",
+    "hint": "Describe dónde y cómo se colocó."
+   }
+  ],
+  "research": "Crea dos ubicaciones de un mismo contorno en una cuadrícula con una ruta reservada. Registra las dos condiciones en una tabla y elige una opción.",
+  "diagram": {
+   "title": "Una plantilla móvil para comparar ubicaciones",
+   "items": [
+    {
+     "label": "A",
+     "detail": "Mayor cobertura"
+    },
+    {
+     "label": "B",
+     "detail": "Paso libre y 16 casillas"
+    },
+    {
+     "label": "Resultado",
+     "detail": "Avanza B"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "SENAMHI · Radiación ultravioleta en el Perú",
+    "url": "https://www.senamhi.gob.pe/?p=radiacion-uv"
+   },
+   {
+    "name": "INACAL · Medición y metrología",
+    "url": "https://www.inacal.gob.pe/metrologia"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Una plantilla móvil para comparar ubicaciones». Crea dos ubicaciones de un mismo contorno en una cuadrícula con una ruta reservada. Registra las dos condiciones en una tabla y elige una opción. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 ruta Ubicación_A 17_y_ocupa Ubicación_B 16_y_libre Mínimo 15_y_libre Verificar_cobertura_y_circulación",
+  "iconos": [
+   "☀️",
+   "📐",
+   "🏫"
+  ],
+  "table": {
+   "headers": [
+    "Posición",
+    "Cubiertas",
+    "Paso libre"
+   ],
+   "rows": [
+    [
+     "A",
+     "17",
+     "No"
+    ],
+    [
+     "B",
+     "16",
+     "Sí"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07ctt23",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Sombra en el patio a escala",
+  "title": "La sombra dibujada y el índice UV",
+  "intro": "El índice ultravioleta informa sobre la intensidad de la radiación UV relevante para la exposición humana. El tamaño de la sombra en una maqueta es una medida geométrica distinta.",
+  "sections": [
+   {
+    "title": "Verifica el resultado",
+    "text": "Parte de la radiación puede llegar desde el entorno por dispersión o reflexión. El contorno de una sombra visible, por sí solo, no indica cuánta radiación UV recibe una persona."
+   },
+   {
+    "title": "Cómo interpretar los datos",
+    "text": "Para interpretar el riesgo de una localidad consulta la fecha y la zona del aviso del SENAMHI y revisa sus recomendaciones. No conviertas un valor ilustrativo en el pronóstico del día."
+   }
+  ],
+  "problem": "El modelo muestra 16 de 20 casillas en sombra. Un equipo anuncia que el índice UV bajó 80 %. ¿Qué se puede corregir?",
+  "steps": [
+   "Comprueba la fracción representada. Dieciséis de veinte equivalen a 0,8 o al 80 % del área cuadriculada.",
+   "Identifica la variable. Se contaron casillas de sombra, sin un instrumento que mida radiación UV.",
+   "Escribe una conclusión sobre cobertura. Para el contexto local, usa el reporte fechado del SENAMHI y sus consejos de protección."
+  ],
+  "answer": "Se cubrió el 80 % de la zona modelada. No se midió una reducción porcentual del índice UV.",
+  "quiz": {
+   "q": "¿Qué fuente permite consultar el pronóstico UV para la zona y fecha de interés en el Perú?",
+   "options": [
+    "El reporte vigente del SENAMHI",
+    "La cantidad de lápices del aula",
+    "Una foto sin fecha de otro lugar"
+   ],
+   "correct": 0,
+   "explanation": "Un reporte con localidad y fecha permite situar la información. La foto y el material de aula no miden esa variable.",
+   "type": "choice",
+   "hint": "Revisa quién publica información meteorológica en el Perú."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En una cuadrícula hay 12 de 20 casillas cubiertas. ¿Qué porcentaje del área representan? Escribe solo el número.",
+    "answers": [
+     "60"
+    ],
+    "explanation": "La fracción 12/20 equivale a 0,6. Al multiplicarla por cien resulta 60 % de la superficie.",
+    "hint": "Calcula doce dividido entre veinte por cien."
+   },
+   {
+    "q": "¿Por qué puede llegar radiación UV a una zona sombreada?",
+    "options": [
+     "El índice UV cuenta personas en el patio",
+     "Puede dispersarse en el entorno o reflejarse",
+     "Toda sombra bloquea siempre la radiación"
+    ],
+    "correct": 1,
+    "explanation": "Las superficies y la atmósfera pueden redirigir radiación. Por eso una sombra visible no certifica una exposición nula.",
+    "type": "choice",
+    "hint": "Considera trayectos distintos al rayo directo."
+   }
+  ],
+  "research": "Lee la lámina del SENAMHI y consulta un reporte oficial. Separa localidad, fecha y recomendaciones de los resultados de tu cuadrícula.",
+  "diagram": {
+   "title": "La sombra dibujada y el índice UV",
+   "items": [
+    {
+     "label": "Observado",
+     "detail": "16 de 20 casillas"
+    },
+    {
+     "label": "Cálculo",
+     "detail": "80 % de área"
+    },
+    {
+     "label": "Consulta",
+     "detail": "Aviso local del SENAMHI"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "SENAMHI · Radiación ultravioleta en el Perú",
+    "url": "https://www.senamhi.gob.pe/?p=radiacion-uv"
+   },
+   {
+    "name": "INACAL · Medición y metrología",
+    "url": "https://www.inacal.gob.pe/metrologia"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «La sombra dibujada y el índice UV». Lee la lámina del SENAMHI y consulta un reporte oficial. Separa localidad, fecha y recomendaciones de los resultados de tu cuadrícula. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 cuadros 5 4 16 La_cuadrícula_mide_área_y_no_radiación_UV",
+  "iconos": [
+   "☀️",
+   "📐",
+   "🏫"
+  ]
+ },
+ {
+  "id": "g07ctt24",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Sombra en el patio a escala",
+  "title": "Informar los límites de una propuesta de sombra",
+  "intro": "El informe de una solución debe decir en qué condiciones se probó y qué queda pendiente. Un dato de un horario puede cambiar cuando la proyección de la luz se desplaza.",
+  "sections": [
+   {
+    "title": "Evalúa el impacto",
+    "text": "Prepara un esquema por horario con la misma escala, el mismo tamaño de casillas y la misma zona objetivo. Coloca los recuentos en el orden en que se realizaron."
+   },
+   {
+    "title": "Hasta dónde llega la evidencia",
+    "text": "Si la meta vale para todos los horarios, examina el valor más bajo. Propón una sola modificación que se pueda volver a ensayar en el plano, conservando la ruta de circulación."
+   }
+  ],
+  "problem": "Una ubicación debe cubrir al menos 15 casillas en cada horario y mantener libre el paso. Cubre 17 a las 9, 16 a las 11 y 12 a la una. El paso queda libre. ¿Qué decisión se justifica?",
+  "steps": [
+   "Compara cada cifra con 15. Las dos primeras cumplen y la última queda por debajo.",
+   "La brecha de la una es 15 − 12 = 3 casillas. Una media de 15 no elimina la dificultad de ese horario.",
+   "Ensaya en papel una nueva posición del contorno y vuelve a revisar los tres horarios y la circulación."
+  ],
+  "answer": "La opción queda pendiente de ajuste. El plano orienta la discusión y no autoriza construir una cubierta real.",
+  "quiz": {
+   "q": "¿Qué dato decide si se cumple el mínimo en los tres horarios?",
+   "options": [
+    "El mejor resultado solamente",
+    "La menor cobertura observada",
+    "La cantidad de cartulinas"
+   ],
+   "correct": 1,
+   "explanation": "Si hasta el menor recuento alcanza la meta, los demás también. Aquí el mínimo de doce deja un incumplimiento claro.",
+   "type": "choice",
+   "hint": "Busca el caso con menos sombra."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Se quieren cubrir 19 casillas y se alcanzan 14. ¿Cuántas casillas adicionales se requieren?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "Para llegar de catorce a diecinueve se necesitan cinco casillas más. Se verifica sumando 14 + 5.",
+    "hint": "Compara la meta y la medición."
+   },
+   {
+    "q": "¿Qué se debe volver a comprobar al desplazar la plantilla?",
+    "options": [
+     "Los tres horarios y la ruta de paso",
+     "Solo el horario con mayor cobertura",
+     "Solo el color del contorno"
+    ],
+    "correct": 0,
+    "explanation": "Un cambio puede mejorar una situación y afectar otra. Repetir todos los controles evita perder una condición previa.",
+    "type": "choice",
+    "hint": "Recuerda los requisitos fijados al inicio."
+   }
+  ],
+  "research": "Redacta un informe para el municipio escolar. Incluye datos por hora, una propuesta de ajuste en papel y dos aspectos que requerirían opinión especializada.",
+  "diagram": {
+   "title": "Informar los límites de una propuesta de sombra",
+   "items": [
+    {
+     "label": "Dos horarios",
+     "detail": "Cumplen el mínimo"
+    },
+    {
+     "label": "Último horario",
+     "detail": "Faltan 3 casillas"
+    },
+    {
+     "label": "Próximo paso",
+     "detail": "Mover y volver a comparar"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "SENAMHI · Radiación ultravioleta en el Perú",
+    "url": "https://www.senamhi.gob.pe/?p=radiacion-uv"
+   },
+   {
+    "name": "INACAL · Medición y metrología",
+    "url": "https://www.inacal.gob.pe/metrologia"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Informar los límites de una propuesta de sombra». Redacta un informe para el municipio escolar. Incluye datos por hora, una propuesta de ajuste en papel y dos aspectos que requerirían opinión especializada. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 barras 9_h 17 11_h 16 13_h 12 casillas El_mínimo_de_15_rige_en_cada_horario",
+  "iconos": [
+   "☀️",
+   "📐",
+   "🏫"
+  ],
+  "table": {
+   "headers": [
+    "Hora",
+    "Casillas",
+    "Cumple"
+   ],
+   "rows": [
+    [
+     "9 a. m.",
+     "17",
+     "Sí"
+    ],
+    [
+     "11 a. m.",
+     "16",
+     "Sí"
+    ],
+    [
+     "1 p. m.",
+     "12",
+     "No"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07ctt25",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Una ruta accesible en la maqueta del aula",
+  "title": "Barrera, tarea y participación en el aula",
+  "intro": "Una barrera aparece cuando la organización del espacio o la información dificulta que una persona participe. Una solución útil empieza por escuchar cómo quiere usar el lugar.",
+  "sections": [
+   {
+    "title": "Punto de partida",
+    "text": "En una conversación voluntaria pregunta por la tarea, la ruta y los obstáculos que se encuentran. Evita pedir diagnósticos o compartir historias personales. Trabaja en un plano de papel."
+   },
+   {
+    "title": "Qué conviene registrar",
+    "text": "Marca con símbolos distintos el ingreso, el destino y los muebles. Si alguien conoce otra ruta, dibújala también y pregúntale qué aspecto convendría probar primero."
+   }
+  ],
+  "problem": "Un grupo indica que llega a la biblioteca del aula pero, cuando hay mochilas entre dos mesas, debe retroceder. ¿Qué problema de diseño conviene registrar?",
+  "steps": [
+   "La tarea es llegar desde la entrada hasta los libros. La interrupción aparece en un tramo específico.",
+   "La presencia de mochilas en la ruta es una causa posible. Comprueba en el croquis si el paso quedaría continuo al ubicarlas en otro lugar.",
+   "Pide al grupo revisar la propuesta de espacio para mochilas en el plano antes de ensayarla."
+  ],
+  "answer": "El reto es mantener la ruta libre en el momento de uso. La participación ayuda a identificar dónde y cuándo comprobarlo.",
+  "quiz": {
+   "q": "¿Qué pregunta recoge información útil y respeta a los participantes?",
+   "options": [
+    "¿Qué diagnóstico tiene cada estudiante?",
+    "¿A quién culpamos del problema?",
+    "¿En qué tramo encuentras una dificultad para pasar?"
+   ],
+   "correct": 2,
+   "explanation": "Preguntar en qué tramo se dificulta el paso permite localizar una barrera en el recorrido. Para ese propósito no se requieren datos personales de quien participa.",
+   "type": "choice",
+   "hint": "Describe el entorno y la tarea."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "Completa con una palabra. Un obstáculo que dificulta la participación es una ___.",
+    "answers": [
+     "barrera"
+    ],
+    "explanation": "Una barrera puede surgir del recorrido o de la forma de presentar la información. Identificarla orienta el cambio.",
+    "hint": "Empieza con b y nombra un impedimento."
+   },
+   {
+    "q": "¿Qué conviene hacer con dos recorridos propuestos por los usuarios?",
+    "options": [
+     "Representar y comparar ambos con los mismos criterios",
+     "Ocultar uno sin revisarlo",
+     "Elegir por el color del lápiz"
+    ],
+    "correct": 0,
+    "explanation": "Conservar las alternativas permite examinar ventajas y dificultades que un único dibujo podría ocultar.",
+    "type": "choice",
+    "hint": "Piensa cómo incluir las dos experiencias."
+   }
+  ],
+  "research": "Traza una ruta ficticia entre una puerta y un estante. Señala una barrera y escribe una pregunta respetuosa para conocer la experiencia de otra persona.",
+  "diagram": {
+   "title": "Barrera, tarea y participación en el aula",
+   "items": [
+    {
+     "label": "Tarea",
+     "detail": "Llegar a los libros"
+    },
+    {
+     "label": "Barrera",
+     "detail": "Mochilas en el paso"
+    },
+    {
+     "label": "Propuesta",
+     "detail": "Un lugar fuera de la ruta"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://alicia.concytec.gob.pe/vufind/Record/RENATI_2fd1881eb7bf74a2e37217ad36f1123d?sid=24795823",
+    "name": "RENATI y ALICIA · Movilidad y accesibilidad en Lima Metropolitana (2020)"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Barrera, tarea y participación en el aula». Traza una ruta ficticia entre una puerta y un estante. Señala una barrera y escribe una pregunta respetuosa para conocer la experiencia de otra persona. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 ruta Inicio Entrada Obstáculo Mochilas Destino Libros El_contexto_de_uso_importa",
+  "iconos": [
+   "🏫",
+   "🚪",
+   "📐"
+  ]
+ },
+ {
+  "id": "g07ctt26",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Una ruta accesible en la maqueta del aula",
+  "title": "La vista superior y la leyenda de un aula",
+  "intro": "Una vista superior representa la posición de los objetos como si se observaran desde arriba. Una leyenda explica el significado de las marcas y evita confundir muebles con zonas libres.",
+  "sections": [
+   {
+    "title": "Decisiones de diseño",
+    "text": "Dibuja la habitación con una cuadrícula. Marca una puerta, una mesa y un estante con signos diferentes. Coloca una flecha de orientación que permanezca fija cuando se compare otra propuesta."
+   },
+   {
+    "title": "Una medida de control",
+    "text": "Usa símbolos que se reconozcan también en una copia sin color. Pide a otra persona que recorra el dibujo con el dedo y confirme qué interpretación dio a cada signo."
+   }
+  ],
+  "problem": "El plano usa M para mesa, E para estante y P para puerta. En tres filas con cuatro casillas hay dos M, una E, una P y el resto vacío. ¿Cuántas casillas no tienen letra?",
+  "steps": [
+   "Cuenta las posiciones multiplicando tres filas por cuatro columnas. Hay 12 casillas.",
+   "Las letras aparecen en 2 + 1 + 1 = 4 casillas distintas. Restan 12 − 4 = 8 sin letra.",
+   "Revisa qué significa cada casilla. Una puerta lleva una letra y, sin embargo, permite entrar en esta maqueta."
+  ],
+  "answer": "Hay ocho casillas sin letra. La leyenda permite distinguir cuáles son transitables, incluso si tienen símbolo.",
+  "quiz": {
+   "q": "¿Qué muestra una vista superior de la clase?",
+   "options": [
+    "La posición de cada elemento sobre el piso",
+    "La altura exacta de cada estante sin cotas",
+    "El material interior de los muebles"
+   ],
+   "correct": 0,
+   "explanation": "La proyección superior permite estudiar posiciones y recorridos. Las alturas requerirían otras vistas o medidas.",
+   "type": "choice",
+   "hint": "Imagina que miras desde arriba."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "¿Cómo se llama la lista que explica qué significa cada signo de un plano?",
+    "answers": [
+     "leyenda"
+    ],
+    "explanation": "La leyenda asigna un significado a cada letra, dibujo o trama y permite interpretar el plano de manera consistente.",
+    "hint": "También suele aparecer junto a los mapas."
+   },
+   {
+    "q": "Si en el plano se quita el color, ¿qué ayuda a identificar cada objeto?",
+    "options": [
+     "Suponer que toda marca es una pared",
+     "Letras legibles y figuras distintas",
+     "Tonos casi iguales sin etiquetas"
+    ],
+    "correct": 1,
+    "explanation": "Las letras y formas siguen distinguiéndose al fotocopiar sin color y su significado se consulta en la leyenda.",
+    "type": "choice",
+    "hint": "Piensa en una copia en blanco y negro."
+   }
+  ],
+  "research": "Diseña dos leyendas para el mismo croquis, una con letras y otra con figuras. Pide que se reconozca la entrada y compara los aciertos.",
+  "diagram": {
+   "title": "La vista superior y la leyenda de un aula",
+   "items": [
+    {
+     "label": "Cuadrícula",
+     "detail": "12 posiciones"
+    },
+    {
+     "label": "Símbolos",
+     "detail": "Cuatro casillas"
+    },
+    {
+     "label": "Sin letra",
+     "detail": "Ocho casillas"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://alicia.concytec.gob.pe/vufind/Record/RENATI_2fd1881eb7bf74a2e37217ad36f1123d?sid=24795823",
+    "name": "RENATI y ALICIA · Movilidad y accesibilidad en Lima Metropolitana (2020)"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «La vista superior y la leyenda de un aula». Diseña dos leyendas para el mismo croquis, una con letras y otra con figuras. Pide que se reconozca la entrada y compara los aciertos. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 mapa P... .MM. ...E P_puerta_·_M_mesa_·_E_estante",
+  "iconos": [
+   "🏫",
+   "🚪",
+   "📐"
+  ]
+ },
+ {
+  "id": "g07ctt27",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Una ruta accesible en la maqueta del aula",
+  "title": "Puntos angostos y ancho mínimo de una ruta",
+  "intro": "El ancho disponible de una ruta puede variar. Para que pase una ficha rectangular sin girar ni inclinarse, cada tramo debe ofrecer el espacio previsto.",
+  "sections": [
+   {
+    "title": "Cómo elegir",
+    "text": "La maqueta de mesa usa una ficha de 3 cm de ancho que avanza recta. Se reserva 1 cm libre por cada lado en este ejercicio. Es una condición del juego de papel, ajena a las dimensiones normativas de una edificación."
+   },
+   {
+    "title": "Haz una comparación justa",
+    "text": "Compara el tramo más angosto con la suma del ancho de la ficha y ambos márgenes. Un promedio grande podría esconder un punto donde se interrumpe el recorrido."
+   }
+  ],
+  "problem": "Tres tramos miden 7, 4 y 6 cm de ancho libre. ¿Dónde habría que ajustar la maqueta para cumplir el requisito?",
+  "steps": [
+   "Suma 1 + 3 + 1 = 5 cm como mínimo para el avance de la ficha con sus márgenes.",
+   "Compara 7, 4 y 6 con 5. Solo el segundo tramo queda por debajo de la meta.",
+   "Calcula 5 − 4 = 1 cm. Mueve una pieza de papel en el dibujo y comprueba si se estrechó algún tramo vecino."
+  ],
+  "answer": "El punto angosto es el segundo tramo. Habría que recuperar al menos 1 cm en la maqueta y revisar todo el recorrido.",
+  "quiz": {
+   "q": "¿Por qué conviene encontrar el menor ancho libre?",
+   "options": [
+    "Siempre coincide con la longitud total",
+    "Sirve para decidir el color del dibujo",
+    "Puede impedir el paso aunque los otros tramos sean amplios"
+   ],
+   "correct": 2,
+   "explanation": "Para recorrer toda la ruta hay que superar cada tramo. Un punto insuficiente puede impedir que se complete.",
+   "type": "choice",
+   "hint": "Busca dónde tendría menos espacio la ficha."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una ficha mide 4 cm y el criterio reserva 1 cm por lado. ¿Cuántos centímetros debe medir como mínimo el paso de papel?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "El paso debe ofrecer 1 cm a la izquierda, 4 para la ficha y 1 a la derecha. En total son 6 cm.",
+    "hint": "Agrega los dos márgenes."
+   },
+   {
+    "q": "¿Qué se puede concluir si la ficha recorre la maqueta?",
+    "options": [
+     "El edificio ya tiene certificación de accesibilidad",
+     "Se cumplió ese ensayo del modelo",
+     "Todas las personas podrán usar el aula sin dificultad"
+    ],
+    "correct": 1,
+    "explanation": "Una ficha representa solo ciertas dimensiones y movimientos. La utilización real exige otras medidas, normas y participación de usuarios.",
+    "type": "choice",
+    "hint": "Distingue el modelo de un edificio real."
+   }
+  ],
+  "research": "Dibuja cuatro tramos con un estrechamiento y prueba una ficha de papel sin girarla. Anota la modificación mínima y qué aspectos de la movilidad real no representa.",
+  "diagram": {
+   "title": "Puntos angostos y ancho mínimo de una ruta",
+   "items": [
+    {
+     "label": "Ficha",
+     "detail": "3 cm de ancho"
+    },
+    {
+     "label": "Margen",
+     "detail": "1 cm por lado"
+    },
+    {
+     "label": "Mínimo",
+     "detail": "5 cm en cada tramo"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://alicia.concytec.gob.pe/vufind/Record/RENATI_2fd1881eb7bf74a2e37217ad36f1123d?sid=24795823",
+    "name": "RENATI y ALICIA · Movilidad y accesibilidad en Lima Metropolitana (2020)"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Puntos angostos y ancho mínimo de una ruta». Dibuja cuatro tramos con un estrechamiento y prueba una ficha de papel sin girarla. Anota la modificación mínima y qué aspectos de la movilidad real no representa. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 barras Tramo_1 7 Tramo_2 4 Tramo_3 6 cm Anchos_libres_del_modelo_de_mesa",
+  "iconos": [
+   "🏫",
+   "🚪",
+   "📐"
+  ],
+  "table": {
+   "headers": [
+    "Tramo",
+    "Ancho",
+    "Mínimo"
+   ],
+   "rows": [
+    [
+     "Primero",
+     "7 cm",
+     "5 cm"
+    ],
+    [
+     "Segundo",
+     "4 cm",
+     "5 cm"
+    ],
+    [
+     "Tercero",
+     "6 cm",
+     "5 cm"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07ctt28",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Una ruta accesible en la maqueta del aula",
+  "title": "Montaje de un plano con piezas intercambiables",
+  "intro": "Una maqueta modular divide el diseño en piezas que se pueden retirar y volver a colocar. Así resulta más sencillo comparar cambios sin volver a dibujarlo todo.",
+  "sections": [
+   {
+    "title": "Antes de armar",
+    "text": "Establece qué permanecerá fijo, como la puerta y el perímetro. Prepara rectángulos de papel con la forma de los muebles a la misma escala y rotula cada uno con una letra."
+   },
+   {
+    "title": "Durante el montaje",
+    "text": "Copia el plano inicial o registra la fila y columna de cada pieza antes de moverla. Usa una base estable de papel, sin adhesivos permanentes ni cambios en el mobiliario real."
+   }
+  ],
+  "problem": "Un mueble de papel ocupa dos casillas contiguas en la fila B, columnas 2 y 3. Se propone desplazarlo una columna a la derecha sin girarlo. ¿Qué se registra?",
+  "steps": [
+   "Marca el inicio como B2 y B3. La letra de fila permanece fija en el movimiento horizontal.",
+   "Aumenta una unidad en cada columna. Las nuevas posiciones son B3 y B4.",
+   "Revisa si B4 estaba libre en la maqueta y si alguna de las dos casillas forma parte de otra ruta reservada."
+  ],
+  "answer": "La pieza pasa de B2 y B3 a B3 y B4. El cambio solo es viable si hay espacio y la ruta queda libre.",
+  "quiz": {
+   "q": "¿Qué pieza debe permanecer fija para comparar dos distribuciones dentro de la misma aula?",
+   "options": [
+    "La puerta representada en el perímetro",
+    "La ficha que recorre el plano",
+    "La única mesa que se desea probar en otro lugar"
+   ],
+   "correct": 0,
+   "explanation": "La posición de la puerta forma parte de las condiciones iniciales. Mantenerla fija permite comparar los recorridos.",
+   "type": "choice",
+   "hint": "Identifica qué elemento pertenece al límite del salón."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "Una pieza situada en C3 se mueve dos columnas a la derecha. ¿Cuál es la nueva casilla?",
+    "answers": [
+     "C5",
+     "C 5"
+    ],
+    "explanation": "Un desplazamiento horizontal mantiene la fila C. La columna pasa de 3 a 3 + 2 = 5.",
+    "hint": "La letra de la fila se conserva."
+   },
+   {
+    "q": "¿Qué ventaja aporta guardar las posiciones iniciales?",
+    "options": [
+     "Asegura que la propuesta será aprobada",
+     "Permite reconstruir la primera versión y comparar",
+     "Hace innecesario medir la segunda"
+    ],
+    "correct": 1,
+    "explanation": "La referencia inicial facilita repetir el ensayo y verificar qué fue lo que cambió en realidad.",
+    "type": "choice",
+    "hint": "Piensa en cómo regresar al punto inicial."
+   }
+  ],
+  "research": "Arma una cuadrícula con una puerta fija y tres muebles móviles de papel. Guarda sus coordenadas y entrega instrucciones para reproducir una segunda distribución.",
+  "diagram": {
+   "title": "Montaje de un plano con piezas intercambiables",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "B2 y B3"
+    },
+    {
+     "label": "Movimiento",
+     "detail": "Una columna a la derecha"
+    },
+    {
+     "label": "Posición final",
+     "detail": "B3 y B4"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://alicia.concytec.gob.pe/vufind/Record/RENATI_2fd1881eb7bf74a2e37217ad36f1123d?sid=24795823",
+    "name": "RENATI y ALICIA · Movilidad y accesibilidad en Lima Metropolitana (2020)"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Montaje de un plano con piezas intercambiables». Arma una cuadrícula con una puerta fija y tres muebles móviles de papel. Guarda sus coordenadas y entrega instrucciones para reproducir una segunda distribución. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 traslado B2 B3 B3 B4 El_mueble_conserva_su_forma_y_orientación",
+  "iconos": [
+   "🏫",
+   "🚪",
+   "📐"
+  ]
+ },
+ {
+  "id": "g07ctt29",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Una ruta accesible en la maqueta del aula",
+  "title": "Rutas completas, desvíos y decisiones",
+  "intro": "El recorrido más corto entre dos puntos puede incluir una barrera. Primero comprueba si una ruta es continua y después compara su longitud con otras opciones que cumplan las condiciones.",
+  "sections": [
+   {
+    "title": "Verifica el resultado",
+    "text": "Representa cada avance horizontal o vertical entre casillas vecinas como un paso. Define dónde se empieza y se termina y evita mezclar movimientos diagonales en el conteo."
+   },
+   {
+    "title": "Cómo interpretar los datos",
+    "text": "Si dos caminos son practicables, se puede comparar el número de pasos y de giros. El criterio elegido debe responder a las preferencias recogidas y explicarse antes de ver los resultados."
+   }
+  ],
+  "problem": "La ruta A mide cinco pasos pero tiene una barrera. B mide siete y está libre. C tiene ocho y también está libre. La meta es la menor cantidad de pasos entre rutas continuas. ¿Cuál elegir?",
+  "steps": [
+   "Revisa la continuidad. La barrera descarta A en esta comparación, aunque marque cinco pasos.",
+   "Compara las rutas restantes. B necesita siete avances y C necesita ocho.",
+   "La diferencia es un paso a favor de B. Si se añadiera un criterio de giros habría que medirlos por separado."
+  ],
+  "answer": "B resulta la más corta de las dos rutas continuas. La decisión depende del criterio acordado.",
+  "quiz": {
+   "q": "¿Qué ruta debe excluirse si no permite completar el trayecto?",
+   "options": [
+    "La más larga aunque esté libre",
+    "La que tiene una letra al inicio",
+    "La que presenta una barrera sin alternativa"
+   ],
+   "correct": 2,
+   "explanation": "La continuidad es una condición previa. Entre rutas posibles se puede comparar distancia u otras preferencias.",
+   "type": "choice",
+   "hint": "Revisa el requisito indispensable."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un camino avanza cuatro casillas al este, tres al sur y dos más al este. ¿Cuántos pasos da sin diagonales?",
+    "answers": [
+     "9"
+    ],
+    "explanation": "Cada avance cuenta una vez. La longitud recorrida es 4 + 3 + 2 = 9 pasos.",
+    "hint": "Suma los tramos en orden."
+   },
+   {
+    "q": "Si se quiere preferir el camino con menos giros, ¿qué dato se debe añadir?",
+    "options": [
+     "Cambios de dirección en cada ruta",
+     "Número de colores del plano",
+     "Precio del papel"
+    ],
+    "correct": 0,
+    "explanation": "La longitud cuenta avances y los giros cuentan cambios de dirección. Pueden ser diferentes incluso entre rutas igual de largas.",
+    "type": "choice",
+    "hint": "Busca qué observar en cada esquina."
+   }
+  ],
+  "research": "Dibuja dos rutas continuas de igual longitud con distinto número de giros. Escribe una recomendación para una persona que prefiera menos cambios de dirección.",
+  "diagram": {
+   "title": "Rutas completas, desvíos y decisiones",
+   "items": [
+    {
+     "label": "A",
+     "detail": "Interrumpida"
+    },
+    {
+     "label": "B",
+     "detail": "Siete pasos continuos"
+    },
+    {
+     "label": "C",
+     "detail": "Ocho pasos continuos"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://alicia.concytec.gob.pe/vufind/Record/RENATI_2fd1881eb7bf74a2e37217ad36f1123d?sid=24795823",
+    "name": "RENATI y ALICIA · Movilidad y accesibilidad en Lima Metropolitana (2020)"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Rutas completas, desvíos y decisiones». Dibuja dos rutas continuas de igual longitud con distinto número de giros. Escribe una recomendación para una persona que prefiera menos cambios de dirección. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 ruta A 5_con_corte B 7_libres C 8_libres Primero_se_comprueba_la_continuidad",
+  "iconos": [
+   "🏫",
+   "🚪",
+   "📐"
+  ],
+  "table": {
+   "headers": [
+    "Ruta",
+    "Pasos",
+    "Continua"
+   ],
+   "rows": [
+    [
+     "A",
+     "5",
+     "No"
+    ],
+    [
+     "B",
+     "7",
+     "Sí"
+    ],
+    [
+     "C",
+     "8",
+     "Sí"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07ctt30",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Una ruta accesible en la maqueta del aula",
+  "title": "Consultar a los usuarios después de un cambio",
+  "intro": "Un rediseño puede eliminar un obstáculo y crear otro. La evaluación incorpora diferentes tareas, escucha a las personas y conserva los resultados que contradicen la propuesta.",
+  "sections": [
+   {
+    "title": "Evalúa el impacto",
+    "text": "En el plano, estudia por separado el acceso a los libros y a la puerta. Pide una opinión voluntaria sobre las señales y registra dificultades en forma anónima y agrupada."
+   },
+   {
+    "title": "Hasta dónde llega la evidencia",
+    "text": "Si aparecen efectos opuestos, describe quién podría verse afectado sin identificar personas. Devuelve el diseño al grupo para elegir una nueva ubicación y una prueba de seguimiento."
+   }
+  ],
+  "problem": "En cinco pruebas por destino, antes se llega tres veces a libros y cinco a la puerta. Después se llega cinco a libros y cuatro a la puerta. ¿Qué mejora y qué se debe revisar?",
+  "steps": [
+   "En el trayecto a libros el cambio es 5 − 3 = 2 llegadas más.",
+   "En el trayecto a la puerta se reduce de cinco a cuatro. Una prueba dejó de completarse.",
+   "Conserva los dos conteos y localiza el tramo donde la pieza de papel interrumpe el acceso a la puerta."
+  ],
+  "answer": "El acceso a libros mejoró en el modelo, pero la llegada a la puerta empeoró. El grupo debe revisar esa ruta antes de aceptar la propuesta.",
+  "quiz": {
+   "q": "¿Por qué un único total de llegadas puede resultar engañoso?",
+   "options": [
+    "Oculta que una de las rutas empeoró",
+    "Impide dibujar las dos rutas",
+    "Convierte los pasos en minutos"
+   ],
+   "correct": 0,
+   "explanation": "Los aumentos en un destino pueden compensar pérdidas en otro. Separar los datos deja visible cada efecto.",
+   "type": "choice",
+   "hint": "Compara el cambio para cada destino."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Si se completan 6 de 8 recorridos, ¿cuántos se interrumpen?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "Hay ocho recorridos posibles y seis completados. Los otros dos requieren revisar dónde se interrumpieron.",
+    "hint": "Descuenta los completados."
+   },
+   {
+    "q": "¿Qué forma de recoger comentarios protege mejor la privacidad del grupo?",
+    "options": [
+     "Exigir información médica para opinar",
+     "Publicar los problemas personales junto al plano",
+     "Opiniones voluntarias sin nombres ni diagnósticos"
+    ],
+    "correct": 2,
+    "explanation": "El diseño puede mejorarse a partir de dificultades de uso descritas de manera general sin exponer información privada.",
+    "type": "choice",
+    "hint": "Separa la experiencia de los datos personales."
+   }
+  ],
+  "research": "Escribe una devolución al grupo con un beneficio, un problema detectado y una pregunta para que quienes usan el aula participen en el siguiente ajuste.",
+  "diagram": {
+   "title": "Consultar a los usuarios después de un cambio",
+   "items": [
+    {
+     "label": "Beneficio",
+     "detail": "Dos llegadas más a libros"
+    },
+    {
+     "label": "Dificultad",
+     "detail": "Una menos a la puerta"
+    },
+    {
+     "label": "Respuesta",
+     "detail": "Escuchar y corregir"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "url": "https://alicia.concytec.gob.pe/vufind/Record/RENATI_2fd1881eb7bf74a2e37217ad36f1123d?sid=24795823",
+    "name": "RENATI y ALICIA · Movilidad y accesibilidad en Lima Metropolitana (2020)"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Consultar a los usuarios después de un cambio». Escribe una devolución al grupo con un beneficio, un problema detectado y una pregunta para que quienes usan el aula participen en el siguiente ajuste. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 pasos Libros De_3_a_5 Puerta De_5_a_4 Decisión Revisar_la_ruta Dos_destinos_exigen_dos_verificaciones",
+  "iconos": [
+   "🏫",
+   "🚪",
+   "📐"
+  ],
+  "table": {
+   "headers": [
+    "Destino",
+    "Antes",
+    "Después"
+   ],
+   "rows": [
+    [
+     "Libros",
+     "3 de 5",
+     "5 de 5"
+    ],
+    [
+     "Puerta",
+     "5 de 5",
+     "4 de 5"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07ctt31",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un fichero para la biblioteca de aula",
+  "title": "Pérdidas de tiempo al prestar un libro",
+  "intro": "Un problema de organización puede estudiarse separando una tarea en etapas. Observar cuánto dura cada una ayuda a decidir qué parte del proceso conviene rediseñar.",
+  "sections": [
+   {
+    "title": "Punto de partida",
+    "text": "En la biblioteca del aula se puede simular el préstamo de Paco Yunque con una tarjeta del cuento y un código inventado de lector. No se necesitan nombres ni datos de estudiantes reales."
+   },
+   {
+    "title": "Qué conviene registrar",
+    "text": "Cronometra desde la misma señal de inicio hasta la misma señal de cierre. Distingue buscar la ficha, anotar la salida y devolverla a su sitio. Repite para reconocer variaciones."
+   }
+  ],
+  "problem": "En un turno simulado se tarda 45 segundos en buscar la ficha, 15 en anotar y 10 en archivarla. ¿Qué etapa conviene investigar primero?",
+  "steps": [
+   "Suma 45 + 15 + 10 = 70 segundos para la operación completa.",
+   "Compara las duraciones. La búsqueda ocupa 45 segundos, más que las otras dos etapas juntas.",
+   "Observa si se confunden los rótulos o si las tarjetas se mezclan. Pueden ensayarse separadores conservando el registro de salida."
+  ],
+  "answer": "La búsqueda es candidata a mejora en este turno. Hay que observar más préstamos antes de generalizar.",
+  "quiz": {
+   "q": "¿Qué explica mejor por qué se estudia la búsqueda primero?",
+   "options": [
+    "Es la única etapa que tiene nombre",
+    "Se hizo al final del proceso",
+    "Ocupa el mayor tiempo observado"
+   ],
+   "correct": 2,
+   "explanation": "Buscar toma 45 segundos frente a 25 de las otras dos tareas juntas. Todavía se debe investigar por qué demora.",
+   "type": "choice",
+   "hint": "Compara el tiempo por etapa."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Buscar tarda 30 s, registrar 12 s y archivar 8 s. ¿Cuántos segundos toma el préstamo completo?",
+    "answers": [
+     "50"
+    ],
+    "explanation": "Las etapas se realizan en secuencia. Al sumar 30 + 12 + 8 se obtienen 50 segundos.",
+    "hint": "Suma las tres duraciones."
+   },
+   {
+    "q": "¿Qué información basta para una prueba ficticia de organización?",
+    "options": [
+     "Direcciones de estudiantes",
+     "Fotos de documentos de identidad",
+     "Títulos y códigos inventados"
+    ],
+    "correct": 2,
+    "explanation": "Los códigos y títulos permiten seguir el préstamo simulado sin recolectar datos personales que no se requieren para la tarea.",
+    "type": "choice",
+    "hint": "Elige los datos indispensables para ordenar."
+   }
+  ],
+  "research": "Abre Paco Yunque en Lecturas. Prepara una ficha con título, autor y un código ficticio. Define el instante de inicio y de término de cada etapa del préstamo.",
+  "diagram": {
+   "title": "Pérdidas de tiempo al prestar un libro",
+   "items": [
+    {
+     "label": "Buscar",
+     "detail": "45 segundos"
+    },
+    {
+     "label": "Anotar",
+     "detail": "15 segundos"
+    },
+    {
+     "label": "Archivar",
+     "detail": "10 segundos"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "Minam · Economía circular (2026)",
+    "url": "https://www.gob.pe/institucion/minam/noticias/1491472-minam-articula-esfuerzos-publico-privados-para-avanzar-hacia-una-economia-circular"
+   },
+   {
+    "name": "Ministerio de Cultura · Festival Perú Lee Lambayeque (2026)",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/1409834-ministerio-de-cultura-hoy-empieza-la-fiesta-del-libro-y-la-lectura-en-el-3-festival-peru-lee-lambayeque"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Pérdidas de tiempo al prestar un libro». Abre Paco Yunque en Lecturas. Prepara una ficha con título, autor y un código ficticio. Define el instante de inicio y de término de cada etapa del préstamo. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 barras Buscar 45 Anotar 15 Archivar 10 s Tiempo_de_un_préstamo_simulado",
+  "iconos": [
+   "📚",
+   "📎",
+   "🏷️"
+  ],
+  "readingId": "lecpaco",
+  "table": {
+   "headers": [
+    "Etapa",
+    "Tiempo"
+   ],
+   "rows": [
+    [
+     "Buscar",
+     "45 s"
+    ],
+    [
+     "Anotar",
+     "15 s"
+    ],
+    [
+     "Archivar",
+     "10 s"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07ctt32",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un fichero para la biblioteca de aula",
+  "title": "Capacidad útil de un fichero con separadores",
+  "intro": "La longitud de un fichero debe considerar el grosor de las tarjetas guardadas, los separadores y el espacio necesario para mover los dedos al buscar.",
+  "sections": [
+   {
+    "title": "Decisiones de diseño",
+    "text": "Medir una tarjeta muy delgada puede ser difícil. Apila diez tarjetas iguales sin comprimirlas y mide el grupo. Usa esa medición para estimar cuánto ocuparán varios grupos."
+   },
+   {
+    "title": "Una medida de control",
+    "text": "Conviene reservar holgura y comprobar el resultado con una muestra de carga completa. La estimación puede variar si los papeles tienen grosores diferentes o si se curvan."
+   }
+  ],
+  "problem": "Diez tarjetas juntas ocupan 4 mm. Se prevén 50 tarjetas, cuatro separadores de 1 mm y 10 mm libres para buscar. ¿Qué longitud interior se estima?",
+  "steps": [
+   "Cincuenta tarjetas forman cinco grupos de diez. Si cada grupo mide 4 mm, entonces ocupan 5 × 4 = 20 mm.",
+   "Cuatro separadores añaden 4 × 1 = 4 mm. Con ellos se llega a 24 mm.",
+   "Agrega los 10 mm reservados para mover las tarjetas. Obtienes 34 mm de longitud útil."
+  ],
+  "answer": "Se estiman 34 mm interiores, equivalentes a 3,4 cm. Falta probar la búsqueda con las cincuenta fichas.",
+  "quiz": {
+   "q": "¿Qué ventaja tiene medir un grupo de diez tarjetas similares?",
+   "options": [
+    "La longitud interior deja de importar",
+    "Su espesor conjunto se distingue mejor en la regla",
+    "Se elimina toda variación de grosor"
+   ],
+   "correct": 1,
+   "explanation": "El grupo ofrece una medida mayor frente a la división pequeña de la regla. Sigue siendo necesario comprobar si las tarjetas son similares.",
+   "type": "choice",
+   "hint": "Considera qué distancia puede distinguir la regla."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Diez tarjetas ocupan 5 mm. ¿Cuántos milímetros ocuparían cuarenta iguales sin separadores?",
+    "answers": [
+     "20"
+    ],
+    "explanation": "Cuarenta tarjetas forman cuatro paquetes de diez. Como cada paquete mide 5 mm, resultan 4 × 5 = 20 mm.",
+    "hint": "Cuenta grupos de diez."
+   },
+   {
+    "q": "Si se añaden dos separadores de 1 mm al fichero del ejemplo sin quitar la holgura, ¿qué longitud se estima?",
+    "options": [
+     "32 mm",
+     "36 mm",
+     "34 mm"
+    ],
+    "correct": 1,
+    "explanation": "Cada separador añade 1 mm. La nueva longitud es 34 + 2 = 36 mm para conservar la misma reserva libre.",
+    "type": "choice",
+    "hint": "Mantén fijas las demás cantidades."
+   }
+  ],
+  "research": "Mide en milímetros dos grupos de diez tarjetas de papel reutilizado. Estima el espacio para treinta y señala qué harías si los dos grosores no coinciden.",
+  "diagram": {
+   "title": "Capacidad útil de un fichero con separadores",
+   "items": [
+    {
+     "label": "Tarjetas",
+     "detail": "20 mm"
+    },
+    {
+     "label": "Separadores",
+     "detail": "4 mm"
+    },
+    {
+     "label": "Holgura",
+     "detail": "10 mm"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "Minam · Economía circular (2026)",
+    "url": "https://www.gob.pe/institucion/minam/noticias/1491472-minam-articula-esfuerzos-publico-privados-para-avanzar-hacia-una-economia-circular"
+   },
+   {
+    "name": "Ministerio de Cultura · Festival Perú Lee Lambayeque (2026)",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/1409834-ministerio-de-cultura-hoy-empieza-la-fiesta-del-libro-y-la-lectura-en-el-3-festival-peru-lee-lambayeque"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Capacidad útil de un fichero con separadores». Mide en milímetros dos grupos de diez tarjetas de papel reutilizado. Estima el espacio para treinta y señala qué harías si los dos grosores no coinciden. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 fichero 20 4 10 Longitud_interior_estimada_en_milímetros",
+  "iconos": [
+   "📚",
+   "📎",
+   "🏷️"
+  ]
+ },
+ {
+  "id": "g07ctt33",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un fichero para la biblioteca de aula",
+  "title": "Rótulos de autor para apellidos y seudónimos",
+  "intro": "Un fichero requiere una regla estable para decidir dónde buscar y dónde devolver cada ficha. Si se usa el apellido, ayuda destacarlo antes del nombre de pila.",
+  "sections": [
+   {
+    "title": "Cómo elegir",
+    "text": "Acuerda qué nombre de autor se mostrará para cada obra. Una tarjeta auxiliar puede orientar de un seudónimo al nombre utilizado en el catálogo sin duplicar el registro de préstamo."
+   },
+   {
+    "title": "Haz una comparación justa",
+    "text": "Separa por tramos de letras fáciles de leer. Comprueba qué sucede con las letras de los extremos y con la ñ dentro del orden alfabético español."
+   }
+  ],
+  "problem": "La ficha de Paco Yunque dice «Vallejo, César». Las pestañas cubren A a F, G a M, N a R y S a Z. ¿Dónde va y qué error conviene prever?",
+  "steps": [
+   "Reconoce el apellido de entrada, Vallejo, y su inicial V. No se usa aquí la letra del título ni la del nombre de pila.",
+   "Ubica V entre S y Z. Verifica también dónde se archivaría «Palma, Ricardo», cuya P cae entre N y R.",
+   "Escribe en la primera pestaña la indicación «Busca por apellido» y pide ubicar una ficha de prueba sin ayuda oral."
+  ],
+  "answer": "Paco Yunque se archiva por Vallejo en S a Z. Un rótulo explícito evita buscarlo por César o por Paco.",
+  "quiz": {
+   "q": "¿Qué rótulo permite hallar una obra de Ricardo Palma según la regla del caso?",
+   "options": [
+    "A a F",
+    "N a R",
+    "S a Z"
+   ],
+   "correct": 1,
+   "explanation": "La entrada comienza por Palma. La P viene después de la N y antes de la R en el alfabeto español.",
+   "type": "choice",
+   "hint": "Localiza la primera letra del apellido."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "Completa el apellido para archivar Paco Yunque. «___, César».",
+    "answers": [
+     "Vallejo"
+    ],
+    "explanation": "El autor de Paco Yunque es César Vallejo. En este fichero se antepone el apellido al nombre de pila.",
+    "hint": "La ficha corresponde a la pestaña S a Z."
+   },
+   {
+    "q": "¿Cómo se puede orientar a quien conoce otro nombre del autor?",
+    "options": [
+     "Abrir dos préstamos independientes para el mismo ejemplar",
+     "Añadir una referencia que remita a la entrada elegida",
+     "Cambiar la regla cada semana"
+    ],
+    "correct": 1,
+    "explanation": "Una referencia conserva una sola entrada para el ejemplar y permite encontrarla desde otra forma de nombrar al autor.",
+    "type": "choice",
+    "hint": "Evita generar dos registros del mismo ejemplar."
+   }
+  ],
+  "research": "Elige tres títulos peruanos de la biblioteca, escribe sus entradas por apellido y diseña una tarjeta de ayuda para alguien que solo recuerde un título.",
+  "diagram": {
+   "title": "Rótulos de autor para apellidos y seudónimos",
+   "items": [
+    {
+     "label": "Obra",
+     "detail": "Paco Yunque"
+    },
+    {
+     "label": "Autor",
+     "detail": "Vallejo, César"
+    },
+    {
+     "label": "Pestaña",
+     "detail": "S a Z"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "Minam · Economía circular (2026)",
+    "url": "https://www.gob.pe/institucion/minam/noticias/1491472-minam-articula-esfuerzos-publico-privados-para-avanzar-hacia-una-economia-circular"
+   },
+   {
+    "name": "Ministerio de Cultura · Festival Perú Lee Lambayeque (2026)",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/1409834-ministerio-de-cultura-hoy-empieza-la-fiesta-del-libro-y-la-lectura-en-el-3-festival-peru-lee-lambayeque"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Rótulos de autor para apellidos y seudónimos». Elige tres títulos peruanos de la biblioteca, escribe sus entradas por apellido y diseña una tarjeta de ayuda para alguien que solo recuerde un título. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 letras A–F G–M N–R S–Z V La_inicial_del_apellido_guía_la_búsqueda",
+  "iconos": [
+   "📚",
+   "📎",
+   "🏷️"
+  ],
+  "readingId": "lecpaco"
+ },
+ {
+  "id": "g07ctt34",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un fichero para la biblioteca de aula",
+  "title": "Tiempo y recursos para elaborar un fichero",
+  "intro": "Un plan de trabajo explica qué se hace, con qué recurso y en qué orden. Si dos personas realizan tareas independientes a la vez, el tiempo transcurrido puede diferir de la suma de sus tiempos de trabajo.",
+  "sections": [
+   {
+    "title": "Antes de armar",
+    "text": "Dos integrantes preparan el fichero. Una persona rotula tarjetas y otra revisa y dobla separadores de cartulina recuperada en buen estado. Se reúnen cuando ambas tareas terminan."
+   },
+   {
+    "title": "Durante el montaje",
+    "text": "El tiempo previo al armado depende de la tarea paralela más larga. Añade después lo que requiere el montaje y la inspección. Anota por separado la cantidad de papel y el tiempo de cada integrante."
+   }
+  ],
+  "problem": "Rotular toma 12 minutos, preparar separadores 8 y armar juntos 5. Las dos primeras tareas empiezan al mismo tiempo. ¿Cuándo estará listo el fichero?",
+  "steps": [
+   "Ubica los dos inicios en el minuto cero. La preparación de separadores acaba al minuto ocho y el rotulado al doce.",
+   "El armado necesita tener ambos productos disponibles. Empieza al minuto doce si todo está conforme.",
+   "Suma los cinco minutos finales al último término de preparación. Se llega al minuto diecisiete."
+  ],
+  "answer": "El proceso dura 17 minutos. Si una sola persona hiciera las tres tareas seguidas con los mismos tiempos, sumaría 25 minutos.",
+  "quiz": {
+   "q": "¿Qué impide comenzar el armado al minuto ocho del ejemplo?",
+   "options": [
+    "La bandeja pesa ocho gramos",
+    "Las dos tareas terminaron al minuto cero",
+    "Todavía faltan tarjetas por rotular"
+   ],
+   "correct": 2,
+   "explanation": "El armado requiere los separadores y el rotulado. Al minuto ocho aún faltan cuatro minutos para completar este último.",
+   "type": "choice",
+   "hint": "Identifica qué producto falta a esa hora."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Dos tareas simultáneas duran 9 y 14 minutos. Luego se prueba durante 6 minutos. ¿Cuántos minutos transcurren en total?",
+    "answers": [
+     "20"
+    ],
+    "explanation": "El paso posterior espera hasta el minuto 14. La prueba dura seis minutos y concluye al minuto 20.",
+    "hint": "Escoge la tarea inicial más larga antes de sumar."
+   },
+   {
+    "q": "¿En qué caso habría que revisar el plan de tareas paralelas?",
+    "options": [
+     "Si las dos actividades son independientes",
+     "Si cada una tiene los insumos necesarios",
+     "Si ambas personas necesitan la única plantilla disponible durante toda su tarea"
+    ],
+    "correct": 2,
+    "explanation": "Un recurso compartido de uso exclusivo puede obligar a esperar y retrasar una tarea prevista para ejecutarse al mismo tiempo.",
+    "type": "choice",
+    "hint": "Comprueba qué material necesitan a la vez."
+   }
+  ],
+  "research": "Haz un horario para dos integrantes con una sola regla disponible. Separa las tareas que la requieren y calcula cuándo podrían empezar la evaluación final.",
+  "diagram": {
+   "title": "Tiempo y recursos para elaborar un fichero",
+   "items": [
+    {
+     "label": "Rotulado",
+     "detail": "12 min"
+    },
+    {
+     "label": "Separadores",
+     "detail": "8 min en paralelo"
+    },
+    {
+     "label": "Armado",
+     "detail": "5 min al final"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "Minam · Economía circular (2026)",
+    "url": "https://www.gob.pe/institucion/minam/noticias/1491472-minam-articula-esfuerzos-publico-privados-para-avanzar-hacia-una-economia-circular"
+   },
+   {
+    "name": "Ministerio de Cultura · Festival Perú Lee Lambayeque (2026)",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/1409834-ministerio-de-cultura-hoy-empieza-la-fiesta-del-libro-y-la-lectura-en-el-3-festival-peru-lee-lambayeque"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Tiempo y recursos para elaborar un fichero». Haz un horario para dos integrantes con una sola regla disponible. Separa las tareas que la requieren y calcula cuándo podrían empezar la evaluación final. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 paralelo 12 8 5 Las_dos_preparaciones_empiezan_juntas",
+  "iconos": [
+   "📚",
+   "📎",
+   "🏷️"
+  ]
+ },
+ {
+  "id": "g07ctt35",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un fichero para la biblioteca de aula",
+  "title": "Rapidez y exactitud en la devolución de fichas",
+  "intro": "Una organización veloz puede dejar errores que dificulten el siguiente préstamo. Establece una condición de tiempo y otra de exactitud para evaluar el fichero.",
+  "sections": [
+   {
+    "title": "Verifica el resultado",
+    "text": "Utiliza un lote de títulos con apellidos variados. Baraja los pedidos del segundo ensayo y equilibra el orden de los diseños. Define como error una ficha devuelta a un grupo de letras incorrecto."
+   },
+   {
+    "title": "Cómo interpretar los datos",
+    "text": "Mide por separado los segundos y las devoluciones correctas. Si la velocidad mejora pero la exactitud empeora, revisa en qué pestaña se confunden las tarjetas antes de escoger."
+   }
+  ],
+  "problem": "Se exigen diez devoluciones correctas de diez y un tiempo total de hasta 90 segundos. El modelo A tarda 71 y acierta 8. B tarda 87 y acierta 10. ¿Cuál cumple?",
+  "steps": [
+   "Ambos tiempos son menores que 90 segundos. A es 16 segundos más rápido que B.",
+   "A deja dos tarjetas fuera de lugar y B devuelve las diez correctamente.",
+   "Revisa el margen de tiempo de B. Con 90 − 87 = 3 segundos de margen conviene repetir la prueba con otro lote comparable."
+  ],
+  "answer": "B cumple ambos criterios en el ensayo. La rapidez de A no compensa las dos ubicaciones equivocadas.",
+  "quiz": {
+   "q": "Un modelo C tarda 91 segundos y acierta las diez fichas. ¿Qué se concluye?",
+   "options": [
+    "Cumple las dos metas",
+    "Cumple exactitud y excede el tiempo",
+    "Incumple la exactitud"
+   ],
+   "correct": 1,
+   "explanation": "La exactitud coincide con el objetivo, pero el tiempo supera en un segundo el máximo permitido.",
+   "type": "choice",
+   "hint": "Compara cada dato con su propio requisito."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "El límite es 90 segundos. Un ensayo tarda 82. ¿Cuántos segundos quedan de margen?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "El margen es lo que falta para alcanzar el límite. En este caso se calcula 90 − 82 = 8 segundos.",
+    "hint": "Resta el tiempo real del máximo."
+   },
+   {
+    "q": "¿Cómo se puede investigar por qué se archivaron mal dos fichas?",
+    "options": [
+     "Eliminar esas dos tarjetas de la evaluación",
+     "Aumentar el tiempo sin examinar la ubicación",
+     "Revisar letras y rótulos donde se produjeron los errores"
+    ],
+    "correct": 2,
+    "explanation": "La ubicación de cada error permite comprobar si una letra de borde o un rótulo confuso contribuyó al problema.",
+    "type": "choice",
+    "hint": "Localiza los casos que no se clasificaron bien."
+   }
+  ],
+  "research": "Diseña diez tarjetas de prueba con apellidos variados que incluyan los extremos de cada pestaña. Define el criterio de éxito y guarda una tabla de tiempo y exactitud.",
+  "diagram": {
+   "title": "Rapidez y exactitud en la devolución de fichas",
+   "items": [
+    {
+     "label": "Tiempo",
+     "detail": "Hasta 90 segundos"
+    },
+    {
+     "label": "Exactitud",
+     "detail": "10 de 10"
+    },
+    {
+     "label": "Resultado",
+     "detail": "Cumple el modelo B"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "Minam · Economía circular (2026)",
+    "url": "https://www.gob.pe/institucion/minam/noticias/1491472-minam-articula-esfuerzos-publico-privados-para-avanzar-hacia-una-economia-circular"
+   },
+   {
+    "name": "Ministerio de Cultura · Festival Perú Lee Lambayeque (2026)",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/1409834-ministerio-de-cultura-hoy-empieza-la-fiesta-del-libro-y-la-lectura-en-el-3-festival-peru-lee-lambayeque"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Rapidez y exactitud en la devolución de fichas». Diseña diez tarjetas de prueba con apellidos variados que incluyan los extremos de cada pestaña. Define el criterio de éxito y guarda una tabla de tiempo y exactitud. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 pasos Criterios 10_aciertos_en_90_s A 8_aciertos_en_71_s B 10_aciertos_en_87_s Dos_condiciones_para_aceptar_el_fichero",
+  "iconos": [
+   "📚",
+   "📎",
+   "🏷️"
+  ],
+  "table": {
+   "headers": [
+    "Diseño",
+    "Tiempo",
+    "Aciertos"
+   ],
+   "rows": [
+    [
+     "A",
+     "71 s",
+     "8 de 10"
+    ],
+    [
+     "B",
+     "87 s",
+     "10 de 10"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "g07ctt36",
+  "subject": "Ciencia y Tecnología",
+  "grade": 7,
+  "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+  "unit": "Un fichero para la biblioteca de aula",
+  "title": "Cuaderno de campo y balance de materiales",
+  "intro": "Un cuaderno de campo registra lo que se hizo, lo que se observó y por qué cambió el diseño. Una entrada fechada puede incluir un croquis, cantidades, dificultades y la próxima decisión.",
+  "sections": [
+   {
+    "title": "Evalúa el impacto",
+    "text": "Para analizar el uso del papel, registra por separado material recuperado, material nuevo, recortes aún utilizables y residuos. Define la unidad de cada cálculo y el periodo observado."
+   },
+   {
+    "title": "Hasta dónde llega la evidencia",
+    "text": "Usar una parte de material recuperado no permite calcular automáticamente una reducción de emisiones. Haría falta información sobre la obtención, traslado, duración y destino de las piezas."
+   }
+  ],
+  "problem": "Un fichero usa 12 tarjetas recuperadas y 8 nuevas del mismo tamaño. En el primer ensayo fallan dos pestañas, que se corrigen sin cambiar tarjetas. ¿Qué se puede comunicar?",
+  "steps": [
+   "Suma las tarjetas usadas. Se incorporaron 12 + 8 = 20 tarjetas al fichero.",
+   "Calcula la proporción recuperada por cantidad de tarjetas. Es 12 ÷ 20 = 0,6, equivalente al 60 %.",
+   "Anota el problema de las pestañas, la corrección y la fecha para repetir la clasificación. El porcentaje se refiere solo a las tarjetas."
+  ],
+  "answer": "El 60 % de las tarjetas utilizadas era recuperado. Falta evaluar la duración de las pestañas y otros efectos del proyecto.",
+  "quiz": {
+   "q": "¿Qué entrada permite reconstruir una mejora?",
+   "options": [
+    "Una foto final sin explicación",
+    "Solo el nombre del grupo",
+    "Fecha, error observado, cambio y nueva prueba"
+   ],
+   "correct": 2,
+   "explanation": "La secuencia de observación, ajuste y comprobación muestra por qué se tomó una decisión y permite repetirla.",
+   "type": "choice",
+   "hint": "Busca una relación entre el problema y lo realizado."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "De 25 tarjetas se recuperaron 15. ¿Qué porcentaje por cantidad se reutilizó? Escribe solo el número.",
+    "answers": [
+     "60"
+    ],
+    "explanation": "Quince de veinticinco equivalen a tres quintos. Al multiplicar esa fracción por cien se obtiene 60 %.",
+    "hint": "Divide la parte entre el total y multiplica por cien."
+   },
+   {
+    "q": "¿Qué afirmación necesitaría datos ambientales adicionales?",
+    "options": [
+     "Se corrigieron dos pestañas",
+     "Se redujeron en 60 % las emisiones del proyecto",
+     "Ocho tarjetas fueron nuevas"
+    ],
+    "correct": 1,
+    "explanation": "La cantidad de tarjetas recuperadas no mide por sí misma emisiones. Habría que estudiar materiales, transporte y otras etapas.",
+    "type": "choice",
+    "hint": "Identifica qué magnitud no se midió."
+   }
+  ],
+  "research": "Escribe dos entradas de un cuaderno de campo ficticio. Incluye un dibujo antes y después, una medición, un límite del ensayo y el destino previsto de los recortes.",
+  "diagram": {
+   "title": "Cuaderno de campo y balance de materiales",
+   "items": [
+    {
+     "label": "Material",
+     "detail": "12 recuperadas y 8 nuevas"
+    },
+    {
+     "label": "Cambio",
+     "detail": "Corregir dos pestañas"
+    },
+    {
+     "label": "Seguimiento",
+     "detail": "Repetir la clasificación"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 22",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+   },
+   {
+    "name": "MINEDU · Diseño de soluciones tecnológicas, primero de secundaria, p. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "MINEDU · Bases de Eureka 2026, soluciones tecnológicas, pp. 17 y 18",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf#page=17"
+   },
+   {
+    "name": "Minam · Economía circular (2026)",
+    "url": "https://www.gob.pe/institucion/minam/noticias/1491472-minam-articula-esfuerzos-publico-privados-para-avanzar-hacia-una-economia-circular"
+   },
+   {
+    "name": "Ministerio de Cultura · Festival Perú Lee Lambayeque (2026)",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/1409834-ministerio-de-cultura-hoy-empieza-la-fiesta-del-libro-y-la-lectura-en-el-3-festival-peru-lee-lambayeque"
+   }
+  ],
+  "prompt": "Soy estudiante de 1.º de secundaria en Perú. Ayúdame con «Cuaderno de campo y balance de materiales». Escribe dos entradas de un cuaderno de campo ficticio. Incluye un dibujo antes y después, una medición, un límite del ensayo y el destino previsto de los recortes. Usa un caso nuevo de mi colegio con datos simulados. Pide primero mi propuesta y un criterio medible. Revisa mis decisiones paso a paso, da pistas y espera mi respuesta. Pregunta al final qué evidencia falta y qué cambiaría para volver a probar.",
+  "fig": "tec7 reserva 5 4 12 Doce_tarjetas_recuperadas_de_un_total_de_veinte",
+  "iconos": [
+   "📚",
+   "📎",
+   "🏷️"
+  ]
+ }
+]

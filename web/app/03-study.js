@@ -77,6 +77,11 @@ function recursosDestacados(d){
  if(d.zone==='C'&&/chasqui|programo|direccion|recorrido|algoritmo|repeticion|bucle|coordenada|plano cuadriculado/.test(normalizar(d.title))&&['Competencias transversales','Matemática','Personal Social'].includes(d.subject))tiras+=enlaceRuta(d.grade);
  if(d.zone==='C'&&d.grade>=4&&/ahorro|^g05pse|presupuesto|ingresos y gastos/.test(d.id+' '+normalizar(d.title)))tiras+=enlaceAhorro(d.grade);
  if(d.zone==='C'&&d.grade>=6&&/porcentaje|por ciento|descuento|cambios sucesivos|nueva base|^g06maq4[1-6]|^g06pse(11|12|24|25)/.test(d.id+' '+normalizar(d.title)))tiras+=enlaceDescuentos(d.grade);
+ const obra=d.readingId?db.get(d.readingId):null;
+ if(obra){
+  const lugar=ubicacionEnObra(d,obra);
+  tiras=filaConEnlace(obra.title,obra.author+' · '+(lugar?lugar.rotulo:'Leer sin conexión'),'book-open',()=>abrirRecurso(obra.id,lugar?{lecturaGuiada:lugar.n}:{}))+tiras;
+ }
  let enlaces=`${tiras}${publicacion?filaConEnlace(publicacion.title,publicacion.org+(d.docPage?' · pág. '+d.docPage:''),'book-marked',()=>abrirRecurso(publicacion.id,{sourcePage:d.docPage||0})):''}
  ${video?filaConEnlace(video.title,'Video sin conexión','circle-play',()=>abrirRecurso(video.id)):''}
  ${foto?filaConEnlace(foto.title,'Atlas escolar','image',()=>abrirRecurso(foto.id)):''}

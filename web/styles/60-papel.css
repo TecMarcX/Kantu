@@ -13,7 +13,7 @@
 .pb-header b{color:var(--ink);font-weight:820}
 .pb-note{color:var(--bad);font-size:.84rem;font-weight:750;text-align:right}
 .pb-note.correct{color:var(--ok)}
-.pb-flag{color:var(--muted);font-weight:700;font-size:.88rem;gap:7px;padding:0 9px;min-height:40px;border-radius:26px}
+.pb-flag{flex:none;white-space:nowrap;color:var(--muted);font-weight:700;font-size:.88rem;gap:7px;padding:0 9px;min-height:40px;border-radius:26px}
 .pb-flag[aria-pressed=true]{color:var(--idea-ink);background:var(--idea)}
 .pb-track .track{margin:8px 0;height:5px}
 .pb-stage{position:relative;flex:1 1 auto;min-height:100px;border-radius:13px;border:1px solid var(--mid);background:var(--shade);overflow:hidden}

@@ -15,12 +15,17 @@ import io,sys,os,hashlib,json,re,argparse,time
 TMP=ROOT/'tmp/pdf';TMP.mkdir(exist_ok=True,parents=True)
 for sub in ['fichas','graficos','cuadernos']:(DEST/sub).mkdir(exist_ok=True,parents=True)
 for name,file,weight in [('K','dmsans',410),('B','plusjakartasans',790)]:
- f=TMP/(name+'.ttf')
+ origen=ROOT/('web/fonts/'+file+'.ttf')
+ args={'wght':weight}
+ if name=='K':args['opsz']=16
+ # La fecha de compilación no debe alterar la fuente incrustada en cada PDF.
+ sello=hashlib.sha256(origen.read_bytes()+repr(args).encode()).hexdigest()[:16]
+ f=TMP/(name+'-'+sello+'.ttf')
  if not f.exists():
-  font=OpenType(ROOT/('web/fonts/'+file+'.ttf'))
-  args={'wght':weight}
-  if name=='K':args['opsz']=16
-  inst=instantiateVariableFont(font,args,inplace=False);inst.save(f)
+  font=OpenType(origen,recalcTimestamp=False)
+  inst=instantiateVariableFont(font,args,inplace=False)
+  inst.recalcTimestamp=False
+  inst.save(f)
  PM.registerFont(TTFont(name,str(f),asciiReadable=False))
 PM.registerFont(TTFont('M','/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',asciiReadable=False))
 PM.registerFont(TTFont('S','/usr/share/fonts/truetype/dejavu/DejaVuMathTeXGyre.ttf',asciiReadable=False))

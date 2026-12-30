@@ -181,7 +181,7 @@ abstract class KantuActivity extends Activity {
     }
     void kitProgress(int percent){}
     boolean allowed(String s) {
-        return remote(s) || s!=null && s.matches("(?:libros|fichas|cuadernos|videos|atlas|laminas|archivo)/[A-Za-z0-9_-]{1,82}\\.(?:pdf|mp4|png|jpg)");
+        return remote(s) || s!=null && s.matches("(?:libros|literatura|fichas|cuadernos|videos|atlas|laminas|archivo)/[A-Za-z0-9_-]{1,82}\\.(?:pdf|mp4|png|jpg)");
     }
     void saveAsset(String name,String title){
         if(!allowed(name))return;

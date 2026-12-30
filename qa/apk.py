@@ -7,11 +7,14 @@ sys.path.insert(0,str(base/'tools'))
 from indice_inicial import desplegar
 path=Path(sys.argv[1]) if len(sys.argv)>1 else base/'dist/Kantu.apk'
 strict='--final' in sys.argv
+limite=11 if strict else 8 if '--hasta-segundo' in sys.argv else 6 if '--primaria' in sys.argv else 0
 def check(url):
  assert re.fullmatch(r'(?:(?:http|https)://)\S+',url),url
 def qacheck(q):
  assert q['q'].strip() and (q.get('explanation') or q.get('steps')),(q['q'],list(q))
  if q.get('type','choice')=='choice':
+  # Las opciones se barajan al redactar una práctica. La solución debe explicar el dato.
+  assert not re.search(r'\b(?:primera|segunda|tercera|última) (?:opción|alternativa)\b',q.get('explanation',''),re.I),(q['q'],q['explanation'])
   assert 0<=q['correct']<len(q['options']) and len(set(q['options']))==len(q['options']),q
  else:assert q['answers'][0].strip(),q
 with zipfile.ZipFile(path) as z:
@@ -74,7 +77,7 @@ with zipfile.ZipFile(path) as z:
  for v in data['vocab']:
   for w in v['items']:asset(w['image'])
  # Esta parte valida el inventario publicado desde el archivo terminado.
- if strict or '--primaria' in sys.argv:
+ if limite:
   from materiales import leer_indice
   materiales=leer_indice()
   for nombre,(cantidad,suma) in materiales.items():
@@ -88,7 +91,18 @@ with zipfile.ZipFile(path) as z:
   for t in data['glosario']:
    assert t['ejemplo'].count('_')==1 and t['palabra'] and t['definicion'],t
    if 'imagen' in t:assert t['imagen'] in imagenes,t['clave']
-  for g in range(1,12 if strict else 7):
+  if limite==8:
+   assert {d['grade']for d in data['school']}==set(range(1,9)),'La edición abarca primaria y los dos primeros grados de secundaria'
+   assert all('pdf' in lectura for lectura in data['readings']) and len(data['readings'])>=101
+   portales=[url for grupo in data['bibliotecas']for _,_,url in grupo['portales']]
+   assert len(set(portales))>=15
+   for url in portales:check(url)
+   assert all('solutions' in m and len(m['solutions'])==m['length']for m in data['forms'])
+   assert len(data['photos'])>=502
+   for clave in ['intro','problem','research','prompt']:
+    repetidos=[t[:70]for t,n in Counter(d[clave].strip() for d in data['school']).items() if n>1]
+    assert not repetidos,(clave,repetidos[:3])
+  for g in range(1,limite+1):
    t=[d for d in data['school'] if d['grade']==g]
    por_competencia=Counter(d['competency']for d in t)
    eje='primary' if g<7 else 'secondary'
@@ -111,10 +125,11 @@ with zipfile.ZipFile(path) as z:
  for g in range(1,12):
   a=[d for d in data['school'] if d['grade']==g]
   c=Counter(d['subject'] for d in a)
+  if not a and g>limite:continue
   totals[g]=dict(c)
-  if strict or ('--primaria' in sys.argv and g<=6):assert min(c.values())>=20 and len(c)>=(10 if g<=6 else 12),(g,c)
+  if g<=limite:assert c and min(c.values())>=20 and len(c)>=(10 if g<=6 else 12),(g,c)
   print(g,len(a),sum(1+len(d['extras']) for d in a),dict(c))
- if strict:
+ if limite>=8:
   for m in data['majors']:assert not set(m['courses'])-set(v['subject'] for v in data['college']),m['name']
  print('Unidades',len(data['college']),'en',len({d['subject'] for d in data['college']}),'cursos de carrera. Banco',len(data['bank']),'en',len({q['subject'] for q in data['bank']}),'materias.')
  print('Videos',len(data['videos']),'láminas',len(data['printed']),'fotos',len(data['photos']),'lecturas',len(data['readings']),'estudios',len(data['peru']))

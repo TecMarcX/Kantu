@@ -14,7 +14,7 @@ def words(lesson):
  return ' '.join(dict.fromkeys(k for k in words if len(k)>2 or any(c.isdigit() for c in k)))
 def write_packs(data,out):
  folder=out/'packs';folder.mkdir(exist_ok=True)
- keep={'photos':'id title author intro area image location keys','videos':'id title zone grade subjects keys intro duration poster path','school':'id grade subject title unit plus','college':'id grade subject title unit','bank':'id subject topic q level','readings':'id title intro author url subjects grade area zone','shelf':'id title zone type org date subjects group ref size pages url grades pdf'}
+ keep={'photos':'id title author intro area image location keys','videos':'id title zone grade subjects keys intro duration poster path','school':'id grade subject title unit plus','college':'id grade subject title unit','bank':'id subject topic q level','readings':'id title intro author url subjects grade area zone genero orientacion palabras partesLibro','shelf':'id title zone type org date subjects group ref size pages url grades pdf'}
  inventory=[];search=[];keys={};index=defaultdict(dict)
  def put(obj):
   rel='packs/p%04d.json'%len(inventory)
@@ -40,6 +40,21 @@ def write_packs(data,out):
     piece=rows[i:i+stride]
     record={}
     for d in piece:
+     if kind=='readings':
+      # Cada lectura lleva índice propio. Se pueden abrir libros de miles de páginas
+      # sin cargar en el teléfono el texto entero ni enviarlo por el puente de una vez.
+      paginas=d.pop('hojas')
+      segmentos=[];grupo=[];tamano=0
+      for j,pagina in enumerate(paginas):
+       medida=len(mini(pagina).encode())+1
+       if grupo and tamano+medida>225000:
+        segmentos.append([j-len(grupo),put({'readings':{d['id']:{'hojas':grupo}}})])
+        grupo=[];tamano=0
+       grupo.append(pagina);tamano+=medida
+      if segmentos:
+       segmentos.append([len(paginas)-len(grupo),put({'readings':{d['id']:{'hojas':grupo}}})])
+       d['segmentos']=segmentos
+      else:d['hojas']=grupo
      omit=set(d)-fields
      strips.update(omit)
      record[d['id']]={k:d.pop(k) for k in sorted(omit)}

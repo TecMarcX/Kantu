@@ -32,7 +32,7 @@ const contar=(n,singularTexto,pluralTexto)=>n+' '+(n===1?singularTexto:pluralTex
 const nombreGrado=g=>(g<=6?g:g-6)+'.º de '+(g<=6?'primaria':'secundaria');
 const etiquetaSeccion={C:'Colegio',A:'Admisión',U:'Universidad'};
 const nombresDeRecurso={school:'Tema escolar',college:'Tema universitario',bank:'Pregunta',majors:'Carrera',schools:'Universidad',books:'Libro',readings:'Lectura',photos:'Atlas',peru:'Investigación',videos:'Video',exams:'Fuente oficial',resources:'Recurso',guides:'Cuaderno',experiments:'Laboratorio',printed:'Publicación',shelf:'Documento peruano'};
-const db=new Map(),preguntas=new Map();
+const db=new Map();
 const agrupar=(arreglo,llave)=>{const resultado=new Map();for(let elemento of arreglo){const k=llave(elemento);if(!resultado.has(k))resultado.set(k,[]);resultado.get(k).push(elemento);}return resultado};
 const mapaDeCursos=new Map(), lecciones=[...D.school,...D.college];
 const claveDeCurso=(seccion,g,materia)=>seccion+'#'+(seccion==='C'?g:0)+'#'+materia;
@@ -69,6 +69,13 @@ function leccionCompleta(d){
 for(let claseRecurso of Object.keys(D.detailFields)){
  const modelo={};
  for(const llave of D.detailFields[claseRecurso])Object.defineProperty(modelo,llave,{get(){return leccionCompleta(this)[llave]}});
+ if(claseRecurso==='school'||claseRecurso==='college'){
+   Object.defineProperty(modelo,'testIds',{get(){
+     const lista=this._tests.map((_,i)=>this.id+'_'+i);
+     Object.defineProperty(this,'testIds',{value:lista,enumerable:true});
+     return lista;
+   }});
+ }
  modelos[claseRecurso]=modelo;
 }
 function textoAdicional(d){
@@ -104,6 +111,33 @@ class PreguntaBreve{
  get steps(){return this.src.steps}
 }
 
+// Conservamos en el historial los identificadores de siempre. Al entrar a un
+// grado solo se preparan las preguntas que se llegan a consultar.
+const preguntasPreparadas=new Map();
+const preguntas={
+ get(id){
+   if(typeof id!=='string')return;
+   const previa=preguntasPreparadas.get(id);
+   if(previa)return previa;
+   const directa=db.get(id);
+   if(directa&&directa.kind==='bank')return directa;
+   const marca=id.lastIndexOf('_');
+   if(marca<1)return;
+   const ficha=db.get(id.slice(0,marca));
+   if(!ficha||!ficha._tests)return;
+   const posicion=Number(id.slice(marca+1));
+   if(!Number.isInteger(posicion)||posicion<0||posicion>=ficha._tests.length||ficha.testIds[posicion]!==id)return;
+   const ejercicio=new PreguntaBreve(ficha,posicion,ficha._tests[posicion]);
+   preguntasPreparadas.set(id,ejercicio);
+   return ejercicio;
+ },
+ has(id){return this.get(id)!==undefined},
+ *values(){
+   for(const ficha of lecciones)for(const clave of ficha.testIds)yield this.get(clave);
+   yield* D.bank;
+ }
+};
+
 function iniciarCatalogo(){
  for(let claseRecurso of Object.keys(nombresDeRecurso)){
    for(const [i,d] of D[claseRecurso].entries()){
@@ -115,16 +149,12 @@ function iniciarCatalogo(){
      if(db.has(d.id))console.error('ID duplicado',d.id);
      db.set(d.id,d);
      if(claseRecurso==='bank'){
-       d.type='choice';d.topicKey=claveDeCurso('A',0,d.subject);preguntas.set(d.id,d);
+       d.type='choice';d.topicKey=claveDeCurso('A',0,d.subject);
      }
      if(claseRecurso==='school'||claseRecurso==='college'){
        d.key=claveDeCurso(d.zone,d.grade,d.subject);
        if(!mapaDeCursos.has(d.key))mapaDeCursos.set(d.key,[]);
        mapaDeCursos.get(d.key).push(d);
-       d.testIds=d._tests.map((tipoDato,k)=>{
-          const enunciado=new PreguntaBreve(d,k,tipoDato);
-          preguntas.set(enunciado.id,enunciado);return enunciado.id;
-       })
      }
    }
  }

@@ -1,4 +1,6 @@
 const paginas={
+ indiceObra,
+ cronologia:elegirCronologia,sucesos:rondaCronologica,
  glosario:listaGlosario,termino:detalleTermino,practicarPalabras:retoGlosario,
  metaSemanal:vistaMetaSemanal,informe:vistaInforme,
  dictado:tallerDictado,
@@ -7,7 +9,7 @@ const paginas={
  comparePhotos:compararFotos,recall:vistaRepaso,
  paper:pruebaEnHoja,paperResult:resultadoEnHoja,becas:vistaBecas,
  strips:tallerFracciones,abacus:tallerCanjes,shelf:estantePeru,volume:vistaPublicacion,patterns:tallerPatrones,words:vistaPalabras,printed:vistaLaminas,singlePrint:vistaLamina,mathPlay:vistaFeria,home:vistaInicio,library:vistaBiblioteca,practice:vistaPractica,progress:vistaAvance,schools:listaUniversidades,majors:listaCarreras,allCourses:listaCursos,school:detalleUniversidad,major:detalleCarrera,course:vistaCurso,schoolGallery:galeriaCurso,lesson:vistaLeccion,question:vistaPregunta,related:vistaRelacionados,bank:vistaBanco,questions:preguntasDelTema,
- search:busquedaGeneral,saved:vistaGuardados,official:vistaDocumentoOficial,exams:vistaExamenes,book:vistaLibro,books:vistaLibros,guide:vistaCuaderno,guides:vistaCuadernos,photos:vistaFotos,photo:vistaFoto,videos:vistaVideos,video:vistaVideo,readings:vistaLecturas,reading:vistaLectura,peru:catalogoInvestigaciones,research:vistaInvestigacion,links:vistaEnlaces,
+ search:busquedaGeneral,saved:vistaGuardados,official:vistaDocumentoOficial,exams:vistaExamenes,book:vistaLibro,books:vistaLibros,guide:vistaCuaderno,guides:vistaCuadernos,photos:vistaFotos,photo:vistaFoto,videos:vistaVideos,video:vistaVideo,readings:vistaLecturas,bibliotecas:vistaBibliotecas,reading:vistaLectura,peru:catalogoInvestigaciones,research:vistaInvestigacion,links:vistaEnlaces,
  config:vistaConfiguracion,test:vistaPrueba,result:vistaResultado,review:vistaRevision,ai:vistaIA,history:vistaIntentos,mistakes:vistaErrores,completed:vistaEstudiados,notes:vistaApuntes,settings:vistaAjustes,about:vistaCreditos
 };
 function iniciarAplicacion(){

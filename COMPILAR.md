@@ -13,7 +13,7 @@ export KANTU_SDK="$HOME/Android/Sdk"
 sdkmanager --sdk_root="$KANTU_SDK" "platform-tools" "platforms;android-35" "build-tools;35.0.0"
 git clone https://github.com/TecMarcX/Kantu.git
 cd Kantu
-git checkout 0.0.1
+git checkout 0.0.1+3
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -28,8 +28,8 @@ El repositorio conserva en `content/materiales.json` la ruta, el tamaño y la hu
 
 ```bash
 mkdir -p tmp/origen
-curl -fL --retry 3 https://github.com/TecMarcX/Kantu/releases/download/0.0.1/Kantu.apk -o tmp/origen/Kantu.apk
-curl -fL --retry 3 https://github.com/TecMarcX/Kantu/releases/download/0.0.1/Kantu.sha256 -o tmp/origen/Kantu.sha256
+curl -fL --retry 3 https://github.com/TecMarcX/Kantu/releases/download/0.0.1%2B3/Kantu.apk -o tmp/origen/Kantu.apk
+curl -fL --retry 3 https://github.com/TecMarcX/Kantu/releases/download/0.0.1%2B3/Kantu.sha256 -o tmp/origen/Kantu.sha256
 (cd tmp/origen && sha256sum -c Kantu.sha256)
 python tools/materiales.py --desde tmp/origen/Kantu.apk
 python tools/materiales.py
@@ -45,7 +45,7 @@ source qa/android/env.sh
 apksigner verify --verbose --print-certs dist/Kantu.apk
 aapt dump badging dist/Kantu.apk | head -n 4
 (cd dist && sha256sum -c Kantu.sha256)
-python tools/cobertura.py dist/Kantu.apk --primaria
+python tools/cobertura.py dist/Kantu.apk
 ```
 
 Se crea `dist/Kantu.apk` con identificador `pe.kantu.aprende`. El script crea una clave privada local en `.secrets/` al compilar por primera vez. Guarda una copia privada si vas a distribuir tus propias actualizaciones. Los certificados de compilaciones independientes serán distintos. Android exige el mismo certificado y una versión interna compatible para actualizar una instalación existente. Las huellas del APK que generes serán distintas a las del APK publicado.
@@ -62,6 +62,8 @@ qa/verificar-interfaz.sh
 python qa/tablas.py
 python qa/grados.py 1 2 3 4 5 6
 ```
+
+La primera ejecución de la prueba de interfaz solicita a las instituciones los cuadernillos de las hojas de respuestas que falten en `tmp/colecciones/`. `python qa/cuadernillos.py` permite comprobarlos por separado. Solo se utilizan para probar el lector y no se añaden al APK.
 
 La prueba por curso revisa títulos, claves, PDF, SVG, fuentes y las pantallas de estudio, ficha, caso y evaluación. Las pruebas de interfaz pueden usar el Chromium del sistema. Si no está instalado ejecuta `python -m playwright install chromium`.
 

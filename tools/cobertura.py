@@ -9,7 +9,7 @@ import zipfile
 
 RAIZ=Path(__file__).resolve().parents[1]
 
-def contar_en(archivo,primaria):
+def contar_en(archivo,primaria=False,hasta_segundo=False):
     with zipfile.ZipFile(archivo) as zip_apk:
         texto=zip_apk.read('assets/data.js').decode()
         catalogo=desplegar(json.loads(texto.split('window.KD=',1)[1].rstrip(';\n ')))
@@ -17,7 +17,11 @@ def contar_en(archivo,primaria):
     salida=['# Material disponible en Kantu Perú','',
         'El recuento sale del catálogo que lleva el APK. Un tema es una ficha con una lección, un ejemplo desarrollado y preguntas. Los cursos opcionales también figuran en las tablas.','']
     etapas=[('Primaria',1,6,'ma co ct ps ar ef er tr in cs')]
-    if not primaria:etapas.append(('Secundaria',7,11,'ma co ct hs dp et ar ef er tr in cs'))
+    grados={t['grade'] for t in catalogo['school']}
+    if hasta_segundo:
+        assert grados==set(range(1,9)),sorted(grados)
+    limite=8 if hasta_segundo else max(grados)
+    if not primaria and limite>6:etapas.append(('Secundaria',7,limite,'ma co ct hs dp et ar ef er tr in cs'))
     for etapa,a,b,siglas in etapas:
         fichas=[d for d in catalogo['school'] if a<=d['grade']<=b]
         resumen=Counter((t['subject'],t['grade']) for t in fichas)
@@ -54,6 +58,8 @@ def contar_en(archivo,primaria):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('archivo',type=Path,nargs='?',default=RAIZ/'dist/Kantu.apk')
-    parser.add_argument('--primaria',action='store_true')
+    alcance=parser.add_mutually_exclusive_group()
+    alcance.add_argument('--primaria',action='store_true')
+    alcance.add_argument('--hasta-segundo',action='store_true')
     argumentos=parser.parse_args()
-    print(contar_en(argumentos.archivo,argumentos.primaria),end='')
+    print(contar_en(argumentos.archivo,argumentos.primaria,argumentos.hasta_segundo),end='')

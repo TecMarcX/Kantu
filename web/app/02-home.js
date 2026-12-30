@@ -210,6 +210,7 @@ function recursosDelCurso(g,t,z){
  if(z==='C'&&t!=='Inglés')especiales+=enlaceMeta(g,t);
  if(z==='C'&&(t==='Competencias transversales'||g>=2&&t==='Matemática'))especiales+=enlaceRuta(g);
  if(z==='C'&&g>=4&&(t==='Personal Social'||t==='Ciencias Sociales'||t==='Matemática'))especiales+=enlaceAhorro(g);
+ if(z==='C'&&g>=4&&(t==='Personal Social'||t==='Ciencias Sociales'))especiales+=enlaceTiempo(g);
  if(z==='C'&&g>=6&&t==='Matemática')especiales+=enlaceDescuentos(g);
  if(z==='C'&&g>=4&&t==='Matemática')especiales+=filaConEnlace('Tiras de fracciones','Compara, suma y resta con tiras de color','ruler',()=>mostrar('strips',{grade:g,zone:'C'}));
  if(z==='C'&&g>=2&&g<=6&&t==='Matemática')especiales+=filaConEnlace('Tablero de canjes','Arma números, agrupa y resta','blocks',()=>mostrar('abacus',{grade:g,zone:'C'}));

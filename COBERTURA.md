@@ -19,20 +19,39 @@ El recuento sale del catálogo que lleva el APK. Un tema es una ficha con una le
 | **Temas** | 479 | 567 | 687 | 808 | 928 | 1081 | 4550 |
 | **Preguntas** | 1437 | 1701 | 2061 | 2424 | 2784 | 3243 | 13650 |
 
+## Secundaria
+
+| Curso | 1.º | 2.º | Total |
+| :--- |  ---: | ---: | ---: |
+| Matemática | 185 | 5 | 190 |
+| Comunicación | 124 | 3 | 127 |
+| Ciencia y Tecnología | 167 | 3 | 170 |
+| Ciencias Sociales | 184 | 3 | 187 |
+| Desarrollo Personal, Ciudadanía y Cívica | 139 | 2 | 141 |
+| Educación para el Trabajo | 113 | 1 | 114 |
+| Arte y Cultura | 2 | 2 | 4 |
+| Educación Física | 3 | 3 | 6 |
+| Educación Religiosa | 2 | 2 | 4 |
+| Competencias transversales | 2 | 2 | 4 |
+| Inglés | 3 | 3 | 6 |
+| Castellano como segunda lengua | 3 | 3 | 6 |
+| **Temas** | 927 | 32 | 959 |
+| **Preguntas** | 2781 | 96 | 2877 |
+
 ## Biblioteca y recursos
 
 - 168 términos del glosario con ejemplos para marcar y completar en castellano.
-- 417 imágenes del atlas con procedencia y actividad de observación.
+- 502 imágenes del atlas con procedencia y actividad de observación.
 - 240 entradas de láminas e ilustraciones en publicaciones existentes. En 43 se indica frente y reverso. Varios materiales pertenecen a una misma obra.
 - 69 videos locales, con texto en pantalla y opción de lectura con la voz compatible de Android.
-- 10 libros universitarios en español, 6 cuadernos y 30 lecturas.
-- 293 referencias del estante peruano. Hay 28 PDF de este estante incluidos y los demás se solicitan a la fuente al abrirlos.
-- 4903 archivos PDF integrados, incluidas las fichas de estudio.
+- 10 libros universitarios en español, 6 cuadernos y 101 lecturas.
+- 296 referencias del estante peruano. Hay 28 PDF de este estante incluidos y los demás se solicitan a la fuente al abrirlos.
+- 5941 archivos PDF integrados, incluidas las fichas de estudio.
 
 ## Admisión y Universidad
 
-- 33 instituciones o perfiles de admisión y 129 referencias de exámenes y orientación.
+- 33 instituciones o perfiles de admisión y 130 referencias de exámenes y orientación.
 - 1319 preguntas de práctica en 14 áreas. El banco de práctica y los documentos oficiales se identifican por separado.
-- 31 rutas de carreras y 199 temas repartidos entre 42 cursos con lecciones. Las rutas son orientativas y se amplían por etapas.
+- 31 rutas de carreras y 241 temas repartidos entre 49 cursos con lecciones. Las rutas son orientativas y se amplían por etapas.
 
 La distribución por tema es una adaptación educativa independiente. Las competencias y desempeños de referencia se consultan en los programas curriculares del MINEDU enlazados en las fichas.
