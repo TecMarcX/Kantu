@@ -57,10 +57,17 @@ jobs:
       - name: Verificar la firma Android y el nombre de versión
         run: |
           set -euo pipefail
-          herramientas=$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -1)
-          "$herramientas/apksigner" verify --print-certs Kantu.apk > certificado.txt
-          grep -Fx 'Signer #1 certificate SHA-256 digest: 891fb77db4f550fb70f30117a3149a9fcbbc7d74a3616edc698dea0a79947301' certificado.txt
+          export JAVA_HOME="$JAVA_HOME_17_X64"
+          export PATH="$JAVA_HOME/bin:$PATH"
+          herramientas="$ANDROID_HOME/build-tools/35.0.0"
+          if [[ ! -x "$herramientas/apksigner" ]]; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'build-tools;35.0.0'
+          fi
+          "$herramientas/apksigner" verify --verbose --print-certs Kantu.apk | tee certificado.txt
+          firma=891fb77db4f550fb70f30117a3149a9fcbbc7d74a3616edc698dea0a79947301
+          grep -iE "certificate SHA-256 digest:[[:space:]]*$firma[[:space:]]*$" certificado.txt
           "$herramientas/aapt" dump badging Kantu.apk > datos.txt
+          head -1 datos.txt
           grep -F "package: name='pe.kantu.aprende'" datos.txt | grep -F "versionName='${ETIQUETA%%+*}'"
       - name: Adjuntar los archivos al borrador sin publicar ni sobrescribir
         env:
