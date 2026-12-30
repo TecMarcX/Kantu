@@ -1,0 +1,68 @@
+name: Adjuntar una compilación firmada de Kantu
+# Ejecución manual exclusivamente sobre un borrador y un APK ya firmado.
+on:
+  workflow_dispatch:
+    inputs:
+      etiqueta:
+        description: Etiqueta del borrador
+        required: true
+        type: string
+      origen:
+        description: Commit temporal de las partes del APK
+        required: true
+        type: string
+      huella:
+        description: SHA-256 del APK firmado
+        required: true
+        type: string
+permissions:
+  contents: write
+jobs:
+  adjuntar:
+    if: github.ref == 'refs/heads/main' && github.repository == 'TecMarcX/Kantu'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      ETIQUETA: ${{ inputs.etiqueta }}
+      ORIGEN: ${{ inputs.origen }}
+      HUELLA: ${{ inputs.huella }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Comprobar la versión y el borrador
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$ETIQUETA" =~ ^[0-9]+\.[0-9]+\.[0-9]+(\+[0-9]+)?$ ]]
+          [[ "$ORIGEN" =~ ^[0-9a-f]{40}$ ]]
+          [[ "$HUELLA" =~ ^[0-9a-f]{64}$ ]]
+          gh release view "$ETIQUETA" --json isDraft,body,assets,targetCommitish |
+            jq -e --arg suma "$HUELLA" --arg commit "$GITHUB_SHA" '
+              .isDraft and .targetCommitish == $commit and
+              (.body | contains($suma)) and (.assets | length == 0)'
+      - name: Reunir las partes de la entrega sin ejecutar código del paquete
+        run: |
+          set -euo pipefail
+          git init -q
+          git fetch -q --depth=1 --no-tags "https://github.com/$GH_REPO.git" "$ORIGEN"
+          test "$(git rev-parse FETCH_HEAD)" = "$ORIGEN"
+          git ls-tree -r --name-only "$ORIGEN" > lista.txt
+          test -s lista.txt
+          while IFS= read -r pieza; do
+            [[ "$pieza" =~ ^partes/[0-9]{4}$ ]]
+            git cat-file blob "$ORIGEN:$pieza"
+          done < lista.txt > Kantu.apk
+          printf '%s  Kantu.apk\n' "$HUELLA" > Kantu.sha256
+          sha256sum -c Kantu.sha256
+      - name: Verificar la firma Android y el nombre de versión
+        run: |
+          set -euo pipefail
+          herramientas=$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -1)
+          "$herramientas/apksigner" verify --print-certs Kantu.apk > certificado.txt
+          grep -Fx 'Signer #1 certificate SHA-256 digest: 891fb77db4f550fb70f30117a3149a9fcbbc7d74a3616edc698dea0a79947301' certificado.txt
+          "$herramientas/aapt" dump badging Kantu.apk > datos.txt
+          grep -F "package: name='pe.kantu.aprende'" datos.txt | grep -F "versionName='${ETIQUETA%%+*}'"
+      - name: Adjuntar los archivos al borrador sin publicar ni sobrescribir
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$ETIQUETA" Kantu.apk Kantu.sha256
