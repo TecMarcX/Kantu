@@ -1,0 +1,25 @@
+.meta-intro,.meta-resumen{margin:8px 0 19px;padding:17px;border-radius:20px;background:var(--soft)}
+.meta-intro{display:flex;align-items:flex-start;gap:13px}
+.meta-intro>span{color:var(--accent);flex-shrink:0}
+.meta-intro h2,.meta-resumen h2{font-size:1.33rem;margin:0 0 6px}
+.meta-intro p,.meta-resumen p{margin:0;font-size:.94rem}
+.meta-resumen{margin:19px 0 9px}
+.meta-resumen .line{margin-bottom:9px;color:var(--accent);gap:10px}
+.meta-resumen .track{margin:13px 0 8px;background:var(--mid)}
+.temas-semana{padding-left:25px;margin:0 0 22px}
+.temas-semana li{padding:5px;line-height:1.42}
+.temas-semana li::marker{color:var(--accent);font-weight:760}
+.agenda-semana{margin-bottom:16px}
+.tema-semana{display:grid;grid-template-columns:50px minmax(0,1fr);align-items:start;gap:15px;border-bottom:1px solid var(--line);padding:17px 0}
+.fecha-semana{display:flex;flex-direction:column;align-items:center;background:var(--shade);color:var(--ink);line-height:1.15;border-radius:14px;padding:8px 5px}
+.fecha-semana b{font:800 1.4rem/1.25 var(--headline)}
+.fecha-semana small{font-size:.79rem;font-weight:700;color:var(--muted)}
+.tema-semana h3{font-size:1.03rem;margin:0}
+.tema-semana p{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:.87rem;margin:4px 0 7px}
+.tema-semana.termine p,.tema-semana.termine small{color:var(--accent);font-weight:740}
+.tema-semana.termine .fecha-semana{color:var(--accent);background:var(--soft)}
+.acciones-semana{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px}
+.acciones-semana button{font-size:.94rem;padding:9px 13px;min-height:44px}
+.acciones-semana button.plain{padding-left:0}
+.meta-semanal .note{margin:18px 0}
+@media(max-width:340px){.acciones-semana{gap:8px}.tema-semana{grid-template-columns:44px minmax(0,1fr);gap:11px}}

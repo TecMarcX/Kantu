@@ -20,7 +20,7 @@ function vistaLaminas(){
    if(!filtro)return true;
    if(filtro==='school')return !t.path;
    if(filtro==='campo')return t.id.startsWith('gob');
-   if(filtro==='lectura')return !!(t.editions||t.mapa||t.org==='Museo Larco'||t.type.startsWith('Mapa'));
+   if(filtro==='lectura')return !!(t.editions||t.mapa||t.org==='Museo Larco'||t.id.startsWith('matp')||t.type.startsWith('Mapa'));
    if(filtro==='cut')return t.cut;
    if(filtro==='origami')return t.plegado;
    if(filtro==='color')return t.color;
@@ -47,8 +47,9 @@ function vistaPreviaPapel(ficha,archivo,abrir){
  const cambiar=n=>{vistaActual.hoja=n;actualizarVista()};
  const cara=ficha.front?(numero===ficha.front?'Frente':'Reverso'):'Página '+numero;
  const controles=ficha.front?crearBoton(crearIcono('repeat-2',18)+(numero===ficha.front?'Ver reverso':'Ver frente'),()=>cambiar(numero===ficha.front?ficha.back:ficha.front),'outline voltear-lamina'):paginas.length>1?grupoFiltros(paginas.map(n=>[n,'Pág. '+n]),numero,cambiar,'paginas-lamina'):'';
- return `<figure class="muestra-lamina">
+ return `<figure class="muestra-lamina preparando" aria-busy="true">
   <div class="line"><b>${escapar(cara)}</b>${controles}</div>
+  <div role="status" class="preparar-hoja">${crearIcono('file-text',28)}<span>Preparando la página ${numero}…</span></div>
   ${crearBoton(`<img src="${escapar(imagen)}" width="960" alt="${escapar(ficha.title)}. ${escapar(cara)}"><span>${crearIcono('expand',16)} Ampliar en el lector</span>`,()=>abrir(numero),'ver-lamina',`aria-label="Ampliar la página ${numero} en el lector"`)}
   <p class="fine" hidden>La vista previa no está disponible. Abre la página con el lector.</p>
  </figure>`;
@@ -57,9 +58,16 @@ function comprobarVistaPrevia(){
  const visor=$('.muestra-lamina');
  if(!visor)return;
  const imagen=$('img',visor);
- const fallo=()=>{$('.ver-lamina',visor).hidden=true;$('p',visor).hidden=false};
- if(imagen.complete&&!imagen.naturalWidth)fallo();
- else imagen.addEventListener('error',fallo,{once:true});
+ const terminar=()=>{
+  visor.classList.remove('preparando');
+  visor.setAttribute('aria-busy','false');
+  if(!imagen.naturalWidth){$('.ver-lamina',visor).hidden=true;$('p',visor).hidden=false}
+ };
+ if(imagen.complete)terminar();
+ else{
+  imagen.addEventListener('load',terminar,{once:true});
+  imagen.addEventListener('error',terminar,{once:true});
+ }
 }
 function vistaLamina(){
  let d=db.get(vistaActual.id);
@@ -79,9 +87,9 @@ function vistaLamina(){
  const ilustraciones=oficial?`${local?vistaPreviaPapel(d,rutaArchivo,abrirCara):''}${d.front?`<div class="print-pair">
  <button class="print-front" ${accion(()=>abrirCara(d.front))}>${crearIcono('image',31)}<b>Abrir frente</b><span>Página ${d.front}</span></button>
  <button class="print-back" ${accion(()=>abrirCara(d.back))}>${crearIcono('book-open-text',31)}<b>Abrir reverso</b><span>Página ${d.back}</span></button></div>`:
- d.hojas?d.hojas.map((n,i)=>crearBoton(crearIcono('file-text',20)+' Abrir la ficha · pág. '+n,()=>abrirCara(n),i?'outline wide':'solid wide')).join(''):
+ d.hojas?d.hojas.map((n,i)=>crearBoton(crearIcono('file-text',20)+' '+(d.rotulos?escapar(d.rotulos[i]):'Abrir la ficha')+' · pág. '+n,()=>abrirCara(n),i?'outline wide':'solid wide')).join(''):
  d.editions?d.sections.map((t,i)=>crearBoton(crearIcono(i?'book-open':'image',20)+' '+escapar(t)+' · pág. '+(i+1),()=>abrirCara(i+1),i?'outline wide':'solid wide')).join(''):crearBoton(crearIcono('file-text',20)+' Abrir la ficha · pág. '+d.page,()=>abrirCara(d.page),'solid wide')}
- ${aviso(local?'Disponible sin conexión.'+(d.front?' Usa el botón del lector para voltear la lámina.':''):'Se descarga de la fuente al abrirlo por primera vez. '+rotuloVisible+' · '+paquete.pages+' páginas · '+tamano+'.',local?'circle-check':'download')}
+ ${aviso(local?'Disponible sin conexión.'+(d.front?' Toca «Ver reverso» o «Ver frente» para voltear la imagen.':''):'Se descarga de la fuente al abrirlo por primera vez. '+rotuloVisible+' · '+paquete.pages+' páginas · '+tamano+'.',local?'circle-check':'download')}
  ${local?botonRetirar(rutaArchivo,paquete.size):''}
  ${!local&&esAndroid?crearBoton(crearIcono('file-text',18)+' Ya tengo el PDF original',()=>window.Kantu.importPDF(rutaArchivo,paquete.title,d.front||d.page,JSON.stringify(indicePdf)),'outline wide'):''}
  `:`${crearBoton(`<img class="poster-source" src="${escapar(d.path)}" alt="${escapar(d.title)}"><span>${crearIcono('expand',19)} Ver a tamaño completo</span>`,()=>esAndroid?leerPdf(d.pdf,d.title,1,[]):dialogo(d.title,`<div class="zoom-poster"><img src="${escapar(d.path)}" alt=""></div>`,'full'),'original-plate')}
@@ -94,6 +102,7 @@ function vistaLamina(){
  ${ilustraciones}
  ${encabezado('Guía de observación')}<p>${escapar(d.intro)}</p>
  ${bloqueEdiciones(d)}
+ ${d.aclaracion?enlaceExterno(...d.aclaracion):''}
  ${d.color?aviso((d.modelo===false?'Escoge tu propia paleta. ':'Compara el modelo a color con el contorno. ')+'Para trabajar en papel, guarda el PDF y elige la página '+d.page+' al imprimir.','palette'):''}
  ${d.plegado?aviso('Utiliza una hoja de papel cuadrada y consulta las flechas del modelo a tu ritmo. El lector permite ampliar el dibujo.','file-text'):''}
  ${d.cut?aviso('Guarda una copia desde el lector e imprime '+(d.hojas?'las hojas del juego por separado.':'la página indicada.')+' Si eres menor, recorta con ayuda de una persona adulta.','file-text'):''}

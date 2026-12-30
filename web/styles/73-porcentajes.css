@@ -1,0 +1,21 @@
+.porcentajes .title{margin:18px 0 6px}
+.porcentajes>.title+p,.precio-cuenta p{line-height:1.48;margin:0 0 14px;color:var(--muted)}
+.precio-mandos{padding:17px 0 0}
+.precio-mandos label{display:flex;justify-content:space-between;align-items:center;gap:5px;flex-wrap:wrap;font-weight:600}
+.precio-mandos strong{color:var(--accent);font-size:1.06rem;font-variant-numeric:tabular-nums}
+.precio-mandos input[type=range]{display:block;box-sizing:border-box;width:100%;height:42px;cursor:pointer;accent-color:var(--accent);margin:0 0 6px;padding:0}
+.precio-fig{padding:17px;border:1px solid var(--line);border-radius:20px;display:grid;align-items:center;grid-template-columns:minmax(0,.97fr) minmax(0,1fr);column-gap:19px;background:var(--panel)}
+.cuadricula-precio{width:100%;max-width:190px;justify-self:center}
+.cuadricula-precio .marcada{fill:var(--accent)}
+.cuadricula-precio .libre{fill:var(--line)}
+.precio-resultados{display:grid;grid-template-columns:minmax(0,1fr);row-gap:12px;font-size:.83rem;line-height:1.32;color:var(--muted)}
+.precio-resultados>div:last-child{border-top:1px solid var(--mid);padding-top:10px}
+.precio-resultados b,.precio-resultados strong{display:block;font-size:1.06rem;color:var(--ink);font-variant-numeric:tabular-nums;margin-top:2px}
+.precio-resultados strong{color:var(--accent);font-size:1.32rem}
+.precio-cuenta{margin:14px 0 16px;background:var(--soft);border-radius:16px;padding:16px}
+.precio-cuenta span,.precio-cuenta b{font-weight:750;color:var(--accent)}
+.precio-cuenta p{margin:5px 0 8px;color:var(--ink);font-size:.95rem}
+#precio-resultado{margin:8px 0 18px;width:100%;border:1.5px solid var(--mid);border-radius:14px;padding:14px;background:var(--panel);font-size:1.18rem;color:var(--ink)}
+#precio-resultado:focus{outline:2px solid var(--accent)}
+.porcentajes .solid+.list-row{margin-top:14px}
+@media(max-width:360px){.precio-fig{padding:12px;column-gap:12px}.precio-resultados strong{font-size:1.13rem}}

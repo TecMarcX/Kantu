@@ -1,0 +1,38 @@
+.glosario-elegir{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 13px;align-items:end}
+.glosario-elegir label{grid-row:1;align-self:end}
+.glosario-elegir .select{grid-row:2}
+.glosario-elegir select{font-size:.93rem;white-space:nowrap;text-overflow:ellipsis}
+.glosario-practicar{margin:18px 0;background:var(--soft);border-radius:19px;padding:17px 16px 16px}
+.glosario-practicar .line{gap:8px;flex-wrap:wrap}
+.glosario-practicar .line b{font-family:var(--headline);font-size:1.06rem;font-weight:800}
+.glosario-practicar .line strong{color:var(--accent)}
+.glosario-practicar p{font-size:.94rem;line-height:1.45;margin:9px 0 14px}
+.glosario-practicar h2{margin:0}
+.glosario-practicar .track,.reto-palabra .track{background:var(--mid);margin-top:12px}
+.glosario-modos{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.glosario-modos button{min-height:46px;padding:8px 10px}
+.glosario-modos .outline{background:var(--bg)}
+.palabra-glosario{display:flex;justify-content:space-between;gap:12px;align-items:center;width:100%;text-align:left;min-height:66px;padding:11px 3px;border-bottom:1px solid var(--line)}
+.palabra-glosario small{display:block;color:var(--muted);font-size:.85rem;margin-top:2px}
+.palabra-glosario b{font-size:1.06rem;font-weight:740}
+.glosario-foto{display:block;border-radius:17px;background:var(--shade);overflow:hidden;width:100%}
+.glosario-foto img{width:100%;max-height:290px;object-fit:contain;display:block}
+.glosario-foto span{display:flex;align-items:center;justify-content:center;gap:9px;padding:12px;color:var(--accent);font-weight:730}
+.glosario-ejemplo{font-size:1.13rem;background:var(--soft);border-radius:14px;padding:17px;margin:14px 0 19px}
+.glosario-ejemplo strong{color:var(--accent);font-weight:790}
+.glosario-feedback{color:var(--bad);background:var(--bad-bg);padding:15px 16px;border-radius:16px;margin:12px 0 18px}
+.glosario-feedback.bien{background:var(--soft);color:var(--accent)}
+.glosario-feedback p{color:var(--ink);margin:8px 0}
+.glosario-feedback h3{font-size:1.1rem;margin:0}
+.glosario-opciones{display:grid;gap:9px}
+.glosario-opciones .wide{min-height:48px;width:100%;margin:0}
+.reto-palabra h2{font-size:1.36rem;margin:22px 0 10px}
+.reto-palabra .line{color:var(--muted);font-size:.94rem;gap:10px;flex-wrap:wrap}
+.reto-palabra .line b{color:var(--accent)}
+#palabra-respuesta{min-height:51px;border:1px solid var(--mid);border-radius:14px;width:100%;padding:14px 15px;background:var(--bg);color:var(--ink);margin:6px 0 14px;font-size:1.06rem}
+@media(max-width:390px){
+ .glosario-elegir{display:block}
+ .glosario-modos{gap:7px}
+ .glosario-modos button{font-size:.95rem;padding:8px 4px}
+}
+@media(min-width:640px){.glosario-opciones{grid-template-columns:1fr 1fr}}

@@ -50,6 +50,7 @@ function vistaAvance(){
  ${grupoFiltros([['','Todo'],...Object.entries(etiquetaSeccion)],z,v=>{vistaActual.filter=v;actualizarVista()},'progress-filters')}
  <div class="score summary">${anilloPuntaje(porcentaje)}<div><h2>${n.tries?'Aciertos':'Tu punto de partida'}</h2><p>${n.tries?n.right+' de '+contar(n.tries,'respuesta'):'Estudia y resuelve tu primera práctica.'}</p></div></div>
  <div class="numbers"><div><b>${completados.length}</b>Estudiados</div><div><b>${sesiones.length}</b>Pruebas</div><div><b>${porResolver.length}</b>Por repasar</div></div>
+ ${!z||z==='C'?'<div class="carry">'+filaConEnlace('Informe por grado','Colegio · Recomendaciones y PDF','file-check',()=>mostrar('informe',{zone:'C',grade:S.grade}))+'</div>':''}
  ${!z?encabezado('Últimos 7 días')+`<div class="week">${dias.map(([fecha,rotuloVisible])=>`<div aria-label="${fecha} ${S.days[fecha]?'con actividad':'sin actividad'}"><span class="${S.days[fecha]?'on':''}">${S.days[fecha]?crearIcono('check',17):fecha.slice(-2)}</span><small>${rotuloVisible}</small></div>`).join('')}</div>`:''}
  ${porResolver.length?`<div class="carry">${filaConEnlace('Volver a practicar',contar(porResolver.length,'pregunta para repasar','preguntas para repasar'),'rotate-ccw',()=>mostrar('mistakes',{zone:z}))}</div>`:''}
  ${n.byCourse.length?encabezado('Por curso')+
@@ -63,6 +64,7 @@ function vistaAvance(){
  ${filaConEnlace('Guardados',contar(S.marked.length,'recurso'),'bookmark',()=>mostrar('saved'))}
  ${filaConEnlace('Mis escritos',contar(listaEscritos().length,'texto')+' · Borradores y revisiones','book-copy',()=>mostrar('escritos'))}
  ${filaConEnlace('Mis apuntes',contar(Object.keys(S.notes).length,'apunte'),'notebook-pen',()=>mostrar('notes'))}
+ ${!z||z==='C'?enlaceMeta(S.grade):''}
  ${enlaceRepaso(z||S.zone,(z||S.zone)==='C'?S.grade:0)}
  ${filaConEnlace('Temas estudiados',contar(completados.length,'tema'),'circle-check',()=>mostrar('completed',{filter:z}))}
  ${filaConEnlace('Historial de pruebas','Revisa resultados y soluciones','history',()=>mostrar('history'))}

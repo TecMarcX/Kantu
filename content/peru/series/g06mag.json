@@ -1,0 +1,4142 @@
+[
+  {
+    "id": "g06mag01",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Triángulos y construcción de ángulos",
+    "title": "Dos maneras de clasificar el mismo triángulo",
+    "fig": "geo6 1",
+    "intro": "Una escuadra de cartón de una maqueta en Cusco tiene lados de 3, 4 y 5 cm. Un pequeño cuadrado señala una esquina recta. ¿Puede llevar dos nombres a la vez?",
+    "sections": [
+      {
+        "title": "Según sus lados",
+        "text": "Un triángulo equilátero tiene tres lados iguales. Uno isósceles tiene al menos dos lados iguales. Si todas las longitudes son diferentes, se llama escaleno. En esta clasificación importan las medidas, aunque la figura aparezca inclinada."
+      },
+      {
+        "title": "Según sus ángulos",
+        "text": "Un triángulo rectángulo tiene un ángulo recto, de 90°. Uno acutángulo tiene tres ángulos menores que 90°. Uno obtusángulo tiene un ángulo mayor que 90°. Esta segunda clasificación describe una propiedad distinta de las longitudes."
+      }
+    ],
+    "problem": "Ruth lo llama escaleno y Beto lo llama rectángulo. ¿Qué evidencia apoya cada respuesta y cuánto mide el borde de la escuadra?",
+    "steps": [
+      "Compara las tres medidas. Ninguna coincide con otra.",
+      "Ubica la marca que identifica el ángulo de 90°.",
+      "Suma una sola vez cada lado del contorno, 3 + 4 + 5."
+    ],
+    "answer": "Ambas respuestas son correctas. Es escaleno por sus lados y rectángulo por su ángulo recto. Su perímetro mide 12 cm.",
+    "research": "Dobla un papel cuadrado por una diagonal. Explica por qué el triángulo obtenido tiene dos lados iguales y un ángulo recto. Clasifícalo con ambos criterios.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame medidas de lados y una propiedad angular de dos triángulos posibles. Pídeme clasificarlos por los dos criterios y justificar cada nombre. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "Un triángulo tiene dos lados iguales y una esquina de 90°. ¿Qué nombres le corresponden?",
+      "options": [
+        "Isósceles y obtusángulo.",
+        "Escaleno y rectángulo.",
+        "Isósceles y rectángulo."
+      ],
+      "correct": 2,
+      "explanation": "Los dos lados iguales permiten llamarlo isósceles. El ángulo recto le da la segunda clasificación."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un triángulo escaleno de lados 5, 12 y 13 cm, ¿cuántos centímetros mide de perímetro?",
+        "answers": [
+          "30"
+        ],
+        "hint": "Suma las tres longitudes.",
+        "explanation": "5 + 12 + 13 da 30 cm de contorno."
+      },
+      {
+        "q": "¿Qué dato basta para asegurar que un triángulo es obtusángulo?",
+        "options": [
+          "Un ángulo interior mide 40°.",
+          "Un ángulo interior mide 110°.",
+          "Dos lados miden 6 cm."
+        ],
+        "correct": 1,
+        "explanation": "110° supera los 90°. Conocer dos lados iguales o un único ángulo agudo no determina toda la clase angular.",
+        "type": "choice",
+        "hint": "Compara la medida con una esquina recta."
+      }
+    ],
+    "diagram": {
+      "title": "Dos criterios",
+      "items": [
+        {
+          "label": "Lados",
+          "detail": "Tres medidas distintas."
+        },
+        {
+          "label": "Ángulo",
+          "detail": "Una esquina de 90°."
+        },
+        {
+          "label": "Figura",
+          "detail": "Escaleno y rectángulo."
+        }
+      ]
+    },
+    "iconos": [
+      "📏",
+      "📐",
+      "🔺"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · triángulo",
+        "url": "https://dle.rae.es/triángulo"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Ángulo",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Ángulo/"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Polígono",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Polígono/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag02",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Triángulos y construcción de ángulos",
+    "title": "Tres tiras que no logran cerrar",
+    "fig": "geo6 2",
+    "intro": "Un taller de Huamanga quiere formar un triángulo con tiras rígidas de 3, 4 y 8 cm. Se unen solo por los extremos. ¿Por qué no se cierra la figura?",
+    "sections": [
+      {
+        "title": "Comparar con el lado mayor",
+        "text": "Las dos tiras cortas alcanzan su mayor extensión cuando se colocan seguidas sobre una misma recta. Para poder doblar la unión y formar un triángulo, la suma de las dos longitudes debe superar la medida del lado mayor."
+      },
+      {
+        "title": "Qué ocurre en el límite",
+        "text": "Si la suma es menor, queda un espacio sin cubrir. Si es exactamente igual, las tres piezas solo pueden quedar alineadas, sin encerrar superficie. Con longitudes positivas basta comprobar que las dos menores juntas superen a la mayor."
+      }
+    ],
+    "problem": "¿Se puede formar el triángulo del taller? Si se conserva el par de 3 y 4 cm, ¿funcionaría sustituir la tira de 8 por otra de 6 cm?",
+    "steps": [
+      "Alinea las dos tiras más cortas y suma 3 + 4 = 7 cm.",
+      "Compara 7 cm con 8 cm. Falta 1 cm incluso al estirarlas en línea recta.",
+      "Prueba la nueva medida. Ahora 7 cm supera a 6 cm y se puede levantar una esquina."
+    ],
+    "answer": "Con 3, 4 y 8 cm no se forma un triángulo. Con 3, 4 y 6 cm sí se cierra una figura con superficie.",
+    "research": "Representa con segmentos en papel tres casos de lados 4 y 5 cm con una tercera longitud de 8, 9 o 10 cm. Predice cuáles cierran y explica el caso de igualdad.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Propón tres ternas de longitudes enteras con casos de suma menor, igual y mayor que el lado más largo. Pídeme justificar cada posibilidad con tiras. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué grupo de longitudes permite formar un triángulo?",
+      "options": [
+        "4, 5 y 9 cm.",
+        "4, 5 y 10 cm.",
+        "4, 5 y 8 cm."
+      ],
+      "correct": 2,
+      "explanation": "4 + 5 da 9. Solo 8 es menor que esa suma y permite cerrar con una esquina levantada."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con dos lados de 5 y 7 cm, ¿cuántos centímetros puede medir como máximo un tercer lado de longitud entera?",
+        "answers": [
+          "11"
+        ],
+        "hint": "Debe medir menos de lo que suman los dos lados conocidos.",
+        "explanation": "La suma es 12. El mayor entero menor que 12 es 11 y los segmentos sí pueden cerrar."
+      },
+      {
+        "q": "¿Por qué las tiras de 2, 3 y 5 cm no forman un triángulo?",
+        "options": [
+          "Las tres longitudes tendrían que ser iguales.",
+          "Las dos menores juntas miden más que la mayor.",
+          "Solo alcanzan a alinearse sin encerrar una región."
+        ],
+        "correct": 2,
+        "explanation": "2 + 3 es exactamente 5. Al doblar las dos menores ya no alcanzarían ambos extremos de la mayor.",
+        "type": "choice",
+        "hint": "Distingue alcanzar en línea recta de formar una figura cerrada."
+      }
+    ],
+    "diagram": {
+      "title": "Prueba de cierre",
+      "items": [
+        {
+          "label": "Tiras",
+          "detail": "3 cm y 4 cm."
+        },
+        {
+          "label": "Extensión",
+          "detail": "Alcanzan 7 cm."
+        },
+        {
+          "label": "Prueba",
+          "detail": "8 cm resulta demasiado."
+        }
+      ]
+    },
+    "iconos": [
+      "📏",
+      "🧩",
+      "🔺"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Geometría",
+        "url": "https://www.geogebra.org/geometry?lang=es"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Distancia o Longitud",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Distancia_o_Longitud/"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · triángulo",
+        "url": "https://dle.rae.es/triángulo"
+      }
+    ]
+  },
+  {
+    "id": "g06mag03",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Triángulos y construcción de ángulos",
+    "title": "Construir un triángulo con dos arcos",
+    "fig": "geo6 3",
+    "intro": "El banderín de una feria escolar debe tener una base de 6 cm y dos lados de 5 cm. En vez de ubicar la punta a ojo, puedes determinar dónde queda con dos distancias.",
+    "sections": [
+      {
+        "title": "Un arco reúne posiciones posibles",
+        "text": "Al abrir un compás a 5 cm y mantener su centro en un extremo de la base, cada punto del arco queda a 5 cm de ese extremo. El segundo arco hace lo mismo desde el otro extremo. Practica con material escolar bajo orientación docente o usa una herramienta de geometría."
+      },
+      {
+        "title": "Qué garantiza el cruce",
+        "text": "Un punto común de los arcos cumple ambas condiciones. Al elegir el cruce situado encima de la base y unirlo con sus extremos, aparecen dos lados de 5 cm. El triángulo es isósceles y su punta queda sobre la perpendicular que divide la base por la mitad."
+      }
+    ],
+    "problem": "¿Cómo construir el banderín del esquema y comprobar su perímetro sin medir la figura de la pantalla?",
+    "steps": [
+      "Traza con regla una base de 6 cm y marca los dos extremos.",
+      "Con abertura de 5 cm, dibuja un arco hacia arriba desde cada extremo hasta que se crucen.",
+      "Une el cruce con los extremos y suma las medidas establecidas, 6 + 5 + 5."
+    ],
+    "answer": "El cruce superior da la punta del banderín. Sus lados miden 5, 5 y 6 cm y el perímetro es 16 cm.",
+    "research": "En una copia de la base busca también el cruce inferior con la misma abertura. Compara las longitudes del segundo triángulo con las del primero.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Describe una construcción de un triángulo isósceles con regla y compás escolar. Pide explicar por qué cada arco fija una longitud y cómo verificar el perímetro. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué condición debe cumplir la punta del banderín?",
+      "options": [
+        "Coincidir con el punto medio de la base.",
+        "Quedar a 6 cm de cada extremo de la base.",
+        "Quedar a 5 cm de cada extremo de la base."
+      ],
+      "correct": 2,
+      "explanation": "La punta pertenece a los dos arcos de radio 5 cm, uno centrado en cada extremo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una base mide 8 cm y se trazan dos arcos de radio 6 cm desde sus extremos. ¿Cuál es el perímetro del triángulo resultante en centímetros?",
+        "answers": [
+          "20"
+        ],
+        "hint": "Las distancias desde el cruce hasta ambos extremos son de 6 cm.",
+        "explanation": "La suma 8 + 6 + 6 es 20 cm."
+      },
+      {
+        "q": "¿Qué sucede al elegir el cruce inferior en lugar del superior con la misma abertura?",
+        "options": [
+          "Uno de los lados deja de tener la longitud del radio.",
+          "La base pasa a medir el doble.",
+          "Las longitudes se conservan y la orientación cambia."
+        ],
+        "correct": 2,
+        "explanation": "Ambos cruces pertenecen a los mismos arcos y mantienen las distancias a los extremos.",
+        "type": "choice",
+        "hint": "Piensa qué permanece fijo durante la construcción."
+      }
+    ],
+    "diagram": {
+      "title": "Una punta precisa",
+      "items": [
+        {
+          "label": "Base",
+          "detail": "Trazo de 6 cm."
+        },
+        {
+          "label": "Arcos",
+          "detail": "Abre el compás a 5 cm."
+        },
+        {
+          "label": "Cruce",
+          "detail": "Cumple ambas medidas."
+        }
+      ]
+    },
+    "iconos": [
+      "📏",
+      "✏️",
+      "🔺"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Compás",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Compás/"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · compás",
+        "url": "https://dle.rae.es/compás"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · isósceles",
+        "url": "https://dle.rae.es/isósceles"
+      }
+    ]
+  },
+  {
+    "id": "g06mag04",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Triángulos y construcción de ángulos",
+    "title": "Tres esquinas que completan media vuelta",
+    "fig": "geo6 4",
+    "intro": "Dos esquinas de una pieza triangular miden 50° y 60°. La tercera marca se borró. Puedes recuperarla imaginando las tres esquinas juntas.",
+    "sections": [
+      {
+        "title": "La suma de los ángulos interiores",
+        "text": "En un triángulo plano, las tres aberturas interiores suman 180°. Para visualizarlo, dibuja un triángulo en papel, marca sus esquinas y separa las puntas por rasgado. Reúne los tres vértices sin superponer las aberturas y observa cómo forman un ángulo llano."
+      },
+      {
+        "title": "Recuperar lo que falta",
+        "text": "Suma las medidas conocidas. La diferencia entre 180° y esa suma es la medida del tercer ángulo. Si el resultado fuera cero o negativo, los datos no podrían formar un triángulo plano con superficie."
+      }
+    ],
+    "problem": "¿Cuánto mide la tercera esquina del esquema? ¿Es posible clasificar el triángulo por sus ángulos?",
+    "steps": [
+      "Suma los ángulos conocidos, 50° + 60° = 110°.",
+      "Completa la media vuelta con 180° − 110° = 70°.",
+      "Verifica que 50°, 60° y 70° son menores que 90°."
+    ],
+    "answer": "La tercera esquina mide 70°. El triángulo es acutángulo porque sus tres ángulos son agudos.",
+    "research": "Dibuja otro triángulo, mide dos ángulos con un transportador y predice el tercero. Mídelo después y explica una posible diferencia pequeña de lectura.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame dos ángulos de un triángulo plano. Pide hallar el tercero y clasificar la figura. Incluye luego dos medidas incompatibles para que descubra el problema. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué par de medidas puede corresponder a dos ángulos del mismo triángulo?",
+      "options": [
+        "35° y 110°.",
+        "100° y 95°.",
+        "90° y 90°."
+      ],
+      "correct": 0,
+      "explanation": "35° + 110° deja 35° para la tercera esquina. Los otros pares suman 180° o más."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si dos ángulos miden 45° y 75°, ¿cuántos grados mide el tercero?",
+        "answers": [
+          "60"
+        ],
+        "hint": "Resta la suma de los dos datos a 180°.",
+        "explanation": "45° + 75° = 120°. Faltan 60° para llegar a 180°."
+      },
+      {
+        "q": "¿Por qué un triángulo no puede tener dos ángulos rectos?",
+        "options": [
+          "Los tres ángulos deben tener la misma medida.",
+          "Solo los cuadrados tienen alguna esquina recta.",
+          "Ya sumarían 180° y no quedaría una abertura positiva para el tercero."
+        ],
+        "correct": 2,
+        "explanation": "Dos ángulos de 90° consumen la suma disponible para los tres.",
+        "type": "choice",
+        "hint": "Calcula lo que queda para la última esquina."
+      }
+    ],
+    "diagram": {
+      "title": "Recuperar una abertura",
+      "items": [
+        {
+          "label": "Triángulo",
+          "detail": "Tres ángulos interiores."
+        },
+        {
+          "label": "Datos",
+          "detail": "50° y 60° suman 110°."
+        },
+        {
+          "label": "Media vuelta",
+          "detail": "Faltan 70° para 180°."
+        }
+      ]
+    },
+    "iconos": [
+      "🔺",
+      "📐",
+      "➖"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Ángulo",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Ángulo/"
+      },
+      {
+        "name": "GeoGebra · Comando Ángulo",
+        "url": "https://geogebra.github.io/docs/manual/es/commands/Ángulo/"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · ángulo",
+        "url": "https://dle.rae.es/ángulo"
+      }
+    ]
+  },
+  {
+    "id": "g06mag05",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Triángulos y construcción de ángulos",
+    "title": "Trazar la bisectriz con un transportador",
+    "fig": "geo6 5",
+    "intro": "Un diseño de papel necesita dividir en dos partes iguales una abertura de 120°. Las dos divisiones deben partir del mismo vértice.",
+    "sections": [
+      {
+        "title": "Una línea que divide la abertura",
+        "text": "La bisectriz de un ángulo es la semirrecta que parte de su vértice y forma dos ángulos de igual medida. Es importante repartir la abertura. Los lados dibujados pueden tener longitudes distintas y seguir formando el mismo ángulo."
+      },
+      {
+        "title": "Construcción por medida",
+        "text": "Haz coincidir el centro del transportador con el vértice y la marca de cero con un lado. En la escala que empieza allí, ubica la mitad de la medida total. Luego traza desde el vértice una semirrecta que pase por esa marca."
+      }
+    ],
+    "problem": "¿En qué marca debe pasar la bisectriz del esquema si el lado horizontal se toma como inicio? ¿Cómo comprobarías la segunda parte?",
+    "steps": [
+      "Divide 120° entre dos y obtén 60°.",
+      "Desde el lado horizontal, marca 60° hacia el interior del ángulo y une la marca con el vértice.",
+      "Calcula la otra abertura como 120° − 60° y verifica que también mide 60°."
+    ],
+    "answer": "La bisectriz pasa por la marca de 60°. Las dos aberturas resultantes miden exactamente lo mismo.",
+    "research": "Traza en papel un ángulo de 100° y su bisectriz. Comprueba ambas partes con el transportador y explica qué ocurriría si usaras la marca de 40°.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Propón una abertura par menor que 180°. Pídeme construir la bisectriz, calcular las dos partes y revisar una marca equivocada. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué trazo es una bisectriz de un ángulo de 80°?",
+      "options": [
+        "El que une dos puntos sin pasar por el vértice.",
+        "El que parte del vértice y deja 40° a cada lado.",
+        "El que separa 30° y 50°."
+      ],
+      "correct": 1,
+      "explanation": "La bisectriz debe salir del vértice y dividir la abertura en dos ángulos iguales."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos grados mide cada parte al dividir un ángulo de 150° con su bisectriz?",
+        "answers": [
+          "75"
+        ],
+        "hint": "Halla la mitad de 150.",
+        "explanation": "150° dividido entre dos da 75° para cada parte."
+      },
+      {
+        "q": "Un trazo deja ángulos de 55° y 65°. ¿Qué ajuste permite obtener la bisectriz?",
+        "options": [
+          "Aumentar 10° las dos partes.",
+          "Dejarlo igual porque la suma es 120°.",
+          "Aumentar 5° la parte menor y reducir 5° la mayor."
+        ],
+        "correct": 2,
+        "explanation": "El ajuste debe conservar la suma y hacer que las partes midan 60° cada una.",
+        "type": "choice",
+        "hint": "Busca cómo llegar a la mitad sin modificar el ángulo total."
+      }
+    ],
+    "diagram": {
+      "title": "Dos partes iguales",
+      "items": [
+        {
+          "label": "Abertura",
+          "detail": "Ángulo de 120°."
+        },
+        {
+          "label": "Trazo",
+          "detail": "Marca la mitad."
+        },
+        {
+          "label": "Prueba",
+          "detail": "60° en cada parte."
+        }
+      ]
+    },
+    "iconos": [
+      "📐",
+      "✏️",
+      "🎯"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Ángulo dada su amplitud",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Ángulo_dada_su_amplitud/"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · transportador",
+        "url": "https://dle.rae.es/transportador"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · ángulo",
+        "url": "https://dle.rae.es/ángulo"
+      }
+    ]
+  },
+  {
+    "id": "g06mag06",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Triángulos y construcción de ángulos",
+    "title": "Una diagonal revela cuatro ángulos",
+    "fig": "geo6 6",
+    "intro": "Una pieza de mosaico tiene dos esquinas rectas, otra de 45° y una última abertura sin medida. El dibujo muestra una diagonal dentro del trapecio.",
+    "sections": [
+      {
+        "title": "Dividir para justificar",
+        "text": "Una diagonal une dos vértices que no son vecinos. En este cuadrilátero convexo, una diagonal divide toda la figura en dos triángulos. Las aberturas de los triángulos, reunidas en las esquinas originales, corresponden a los cuatro ángulos interiores."
+      },
+      {
+        "title": "Dos medias vueltas",
+        "text": "Cada triángulo aporta 180°. Por eso los cuatro ángulos del trapecio suman 360°. En las esquinas atravesadas por la diagonal se reúnen las dos partes de cada abertura. La marca roja del esquema abarca la esquina superior completa."
+      }
+    ],
+    "problem": "¿Cuánto mide el ángulo superior derecho del trapecio? ¿Es agudo, recto u obtuso?",
+    "steps": [
+      "Reúne las medidas conocidas, 90° + 90° + 45° = 225°.",
+      "Resta 225° de los 360° que corresponden a los dos triángulos.",
+      "Compara los 135° obtenidos con un ángulo recto y con uno llano."
+    ],
+    "answer": "La esquina superior derecha mide 135°. Es obtusa porque mide más de 90° y menos de 180°.",
+    "research": "Dibuja un cuadrilátero convexo y traza la otra diagonal en una copia. Comprueba que en ambos dibujos aparecen dos triángulos y explica por qué la suma se conserva.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Presenta un cuadrilátero convexo con tres medidas angulares compatibles. Pídeme justificar la suma a partir de dos triángulos y obtener el ángulo que falta. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué explica que los ángulos interiores del trapecio sumen 360°?",
+      "options": [
+        "Cada ángulo del trapecio tiene que medir 90°.",
+        "El lado inclinado siempre forma un ángulo de 45°.",
+        "La diagonal lo separa en dos triángulos de 180° cada uno."
+      ],
+      "correct": 2,
+      "explanation": "Los dos triángulos cubren el cuadrilátero y sus ángulos aportan dos veces 180°."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un cuadrilátero convexo tiene ángulos de 80°, 100° y 70°. ¿Cuántos grados mide el cuarto?",
+        "answers": [
+          "110"
+        ],
+        "hint": "Suma los tres datos y completa 360°.",
+        "explanation": "Los tres datos suman 250°. Al restarlos de 360° quedan 110°."
+      },
+      {
+        "q": "Al trazar una diagonal desde una esquina, ¿cómo se recupera la abertura completa de esa esquina?",
+        "options": [
+          "Se suman las dos partes formadas en ese mismo vértice.",
+          "Se suman las longitudes de los lados vecinos.",
+          "Se conserva únicamente la parte de mayor abertura."
+        ],
+        "correct": 0,
+        "explanation": "La diagonal divide el ángulo original en dos ángulos que juntos lo reconstruyen.",
+        "type": "choice",
+        "hint": "Busca dos aberturas que tengan el mismo vértice."
+      }
+    ],
+    "diagram": {
+      "title": "La diagonal como evidencia",
+      "items": [
+        {
+          "label": "Trazo",
+          "detail": "Une vértices opuestos."
+        },
+        {
+          "label": "Partes",
+          "detail": "Dos triángulos de 180°."
+        },
+        {
+          "label": "Total",
+          "detail": "Cuatro esquinas suman 360°."
+        }
+      ]
+    },
+    "iconos": [
+      "📏",
+      "🔺",
+      "📐"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Cuadriláteros",
+        "url": "https://phet.colorado.edu/es/simulations/quadrilateral"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Ángulo",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Ángulo/"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Polígono",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Polígono/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag07",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Áreas por composición y descomposición",
+    "title": "Convertir un paralelogramo en rectángulo",
+    "fig": "geo6 7",
+    "intro": "Un jardín de una escuela de Piura tiene forma de paralelogramo. Su base mide 8 m, el lado inclinado 5 m y la distancia perpendicular entre las bases 4 m.",
+    "sections": [
+      {
+        "title": "Cuál es la altura",
+        "text": "La altura correspondiente a una base mide la separación perpendicular entre esa base y la recta del lado opuesto. En el esquema, la esquina pequeña marca los 90°. El lado inclinado recorre también una distancia horizontal y mide más que la altura."
+      },
+      {
+        "title": "Una transformación que conserva área",
+        "text": "Imagina separar el triángulo de la izquierda y trasladarlo al extremo derecho. La figura se convierte en un rectángulo sin agregar material ni dejar huecos. El área es el producto de la base por la altura perpendicular."
+      }
+    ],
+    "problem": "Para cubrir el jardín, ¿se necesitan 32 o 40 m²? ¿Por qué intervienen solo dos de las tres medidas?",
+    "steps": [
+      "Ubica la base de 8 m y el segmento perpendicular de 4 m.",
+      "Reconstruye mentalmente el rectángulo de 8 m por 4 m.",
+      "Multiplica 8 por 4 y expresa la superficie en metros cuadrados."
+    ],
+    "answer": "Se necesitan 32 m². Multiplicar 8 por 5 usaría el lado inclinado en lugar de la altura.",
+    "research": "Dibuja un paralelogramo en una cuadrícula de base seis y altura tres. Traza la pieza de un extremo que puedes trasladar para formar un rectángulo y comprueba su área.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame un paralelogramo con base, altura y lado inclinado compatibles. Pídeme identificar la altura y justificar el área por traslado de una pieza. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "Un paralelogramo tiene base 9 cm, altura 4 cm y lado inclinado 5 cm. ¿Cuál es su área?",
+      "options": [
+        "36 cm².",
+        "45 cm².",
+        "18 cm²."
+      ],
+      "correct": 0,
+      "explanation": "El producto de la base por la altura es 9 × 4 = 36 cm². Se usa la distancia perpendicular."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una pieza tiene base de 12 cm y altura de 7 cm. Si es un paralelogramo, ¿cuántos centímetros cuadrados ocupa?",
+        "answers": [
+          "84"
+        ],
+        "hint": "Imagina el rectángulo equivalente.",
+        "explanation": "12 × 7 = 84 cm²."
+      },
+      {
+        "q": "Si el paralelogramo se inclina más y conserva base y altura, ¿qué ocurre con el área?",
+        "options": [
+          "Se mantiene.",
+          "Se reduce necesariamente a la mitad.",
+          "Crece siempre con el lado inclinado."
+        ],
+        "correct": 0,
+        "explanation": "Los dos factores que determinan la superficie se mantienen aunque cambie la inclinación.",
+        "type": "choice",
+        "hint": "Compara los rectángulos equivalentes."
+      }
+    ],
+    "diagram": {
+      "title": "Reconstruir la superficie",
+      "items": [
+        {
+          "label": "Altura",
+          "detail": "Perpendicular de 4 m."
+        },
+        {
+          "label": "Traslado",
+          "detail": "Mismo triángulo al otro lado."
+        },
+        {
+          "label": "Área",
+          "detail": "8 × 4 = 32 m²."
+        }
+      ]
+    },
+    "iconos": [
+      "📏",
+      "✂️",
+      "🟦"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Constructor de Áreas",
+        "url": "https://phet.colorado.edu/es/simulations/area-builder"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · paralelogramo",
+        "url": "https://dle.rae.es/paralelogramo"
+      },
+      {
+        "name": "GeoGebra · Herramienta Recta perpendicular",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Recta_perpendicular/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag08",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Áreas por composición y descomposición",
+    "title": "El triángulo ocupa media figura",
+    "fig": "geo6 8",
+    "intro": "Un taller prepara banderines triangulares con base de 10 cm y altura de 6 cm. Dos banderines iguales encajan formando el paralelogramo del esquema.",
+    "sections": [
+      {
+        "title": "Usar una copia",
+        "text": "La diagonal de un paralelogramo forma dos triángulos que se superponen al girar uno media vuelta alrededor del centro de la diagonal. Por eso tienen la misma área. También podemos partir de un triángulo y unirle una copia girada."
+      },
+      {
+        "title": "Por qué dividimos entre dos",
+        "text": "El paralelogramo completo conserva la base y la altura del triángulo. Su área es base por altura. Como incluye dos copias iguales, el área de un triángulo es la mitad de ese producto."
+      }
+    ],
+    "problem": "¿Cuánto papel ocupa un banderín de la figura y cuánto ocupan cinco banderines sin contar sobrantes?",
+    "steps": [
+      "Calcula la superficie del paralelogramo completo, 10 × 6 = 60 cm².",
+      "Divide entre dos para obtener 30 cm² por triángulo.",
+      "Multiplica 30 cm² por cinco banderines."
+    ],
+    "answer": "Un banderín ocupa 30 cm² y los cinco ocupan 150 cm². La diagonal permite justificar la división entre dos.",
+    "research": "Traza un triángulo en papel cuadriculado y dibuja una copia girada media vuelta para completar el paralelogramo. Compara las superficies.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Presenta un banderín triangular con base y altura conocidas. Pide explicar el factor de un medio usando dos copias y calcular el área de varios banderines. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "Dos triángulos iguales forman un paralelogramo de 72 cm². ¿Cuánto ocupa cada uno?",
+      "options": [
+        "72 cm².",
+        "36 cm².",
+        "144 cm²."
+      ],
+      "correct": 1,
+      "explanation": "Los 72 cm² se reparten entre dos figuras de igual área, así que corresponden 36 cm² a cada una."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un triángulo tiene base de 14 cm y altura de 5 cm. ¿Cuál es su área en centímetros cuadrados?",
+        "answers": [
+          "35"
+        ],
+        "hint": "Multiplica y toma la mitad.",
+        "explanation": "14 × 5 = 70. La mitad es 35 cm²."
+      },
+      {
+        "q": "Dos triángulos tienen la misma base y la misma altura, pero las puntas están en posiciones distintas. ¿Qué se puede asegurar?",
+        "options": [
+          "Uno ocupa siempre el doble del otro.",
+          "Sus áreas son iguales.",
+          "Sus perímetros también deben ser iguales."
+        ],
+        "correct": 1,
+        "explanation": "Los dos tienen igual producto de base por altura y ambos usan la mitad de ese producto.",
+        "type": "choice",
+        "hint": "Usa la fórmula y observa qué datos contiene."
+      }
+    ],
+    "diagram": {
+      "title": "Del doble a la mitad",
+      "items": [
+        {
+          "label": "Pieza",
+          "detail": "Base de 10 cm."
+        },
+        {
+          "label": "Dos copias",
+          "detail": "Cubren 60 cm²."
+        },
+        {
+          "label": "Una copia",
+          "detail": "Ocupa 30 cm²."
+        }
+      ]
+    },
+    "iconos": [
+      "🔺",
+      "🧩",
+      "📐"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Área",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Área/"
+      },
+      {
+        "name": "PhET · Constructor de Áreas",
+        "url": "https://phet.colorado.edu/es/simulations/area-builder"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · altura",
+        "url": "https://dle.rae.es/altura"
+      }
+    ]
+  },
+  {
+    "id": "g06mag09",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Áreas por composición y descomposición",
+    "title": "Una altura que queda fuera del triángulo",
+    "fig": "geo6 9",
+    "intro": "La punta de un toldo triangular dibujado en el plano de una feria de Cajamarca queda a la izquierda de toda su base. La perpendicular desde la punta no cruza el segmento de la base.",
+    "sections": [
+      {
+        "title": "Prolongar la recta",
+        "text": "La altura es la distancia perpendicular del vértice a la recta que contiene la base opuesta. Si hace falta, se prolonga esa recta con un trazo auxiliar. La prolongación ayuda a medir y no añade longitud a la base del triángulo."
+      },
+      {
+        "title": "La fórmula sigue funcionando",
+        "text": "El área continúa siendo base por altura dividida entre dos. También puedes imaginar un triángulo mayor que incluya el pequeño espacio auxiliar. Al restar el triángulo de ese espacio se recupera exactamente la superficie del toldo."
+      }
+    ],
+    "problem": "La base real mide 6 m y la perpendicular exterior mide 4 m. Si el segmento auxiliar representa 2 m, ¿qué superficie representa el toldo?",
+    "steps": [
+      "Identifica la base real de 6 m y separa la prolongación auxiliar de 2 m.",
+      "Usa la altura de 4 m para calcular 6 × 4 ÷ 2 = 12 m².",
+      "Comprueba por diferencia. El triángulo grande ocupa 8 × 4 ÷ 2 = 16 m² y el auxiliar 2 × 4 ÷ 2 = 4 m²."
+    ],
+    "answer": "El toldo representa 12 m². La segunda estrategia da el mismo resultado al restar 16 − 4.",
+    "research": "En papel cuadriculado traza una base de cuatro casillas. Ubica la punta tres casillas arriba y una a la izquierda del extremo inicial. Dibuja la altura y verifica el área de dos formas.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dibuja con palabras una base horizontal y un vértice fuera de sus extremos. Pregunta dónde cae la altura y cómo comprobar el área por diferencia. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué longitud se usa como base para el área del toldo de la ficha?",
+      "options": [
+        "8 m.",
+        "2 m.",
+        "6 m."
+      ],
+      "correct": 2,
+      "explanation": "La longitud real del lado es 6 m. Los 2 m auxiliares solo sirven para ubicar la perpendicular."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Otro triángulo tiene base de 9 m y altura exterior de 4 m. ¿Qué área ocupa en metros cuadrados?",
+        "answers": [
+          "18"
+        ],
+        "hint": "No añadas la prolongación de la base.",
+        "explanation": "9 × 4 ÷ 2 = 18 m²."
+      },
+      {
+        "q": "¿Qué rasgo permite reconocer la altura aunque quede fuera de la figura?",
+        "options": [
+          "Tiene que ser el lado más largo del triángulo.",
+          "Forma 90° con la recta que contiene la base.",
+          "Debe dividir la base en partes iguales."
+        ],
+        "correct": 1,
+        "explanation": "La perpendicularidad define la altura. Su pie puede quedar en la prolongación de la base.",
+        "type": "choice",
+        "hint": "Busca la marca de ángulo recto."
+      }
+    ],
+    "diagram": {
+      "title": "Una construcción auxiliar",
+      "items": [
+        {
+          "label": "Base",
+          "detail": "Solo el lado de 6 m."
+        },
+        {
+          "label": "Extensión",
+          "detail": "Ayuda a trazar la altura."
+        },
+        {
+          "label": "Área",
+          "detail": "6 × 4 ÷ 2 = 12 m²."
+        }
+      ]
+    },
+    "iconos": [
+      "🔺",
+      "📏",
+      "📐"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Herramienta Recta perpendicular",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Recta_perpendicular/"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · perpendicular",
+        "url": "https://dle.rae.es/perpendicular"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Área",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Área/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag10",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Áreas por composición y descomposición",
+    "title": "Dos trapecios forman un paralelogramo",
+    "fig": "geo6 10",
+    "intro": "Una jardinera de una plaza imaginaria de Tacna tiene bases paralelas de 10 m y 4 m. La separación perpendicular entre ellas mide 3 m. Para conocer el área se dibuja otra jardinera igual.",
+    "sections": [
+      {
+        "title": "Unir dos copias",
+        "text": "Gira media vuelta una copia del trapecio y haz coincidir un lado inclinado con el de la pieza inicial. A lo largo de la nueva base quedan juntos un segmento largo y otro corto. La altura se conserva."
+      },
+      {
+        "title": "Recuperar una sola pieza",
+        "text": "El paralelogramo formado tiene una base igual a la suma de las dos bases del trapecio. Multiplica esa suma por la altura y divide el resultado entre dos, porque el dibujo contiene dos trapecios iguales."
+      }
+    ],
+    "problem": "¿Qué superficie ocupa una jardinera? ¿Qué significaría obtener 42 m² y detenerse allí?",
+    "steps": [
+      "Suma las dos bases, 10 + 4 = 14 m.",
+      "Multiplica la base del paralelogramo por su altura, 14 × 3 = 42 m².",
+      "Divide entre las dos copias iguales, 42 ÷ 2 = 21 m²."
+    ],
+    "answer": "Una jardinera ocupa 21 m². Los 42 m² corresponden al conjunto formado al unir dos copias.",
+    "research": "Dibuja un trapecio de bases seis y dos casillas, con altura de cuatro. Añade una copia girada y comprueba el área de una sola pieza.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Plantea un trapecio con medidas enteras. Guíame para explicar el área al unirlo con una copia girada y para distinguir la suma de las bases de la altura. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué medida tiene la base del paralelogramo formado por dos copias de la jardinera?",
+      "options": [
+        "14 m.",
+        "10 m.",
+        "7 m."
+      ],
+      "correct": 0,
+      "explanation": "La nueva base reúne un lado de 10 m y otro de 4 m."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un trapecio tiene bases de 12 cm y 8 cm y altura de 5 cm. ¿Cuál es su área en centímetros cuadrados?",
+        "answers": [
+          "50"
+        ],
+        "hint": "Forma el doble, luego divide entre dos.",
+        "explanation": "La suma de las bases es 20 cm. El producto con la altura es 100 cm² y la mitad es 50 cm²."
+      },
+      {
+        "q": "¿Qué ocurre con el área si se duplican ambas bases y se mantiene la altura?",
+        "options": [
+          "Se duplica.",
+          "Se cuadruplica.",
+          "Se mantiene."
+        ],
+        "correct": 0,
+        "explanation": "La suma de las bases se duplica. La altura y la división entre dos se mantienen.",
+        "type": "choice",
+        "hint": "Compara las sumas de las bases antes y después."
+      }
+    ],
+    "diagram": {
+      "title": "Dos copias",
+      "items": [
+        {
+          "label": "Trapecio",
+          "detail": "Bases de 10 m y 4 m."
+        },
+        {
+          "label": "Media vuelta",
+          "detail": "Se unen sin huecos."
+        },
+        {
+          "label": "Altura",
+          "detail": "3 m para ambas piezas."
+        }
+      ]
+    },
+    "iconos": [
+      "🔷",
+      "🔄",
+      "📏"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Cuadriláteros",
+        "url": "https://phet.colorado.edu/es/simulations/quadrilateral"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · paralelogramo",
+        "url": "https://dle.rae.es/paralelogramo"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Área",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Área/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag11",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Áreas por composición y descomposición",
+    "title": "Una mejora de área sin alargar la cerca",
+    "fig": "geo6 11",
+    "intro": "En Huancayo, un aula tiene 24 m de cerca para un huerto rectangular. Compara un diseño de 7 por 5 m y otro de 6 por 6 m. ¿Qué pasa al acercar las dos medidas?",
+    "sections": [
+      {
+        "title": "Un cambio que conserva el borde",
+        "text": "Disminuir un metro de largo y añadir un metro al ancho mantiene la suma de ambos. Como el perímetro de un rectángulo es dos veces esa suma, el borde total no cambia. La superficie depende del producto de las medidas."
+      },
+      {
+        "title": "Explorar un patrón",
+        "text": "Con 24 m de cerca también puedes probar lados de 8 y 4 m o de 9 y 3 m. En estos ejemplos, acercar las medidas entre sí aumenta el área. Para asegurar cuál opción entera gana, se pueden revisar todos los pares positivos que suman 12 sin repetirlos al revés."
+      }
+    ],
+    "problem": "Entre los dos diseños del esquema, ¿cuál permite sembrar más superficie con la misma cerca y cuánto se gana?",
+    "steps": [
+      "Comprueba que 2 × (7 + 5) y 2 × (6 + 6) dan 24 m.",
+      "Calcula las áreas, 7 × 5 = 35 m² y 6 × 6 = 36 m².",
+      "Compara las regiones contando las casillas de 1 m² o restando las áreas."
+    ],
+    "answer": "El diseño cuadrado de 6 por 6 m gana 1 m². Ambos diseños requieren la misma longitud de cerca.",
+    "research": "Construye una tabla con los seis pares de enteros positivos que suman 12, desde 1 y 11 hasta 6 y 6. Calcula cada área y explica la tendencia observada.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Fija un perímetro par para varios rectángulos de lados enteros. Pídeme organizar todos los pares posibles y justificar cuál cubre mayor área. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué rectángulo también tiene 24 m de perímetro?",
+      "options": [
+        "8 m por 4 m.",
+        "6 m por 4 m.",
+        "8 m por 5 m."
+      ],
+      "correct": 0,
+      "explanation": "8 + 4 = 12 y el doble es 24. Las otras sumas son diferentes."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con perímetro de 20 m se comparan 6 por 4 m y 5 por 5 m. ¿Cuántos metros cuadrados más ocupa el segundo?",
+        "answers": [
+          "1"
+        ],
+        "hint": "Obtén los productos y calcula su diferencia.",
+        "explanation": "Las áreas son 24 y 25 m². La diferencia es 1 m²."
+      },
+      {
+        "q": "¿Qué basta para refutar que dos rectángulos de igual perímetro siempre tienen la misma área?",
+        "options": [
+          "Mostrar un par con el mismo borde y áreas distintas.",
+          "Mostrar solo dos cuadrados iguales.",
+          "Comparar dos rectángulos sin calcular sus bordes."
+        ],
+        "correct": 0,
+        "explanation": "Un contraejemplo válido contradice una afirmación que pretende cumplirse en todos los casos.",
+        "type": "choice",
+        "hint": "Busca una situación donde se cumpla la condición y falle la conclusión."
+      }
+    ],
+    "diagram": {
+      "title": "La misma cerca",
+      "items": [
+        {
+          "label": "Material",
+          "detail": "24 m en ambos casos."
+        },
+        {
+          "label": "Huerto A",
+          "detail": "35 m²."
+        },
+        {
+          "label": "Huerto B",
+          "detail": "36 m²."
+        }
+      ]
+    },
+    "iconos": [
+      "🧵",
+      "🌱",
+      "🟩"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Constructor de Áreas",
+        "url": "https://phet.colorado.edu/es/simulations/area-builder"
+      },
+      {
+        "name": "PhET · Cuadriláteros",
+        "url": "https://phet.colorado.edu/es/simulations/quadrilateral"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · perímetro",
+        "url": "https://dle.rae.es/perímetro"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · área",
+        "url": "https://dle.rae.es/área"
+      }
+    ]
+  },
+  {
+    "id": "g06mag12",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Áreas por composición y descomposición",
+    "title": "Un entrante quita área y añade borde",
+    "fig": "geo6 12",
+    "intro": "Un patio rectangular de una escuela de Trujillo mide 12 por 8 m. En medio de uno de sus lados largos se deja un entrante rectangular de 4 m de ancho y 3 m de profundidad. El patio queda con la forma del esquema.",
+    "sections": [
+      {
+        "title": "La parte que se retira",
+        "text": "Para medir la nueva superficie, imagina el rectángulo completo y réstale el espacio del entrante. La región que se quita puede medirse por separado porque tiene bordes rectos y forma rectangular."
+      },
+      {
+        "title": "El borde que aparece",
+        "text": "En el contorno original desaparece un tramo de 4 m. En su lugar se recorren 3 m hacia dentro, 4 m por el fondo y 3 m hacia fuera. Los dos tramos de 4 m se compensan al comparar. Quedan dos profundidades adicionales."
+      }
+    ],
+    "problem": "¿Qué área y qué perímetro tendrá el patio después de dejar el entrante?",
+    "steps": [
+      "Calcula el área original, 12 × 8 = 96 m², y resta 4 × 3 = 12 m².",
+      "Obtén el perímetro original, 2 × (12 + 8) = 40 m.",
+      "Sustituye el tramo recto por el desvío. Calcula 40 − 4 + 3 + 4 + 3."
+    ],
+    "answer": "El área se reduce a 84 m² y el perímetro aumenta a 46 m. Una región más pequeña puede tener un contorno mayor.",
+    "research": "En una cuadrícula repite el dibujo con un entrante de 2 m de ancho y la misma profundidad de 3 m. Averigua qué medida final se conserva y cuál cambia.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame un patio rectangular con un entrante interior en un lado, lejos de las esquinas. Pide calcular área y borde, y explicar por qué el ancho se compensa en el perímetro. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué longitud se añade al perímetro cuando el entrante del esquema tiene 3 m de profundidad?",
+      "options": [
+        "3 m.",
+        "6 m.",
+        "10 m."
+      ],
+      "correct": 1,
+      "explanation": "El borde nuevo añade dos profundidades de 3 m. El fondo sustituye un tramo del mismo ancho."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En un patio de 10 por 6 m se retira un entrante de 3 por 2 m. ¿Qué superficie queda en metros cuadrados?",
+        "answers": [
+          "54"
+        ],
+        "hint": "Resta el área retirada al rectángulo original.",
+        "explanation": "El rectángulo ocupa 60 m² y el entrante 6 m². Quedan 54 m²."
+      },
+      {
+        "q": "¿Qué afirmación demuestra el caso del patio?",
+        "options": [
+          "Basta sumar los lados para obtener la superficie.",
+          "Toda reducción de área acorta el perímetro.",
+          "El área puede disminuir mientras el perímetro aumenta."
+        ],
+        "correct": 2,
+        "explanation": "El patio pierde superficie y gana dos tramos en su borde, algo que contradice que ambos deban disminuir juntos.",
+        "type": "choice",
+        "hint": "Compara cada medida con su valor original."
+      }
+    ],
+    "diagram": {
+      "title": "Un borde más largo",
+      "items": [
+        {
+          "label": "Original",
+          "detail": "96 m² y 40 m."
+        },
+        {
+          "label": "Recorte",
+          "detail": "Se retiran 12 m²."
+        },
+        {
+          "label": "Resultado",
+          "detail": "84 m² y 46 m."
+        }
+      ]
+    },
+    "iconos": [
+      "📐",
+      "🟩",
+      "📏"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Constructor de Áreas",
+        "url": "https://phet.colorado.edu/es/simulations/area-builder"
+      },
+      {
+        "name": "GeoGebra · Comando Perímetro",
+        "url": "https://geogebra.github.io/docs/manual/es/commands/Perímetro/"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Área",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Área/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag13",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Del círculo a la etiqueta de un cilindro",
+    "title": "¿Toda cuerda es un diámetro?",
+    "fig": "geo6 13",
+    "intro": "Una tapa circular de una artesanía de Chulucanas lleva dos segmentos que unen puntos del borde. Uno mide 8 cm y el otro pasa por el centro. El radio de la tapa mide 5 cm.",
+    "sections": [
+      {
+        "title": "Tres segmentos diferentes",
+        "text": "Un radio une el centro con un punto de la circunferencia. Una cuerda une dos puntos de esa circunferencia. El diámetro es una cuerda especial que pasa por el centro. Puedes identificar cada segmento revisando sus extremos y por dónde pasa."
+      },
+      {
+        "title": "La relación entre diámetro y radio",
+        "text": "El centro separa el diámetro en dos radios opuestos. Como todos los radios de una misma circunferencia miden igual, el diámetro mide el doble del radio. Las cuerdas que no pasan por el centro son más cortas."
+      }
+    ],
+    "problem": "En el esquema, ¿cuánto mide AB? ¿Por qué CD, aunque toca el borde en ambos extremos, no es un diámetro?",
+    "steps": [
+      "Localiza el centro O sobre el segmento AB.",
+      "Suma los dos radios que forman AB, 5 + 5 = 10 cm.",
+      "Observa que CD tiene los extremos en el borde, pero pasa por encima de O y mide solo 8 cm."
+    ],
+    "answer": "AB es un diámetro de 10 cm. CD es una cuerda de 8 cm que no atraviesa el centro.",
+    "research": "Dibuja una circunferencia con un objeto redondo y marca dos cuerdas. Si conoces el centro, traza un diámetro y explica qué propiedad lo distingue.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Describe cuatro segmentos en una circunferencia indicando sus extremos y si atraviesan el centro. Pide reconocer radios, cuerdas y diámetros. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué segmento es siempre una cuerda y también un diámetro?",
+      "options": [
+        "El que va del centro a un solo punto del borde.",
+        "El que une dos puntos del borde pasando por el centro.",
+        "El que une dos puntos del borde sin pasar por el centro."
+      ],
+      "correct": 1,
+      "explanation": "El diámetro cumple la condición de cuerda y además atraviesa el centro."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una rueda circular tiene diámetro de 26 cm. ¿Cuántos centímetros mide su radio?",
+        "answers": [
+          "13"
+        ],
+        "hint": "Divide el diámetro entre dos.",
+        "explanation": "Dos radios alineados forman el diámetro. 26 ÷ 2 = 13 cm."
+      },
+      {
+        "q": "¿Cuál es un contraejemplo de la afirmación «toda cuerda es un diámetro»?",
+        "options": [
+          "El segmento desde O hasta B.",
+          "AB, que pasa por O.",
+          "CD, que toca el borde en ambos extremos sin pasar por O."
+        ],
+        "correct": 2,
+        "explanation": "CD es cuerda y no tiene la condición especial del diámetro. OB es un radio.",
+        "type": "choice",
+        "hint": "Observa el segmento superior del esquema."
+      }
+    ],
+    "diagram": {
+      "title": "Del borde al centro",
+      "items": [
+        {
+          "label": "Circunferencia",
+          "detail": "Extremos de una cuerda."
+        },
+        {
+          "label": "Radio",
+          "detail": "5 cm desde O."
+        },
+        {
+          "label": "Diámetro",
+          "detail": "10 cm a través de O."
+        }
+      ]
+    },
+    "iconos": [
+      "⭕",
+      "📏",
+      "🎯"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · radio",
+        "url": "https://dle.rae.es/radio"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · diámetro",
+        "url": "https://dle.rae.es/diámetro"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · cuerda",
+        "url": "https://dle.rae.es/cuerda"
+      },
+      {
+        "name": "GeoGebra · Comando Circunferencia",
+        "url": "https://geogebra.github.io/docs/manual/es/commands/Circunferencia/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag14",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Del círculo a la etiqueta de un cilindro",
+    "title": "Interior, borde y exterior de un círculo",
+    "fig": "geo6 14",
+    "intro": "Un tablero de puntería dibujado en papel tiene centro O y radio de 5 cm. Las marcas A, B y C quedaron a 3, 5 y 7 cm del centro. Hay que distinguir la región circular de su borde.",
+    "sections": [
+      {
+        "title": "Círculo y circunferencia",
+        "text": "La circunferencia es la línea cerrada cuyos puntos están a la misma distancia del centro. El círculo incluye esa línea y la región interior. Al colorear un disco completo cubres el círculo. Al dibujar únicamente su borde trazas la circunferencia."
+      },
+      {
+        "title": "Comparar con el radio",
+        "text": "Una distancia menor que el radio coloca al punto en el interior. Una distancia igual lo coloca en el borde. Si la distancia supera el radio, el punto queda fuera. Puedes clasificar las marcas con sus medidas sin depender de la apariencia del dibujo."
+      }
+    ],
+    "problem": "El juego cuenta como válidas las marcas interiores y las que tocan la circunferencia. ¿Qué marcas valen y qué diferencia hay entre ellas?",
+    "steps": [
+      "Compara los 3 cm de OA con el radio de 5 cm. A queda dentro.",
+      "Compara OB con el radio. Ambos miden 5 cm y B está en la circunferencia.",
+      "Como OC mide 7 cm, C queda 2 cm más allá del borde sobre esa dirección."
+    ],
+    "answer": "Valen A y B. Solo B está en la circunferencia. C queda fuera de la región permitida.",
+    "research": "En una cuadrícula con centro marcado, dibuja un círculo de radio cuatro casillas. Ubica sobre una misma línea puntos a dos, cuatro y seis casillas del centro. Clasifícalos.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Propón un tablero circular con marcas a distintas distancias del centro. Pide clasificar cada punto y comparar dos reglas, con el borde incluido y excluido. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué punto del esquema está en el círculo y exactamente en la circunferencia?",
+      "options": [
+        "B.",
+        "A.",
+        "C."
+      ],
+      "correct": 0,
+      "explanation": "OB mide 5 cm, exactamente la longitud del radio."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un círculo tiene radio de 8 cm. Hay puntos a 3, 7, 8 y 10 cm del centro. ¿Cuántos están estrictamente en el interior?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Solo cuentan distancias menores que 8 cm.",
+        "explanation": "Los puntos a 3 y 7 cm están dentro. El de 8 cm está en el borde y el de 10 cm queda fuera."
+      },
+      {
+        "q": "Si el tablero del esquema pasa a tener radio de 7 cm conservando el centro, ¿qué ocurre con C?",
+        "options": [
+          "Se mantiene fuera del nuevo círculo.",
+          "Queda en la nueva circunferencia.",
+          "Coincide con el centro."
+        ],
+        "correct": 1,
+        "explanation": "OC conserva su medida de 7 cm y ahora coincide con el radio.",
+        "type": "choice",
+        "hint": "La posición del punto se conserva y cambia el radio."
+      }
+    ],
+    "diagram": {
+      "title": "Comparar distancias",
+      "items": [
+        {
+          "label": "Interior",
+          "detail": "3 es menor que 5."
+        },
+        {
+          "label": "Borde",
+          "detail": "5 coincide con el radio."
+        },
+        {
+          "label": "Exterior",
+          "detail": "7 supera el radio."
+        }
+      ]
+    },
+    "iconos": [
+      "🎯",
+      "⭕",
+      "📍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · círculo",
+        "url": "https://dle.rae.es/círculo"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · circunferencia",
+        "url": "https://dle.rae.es/circunferencia"
+      },
+      {
+        "name": "GeoGebra · Comando Radio",
+        "url": "https://geogebra.github.io/docs/manual/es/commands/Radio/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag15",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Del círculo a la etiqueta de un cilindro",
+    "title": "Una cinta que rodea una tapa",
+    "fig": "geo6 15",
+    "intro": "Para adornar una tapa redonda de 10 cm de diámetro, el grupo necesita una cinta que dé una vuelta exacta sin superposición. Medir solo el diámetro deja mucho borde sin cubrir.",
+    "sections": [
+      {
+        "title": "De una medida recta a una curva",
+        "text": "Al dividir la longitud de una circunferencia entre su diámetro se obtiene siempre el mismo número, llamado pi y representado por π. Su valor empieza por 3,14159… Para los cálculos de la ficha usa la aproximación 3,14."
+      },
+      {
+        "title": "La fórmula y su unidad",
+        "text": "Multiplica el diámetro por π para calcular la longitud de la circunferencia. Si conoces el radio, primero duplícalo. Como se mide una línea curva, se usan unidades de longitud, como centímetros. El resultado con 3,14 es aproximado."
+      }
+    ],
+    "problem": "¿Qué longitud de cinta se necesita para la tapa del esquema? ¿Alcanzan 30 cm?",
+    "steps": [
+      "Identifica que la medida de 10 cm cruza la tapa por el centro y ya es el diámetro.",
+      "Multiplica 10 × 3,14 = 31,4 cm.",
+      "Compara con los 30 cm disponibles y calcula 31,4 − 30."
+    ],
+    "answer": "Se necesitan aproximadamente 31,4 cm de cinta. Faltan cerca de 1,4 cm para rodear la tapa sin superponer los extremos.",
+    "research": "Rodea una tapa de plástico con un hilo, marca la longitud de una vuelta y mídela con una regla. Compara con el diámetro por 3,14 y explica una posible diferencia.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Propón dos objetos circulares, uno con radio y otro con diámetro. Pide calcular sus bordes usando 3,14 para pi y explicar por qué los resultados son aproximados. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué cálculo aproxima el borde de una tapa con radio de 4 cm?",
+      "options": [
+        "8 × 3,14.",
+        "4 × 3,14.",
+        "4 × 4 × 3,14."
+      ],
+      "correct": 0,
+      "explanation": "El diámetro mide dos veces el radio, es decir, 8 cm. Se multiplica por 3,14."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una rueda de exhibición mide 100 cm de diámetro. Usando 3,14 para pi, ¿cuántos centímetros mide aproximadamente su contorno?",
+        "answers": [
+          "314"
+        ],
+        "hint": "Multiplica 100 por 3,14.",
+        "explanation": "La longitud aproximada es 100 × 3,14 = 314 cm."
+      },
+      {
+        "q": "Si el diámetro de la tapa se duplica, ¿qué pasa con la longitud del borde?",
+        "options": [
+          "Se mantiene igual.",
+          "Se duplica.",
+          "Se cuadruplica."
+        ],
+        "correct": 1,
+        "explanation": "El factor π es constante. Multiplicar el diámetro por dos también multiplica por dos la longitud.",
+        "type": "choice",
+        "hint": "Piensa qué cambia en el producto diámetro por π."
+      }
+    ],
+    "diagram": {
+      "title": "Medir una vuelta",
+      "items": [
+        {
+          "label": "Tapa",
+          "detail": "Diámetro de 10 cm."
+        },
+        {
+          "label": "Cinta",
+          "detail": "Rodea el borde."
+        },
+        {
+          "label": "Longitud",
+          "detail": "Cerca de 31,4 cm."
+        }
+      ]
+    },
+    "iconos": [
+      "⭕",
+      "🧵",
+      "📏"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · circunferencia",
+        "url": "https://dle.rae.es/circunferencia"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · diámetro",
+        "url": "https://dle.rae.es/diámetro"
+      },
+      {
+        "name": "GeoGebra · Comando Perímetro",
+        "url": "https://geogebra.github.io/docs/manual/es/commands/Perímetro/"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      }
+    ]
+  },
+  {
+    "id": "g06mag16",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Del círculo a la etiqueta de un cilindro",
+    "title": "Un círculo inscrito y cuatro esquinas libres",
+    "fig": "geo6 16",
+    "intro": "En un parque imaginario de Chiclayo hay una zona cuadrada de 10 m de lado. Dentro se marca un jardín circular que toca los cuatro lados. Las esquinas quedan disponibles para colocar piedras decorativas.",
+    "sections": [
+      {
+        "title": "El radio a partir del cuadrado",
+        "text": "Cuando el círculo queda inscrito de este modo, su diámetro coincide con la distancia entre lados opuestos del cuadrado. El radio es la mitad. Aquí el diámetro es de 10 m y el radio mide 5 m."
+      },
+      {
+        "title": "Área de un círculo",
+        "text": "Para calcular la superficie circular se multiplica π por el radio y otra vez por el radio. En esta ficha usa 3,14 para π. El resultado se expresa en unidades cuadradas. Para calcular las cuatro esquinas juntas resta el área circular al área cuadrada."
+      }
+    ],
+    "problem": "Aproximadamente, ¿cuántos metros cuadrados quedan fuera del jardín circular y dentro del cuadrado?",
+    "steps": [
+      "Calcula la superficie completa, 10 × 10 = 100 m².",
+      "Calcula la superficie del jardín con radio de 5 m, 3,14 × 5 × 5 = 78,5 m².",
+      "Resta 78,5 de los 100 m² disponibles."
+    ],
+    "answer": "Las cuatro esquinas juntas ocupan aproximadamente 21,5 m². La unidad es cuadrada porque se mide una región.",
+    "research": "Dibuja en una cuadrícula un círculo inscrito en un cuadrado de diez casillas de lado. Estima el área sumando casillas completas y combinando partes. Compara tu estimación con 78,5.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Plantea un círculo inscrito en un cuadrado de lado par. Pídeme identificar el radio, calcular el área con 3,14 para pi y hallar la superficie sobrante. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Cómo se obtiene el radio del círculo inscrito en un cuadrado de lado 12 m?",
+      "options": [
+        "12 × 2 = 24 m.",
+        "12 ÷ 2 = 6 m.",
+        "12 × 12 = 144 m."
+      ],
+      "correct": 1,
+      "explanation": "El lado del cuadrado coincide con el diámetro del círculo, que contiene dos radios."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un jardín circular tiene radio de 10 m. Con 3,14 para pi, ¿qué área aproximada ocupa en metros cuadrados?",
+        "answers": [
+          "314"
+        ],
+        "hint": "Multiplica 3,14 por 10 y otra vez por 10.",
+        "explanation": "El área aproximada es 3,14 × 10 × 10 = 314 m²."
+      },
+      {
+        "q": "Si duplicamos el radio de un círculo, ¿cómo cambia su área?",
+        "options": [
+          "Se multiplica por dos.",
+          "Se multiplica por cuatro.",
+          "Aumenta exactamente 2 m²."
+        ],
+        "correct": 1,
+        "explanation": "El radio aparece dos veces en el producto. El factor total es 2 × 2 = 4.",
+        "type": "choice",
+        "hint": "Observa cuántas veces interviene el radio."
+      }
+    ],
+    "diagram": {
+      "title": "Cuadrado y jardín",
+      "items": [
+        {
+          "label": "Terreno",
+          "detail": "100 m² en total."
+        },
+        {
+          "label": "Jardín",
+          "detail": "Cerca de 78,5 m²."
+        },
+        {
+          "label": "Esquinas",
+          "detail": "Cerca de 21,5 m²."
+        }
+      ]
+    },
+    "iconos": [
+      "🟨",
+      "🟢",
+      "📐"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · círculo",
+        "url": "https://dle.rae.es/círculo"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Área",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Área/"
+      },
+      {
+        "name": "GeoGebra · Comando Área",
+        "url": "https://geogebra.github.io/docs/manual/es/commands/Área/"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · área",
+        "url": "https://dle.rae.es/área"
+      }
+    ]
+  },
+  {
+    "id": "g06mag17",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Del círculo a la etiqueta de un cilindro",
+    "title": "Una pista de dos rectas y dos curvas",
+    "fig": "geo6 17",
+    "intro": "La pista de un juego escolar tiene dos tramos rectos de 20 m cada uno y dos extremos semicirculares de 10 m de diámetro. ¿Cómo medir una vuelta completa sin sumar líneas que se dibujaron solo como apoyo?",
+    "sections": [
+      {
+        "title": "Juntar las dos curvas",
+        "text": "Una semicircunferencia es la mitad del borde circular. Dos semicircunferencias del mismo diámetro juntas tienen la longitud de una circunferencia completa. En el esquema, las líneas punteadas señalan los diámetros y quedan dentro de la pista."
+      },
+      {
+        "title": "Seguir el contorno",
+        "text": "Recorre el borde con la vista. Suma los dos tramos rectos y la longitud de las dos curvas. Para estas usa el diámetro de 10 m multiplicado por 3,14 como aproximación de π. Evita incluir los segmentos interiores."
+      }
+    ],
+    "problem": "¿Cuántos metros se recorren aproximadamente al dar una vuelta a esta pista? ¿Y en dos vueltas?",
+    "steps": [
+      "Suma las dos partes rectas, 20 + 20 = 40 m.",
+      "Reúne las curvas, 10 × 3,14 = 31,4 m aproximadamente.",
+      "Suma 40 + 31,4 y duplica el resultado para dos vueltas."
+    ],
+    "answer": "Una vuelta mide cerca de 71,4 m. Dos vueltas suman aproximadamente 142,8 m.",
+    "research": "Dibuja una pista con tramos rectos de 15 m y los mismos extremos de 10 m de diámetro. Calcula la diferencia entre las dos vueltas sin rehacer la parte curva.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Propón una pista con dos rectas y dos semicircunferencias iguales. Pídeme marcar en el esquema qué segmentos se excluyen y calcular la longitud aproximada. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué longitud corresponde solo a las dos curvas de la pista del esquema al usar 3,14 para pi?",
+      "options": [
+        "15,7 m.",
+        "62,8 m.",
+        "31,4 m."
+      ],
+      "correct": 2,
+      "explanation": "Dos mitades iguales forman una vuelta circular de diámetro 10 m. Su longitud aproximada es 31,4 m."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se alarga 3 m cada uno de los dos tramos rectos y se conservan las curvas, ¿cuántos metros aumenta una vuelta?",
+        "answers": [
+          "6"
+        ],
+        "hint": "El cambio sucede dos veces.",
+        "explanation": "La diferencia es 3 + 3 = 6 m. Las curvas se mantienen."
+      },
+      {
+        "q": "¿Por qué se excluyen los diámetros punteados?",
+        "options": [
+          "Su longitud ya es igual a la de cada curva.",
+          "Cada diámetro mide cero metros.",
+          "No forman parte del recorrido exterior."
+        ],
+        "correct": 2,
+        "explanation": "Los diámetros permiten calcular las curvas, pero no se recorren al seguir el borde exterior.",
+        "type": "choice",
+        "hint": "Imagina caminar por el borde de la pista."
+      }
+    ],
+    "diagram": {
+      "title": "Contorno de la pista",
+      "items": [
+        {
+          "label": "Rectas",
+          "detail": "Suman 40 m."
+        },
+        {
+          "label": "Dos curvas",
+          "detail": "Equivalen a un borde circular."
+        },
+        {
+          "label": "Una vuelta",
+          "detail": "Cerca de 71,4 m."
+        }
+      ]
+    },
+    "iconos": [
+      "🏟️",
+      "🧵",
+      "📏"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · arco",
+        "url": "https://dle.rae.es/arco"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · circunferencia",
+        "url": "https://dle.rae.es/circunferencia"
+      },
+      {
+        "name": "GeoGebra · Comando Perímetro",
+        "url": "https://geogebra.github.io/docs/manual/es/commands/Perímetro/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag18",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Del círculo a la etiqueta de un cilindro",
+    "title": "Desenrollar la etiqueta de un cilindro",
+    "fig": "geo6 18",
+    "intro": "Un envase cilíndrico recto tiene diámetro de 10 cm y altura de 12 cm. Una etiqueta cubre el costado de una sola vuelta, sin incluir las bases ni superponer los extremos.",
+    "sections": [
+      {
+        "title": "Del cuerpo al plano",
+        "text": "Al abrir la cubierta lateral de un cilindro recto a lo largo de una línea vertical y extenderla sin deformarla, se obtiene un rectángulo. La altura del rectángulo coincide con la del cilindro. El largo debe rodear todo el borde de una base."
+      },
+      {
+        "title": "Del borde a la superficie",
+        "text": "El largo de la etiqueta se calcula multiplicando el diámetro por π. Usa 3,14 como aproximación. Después multiplica ese largo por la altura para obtener el área de papel rectangular. Las dos bases circulares quedarían aparte en un desarrollo completo."
+      }
+    ],
+    "problem": "¿Qué medidas debe tener la etiqueta y qué área de papel necesita aproximadamente?",
+    "steps": [
+      "Multiplica 10 cm por 3,14 y obtén un largo aproximado de 31,4 cm.",
+      "Conserva la altura de 12 cm para cubrir el costado de arriba abajo.",
+      "Calcula 31,4 × 12 como 314 + 62,8."
+    ],
+    "answer": "La etiqueta mide aproximadamente 31,4 cm por 12 cm y ocupa cerca de 376,8 cm² de papel.",
+    "research": "Envuelve un tubo limpio de cartón con una tira de papel. Marca dónde se completa una vuelta y extiéndela. Compara el largo con el diámetro del tubo multiplicado por 3,14.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Propón una etiqueta lateral de un cilindro sin solapes. Pide distinguir altura, diámetro y largo de etiqueta antes de calcular el área con 3,14 para pi. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué medida del cilindro se conserva directamente como altura de la etiqueta del esquema?",
+      "options": [
+        "31,4 cm.",
+        "12 cm.",
+        "10 cm."
+      ],
+      "correct": 1,
+      "explanation": "Los 12 cm corresponden a la distancia entre las bases. El diámetro decide cuánto rodea la etiqueta."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "La tira lateral de un tubo mide 25 cm de largo al extenderse y 8 cm de alto. ¿Qué área tiene en centímetros cuadrados?",
+        "answers": [
+          "200"
+        ],
+        "hint": "Ya conoces las dos medidas del rectángulo.",
+        "explanation": "25 × 8 = 200 cm². No hace falta volver a calcular el largo."
+      },
+      {
+        "q": "¿Qué piezas completan el desarrollo de un cilindro cerrado junto con el rectángulo lateral?",
+        "options": [
+          "Dos rectángulos del mismo tamaño.",
+          "Dos semicircunferencias sin superficie.",
+          "Dos círculos iguales."
+        ],
+        "correct": 2,
+        "explanation": "Cada extremo del cilindro recto tiene una base circular. Ambas deben ser del mismo tamaño.",
+        "type": "choice",
+        "hint": "Piensa en las dos tapas del envase."
+      }
+    ],
+    "diagram": {
+      "title": "De la lata al papel",
+      "items": [
+        {
+          "label": "Envase",
+          "detail": "Diámetro de 10 cm."
+        },
+        {
+          "label": "Etiqueta",
+          "detail": "Altura de 12 cm."
+        },
+        {
+          "label": "Largo",
+          "detail": "Una vuelta de 31,4 cm."
+        }
+      ]
+    },
+    "iconos": [
+      "🥫",
+      "🏷️",
+      "📏"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Cilindro",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Cilindro/"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · cilindro",
+        "url": "https://dle.rae.es/cilindro"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · circunferencia",
+        "url": "https://dle.rae.es/circunferencia"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Distancia o Longitud",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Distancia_o_Longitud/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag19",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Vistas, desarrollos y capacidad",
+    "title": "¿Un rectángulo visto de frente es una caja?",
+    "fig": "geo6 19",
+    "intro": "Desde el frente, dos envases parecen rectángulos del mismo tamaño. Uno es un cilindro recto de pie y el otro una caja prismática de base rectangular. ¿Cómo distinguirlos en un plano?",
+    "sections": [
+      {
+        "title": "La vista depende de la posición",
+        "text": "Una vista frontal recta muestra el ancho y la altura del cuerpo. En un cilindro vertical, el ancho frontal coincide con el diámetro de la base. En un prisma rectangular apoyado sobre una base, la cara frontal puede tener las mismas dimensiones que esa vista."
+      },
+      {
+        "title": "Lo que añade la vista superior",
+        "text": "Desde arriba, el cilindro tiene una base circular. La caja muestra una región rectangular. La superficie lateral del cilindro es curva y la de una caja está formada por caras planas. Usar dos vistas evita confundir objetos de distinto tipo."
+      }
+    ],
+    "problem": "Un envase se ve de frente como un rectángulo de 8 cm de ancho por 12 cm de alto y desde arriba como un círculo. ¿Qué modelo de los dos corresponde y cuál es el radio de su base?",
+    "steps": [
+      "Descarta la caja rectangular al reconocer el círculo en la vista superior.",
+      "Relaciona los 8 cm de ancho frontal con el diámetro de la base.",
+      "Divide 8 entre dos para obtener el radio."
+    ],
+    "answer": "Es el cilindro recto. Su base tiene 4 cm de radio y la distancia entre sus bases mide 12 cm.",
+    "research": "Compara un tubo limpio de cartón y una caja pequeña. Dibuja sus vistas desde arriba y de frente, manteniendo ambos cuerpos apoyados en la misma posición.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Describe dos envases distintos con vista frontal rectangular. Pídeme escoger una segunda vista que permita distinguirlos y explicar las medidas. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué dos vistas corresponden a un cilindro recto de pie?",
+      "options": [
+        "Rectángulo de frente y círculo desde arriba.",
+        "Círculo de frente y triángulo desde arriba.",
+        "Rectángulo de frente y pentágono desde arriba."
+      ],
+      "correct": 0,
+      "explanation": "El costado visto directamente de frente tiene contorno rectangular y la base superior es circular."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "El ancho frontal de un cilindro vertical es 18 cm. ¿Cuántos centímetros mide el radio de su base?",
+        "answers": [
+          "9"
+        ],
+        "hint": "El ancho total de la vista frontal representa el diámetro.",
+        "explanation": "El radio es la mitad del diámetro, 18 ÷ 2 = 9 cm."
+      },
+      {
+        "q": "¿Por qué una sola vista frontal rectangular no basta para reconocer una caja?",
+        "options": [
+          "Un cilindro también puede producir ese contorno visto de frente.",
+          "La altura no puede representarse en una vista frontal.",
+          "Todas las figuras rectangulares tienen bases circulares."
+        ],
+        "correct": 0,
+        "explanation": "Distintos cuerpos pueden mostrar el mismo contorno desde una posición. Otra vista aporta información.",
+        "type": "choice",
+        "hint": "Compara el contorno del cilindro con una cara de la caja."
+      }
+    ],
+    "diagram": {
+      "title": "Dos miradas al envase",
+      "items": [
+        {
+          "label": "Cuerpo",
+          "detail": "Cilindro vertical."
+        },
+        {
+          "label": "Frente",
+          "detail": "Ancho y altura."
+        },
+        {
+          "label": "Arriba",
+          "detail": "Base circular."
+        }
+      ]
+    },
+    "iconos": [
+      "🥫",
+      "👀",
+      "⭕"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Cilindro",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Cilindro/"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Prisma",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Prisma/"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · cilindro",
+        "url": "https://dle.rae.es/cilindro"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · prisma",
+        "url": "https://dle.rae.es/prisma"
+      }
+    ]
+  },
+  {
+    "id": "g06mag20",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Vistas, desarrollos y capacidad",
+    "title": "Contar cubitos aunque algunos queden ocultos",
+    "fig": "geo6 20",
+    "intro": "Una maqueta se construyó con cubos de 1 cm de arista. Cada pila se apoya en la mesa y no tiene huecos. Vista desde una esquina, oculta algunos cubos del fondo.",
+    "sections": [
+      {
+        "title": "Un plano con alturas",
+        "text": "En la tabla del esquema, cada columna indica una posición de izquierda a derecha. La primera fila de números corresponde al fondo y la segunda a la parte delantera. Cada número indica cuántos cubitos hay apilados en ese lugar, incluidos los que no se ven."
+      },
+      {
+        "title": "Contar por filas o por niveles",
+        "text": "Puedes sumar las alturas de todas las pilas o contar cuántos cubos hay en cada nivel horizontal. En el primer nivel hay un cubo por pila ocupada. En el segundo quedan las pilas de altura dos o más. Cada cubito de 1 cm de arista ocupa 1 cm³."
+      }
+    ],
+    "problem": "Al fondo hay pilas de alturas 2, 3 y 1. Delante hay pilas de alturas 1, 1 y 2. ¿Qué volumen tiene la construcción?",
+    "steps": [
+      "Suma las alturas del fondo, 2 + 3 + 1 = 6 cubos.",
+      "Suma las delanteras, 1 + 1 + 2 = 4 cubos, y reúne ambas filas.",
+      "Verifica por niveles. Hay seis cubos abajo, tres en el segundo nivel y uno en el tercero."
+    ],
+    "answer": "Se usan 10 cubitos y el volumen es 10 cm³. El recuento por niveles da el mismo resultado, 6 + 3 + 1.",
+    "research": "Representa seis pilas con monedas de papel o fichas. Cambia un cubo de una pila alta a una baja, actualiza la tabla y explica qué ocurre con el total.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Da una tabla de alturas de dos filas y tres columnas para pilas sin huecos. Pide contar los cubitos por filas y comprobar el total por niveles. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Cuántos cubitos hay en el segundo nivel de la construcción del esquema?",
+      "options": [
+        "1.",
+        "3.",
+        "6."
+      ],
+      "correct": 1,
+      "explanation": "Tres pilas tienen al menos dos cubos. Cada una aporta exactamente un cubo a ese nivel."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Cuatro pilas sin huecos tienen alturas de 2, 4, 1 y 3 cubitos. ¿Cuántos cubitos hay en total?",
+        "answers": [
+          "10"
+        ],
+        "hint": "Suma cada altura una vez.",
+        "explanation": "2 + 4 + 1 + 3 = 10 cubitos en las cuatro pilas."
+      },
+      {
+        "q": "¿Por qué contar solo las casillas ocupadas del plano puede dar un volumen incorrecto?",
+        "options": [
+          "Las pilas delanteras ocupan el doble por estar cerca.",
+          "Una casilla puede tener varios cubitos apilados.",
+          "Cada casilla siempre representa un cubo vacío."
+        ],
+        "correct": 1,
+        "explanation": "Las casillas indican posiciones. La altura de cada pila completa la información sobre el volumen.",
+        "type": "choice",
+        "hint": "Distingue la superficie de apoyo de la cantidad total de cubitos."
+      }
+    ],
+    "diagram": {
+      "title": "Un plano con alturas",
+      "items": [
+        {
+          "label": "Unidad",
+          "detail": "1 cm³ por cubito."
+        },
+        {
+          "label": "Filas",
+          "detail": "Seis al fondo y cuatro delante."
+        },
+        {
+          "label": "Volumen",
+          "detail": "10 cm³ en total."
+        }
+      ]
+    },
+    "iconos": [
+      "🧊",
+      "📋",
+      "🧱"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Construcciones en 3D",
+        "url": "https://www.geogebra.org/3d?lang=es"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Volumen",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Volumen/"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Prisma",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Prisma/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag21",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Vistas, desarrollos y capacidad",
+    "title": "La silueta que se ve desde el frente",
+    "fig": "geo6 21",
+    "intro": "Con cubitos del mismo tamaño se construyen dos filas de torres. Desde el frente unas pilas esconden parte de las que están detrás. ¿Qué altura se verá en cada posición?",
+    "sections": [
+      {
+        "title": "Una columna del dibujo frontal",
+        "text": "Al mirar de frente, una torre cercana y otra del fondo pueden ocupar la misma posición de izquierda a derecha. En esa vista se ve la altura de la más alta de las dos. Sumarlas indicaría qué pasaría si se apilaran una encima de la otra."
+      },
+      {
+        "title": "Lo que la silueta no revela",
+        "text": "Una torre baja detrás de una torre alta puede quedar oculta. Distintas construcciones pueden tener la misma silueta frontal y diferente cantidad de cubitos. Un plano de alturas permite distinguirlas."
+      }
+    ],
+    "problem": "La fila del fondo tiene alturas 1, 3 y 2. La delantera tiene 2, 1 y 1. ¿Cómo se obtiene la silueta frontal que muestra el esquema?",
+    "steps": [
+      "A la izquierda compara las alturas 1 y 2. Se observa una altura de 2.",
+      "Al centro compara 3 con 1. Por encima de la torre delantera se alcanza la altura 3.",
+      "A la derecha compara 2 con 1 y conserva 2. Dibuja las tres columnas en ese orden."
+    ],
+    "answer": "La silueta frontal mide 2, 3 y 2 cubitos de alto, de izquierda a derecha. Ocupa siete cuadrados en esa vista, aunque la construcción tiene diez cubitos.",
+    "research": "Cambia solo la pila del fondo a la izquierda de 1 a 2 cubitos. Dibuja la vista frontal otra vez y explica cómo cambia el volumen sin alterar el perfil.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Describe dos filas de pilas de cubos. Pídeme deducir la silueta frontal y proponer una pila que pueda cambiar sin modificar esa vista. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "Dos pilas alineadas con el observador tienen alturas 2 y 5. ¿Qué altura alcanza su silueta frontal?",
+      "options": [
+        "7 cubitos.",
+        "5 cubitos.",
+        "3 cubitos."
+      ],
+      "correct": 1,
+      "explanation": "La torre más alta determina el borde superior de esa posición. Las dos se apoyan sobre la misma mesa."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una silueta frontal tiene columnas de alturas 3, 2 y 4. ¿Cuántos cuadrados ocupa en esa vista?",
+        "answers": [
+          "9"
+        ],
+        "hint": "Cuenta los cuadrados de cada columna de la silueta.",
+        "explanation": "La silueta ocupa 3 + 2 + 4 = 9 cuadrados. El volumen completo podría ser mayor."
+      },
+      {
+        "q": "¿Se puede conocer siempre el número total de cubitos con una sola vista frontal?",
+        "options": [
+          "No, porque pueden quedar pilas ocultas.",
+          "Sí, si se multiplica siempre por dos el área de la silueta.",
+          "Sí, porque la silueta incluye toda la profundidad."
+        ],
+        "correct": 0,
+        "explanation": "El perfil muestra las alturas máximas visibles, pero no todas las pilas de cada fila.",
+        "type": "choice",
+        "hint": "Piensa en una torre baja detrás de otra alta."
+      }
+    ],
+    "diagram": {
+      "title": "Desde el frente",
+      "items": [
+        {
+          "label": "Fila",
+          "detail": "Compara fondo y frente."
+        },
+        {
+          "label": "Altura",
+          "detail": "Elige la mayor en cada lugar."
+        },
+        {
+          "label": "Vista",
+          "detail": "Dos, tres y dos."
+        }
+      ]
+    },
+    "iconos": [
+      "🏙️",
+      "🧊",
+      "👁️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Construcciones en 3D",
+        "url": "https://www.geogebra.org/3d?lang=es"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Prisma",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Prisma/"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · vértice",
+        "url": "https://dle.rae.es/vértice"
+      }
+    ]
+  },
+  {
+    "id": "g06mag22",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Vistas, desarrollos y capacidad",
+    "title": "Cartón para las seis caras de una caja",
+    "fig": "geo6 22",
+    "intro": "Un equipo de Ica diseña una caja cerrada de 8 cm de largo, 4 cm de ancho y 3 cm de alto. Quiere medir la cantidad de cartón sin considerar pestañas ni desperdicio.",
+    "sections": [
+      {
+        "title": "El desarrollo plano",
+        "text": "Un desarrollo muestra las caras del cuerpo extendidas y unidas por sus bordes. La banda lateral tiene cuatro rectángulos alternados. La base y la tapa se unen a esa banda. Al plegarla, cada par de caras opuestas tiene la misma forma y área."
+      },
+      {
+        "title": "Medir la superficie exterior",
+        "text": "Para calcular cuánto cartón cubre la caja suma áreas de caras. Hay dos caras de 8 por 4, dos de 8 por 3 y dos de 4 por 3 cm. Como se mide material plano, la respuesta se expresa en centímetros cuadrados."
+      }
+    ],
+    "problem": "¿Cuántos centímetros cuadrados de cartón cubren la caja completa? ¿Cuánto se dejaría de usar al quitar únicamente la tapa de 8 por 4 cm?",
+    "steps": [
+      "Calcula la base y la tapa, 2 × 8 × 4 = 64 cm².",
+      "Calcula los lados largos y los cortos, 2 × 8 × 3 = 48 cm² y 2 × 4 × 3 = 24 cm².",
+      "Suma las tres parejas. Para una caja sin tapa resta solo una cara de 32 cm²."
+    ],
+    "answer": "La caja cerrada requiere 136 cm². Quitar la tapa ahorra 32 cm² y deja 104 cm² de material.",
+    "research": "Dibuja el desarrollo en cuadrícula con una casilla por centímetro cuadrado. Identifica los tres pares de caras y marca qué bordes se encontrarían al plegar.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Presenta una caja rectangular con tres medidas diferentes. Pide calcular el área de cada pareja de caras y distinguir una caja con tapa de otra abierta. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué pareja de caras de la caja tiene mayor superficie total?",
+      "options": [
+        "Los dos extremos de 4 por 3 cm.",
+        "La base y la tapa de 8 por 4 cm.",
+        "Los dos laterales de 8 por 3 cm."
+      ],
+      "correct": 1,
+      "explanation": "Las parejas tienen áreas de 64, 48 y 24 cm². La pareja de base y tapa suma la mayor de las tres superficies."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una caja tiene dos caras iguales de 9 por 5 cm. ¿Cuántos centímetros cuadrados suman solo esas dos caras?",
+        "answers": [
+          "90"
+        ],
+        "hint": "Calcula 9 × 5 y duplica el resultado.",
+        "explanation": "Una cara ocupa 45 cm² y la pareja ocupa 90 cm²."
+      },
+      {
+        "q": "¿Qué unidad corresponde al material necesario para cubrir las caras?",
+        "options": [
+          "cm.",
+          "cm².",
+          "cm³."
+        ],
+        "correct": 1,
+        "explanation": "Las caras son superficies planas. Se miden en unidades cuadradas.",
+        "type": "choice",
+        "hint": "Piensa en las casillas que cubren el desarrollo."
+      }
+    ],
+    "diagram": {
+      "title": "Tres parejas de caras",
+      "items": [
+        {
+          "label": "Base y tapa",
+          "detail": "64 cm²."
+        },
+        {
+          "label": "Banda lateral",
+          "detail": "48 + 24 cm²."
+        },
+        {
+          "label": "Cartón",
+          "detail": "136 cm² en total."
+        }
+      ]
+    },
+    "iconos": [
+      "📦",
+      "📐",
+      "🧮"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Desarrollo",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Desarrollo/"
+      },
+      {
+        "name": "GeoGebra · Comando Desarrollo",
+        "url": "https://geogebra.github.io/docs/manual/es/commands/Desarrollo/"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Área",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Área/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag23",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Vistas, desarrollos y capacidad",
+    "title": "De centímetros cúbicos a mililitros",
+    "fig": "geo6 23",
+    "intro": "Una caja transparente con forma de cubo mide por dentro 10 cm de lado. El modelo permite relacionar la cantidad de cubitos que caben en ella con un litro de capacidad.",
+    "sections": [
+      {
+        "title": "Una equivalencia de unidades",
+        "text": "El volumen de un cubito de 1 cm por lado es 1 cm³. Ese volumen corresponde exactamente a un mililitro, escrito 1 mL. Un litro, 1 L, equivale a 1000 mL y también a 1000 cm³."
+      },
+      {
+        "title": "Visualizar las capas",
+        "text": "En el fondo de 10 cm por 10 cm caben 100 cubitos de 1 cm de arista en cada capa. Con diez capas se completa la altura de 10 cm. Para conocer la capacidad usamos las medidas interiores y no el grosor de las paredes."
+      }
+    ],
+    "problem": "Si una medida de 250 mL representa una cuarta parte del cubo, ¿cuántas medidas completas lo llenan? ¿Cómo comprobarlo con el volumen interior?",
+    "steps": [
+      "Cuenta los cubitos de las diez capas, 100 × 10 = 1000 cm³.",
+      "Convierte el espacio interior en capacidad, 1000 cm³ equivalen a 1000 mL.",
+      "Divide 1000 entre 250 y verifica que cuatro medidas suman un litro."
+    ],
+    "answer": "Se necesitan cuatro medidas de 250 mL. El cubo interior representa 1000 cm³, que equivalen a 1 L.",
+    "research": "Dibuja una cara del cubo con diez filas de diez casillas. Imagina llenar solo cinco capas y expresa el volumen en centímetros cúbicos y la capacidad equivalente en mililitros.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Propón una cantidad de capas de cubitos de un centímetro de arista. Pídeme expresar la medida en centímetros cúbicos y mililitros, y comprobar si alcanza un litro. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué capacidad corresponde a 750 cm³ de espacio interior?",
+      "options": [
+        "750 L.",
+        "750 mL.",
+        "75 mL."
+      ],
+      "correct": 1,
+      "explanation": "Cada centímetro cúbico equivale a un mililitro, así que se conserva el número 750."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos centímetros cúbicos de espacio interior equivalen a 2 litros?",
+        "answers": [
+          "2000"
+        ],
+        "hint": "Cada litro equivale a mil centímetros cúbicos.",
+        "explanation": "Dos veces 1000 cm³ equivalen a 2000 cm³."
+      },
+      {
+        "q": "¿Por qué interesa medir el interior de un recipiente al estudiar su capacidad?",
+        "options": [
+          "La capacidad depende solo del color del recipiente.",
+          "La dimensión exterior siempre coincide con la interior.",
+          "Las paredes ocupan espacio sin aumentar lo que cabe dentro."
+        ],
+        "correct": 2,
+        "explanation": "El grosor de las paredes puede hacer que dos recipientes con igual tamaño exterior tengan distinta capacidad.",
+        "type": "choice",
+        "hint": "Imagina dos cajas exteriores iguales con distinto grosor de pared."
+      }
+    ],
+    "diagram": {
+      "title": "Un litro en capas",
+      "items": [
+        {
+          "label": "Cubito",
+          "detail": "1 cm³ equivale a 1 mL."
+        },
+        {
+          "label": "Capa",
+          "detail": "100 cubitos."
+        },
+        {
+          "label": "Diez capas",
+          "detail": "1000 mL, es decir, 1 L."
+        }
+      ]
+    },
+    "iconos": [
+      "🧊",
+      "🧱",
+      "🥛"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · litro",
+        "url": "https://dle.rae.es/litro"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · capacidad",
+        "url": "https://dle.rae.es/capacidad"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Volumen",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Volumen/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag24",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Vistas, desarrollos y capacidad",
+    "title": "¿Qué altura necesita el depósito?",
+    "fig": "geo6 24",
+    "intro": "Una maqueta necesita un depósito de base rectangular que admita exactamente 6 L. El interior de la base mide 30 por 20 cm. Falta decidir la altura útil.",
+    "sections": [
+      {
+        "title": "Del área de la base a una capa",
+        "text": "Cada capa de 1 cm de altura ocupa tantos centímetros cúbicos como centímetros cuadrados mide la base. En este depósito, 30 × 20 = 600 cm². Una capa de 1 cm representa 600 cm³, equivalentes a 600 mL."
+      },
+      {
+        "title": "Razonar en sentido inverso",
+        "text": "En vez de multiplicar por una altura desconocida, convierte la capacidad a mililitros y averigua cuántas capas de 600 mL se necesitan. La cantidad de capas de 1 cm indica la altura interior útil."
+      }
+    ],
+    "problem": "¿Qué altura debe tener el depósito del esquema para admitir 6 L hasta la marca de llenado?",
+    "steps": [
+      "Convierte 6 L a 6000 mL, equivalentes a 6000 cm³.",
+      "Calcula la capacidad por cada centímetro de altura, 30 × 20 × 1 = 600 cm³.",
+      "Divide 6000 entre 600 y comprueba multiplicando la altura obtenida por el área de la base."
+    ],
+    "answer": "La altura útil es de 10 cm. Diez capas de 600 mL dan los 6000 mL solicitados. El modelo no incluye un margen por encima de la marca.",
+    "research": "Repite el diseño para una base de 20 por 15 cm con la misma capacidad de 6 L. Compara las alturas y explica el efecto de reducir la superficie de apoyo.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame una capacidad en litros y dos medidas interiores de una base rectangular. Elige datos que den altura entera. Pídeme calcularla por capas y comprobar la respuesta. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "Con la misma base de 600 cm², ¿qué capacidad añade una capa de 2 cm de altura?",
+      "options": [
+        "300 mL.",
+        "600 mL.",
+        "1200 mL."
+      ],
+      "correct": 2,
+      "explanation": "Cada centímetro añade 600 mL. Dos centímetros añaden 1200 mL."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una base interior mide 500 cm². Para almacenar 4 L, ¿cuántos centímetros de altura útil se requieren?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Convierte 4 L a 4000 mL y calcula cuántas capas de 500 mL se necesitan.",
+        "explanation": "4000 dividido entre 500 da ocho capas de 1 cm."
+      },
+      {
+        "q": "Si el área de la base se reduce a la mitad y se mantiene la capacidad, ¿qué ocurre con la altura útil?",
+        "options": [
+          "Debe duplicarse.",
+          "Debe conservarse exactamente.",
+          "También debe reducirse a la mitad."
+        ],
+        "correct": 0,
+        "explanation": "Al tener la mitad de capacidad por capa, se necesitan el doble de capas para guardar el mismo volumen.",
+        "type": "choice",
+        "hint": "Compara cuántos mililitros caben en cada centímetro de altura."
+      }
+    ],
+    "diagram": {
+      "title": "Un dato por recuperar",
+      "items": [
+        {
+          "label": "Base",
+          "detail": "600 cm²."
+        },
+        {
+          "label": "Capacidad",
+          "detail": "6000 mL."
+        },
+        {
+          "label": "Altura",
+          "detail": "Diez capas de 1 cm."
+        }
+      ]
+    },
+    "iconos": [
+      "📦",
+      "💧",
+      "📏"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · capacidad",
+        "url": "https://dle.rae.es/capacidad"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Volumen",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Volumen/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag25",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Planos, escalas y puntos cardinales",
+    "title": "Cuando el norte apunta hacia la derecha",
+    "fig": "geo6 25",
+    "intro": "El plano escolar de una maqueta de Arequipa está girado sobre la mesa. La flecha del norte apunta hacia la derecha de la página. Para llegar del aula a la cancha hay que pasar por la biblioteca.",
+    "sections": [
+      {
+        "title": "Orientarse con la flecha",
+        "text": "Los puntos cardinales conservan su relación aunque gire el dibujo. En este plano, el norte está a la derecha y el sur a la izquierda. Si giras un cuarto de vuelta en sentido horario desde el norte, encuentras el este, que aquí apunta hacia abajo. El oeste apunta hacia arriba."
+      },
+      {
+        "title": "Relacionar los tramos con el plano",
+        "text": "Un tramo del recorrido va de una intersección a la siguiente. Cuenta los espacios entre líneas, sin contar el punto inicial como un avance. Describe cada tramo con su cantidad y su dirección cardinal."
+      }
+    ],
+    "problem": "En el esquema, A es el aula, B la biblioteca y C la cancha. ¿Cómo explicar el recorrido de A a C pasando por B con puntos cardinales?",
+    "steps": [
+      "Sigue la flecha del norte hacia la derecha de la página.",
+      "Cuenta tres tramos de A hasta B en dirección norte.",
+      "Desde B baja dos tramos en el papel. Esa dirección corresponde al este."
+    ],
+    "answer": "Desde el aula se avanzan tres tramos al norte hasta la biblioteca y luego dos al este hasta la cancha.",
+    "research": "Dibuja la misma ruta en otra hoja con el norte hacia arriba. Compara qué cambia en la posición de los trazos y qué se mantiene en la descripción cardinal.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Describe una cuadrícula con el norte orientado hacia un lado del papel. Pregunta por las otras tres direcciones y por un recorrido de dos tramos. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "Si la flecha norte apunta a la derecha de la hoja, ¿qué dirección cardinal corresponde a la parte superior?",
+      "options": [
+        "Este.",
+        "Sur.",
+        "Oeste."
+      ],
+      "correct": 2,
+      "explanation": "El oeste queda un cuarto de vuelta en sentido antihorario desde el norte. En esta orientación cae arriba."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos tramos en total tiene el recorrido del esquema desde el aula hasta la cancha pasando por la biblioteca?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Suma los espacios de ambos recorridos.",
+        "explanation": "Hay tres tramos al norte y dos al este. En total son cinco."
+      },
+      {
+        "q": "Al regresar de la biblioteca al aula por el mismo camino, ¿hacia dónde se avanza?",
+        "options": [
+          "Oeste.",
+          "Norte.",
+          "Sur."
+        ],
+        "correct": 2,
+        "explanation": "La ida desde A fue hacia el norte. El regreso invierte ese sentido y va al sur.",
+        "type": "choice",
+        "hint": "La vuelta recorre el mismo segmento en sentido opuesto."
+      }
+    ],
+    "diagram": {
+      "title": "Plano girado",
+      "items": [
+        {
+          "label": "Norte",
+          "detail": "Derecha de la página."
+        },
+        {
+          "label": "Biblioteca",
+          "detail": "Tres tramos al norte."
+        },
+        {
+          "label": "Cancha",
+          "detail": "Dos tramos al este."
+        }
+      ]
+    },
+    "iconos": [
+      "🧭",
+      "📚",
+      "🏫"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Instituto Geográfico Nacional · Perú",
+        "url": "https://www.gob.pe/ign"
+      },
+      {
+        "name": "IGN · Mapa nacional",
+        "url": "https://www.idep.gob.pe/"
+      },
+      {
+        "name": "GeoPerú · Plataforma de información georreferenciada",
+        "url": "https://visor.geoperu.gob.pe/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag26",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Planos, escalas y puntos cardinales",
+    "title": "La ruta más corta que incluye el museo",
+    "fig": "geo6 26",
+    "intro": "Un plano ficticio de una localidad de Lambayeque muestra la plaza P, el museo M y la escuela E. Las calles siguen las líneas horizontales y verticales. Cada tramo entre cruces mide 80 m y el grupo debe visitar el museo.",
+    "sections": [
+      {
+        "title": "Un destino intermedio obligatorio",
+        "text": "La ruta directa de la plaza a la escuela recorre cuatro tramos al este. Como el museo queda dos tramos al norte de la escuela, la ruta directa no cumple la visita. Conviene separar el recorrido en plaza a museo y museo a escuela."
+      },
+      {
+        "title": "Justificar una ruta mínima",
+        "text": "Para alcanzar el museo hay que avanzar cuatro tramos al este y dos al norte, en algún orden. Desde allí hacen falta dos al sur. Sin diagonales, cambiar el orden puede conservar la distancia. Todo recorrido válido necesita cubrir al menos esos desplazamientos."
+      }
+    ],
+    "problem": "¿Cuánto mide la ruta marcada en el plano y cuánto más recorre el grupo que si fuera directamente de P a E?",
+    "steps": [
+      "Cuenta de la plaza al museo dos tramos al norte y cuatro al este.",
+      "Añade dos tramos al sur hasta E. Son ocho tramos, 8 × 80 = 640 m.",
+      "Compara con la ruta directa de cuatro tramos, 4 × 80 = 320 m, y calcula la diferencia."
+    ],
+    "answer": "La ruta por el museo mide 640 m. La visita añade 320 m respecto del camino directo. No se puede acortar más sin omitir el museo o salir de las calles.",
+    "research": "En una copia del plano, dibuja otro camino de P a M con cuatro tramos al este y dos al norte en distinto orden. Comprueba que la longitud no cambia.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Inventa un croquis con calles perpendiculares y una parada obligatoria. Pide calcular la distancia mínima con y sin la parada y justificar la diferencia. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué recorrido de P a M usa la misma cantidad de tramos que el indicado?",
+      "options": [
+        "Cuatro al este y dos al sur.",
+        "Cuatro al este y dos al norte.",
+        "Dos al este y cuatro al norte."
+      ],
+      "correct": 1,
+      "explanation": "El museo se encuentra cuatro tramos al este y dos al norte de la plaza. Se puede cambiar el orden de esos avances."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con la misma ruta de ocho tramos, si cada uno midiera 60 m, ¿cuántos metros se recorrerían?",
+        "answers": [
+          "480"
+        ],
+        "hint": "Multiplica la cantidad de tramos por la longitud de cada uno.",
+        "explanation": "8 × 60 = 480 m."
+      },
+      {
+        "q": "¿Por qué la ruta de cuatro tramos de P a E no resuelve el encargo?",
+        "options": [
+          "Obliga a recorrer una diagonal.",
+          "Omite la visita obligatoria al museo.",
+          "No llega a la escuela."
+        ],
+        "correct": 1,
+        "explanation": "La ruta de cuatro tramos llega a la escuela, pero no pasa por M. Hay que cumplir las dos condiciones.",
+        "type": "choice",
+        "hint": "Revisa qué lugares deben visitarse."
+      }
+    ],
+    "diagram": {
+      "title": "Una parada obligatoria",
+      "items": [
+        {
+          "label": "Museo",
+          "detail": "Seis tramos desde P."
+        },
+        {
+          "label": "Dirección",
+          "detail": "Baja dos tramos al sur."
+        },
+        {
+          "label": "Escuela",
+          "detail": "Ocho tramos en total."
+        }
+      ]
+    },
+    "iconos": [
+      "🏛️",
+      "🧭",
+      "🏫"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Instituto Geográfico Nacional · Perú",
+        "url": "https://www.gob.pe/ign"
+      },
+      {
+        "name": "GeoPerú · Plataforma de información georreferenciada",
+        "url": "https://visor.geoperu.gob.pe/"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Distancia o Longitud",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Distancia_o_Longitud/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag27",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Planos, escalas y puntos cardinales",
+    "title": "Leer una escala de uno a doscientos",
+    "fig": "geo6 27",
+    "intro": "En un plano de aula, un salón mide 3,5 cm de largo por 2 cm de ancho. El dibujo se hizo a escala de uno a doscientos. Las medidas escritas corresponden al plano original, aunque la pantalla cambie de tamaño.",
+    "sections": [
+      {
+        "title": "Qué expresa la escala",
+        "text": "A escala 1:200, una unidad en el plano representa 200 unidades de la misma clase en la realidad. Si se mide en centímetros, 1 cm del dibujo representa 200 cm reales. Como 100 cm hacen 1 m, el mismo tramo representa 2 m reales."
+      },
+      {
+        "title": "Convertir cada dimensión",
+        "text": "Primero interpreta el largo y el ancho por separado. Puedes multiplicar cada medida en centímetros del plano por 200 y convertir a metros, o usar directamente que cada centímetro del plano representa 2 m. Calcula el área solo después de convertir ambas longitudes."
+      }
+    ],
+    "problem": "¿Qué medidas reales y qué superficie tiene el salón del esquema?",
+    "steps": [
+      "Convierte el largo, 3,5 × 2 = 7 m reales.",
+      "Convierte el ancho, 2 × 2 = 4 m reales.",
+      "Multiplica el largo y el ancho reales, 7 × 4 = 28 m²."
+    ],
+    "answer": "El salón mide 7 m por 4 m y ocupa 28 m². Su área no se obtiene multiplicando una sola vez la superficie del dibujo por la escala lineal.",
+    "research": "Representa en una hoja a escala 1:200 un patio ficticio de 12 m por 8 m. Escribe las medidas del dibujo y comprueba el resultado haciendo la conversión inversa.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame las dimensiones de una sala en un plano a escala 1:200. Pide calcular las dimensiones reales y después el área, explicando el cambio de unidades. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "A escala 1:200, ¿cuánto representa 1 cm del plano?",
+      "options": [
+        "2 cm reales.",
+        "200 m reales.",
+        "2 m reales."
+      ],
+      "correct": 2,
+      "explanation": "Un centímetro representa 200 centímetros reales. Esa medida equivale a dos metros."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "A escala 1:200, un pasillo mide 4,5 cm en el plano. ¿Cuántos metros mide en la realidad?",
+        "answers": [
+          "9"
+        ],
+        "hint": "Cada centímetro dibujado representa dos metros.",
+        "explanation": "4,5 × 2 = 9 m reales."
+      },
+      {
+        "q": "Si una pared real de 10 m se representa a la misma escala, ¿cuánto medirá en el plano?",
+        "options": [
+          "10 cm.",
+          "20 cm.",
+          "5 cm."
+        ],
+        "correct": 2,
+        "explanation": "Se divide la longitud real de 10 m entre los 2 m representados por cada centímetro. El dibujo necesita 5 cm.",
+        "type": "choice",
+        "hint": "Ahora se busca la medida en el dibujo, así que invierte la conversión."
+      }
+    ],
+    "diagram": {
+      "title": "Una escala lineal",
+      "items": [
+        {
+          "label": "Plano",
+          "detail": "1 cm del dibujo."
+        },
+        {
+          "label": "Realidad",
+          "detail": "200 cm equivalen a 2 m."
+        },
+        {
+          "label": "Salón",
+          "detail": "7 m por 4 m."
+        }
+      ]
+    },
+    "iconos": [
+      "📐",
+      "📏",
+      "🏫"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · escala",
+        "url": "https://dle.rae.es/escala"
+      },
+      {
+        "name": "Instituto Geográfico Nacional · Perú",
+        "url": "https://www.gob.pe/ign"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      },
+      {
+        "name": "PhET · Razón y proporción",
+        "url": "https://phet.colorado.edu/es/simulations/ratio-and-proportion"
+      }
+    ]
+  },
+  {
+    "id": "g06mag28",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Planos, escalas y puntos cardinales",
+    "title": "Longitud de un recorrido y posición final",
+    "fig": "geo6 28",
+    "intro": "En un croquis escolar de Chachapoyas, una ruta avanza cuatro tramos al este, tres al norte y uno al oeste. Cada tramo representa 150 m. Dos estudiantes obtienen ocho y seis tramos. ¿Qué está contando cada uno?",
+    "sections": [
+      {
+        "title": "La distancia recorrida",
+        "text": "Para saber cuánto se caminó, se cuenta cada tramo recorrido. Si el grupo vuelve hacia el oeste durante una parte de la ruta, esa parte también se suma. Convierte el total a metros y después a kilómetros si conviene."
+      },
+      {
+        "title": "Comparar el inicio con la llegada",
+        "text": "Para describir dónde termina la ruta respecto del inicio, se compensan las direcciones opuestas. Avanzar cuatro al este y uno al oeste deja una posición tres tramos al este. La posición final también queda tres al norte. Una ruta directa por la cuadrícula podría usar esos seis tramos."
+      }
+    ],
+    "problem": "¿Cuántos kilómetros recorre quien sigue las flechas de A a D? ¿Dónde queda D con respecto a A?",
+    "steps": [
+      "Suma los avances, 4 + 3 + 1 = 8 tramos.",
+      "Calcula 8 × 150 = 1200 m. Divide entre 1000 y obtén 1,2 km.",
+      "Compara las direcciones opuestas, 4 − 1 = 3 al este. Mantén los tres tramos al norte."
+    ],
+    "answer": "La ruta marcada mide 1,2 km. D queda tres tramos al este y tres al norte de A. Seis tramos describen un trayecto más corto por las calles y no el que se siguió.",
+    "research": "Dibuja un recorrido distinto con el mismo inicio y final de seis tramos. Compara cuántos metros se ahorran y señala qué punto de la ruta original ya no visitas.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Crea un recorrido con un tramo en sentido opuesto a otro. Pide calcular la longitud caminada y distinguirla de una descripción del punto de llegada. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué operación calcula la distancia caminada en el croquis del esquema?",
+      "options": [
+        "Usar solo los tres tramos al norte.",
+        "Restar 1 a 4 y multiplicar únicamente ese resultado por 150 m.",
+        "Sumar 4 + 3 + 1 y multiplicar por 150 m."
+      ],
+      "correct": 2,
+      "explanation": "Se recorrieron los tres sectores del camino, aunque el último vaya hacia el oeste."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos metros menos tiene una ruta de seis tramos que otra de ocho si cada tramo mide 150 m?",
+        "answers": [
+          "300"
+        ],
+        "hint": "Calcula la diferencia de tramos antes de multiplicar.",
+        "explanation": "Dos tramos menos representan 2 × 150 = 300 m."
+      },
+      {
+        "q": "Si el grupo avanza dos tramos al sur y regresa dos al norte, ¿qué ocurre?",
+        "options": [
+          "Termina cuatro tramos al norte del inicio.",
+          "No recorre ningún tramo porque regresa al mismo punto.",
+          "Recorre cuatro tramos y vuelve al inicio."
+        ],
+        "correct": 2,
+        "explanation": "Los sentidos opuestos compensan el cambio de posición, aunque cada tramo cuenta para la distancia.",
+        "type": "choice",
+        "hint": "Distingue la posición final del camino recorrido."
+      }
+    ],
+    "diagram": {
+      "title": "Medir el camino",
+      "items": [
+        {
+          "label": "Direcciones",
+          "detail": "Este, norte y oeste."
+        },
+        {
+          "label": "Longitud",
+          "detail": "Ocho tramos de 150 m."
+        },
+        {
+          "label": "Posición",
+          "detail": "Tres al este y tres al norte."
+        }
+      ]
+    },
+    "iconos": [
+      "🧭",
+      "🛣️",
+      "📍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Instituto Geográfico Nacional · Perú",
+        "url": "https://www.gob.pe/ign"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · metro",
+        "url": "https://dle.rae.es/metro"
+      },
+      {
+        "name": "GeoPerú · Plataforma de información georreferenciada",
+        "url": "https://visor.geoperu.gob.pe/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag29",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Planos, escalas y puntos cardinales",
+    "title": "Un plano con marcas de dos en dos",
+    "fig": "geo6 29",
+    "intro": "El plano de una feria de Huancavelica usa una cuadrícula cuyas marcas están numeradas de dos en dos en ambos ejes. Contar los cuadros como si cada uno valiera una unidad cambiaría las ubicaciones.",
+    "sections": [
+      {
+        "title": "La escala de cada eje",
+        "text": "En un par ordenado, la primera coordenada se lee en el eje horizontal y la segunda en el vertical. Antes de contar, revisa cuánto aumenta el valor de una marca a la siguiente. Entre 0 y 2 hay un intervalo que representa dos unidades."
+      },
+      {
+        "title": "Leer la posición y comprobarla",
+        "text": "Proyecta cada punto hacia los ejes mediante líneas imaginarias. Como verificación, cuenta los intervalos completos desde el origen y multiplica por el valor de cada uno. Los resultados deben coincidir con las etiquetas."
+      }
+    ],
+    "problem": "¿Qué coordenadas tienen P y Q en el plano? ¿Cuántas unidades hacia la derecha y hacia arriba separan a P de Q?",
+    "steps": [
+      "P está tres intervalos a la derecha y dos arriba del origen. Sus coordenadas son (6, 4).",
+      "Q está cinco intervalos a la derecha y tres arriba. Sus coordenadas son (10, 6).",
+      "Resta las coordenadas correspondientes, 10 − 6 = 4 y 6 − 4 = 2."
+    ],
+    "answer": "Desde P se avanzan cuatro unidades a la derecha y dos hacia arriba para llegar a Q. En la cuadrícula eso ocupa dos intervalos horizontales y uno vertical.",
+    "research": "Dibuja un plano con marcas de dos en dos en el eje horizontal y de cinco en cinco en el vertical. Ubica el punto (6, 10) y explica cuántos intervalos recorriste.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Da dos escalas distintas para los ejes de un plano y dos puntos ubicados por intervalos. Pide hallar sus coordenadas y comparar sus posiciones. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Cuál es la ubicación de P en el plano del esquema?",
+      "options": [
+        "Tres unidades a la derecha y dos arriba.",
+        "Cuatro unidades a la derecha y seis arriba.",
+        "Seis unidades a la derecha y cuatro arriba."
+      ],
+      "correct": 2,
+      "explanation": "Las marcas de ambos ejes aumentan de dos en dos. Los tres y dos intervalos representan seis y cuatro unidades."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En un eje que aumenta de dos en dos desde cero, ¿qué valor se alcanza después de siete intervalos?",
+        "answers": [
+          "14"
+        ],
+        "hint": "Multiplica los intervalos por el valor de cada uno.",
+        "explanation": "Siete intervalos de dos unidades dan 14 unidades."
+      },
+      {
+        "q": "Si el eje vertical avanza de cinco en cinco, ¿cuántos intervalos separan 0 de 15?",
+        "options": [
+          "Cinco.",
+          "Quince.",
+          "Tres."
+        ],
+        "correct": 2,
+        "explanation": "Cada intervalo aporta cinco unidades. 15 ÷ 5 = 3 intervalos.",
+        "type": "choice",
+        "hint": "Observa la secuencia 0, 5, 10, 15."
+      }
+    ],
+    "diagram": {
+      "title": "Leer una escala",
+      "items": [
+        {
+          "label": "Intervalo",
+          "detail": "Dos unidades en cada eje."
+        },
+        {
+          "label": "Punto P",
+          "detail": "Coordenadas (6, 4)."
+        },
+        {
+          "label": "Cambio",
+          "detail": "Cuatro a la derecha y dos arriba."
+        }
+      ]
+    },
+    "iconos": [
+      "🔢",
+      "📍",
+      "📐"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Plano cartesiano",
+        "url": "https://www.geogebra.org/graphing?lang=es"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario de la lengua española · coordenada",
+        "url": "https://dle.rae.es/coordenada"
+      },
+      {
+        "name": "Instituto Geográfico Nacional · Perú",
+        "url": "https://www.gob.pe/ign"
+      }
+    ]
+  },
+  {
+    "id": "g06mag30",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Planos, escalas y puntos cardinales",
+    "title": "Una reunión a mitad del camino",
+    "fig": "geo6 30",
+    "intro": "Dos equipos salen de A y B por una calle horizontal de una maqueta de Puno. Desean encontrarse en un punto M de esa misma calle que quede a igual distancia de los dos extremos.",
+    "sections": [
+      {
+        "title": "Qué es el punto medio",
+        "text": "El punto medio de un segmento lo divide en dos partes de igual longitud. Si el segmento es horizontal, sus extremos comparten la segunda coordenada. Para ir de un extremo al otro se modifica solo la primera coordenada."
+      },
+      {
+        "title": "Mitad del trayecto y posición",
+        "text": "Calcula la distancia horizontal restando la coordenada menor de la mayor. Divide el recorrido entre dos. Desde el punto inicial, suma ese avance a la primera coordenada. Una comprobación desde el otro extremo debe llevar al mismo punto."
+      }
+    ],
+    "problem": "En el plano, A está en (1, 2) y B en (7, 2). ¿Dónde debe estar M? Si cada unidad equivale a 40 m, ¿qué distancia caminará cada equipo?",
+    "steps": [
+      "Calcula la separación horizontal, 7 − 1 = 6 unidades.",
+      "Divide entre dos, obtén 3 unidades y avanza desde A. La posición horizontal será 1 + 3 = 4. La segunda coordenada sigue en 2.",
+      "Verifica que desde B se cumple 7 − 3 = 4. Convierte 3 unidades a metros, 3 × 40."
+    ],
+    "answer": "El encuentro está en M (4, 2). Cada grupo camina 120 m. Las tres unidades indican la distancia de cada grupo, no la primera coordenada del encuentro.",
+    "research": "Construye un ejemplo vertical con extremos (3, 1) y (3, 7). Localiza su punto medio y explica cuál coordenada se conserva.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Plantea un encuentro a mitad de una calle horizontal que no empiece en cero. Pídeme distinguir el avance de cada equipo de la coordenada de reunión. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "En el esquema, ¿por qué M mantiene la segunda coordenada igual a 2?",
+      "options": [
+        "La calle es horizontal y no cambia de altura en el plano.",
+        "Todos los puntos medios tienen segunda coordenada 2.",
+        "La distancia entre los extremos mide dos unidades."
+      ],
+      "correct": 0,
+      "explanation": "Al avanzar horizontalmente se conserva la altura marcada por la segunda coordenada."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Dos puntos de una misma línea horizontal tienen primeras coordenadas 4 y 12. ¿Cuál es la primera coordenada de su punto medio?",
+        "answers": [
+          "8"
+        ],
+        "hint": "La separación es ocho. Avanza la mitad desde 4.",
+        "explanation": "La mitad del recorrido es 4 y la posición buscada es 4 + 4 = 8."
+      },
+      {
+        "q": "¿Qué verificación confirma que M está a mitad del segmento AB?",
+        "options": [
+          "M está en otra calle y se ve cerca de los dos extremos.",
+          "M pertenece al segmento y las distancias AM y MB son iguales.",
+          "M tiene el mismo color que A y B."
+        ],
+        "correct": 1,
+        "explanation": "Pertenecer al segmento y dividirlo en dos partes iguales son las dos condiciones del punto medio.",
+        "type": "choice",
+        "hint": "Comprueba la ubicación y ambas distancias."
+      }
+    ],
+    "diagram": {
+      "title": "Punto medio",
+      "items": [
+        {
+          "label": "Extremos",
+          "detail": "Seis unidades de separación."
+        },
+        {
+          "label": "Encuentro",
+          "detail": "M en (4, 2)."
+        },
+        {
+          "label": "Trayectos",
+          "detail": "120 m para cada equipo."
+        }
+      ]
+    },
+    "iconos": [
+      "📍",
+      "🤝",
+      "📏"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Plano cartesiano",
+        "url": "https://www.geogebra.org/graphing?lang=es"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Mediatriz",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Mediatriz/"
+      },
+      {
+        "name": "GeoGebra · Comando Distancia",
+        "url": "https://geogebra.github.io/docs/manual/es/commands/Distancia/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag31",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Giros y cambios de tamaño en el plano",
+    "title": "Un cuarto de vuelta alrededor de un punto",
+    "fig": "geo6 31",
+    "intro": "Un diseño para la portada de una libreta tiene una marca P en (3, 5). El centro del giro está en (3, 3). La marca debe girar un cuarto de vuelta en el sentido de las agujas del reloj.",
+    "sections": [
+      {
+        "title": "El centro se queda fijo",
+        "text": "En un giro, cada punto de la figura conserva su distancia al centro. Para anticipar el movimiento, imagina un segmento que une el centro con la marca. Es el segmento el que cambia de orientación mientras conserva su longitud."
+      },
+      {
+        "title": "Un cuarto equivale a 90°",
+        "text": "Cuando el segmento apunta hacia arriba, un cuarto de vuelta en sentido horario lo deja apuntando a la derecha. En una cuadrícula, cuenta desde el centro cuántas unidades hay hasta la marca y repite esa distancia en la nueva dirección."
+      }
+    ],
+    "problem": "¿En qué punto quedará P después del giro horario del esquema? ¿Cómo se puede verificar sin medir la pantalla?",
+    "steps": [
+      "Compara (3, 5) con el centro (3, 3). P se encuentra dos unidades arriba.",
+      "Cambia el sentido del segmento de arriba hacia la derecha conservando sus dos unidades.",
+      "Desde (3, 3) suma dos a la primera coordenada y conserva la segunda."
+    ],
+    "answer": "P queda en (5, 3). Tanto la posición inicial como la final están a dos unidades del centro y los dos segmentos forman 90°.",
+    "research": "Dibuja cuatro puntos a dos unidades del centro (3, 3), uno en cada dirección de la cuadrícula. Recorre los cuatro en sentido horario y verifica que vuelves al inicio.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Da un centro de giro y una marca alineada verticalmente con él. Pide ubicarla después de un cuarto de vuelta horario y comprobar que conserva su distancia. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "Si una marca está a tres unidades arriba del centro y gira 90° en sentido horario, ¿dónde queda respecto del centro?",
+      "options": [
+        "Seis unidades a la derecha.",
+        "Tres unidades a la derecha.",
+        "Tres unidades a la izquierda."
+      ],
+      "correct": 1,
+      "explanation": "El giro horario lleva la dirección de arriba hacia la derecha y conserva la longitud."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con centro en (2, 2), P está en (2, 6). Tras un cuarto de vuelta horario, ¿cuál es la primera coordenada de P?",
+        "answers": [
+          "6"
+        ],
+        "hint": "P empieza cuatro unidades arriba. Traslada esa distancia hacia la derecha desde el centro.",
+        "explanation": "La nueva primera coordenada es 2 + 4 = 6. La segunda es 2."
+      },
+      {
+        "q": "¿Qué punto de la construcción conserva su ubicación durante todo el giro?",
+        "options": [
+          "El centro.",
+          "Cualquier punto del segmento distinto del centro.",
+          "La marca que se encontraba arriba."
+        ],
+        "correct": 0,
+        "explanation": "El centro actúa como punto fijo. La marca situada a dos unidades gira alrededor de él.",
+        "type": "choice",
+        "hint": "Busca el punto desde el que se mide la misma distancia."
+      }
+    ],
+    "diagram": {
+      "title": "Giro horario",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "Dos unidades arriba."
+        },
+        {
+          "label": "Cuarto de vuelta",
+          "detail": "90° hacia la derecha."
+        },
+        {
+          "label": "Final",
+          "detail": "P en (5, 3)."
+        }
+      ]
+    },
+    "iconos": [
+      "📍",
+      "🕒",
+      "🎯"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Rotación",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Rotación/"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Ángulo",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Ángulo/"
+      },
+      {
+        "name": "GeoGebra · Plano cartesiano",
+        "url": "https://www.geogebra.org/graphing?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g06mag32",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Giros y cambios de tamaño en el plano",
+    "title": "Girar los tres vértices de una pieza",
+    "fig": "geo6 32",
+    "intro": "Una pieza triangular azul de un mosaico gira un cuarto de vuelta en sentido contrario a las agujas del reloj. Su centro de giro es O (3, 2). Los tres vértices deben girar alrededor de ese mismo punto.",
+    "sections": [
+      {
+        "title": "Trabajar con movimientos desde O",
+        "text": "En un giro de 90° antihorario, un avance hacia la derecha se convierte en un avance hacia arriba. Un avance hacia arriba se convierte en uno hacia la izquierda. Puedes transformar cada parte del recorrido desde O hasta un vértice."
+      },
+      {
+        "title": "Reconstruir y verificar",
+        "text": "Al ubicar los tres puntos nuevos, únelos en el mismo orden que los originales. El giro conserva las longitudes de los lados y la medida de las esquinas. Una pieza con catetos de una y dos unidades debe mantener esas medidas."
+      }
+    ],
+    "problem": "La pieza tiene vértices en (4, 2), (6, 2) y (4, 3). ¿Dónde quedará cada uno al girar 90° en sentido antihorario alrededor de (3, 2)?",
+    "steps": [
+      "El primer vértice está una unidad a la derecha de O. Al girar queda una arriba, en (3, 3).",
+      "El segundo está tres a la derecha. Gira tres hacia arriba y queda en (3, 5).",
+      "El tercero está una a la derecha y una arriba. Ahora queda una arriba y una a la izquierda de O, en (2, 3)."
+    ],
+    "answer": "Los vértices finales son (3, 3), (3, 5) y (2, 3). Los dos lados que forman el ángulo recto siguen midiendo dos y una unidades.",
+    "research": "Copia ambas piezas en una cuadrícula. Marca el lado de dos unidades de cada una y explica qué giro devolvería la pieza verde a la azul.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Plantea un giro antihorario de 90° de un triángulo en el primer cuadrante. Pide transformar cada vértice usando desplazamientos desde un centro fijo. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "Al girar 90° en sentido antihorario un segmento que apunta hacia arriba desde el centro, ¿hacia dónde apunta?",
+      "options": [
+        "Hacia abajo.",
+        "Hacia la derecha.",
+        "Hacia la izquierda."
+      ],
+      "correct": 2,
+      "explanation": "En sentido contrario al reloj, la dirección superior pasa a la izquierda tras un cuarto de vuelta."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos grados debe girar la pieza en sentido horario para deshacer un giro antihorario de un cuarto de vuelta?",
+        "answers": [
+          "90"
+        ],
+        "hint": "El giro inverso usa la misma abertura y cambia el sentido.",
+        "explanation": "Un cuarto de vuelta mide 90°. Hacerlo en sentido contrario devuelve la pieza a la posición inicial."
+      },
+      {
+        "q": "¿Qué evidencia indica que hubo un error al dibujar el giro?",
+        "options": [
+          "El lado horizontal se volvió vertical.",
+          "Los vértices cambiaron sus coordenadas.",
+          "Un lado que medía dos unidades ahora mide tres."
+        ],
+        "correct": 2,
+        "explanation": "Un giro conserva las longitudes. Cambiar la orientación y la ubicación es normal.",
+        "type": "choice",
+        "hint": "Busca una propiedad que deba permanecer igual."
+      }
+    ],
+    "diagram": {
+      "title": "Una pieza completa",
+      "items": [
+        {
+          "label": "Antes",
+          "detail": "Tres vértices azules."
+        },
+        {
+          "label": "Giro",
+          "detail": "90° en sentido antihorario."
+        },
+        {
+          "label": "Prueba",
+          "detail": "Conserva los lados."
+        }
+      ]
+    },
+    "iconos": [
+      "🔺",
+      "🔄",
+      "📐"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Rotación",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Rotación/"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Gira en torno a un Punto",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Gira_en_torno_a_un_Punto/"
+      },
+      {
+        "name": "GeoGebra · Plano cartesiano",
+        "url": "https://www.geogebra.org/graphing?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g06mag33",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Giros y cambios de tamaño en el plano",
+    "title": "Media vuelta y centro compartido",
+    "fig": "geo6 33",
+    "intro": "Una marca del plano está en P (2, 5). El diseño necesita otra marca al lado opuesto del centro O (4, 3), a la misma distancia y sobre la misma recta.",
+    "sections": [
+      {
+        "title": "El punto medio como pista",
+        "text": "Un giro de media vuelta mide 180°. El punto original y su imagen quedan en una misma recta con el centro, uno a cada lado. El centro es el punto medio del segmento que une las dos posiciones si la marca inicial es distinta del centro."
+      },
+      {
+        "title": "Repetir el camino a través del centro",
+        "text": "Cuenta cómo avanzar desde P hasta O. Para encontrar la posición final, repite exactamente ese desplazamiento desde O. Una media vuelta en sentido horario llega al mismo lugar que una media vuelta en sentido antihorario."
+      }
+    ],
+    "problem": "¿Cuáles son las coordenadas de la imagen de P después de una media vuelta alrededor de O en el esquema?",
+    "steps": [
+      "Para ir desde (2, 5) hasta (4, 3), avanza dos unidades a la derecha y dos hacia abajo.",
+      "Desde el centro repite dos unidades a la derecha y dos hacia abajo.",
+      "Verifica que ambos tramos tienen los mismos avances y continúan sobre la misma recta."
+    ],
+    "answer": "La imagen está en (6, 1). El centro (4, 3) queda exactamente a mitad del segmento entre las dos marcas.",
+    "research": "Usa en papel el centro (4, 3) y parte de (1, 2). Localiza la imagen después de media vuelta y comprueba qué sucede si aplicas una segunda media vuelta.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame una marca y un centro en una cuadrícula. Pide encontrar la marca opuesta con una media vuelta y comprobar que el centro es el punto medio. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué cambio produce una media vuelta en una marca situada tres unidades al oeste del centro?",
+      "options": [
+        "Queda tres unidades al este del centro.",
+        "Queda seis unidades al este del centro.",
+        "Queda tres unidades al norte del centro."
+      ],
+      "correct": 0,
+      "explanation": "La media vuelta invierte la dirección y mantiene la distancia al centro."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una marca está en (1, 4) y el centro en (5, 4). Tras media vuelta, ¿cuál es la primera coordenada de la imagen?",
+        "answers": [
+          "9"
+        ],
+        "hint": "Desde 1 hasta 5 hay cuatro unidades. Avanza otras cuatro.",
+        "explanation": "La nueva coordenada es 5 + 4 = 9. Ambas marcas comparten la segunda coordenada 4."
+      },
+      {
+        "q": "¿Qué ocurre al aplicar dos medias vueltas seguidas con el mismo centro?",
+        "options": [
+          "La marca queda necesariamente en el centro.",
+          "La marca vuelve a su posición inicial.",
+          "La distancia al centro se duplica."
+        ],
+        "correct": 1,
+        "explanation": "Dos medias vueltas completan una vuelta de 360° y devuelven la marca al inicio.",
+        "type": "choice",
+        "hint": "Cada media vuelta equivale a 180°."
+      }
+    ],
+    "diagram": {
+      "title": "Una marca opuesta",
+      "items": [
+        {
+          "label": "Trayecto",
+          "detail": "Dos a la derecha y dos abajo."
+        },
+        {
+          "label": "Centro",
+          "detail": "O en (4, 3)."
+        },
+        {
+          "label": "Repetición",
+          "detail": "Termina en (6, 1)."
+        }
+      ]
+    },
+    "iconos": [
+      "🧭",
+      "📍",
+      "🔄"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Rotación",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Rotación/"
+      },
+      {
+        "name": "GeoGebra · Comando Rota",
+        "url": "https://geogebra.github.io/docs/manual/es/commands/Rota/"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Mediatriz",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Mediatriz/"
+      }
+    ]
+  },
+  {
+    "id": "g06mag34",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Giros y cambios de tamaño en el plano",
+    "title": "¿Da igual trasladar antes de girar?",
+    "fig": "geo6 34",
+    "intro": "En un plano, P está en (4, 5) y el centro fijo O en (4, 3). El equipo compara dos instrucciones, trasladar una unidad a la derecha y girar un cuarto de vuelta en sentido horario alrededor de O.",
+    "sections": [
+      {
+        "title": "Qué se mueve en cada operación",
+        "text": "La traslación desplaza la marca una unidad hacia la derecha. El centro de giro permanece donde estaba. El giro cambia la dirección del segmento que va desde O hasta la marca en la posición que tenga en ese momento."
+      },
+      {
+        "title": "Ampliación para combinar transformaciones",
+        "text": "Al girar en sentido horario, un avance hacia arriba pasa a ser un avance hacia la derecha. Un avance hacia la derecha pasa a ser uno hacia abajo. Por eso puede cambiar el resultado al intercambiar el orden de las instrucciones."
+      }
+    ],
+    "problem": "La ruta A traslada y después gira. La B gira y después traslada. ¿A qué coordenadas llega cada una desde la misma posición P?",
+    "steps": [
+      "En A traslada P a (5, 5). Desde O, la marca está una a la derecha y dos arriba.",
+      "Gira esa posición. Queda dos a la derecha y una abajo de O, en (6, 2).",
+      "En B gira primero la marca original, que queda en (6, 3). Luego avanza una a la derecha hasta (7, 3)."
+    ],
+    "answer": "A termina en (6, 2) y B en (7, 3). En este caso el orden de las transformaciones sí cambia la posición final.",
+    "research": "Usa la misma cuadrícula y comienza en (4, 4). Prueba ambas rutas con una ficha y anota el punto intermedio de cada una antes de comparar los finales.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Presenta una traslación horizontal y un giro de 90° de una marca alrededor de un centro que no se mueve. Pide aplicar las operaciones en ambos órdenes y comparar. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Por qué la ruta A gira desde (5, 5) y no desde (4, 5)?",
+      "options": [
+        "Porque el centro O se movió junto con la marca.",
+        "Porque un giro siempre suma una unidad horizontal.",
+        "Porque la marca ya se trasladó una unidad a la derecha."
+      ],
+      "correct": 2,
+      "explanation": "En A, el primer paso cambia la posición de la marca. El giro se aplica a esa nueva posición."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Después de girar, una marca queda en (6, 3). Si se traslada dos unidades a la derecha, ¿cuál es su nueva primera coordenada?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Suma dos a la coordenada horizontal.",
+        "explanation": "6 + 2 = 8. La segunda coordenada permanece en 3."
+      },
+      {
+        "q": "¿Qué se debe mantener fijo para comparar las dos rutas de esta ficha?",
+        "options": [
+          "El punto inicial y el centro de giro.",
+          "El punto intermedio de ambas rutas.",
+          "La posición final antes de hacer los cálculos."
+        ],
+        "correct": 0,
+        "explanation": "La comparación usa las mismas condiciones iniciales y cambia solamente el orden de las operaciones.",
+        "type": "choice",
+        "hint": "Distingue los datos iniciales de los resultados."
+      }
+    ],
+    "diagram": {
+      "title": "Cambiar el orden",
+      "items": [
+        {
+          "label": "Trasladar",
+          "detail": "Una unidad a la derecha."
+        },
+        {
+          "label": "Girar",
+          "detail": "Cuarto de vuelta horario."
+        },
+        {
+          "label": "Finales",
+          "detail": "A (6, 2) y B (7, 3)."
+        }
+      ]
+    },
+    "iconos": [
+      "➡️",
+      "🕒",
+      "📍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Traslación",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Traslación/"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Rotación",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Rotación/"
+      },
+      {
+        "name": "GeoGebra · Plano cartesiano",
+        "url": "https://www.geogebra.org/graphing?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g06mag35",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Giros y cambios de tamaño en el plano",
+    "title": "Ampliar desde un centro que no es el origen",
+    "fig": "geo6 35",
+    "intro": "El centro de una ampliación al triple es O (1, 1). Si se triplican directamente las dos coordenadas de cada punto, se obtiene otra figura. ¿Qué distancias hay que triplicar?",
+    "sections": [
+      {
+        "title": "Medir desde la referencia correcta",
+        "text": "Una ampliación de factor tres desde O coloca cada punto nuevo en la misma dirección desde O y a tres veces la distancia. Usa los avances horizontales y verticales que separan a cada vértice de O. El propio centro conserva su posición."
+      },
+      {
+        "title": "Una comprobación sencilla",
+        "text": "Si un vértice está en la misma línea horizontal que O, no tiene avance vertical desde el centro. Después de ampliarlo sigue en esa línea. Multiplicar su segunda coordenada directamente por tres podría moverlo fuera de ella."
+      }
+    ],
+    "problem": "El triángulo azul tiene vértices (2, 1), (3, 1) y (2, 2). ¿Dónde quedan al ampliar por tres con centro en (1, 1)?",
+    "steps": [
+      "El primer vértice está una unidad a la derecha de O. Triplica el avance para llegar a (4, 1).",
+      "El segundo está dos a la derecha. Avanza seis desde O hasta (7, 1).",
+      "El tercero está una a la derecha y una arriba. Avanza tres en ambas direcciones desde O y llega a (4, 4)."
+    ],
+    "answer": "El triángulo ampliado tiene vértices (4, 1), (7, 1) y (4, 4). Sus lados perpendiculares pasan de una a tres unidades.",
+    "research": "Elige como centro (2, 2) y duplica desde allí la posición de (4, 3). Compara con lo que obtendrías al multiplicar las coordenadas directamente por dos.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame un centro de ampliación distinto de (0, 0) y una figura con vértices sencillos. Pide triplicar los desplazamientos desde el centro y verificar dos lados. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué se triplica en una ampliación de factor tres con centro en (1, 1)?",
+      "options": [
+        "El desplazamiento desde el centro hasta cada punto.",
+        "Siempre las coordenadas escritas de cada punto.",
+        "Solo la separación horizontal de cada vértice."
+      ],
+      "correct": 0,
+      "explanation": "La ampliación toma como referencia el centro elegido y modifica ambos desplazamientos en la misma proporción."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con centro en (2, 1), un punto está en (5, 1). Si se duplica la distancia desde ese centro, ¿cuál será su primera coordenada?",
+        "answers": [
+          "8"
+        ],
+        "hint": "El avance inicial desde el centro es de tres unidades.",
+        "explanation": "Se duplica el avance de tres a seis. Desde la coordenada 2 se llega a 2 + 6 = 8."
+      },
+      {
+        "q": "¿Qué ocurre con el propio centro durante la ampliación?",
+        "options": [
+          "Se desplaza al origen.",
+          "Triplica su distancia al origen siempre.",
+          "Se queda en su posición."
+        ],
+        "correct": 2,
+        "explanation": "La distancia del centro a sí mismo es cero. Al triplicarla sigue siendo cero.",
+        "type": "choice",
+        "hint": "Calcula la distancia que separa al centro de sí mismo."
+      }
+    ],
+    "diagram": {
+      "title": "Triplicar desde O",
+      "items": [
+        {
+          "label": "Centro",
+          "detail": "O se queda en (1, 1)."
+        },
+        {
+          "label": "Avances",
+          "detail": "Cada separación se triplica."
+        },
+        {
+          "label": "Figura",
+          "detail": "Lados de una a tres unidades."
+        }
+      ]
+    },
+    "iconos": [
+      "🎯",
+      "📐",
+      "🔺"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Homotecia",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Homotecia/"
+      },
+      {
+        "name": "PhET · Razón y proporción",
+        "url": "https://phet.colorado.edu/es/simulations/ratio-and-proportion"
+      },
+      {
+        "name": "GeoGebra · Plano cartesiano",
+        "url": "https://www.geogebra.org/graphing?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g06mag36",
+    "grade": 6,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Giros y cambios de tamaño en el plano",
+    "title": "Una reducción cambia de manera distinta el área y el borde",
+    "fig": "geo6 36",
+    "intro": "En un plano cartesiano se reduce un rectángulo a la mitad de tamaño desde el origen. El original mide 6 unidades de largo por 4 de ancho. ¿Quedarán a la mitad tanto el perímetro como el área?",
+    "sections": [
+      {
+        "title": "Reducir las coordenadas desde el origen",
+        "text": "Con centro en (0, 0), reducir a la mitad equivale a dividir cada coordenada entre dos. La esquina (2, 2) pasa a (1, 1) y la opuesta (8, 6) pasa a (4, 3). Las longitudes del rectángulo se reducen a 3 y 2 unidades."
+      },
+      {
+        "title": "Una y dos dimensiones",
+        "text": "El perímetro suma longitudes. Si cada una queda a la mitad, la suma también. El área multiplica dos longitudes. Usar la mitad de una y la mitad de la otra produce la cuarta parte de la superficie original."
+      }
+    ],
+    "problem": "¿Cuánto miden el perímetro y el área de cada rectángulo del esquema? ¿Qué parte se conserva de cada medida?",
+    "steps": [
+      "Calcula en el original el perímetro 2 × (6 + 4) = 20 unidades y el área 6 × 4 = 24 unidades cuadradas.",
+      "Calcula en la reducción el perímetro 2 × (3 + 2) = 10 unidades y el área 3 × 2 = 6 unidades cuadradas.",
+      "Compara 10 con 20 y 6 con 24. Dos bordes reducidos igualan la longitud original y cuatro áreas reducidas igualan la inicial."
+    ],
+    "answer": "El perímetro pasa de 20 a 10 unidades y conserva la mitad. El área pasa de 24 a 6 unidades cuadradas y conserva la cuarta parte.",
+    "research": "Dibuja un rectángulo de 8 por 6 casillas y otro de 4 por 3. Muestra cómo cuatro copias del pequeño recubren al grande. Compara después sus perímetros.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Presenta un rectángulo con coordenadas pares que se reduce a la mitad desde el origen. Pide contrastar el efecto sobre coordenadas, longitudes, perímetro y área. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "Al reducir a la mitad ambos lados de un rectángulo, ¿qué parte del área original conserva?",
+      "options": [
+        "La mitad.",
+        "La octava parte.",
+        "Una cuarta parte."
+      ],
+      "correct": 2,
+      "explanation": "Ambas dimensiones se dividen entre dos. Al multiplicarlas, el área se divide entre cuatro."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un rectángulo mide 12 por 8 cm. Si ambos lados se reducen a la mitad, ¿qué área tendrá en centímetros cuadrados?",
+        "answers": [
+          "24"
+        ],
+        "hint": "Calcula primero las nuevas medidas.",
+        "explanation": "Los lados quedan en 6 y 4 cm. Su producto es 24 cm²."
+      },
+      {
+        "q": "¿Cuál es la imagen de (8, 6) al reducir a la mitad desde el origen?",
+        "options": [
+          "El punto (6, 4).",
+          "El punto (4, 6).",
+          "El punto (4, 3)."
+        ],
+        "correct": 2,
+        "explanation": "Desde el origen se divide cada coordenada entre dos. La primera queda en 4 y la segunda en 3.",
+        "type": "choice",
+        "hint": "Conserva el orden horizontal y vertical de las coordenadas."
+      }
+    ],
+    "diagram": {
+      "title": "Dos razones de cambio",
+      "items": [
+        {
+          "label": "Original",
+          "detail": "Área de 24 unidades cuadradas."
+        },
+        {
+          "label": "Perímetro",
+          "detail": "De 20 a 10 unidades."
+        },
+        {
+          "label": "Reducción",
+          "detail": "Área de 6 unidades cuadradas."
+        }
+      ]
+    },
+    "iconos": [
+      "🟦",
+      "📏",
+      "🟩"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 6.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Herramienta de Homotecia",
+        "url": "https://geogebra.github.io/docs/manual/es/tools/Homotecia/"
+      },
+      {
+        "name": "PhET · Constructor de Áreas",
+        "url": "https://phet.colorado.edu/es/simulations/area-builder"
+      },
+      {
+        "name": "GeoGebra · Comando Perímetro",
+        "url": "https://geogebra.github.io/docs/manual/es/commands/Perímetro/"
+      }
+    ]
+  }
+]

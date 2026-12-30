@@ -1,0 +1,3725 @@
+[
+  {
+    "id": "g06psg01",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "El Perú en mapas y registros",
+    "title": "Coordenadas en el mapa del Santuario de Calipuy",
+    "fig": "esp6 1",
+    "intro": "En el mapa del Sernanp, el Santuario Nacional de Calipuy aparece en La Libertad con el código SN02. En el margen superior se leen números grandes. Esas referencias sirven para ubicar elementos en una cuadrícula.",
+    "sections": [
+      {
+        "title": "Un eje orientado al este",
+        "text": "En esta cuadrícula, llamada UTM, los números de las líneas verticales expresan posiciones en metros que aumentan hacia el este. Para medir una separación en esa dirección, resta dos valores del mismo mapa. El croquis conserva tres referencias del original."
+      },
+      {
+        "title": "Dos valores para un punto",
+        "text": "La línea de 798 000 m atraviesa la zona coloreada. Cualquier punto de esa línea comparte la misma coordenada este. Hace falta además la coordenada norte, que se lee con las líneas horizontales, para indicar un lugar preciso."
+      }
+    ],
+    "problem": "¿Cuántos kilómetros de separación hacia el este hay entre las líneas 792 000 y 798 000 del mapa de Calipuy?",
+    "steps": [
+      "Comprueba que comparas líneas verticales de la misma cuadrícula.",
+      "Resta 798 000 − 792 000 = 6000 m.",
+      "Convierte los metros a kilómetros dividiendo entre mil."
+    ],
+    "answer": "Las líneas están separadas por 6 km hacia el este en la cuadrícula. Esa referencia no indica la longitud de un sendero.",
+    "research": "Busca el mapa del Santuario Nacional de Calipuy en la biblioteca. Sigue la línea 798 000 y localiza dos puntos distintos sobre ella. Explica qué otra referencia necesitarías para diferenciarlos.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame números de tres líneas verticales de una misma cuadrícula en metros. Pídeme calcular dos separaciones y explicar qué coordenada falta para señalar un punto. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué se puede afirmar de dos puntos sobre la línea vertical 798 000?",
+      "options": [
+        "Comparten necesariamente la altitud",
+        "Comparten la coordenada este",
+        "Pertenecen necesariamente al santuario"
+      ],
+      "correct": 1,
+      "explanation": "La línea atraviesa regiones dentro y fuera de la zona coloreada y conserva la misma coordenada este."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos kilómetros separan las líneas 792 000 y 804 000 en dirección este?",
+        "answers": [
+          "12"
+        ],
+        "hint": "Primero calcula la separación en metros.",
+        "explanation": "804 000 − 792 000 = 12 000 m, que equivalen a 12 km."
+      },
+      {
+        "q": "¿Qué dato distingue al área protegida del mapa de otra que también lleve Calipuy en su nombre?",
+        "options": [
+          "El color celeste de los cursos de agua",
+          "La categoría Santuario Nacional y el código SN02",
+          "La dirección de la flecha norte"
+        ],
+        "correct": 1,
+        "explanation": "El nombre completo y el código identifican el santuario en la ficha oficial. Las otras convenciones pueden repetirse.",
+        "type": "choice",
+        "hint": "Busca la identificación del área en el recuadro del mapa."
+      }
+    ],
+    "diagram": {
+      "title": "Ubicación en cuadrícula",
+      "items": [
+        {
+          "label": "Orientación",
+          "detail": "El este queda a la derecha"
+        },
+        {
+          "label": "Área",
+          "detail": "Santuario SN02"
+        },
+        {
+          "label": "Intervalo",
+          "detail": "6000 m entre líneas"
+        }
+      ]
+    },
+    "iconos": [
+      "🧭",
+      "🗺️",
+      "📏"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Sernanp · Áreas Naturales Protegidas por el Estado · Mapa del Santuario Nacional de Calipuy (PDF en biblioteca)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/1898480/1928602-mapa-sn-de-calipuy.pdf"
+      },
+      {
+        "name": "SERNANP · Mapa de áreas naturales protegidas",
+        "url": "https://geo.sernanp.gob.pe/visorsernanp/"
+      },
+      {
+        "name": "Instituto Geográfico Nacional del Perú",
+        "url": "https://www.gob.pe/ign"
+      },
+      {
+        "name": "IGN de España · Conceptos cartográficos (PDF)",
+        "url": "https://www.ign.es/web/resources/cartografiaEnsenanza/conceptosCarto/descargas/Conceptos_Cartograficos_def.pdf"
+      }
+    ]
+  },
+  {
+    "id": "g06psg02",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "El Perú en mapas y registros",
+    "title": "Cómo se orienta la franja de Lagunas de Mejía",
+    "fig": "esp6 2",
+    "intro": "El mapa del Santuario Nacional Lagunas de Mejía lo ubica en la costa de Arequipa, provincia de Islay. Compara la dirección de la costa con el trazado de la vía que aparece en rojo.",
+    "sections": [
+      {
+        "title": "La rosa de los vientos",
+        "text": "Cuando el norte queda arriba, el oeste está a la izquierda. El noroeste combina norte y oeste. El sureste combina sur y este. Las direcciones intermedias ayudan a describir franjas inclinadas."
+      },
+      {
+        "title": "Una línea y una superficie",
+        "text": "La zona anaranjada SN03 representa el santuario. La línea roja identifica una vía de la red nacional en el mapa original. Que ambas se acerquen en un tramo no convierte toda la vía en límite del área protegida."
+      }
+    ],
+    "problem": "¿Cómo describirías la franja si recorres con la vista el mapa desde su extremo superior izquierdo al inferior derecho?",
+    "steps": [
+      "Ubica el norte con la flecha del croquis.",
+      "Combina arriba con izquierda para nombrar el primer extremo.",
+      "Combina abajo con derecha para nombrar el segundo y ubica el océano respecto de la franja."
+    ],
+    "answer": "La franja se extiende aproximadamente del noroeste al sureste. El océano Pacífico aparece al suroeste de ella en este mapa.",
+    "research": "Compara el croquis con el mapa de Lagunas de Mejía de la biblioteca. Anota dos elementos representados en ambos y uno que requiera la versión oficial para ubicarlo con más detalle.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame un croquis costero descrito en palabras con norte arriba y una franja diagonal. Pídeme ubicar dos extremos y diferenciar una vía de un límite territorial. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué dirección seguirías con la mirada para recorrer la franja en sentido inverso, desde el extremo inferior derecho?",
+      "options": [
+        "Hacia el noreste",
+        "Hacia el suroeste",
+        "Hacia el noroeste"
+      ],
+      "correct": 2,
+      "explanation": "Para volver al extremo superior izquierdo se avanza visualmente al norte y al oeste."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué océano se encuentra junto al santuario? Escribe su nombre.",
+        "answers": [
+          "Pacífico",
+          "océano Pacífico"
+        ],
+        "hint": "Lee el nombre del sector azul de la costa.",
+        "explanation": "El sector azul corresponde al océano Pacífico."
+      },
+      {
+        "q": "¿Qué consulta permite saber qué representa la línea roja?",
+        "options": [
+          "El nombre del océano",
+          "Los signos convencionales del mapa del Sernanp",
+          "La cantidad de aves observadas en una estación"
+        ],
+        "correct": 1,
+        "explanation": "Los signos convencionales explican las líneas de la red vial. Los colores por sí solos pueden significar cosas distintas en otro mapa.",
+        "type": "choice",
+        "hint": "Distingue la clave de símbolos de los datos de fauna."
+      }
+    ],
+    "diagram": {
+      "title": "Una franja costera",
+      "items": [
+        {
+          "label": "Eje",
+          "detail": "Noroeste a sureste"
+        },
+        {
+          "label": "Pacífico",
+          "detail": "Al suroeste"
+        },
+        {
+          "label": "Humedal",
+          "detail": "Santuario SN03"
+        }
+      ]
+    },
+    "iconos": [
+      "🧭",
+      "🌊",
+      "🦩"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Sernanp · Áreas Naturales Protegidas por el Estado · Mapa del Santuario Nacional Lagunas de Mejía (PDF en biblioteca)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/1898620/1928696-mapa-sn-lagunas-de-mejia.pdf"
+      },
+      {
+        "name": "Sernanp · Santuario Nacional Lagunas de Mejía",
+        "url": "https://visitaareasnaturales.sernanp.gob.pe/anps/santuario-nacional-lagunas-de-mejia/"
+      },
+      {
+        "name": "SERNANP · Mapa de áreas naturales protegidas",
+        "url": "https://geo.sernanp.gob.pe/visorsernanp/"
+      }
+    ]
+  },
+  {
+    "id": "g06psg03",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "El Perú en mapas y registros",
+    "title": "Dos barras de escala que terminan en valores distintos",
+    "fig": "esp6 3",
+    "intro": "En el mapa de Calipuy, la barra de escala llega a 5 km. En el de Lagunas de Mejía llega a 4,5 km. Las barras de práctica conservan los valores principales y agrupan las subdivisiones más pequeñas.",
+    "sections": [
+      {
+        "title": "Una regla propia de cada mapa",
+        "text": "La barra relaciona una longitud dibujada con la distancia en el terreno. Si amplías una página completa, la barra y el mapa aumentan juntos. Para comparar un segmento debes usar la barra de esa misma página."
+      },
+      {
+        "title": "Tramos iguales dentro de cada barra",
+        "text": "La barra SN02 se divide aquí en cinco tramos de 1 km. La de SN03 tiene cinco de 0,9 km. Que ambos dibujos tengan cinco partes no implica que cada parte represente la misma distancia."
+      }
+    ],
+    "problem": "Dos segmentos ocupan tres tramos completos de sus respectivas barras. ¿Qué distancia representa cada uno y cuál es la diferencia?",
+    "steps": [
+      "En SN02 multiplica tres por 1 km.",
+      "En SN03 multiplica tres por 0,9 km.",
+      "Resta 3 − 2,7 = 0,3 km y expresa el resultado en metros."
+    ],
+    "answer": "En Calipuy serían 3 km. En Lagunas de Mejía serían 2,7 km. La diferencia es 300 m.",
+    "research": "Con una tira de papel, copia dos tramos de la barra de un mapa abierto en pantalla y compara su tamaño con un segmento de esa misma página sin cambiar el acercamiento.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Propón dos barras gráficas con divisiones iguales y valores diferentes. Pídeme comparar distancias y detectar cuándo usé la barra del mapa equivocado. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué representa un tramo de la barra simplificada SN03?",
+      "options": [
+        "1000 m",
+        "4500 m",
+        "900 m"
+      ],
+      "correct": 2,
+      "explanation": "Cada tramo mide 0,9 km, equivalentes a 900 m. La barra completa representa 4500 m."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos metros representan dos tramos de la barra SN03?",
+        "answers": [
+          "1800"
+        ],
+        "hint": "Cada tramo equivale a 900 m.",
+        "explanation": "Dos veces 900 m dan 1800 m."
+      },
+      {
+        "q": "¿Qué procedimiento conserva la referencia al agrandar un mapa?",
+        "options": [
+          "Conservar la barra de otra página más legible",
+          "Ampliar juntos el mapa y su propia barra",
+          "Agrandar solo el mapa y dejar la barra sin cambios"
+        ],
+        "correct": 1,
+        "explanation": "La relación gráfica se conserva al modificar ambos elementos en la misma proporción.",
+        "type": "choice",
+        "hint": "Piensa qué dos longitudes se están comparando."
+      }
+    ],
+    "diagram": {
+      "title": "Escalas gráficas",
+      "items": [
+        {
+          "label": "Barra SN02",
+          "detail": "Un tramo de 1000 m"
+        },
+        {
+          "label": "Barra SN03",
+          "detail": "Un tramo de 900 m"
+        },
+        {
+          "label": "Comparación",
+          "detail": "Usar la barra correcta"
+        }
+      ]
+    },
+    "iconos": [
+      "📐",
+      "🗺️",
+      "🔍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Sernanp · Áreas Naturales Protegidas por el Estado · Mapa del Santuario Nacional de Calipuy (PDF en biblioteca)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/1898480/1928602-mapa-sn-de-calipuy.pdf"
+      },
+      {
+        "name": "Sernanp · Áreas Naturales Protegidas por el Estado · Mapa del Santuario Nacional Lagunas de Mejía (PDF en biblioteca)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/1898620/1928696-mapa-sn-lagunas-de-mejia.pdf"
+      },
+      {
+        "name": "IGN de España · Conceptos cartográficos (PDF)",
+        "url": "https://www.ign.es/web/resources/cartografiaEnsenanza/conceptosCarto/descargas/Conceptos_Cartograficos_def.pdf"
+      }
+    ]
+  },
+  {
+    "id": "g06psg04",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "El Perú en mapas y registros",
+    "title": "De Santa Cruz a San Martín sin confundir escalas",
+    "fig": "esp6 4",
+    "intro": "El atlas de Copal Sacha del Senamhi sitúa a la comunidad en el centro poblado Santa Cruz, en el distrito de San José de Sisa. El esquema anida cuatro referencias de una misma ubicación.",
+    "sections": [
+      {
+        "title": "Espacios que contienen otros",
+        "text": "Un centro poblado se localiza dentro de un distrito. Los distritos integran una provincia y varias provincias forman un departamento. Los recuadros expresan esa relación de pertenencia. Sus tamaños aquí no indican superficies reales."
+      },
+      {
+        "title": "Un dato con alcance definido",
+        "text": "Una observación en Santa Cruz describe ese sitio. Aunque esté en San Martín, hace falta comparar otros puntos antes de atribuir el mismo resultado al departamento entero."
+      }
+    ],
+    "problem": "Una ficha de ubicación dice «Distrito El Dorado, provincia San José de Sisa». ¿Cómo la corregirías con el esquema y el atlas?",
+    "steps": [
+      "Empieza por el recuadro interior, Santa Cruz.",
+      "Lee el recuadro que lo contiene y luego el siguiente.",
+      "Comprueba el nombre del departamento en el recuadro exterior."
+    ],
+    "answer": "Santa Cruz está en el distrito de San José de Sisa, provincia de El Dorado, departamento de San Martín. El registro había intercambiado dos niveles.",
+    "research": "Consulta la página digital 3 del Atlas del tiempo, agua y clima de Copal Sacha. Busca esos nombres en el mapa de la página 21 y distingue distrito y provincia con la leyenda.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Presenta una ficha de ubicación ficticia con dos niveles territoriales intercambiados. Pídeme corregirla con un diagrama de cuatro espacios anidados. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué unidad contiene directamente al distrito de San José de Sisa en este ejemplo?",
+      "options": [
+        "El departamento de Arequipa",
+        "El centro poblado Santa Cruz",
+        "La provincia de El Dorado"
+      ],
+      "correct": 2,
+      "explanation": "La provincia de El Dorado agrupa al distrito y forma parte del departamento de San Martín."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿En qué departamento ubica el atlas a Copal Sacha?",
+        "answers": [
+          "San Martín",
+          "departamento de San Martín"
+        ],
+        "hint": "Busca el recuadro exterior.",
+        "explanation": "San Martín es el departamento que aparece en la referencia del Senamhi."
+      },
+      {
+        "q": "¿Qué haría falta para afirmar que una dificultad observada en Santa Cruz afecta a todo San Martín?",
+        "options": [
+          "Una fotografía más grande del mismo sitio",
+          "Cambiar el color del recuadro departamental",
+          "Información comparable de otras localidades y provincias"
+        ],
+        "correct": 2,
+        "explanation": "Ampliar la conclusión requiere datos de otras partes del territorio.",
+        "type": "choice",
+        "hint": "Observa el tamaño del espacio al que se quiere aplicar la conclusión."
+      }
+    ],
+    "diagram": {
+      "title": "Cuatro referencias",
+      "items": [
+        {
+          "label": "Poblado",
+          "detail": "Santa Cruz"
+        },
+        {
+          "label": "Distrito",
+          "detail": "San José de Sisa"
+        },
+        {
+          "label": "Provincia y departamento",
+          "detail": "El Dorado en San Martín"
+        }
+      ]
+    },
+    "iconos": [
+      "📍",
+      "🏘️",
+      "🗺️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (PDF, pág. digital 3)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf#page=3"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (PDF, pág. digital 21)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf#page=21"
+      },
+      {
+        "name": "INEI · Sistemas de información geográfica",
+        "url": "https://www.inei.gob.pe/sistemas-consulta/"
+      }
+    ]
+  },
+  {
+    "id": "g06psg05",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "El Perú en mapas y registros",
+    "title": "Cambios del bosque y una hipótesis de los escolares",
+    "fig": "esp6 5",
+    "intro": "El atlas de Copal Sacha reúne imágenes de San José de Sisa de setiembre de 1999, 2009 y 2024. El club de ciencias del colegio planteó una relación entre la pérdida de bosque, el suelo y el agua de la comunidad.",
+    "sections": [
+      {
+        "title": "Tres momentos con intervalos desiguales",
+        "text": "Comparar el mismo mes ayuda a reducir diferencias estacionales. Entre las dos primeras tomas pasan 10 años. Entre las dos últimas pasan 15. Una pérdida mayor durante el segundo intervalo podría deberse en parte a su mayor duración."
+      },
+      {
+        "title": "De una observación a una explicación",
+        "text": "Las imágenes permiten reconocer cambios de cobertura. La hipótesis del club se puede contrastar con registros de temperatura y humedad de lugares con distinta cobertura. Para explicar las causas de la pérdida de bosque también importan los usos de la tierra y las decisiones locales."
+      }
+    ],
+    "problem": "En un ejercicio ficticio se perdieron 20 hectáreas en el primer intervalo y 30 en el segundo. ¿Fue mayor la pérdida promedio por año en el segundo?",
+    "steps": [
+      "Divide 20 hectáreas entre 10 años.",
+      "Divide 30 hectáreas entre 15 años.",
+      "Compara ambos resultados y separa estas cifras inventadas de las fechas reales del atlas."
+    ],
+    "answer": "El promedio fue de 2 hectáreas por año en ambos intervalos. Que el segundo total sea mayor no demuestra que se acelerara el cambio.",
+    "research": "Compara las páginas 4, 9 y 16 del atlas en la biblioteca. Identifica una referencia común y una zona que investigarías. En la página 17 revisa qué propuso medir el club.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Usa tres fechas con intervalos desiguales y pérdidas inventadas de cobertura vegetal. Pide que compare promedios y distinga una observación de una hipótesis. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué ventaja tiene usar imágenes del mismo mes en distintos años?",
+      "options": [
+        "Ayuda a comparar momentos parecidos del ciclo anual",
+        "Garantiza que llovió exactamente lo mismo",
+        "Permite conocer la causa de cada cambio sin más datos"
+      ],
+      "correct": 0,
+      "explanation": "Una época parecida reduce algunas diferencias estacionales, aunque los años pueden tener condiciones distintas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos años separan las imágenes de 1999 y 2024?",
+        "answers": [
+          "25"
+        ],
+        "hint": "Suma los dos intervalos del diagrama.",
+        "explanation": "10 + 15 = 25 años."
+      },
+      {
+        "q": "¿Qué dato ayudaría a examinar la hipótesis del club acerca del efecto del bosque en la temperatura?",
+        "options": [
+          "El número de páginas del atlas",
+          "Las temperaturas de un lugar en verano y del otro en invierno",
+          "Mediciones simultáneas en zonas comparables con y sin bosque"
+        ],
+        "correct": 2,
+        "explanation": "Comparar al mismo tiempo reduce la influencia del horario y la temporada sobre la diferencia observada.",
+        "type": "choice",
+        "hint": "Identifica qué otra condición puede cambiar la temperatura."
+      }
+    ],
+    "diagram": {
+      "title": "El registro y la pregunta",
+      "items": [
+        {
+          "label": "Imágenes",
+          "detail": "Mismo mes de setiembre"
+        },
+        {
+          "label": "Intervalos",
+          "detail": "10 y 15 años"
+        },
+        {
+          "label": "Hipótesis",
+          "detail": "Bosque, suelo y agua"
+        }
+      ]
+    },
+    "iconos": [
+      "📷",
+      "📅",
+      "🌳"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (PDF, pág. digital 4)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf#page=4"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (PDF, pág. digital 16)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf#page=16"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (PDF, pág. digital 17)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf#page=17"
+      },
+      {
+        "name": "MINAM · Programa Bosques",
+        "url": "https://www.gob.pe/bosques"
+      }
+    ]
+  },
+  {
+    "id": "g06psg06",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "El Perú en mapas y registros",
+    "title": "Un distrito puede abarcar más de un clima",
+    "fig": "esp6 6",
+    "intro": "En el atlas del Senamhi, el mapa de clasificación climática de San José de Sisa usa diferentes tonos para representar climas. El esquema presenta una zona ficticia con tres categorías tomadas de esa leyenda.",
+    "sections": [
+      {
+        "title": "Bordes de distinta naturaleza",
+        "text": "La línea oscura delimita un sector administrativo de práctica. El cambio de tono indica otra categoría climática. El clima puede variar dentro del mismo sector o prolongarse al otro lado de un límite administrativo."
+      },
+      {
+        "title": "Una ubicación en la leyenda",
+        "text": "Busca el punto A y compara el fondo con los recuadros de la leyenda. La categoría resume condiciones características durante periodos largos. Para saber el tiempo de una fecha concreta, consulta un registro o pronóstico de esa fecha."
+      }
+    ],
+    "problem": "Alguien afirma «Como el punto A es lluvioso y cálido, todo el territorio dentro del borde oscuro tiene ese clima». ¿Cómo comprobarlo?",
+    "steps": [
+      "Relaciona el tono claro de A con su categoría.",
+      "Recorre visualmente el interior del borde hasta el extremo izquierdo.",
+      "Observa que la línea también encierra sectores de otro tono."
+    ],
+    "answer": "A se ubica en la categoría lluviosa y cálida. Dentro del mismo contorno también hay una zona lluviosa y templada. El punto no representa todas las condiciones del sector.",
+    "research": "En la página digital 21 del atlas, distingue los símbolos de provincia, distrito y clima. Añade tres tramas diferentes a una copia esquemática de la leyenda para leerla sin depender del color.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Crea una región ficticia atravesada por dos climas y un límite administrativo. Hazme explicar qué indica cada tipo de borde y qué no se puede predecir para mañana. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué indica un cambio de tono que ocurre dentro del contorno administrativo?",
+      "options": [
+        "Una nueva provincia por cada tono",
+        "La hora de la última medición",
+        "Un cambio de categoría climática"
+      ],
+      "correct": 2,
+      "explanation": "La leyenda asigna tonos a categorías climáticas. Los límites administrativos se dibujan mediante líneas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas categorías climáticas presenta la leyenda simplificada?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Cuenta los recuadros junto a los nombres de los climas.",
+        "explanation": "Se muestran tres categorías, dos lluviosas y una semiseca."
+      },
+      {
+        "q": "¿Qué fuente conviene para consultar si mañana se espera lluvia?",
+        "options": [
+          "El plano de límites provinciales",
+          "La categoría climática del distrito por sí sola",
+          "Un pronóstico vigente de la localidad"
+        ],
+        "correct": 2,
+        "explanation": "Las categorías climáticas resumen periodos largos y los pronósticos se refieren a fechas y lugares concretos.",
+        "type": "choice",
+        "hint": "Compara el periodo de la pregunta con el de cada fuente."
+      }
+    ],
+    "diagram": {
+      "title": "Dos tipos de información",
+      "items": [
+        {
+          "label": "Borde",
+          "detail": "Sector administrativo"
+        },
+        {
+          "label": "Tonos",
+          "detail": "Climas diferentes"
+        },
+        {
+          "label": "Pronóstico",
+          "detail": "Tiempo de una fecha"
+        }
+      ]
+    },
+    "iconos": [
+      "🗺️",
+      "🎨",
+      "🌦️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (PDF, pág. digital 21)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf#page=21"
+      },
+      {
+        "name": "SENAMHI · Climas del Perú (PDF, 15 MB)",
+        "url": "https://www.senamhi.gob.pe/load/file/01404SENA-4.pdf"
+      },
+      {
+        "name": "SENAMHI · Estaciones meteorológicas",
+        "url": "https://www.senamhi.gob.pe/?p=estaciones"
+      }
+    ]
+  },
+  {
+    "id": "g06psg07",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Áreas protegidas y beneficios para la población",
+    "title": "Del Nanay al agua que usa Iquitos",
+    "fig": "esp6 7",
+    "intro": "La Reserva Nacional Allpahuayo Mishana protege bosques cerca de Iquitos. El río Nanay es una fuente de agua para la ciudad. Este vínculo permite reconocer un beneficio que llega más allá del área protegida.",
+    "sections": [
+      {
+        "title": "Un servicio del ecosistema",
+        "text": "Los servicios ecosistémicos son beneficios que las personas obtienen de la naturaleza. La cobertura vegetal contribuye a proteger el suelo y regular el paso del agua. Las condiciones de una fuente también dependen de lo que sucede en otras partes de la cuenca."
+      },
+      {
+        "title": "Un servicio de la ciudad",
+        "text": "Para que el agua llegue en condiciones adecuadas a las viviendas se necesitan captación, tratamiento, controles y distribución. El cuidado del bosque y el trabajo del servicio de agua se complementan."
+      }
+    ],
+    "problem": "Una propuesta ficticia busca ahorrar eliminando el tratamiento porque parte del bosque está protegida. ¿Qué eslabón del esquema quedaría sin atender?",
+    "steps": [
+      "Localiza la fuente natural, el Nanay.",
+      "Identifica la planta de tratamiento entre el río y la ciudad.",
+      "Explica qué condición del agua debe comprobarse antes de distribuirla para consumo."
+    ],
+    "answer": "Faltaría tratar el agua y verificar su calidad. Proteger la fuente contribuye al abastecimiento, pero no garantiza por sí solo que el agua del río sea potable.",
+    "research": "Dibuja dos columnas con acciones de conservación del bosque y tareas del servicio urbano. Une con flechas las que ayudan a mantener el abastecimiento de las familias.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Usa un ejemplo peruano de una ciudad y su fuente de agua. Pídeme explicar un servicio del ecosistema y otro que requiere infraestructura y controles. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué beneficio recibe una población ubicada fuera del bosque protegido?",
+      "options": [
+        "El bosque realiza el control sanitario de cada vivienda",
+        "La protección vuelve innecesaria la red de distribución",
+        "La conservación contribuye al cuidado de su fuente de agua"
+      ],
+      "correct": 2,
+      "explanation": "La conservación del territorio puede beneficiar a las poblaciones de la cuenca además de proteger las especies del lugar."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué río se vincula con el abastecimiento de Iquitos en el esquema?",
+        "answers": [
+          "Nanay",
+          "río Nanay"
+        ],
+        "hint": "Busca el nombre de la fuente natural.",
+        "explanation": "El Sernanp destaca la importancia del Nanay para Iquitos."
+      },
+      {
+        "q": "¿Qué indicador ayudaría a revisar el funcionamiento de la planta?",
+        "options": [
+          "La cantidad de visitantes que fotografió el bosque",
+          "El largo de los senderos en la reserva",
+          "Los controles de calidad del agua tratada"
+        ],
+        "correct": 2,
+        "explanation": "Los controles se relacionan con el servicio de tratamiento. Las visitas miden otro aspecto del área.",
+        "type": "choice",
+        "hint": "Distingue la función de la planta del uso recreativo del bosque."
+      }
+    ],
+    "diagram": {
+      "title": "Dos servicios conectados",
+      "items": [
+        {
+          "label": "Bosque",
+          "detail": "Protege el suelo"
+        },
+        {
+          "label": "Río",
+          "detail": "Fuente de agua"
+        },
+        {
+          "label": "Ciudad",
+          "detail": "Tratamiento y distribución"
+        }
+      ]
+    },
+    "iconos": [
+      "🌳",
+      "💧",
+      "🏘️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Sernanp · Reserva Nacional Allpahuayo Mishana",
+        "url": "https://visitaareasnaturales.sernanp.gob.pe/anps/reserva-nacional-allpahuayo-mishana/"
+      },
+      {
+        "name": "Sernanp · Turismo comunitario en Allpahuayo Mishana (2026)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1484539-reserva-allpahuayo-mishana-es-reconocida-con-el-premio-mundial-green-destinations-top-100-story-awards"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Cultura del agua en la escuela · Cuencas del Amazonas (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2024/guia-cultura-agua-escuela.pdf"
+      }
+    ]
+  },
+  {
+    "id": "g06psg08",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Áreas protegidas y beneficios para la población",
+    "title": "Qué muestra el café del Alto Mayo",
+    "fig": "esp6 8",
+    "intro": "La publicación Refugios de vida muestra café cultivado con técnicas agroforestales en el Bosque de Protección Alto Mayo. En noviembre de 2026, el Sernanp informó sobre una sala de interpretación en Rioja dedicada a conocer este bosque.",
+    "sections": [
+      {
+        "title": "Producción y cobertura vegetal",
+        "text": "Un sistema agroforestal combina árboles con cultivos. En lugares donde la actividad está permitida y se maneja adecuadamente, conservar árboles puede dar sombra y ayudar a proteger el suelo. Abrir nuevas áreas de cultivo en bosque conservado tendría consecuencias distintas."
+      },
+      {
+        "title": "Quién hace qué",
+        "text": "Las familias productoras aplican prácticas de manejo. Las instituciones y comunidades vinculadas con el área participan en su conservación. La sala de interpretación ayuda a explicar cómo el bosque contribuye a la seguridad del agua en San Martín."
+      }
+    ],
+    "problem": "Dos fincas de práctica producen la misma cantidad de café. Una conserva árboles entre los cafetos y la otra los eliminó. ¿Qué dato usarías para comparar el cuidado del suelo?",
+    "steps": [
+      "Identifica qué cambia entre las fincas.",
+      "Relaciona la cobertura vegetal con la protección del suelo.",
+      "Solicita registros comparables de suelo expuesto o arrastrado por lluvia."
+    ],
+    "answer": "Compararía la cobertura y la pérdida de suelo en terrenos de pendiente y lluvias semejantes. La producción de café por sí sola no mide la conservación.",
+    "research": "Observa la fotografía del café en la página digital 25 de Refugios de vida. Prepara dos carteles, uno sobre lo visible en la imagen y otro sobre lo que explica su pie de foto.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Preséntame dos fincas imaginarias de café con igual cosecha y distinta cobertura arbórea. Pídeme sugerir un indicador para comparar el cuidado del suelo. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué distingue un sistema agroforestal del ejemplo?",
+      "options": [
+        "Mide únicamente el precio del café",
+        "Combina árboles y cultivos en un mismo sistema",
+        "Separa toda producción agrícola de cualquier árbol"
+      ],
+      "correct": 1,
+      "explanation": "En el sistema descrito, árboles y cafetos forman parte de un mismo manejo."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿En qué ciudad se inauguró la sala de interpretación mencionada?",
+        "answers": [
+          "Rioja"
+        ],
+        "hint": "Busca el lugar nombrado en la noticia del Sernanp.",
+        "explanation": "La sala del Bosque de Protección Alto Mayo se inauguró en Rioja."
+      },
+      {
+        "q": "¿Qué pregunta ayuda a evaluar la función educativa de la sala?",
+        "options": [
+          "¿Qué relación entre bosque y agua pueden explicar los visitantes al salir?",
+          "¿Cuántos kilómetros tiene la carretera de acceso?",
+          "¿Cuánto pesa la cosecha de una finca?"
+        ],
+        "correct": 0,
+        "explanation": "La comprensión de los visitantes se vincula directamente con el aprendizaje que busca la sala.",
+        "type": "choice",
+        "hint": "Busca un cambio en lo que las personas entienden."
+      }
+    ],
+    "diagram": {
+      "title": "Funciones del bosque",
+      "items": [
+        {
+          "label": "Árboles",
+          "detail": "Cobertura y sombra"
+        },
+        {
+          "label": "Café",
+          "detail": "Producción con manejo"
+        },
+        {
+          "label": "Sala",
+          "detail": "Aprendizaje local"
+        }
+      ]
+    },
+    "iconos": [
+      "🌳",
+      "☕",
+      "🏫"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Sernanp · Bosque de Protección Alto Mayo y seguridad hídrica (2026)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1480863-inauguran-la-sala-de-interpretacion-del-bosque-de-proteccion-alto-mayo-para-acercar-la-conservacion-a-la-ciudadania"
+      },
+      {
+        "name": "Ministerio del Ambiente del Perú · Refugios de vida. Áreas naturales protegidas (PDF, pág. digital 25)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10196689/8292609-refugios-de-vida-minam-1.pdf#page=25"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Vida y Verde · ViVe (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2026/guias/maqueta-guia-vive-verde-dep-legal-web.pdf"
+      }
+    ]
+  },
+  {
+    "id": "g06psg09",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Áreas protegidas y beneficios para la población",
+    "title": "Reservas de agua y trabajo comunal en Carania",
+    "fig": "esp6 9",
+    "intro": "En Carania, provincia de Yauyos, el Sernanp informó en diciembre de 2026 sobre tres qochas. Estas estructuras permiten almacenar agua y contribuir a su regulación en la temporada seca. La experiencia forma parte de una intervención en la Reserva Paisajística Nor Yauyos Cochas.",
+    "sections": [
+      {
+        "title": "Una práctica del territorio",
+        "text": "En este caso se emplean pequeños diques de piedra y arcilla. La comunidad participa mediante trabajo colectivo. La protección de bofedales y pajonales acompaña la intervención porque estos ambientes también ayudan a regular el agua."
+      },
+      {
+        "title": "Quién contribuye y quién se beneficia",
+        "text": "La empresa de agua de Cañete aporta financiamiento. Participan además el Sernanp, autoridades y familias. El beneficio esperado se extiende hacia otros usuarios de la cuenca. La capacidad de almacenar agua y la cantidad efectivamente disponible varían."
+      }
+    ],
+    "problem": "Un afiche anuncia que tres qochas asegurarán siempre agua suficiente en todo el valle. ¿Cómo ajustarías esa afirmación?",
+    "steps": [
+      "Distingue capacidad de almacenamiento de cantidad acumulada cada año.",
+      "Considera variaciones de lluvia, mantenimiento y demanda.",
+      "Expresa el beneficio como una contribución que requiere seguimiento."
+    ],
+    "answer": "Las qochas pueden ayudar a regular la disponibilidad de agua en meses secos. Para medir el beneficio conviene seguir el almacenamiento y el suministro a lo largo de varias temporadas.",
+    "research": "Busca en el atlas «Espejos de agua en Nor Yauyos-Cochas». Describe el paisaje. Luego verifica en la noticia de Carania qué obra se realizó, sin suponer que la fotografía corresponde a esa intervención.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Propón una colaboración ficticia entre usuarios de agua y comunidad de cabecera. Pídeme distinguir obras, funciones de los actores y beneficios que se deben medir. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué tarea desempeñó la comunidad en el caso de Carania?",
+      "options": [
+        "Sustituyó el trabajo de todos los demás actores",
+        "Certificó por sí sola la calidad del agua de todo el valle",
+        "Participó en faenas con materiales locales"
+      ],
+      "correct": 2,
+      "explanation": "La nota describe participación comunal mientras otras instituciones aportaron recursos y acompañamiento."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas qochas menciona el caso de Carania?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Revisa la cantidad del inicio de la ficha.",
+        "explanation": "La noticia de diciembre de 2026 describe tres qochas."
+      },
+      {
+        "q": "¿Qué permitiría comprobar el beneficio en la temporada seca?",
+        "options": [
+          "La cantidad de personas invitadas a la presentación",
+          "Una foto del primer día de construcción",
+          "Registros de disponibilidad de agua durante varios años comparables"
+        ],
+        "correct": 2,
+        "explanation": "La finalidad es mejorar la regulación del agua. Para evaluarla se requieren mediciones en el tiempo.",
+        "type": "choice",
+        "hint": "Busca datos sobre el efecto esperado."
+      }
+    ],
+    "diagram": {
+      "title": "Regular el agua",
+      "items": [
+        {
+          "label": "Paisaje",
+          "detail": "Pajonales y bofedales"
+        },
+        {
+          "label": "Obra",
+          "detail": "Tres qochas"
+        },
+        {
+          "label": "Participación",
+          "detail": "Comunidad e instituciones"
+        }
+      ]
+    },
+    "iconos": [
+      "⛰️",
+      "💧",
+      "🤝"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Sernanp · Almacenamiento de agua en Carania (2026)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1485349-yauyos-sernanp-impulsa-la-recuperacion-de-tecnicas-ancestrales-en-carania-para-almacenar-agua-mediante-el-merese"
+      },
+      {
+        "name": "Sernanp · Alternativas productivas en Nor Yauyos Cochas (2026)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1490935-nor-yauyos-cochas-sernanp-y-caritas-identifican-alternativas-productivas-para-fortalecer-la-economia-local"
+      },
+      {
+        "name": "Sunass · Aportes de usuarios para proteger fuentes de agua en Andahuaylas (2026)",
+        "url": "https://www.gob.pe/institucion/sunass/noticias/1489592-andahuaylas-aportes-de-usuarios-permiten-retribuir-a-comunidades-que-protegen-las-fuentes-de-agua"
+      },
+      {
+        "name": "MINAM · Cuidado de las fuentes de agua (2026)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1480646-minam-fortalece-capacidades-locales-para-conservar-las-fuentes-de-agua-en-moquegua"
+      }
+    ]
+  },
+  {
+    "id": "g06psg10",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Áreas protegidas y beneficios para la población",
+    "title": "Quiénes participan en la gestión de Cordillera Azul",
+    "fig": "esp6 10",
+    "intro": "En 2026 el Sernanp informó sobre la renovación de la comisión ejecutiva del Comité de Gestión del Parque Nacional Cordillera Azul. Participaron representantes de San Martín, Loreto, Huánuco y Ucayali. La diversidad de voces ayuda a conocer necesidades de distintas partes del territorio.",
+    "sections": [
+      {
+        "title": "Una instancia de participación",
+        "text": "En un comité, comunidades, organizaciones productoras, asociaciones y autoridades pueden intercambiar información y colaborar. Sus funciones son distintas. Participar en acuerdos y seguimiento no convierte a cada integrante en autoridad del parque."
+      },
+      {
+        "title": "Una comparación con otra área",
+        "text": "En la Reserva Nacional Matsés, la publicación Refugios de vida también destaca los conocimientos de las comunidades para conservar el territorio. Esa coincidencia no implica que las dos áreas compartan categoría, organismos de participación o reglas de uso."
+      }
+    ],
+    "problem": "Un grupo propone consultar solo a visitantes para saber cómo afecta una medida a las comunidades vecinas. ¿Qué voces faltan?",
+    "steps": [
+      "Ubica los cuatro departamentos del esquema.",
+      "Identifica a quienes viven y trabajan en diferentes sectores del entorno.",
+      "Incluye representantes locales y personal del área para contrastar condiciones y funciones."
+    ],
+    "answer": "Conviene escuchar directamente a comunidades, asociaciones y autoridades de los sectores involucrados junto con los responsables del parque. Los visitantes aportan otra perspectiva.",
+    "research": "Observa la foto de Cordillera Azul del atlas y las páginas 9 y 24 de Refugios de vida sobre Matsés. Prepara dos preguntas que solo podrían contestar quienes participan en la gestión.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Simula una reunión de conservación con tres actores. Pídeme distinguir a quién representa cada voz y qué decisión necesitaría consultar con responsables del área. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Por qué es útil reunir representantes de distintas regiones?",
+      "options": [
+        "Todas las regiones tienen idénticas necesidades",
+        "Cada representante sustituye a la autoridad del parque",
+        "Pueden aportar experiencias de diferentes sectores"
+      ],
+      "correct": 2,
+      "explanation": "El territorio afecta a varios grupos y la participación permite considerar perspectivas diferentes."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos departamentos aparecen conectados con el comité en el esquema?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Cuenta los recuadros con nombres geográficos.",
+        "explanation": "San Martín, Loreto, Huánuco y Ucayali son cuatro departamentos."
+      },
+      {
+        "q": "¿Qué coincidencia entre Cordillera Azul y Matsés está respaldada en esta ficha?",
+        "options": [
+          "Un único comité que administra ambos territorios",
+          "La participación de comunidades en la conservación",
+          "La misma categoría legal para las dos áreas"
+        ],
+        "correct": 1,
+        "explanation": "Los ejemplos destacan la colaboración local. Las categorías indicadas son parque nacional y reserva nacional.",
+        "type": "choice",
+        "hint": "Distingue compartir una práctica de tener la misma organización."
+      }
+    ],
+    "diagram": {
+      "title": "Gestión participativa",
+      "items": [
+        {
+          "label": "Territorio",
+          "detail": "Parque nacional"
+        },
+        {
+          "label": "Representación",
+          "detail": "Cuatro departamentos"
+        },
+        {
+          "label": "Diálogo",
+          "detail": "Aportes de varias voces"
+        }
+      ]
+    },
+    "iconos": [
+      "🌳",
+      "🗺️",
+      "🗣️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Sernanp · Participación de pueblos indígenas en Cordillera Azul (2026)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1479783-sernanp-y-cima-fortalecen-la-participacion-de-cinco-pueblos-indigenas-en-la-gestion-del-parque-nacional-cordillera-azul"
+      },
+      {
+        "name": "Ministerio del Ambiente del Perú · Refugios de vida. Áreas naturales protegidas (PDF, pág. digital 9)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10196689/8292609-refugios-de-vida-minam-1.pdf#page=9"
+      },
+      {
+        "name": "Ministerio del Ambiente del Perú · Refugios de vida. Áreas naturales protegidas (PDF, pág. digital 24)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10196689/8292609-refugios-de-vida-minam-1.pdf#page=24"
+      },
+      {
+        "name": "SERNANP · Mapa de áreas naturales protegidas",
+        "url": "https://geo.sernanp.gob.pe/visorsernanp/"
+      }
+    ]
+  },
+  {
+    "id": "g06psg11",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Áreas protegidas y beneficios para la población",
+    "title": "Cuidar el refugio de aves en Lagunas de Mejía",
+    "fig": "esp6 11",
+    "intro": "Las Lagunas de Mejía son un refugio para aves migratorias en la provincia de Islay, Arequipa. Los miradores permiten apreciar aves y el paisaje. Piensa cómo puede mantenerse el beneficio educativo sin perturbar las zonas de descanso.",
+    "sections": [
+      {
+        "title": "Un servicio que depende del cuidado",
+        "text": "Las aves usan ambientes como pantanos y playas. Poder observarlas y aprender sobre sus desplazamientos es un beneficio cultural. Si aumentan las molestias cerca de sus zonas de descanso, la experiencia de observación también se puede deteriorar."
+      },
+      {
+        "title": "Una propuesta para la escuela",
+        "text": "La clase puede revisar sus materiales de difusión y destacar los espacios autorizados, la observación a distancia y el respeto de las indicaciones del personal. Una foto cercana no justifica salirse del recorrido autorizado."
+      }
+    ],
+    "problem": "Un grupo ficticio quiere medir su campaña solo por el número de fotos tomadas. ¿Qué indicador se relaciona mejor con la observación respetuosa?",
+    "steps": [
+      "Define la conducta que se desea promover.",
+      "Distingue cuántas fotos se toman de cómo se obtienen.",
+      "Elige datos agregados sobre el respeto de las zonas autorizadas."
+    ],
+    "answer": "Sería más útil conocer qué proporción de grupos sigue las indicaciones de observación. Se puede comparar antes y después con registros autorizados, sin identificar visitantes.",
+    "research": "Elabora en el aula una tarjeta de observación responsable. Invita a otro grupo a revisar si el texto explica cómo se relacionan el descanso de las aves y la experiencia del visitante.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Ofrece tres indicadores para una campaña sobre visitas responsables a humedales. Pídeme distinguir difusión, conducta y estado del ambiente. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué beneficio cultural ofrece el humedal del ejemplo?",
+      "options": [
+        "Aprender observando aves desde lugares autorizados",
+        "Convertir la zona de descanso en estacionamiento",
+        "Aumentar el área disponible para viviendas"
+      ],
+      "correct": 0,
+      "explanation": "La observación y el aprendizaje aportan un beneficio cultural compatible con la protección si se respetan las condiciones del área."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿En qué provincia de Arequipa se encuentra el santuario?",
+        "answers": [
+          "Islay",
+          "provincia de Islay"
+        ],
+        "hint": "Busca el nombre de la provincia en la presentación.",
+        "explanation": "El santuario se encuentra en la provincia de Islay."
+      },
+      {
+        "q": "¿Qué evidencia mostraría un cambio de conducta después de la campaña?",
+        "options": [
+          "Se imprimieron más tarjetas que antes",
+          "Aumentó la proporción de grupos que respetan los miradores",
+          "Se eligió un nuevo nombre para el proyecto"
+        ],
+        "correct": 1,
+        "explanation": "La conducta se comprueba observando el cumplimiento de las indicaciones. Producir materiales mide otra etapa.",
+        "type": "choice",
+        "hint": "Busca un efecto en la forma de visitar el lugar."
+      }
+    ],
+    "diagram": {
+      "title": "Visitar y conservar",
+      "items": [
+        {
+          "label": "Refugio",
+          "detail": "Aves migratorias"
+        },
+        {
+          "label": "Beneficio",
+          "detail": "Observación y aprendizaje"
+        },
+        {
+          "label": "Seguimiento",
+          "detail": "Respeto de los espacios"
+        }
+      ]
+    },
+    "iconos": [
+      "🦩",
+      "👀",
+      "📝"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Sernanp · Santuario Nacional Lagunas de Mejía",
+        "url": "https://visitaareasnaturales.sernanp.gob.pe/anps/santuario-nacional-lagunas-de-mejia/"
+      },
+      {
+        "name": "Sernanp · Áreas Naturales Protegidas por el Estado · Mapa del Santuario Nacional Lagunas de Mejía (PDF en biblioteca)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/1898620/1928696-mapa-sn-lagunas-de-mejia.pdf"
+      },
+      {
+        "name": "MINAM · Protección de humedales (2026)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1422604-minam-impulsa-la-proteccion-de-los-humedales-para-conservar-la-biodiversidad-y-fortalecer-la-seguridad-hidrica"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Vida y Verde · ViVe (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2026/guias/maqueta-guia-vive-verde-dep-legal-web.pdf"
+      }
+    ]
+  },
+  {
+    "id": "g06psg12",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Áreas protegidas y beneficios para la población",
+    "title": "Un conteo de aves conecta varias islas del litoral",
+    "fig": "esp6 12",
+    "intro": "El Sernanp y el Serfor participaron en el censo de pingüinos de Humboldt iniciado en enero de 2026. La noticia menciona Asia y Pachacamac en Lima y Santa en Áncash, entre otros puntos de la Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras.",
+    "sections": [
+      {
+        "title": "Un área protegida con sectores separados",
+        "text": "Una misma reserva puede reunir islas y puntas situadas en diferentes lugares del litoral. El dibujo enumera tres sitios de referencia. Para conocer sus posiciones reales y límites conviene consultar el visor de áreas protegidas del Sernanp."
+      },
+      {
+        "title": "Decisiones con información comparable",
+        "text": "Los registros de especialistas pueden orientar medidas de conservación. Comparar años requiere revisar las mismas áreas, temporada y forma de conteo. Un aumento de lugares observados puede modificar el total aun sin cambio en la población."
+      }
+    ],
+    "problem": "En un ejemplo inventado, el primer reporte cubre dos islas y el segundo añade Santa. ¿Basta un total mayor para afirmar que aumentaron los pingüinos?",
+    "steps": [
+      "Compara el territorio incluido en cada reporte.",
+      "Separa los datos de las dos islas que aparecen en ambos años.",
+      "Revisa si coinciden la época y el método antes de comparar."
+    ],
+    "answer": "El total puede aumentar al ampliar la cobertura. Conviene comparar primero los mismos sectores y presentar por separado lo observado en Santa.",
+    "research": "Busca los pingüinos de la página 11 de Refugios de vida. Distingue qué se reconoce en la fotografía y qué datos necesitarías para describir una tendencia en todo el litoral.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Inventa dos informes de aves costeras con distinta cobertura geográfica. Pídeme construir una comparación justa sin convertir una fotografía en un censo. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Por qué una misma reserva puede aparecer en varios puntos del mapa?",
+      "options": [
+        "Todos los puntos se encuentran dentro del mismo distrito",
+        "Reúne distintos sectores del litoral",
+        "Cada punto corresponde siempre a una reserva distinta"
+      ],
+      "correct": 1,
+      "explanation": "La reserva del ejemplo se organiza en espacios separados que comparten un objetivo de conservación."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué isla del dibujo se ubica en Áncash?",
+        "answers": [
+          "Santa",
+          "isla Santa"
+        ],
+        "hint": "Descarta las dos que la noticia ubica en Lima.",
+        "explanation": "La isla Santa corresponde a Áncash."
+      },
+      {
+        "q": "¿Qué dato se debe mantener comparable además de los lugares?",
+        "options": [
+          "El color de la portada del registro",
+          "El tamaño de la foto publicada",
+          "La época y el método de conteo"
+        ],
+        "correct": 2,
+        "explanation": "Los cambios de temporada o método pueden alterar cuántas aves se detectan.",
+        "type": "choice",
+        "hint": "Piensa en cómo se recolectó la información."
+      }
+    ],
+    "diagram": {
+      "title": "Conservación del litoral",
+      "items": [
+        {
+          "label": "Especie",
+          "detail": "Pingüino de Humboldt"
+        },
+        {
+          "label": "Sectores",
+          "detail": "Islas de Lima y Áncash"
+        },
+        {
+          "label": "Registro",
+          "detail": "Comparar la misma cobertura"
+        }
+      ]
+    },
+    "iconos": [
+      "🐧",
+      "🏝️",
+      "📋"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Sernanp · Censo de pingüinos de Humboldt (2026)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1337105-se-inicia-censo-nacional-de-pinguinos-de-humboldt-para-fortalecer-estrategias-de-conservacion-en-el-litoral-peruano"
+      },
+      {
+        "name": "Ministerio del Ambiente del Perú · Refugios de vida. Áreas naturales protegidas (PDF, pág. digital 11)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10196689/8292609-refugios-de-vida-minam-1.pdf#page=11"
+      },
+      {
+        "name": "Instituto del Mar del Perú · IMARPE · Los recursos pesqueros del Perú (PDF en biblioteca)",
+        "url": "https://www.imarpe.gob.pe/wp-content/uploads/2025/04/Coloreo-recursos-pesqueros-del-Peru.pdf"
+      },
+      {
+        "name": "PRODUCE · Pesca artesanal en el Perú (2026)",
+        "url": "https://www.gob.pe/institucion/produce/noticias/1468776-produce-lidera-dialogo-directo-con-pescadores-de-ancash-y-evalua-medidas-para-reactivar-la-pesca-artesanal"
+      }
+    ]
+  },
+  {
+    "id": "g06psg13",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Áreas protegidas y beneficios para la población",
+    "title": "La laguna Llaca y el valor de aprender del paisaje",
+    "fig": "esp6 13",
+    "intro": "La fotografía de la laguna Llaca en Refugios de vida sitúa el paisaje en el Parque Nacional Huascarán, Áncash. Una clase puede aprender a interpretar un área protegida desde el aula y reconocer cómo se relacionan la conservación y las visitas.",
+    "sections": [
+      {
+        "title": "El paisaje como fuente",
+        "text": "En una imagen se observan formas, colores y elementos naturales. La ubicación precisa, la altura y las normas de visita proceden del pie de foto y de otras fuentes. El valor educativo del paisaje depende también de contar con información confiable."
+      },
+      {
+        "title": "Responsabilidades diferentes",
+        "text": "El personal del área establece condiciones de uso y protección. Los operadores autorizados orientan a los visitantes según las reglas vigentes. Una escuela puede difundir esas pautas y ofrecer una muestra fotográfica con información bien atribuida."
+      }
+    ],
+    "problem": "Una exposición escolar anuncia «Como la fotografía muestra un paisaje sin gente, cualquier recorrido está permitido». ¿Qué evidencia corrige esa conclusión?",
+    "steps": [
+      "Distingue lo que se ve de las decisiones sobre el acceso.",
+      "Revisa la ficha del parque publicada por el Sernanp.",
+      "Corrige el anuncio separando el aprendizaje mediante imágenes de una visita real."
+    ],
+    "answer": "La ausencia de personas en una fotografía no informa sobre permisos. Las condiciones de una visita las establecen las autoridades del área y pueden actualizarse.",
+    "research": "Lee la página 21 de Refugios de vida. Redacta una cédula con nombre, parque, departamento y crédito de la fotografía. Añade una pregunta que requiera consultar al Sernanp.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame el pie de una fotografía ficticia de un paisaje protegido. Pídeme separar datos visuales, información documentada y reglas que exigen una consulta vigente. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué aporta el pie de foto además de la vista del paisaje?",
+      "options": [
+        "Una medición permanente de la cantidad de visitantes",
+        "Una garantía de acceso por cualquier vía",
+        "La identificación de la laguna y el área protegida"
+      ],
+      "correct": 2,
+      "explanation": "El pie de foto brinda información sobre el lugar representado y su contexto."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿En qué departamento está el Parque Nacional Huascarán?",
+        "answers": [
+          "Áncash",
+          "departamento de Áncash"
+        ],
+        "hint": "El esquema nombra el departamento debajo del paisaje.",
+        "explanation": "El parque está en Áncash."
+      },
+      {
+        "q": "¿Qué práctica fortalece el servicio educativo del paisaje desde el aula?",
+        "options": [
+          "Explicar la foto con su procedencia y una fuente oficial",
+          "Usar una imagen antigua como autorización actual de ingreso",
+          "Quitar la ubicación para que el público la adivine como dato cierto"
+        ],
+        "correct": 0,
+        "explanation": "Una fotografía contextualizada permite aprender sin atribuirle información que no contiene.",
+        "type": "choice",
+        "hint": "Relaciona la exposición con la calidad de sus fuentes."
+      }
+    ],
+    "diagram": {
+      "title": "Un paisaje protegido",
+      "items": [
+        {
+          "label": "Lugar",
+          "detail": "Laguna Llaca"
+        },
+        {
+          "label": "Fuente",
+          "detail": "Fotografía y crédito"
+        },
+        {
+          "label": "Beneficio",
+          "detail": "Educación ambiental"
+        }
+      ]
+    },
+    "iconos": [
+      "🏔️",
+      "📷",
+      "📚"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Sernanp · Parque Nacional Huascarán",
+        "url": "https://visitaareasnaturales.sernanp.gob.pe/anps/parque-nacional-huascaran/"
+      },
+      {
+        "name": "Ministerio del Ambiente del Perú · Refugios de vida. Áreas naturales protegidas (PDF, pág. digital 21)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10196689/8292609-refugios-de-vida-minam-1.pdf#page=21"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Vida y Verde · ViVe (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2026/guias/maqueta-guia-vive-verde-dep-legal-web.pdf"
+      }
+    ]
+  },
+  {
+    "id": "g06psg14",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Áreas protegidas y beneficios para la población",
+    "title": "Qué significa entrar en una zona de amortiguamiento",
+    "fig": "esp6 14",
+    "intro": "En la fotografía del Parque Nacional Bahuaja Sonene del atlas se distingue un letrero de bienvenida a la zona de amortiguamiento. El texto permite diferenciar el entorno de protección y el interior del parque.",
+    "sections": [
+      {
+        "title": "Una relación de vecindad",
+        "text": "La zona de amortiguamiento rodea o colinda con un área protegida y requiere especial atención para evitar impactos sobre ella. En el dibujo se representa como una franja regular solo para explicar su función. Los límites reales tienen otras formas."
+      },
+      {
+        "title": "Dos fuentes necesarias",
+        "text": "Un letrero orienta en un punto concreto y la cartografía oficial permite ubicar los límites. Una actividad cercana puede generar ruido o residuos que alcancen otros sectores. Para saber qué está permitido se consulta a las autoridades competentes."
+      }
+    ],
+    "problem": "En el esquema, A se ubica en la franja exterior coloreada. ¿Qué puede afirmarse sobre su posición y las reglas aplicables?",
+    "steps": [
+      "Identifica el borde del parque en el modelo.",
+      "Distingue la franja de amortiguamiento que contiene a A.",
+      "Separa la ubicación representada de una autorización para realizar actividades."
+    ],
+    "answer": "En el modelo, A está en la zona de amortiguamiento y fuera del interior del parque. El dibujo no indica permisos ni reproduce límites oficiales.",
+    "research": "Compara el letrero de la fotografía de Bahuaja Sonene con el croquis. Escribe una pregunta que resolvería el letrero, otra para el mapa y otra para la autoridad.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Crea un ejemplo de una actividad en el entorno de un parque nacional. Pídeme explicar qué efecto podría cruzar el límite y qué fuente debe consultarse. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Por qué se consideran las actividades de los alrededores de un parque?",
+      "options": [
+        "Las zonas cercanas carecen de relación con el parque",
+        "Todos los límites impiden el paso de cualquier residuo",
+        "Algunos efectos pueden alcanzar el interior del área"
+      ],
+      "correct": 2,
+      "explanation": "La circulación de agua, aire y personas puede conectar sectores separados por líneas administrativas."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Completa el nombre de la franja exterior del esquema. Zona de…",
+        "answers": [
+          "amortiguamiento"
+        ],
+        "hint": "Es la palabra que describe su función de reducir impactos.",
+        "explanation": "La zona de amortiguamiento contribuye a proteger el entorno del área."
+      },
+      {
+        "q": "¿Qué herramienta sirve mejor para localizar los límites reales del área?",
+        "options": [
+          "Cartografía oficial actualizada del Sernanp",
+          "El óvalo regular de este ejemplo",
+          "Una foto aislada del letrero sin ubicación cartográfica"
+        ],
+        "correct": 0,
+        "explanation": "La cartografía oficial proporciona referencias geográficas que el esquema omite.",
+        "type": "choice",
+        "hint": "Distingue un modelo explicativo de un mapa georreferenciado."
+      }
+    ],
+    "diagram": {
+      "title": "Dos espacios cercanos",
+      "items": [
+        {
+          "label": "Letrero",
+          "detail": "Indica el entorno"
+        },
+        {
+          "label": "Parque",
+          "detail": "Área protegida"
+        },
+        {
+          "label": "Cartografía",
+          "detail": "Consultar límites reales"
+        }
+      ]
+    },
+    "iconos": [
+      "🪧",
+      "🌳",
+      "🗺️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Sernanp · Parque Nacional Bahuaja Sonene",
+        "url": "https://visitaareasnaturales.sernanp.gob.pe/anps/parque-nacional-bahuaja-sonene/"
+      },
+      {
+        "name": "SERNANP · Mapa de áreas naturales protegidas",
+        "url": "https://geo.sernanp.gob.pe/visorsernanp/"
+      },
+      {
+        "name": "SERNANP · Explora las áreas naturales protegidas",
+        "url": "https://visitaareasnaturales.sernanp.gob.pe/explora-anp/"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Vida y Verde · ViVe (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2026/guias/maqueta-guia-vive-verde-dep-legal-web.pdf"
+      }
+    ]
+  },
+  {
+    "id": "g06psg15",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Ciudad, tierras de cultivo y servicios",
+    "title": "Cuando la ciudad crece sobre tierras del valle",
+    "fig": "esp6 15",
+    "intro": "Una investigación de la PUCP estudió cómo perciben los habitantes la urbanización de tierras agrícolas del valle de Cajamarca. La cuadrícula de esta ficha es ficticia y permite ensayar una comparación del cambio de uso del suelo.",
+    "sections": [
+      {
+        "title": "Una zona de encuentro",
+        "text": "El espacio periurbano se encuentra en el entorno de la ciudad. Allí pueden convivir cultivos, viviendas y servicios. La demanda de casas y la venta de terrenos pueden impulsar el paso de parcelas agrícolas a lotes urbanos."
+      },
+      {
+        "title": "Qué cambia y qué permanece",
+        "text": "Cada cuadrícula tiene 15 casillas iguales. Las líneas verdes representan cultivos y las casas violetas representan uso residencial. El área total se conserva. Para explicar por qué cambió se necesitan testimonios, registros y planes locales."
+      }
+    ],
+    "problem": "Si cada casilla equivale a una hectárea, ¿cuánta tierra de cultivo queda en el segundo momento y cuánto se perdió?",
+    "steps": [
+      "Cuenta dos casas y trece casillas agrícolas al inicio.",
+      "Cuenta siete casas y ocho casillas agrícolas al final.",
+      "Resta las ocho hectáreas restantes de las trece iniciales."
+    ],
+    "answer": "Quedan 8 hectáreas de cultivo. Se transformaron 5 hectáreas en suelo residencial en este modelo. Las cifras no describen una medición real de Cajamarca.",
+    "research": "Observa «Cajamarca desde Santa Apolonia» en el atlas. Distingue una plaza y construcciones. Explica qué documentación adicional haría falta para saber qué hubo antes en esas parcelas.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Presenta una cuadrícula ficticia del borde urbano de un valle. Pídeme medir el cambio de uso del suelo y proponer una fuente para investigar por qué ocurrió. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué situación corresponde al crecimiento periurbano del ejemplo?",
+      "options": [
+        "Aparecen viviendas donde antes se cultivaba",
+        "Se conserva el uso agrícola en todas las parcelas",
+        "La superficie del valle se duplica"
+      ],
+      "correct": 0,
+      "explanation": "La cuadrícula muestra sustitución de usos dentro de la misma extensión total."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si cada casilla equivaliera a dos hectáreas, ¿cuántas hectáreas residenciales habría al final?",
+        "answers": [
+          "14"
+        ],
+        "hint": "Cuenta las casillas con casas del segundo momento.",
+        "explanation": "Siete casillas por dos hectáreas dan 14 hectáreas."
+      },
+      {
+        "q": "¿Qué fuente aportaría información sobre las razones de las decisiones familiares?",
+        "options": [
+          "El color de las casas dibujadas",
+          "La cantidad de filas de la cuadrícula",
+          "Entrevistas voluntarias y estudios publicados de la zona"
+        ],
+        "correct": 2,
+        "explanation": "Los motivos de una decisión requieren testimonios y documentos que complementen el plano.",
+        "type": "choice",
+        "hint": "Pregunta qué piensa la población y dónde se documentó."
+      }
+    ],
+    "diagram": {
+      "title": "Transformación del borde urbano",
+      "items": [
+        {
+          "label": "Viviendas",
+          "detail": "De 2 a 7 casillas"
+        },
+        {
+          "label": "Cultivos",
+          "detail": "De 13 a 8 casillas"
+        },
+        {
+          "label": "Superficie",
+          "detail": "15 casillas en ambos mapas"
+        }
+      ]
+    },
+    "iconos": [
+      "🏘️",
+      "🌱",
+      "🗺️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PUCP · Urbanización de tierras agrícolas en el valle de Cajamarca (2025)",
+        "url": "https://revistas.pucp.edu.pe/index.php/Kawsaypacha/article/view/30506"
+      },
+      {
+        "name": "UNSA y ALICIA · Protección de las áreas agrícolas periurbanas de Arequipa (2026)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/UNSA_f7528928f7303ad053ef4558f9e143f5?sid=24795816"
+      },
+      {
+        "name": "INEI · Sistemas de información geográfica",
+        "url": "https://www.inei.gob.pe/sistemas-consulta/"
+      }
+    ]
+  },
+  {
+    "id": "g06psg16",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Ciudad, tierras de cultivo y servicios",
+    "title": "Secano y regadío en un valle que se urbaniza",
+    "fig": "esp6 16",
+    "intro": "Un estudio de Hualhuas, en Huancayo, examinó tierras de secano y regadío junto al crecimiento urbano. La tabla de práctica usa cifras inventadas para entender por qué conviene separar ambos tipos de cultivo.",
+    "sections": [
+      {
+        "title": "De dónde viene el agua",
+        "text": "La agricultura de secano depende principalmente de la lluvia. La de regadío recibe agua mediante sistemas de riego. Si parte de una zona irrigada se urbaniza, también conviene revisar si el cambio afecta canales que abastecen parcelas vecinas."
+      },
+      {
+        "title": "Una prueba de consistencia",
+        "text": "Suma las áreas al inicio y al final. Si representan exactamente el mismo territorio y todas las clases consideradas, ambos totales deben coincidir. La unidad ha significa hectárea."
+      }
+    ],
+    "problem": "¿Cuánto disminuyó cada tipo de tierra agrícola y cómo se relaciona con el aumento de la zona urbana del ejemplo?",
+    "steps": [
+      "Resta 42 − 30 para regadío y 28 − 20 para secano.",
+      "Suma las dos pérdidas y compara con el crecimiento de 20 a 40 ha urbanas.",
+      "Comprueba los dos totales territoriales."
+    ],
+    "answer": "El regadío pierde 12 ha y el secano 8 ha. Juntos pierden 20 ha, lo mismo que aumenta la zona urbana. El territorio suma 90 ha en cada momento.",
+    "research": "Dibuja un canal ficticio que atraviese tres parcelas. Señala qué preguntarías a los usuarios del riego si se propone cambiar el uso de la parcela del medio.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Inventa una tabla de áreas de secano, regadío y vivienda para dos fechas. Hazme comprobar el total y explicar por qué una modificación puede afectar a parcelas vecinas. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué diferencia de uso del agua distingue al regadío?",
+      "options": [
+        "Recibe agua mediante sistemas de riego",
+        "Solo puede estar dentro de una ciudad",
+        "Depende exclusivamente de la lluvia local"
+      ],
+      "correct": 0,
+      "explanation": "La infraestructura de riego distribuye agua a las parcelas que la utilizan."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas hectáreas agrícolas quedan al final al reunir secano y regadío?",
+        "answers": [
+          "50"
+        ],
+        "hint": "Suma únicamente las dos filas agrícolas de la última columna.",
+        "explanation": "30 + 20 = 50 ha de uso agrícola final."
+      },
+      {
+        "q": "¿Qué falta para ubicar exactamente las parcelas transformadas?",
+        "options": [
+          "Un mapa comparable de ambos momentos",
+          "El nombre del cultivo más frecuente",
+          "La suma total de hectáreas urbanas"
+        ],
+        "correct": 0,
+        "explanation": "La tabla dice cuánto cambió, pero no muestra la posición de cada parcela.",
+        "type": "choice",
+        "hint": "Distingue cantidades de ubicaciones."
+      }
+    ],
+    "diagram": {
+      "title": "Agua para cultivar",
+      "items": [
+        {
+          "label": "Secano",
+          "detail": "Principalmente lluvia"
+        },
+        {
+          "label": "Regadío",
+          "detail": "Sistemas de riego"
+        },
+        {
+          "label": "Balance",
+          "detail": "20 ha agrícolas menos"
+        }
+      ]
+    },
+    "iconos": [
+      "🌧️",
+      "🚰",
+      "📊"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PUCP y ALICIA · Expansión urbana y tierras agrícolas en Hualhuas, Huancayo (2023)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/PUCP_0a4de5d2b91d406d6192840fbee078c5?sid=24795817"
+      },
+      {
+        "name": "MIDAGRI · Canales y sistemas de riego (2026)",
+        "url": "https://www.gob.pe/institucion/midagri/noticias/1481488-midagri-y-juntas-de-usuarios-impulsan-mejoras-en-canales-y-sistemas-de-riego-con-una-inversion-prevista-de-s-150-millones"
+      },
+      {
+        "name": "INEI · Sistemas de información geográfica",
+        "url": "https://www.inei.gob.pe/sistemas-consulta/"
+      }
+    ]
+  },
+  {
+    "id": "g06psg17",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Ciudad, tierras de cultivo y servicios",
+    "title": "Qué distrito pierde más en proporción a su suelo",
+    "fig": "esp6 17",
+    "intro": "En la tabla, la columna de suelo agrícola corresponde a la extensión inicial de cada distrito ficticio. El equipo regional debe informar tanto las hectáreas perdidas como la parte que representan en cada territorio.",
+    "sections": [
+      {
+        "title": "Dos preguntas distintas",
+        "text": "La pérdida absoluta expresa cuántas hectáreas se transformaron. La pérdida relativa compara esa cantidad con lo que había al inicio. Una pérdida pequeña en hectáreas puede afectar una parte grande de un distrito con poca tierra agrícola."
+      },
+      {
+        "title": "Comparar por cada cien",
+        "text": "En A se pierden 10 de 100 ha. En B se pierden 15 de 300 ha. Para expresar B por cada 100, divide ambas cantidades entre tres. Al informar sobre la región, usa la suma de las pérdidas y la suma de las superficies iniciales."
+      }
+    ],
+    "problem": "¿Es correcto decir que B fue el más afectado en todos los sentidos porque perdió 15 ha?",
+    "steps": [
+      "Compara las pérdidas absolutas de 10 y 15 ha.",
+      "Convierte 15 de 300 en 5 de cada 100.",
+      "Compara esas 5 con las 10 de cada 100 que perdió A."
+    ],
+    "answer": "B pierde más hectáreas. A pierde la mayor proporción de su suelo agrícola inicial, 10 % frente a 5 %. Las dos comparaciones responden preguntas distintas.",
+    "research": "En una cuadrícula de cien casillas marca las dos proporciones con colores separados. Redacta un titular sobre hectáreas y otro sobre porcentajes.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame datos ficticios de dos territorios donde la mayor pérdida absoluta sea la menor en proporción. Pídeme redactar dos conclusiones correctas. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué cantidad debe usarse como referencia para calcular el porcentaje de pérdida de B?",
+      "options": [
+        "300 ha agrícolas iniciales de B",
+        "100 ha agrícolas iniciales de A",
+        "25 ha perdidas entre los dos"
+      ],
+      "correct": 0,
+      "explanation": "Una proporción distrital debe compararse con la superficie inicial de ese mismo distrito."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas hectáreas agrícolas quedan en total después de las dos pérdidas?",
+        "answers": [
+          "375"
+        ],
+        "hint": "Resta la pérdida conjunta de las 400 ha iniciales.",
+        "explanation": "400 − 25 = 375 ha agrícolas restantes."
+      },
+      {
+        "q": "¿Qué información corresponde al conjunto de los dos distritos?",
+        "options": [
+          "Se pierden 25 de 100 ha",
+          "Se pierden 15 de 400 ha",
+          "Se pierden 25 de 400 ha"
+        ],
+        "correct": 2,
+        "explanation": "El total regional reúne 10 + 15 ha perdidas y 100 + 300 ha iniciales.",
+        "type": "choice",
+        "hint": "Usa los totales de ambas columnas."
+      }
+    ],
+    "diagram": {
+      "title": "Dos medidas de pérdida",
+      "items": [
+        {
+          "label": "Superficie",
+          "detail": "B pierde 15 ha"
+        },
+        {
+          "label": "Proporción",
+          "detail": "A pierde 10 %"
+        },
+        {
+          "label": "Conjunto",
+          "detail": "25 de 400 ha"
+        }
+      ]
+    },
+    "iconos": [
+      "📐",
+      "📊",
+      "🧮"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PUCP y ALICIA · Expansión urbana y tierras agrícolas en Hualhuas, Huancayo (2023)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/PUCP_0a4de5d2b91d406d6192840fbee078c5?sid=24795817"
+      },
+      {
+        "name": "UNSA y ALICIA · Protección de las áreas agrícolas periurbanas de Arequipa (2026)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/UNSA_f7528928f7303ad053ef4558f9e143f5?sid=24795816"
+      },
+      {
+        "name": "INEI · Sistemas de información geográfica",
+        "url": "https://www.inei.gob.pe/sistemas-consulta/"
+      }
+    ]
+  },
+  {
+    "id": "g06psg18",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Ciudad, tierras de cultivo y servicios",
+    "title": "Dos proyectos de vivienda para treinta familias",
+    "fig": "esp6 18",
+    "intro": "Una localidad imaginaria debate dos proyectos para alojar a 30 familias. Los terrenos son iguales y todas las casillas tienen la misma superficie. El símbolo de una casa representa un lote residencial que puede contener varias viviendas.",
+    "sections": [
+      {
+        "title": "Densidad y extensión",
+        "text": "La densidad residencial compara cuántas familias o viviendas se ubican en una superficie determinada. A distribuye tres familias en cada uno de diez lotes. B propone diez familias por lote en tres lotes con viviendas agrupadas."
+      },
+      {
+        "title": "Más de un criterio",
+        "text": "Ocupar menos terreno puede dejar más suelo agrícola disponible. Para decidir también deben evaluarse seguridad, acceso a agua y desagüe, espacio público, movilidad y costo para las familias. Esas condiciones requieren revisión técnica y participación local."
+      }
+    ],
+    "problem": "¿Qué proyecto conserva más casillas agrícolas con igual cantidad de familias y qué revisión necesita antes de recomendarlo?",
+    "steps": [
+      "Verifica que 10 × 3 y 3 × 10 alojan a treinta familias.",
+      "Resta los lotes ocupados de las quince casillas de cada terreno.",
+      "Compara el suelo restante y elige una condición que el dibujo no muestra."
+    ],
+    "answer": "A conserva 5 casillas y B conserva 12. B deja 7 casillas agrícolas más. Falta verificar si los servicios y las condiciones de seguridad permiten esa concentración.",
+    "research": "Crea dos propuestas ficticias para 24 familias. Explica cuánto terreno requiere cada una y qué información solicitarías a los responsables de la planificación.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Plantea dos diseños de vivienda con distinta densidad para el mismo número de familias. Hazme calcular lotes y justificar dos criterios además del área usada. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Por qué los proyectos pueden alojar al mismo número de familias con distinto número de lotes?",
+      "options": [
+        "El segundo terreno contiene más casillas",
+        "Las casillas agrícolas también cuentan como viviendas",
+        "Cambia la cantidad de viviendas que se agrupan por lote"
+      ],
+      "correct": 2,
+      "explanation": "La densidad es diferente. Ambos modelos representan treinta familias en terrenos de quince casillas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas casillas agrícolas conserva B en el esquema?",
+        "answers": [
+          "12"
+        ],
+        "hint": "Descuenta los tres lotes del total de quince.",
+        "explanation": "15 − 3 = 12 casillas agrícolas."
+      },
+      {
+        "q": "¿Qué información permitiría evaluar si el suministro de agua es suficiente?",
+        "options": [
+          "El nombre elegido para cada edificio",
+          "La capacidad de la red y la demanda de las viviendas",
+          "El color de los lotes en el plano"
+        ],
+        "correct": 1,
+        "explanation": "Hay que comparar demanda y capacidad real antes de aprobar un servicio.",
+        "type": "choice",
+        "hint": "Piensa en cuántas personas usarán la red."
+      }
+    ],
+    "diagram": {
+      "title": "Vivienda y suelo",
+      "items": [
+        {
+          "label": "A",
+          "detail": "10 lotes residenciales"
+        },
+        {
+          "label": "B",
+          "detail": "3 lotes residenciales"
+        },
+        {
+          "label": "Diferencia",
+          "detail": "7 casillas de cultivo"
+        }
+      ]
+    },
+    "iconos": [
+      "🏠",
+      "🏢",
+      "🌱"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "UNSA y ALICIA · Protección de las áreas agrícolas periurbanas de Arequipa (2026)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/UNSA_f7528928f7303ad053ef4558f9e143f5?sid=24795816"
+      },
+      {
+        "name": "PUCP · Urbanización de tierras agrícolas en el valle de Cajamarca (2025)",
+        "url": "https://revistas.pucp.edu.pe/index.php/Kawsaypacha/article/view/30506"
+      },
+      {
+        "name": "PUCP y ALICIA · Expansión urbana y tierras agrícolas en Hualhuas, Huancayo (2023)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/PUCP_0a4de5d2b91d406d6192840fbee078c5?sid=24795817"
+      }
+    ]
+  },
+  {
+    "id": "g06psg19",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Ciudad, tierras de cultivo y servicios",
+    "title": "Dos orillas cercanas y un acceso más largo",
+    "fig": "esp6 19",
+    "intro": "La fotografía del río Rímac del atlas muestra infraestructura urbana junto al cauce. El croquis es ficticio. Úsalo para estudiar por qué dos puntos casi enfrentados pueden requerir un recorrido largo hasta un puente.",
+    "sections": [
+      {
+        "title": "Distancia y conexión",
+        "text": "La línea recta indica cercanía en el mapa. La accesibilidad depende de los caminos disponibles y de cruces autorizados, veredas y condiciones de uso. Las barreras pueden afectar más a personas que requieren apoyos para desplazarse."
+      },
+      {
+        "title": "Actores y decisiones",
+        "text": "Quienes usan el trayecto pueden identificar barreras. Los gobiernos locales y otras entidades competentes evalúan mejoras de infraestructura. Una escuela puede recoger propuestas de rutas sobre planos sin indicar domicilios ni organizar recorridos por vías peligrosas."
+      }
+    ],
+    "problem": "En un plano de práctica, la conexión por el puente oeste suma 400, 80 y 500 m. La del este suma 650, 80 y 350 m. ¿Cuál es más corta si ambas son accesibles?",
+    "steps": [
+      "Suma los tres tramos del oeste.",
+      "Calcula del mismo modo la longitud por el este.",
+      "Compara las diferencias sin sacar conclusiones sobre calles reales."
+    ],
+    "answer": "El oeste suma 980 m y el este 1080 m. El oeste recorta 100 m en el modelo. La seguridad real requiere información de las autoridades y acompañamiento adulto.",
+    "research": "Observa «El río Rímac en la ciudad». En una hoja compara un puente visible y los del croquis. Anota dos condiciones de accesibilidad que una foto aérea por sí sola no confirma.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Propón dos rutas ficticias sobre un río con longitudes parciales. Pídeme calcular su diferencia y explicar por qué la más corta podría quedar descartada. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué causa el desvío del recorrido en el ejemplo?",
+      "options": [
+        "El cruce depende de dónde están los puentes",
+        "La línea más corta del mapa es siempre una vía",
+        "Cada vivienda cuenta con su propio cruce"
+      ],
+      "correct": 0,
+      "explanation": "La conexión entre orillas se concentra en puntos habilitados."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si el cruce mide 80 m y los accesos suman 900 m, ¿cuántos metros tiene la ruta completa?",
+        "answers": [
+          "980"
+        ],
+        "hint": "Agrega el puente a los accesos.",
+        "explanation": "900 + 80 = 980 m."
+      },
+      {
+        "q": "¿Qué dato permitiría valorar la ruta para usuarios de silla de ruedas?",
+        "options": [
+          "La cantidad de casas dibujadas en una orilla",
+          "La distancia recta entre dos techos",
+          "La continuidad y accesibilidad de los pasos autorizados"
+        ],
+        "correct": 2,
+        "explanation": "La continuidad de una ruta accesible depende de las condiciones de sus tramos y cruces.",
+        "type": "choice",
+        "hint": "Piensa qué puede interrumpir un recorrido aunque sea corto."
+      }
+    ],
+    "diagram": {
+      "title": "Una ciudad conectada",
+      "items": [
+        {
+          "label": "Río",
+          "detail": "Separa dos orillas"
+        },
+        {
+          "label": "Puentes",
+          "detail": "Puntos de conexión"
+        },
+        {
+          "label": "Acceso",
+          "detail": "Distancia y condiciones"
+        }
+      ]
+    },
+    "iconos": [
+      "🌊",
+      "🌉",
+      "🚶"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "RENATI y ALICIA · Movilidad y accesibilidad en Lima Metropolitana (2020)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/RENATI_2fd1881eb7bf74a2e37217ad36f1123d?sid=24795823"
+      },
+      {
+        "name": "CONCYTEC · Lineamientos para un plan de movilidad sostenible en la ciudad de Lima",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/RUNF_1f3a155acce18d7fdfda70eff266a9db?sid=24795824"
+      },
+      {
+        "name": "MTC · Entornos viales seguros (2026)",
+        "url": "https://www.gob.pe/institucion/mtc/campa%C3%B1as/130605-entornos-viales-seguros"
+      },
+      {
+        "name": "PCM · Infraestructura de Datos Espaciales del Perú",
+        "url": "https://www.geoidep.gob.pe/"
+      }
+    ]
+  },
+  {
+    "id": "g06psg20",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Ciudad, tierras de cultivo y servicios",
+    "title": "Del cambio en una parcela al abastecimiento del país",
+    "fig": "esp6 20",
+    "intro": "Una parcela convertida en viviendas es una transformación local. Si el proceso se repite en varios valles, puede afectar redes de producción y distribución de alimentos. Para sostener una conclusión nacional hace falta información de muchas regiones.",
+    "sections": [
+      {
+        "title": "Tres escalas de análisis",
+        "text": "En el distrito se mide qué uso cambió y qué familias dependen de la tierra. En la región se comparan varios valles y rutas comerciales. En el país se examina cómo se combinan las cosechas regionales y otras fuentes de abastecimiento."
+      },
+      {
+        "title": "Una consecuencia posible",
+        "text": "La pérdida de suelo productivo puede reducir una cosecha local. La oferta de alimentos depende también de la productividad, el clima, las rutas y la producción en otras zonas. La consecuencia debe comprobarse antes de presentarla como segura."
+      }
+    ],
+    "problem": "Un comunicado usa el cambio de cinco hectáreas de un solo barrio para anunciar escasez nacional de papa. ¿Qué pasos de análisis hacen falta?",
+    "steps": [
+      "Confirma si las parcelas transformadas producían papa.",
+      "Compara las cantidades cosechadas en el valle y otras zonas productoras.",
+      "Revisa datos nacionales de abastecimiento y demanda para el mismo periodo."
+    ],
+    "answer": "El dato del barrio permite investigar un cambio local. Se necesitan registros del producto, la producción regional y el abastecimiento nacional para justificar la conclusión sobre todo el país.",
+    "research": "Prepara tres preguntas sobre un mismo alimento, una para tu localidad, otra para la región y otra para el Perú. Indica qué dato correspondería a cada escala.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Plantea una afirmación que extienda un caso local a todo el Perú. Pídeme explicar qué evidencias faltan entre la escala local, regional y nacional. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué dato corresponde mejor al análisis regional?",
+      "options": [
+        "La dirección particular de una familia",
+        "La producción de varios valles de una región",
+        "La venta de un solo puesto en una mañana"
+      ],
+      "correct": 1,
+      "explanation": "Reunir datos de varios valles permite comparar el abastecimiento más allá de una localidad."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué palabra completa la secuencia de escalas del caso? Local, regional y…",
+        "answers": [
+          "nacional"
+        ],
+        "hint": "La última escala abarca al Perú en conjunto.",
+        "explanation": "La escala nacional permite estudiar relaciones entre las distintas regiones del país."
+      },
+      {
+        "q": "¿Qué conclusión es prudente si solo se conoce la pérdida de cinco hectáreas en el barrio?",
+        "options": [
+          "Todos los mercados del Perú dejaron de vender papa",
+          "La producción de cada valle disminuyó por igual",
+          "Cambió el uso de una parte del suelo local"
+        ],
+        "correct": 2,
+        "explanation": "La información disponible se refiere a una superficie concreta de un barrio.",
+        "type": "choice",
+        "hint": "Ajusta la conclusión a la cobertura de los datos."
+      }
+    ],
+    "diagram": {
+      "title": "De lo local a lo nacional",
+      "items": [
+        {
+          "label": "Distrito",
+          "detail": "Uso de una parcela"
+        },
+        {
+          "label": "Región",
+          "detail": "Producción de varios valles"
+        },
+        {
+          "label": "País",
+          "detail": "Red de abastecimiento"
+        }
+      ]
+    },
+    "iconos": [
+      "🌽",
+      "🚚",
+      "🗺️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "UNSA y ALICIA · Protección de las áreas agrícolas periurbanas de Arequipa (2026)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/UNSA_f7528928f7303ad053ef4558f9e143f5?sid=24795816"
+      },
+      {
+        "name": "PUCP y ALICIA · Expansión urbana y tierras agrícolas en Hualhuas, Huancayo (2023)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/PUCP_0a4de5d2b91d406d6192840fbee078c5?sid=24795817"
+      },
+      {
+        "name": "PUCP · Urbanización de tierras agrícolas en el valle de Cajamarca (2025)",
+        "url": "https://revistas.pucp.edu.pe/index.php/Kawsaypacha/article/view/30506"
+      },
+      {
+        "name": "MIDAGRI · Canales y sistemas de riego (2026)",
+        "url": "https://www.gob.pe/institucion/midagri/noticias/1481488-midagri-y-juntas-de-usuarios-impulsan-mejoras-en-canales-y-sistemas-de-riego-con-una-inversion-prevista-de-s-150-millones"
+      }
+    ]
+  },
+  {
+    "id": "g06psg21",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Clima, vulnerabilidad y prevención",
+    "title": "Qué intensifica el efecto invernadero",
+    "fig": "esp6 21",
+    "intro": "La energía del Sol llega a la superficie de la Tierra. La superficie emite energía en forma de radiación infrarroja. Algunos gases de la atmósfera absorben y vuelven a emitir parte de esa energía en diferentes direcciones, incluso hacia la superficie.",
+    "sections": [
+      {
+        "title": "Un proceso natural que se intensifica",
+        "text": "El efecto invernadero natural ayuda a mantener condiciones adecuadas para la vida. Al aumentar la concentración de gases como el dióxido de carbono por actividades humanas, se altera la cantidad de energía que escapa al espacio y aumenta la temperatura media global."
+      },
+      {
+        "title": "De las actividades a las decisiones",
+        "text": "El uso de combustibles fósiles libera dióxido de carbono. La pérdida de bosques puede liberar carbono almacenado y reducir la captura futura. Mitigar implica reducir emisiones o conservar y recuperar espacios que retienen carbono."
+      }
+    ],
+    "problem": "Una comunidad propone ahorrar combustible en los viajes y preparar espacios frescos durante las olas de calor. ¿Qué medida actúa más directamente sobre la causa del calentamiento?",
+    "steps": [
+      "Identifica qué actividad produce emisiones de gases de efecto invernadero.",
+      "Relaciona el ahorro de combustible con menos emisiones para el mismo servicio.",
+      "Distingue el cuidado frente al calor de la reducción de emisiones."
+    ],
+    "answer": "Ahorrar combustible contribuye a la mitigación. Preparar espacios frescos ayuda a adaptarse al calor. Las dos acciones atienden aspectos diferentes del problema.",
+    "research": "Consulta las páginas digitales 13 a 19 de Escuelas preparadas ante el cambio climático. Dibuja una acción que reduzca emisiones y otra que disminuya la exposición al calor.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame tres medidas comunitarias ante el cambio climático. Pídeme distinguir mitigación y adaptación, explicando qué cambia en cada caso. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué proceso intensifica el calentamiento global actual?",
+      "options": [
+        "Que una tarde de verano tenga sol",
+        "El aumento de gases de efecto invernadero por actividades humanas",
+        "La sola existencia del efecto invernadero natural"
+      ],
+      "correct": 1,
+      "explanation": "La mayor concentración de gases modifica el balance de energía del planeta durante periodos prolongados."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Completa el nombre del gas mencionado en la ficha. Dióxido de…",
+        "answers": [
+          "carbono"
+        ],
+        "hint": "Se libera al usar combustibles fósiles.",
+        "explanation": "El dióxido de carbono es uno de los gases que contribuyen al efecto invernadero."
+      },
+      {
+        "q": "¿Qué ejemplo corresponde principalmente a la adaptación?",
+        "options": [
+          "Evitar la pérdida de bosques para retener carbono",
+          "Habilitar lugares frescos para las jornadas de calor",
+          "Reducir el consumo de combustible por viaje"
+        ],
+        "correct": 1,
+        "explanation": "Los lugares frescos disminuyen la exposición de las personas. Las otras medidas buscan reducir o limitar emisiones.",
+        "type": "choice",
+        "hint": "Pregunta si la medida atiende una causa o reduce daños."
+      }
+    ],
+    "diagram": {
+      "title": "Energía y decisiones",
+      "items": [
+        {
+          "label": "Sol",
+          "detail": "Aporta energía"
+        },
+        {
+          "label": "Tierra",
+          "detail": "Emite radiación infrarroja"
+        },
+        {
+          "label": "Bosques",
+          "detail": "Almacenan carbono"
+        }
+      ]
+    },
+    "iconos": [
+      "☀️",
+      "🌍",
+      "🌳"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Escuelas preparadas ante el cambio climático (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2026/guias/maqueta-guia-cc-dep-legal-web.pdf"
+      },
+      {
+        "name": "MINAM · Programa Bosques",
+        "url": "https://www.gob.pe/bosques"
+      },
+      {
+        "name": "MINAM · Cómo cuidar la calidad del aire (2025)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1222547-minam-con-estas-sencillas-acciones-podemos-contribuir-a-mejorar-la-calidad-del-aire"
+      }
+    ]
+  },
+  {
+    "id": "g06psg22",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Clima, vulnerabilidad y prevención",
+    "title": "Lluvia anual y meses difíciles en Copal Sacha",
+    "fig": "esp6 22",
+    "intro": "El mapa de proyección de lluvia del atlas de Copal Sacha sitúa a la comunidad en una franja de cambio entre −5 % y +5 %. El análisis considera un periodo futuro de 2030 a 2065 centrado alrededor de 2050.",
+    "sections": [
+      {
+        "title": "Un intervalo con dos signos",
+        "text": "Un cambio negativo indica una disminución respecto del valor de referencia y uno positivo indica un aumento. El intervalo incluye el cero. El mapa no da una cantidad exacta de lluvia para un día particular de 2050."
+      },
+      {
+        "title": "El total puede ocultar la distribución",
+        "text": "Dos años con la misma lluvia acumulada pueden tener meses muy distintos. Si gran parte de la lluvia se concentra en pocas semanas, podrían presentarse periodos secos más largos. Para planificar cultivos hay que consultar también la distribución mensual."
+      }
+    ],
+    "problem": "En un ejemplo con 1000 mm anuales de referencia, ¿qué cantidades corresponden a los extremos del intervalo representado?",
+    "steps": [
+      "Calcula 5 de cada 100 de los 1000 mm, es decir, 50 mm.",
+      "Resta 50 para el extremo negativo y suma 50 para el positivo.",
+      "Distingue la referencia inventada de la franja publicada en el atlas."
+    ],
+    "answer": "El ejemplo va de 950 a 1050 mm al año. El cálculo ilustra el intervalo sin predecir una cantidad exacta para la comunidad.",
+    "research": "Abre la página 24 del atlas de Copal Sacha. Compara su leyenda con el esquema y dibuja dos maneras de repartir 120 mm entre tres meses. Señala cuál deja un mes más seco.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Usa un intervalo porcentual con valores negativos y positivos para una lluvia anual de práctica. Pídeme calcular extremos y explicar qué información mensual falta. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué significa que la franja del mapa incluya el cero?",
+      "options": [
+        "Todos los meses tendrán lluvias idénticas",
+        "Se pronostican cero días de lluvia en toda la zona",
+        "El intervalo admite un cambio anual cercano a cero"
+      ],
+      "correct": 2,
+      "explanation": "El cero corresponde al cambio respecto de un valor de referencia. No representa ausencia de lluvia."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con 800 mm de referencia, ¿cuántos milímetros representa el 5 % de esa cantidad?",
+        "answers": [
+          "40"
+        ],
+        "hint": "Calcula primero el 1 % y multiplica por cinco.",
+        "explanation": "El 1 % de 800 es 8. Cinco veces 8 son 40 mm."
+      },
+      {
+        "q": "¿Qué pregunta exige información adicional al cambio de lluvia anual?",
+        "options": [
+          "¿Qué comunidad estudia el atlas?",
+          "¿Qué signos aparecen en los extremos del intervalo?",
+          "¿En qué meses se concentrará la lluvia?"
+        ],
+        "correct": 2,
+        "explanation": "Una suma anual deja sin detallar cómo se distribuye el agua durante el año.",
+        "type": "choice",
+        "hint": "Busca una pregunta referida a partes del año."
+      }
+    ],
+    "diagram": {
+      "title": "Interpretar la proyección",
+      "items": [
+        {
+          "label": "Variable",
+          "detail": "Precipitación anual"
+        },
+        {
+          "label": "Periodo",
+          "detail": "2030 a 2065"
+        },
+        {
+          "label": "Franja",
+          "detail": "Entre −5 % y +5 %"
+        }
+      ]
+    },
+    "iconos": [
+      "🌧️",
+      "📅",
+      "📉"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (PDF, pág. digital 24)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf#page=24"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Escuelas preparadas ante el cambio climático (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2026/guias/maqueta-guia-cc-dep-legal-web.pdf"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Cultura del agua en la escuela · Cuencas del Amazonas (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2024/guia-cultura-agua-escuela.pdf"
+      }
+    ]
+  },
+  {
+    "id": "g06psg23",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Clima, vulnerabilidad y prevención",
+    "title": "Dos aumentos de temperatura y una decisión sobre el agua",
+    "fig": "esp6 23",
+    "intro": "Las páginas 25 y 26 del atlas de Copal Sacha presentan cambios proyectados de temperaturas máximas y mínimas anuales hacia mediados de siglo. La tabla muestra cuánto podrían aumentar respecto de una referencia.",
+    "sections": [
+      {
+        "title": "El cambio y el valor final",
+        "text": "Un aumento de 2,2 °C sobre una referencia de 28 °C da 30,2 °C. El aumento se suma al valor anterior. Los valores de referencia usados para practicar en esta ficha son ficticios."
+      },
+      {
+        "title": "Vulnerabilidad de una actividad",
+        "text": "El aumento de temperatura puede elevar la pérdida de agua del suelo y las plantas. La misma variación puede afectar más a quienes dependen de una sola fuente de agua o disponen de poca información para planificar el riego."
+      }
+    ],
+    "problem": "Si la máxima de referencia del ejercicio fuera 28 °C, ¿qué intervalo resultaría al aplicar los cambios previstos para la máxima anual?",
+    "steps": [
+      "Elige la fila de máxima anual.",
+      "Suma 2,2 °C al valor de 28 °C.",
+      "Vuelve a usar la misma referencia y suma 2,4 °C."
+    ],
+    "answer": "El intervalo del ejercicio es de 30,2 °C a 30,4 °C. Para tomar decisiones locales se necesitan además datos de agua, cultivos y temporada.",
+    "research": "Busca en el atlas el mapa de cambio de temperatura mínima. Prepara una pregunta para quienes administran el riego y otra para el personal que brinda información climática.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Propón dos referencias ficticias de temperatura máxima y mínima. Pídeme sumar intervalos de cambio y vincular el resultado con una decisión prudente sobre agua. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué representa +2,4 °C en la tabla?",
+      "options": [
+        "La temperatura máxima final de todos los días",
+        "El extremo superior del aumento proyectado de la máxima",
+        "La lluvia acumulada durante el año"
+      ],
+      "correct": 1,
+      "explanation": "El signo positivo indica un incremento respecto de un periodo de referencia."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si la mínima de referencia es 18 °C y aumenta 2 °C, ¿qué temperatura resulta en grados Celsius?",
+        "answers": [
+          "20"
+        ],
+        "hint": "Suma la variación positiva al valor de referencia.",
+        "explanation": "18 + 2 = 20 °C en este ejemplo."
+      },
+      {
+        "q": "¿Qué situación aumenta la vulnerabilidad ante una mayor demanda de agua?",
+        "options": [
+          "Disponer de registros de consumo y alertas actualizadas",
+          "Depender de una sola fuente con poca reserva",
+          "Contar con planes acordados para épocas secas"
+        ],
+        "correct": 1,
+        "explanation": "Una única fuente con poca reserva deja menos opciones cuando sube la demanda.",
+        "type": "choice",
+        "hint": "Compara la capacidad de respuesta en cada situación."
+      }
+    ],
+    "diagram": {
+      "title": "De la proyección a la acción",
+      "items": [
+        {
+          "label": "Temperatura",
+          "detail": "Aumento sobre una referencia"
+        },
+        {
+          "label": "Cultivos",
+          "detail": "Demanda de agua"
+        },
+        {
+          "label": "Gestión",
+          "detail": "Prever disponibilidad"
+        }
+      ]
+    },
+    "iconos": [
+      "🌡️",
+      "🌱",
+      "💧"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (PDF, pág. digital 25)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf#page=25"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (PDF en biblioteca)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Escuelas preparadas ante el cambio climático (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2026/guias/maqueta-guia-cc-dep-legal-web.pdf"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Cultura del agua en la escuela · Cuencas del Amazonas (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2024/guia-cultura-agua-escuela.pdf"
+      }
+    ]
+  },
+  {
+    "id": "g06psg24",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Clima, vulnerabilidad y prevención",
+    "title": "Cuántas personas pueden usar la sombra del patio",
+    "fig": "esp6 24",
+    "intro": "Dos patios ficticios de una escuela de Trujillo reciben al mismo grupo de 24 estudiantes en momentos distintos. En la cuadrícula, cada zona con árbol representa sombra disponible para cuatro estudiantes. El resto está al sol.",
+    "sections": [
+      {
+        "title": "La exposición cambia con el lugar",
+        "text": "Ante una jornada de calor, disponer de espacios frescos, agua segura y horarios adecuados ayuda a disminuir la exposición. La capacidad bajo sombra varía durante el día. El dibujo solo representa el momento evaluado."
+      },
+      {
+        "title": "Acciones con responsables",
+        "text": "La dirección y los docentes revisan las condiciones del patio y siguen las orientaciones oficiales. La clase puede señalar en un plano qué espacios necesitan atención. Contar sombra es una parte de la evaluación, junto con el calor, la ventilación y otras condiciones."
+      }
+    ],
+    "problem": "En el modelo, ¿cuál patio tiene suficiente espacio bajo sombra para el grupo y cuántos lugares faltan en el otro?",
+    "steps": [
+      "Cuenta tres sectores de sombra en A y siete en B.",
+      "Multiplica cada cantidad por cuatro lugares.",
+      "Compara 12 y 28 con los 24 estudiantes del grupo."
+    ],
+    "answer": "B ofrece 28 lugares en esa observación. En A solo hay 12 y faltan 12. El docente debe confirmar las condiciones reales antes de organizar cualquier actividad.",
+    "research": "Observa en el atlas la fotografía del parque de la Universidad Nacional de Trujillo. Señala dos zonas con vegetación y explica por qué una imagen no establece la sombra disponible a toda hora.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame un plano ficticio con zonas bajo sombra y un grupo de escolares. Pídeme calcular capacidad y reconocer qué otras condiciones debe revisar el docente. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Por qué hay que indicar la hora al registrar la sombra disponible?",
+      "options": [
+        "La sombra cambia de posición y extensión durante el día",
+        "La cantidad de patios cambia a cada hora",
+        "Cada árbol produce la misma sombra todo el día"
+      ],
+      "correct": 0,
+      "explanation": "La posición del Sol cambia y puede modificar la zona protegida en cada momento."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos espacios bajo sombra quedarían libres en B tras ubicar a 24 estudiantes?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Calcula la capacidad de siete zonas y descuenta al grupo.",
+        "explanation": "7 × 4 − 24 = 4 lugares disponibles en el ejemplo."
+      },
+      {
+        "q": "¿Qué medida atiende de manera directa la exposición al calor en la escuela?",
+        "options": [
+          "El equipo adulto adapta horarios y dispone de espacios frescos",
+          "Se mantiene el horario sin revisar los avisos vigentes",
+          "Se cuenta la sombra de un día como garantía para todo el año"
+        ],
+        "correct": 0,
+        "explanation": "La organización debe responder a las condiciones actuales y a las orientaciones educativas y sanitarias.",
+        "type": "choice",
+        "hint": "Busca una acción cuyos responsables puedan revisar las condiciones reales."
+      }
+    ],
+    "diagram": {
+      "title": "Una decisión escolar",
+      "items": [
+        {
+          "label": "Peligro",
+          "detail": "Jornada de calor"
+        },
+        {
+          "label": "Sombra",
+          "detail": "Capacidad según la hora"
+        },
+        {
+          "label": "Responsables",
+          "detail": "Docentes y dirección"
+        }
+      ]
+    },
+    "iconos": [
+      "☀️",
+      "🌳",
+      "🏫"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Olas de calor en la escuela (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2024/cartilla-informativa-docentes-ola-calor.pdf"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Cuidarnos de la radiación solar (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2024/orientaciones-estudiantes.pdf"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Escuelas preparadas ante el cambio climático (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2026/guias/maqueta-guia-cc-dep-legal-web.pdf"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Cuaderno de campo del colegio Manuel Seoane Corrales (PDF en biblioteca)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674102/7177207-cuaderno-de-campo-copal-sacha.pdf"
+      }
+    ]
+  },
+  {
+    "id": "g06psg25",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Clima, vulnerabilidad y prevención",
+    "title": "Udima prepara a la escuela y la comunidad ante incendios",
+    "fig": "esp6 25",
+    "intro": "En diciembre de 2026 el Sernanp informó sobre talleres de prevención en el distrito de Catache, Cajamarca. El equipo del Refugio de Vida Silvestre Bosques Nublados de Udima trabajó con escolares de San Juan de Udima y con vecinos de Poro Poro.",
+    "sections": [
+      {
+        "title": "Personas con funciones distintas",
+        "text": "La escuela puede explicar por qué el fuego afecta al bosque y comunicar pautas de prevención. Las familias y organizaciones locales pueden coordinar con autoridades. Los escolares deben mantenerse alejados de incendios y humo y seguir a los adultos responsables."
+      },
+      {
+        "title": "Un resultado que se puede comprobar",
+        "text": "La noticia registra 72 estudiantes y seis adultos en la actividad del colegio. La asistencia indica alcance. Para saber qué se aprendió, conviene comprobar si las personas reconocen conductas seguras en una situación simulada."
+      }
+    ],
+    "problem": "Una clase quiere probar que su charla funcionó porque tuvo buena asistencia. ¿Qué otra evidencia podría recoger sin salir al campo?",
+    "steps": [
+      "Distingue cuántas personas asistieron de qué aprendieron.",
+      "Prepara una situación en papel para reconocer cuándo alejarse y avisar a un adulto.",
+      "Compara las respuestas anónimas antes y después de la charla."
+    ],
+    "answer": "La asistencia muestra participación. Un ejercicio escrito antes y después permite evaluar si más personas reconocen acciones seguras y las funciones de los adultos.",
+    "research": "Con tu docente, revisa la cartilla Escuelas preparadas frente a incendios forestales. Crea un mensaje de prevención para el aula y verifica que no anime a acercarse al fuego ni a combatirlo.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Plantea una campaña escolar de prevención de incendios basada solo en materiales escritos. Pídeme separar indicadores de participación, aprendizaje y conducta segura. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué indicador mide el aprendizaje de la charla de manera más directa?",
+      "options": [
+        "Cantidad de sillas en el taller",
+        "Número de invitaciones impresas",
+        "Respuestas correctas en casos simulados antes y después"
+      ],
+      "correct": 2,
+      "explanation": "Comparar respuestas permite apreciar cambios en el reconocimiento de conductas adecuadas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas personas suman los 72 estudiantes y los seis adultos de la actividad escolar?",
+        "answers": [
+          "78"
+        ],
+        "hint": "Incluye solo las personas del taller del colegio.",
+        "explanation": "72 + 6 = 78 participantes en esa actividad, sin sumar el otro taller."
+      },
+      {
+        "q": "¿Qué participación corresponde a estudiantes de primaria?",
+        "options": [
+          "Recorrer por su cuenta una zona con humo",
+          "Acercarse a comprobar de dónde viene el fuego",
+          "Revisar con el docente medidas preventivas y avisar a un adulto ante peligro"
+        ],
+        "correct": 2,
+        "explanation": "La prevención escolar se realiza en espacios seguros y la atención de emergencias corresponde a personal capacitado.",
+        "type": "choice",
+        "hint": "Elige una acción sin exposición al peligro."
+      }
+    ],
+    "diagram": {
+      "title": "Prevención en Udima",
+      "items": [
+        {
+          "label": "Entorno",
+          "detail": "Bosques nublados"
+        },
+        {
+          "label": "Escuela",
+          "detail": "Aprende y comunica"
+        },
+        {
+          "label": "Comunidad",
+          "detail": "Coordina con autoridades"
+        }
+      ]
+    },
+    "iconos": [
+      "🌲",
+      "🏫",
+      "🤝"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Sernanp · Escolares y rondas de Udima previenen incendios (2026)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1483352-cajamarca-escolares-y-ronda-campesina-se-unieron-para-prevenir-incendios-forestales-en-udima"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Incendios forestales y sus consecuencias (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2026/guias/guia-educativa-incendios-forestales-y-sus-consecuencias.pdf"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Escuelas preparadas frente a incendios forestales (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2024/cartilla-forestal-familias.pdf"
+      }
+    ]
+  },
+  {
+    "id": "g06psg26",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Clima, vulnerabilidad y prevención",
+    "title": "Corregir un riesgo actual y evitar uno nuevo",
+    "fig": "esp6 26",
+    "intro": "En una escuela ficticia se observa un techo deteriorado y un patio con poca sombra. Además, hay un proyecto para construir un aula nueva. Cada situación necesita una decisión diferente de las personas responsables.",
+    "sections": [
+      {
+        "title": "Gestión correctiva",
+        "text": "Una condición que ya existe puede aumentar la vulnerabilidad. Solicitar la evaluación técnica del techo y programar reparaciones autorizadas busca reducir un riesgo presente. Los escolares informan al docente sin acercarse a la zona dañada."
+      },
+      {
+        "title": "Gestión prospectiva",
+        "text": "Al diseñar un aula se pueden revisar ubicación, ventilación y protección frente al calor antes de construir. Prevenir la aparición de un riesgo desde el proyecto se llama gestión prospectiva. Las dos formas de gestión se complementan."
+      }
+    ],
+    "problem": "La dirección pide revisar una filtración del techo actual y el plano de ventilación del aula futura. ¿Cómo se clasifica cada encargo?",
+    "steps": [
+      "Determina qué condición ya existe en el colegio.",
+      "Distingue la obra que aún puede modificarse en el plano.",
+      "Relaciona cada momento con corregir una vulnerabilidad o evitar crearla."
+    ],
+    "answer": "Revisar y atender la filtración existente corresponde a la gestión correctiva. Evaluar la futura ventilación antes de construir es parte de la gestión prospectiva.",
+    "research": "Usa solo el caso del esquema. Completa una tabla de tres columnas con condición, acción de los adultos y forma de comprobar el avance. Separa observaciones de propuestas.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame tres casos ficticios de vulnerabilidad escolar. Pídeme decidir qué situaciones necesitan corrección y cuáles pueden prevenirse durante el diseño. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué ejemplo corresponde a una acción prospectiva?",
+      "options": [
+        "Reparar una cubierta que ya filtra agua",
+        "Reponer una señal deteriorada",
+        "Prever sombra para un patio aún en diseño"
+      ],
+      "correct": 2,
+      "explanation": "El patio está en fase de diseño y se busca evitar una vulnerabilidad futura."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llama la gestión que reduce un riesgo que ya existe? Completa «gestión ...».",
+        "answers": [
+          "correctiva"
+        ],
+        "hint": "Su nombre sugiere corregir un problema presente.",
+        "explanation": "La gestión correctiva actúa sobre condiciones de riesgo existentes."
+      },
+      {
+        "q": "¿Cómo puede verificar la clase el avance de la atención del techo sin exponerse?",
+        "options": [
+          "Acercarse al techo durante una lluvia",
+          "Solicitar al docente información del seguimiento autorizado",
+          "Subir a comprobar por cuenta propia la reparación"
+        ],
+        "correct": 1,
+        "explanation": "Los responsables de la institución pueden informar sobre evaluaciones y reparaciones sin exponer a estudiantes.",
+        "type": "choice",
+        "hint": "Separa la participación escolar de la inspección técnica."
+      }
+    ],
+    "diagram": {
+      "title": "Dos momentos para prevenir",
+      "items": [
+        {
+          "label": "Problema actual",
+          "detail": "Techo deteriorado"
+        },
+        {
+          "label": "Evaluación",
+          "detail": "Profesionales responsables"
+        },
+        {
+          "label": "Proyecto",
+          "detail": "Evitar vulnerabilidad nueva"
+        }
+      ]
+    },
+    "iconos": [
+      "🏚️",
+      "📝",
+      "🏗️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Cenepred · Gestión prospectiva y correctiva del riesgo (2026)",
+        "url": "https://www.gob.pe/institucion/cenepred/noticias/1490218-cenepred-impulsa-la-gestion-prospectiva-y-correctiva-del-riesgo-de-desastres-y-el-trabajo-articulado-en-arequipa"
+      },
+      {
+        "name": "Cenepred · Validación de planes distritales de prevención (2026)",
+        "url": "https://www.gob.pe/institucion/cenepred/noticias/1492890-cenepred-acompana-la-validacion-de-los-planes-de-prevencion-y-reduccion-del-riesgo-de-tres-distritos-de-huanuco"
+      },
+      {
+        "name": "CENEPRED · Sistema de Información para la Gestión del Riesgo de Desastres",
+        "url": "https://sigrid.cenepred.gob.pe/sigridv3/"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Olas de calor en la escuela (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2024/cartilla-informativa-docentes-ola-calor.pdf"
+      }
+    ]
+  },
+  {
+    "id": "g06psg27",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Del consumo de la comunidad a la acción",
+    "title": "Una fuente renovable también requiere cuidado",
+    "fig": "esp6 27",
+    "intro": "Un local comunal de Huancavelica evalúa el uso de luz solar para parte de sus necesidades. Otras actividades usan gas natural. Para hablar de sostenibilidad, distingue la fuente de energía, el servicio y los recursos utilizados por los equipos.",
+    "sections": [
+      {
+        "title": "El tiempo de renovación",
+        "text": "La radiación solar está disponible de manera natural y se considera renovable. El gas natural se forma durante periodos geológicos muy largos y sus reservas son limitadas. La electricidad puede obtenerse de fuentes distintas, de modo que conviene preguntar cómo se generó."
+      },
+      {
+        "title": "El ciclo de los equipos",
+        "text": "Los paneles requieren materiales, transporte, mantenimiento y una gestión adecuada cuando dejan de funcionar. Aprovechar una fuente renovable puede reducir el uso de combustibles fósiles. Evitar desperdicios y prever reparaciones sigue siendo importante."
+      }
+    ],
+    "problem": "El comité propone dejar encendidas luces innecesarias durante toda la tarde porque hay paneles solares. ¿Qué consecuencias conviene considerar?",
+    "steps": [
+      "Identifica el servicio requerido, iluminar espacios en uso.",
+      "Distingue la fuente renovable de la capacidad limitada de los equipos.",
+      "Propón revisar horarios y niveles de luz con los responsables del local."
+    ],
+    "answer": "La iluminación debe cubrir una necesidad. La capacidad instalada es limitada y los equipos requieren recursos. Conviene aprovechar la luz natural disponible y evitar consumo innecesario.",
+    "research": "Con un adulto, diseña una lista en papel de servicios del local, posibles fuentes y cuidados. No manipules equipos, instalaciones ni conexiones.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Propón un caso de energía solar y gas natural en un local comunal. Pídeme distinguir fuente, servicio, renovación y un costo ambiental de los equipos. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué dato permite clasificar mejor la electricidad usada por una comunidad?",
+      "options": [
+        "La distancia entre dos lámparas",
+        "El color del interruptor",
+        "La fuente con la que se generó"
+      ],
+      "correct": 2,
+      "explanation": "La electricidad puede proceder de fuentes renovables o no renovables."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Completa el nombre de la fuente no renovable de la tabla. Gas…",
+        "answers": [
+          "natural"
+        ],
+        "hint": "Busca la fila asociada con una reserva de formación geológica lenta.",
+        "explanation": "El gas natural se consume mucho más rápido de lo que tarda en formarse."
+      },
+      {
+        "q": "¿Qué decisión considera el ciclo completo de los equipos?",
+        "options": [
+          "Prever mantenimiento y gestión al terminar su vida útil",
+          "Contar únicamente las horas con sol",
+          "Suponer que los equipos renovables nunca se desgastan"
+        ],
+        "correct": 0,
+        "explanation": "La fabricación, el uso y el retiro de los equipos requieren materiales y decisiones responsables.",
+        "type": "choice",
+        "hint": "Piensa qué ocurre antes y después de generar electricidad."
+      }
+    ],
+    "diagram": {
+      "title": "Fuente y servicio",
+      "items": [
+        {
+          "label": "Sol",
+          "detail": "Fuente renovable"
+        },
+        {
+          "label": "Electricidad",
+          "detail": "Varias fuentes posibles"
+        },
+        {
+          "label": "Comunidad",
+          "detail": "Evitar desperdicio"
+        }
+      ]
+    },
+    "iconos": [
+      "☀️",
+      "⚡",
+      "🏘️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEM · Energías renovables para escolares rurales (2025)",
+        "url": "https://www.gob.pe/institucion/minem/noticias/1250155-minem-capacita-a-escolares-rurales-en-uso-eficiente-de-la-energia-y-energias-renovables"
+      },
+      {
+        "name": "MINEM · Energía fotovoltaica y acceso a la electricidad (2026)",
+        "url": "https://www.gob.pe/institucion/minem/noticias/1412967-minem-destaca-aporte-de-la-energia-fotovoltaica-para-cerrar-brechas-de-acceso-a-la-electricidad-y-fortalecer-la-equidad-energetica"
+      },
+      {
+        "name": "MINEM · Gas natural en Huancavelica (2026)",
+        "url": "https://www.gob.pe/institucion/minem/noticias/1492691-masificacion-del-gas-natural-en-huancavelica-esta-en-marcha-mas-de-3-800-hogares-accederan-al-recurso-a-tarifa-de-lima"
+      },
+      {
+        "name": "MINEM · Uso eficiente de la energía en la escuela (2026)",
+        "url": "https://www.gob.pe/institucion/minem/noticias/1462937-minem-promueve-el-uso-eficiente-de-la-energia-desde-las-instituciones-educativas-para-contribuir-al-desarrollo-sostenible-del-pais"
+      }
+    ]
+  },
+  {
+    "id": "g06psg28",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Del consumo de la comunidad a la acción",
+    "title": "Cómo saber si una reducción del consumo de agua se mantiene",
+    "fig": "esp6 28",
+    "intro": "Un local comunal registra consumos semanales simulados de 44, 38 y 36 metros cúbicos. Después de la primera semana, personal autorizado atendió una fuga y la comunidad difundió recomendaciones. Las actividades conservaron horarios similares.",
+    "sections": [
+      {
+        "title": "Comparar con la misma unidad",
+        "text": "Un metro cúbico equivale a 1000 litros. Conviene comparar periodos de igual duración y revisar cuántas personas usaron el local. Un descenso podría deberse al arreglo, a cambios de hábitos o a menor asistencia."
+      },
+      {
+        "title": "De una señal a una acción",
+        "text": "La Sunass advierte sobre la pérdida de agua por fugas. La clase puede preparar un aviso de reporte para que una persona adulta gestione la atención. El seguimiento debe respetar el agua necesaria para higiene y consumo seguro."
+      }
+    ],
+    "problem": "¿Cuánto menor es el consumo de la tercera semana respecto de la primera y qué falta para explicar el descenso?",
+    "steps": [
+      "Calcula la diferencia entre 44 y 36 m³.",
+      "Convierte el resultado en litros.",
+      "Comprueba si la asistencia y los usos fueron comparables y reconoce las dos acciones realizadas."
+    ],
+    "answer": "El consumo disminuyó 8 m³, equivalentes a 8000 litros. Para explicar cuánto corresponde al arreglo y cuánto a los hábitos hacen falta más registros.",
+    "research": "Usa el gráfico para preparar un informe sin datos privados. Propón revisar el consumo semanal durante otro mes y anotar la asistencia total. Evita manipular medidores o tuberías.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame registros inventados de consumo semanal y asistencia a un local. Pide que convierta unidades y evalúe dos explicaciones posibles del descenso. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Por qué no se puede atribuir todo el descenso a la campaña de mensajes?",
+      "options": [
+        "La tercera semana consumió más que la primera",
+        "También se atendió una fuga y podría variar la asistencia",
+        "Los tres registros se expresan en unidades diferentes"
+      ],
+      "correct": 1,
+      "explanation": "Hubo dos intervenciones y conviene conocer la cantidad de usuarios en cada periodo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos litros de diferencia hay entre la segunda y la tercera semana?",
+        "answers": [
+          "2000"
+        ],
+        "hint": "Compara 38 y 36 m³ y convierte a litros.",
+        "explanation": "2 m³ equivalen a 2000 litros."
+      },
+      {
+        "q": "¿Qué práctica conserva el agua sin descuidar la higiene?",
+        "options": [
+          "Avisar a un adulto sobre una fuga y solicitar seguimiento",
+          "Suprimir el lavado de manos después de ir al baño",
+          "Medir un solo día y asumir que representa todo el año"
+        ],
+        "correct": 0,
+        "explanation": "Corregir pérdidas evita desperdicios y mantiene los usos necesarios.",
+        "type": "choice",
+        "hint": "Distingue desperdicio de una necesidad básica."
+      }
+    ],
+    "diagram": {
+      "title": "Registro de consumo",
+      "items": [
+        {
+          "label": "Semana inicial",
+          "detail": "44 m³"
+        },
+        {
+          "label": "Semana final",
+          "detail": "36 m³"
+        },
+        {
+          "label": "Seguimiento",
+          "detail": "Comparar asistencia"
+        }
+      ]
+    },
+    "iconos": [
+      "🚰",
+      "📉",
+      "👥"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Sunass · Prevención de fugas de agua potable (2026)",
+        "url": "https://www.gob.pe/institucion/sunass/noticias/1491684-sunass-evita-fugas-del-agua-potable-antes-de-viajar-cano-malogrado-puede-desperdiciar-22-mil-litros-al-mes"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Cultura del agua en la escuela · Cuencas del Amazonas (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2024/guia-cultura-agua-escuela.pdf"
+      },
+      {
+        "name": "Sunass · Aportes de usuarios para proteger fuentes de agua en Andahuaylas (2026)",
+        "url": "https://www.gob.pe/institucion/sunass/noticias/1489592-andahuaylas-aportes-de-usuarios-permiten-retribuir-a-comunidades-que-protegen-las-fuentes-de-agua"
+      }
+    ]
+  },
+  {
+    "id": "g06psg29",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Del consumo de la comunidad a la acción",
+    "title": "Cuánto papel se evitó y cuánto se volvió a usar",
+    "fig": "esp6 29",
+    "intro": "Dos ferias escolares similares utilizaron cantidades distintas de papel. En la segunda se redujo el número de hojas necesarias y se aprovecharon hojas limpias con una cara libre. La tabla permite separar el efecto de ambas decisiones.",
+    "sections": [
+      {
+        "title": "Reducir y reusar",
+        "text": "Reducir es necesitar menos material para la misma función. Reusar es aprovechar de nuevo un objeto disponible. Reciclar supone transformar materiales recuperados para elaborar otros productos. En una escuela se coordina con las personas y servicios responsables."
+      },
+      {
+        "title": "Dos cuentas complementarias",
+        "text": "Para conocer la reducción total, compara todas las hojas utilizadas. Para saber cuántas hojas nuevas se evitaron, compara solo la fila de hojas nuevas. Si una hoja se reutilizó, sigue contando dentro del total de hojas empleadas."
+      }
+    ],
+    "problem": "El grupo afirma «Usamos 48 hojas menos». ¿Qué precisión necesitan los datos de la tabla?",
+    "steps": [
+      "Compara las hojas nuevas, de 120 a 72.",
+      "Suma las 72 nuevas y las 28 reusadas en la segunda feria.",
+      "Compara el nuevo total de 100 con las 120 hojas iniciales."
+    ],
+    "answer": "Se necesitaron 48 hojas nuevas menos. El uso total bajó en 20 hojas y otras 28 se cubrieron con papel reusado. Los dos aportes explican el ahorro de hojas nuevas.",
+    "research": "Con autorización docente, usa una hoja limpia y sin datos privados por su cara disponible. Registra aparte las hojas nuevas, las reusadas y las que evitaste utilizar con un diseño más breve.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame dos registros de papel nuevo y reusado en eventos comparables. Pídeme calcular la reducción total y distinguirla del ahorro en papel nuevo. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué cantidad disminuyó en 20 unidades?",
+      "options": [
+        "El total de hojas usadas",
+        "Las hojas reusadas",
+        "Las hojas nuevas compradas o entregadas"
+      ],
+      "correct": 0,
+      "explanation": "Se pasa de 120 hojas en total a 100. El número de hojas nuevas baja en 48."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas hojas nuevas se evitaron en la segunda feria respecto de la primera?",
+        "answers": [
+          "48"
+        ],
+        "hint": "Compara las cifras de la primera fila de datos.",
+        "explanation": "120 − 72 = 48 hojas nuevas menos."
+      },
+      {
+        "q": "¿Qué acción se clasifica como reúso?",
+        "options": [
+          "Escribir en la cara libre de una hoja limpia",
+          "Transformar fibras recuperadas para producir papel nuevo",
+          "Imprimir menos páginas al resumir el programa"
+        ],
+        "correct": 0,
+        "explanation": "Usar la misma hoja otra vez prolonga su uso. Las otras medidas corresponden a reducir y reciclar.",
+        "type": "choice",
+        "hint": "Piensa si se conserva el objeto original."
+      }
+    ],
+    "diagram": {
+      "title": "Separar los efectos",
+      "items": [
+        {
+          "label": "Reducción",
+          "detail": "20 hojas menos en total"
+        },
+        {
+          "label": "Reúso",
+          "detail": "28 hojas aprovechadas"
+        },
+        {
+          "label": "Compra evitada",
+          "detail": "48 hojas nuevas menos"
+        }
+      ]
+    },
+    "iconos": [
+      "📄",
+      "🔁",
+      "♻️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Manejo de residuos sólidos en la escuela (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2026/guias/publicacio%CC%81n-mares-dep-legal-2026-09528.pdf"
+      },
+      {
+        "name": "MINAM · Reciclaje y conservación del ambiente (2025)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1168738-minam-el-reciclaje-es-clave-para-conservar-el-ambiente-y-motor-del-desarrollo-sostenible-del-pais"
+      },
+      {
+        "name": "MINEDU · Kit para primaria, Reducir, reusar y reciclar",
+        "url": "https://bibliotecaescolar.minedu.gob.pe/items/92fae058-b1e6-45c2-b57c-b67e1c8f9a73"
+      },
+      {
+        "name": "Minam · Economía circular (2026)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1491472-minam-articula-esfuerzos-publico-privados-para-avanzar-hacia-una-economia-circular"
+      }
+    ]
+  },
+  {
+    "id": "g06psg30",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Del consumo de la comunidad a la acción",
+    "title": "Una feria escolar conectada con el mar peruano",
+    "fig": "esp6 30",
+    "intro": "Aunque una escuela se encuentre lejos del litoral, sus compras pueden relacionarse con recursos pesqueros y con los residuos que se generan al distribuirlos. El IMARPE presenta recursos como la anchoveta, la pota y el aracanto.",
+    "sections": [
+      {
+        "title": "Actores de una cadena",
+        "text": "Las personas dedicadas a la pesca, el transporte, los mercados y el consumo toman decisiones distintas. Las autoridades competentes establecen condiciones para el aprovechamiento. Una ficha de identificación de especies no informa por sí sola sobre las disposiciones vigentes."
+      },
+      {
+        "title": "Una medida al alcance del aula",
+        "text": "Para una feria se puede solicitar a los adultos responsables que consulten información oficial sobre procedencia y comercialización. La clase puede evitar envases innecesarios y revisar la cantidad de descartables por asistente, sin manipular residuos ni productos."
+      }
+    ],
+    "problem": "Un equipo propone verificar el cuidado de los recursos marinos solo con la cantidad de envolturas evitadas. ¿Qué otro aspecto debería investigar?",
+    "steps": [
+      "Relaciona la reducción de envases con la generación de residuos.",
+      "Distingue ese resultado del origen del recurso pesquero.",
+      "Pide a las personas adultas responsables comprobar la procedencia y las orientaciones vigentes."
+    ],
+    "answer": "Reducir envolturas mide una mejora en residuos. Además se debe verificar por medios confiables que las compras respeten las condiciones aplicables a los recursos pesqueros.",
+    "research": "Abre Los recursos pesqueros del Perú en las páginas 3, 4 y 8. Prepara una ficha con el recurso, una pregunta para los responsables de compras y una decisión sobre residuos que pueda asumir el aula.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Propón una feria ficticia con productos del mar. Pídeme separar medidas de consumo responsable, reducción de descartables y verificación de fuentes actualizadas. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué documento sirve mejor para identificar un recurso y conocer su nombre?",
+      "options": [
+        "El número total de envolturas evitadas",
+        "Una ficha del IMARPE",
+        "La lista de asistencia de la feria"
+      ],
+      "correct": 1,
+      "explanation": "El IMARPE proporciona información sobre los recursos pesqueros. La asistencia y los envases responden otras preguntas."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llama el recurso de la página 8 del cuaderno del IMARPE que aparece junto a la anchoveta y la pota en esta ficha?",
+        "answers": [
+          "aracanto",
+          "el aracanto"
+        ],
+        "hint": "Es un alga marina que figura en el índice del cuaderno.",
+        "explanation": "La página 8 de Los recursos pesqueros del Perú presenta el aracanto."
+      },
+      {
+        "q": "Si se redujeron las envolturas, ¿qué resultado se puede comunicar directamente?",
+        "options": [
+          "Se recuperaron todas las poblaciones de peces",
+          "Se usaron menos envolturas en la feria",
+          "Se comprobó la procedencia de cada compra"
+        ],
+        "correct": 1,
+        "explanation": "La práctica observada permite informar sobre residuos. El estado de los recursos necesita indicadores y estudios diferentes.",
+        "type": "choice",
+        "hint": "Ajusta la respuesta a lo que se registró."
+      }
+    ],
+    "diagram": {
+      "title": "Decisiones relacionadas",
+      "items": [
+        {
+          "label": "Litoral",
+          "detail": "Recursos pesqueros"
+        },
+        {
+          "label": "Mercado",
+          "detail": "Consultar procedencia"
+        },
+        {
+          "label": "Escuela",
+          "detail": "Reducir descartables"
+        }
+      ]
+    },
+    "iconos": [
+      "🌊",
+      "🐟",
+      "🛍️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Instituto del Mar del Perú · IMARPE · Los recursos pesqueros del Perú (PDF en biblioteca)",
+        "url": "https://www.imarpe.gob.pe/wp-content/uploads/2025/04/Coloreo-recursos-pesqueros-del-Peru.pdf"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Tiburones y rayas a la vista (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2023/guia-educativa-tiburones-rayas-a-la-vista-2023.pdf"
+      },
+      {
+        "name": "IMARPE · Bosques submarinos de Áncash (2026)",
+        "url": "https://www.gob.pe/institucion/imarpe/noticias/1433338-especies-juegan-rol-fundamental-en-equilibrio-de-los-bosques-submarinos-de-ancash"
+      },
+      {
+        "name": "PRODUCE · Pesca artesanal en el Perú (2026)",
+        "url": "https://www.gob.pe/institucion/produce/noticias/1468776-produce-lidera-dialogo-directo-con-pescadores-de-ancash-y-evalua-medidas-para-reactivar-la-pesca-artesanal"
+      }
+    ]
+  },
+  {
+    "id": "g06psg31",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Del consumo de la comunidad a la acción",
+    "title": "Un recorrido incluye el tiempo de espera",
+    "fig": "esp6 31",
+    "intro": "En un ejercicio de movilidad para una familia de Lima, dos rutas combinan caminata, espera y bus. La duración del trayecto dentro del vehículo es solo una parte del viaje. El cuadro utiliza tiempos simulados.",
+    "sections": [
+      {
+        "title": "Evaluar el trayecto completo",
+        "text": "Suma los minutos de caminata, espera y desplazamiento en bus. La accesibilidad incluye también seguridad vial, costo, frecuencia y posibilidades de viajar para personas con distintas necesidades. Las opciones reales se revisan con adultos responsables."
+      },
+      {
+        "title": "Cuidado del aire y decisiones colectivas",
+        "text": "Las opciones de transporte compartido pueden reducir viajes individuales en automóvil cuando sustituyen esos recorridos. Para comparar emisiones hacen falta datos del combustible, distancia y ocupación. La tabla muestra únicamente tiempos."
+      }
+    ],
+    "problem": "Una persona elige A porque el bus tarda un minuto menos. ¿Cuál ruta requiere menos tiempo desde el inicio hasta la llegada?",
+    "steps": [
+      "Suma en A los 7 minutos a pie, 12 de espera y 17 en bus.",
+      "Suma en B los 9 minutos a pie, 5 de espera y 18 en bus.",
+      "Compara ambos totales y señala qué etapa explica la ventaja."
+    ],
+    "answer": "A requiere 36 minutos. B requiere 32 minutos y ahorra 4 en total gracias a su espera más corta. El tiempo por sí solo no determina cuál es más segura.",
+    "research": "Diseña una tabla ficticia con costo, tiempo y accesibilidad para dos rutas. Explica qué información tendría que revisar un adulto antes de elegir. Evita registrar recorridos reales o domicilios.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Usa dos trayectos ficticios con caminata, espera y transporte público. Pídeme calcular el tiempo completo y decidir qué información falta para comparar seguridad y emisiones. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué diferencia favorece a B pese a su viaje en bus algo más largo?",
+      "options": [
+        "El bus tarda 5 minutos menos",
+        "Espera 7 minutos menos",
+        "Camina 7 minutos menos"
+      ],
+      "correct": 1,
+      "explanation": "En A se espera 12 minutos y en B se esperan 5. Esta diferencia compensa los otros tramos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si la espera de B aumenta 3 minutos y el resto se mantiene, ¿cuántos minutos dura todo el viaje?",
+        "answers": [
+          "35"
+        ],
+        "hint": "Suma el aumento a los 32 minutos de B.",
+        "explanation": "32 + 3 = 35 minutos."
+      },
+      {
+        "q": "¿Qué datos faltan para comparar emisiones por pasajero?",
+        "options": [
+          "El color de los dos buses",
+          "Solo el tiempo que se espera en el paradero",
+          "Distancia, combustible y número de ocupantes"
+        ],
+        "correct": 2,
+        "explanation": "La emisión del viaje y su reparto entre pasajeros dependen de varios factores que no aparecen en la tabla.",
+        "type": "choice",
+        "hint": "Distingue minutos de consumo de combustible."
+      }
+    ],
+    "diagram": {
+      "title": "Tiempo de viaje",
+      "items": [
+        {
+          "label": "Caminata",
+          "detail": "Acceso al transporte"
+        },
+        {
+          "label": "Espera",
+          "detail": "Influye en el total"
+        },
+        {
+          "label": "Bus",
+          "detail": "Un tramo del viaje"
+        }
+      ]
+    },
+    "iconos": [
+      "🚶",
+      "⏱️",
+      "🚌"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MTC · Entornos viales seguros (2026)",
+        "url": "https://www.gob.pe/institucion/mtc/campa%C3%B1as/130605-entornos-viales-seguros"
+      },
+      {
+        "name": "MINAM · Cómo cuidar la calidad del aire (2025)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1222547-minam-con-estas-sencillas-acciones-podemos-contribuir-a-mejorar-la-calidad-del-aire"
+      },
+      {
+        "name": "RENATI y ALICIA · Movilidad y accesibilidad en Lima Metropolitana (2020)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/RENATI_2fd1881eb7bf74a2e37217ad36f1123d?sid=24795823"
+      },
+      {
+        "name": "CONCYTEC · Lineamientos para un plan de movilidad sostenible en la ciudad de Lima",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/RUNF_1f3a155acce18d7fdfda70eff266a9db?sid=24795824"
+      }
+    ]
+  },
+  {
+    "id": "g06psg32",
+    "grade": 6,
+    "subject": "Personal Social",
+    "competency": "Gestiona responsablemente el espacio y el ambiente",
+    "unit": "Del consumo de la comunidad a la acción",
+    "title": "Comprobar una meta ambiental por cada cien asistentes",
+    "fig": "esp6 32",
+    "intro": "El municipio escolar y las familias acuerdan reducir los artículos descartables en sus ferias. Como la asistencia cambia, fijan una meta de hasta 60 artículos por cada 100 asistentes. Los datos de tres ferias son ficticios.",
+    "sections": [
+      {
+        "title": "Un indicador comparable",
+        "text": "El total puede bajar solo porque asistió menos gente. Para comparar, expresa el uso por cada cien personas. Si una feria tuvo cincuenta asistentes, multiplica por dos tanto el número de personas como la cantidad de artículos."
+      },
+      {
+        "title": "Una acción con seguimiento",
+        "text": "Antes de la feria, los organizadores evalúan alternativas durables e higiénicas con apoyo adulto. Durante el evento registran únicamente cantidades entregadas y asistencia total. Al terminar comparan el indicador con la meta y acuerdan una mejora."
+      }
+    ],
+    "problem": "En la segunda feria se entregaron 45 descartables y en la tercera 55. ¿Cuál cumplió mejor la meta al considerar la asistencia?",
+    "steps": [
+      "Conserva el dato de la primera feria, 80 por cada 100 asistentes.",
+      "Convierte 45 por cada 50 en 90 por cada 100.",
+      "Compara 80, 90 y 55 por cada 100 con el máximo de 60."
+    ],
+    "answer": "Solo la tercera feria cumple con 55 por cada 100. Aunque la segunda entregó menos unidades en total, su uso proporcional fue el más alto.",
+    "research": "Acuerda con tu docente una pequeña acción de reducción en el aula. Anota fecha, responsable, cantidad inicial y meta. Revisa el resultado con datos colectivos y sin manipular residuos.",
+    "prompt": "Acompaña a un estudiante de 6.º de primaria del Perú. Dame tres ferias de tamaños distintos y una meta por cada cien asistentes. Pídeme comparar resultados, proponer un ajuste y explicar cómo comprobarlo. Usa español del Perú y casos ficticios. Evita pedir datos privados o salidas de campo. Para decisiones de seguridad remite a adultos responsables y a las orientaciones oficiales vigentes. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Por qué la segunda feria resulta menos favorable que la primera por cada cien asistentes?",
+      "options": [
+        "La segunda tuvo más artículos en total",
+        "La asistencia de la segunda se duplicó",
+        "Pasa de 80 a 90 artículos por cada cien"
+      ],
+      "correct": 2,
+      "explanation": "El total de 45 corresponde a cincuenta asistentes y equivale a noventa por cada cien."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si una nueva feria recibe a 50 personas, ¿cuántos artículos como máximo permitiría la meta de 60 por cada 100?",
+        "answers": [
+          "30"
+        ],
+        "hint": "Hay la mitad de asistentes que en la referencia.",
+        "explanation": "La mitad de 60 es 30. Con cincuenta personas ese es el límite de la meta."
+      },
+      {
+        "q": "¿Qué práctica permite hacer seguimiento sin pedir datos personales?",
+        "options": [
+          "Registrar asistencia total y artículos entregados",
+          "Guardar fotografías de quienes usaron un envase",
+          "Anotar la dirección de cada familia"
+        ],
+        "correct": 0,
+        "explanation": "El cálculo solo requiere las dos cantidades colectivas. Los datos personales son innecesarios.",
+        "type": "choice",
+        "hint": "Busca exactamente las dos cifras del indicador."
+      }
+    ],
+    "diagram": {
+      "title": "Evaluación de una meta",
+      "items": [
+        {
+          "label": "Registro",
+          "detail": "Unidades entregadas"
+        },
+        {
+          "label": "Referencia",
+          "detail": "100 asistentes"
+        },
+        {
+          "label": "Meta",
+          "detail": "Hasta 60 descartables"
+        }
+      ]
+    },
+    "iconos": [
+      "📋",
+      "👥",
+      "📊"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 18 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+      },
+      {
+        "name": "MINEDU · Personal Social de 6.º de primaria (PDF, pág. digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Manejo de residuos sólidos en la escuela (PDF en biblioteca)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2026/guias/publicacio%CC%81n-mares-dep-legal-2026-09528.pdf"
+      },
+      {
+        "name": "MINAM · Manejo de residuos sólidos en el distrito",
+        "url": "https://www.gob.pe/institucion/minam/informes-publicaciones/279520-guia-para-elaborar-el-plan-distrital-de-manejo-de-residuos-solidos"
+      },
+      {
+        "name": "MINAM · Escuela y lonchera con menos residuos (2024)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/914415-con-estas-recomendaciones-el-retorno-de-tus-hijos-a-la-escuela-sera-una-experiencia-ecoamigable"
+      },
+      {
+        "name": "Minam · Economía circular (2026)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1491472-minam-articula-esfuerzos-publico-privados-para-avanzar-hacia-una-economia-circular"
+      }
+    ]
+  }
+]

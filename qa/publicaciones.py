@@ -38,6 +38,11 @@ try:
  assert page.get_by_text('Abrir la ficha · pág. 2',exact=True).count()==1
  assert page.get_by_text('Abrir reverso').count()==0
  screenshot('recorte-memoria')
+ button('Volver');buttonpart('Personajes y vestuario de papel')
+ for rotulo in ('Guía de uso · pág. 27','Personajes · pág. 28','Ropa y accesorios · pág. 29'):
+  assert page.get_by_text(rotulo,exact=True).count()==1,rotulo
+ assert page.get_by_text('Abrir reverso').count()==0
+ screenshot('recorte-pucp')
  button('Volver');button('Origami');buttonpart('Una lúcuma de papel')
  assert page.get_by_text('Abrir la ficha · pág. 19',exact=True).count()==1
  assert page.get_by_text('Abrir la ficha · pág. 20',exact=True).count()==1
@@ -74,7 +79,7 @@ try:
  screenshot('flor-curso')
  button('Inicio');buttonpart('Matemática');click('details.projects > summary')
  buttonpart('La feria de Kantu')
- screenshot('feria');button('A diez');screenshot('feria-diez')
+ screenshot('feria-kantu');button('A diez');screenshot('feria-diez')
  assert not errors,errors
  print('Verificadas',dict(Counter(x['type'] for x in d)))
 finally:

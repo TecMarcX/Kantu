@@ -73,6 +73,42 @@ class SVG:
  def out(self):return '<svg xmlns="http://www.w3.org/2000/svg" width="720" height="344" viewBox="0 0 720 344">'+''.join(self.it)+'</svg>'
 def sizeoffset(sz):return sz*.33
 def math1(d,fig):
+ if fig.startswith('tic6 '):
+  from tic_sexto import tic6
+  return tic6(fig.split()[1])
+ if fig.startswith('juego6 '):
+  from juego_sexto import juego6
+  return juego6(fig.split()[1])
+ if fig.startswith('mot6 '):
+  from movimiento_sexto import mot6
+  return mot6(fig.split()[1])
+ if fig.startswith('ar6 '):
+  from arte_sexto import ar6
+  return ar6(fig.split()[1])
+ if fig.startswith('esp6 '):
+  from espacio_ambiental_sexto import esp6
+  return esp6(fig.split()[1])
+ if fig.startswith('tierra6 '):
+  from tierra_sexto import tierra6
+  return tierra6(fig.split()[1])
+ if fig.startswith('vida6 '):
+  from vida_sexto import vida6
+  return vida6(fig.split()[1])
+ if fig.startswith('tec6 '):
+  from tecnologia_sexto import tec6
+  return tec6(fig.split()[1])
+ if fig.startswith("cant6 "):
+  from cantidad_sexto import cantidad6
+  return cantidad6(fig)
+ if fig.startswith('reg6 '):
+  from regularidad_sexto import regularidad6
+  return regularidad6(fig.split()[1])
+ if fig.startswith('datos6 '):
+  from datos_sexto import datos6
+  return datos6(fig)
+ if fig.startswith('geo6 '):
+  from espacio_sexto import geo6
+  return geo6(fig.split()[1])
  if fig.startswith('tic5 '):
   from tic_quinto import tic5
   return tic5(fig.split()[1])

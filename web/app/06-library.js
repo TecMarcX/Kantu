@@ -12,9 +12,10 @@ function vistaBiblioteca(){
  const fotos=D.photos.slice(0,8),destacados=fotos.find(a=>a.id==='p013')||fotos[0];
  return {bar:barraPrincipal('Biblioteca'),body:`
  ${crearBoton(crearIcono('search',20)+'Buscar temas, libros y preguntas',()=>mostrar('search'),'search-pseudo')}
- ${destacados?crearBoton(`<img src="${destacados.image}" alt=""><span class="over"><span>${crearIcono('images',18)} ${D.photos.length} imágenes</span><b>Atlas del Perú</b></span><i>${crearIcono('chevron-right',24)}</i>`,()=>mostrar('photos'),'atlas-hero'):''}
+ ${destacados?crearBoton(`<img src="${destacados.image}" alt=""><span class="over"><span>${crearIcono('images',18)} ${D.photos.length} imágenes</span><b>Atlas escolar</b></span><i>${crearIcono('chevron-right',24)}</i>`,()=>mostrar('photos'),'atlas-hero'):''}
  <div class="carry">${filaConEnlace('Láminas e ilustraciones','Ver publicaciones y materiales de dos caras','images',()=>mostrar('printed'))}</div>
  <div class="carry">${filaConEnlace('Biblioteca del Perú',contar(D.shelf.length,'documento')+' · Consultar y administrar descargas','book-marked',()=>mostrar('shelf'))}</div>
+ <div class="carry">${enlaceGlosario(6)}</div>
  ${encabezado('Para estudiar sin conexión')}
  <div class="lib-tiles">
  ${tarjetaBiblioteca('Esquemas',contar(lecciones.length,'tema'),'images','schoolGallery','#237e7d',{zone:'C',grade:S.grade})}
@@ -155,14 +156,14 @@ function tarjetaFoto(d){
  return crearBoton(`<img loading="lazy" src="${escapar(d.image)}" alt=""><b>${escapar(d.title)}</b><small>${escapar(d.location||d.area)}</small>`,()=>abrirRecurso(d.id),'preview-card');
 }
 function vistaFotos(){
- return {bar:barraInterior('Atlas del Perú'),body:grillaRecursos(D.photos,'Lugar, especie o personaje','area',null,tarjetaFoto)};
+ return {bar:barraInterior('Atlas escolar'),body:grillaRecursos(D.photos,'Lugar, especie, personaje o planeta','area',null,tarjetaFoto)};
 }
 function vistaFoto(){
  const d=db.get(vistaActual.id);
  const derechos=d.license==='Public domain'?'Dominio público':d.license;
  const autor=d.attribution||d.author;
  const cadena=[d.title,d.intro,d.look,d.challenge].join('. ');
- return {bar:barraInterior('Atlas del Perú',botonGuardar(d.id)),cls:'article',body:`
+ return {bar:barraInterior('Atlas escolar',botonGuardar(d.id)),cls:'article',body:`
  <div class="line read-meta">${crearEtiqueta(d.area)}${controlLectura(cadena)}</div>
  <h1 class="title">${escapar(d.title)}</h1>
  ${d.location?`<p class="small muted">${crearIcono('map-pin',16)} ${escapar(d.location)}</p>`:''}
@@ -171,6 +172,7 @@ function vistaFoto(){
  <p class="lead">${escapar(d.intro)}</p>${encabezado('Observa y compara')}<p>${escapar(d.look)}</p>
  ${aviso('<b>En tu cuaderno</b><br>'+escapar(d.challenge),'notebook-pen','idea')}
  ${d.sourcePE?enlaceExterno(d.sourcePE.name,d.sourcePE.url):''}
+ ${d.consulta?enlaceExterno(d.consulta.name,d.consulta.url):''}
  ${enlaceExterno('Ficha y créditos de la imagen',d.source)}
  ${d.licurl?enlaceExterno(derechos,d.licurl.replace(/^http:/,'https:')):''}
  ${parejaDeFoto(d)?filaConEnlace('Comparar dos imágenes','Ver junto a '+parejaDeFoto(d).title,'images',()=>mostrar('comparePhotos',{id:d.id,second:parejaDeFoto(d).id,zone:vistaActual.zone})):''}

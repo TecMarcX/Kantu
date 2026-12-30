@@ -204,6 +204,10 @@ public final class MainActivity extends KantuActivity {
             if(!allowed(path)||title==null||title.length()>256)return;
             runOnUiThread(()->saveAsset(path,title));
         }
+        @JavascriptInterface public void informe(String pdf){
+            if(pdf==null||pdf.length()>116000||!pdf.startsWith("JVBERi0"))return;
+            runOnUiThread(()->save(null,pdf,"Mi avance en Kantu",".pdf","application/pdf"));
+        }
         @JavascriptInterface public void art(String png){
             if(png==null||png.length()>116000||!png.startsWith("iVBORw0KGgo"))return;
             runOnUiThread(()->save(null,png,"Mi diseño de Kantu",".png","image/png"));

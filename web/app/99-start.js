@@ -1,7 +1,9 @@
 const paginas={
+ glosario:listaGlosario,termino:detalleTermino,practicarPalabras:retoGlosario,
+ metaSemanal:vistaMetaSemanal,informe:vistaInforme,
  dictado:tallerDictado,
  escritura:tallerEscrito,escritos:misEscritos,
- chasqui:tallerChasqui,ahorro:tallerAhorro,
+ chasqui:tallerChasqui,ahorro:tallerAhorro,porcentajes:tallerPorcentajes,
  comparePhotos:compararFotos,recall:vistaRepaso,
  paper:pruebaEnHoja,paperResult:resultadoEnHoja,becas:vistaBecas,
  strips:tallerFracciones,abacus:tallerCanjes,shelf:estantePeru,volume:vistaPublicacion,patterns:tallerPatrones,words:vistaPalabras,printed:vistaLaminas,singlePrint:vistaLamina,mathPlay:vistaFeria,home:vistaInicio,library:vistaBiblioteca,practice:vistaPractica,progress:vistaAvance,schools:listaUniversidades,majors:listaCarreras,allCourses:listaCursos,school:detalleUniversidad,major:detalleCarrera,course:vistaCurso,schoolGallery:galeriaCurso,lesson:vistaLeccion,question:vistaPregunta,related:vistaRelacionados,bank:vistaBanco,questions:preguntasDelTema,

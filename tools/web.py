@@ -14,6 +14,8 @@ content={
  'paths':'peru/rutas','pdfindex':'peru/pdfindex','experiments':'peru/experimentos','printed':'peru/laminas','downloads':'peru/descargas'
 }
 data={k:load(Path('content')/(p+'.json')) for k,p in content.items()}
+from glosario import glosario
+data["glosario"]=glosario(data["photos"])
 from colecciones import attach
 attach(data,out)
 for movie in data['videos']:
@@ -71,5 +73,5 @@ subprocess.run(['node_modules/.bin/esbuild','tmp/bundle.js','--outfile=out/asset
 (out/'app.css').write_text('\n'.join(f.read_text() for f in sorted(Path('web/styles').glob('*.css'))))
 shutil.copy2('web/index.html',out/'index.html')
 for folder in ['art','fonts','media']:
-    shutil.copytree('web/'+folder,out/folder,dirs_exist_ok=True)
+    if (base/'web'/folder).is_dir():shutil.copytree('web/'+folder,out/folder,dirs_exist_ok=True)
 shutil.copy2('node_modules/lucide-static/LICENSE',out/'fonts/Lucide-LICENSE.txt')

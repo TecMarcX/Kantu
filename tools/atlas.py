@@ -2,6 +2,7 @@ from catalog import *
 import hashlib
 data={int(v['id'][1:]):v for v in rd(PERU/'creditos_atlas.json')}
 ref={
+'Espacio':('IGP · Radio Observatorio de Jicamarca','https://www.igp.gob.pe/observatorios/radio-observatorio-jicamarca/','Dibuja dos rasgos visibles y formula una pregunta que la imagen sola no permita responder. Averigua con qué instrumento se obtuvo y qué se investiga con el radar de Jicamarca en el Perú.'),
 'Patrimonio':('Ministerio de Cultura · Visitas virtuales','https://visitavirtual.cultura.pe/','Traza una vista sencilla del conjunto. Señala un detalle que puedas documentar y formula una hipótesis sobre su función. Busca una fuente para comprobarla.'),
 'Tradiciones':('Museos del Perú · Ministerio de Cultura','https://museos.cultura.pe/','Elabora una cédula de museo con el nombre, procedencia, materiales y uso del objeto o de la expresión cultural. Distingue lo que ves de lo que debas investigar.'),
 'Paisajes':('Sernanp · Áreas naturales del Perú','https://visitaareasnaturales.sernanp.gob.pe/','Localiza la zona en un mapa del Perú. Describe dos elementos del paisaje y averigua un cambio que pueda ocurrir entre las épocas de lluvia y sequía.'),
@@ -24,6 +25,9 @@ for row in (PERU/'atlas.txt').read_text().splitlines():
   photo['author']=photo['author'].split('provided.')[1].split(' assumed')[0].strip()+' (atribución de la ficha)'
  label,url,task=ref[area]
  res.append({**photo,'title':title,'location':place,'area':area,'intro':fact,'look':look,'challenge':task,'sourcePE':dict(name=label,url=url),'keys':[title]+(keys[0].split('~') if keys else [])})
+ if area=='Espacio':
+  cosmos=int(ix) in {823,825,827,831,832,848,850,851,857}
+  res[-1]['consulta']={'name':'NASA Ciencia · '+('Universo' if cosmos else 'Sistema solar'),'url':'https://ciencia.nasa.gov/'+('universo' if cosmos else 'sistema-solar')+'/'}
 assert len(set(t['id'] for t in res))==len(res)
 savej(PERU/'atlas.json',res)
 print(len(res),'publicaciones del atlas')

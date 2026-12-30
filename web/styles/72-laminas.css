@@ -10,3 +10,8 @@
 body[data-page=singlePrint] .solid.wide+.outline.wide,body[data-page=singlePrint] .outline.wide+.outline.wide{margin-top:8px}
 body[data-page=singlePrint] .muestra-lamina+.print-pair .print-front,body[data-page=singlePrint] .muestra-lamina+.print-pair .print-back{padding:10px 6px;min-height:64px}
 body[data-page=singlePrint] .muestra-lamina+.print-pair svg{display:none}
+
+.muestra-lamina .preparar-hoja{display:none}
+.muestra-lamina.preparando .preparar-hoja{height:43vh;display:flex;gap:10px;align-items:center;justify-content:center;flex-direction:column;background:var(--bg);color:var(--accent);font-size:.9rem;font-weight:650}
+.muestra-lamina.preparando .ver-lamina img{height:0}
+.muestra-lamina .ver-lamina[hidden]{display:none}

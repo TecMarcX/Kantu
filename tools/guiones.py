@@ -17,6 +17,11 @@ def audiofree(raw,prefix):
   if src.startswith('http'):v['sources']=[dict(name='Material de consulta',url=src)]
   for line in lines[1:]:
    if not line.strip():continue
+   if line.startswith('+'):
+    nombre,url=line[1:].split('|')
+    assert nombre and url.startswith('https://') and ' ' not in url
+    v.setdefault('sources',[]).append(dict(name=nombre,url=url))
+    continue
    name,say,method,*args=line.split('|')
    if method not in ['cards','label','syll']:args=[int(a) if a.isdigit() else a for a in args]
    assert len(name)<65 and len(say)<=177,(name,len(say))

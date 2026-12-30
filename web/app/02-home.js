@@ -94,7 +94,7 @@ function vistaInicio(){
  if(z==='C'){
     adicional=`<div class="home-start">${portadaInicio()}${tarjetaContinuar(z)}${selectorDeGrado()}</div><section class="home-list">${encabezado('Mis cursos',crearBoton('Ver esquemas'+crearIcono('chevron-right',16),()=>mostrar('schoolGallery',{grade:S.grade,zone:'C'}),'plain link-action'))}${estadoGrado(S.grade)}${cursosColegio()}${cursosOpcionales()}
     ${encabezado('Para descubrir')}
-    <div class="lines">${filaConEnlace('Atlas del Perú','Patrimonio, paisajes y biodiversidad','map',()=>mostrar('photos'))}
+    <div class="lines">${filaConEnlace('Atlas escolar','Perú, naturaleza y espacio','map',()=>mostrar('photos'))}
     ${filaConEnlace('Lecturas peruanas','Relatos, autores y actividades','book-open',()=>mostrar('readings'))}
     ${filaConEnlace('Videoclases','Ejemplos en movimiento para practicar','clapperboard',()=>mostrar('videos',{filter:'C'}))}
     ${filaConEnlace('Bibliotecas y recursos','Fuentes del Perú en línea','globe',()=>mostrar('links',{filter:'C'}))}</div></section>`;
@@ -207,13 +207,16 @@ function filaTema(d,n){
 }
 function recursosDelCurso(g,t,z){
  let especiales=enlaceRepaso(z,g,t);
+ if(z==='C'&&t!=='Inglés')especiales+=enlaceMeta(g,t);
  if(z==='C'&&(t==='Competencias transversales'||g>=2&&t==='Matemática'))especiales+=enlaceRuta(g);
  if(z==='C'&&g>=4&&(t==='Personal Social'||t==='Ciencias Sociales'||t==='Matemática'))especiales+=enlaceAhorro(g);
+ if(z==='C'&&g>=6&&t==='Matemática')especiales+=enlaceDescuentos(g);
  if(z==='C'&&g>=4&&t==='Matemática')especiales+=filaConEnlace('Tiras de fracciones','Compara, suma y resta con tiras de color','ruler',()=>mostrar('strips',{grade:g,zone:'C'}));
  if(z==='C'&&g>=2&&g<=6&&t==='Matemática')especiales+=filaConEnlace('Tablero de canjes','Arma números, agrupa y resta','blocks',()=>mostrar('abacus',{grade:g,zone:'C'}));
  if(z==='C'&&temasDelCurso(z,g,t).some(d=>laminasDelTema(d).length))especiales+=filaConEnlace('Láminas e ilustraciones','Material publicado para este curso','images',()=>mostrar('printed',{subject:t}));
  if(z==='C'&&(t==='Arte y Cultura'||g<=4&&t==='Matemática'))especiales+=filaConEnlace('Taller de patrones','Pinta, refleja y guarda tu dibujo','palette',()=>mostrar('patterns',{zone:'C'}));
  if(z==='C'&&D.shelf.some(o=>o.zone==='C'&&o.group!=='Currículo y orientación'&&correspondeAlCurso(o,g,t)))especiales+=filaConEnlace('Documentos del Perú','Cuadernos y publicaciones para este curso','book-marked',()=>mostrar('shelf',{filter:'C',subject:t,grade:g}));
+ if(z==='C'&&g<=6&&t!=='Inglés')especiales+=glosarioPorCurso(t,g);
  if(z==='C'&&t==='Inglés')especiales+=filaConEnlace('Mi vocabulario','Tarjetas con pronunciación y práctica','languages',()=>mostrar('words',{zone:'C'}));
  if(z==='C'&&g===1&&t==='Matemática'){
    especiales+=filaConEnlace('La feria de Kantu','Cuenta y calcula con frutas','shopping-basket',()=>mostrar('mathPlay',{zone:'C'}));

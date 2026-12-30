@@ -195,7 +195,7 @@ abstract class KantuActivity extends Activity {
         String safe=title.replaceAll("[^0-9a-zA-ZáéíóúÁÉÍÓÚñÑüÜ ._-]"," ").trim();
         if(safe.isEmpty())safe="Kantu";
         if(safe.length()>80)safe=safe.substring(0,80);
-        exportAsset=asset;exportText=text;drawing=text!=null&&"image/png".equals(type);
+        exportAsset=asset;exportText=text;drawing=text!=null&&("image/png".equals(type)||"application/pdf".equals(type));
         Intent file=new Intent(Intent.ACTION_CREATE_DOCUMENT).setType(type)
             .addCategory(Intent.CATEGORY_OPENABLE).putExtra(Intent.EXTRA_TITLE,safe+ext);
         try {startActivityForResult(file,SAVE_FILE);}

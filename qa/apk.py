@@ -5,7 +5,7 @@ from collections import Counter
 base=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(base/'tools'))
 from indice_inicial import desplegar
-path=Path(sys.argv[1]) if len(sys.argv)>1 else base/'dist/Kantu-Peru.apk'
+path=Path(sys.argv[1]) if len(sys.argv)>1 else base/'dist/Kantu.apk'
 strict='--final' in sys.argv
 def check(url):
  assert re.fullmatch(r'(?:(?:http|https)://)\S+',url),url
@@ -73,12 +73,46 @@ with zipfile.ZipFile(path) as z:
   assert all(0<=p[2]<=p[0]<=form['last'] and 0<=p[1]<1000 for p in form['points'])
  for v in data['vocab']:
   for w in v['items']:asset(w['image'])
+ # Esta parte valida el inventario publicado desde el archivo terminado.
+ if strict or '--primaria' in sys.argv:
+  from materiales import leer_indice
+  materiales=leer_indice()
+  for nombre,(cantidad,suma) in materiales.items():
+   clave=asset(nombre)
+   assert files[clave].file_size==cantidad,(clave,'tamaño')
+   with z.open(clave) as entrada:
+    assert hashlib.file_digest(entrada,'sha256').hexdigest()==suma,(clave,'huella')
+  print(len(materiales),'materiales del inventario comprobados en el APK')
+  assert len(data['glosario'])>=168
+  imagenes={d['id']for d in data['photos']}
+  for t in data['glosario']:
+   assert t['ejemplo'].count('_')==1 and t['palabra'] and t['definicion'],t
+   if 'imagen' in t:assert t['imagen'] in imagenes,t['clave']
+  for g in range(1,12 if strict else 7):
+   t=[d for d in data['school'] if d['grade']==g]
+   por_competencia=Counter(d['competency']for d in t)
+   eje='primary' if g<7 else 'secondary'
+   definiciones={f['competency']:f[eje]for f in data['standards']if f.get(eje)}
+   assert set(por_competencia)==set(definiciones),(g,'competencias',set(definiciones)^set(por_competencia))
+   for d in t:
+    assert definiciones[d['competency']]==d['subject'],(d['id'],d['subject'])
+    assert len(d['steps'])>=2 and len(d['sections'])>=2 and len(d['sources'])>=2,d['id']
+    assert len(d['_tests'])==1+len(d['extras']),d['id']
+   assert len({(d['subject'],d['title'])for d in t})==len(t),(g,'tema duplicado en curso')
+  primaria=[t for t in data['school']if t['grade']<=6]
+  for atributo in ['title','intro','problem','research','prompt']:
+   unicos=Counter(t[atributo].strip() for t in primaria)
+   repetidos=[k[:110] for k,n in unicos.items() if n>1]
+   assert not repetidos,(atributo,repetidos[:3])
+  print('Primaria',len(primaria),'temas,',sum(len(d['_tests']) for d in primaria),'preguntas,',len({(d['grade'],d['subject'])for d in primaria}),'combinaciones de curso y grado')
+  assert all(not f.startswith(('tmp/','.secrets/')) and not f.endswith(('.jks','.p12','.pass','.pem','.keystore','.part','.tmp.mp4')) for f in files)
+
  totals={}
  for g in range(1,12):
   a=[d for d in data['school'] if d['grade']==g]
   c=Counter(d['subject'] for d in a)
   totals[g]=dict(c)
-  if strict:assert min(c.values())>=20 and len(c)>=(10 if g<=6 else 12),(g,c)
+  if strict or ('--primaria' in sys.argv and g<=6):assert min(c.values())>=20 and len(c)>=(10 if g<=6 else 12),(g,c)
   print(g,len(a),sum(1+len(d['extras']) for d in a),dict(c))
  if strict:
   for m in data['majors']:assert not set(m['courses'])-set(v['subject'] for v in data['college']),m['name']

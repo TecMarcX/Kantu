@@ -1,0 +1,4021 @@
+[
+  {
+    "id": "g06cti01",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Hipótesis y controles en modelos",
+    "title": "El ancho del depósito y la presión del agua",
+    "intro": "Separa dos posibles causas comparando pares de mediciones en un simulador.",
+    "sections": [
+      {
+        "title": "Dos explicaciones para una lectura",
+        "text": "Un equipo piensa que un depósito más ancho produce mayor presión en cualquier punto. Otro propone que, con la misma agua en reposo y la misma presión del aire, importa la profundidad bajo la superficie. La tabla presenta valores redondeados de un modelo escolar. Se mide la presión que añade el agua, en kilopascales (kPa)."
+      },
+      {
+        "title": "Qué cambiar y qué mantener",
+        "text": "Para investigar el ancho, compara depósitos de distinta anchura a la misma profundidad. Para investigar la profundidad, conserva el mismo depósito y cambia el nivel del sensor virtual. Se trata de dos comparaciones diferentes con los mismos datos."
+      }
+    ],
+    "problem": "¿Qué hipótesis explica mejor las mediciones a 1, 2 y 3 metros bajo la superficie?",
+    "steps": [
+      "A un metro ambos depósitos registran cerca de 10 kPa.",
+      "A dos metros los dos registran cerca de 20 kPa y a tres, 30 kPa.",
+      "Al aumentar la profundidad en un metro se añaden unos 10 kPa. Al cambiar solo el ancho no cambia la lectura registrada."
+    ],
+    "answer": "En este modelo, la presión añadida por el agua aumenta con la profundidad. El cambio de ancho por sí solo no produjo una diferencia apreciable.",
+    "research": "En papel, propón una fila para 4 m si se conserva la pauta redondeada. Identifica la predicción con una marca distinta de las mediciones del ejemplo.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Dame registros simulados de presión en dos depósitos a varias profundidades. Pídeme elegir pares que permitan investigar una sola variable y separar las predicciones. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué comparación sirve para estudiar solo la influencia del ancho?",
+      "options": [
+        "El angosto a 1 m y a 3 m",
+        "Los dos depósitos a 2 m",
+        "El ancho a 3 m y el angosto a 1 m"
+      ],
+      "correct": 1,
+      "explanation": "Al mantener la profundidad en 2 m, cambia únicamente el ancho de los depósitos del modelo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos kPa más registra el depósito angosto a 3 m que a 1 m en el modelo?",
+        "answers": [
+          "20"
+        ],
+        "hint": "Compara las lecturas de 30 y 10 kPa.",
+        "explanation": "30 − 10 = 20 kPa de diferencia."
+      },
+      {
+        "type": "choice",
+        "hint": "La tabla da la presión añadida por el agua.",
+        "q": "¿Qué dato adicional conviene exigir antes de comparar con otro simulador?",
+        "options": [
+          "Si las cifras incluyen también la presión del aire",
+          "El nombre elegido para la fila",
+          "El color del dibujo del depósito"
+        ],
+        "correct": 0,
+        "explanation": "Una lectura que incluye el aire tiene otra referencia. Primero hay que igualar lo que miden ambas tablas."
+      }
+    ],
+    "diagram": {
+      "title": "Dos posibles causas",
+      "items": [
+        {
+          "label": "Profundidad",
+          "detail": "Se compara desde la superficie."
+        },
+        {
+          "label": "Agua",
+          "detail": "El líquido es el mismo."
+        },
+        {
+          "label": "Registro",
+          "detail": "Los pares coinciden a igual profundidad."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Bajo presión",
+        "url": "https://phet.colorado.edu/es/simulations/under-pressure"
+      }
+    ],
+    "icono": "💧",
+    "iconos": [
+      "📏",
+      "🧪",
+      "📊"
+    ],
+    "table": {
+      "caption": "Modelo de agua en reposo · Presión añadida (kPa)",
+      "headers": [
+        "Profundidad",
+        "Angosto",
+        "Ancho"
+      ],
+      "rows": [
+        [
+          "1 m",
+          "10",
+          "10"
+        ],
+        [
+          "2 m",
+          "20",
+          "20"
+        ],
+        [
+          "3 m",
+          "30",
+          "30"
+        ]
+      ]
+    },
+    "fig": "datos6 dobles 5 Presión_del_agua_a_tres_profundidades_(kPa) Profundidad~Angosto~Ancho 1_m~10~10 2_m~20~20 3_m~30~30"
+  },
+  {
+    "id": "g06cti02",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Hipótesis y controles en modelos",
+    "title": "El envase oculta una proporción directa",
+    "intro": "Revisa si la masa de un mismo material aumenta en proporción a su volumen cuando la balanza incluye el recipiente.",
+    "sections": [
+      {
+        "title": "Una aparente contradicción",
+        "text": "En una balanza virtual se pesan cantidades distintas del mismo líquido a temperatura constante. El recipiente vacío pesa 20 g. Con 25 mililitros (mL), el conjunto marca 40 g. Con 50 mL marca 60 g. Una estudiante duda de que el doble de volumen contenga el doble de masa de líquido."
+      },
+      {
+        "title": "Descontar el recipiente",
+        "text": "La tara es la masa del envase vacío. Resta la tara a cada lectura para obtener la masa del contenido. Si dos cantidades varían en proporción directa, al duplicar una se duplica la otra y el cociente entre ellas permanece igual."
+      }
+    ],
+    "problem": "¿Los datos del líquido apoyan una relación de proporcionalidad directa?",
+    "steps": [
+      "Descuenta 20 g de 40, 60 y 80. Quedan 20, 40 y 60 g de líquido.",
+      "Compara esas masas con los volúmenes 25, 50 y 75 mL. Los dos últimos multiplican el primero por dos y por tres.",
+      "Comprueba con el cociente. 20/25, 40/50 y 60/75 valen 0,8 gramos por mililitro."
+    ],
+    "answer": "Los tres pares apoyan la proporcionalidad entre volumen y masa del líquido estudiado. La masa fija del envase ocultaba esa relación en la pantalla.",
+    "research": "Prepara una tabla para otro envase de 35 g con las mismas tres porciones. Indica qué columna cambiará y cuál seguirá igual.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Inventa pesajes simulados de cantidades de un mismo material dentro de un recipiente. Pídeme descontar la tara antes de investigar si hay proporcionalidad. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué pareja corresponde al contenido sin incluir el envase?",
+      "options": [
+        "50 mL y 60 g",
+        "25 mL y 40 g",
+        "50 mL y 40 g"
+      ],
+      "correct": 2,
+      "explanation": "Para 50 mL la pantalla marca 60 g. Se descuentan 20 g del recipiente y quedan 40 g."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se mantuviera la relación y se colocaran 100 mL en el mismo envase de 20 g, ¿cuántos gramos marcaría la balanza en total?",
+        "answers": [
+          "100"
+        ],
+        "hint": "Calcula la masa de cuatro porciones de 25 mL y añade la tara.",
+        "explanation": "El líquido aportaría 4 × 20 = 80 g y el envase 20 g. En total marcaría 100 g."
+      },
+      {
+        "type": "choice",
+        "hint": "La corrección debe corresponder a cada lectura.",
+        "q": "Si cada lectura usara un recipiente distinto, ¿qué habría que registrar?",
+        "options": [
+          "Solo el volumen mayor",
+          "La tara de cada recipiente",
+          "La media de las etiquetas de los recipientes"
+        ],
+        "correct": 1,
+        "explanation": "Una misma resta solo sirve si todos los envases aportan la misma masa."
+      }
+    ],
+    "diagram": {
+      "title": "La masa que interesa",
+      "items": [
+        {
+          "label": "Envase",
+          "detail": "Vacío marca 20 g."
+        },
+        {
+          "label": "Resta",
+          "detail": "Se descuenta la misma tara."
+        },
+        {
+          "label": "Proporción",
+          "detail": "La masa del líquido sigue al volumen."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Densidad",
+        "url": "https://phet.colorado.edu/es/simulations/density"
+      }
+    ],
+    "icono": "⚖️",
+    "iconos": [
+      "🥛",
+      "➖",
+      "📐"
+    ],
+    "table": {
+      "caption": "Balanza virtual con el mismo recipiente",
+      "headers": [
+        "Volumen (mL)",
+        "Lectura (g)",
+        "Líquido (g)"
+      ],
+      "rows": [
+        [
+          "0",
+          "20",
+          "0"
+        ],
+        [
+          "25",
+          "40",
+          "20"
+        ],
+        [
+          "50",
+          "60",
+          "40"
+        ],
+        [
+          "75",
+          "80",
+          "60"
+        ]
+      ]
+    },
+    "fig": "datos6 dobles 20 Masa_total_y_masa_del_líquido_en_gramos Volumen_(mL)~Lectura_(g)~Líquido_(g) 0~20~0 25~40~20 50~60~40 75~80~60"
+  },
+  {
+    "id": "g06cti03",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Hipótesis y controles en modelos",
+    "title": "Al duplicar el espacio de un gas virtual",
+    "intro": "Contrasta una predicción de proporcionalidad directa con otra que relaciona aumentos y disminuciones.",
+    "sections": [
+      {
+        "title": "Un recipiente en pantalla",
+        "text": "Un modelo ideal contiene siempre la misma cantidad de gas a temperatura constante. La pantalla permite observar el volumen, en litros (L), y la presión total del gas, en kilopascales (kPa). Un grupo predice que al duplicar el espacio también se duplicará la presión. Otro espera que se reduzca a la mitad. El análisis utiliza exclusivamente datos simulados."
+      },
+      {
+        "title": "Comparar cambios equivalentes",
+        "text": "Busca parejas de filas donde el volumen se duplique. En un modelo de partículas, al disponer de más espacio y mantener la temperatura, las partículas chocan con menor frecuencia por unidad de superficie de la pared. La presión disminuye."
+      }
+    ],
+    "problem": "¿Qué predicción se ajusta a las dos duplicaciones de la tabla?",
+    "steps": [
+      "De 2 a 4 L se duplica el volumen y la presión baja de 120 a 60 kPa.",
+      "De 4 a 8 L se duplica otra vez y la presión pasa de 60 a 30 kPa.",
+      "Comprueba que 60 es la mitad de 120 y 30 es la mitad de 60."
+    ],
+    "answer": "El segundo grupo acierta para este modelo. Al duplicar el volumen se reduce a la mitad la presión si se mantienen la temperatura y la cantidad de gas.",
+    "research": "Multiplica en papel el volumen por la presión en cada fila. Explica qué se conserva en estos datos y por qué habría que revisar la relación si cambiara la temperatura.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Dame una tabla inventada de un gas ideal en una simulación con temperatura fija. Pídeme contrastar dos predicciones sobre el efecto de duplicar el volumen. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué condición debe mantenerse para interpretar la segunda comparación del mismo modo que la primera?",
+      "options": [
+        "La temperatura y la cantidad de gas",
+        "El volumen y el tamaño del dibujo",
+        "La presión y el volumen"
+      ],
+      "correct": 0,
+      "explanation": "La presión responde al cambio de volumen. Deben conservarse las otras condiciones relevantes."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si el patrón ideal continuara hasta 16 L, ¿qué presión se esperaría en kPa?",
+        "answers": [
+          "15"
+        ],
+        "hint": "El último cambio sería otra duplicación de volumen.",
+        "explanation": "Al pasar de 8 a 16 L se espera la mitad de 30, es decir, 15 kPa."
+      },
+      {
+        "type": "choice",
+        "hint": "Calcula la diferencia entre 60 y 30.",
+        "q": "¿Por qué decir que la presión «baja siempre 60 kPa» es incorrecto?",
+        "options": [
+          "La primera presión fue de 60 kPa.",
+          "Las dos disminuciones tienen la misma cantidad de kPa.",
+          "La segunda disminución es de 30 kPa."
+        ],
+        "correct": 2,
+        "explanation": "Se conserva la razón de un medio en cada duplicación. Las diferencias absolutas son 60 y 30 kPa."
+      }
+    ],
+    "diagram": {
+      "title": "Un modelo de gas",
+      "items": [
+        {
+          "label": "Espacio",
+          "detail": "Pasa de 2 a 4 y a 8 L."
+        },
+        {
+          "label": "Temperatura",
+          "detail": "Se mantiene fija."
+        },
+        {
+          "label": "Presión",
+          "detail": "Disminuye a la mitad en cada paso."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Propiedades de los Gases",
+        "url": "https://phet.colorado.edu/es/simulations/gas-properties"
+      }
+    ],
+    "icono": "🎈",
+    "iconos": [
+      "↔️",
+      "🌡️",
+      "🧮"
+    ],
+    "table": {
+      "caption": "Gas ideal en pantalla · Datos simulados",
+      "headers": [
+        "Volumen (L)",
+        "Presión (kPa)"
+      ],
+      "rows": [
+        [
+          "2",
+          "120"
+        ],
+        [
+          "4",
+          "60"
+        ],
+        [
+          "8",
+          "30"
+        ]
+      ]
+    },
+    "fig": "datos6 tabla 0 En_cada_fila_se_duplica_el_volumen_anterior Volumen_(L)~Presión_(kPa) 2~120 4~60 8~30"
+  },
+  {
+    "id": "g06cti04",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Hipótesis y controles en modelos",
+    "title": "¿El flujo se mantiene igual durante todo el registro?",
+    "intro": "Evalúa la constancia de un caudal con intervalos iguales y un registro acumulado.",
+    "sections": [
+      {
+        "title": "Una fuente virtual en una plaza",
+        "text": "En un modelo escolar se anota cada dos segundos cuántos mililitros han llegado en total a un recipiente. La pregunta es si la fuente entrega la misma cantidad de agua por segundo durante los ocho segundos de observación. No se desperdicia agua real."
+      },
+      {
+        "title": "Cómo encontrar el caudal",
+        "text": "El caudal es el volumen que pasa durante una unidad de tiempo. Para investigar un intervalo, calcula primero cuánto líquido se añadió en ese tramo. Divide esa diferencia entre la duración. Un total creciente también puede ocultar una disminución del caudal."
+      }
+    ],
+    "problem": "¿Qué momento del registro contradice la hipótesis de caudal constante?",
+    "steps": [
+      "En los dos primeros tramos se añaden 60 mL cada dos segundos. El caudal medio de cada tramo es 30 mL por segundo.",
+      "De 4 a 6 s se añaden 160 − 120 = 40 mL. De 6 a 8 s se añaden 200 − 160 = 40 mL.",
+      "En cada tramo final el caudal medio es 40 ÷ 2 = 20 mL por segundo."
+    ],
+    "answer": "Desde el tramo de 4 a 6 segundos se registra un caudal medio menor. El volumen total continúa subiendo, pero los aumentos ya no son de 60 mL.",
+    "research": "Dibuja cuatro barras para los volúmenes añadidos en cada intervalo. Explica por qué ese gráfico permite ver el cambio con facilidad.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Crea un registro simulado de agua acumulada en el que cambie el caudal. Pídeme recuperar los aumentos por intervalo y distinguirlos del total. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué dato sería compatible con mantener el caudal inicial hasta el segundo 6?",
+      "options": [
+        "120 mL acumulados",
+        "180 mL acumulados",
+        "160 mL acumulados"
+      ],
+      "correct": 1,
+      "explanation": "A 30 mL por segundo durante seis segundos se obtendrían 180 mL. El registro simulado del ejercicio es menor."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuál fue el caudal medio de los ocho segundos completos en mL por segundo?",
+        "answers": [
+          "25"
+        ],
+        "hint": "Divide el volumen final entre el tiempo total.",
+        "explanation": "200 mL repartidos en 8 segundos dan una media de 25 mL por segundo."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara el promedio global con los de cada intervalo.",
+        "q": "¿Qué limitación tiene mirar únicamente el promedio de los ocho segundos?",
+        "options": [
+          "Oculta la diferencia entre los primeros tramos y los últimos.",
+          "Impide saber cuántos mililitros se reunieron en total aunque se conozca el tiempo.",
+          "Demuestra que la fuente se apagó a los cuatro segundos."
+        ],
+        "correct": 0,
+        "explanation": "El promedio de 25 combina tramos de 30 y de 20. No describe cada intervalo por separado."
+      }
+    ],
+    "diagram": {
+      "title": "Del volumen al caudal",
+      "items": [
+        {
+          "label": "Tiempo",
+          "detail": "Intervalos de dos segundos."
+        },
+        {
+          "label": "Diferencia",
+          "detail": "Se resta el acumulado previo."
+        },
+        {
+          "label": "Caudal",
+          "detail": "Los aumentos pasan de 60 a 40 mL por tramo."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Presión del fluido y  flujo",
+        "url": "https://phet.colorado.edu/es/simulations/fluid-pressure-and-flow"
+      }
+    ],
+    "icono": "🚰",
+    "iconos": [
+      "🕒",
+      "📏",
+      "💧"
+    ],
+    "table": {
+      "caption": "Fuente simulada · Volumen acumulado",
+      "headers": [
+        "Tiempo (s)",
+        "Volumen (mL)"
+      ],
+      "rows": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "60"
+        ],
+        [
+          "4",
+          "120"
+        ],
+        [
+          "6",
+          "160"
+        ],
+        [
+          "8",
+          "200"
+        ]
+      ]
+    },
+    "fig": "datos6 lineas 40 Volumen_acumulado_a_intervalos_de_2_segundos Tiempo_(s)~Volumen_(mL) 0~0 2~60 4~120 6~160 8~200"
+  },
+  {
+    "id": "g06cti05",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Hipótesis y controles en modelos",
+    "title": "Las partículas se mezclan sin quedarse quietas",
+    "intro": "Revisa qué conclusión admite un conteo cuando muchas partículas pasan en ambas direcciones.",
+    "sections": [
+      {
+        "title": "Un modelo con dos mitades",
+        "text": "En una pantalla aparecen 40 puntos azules que representan partículas de gas. Al principio todos están en la mitad izquierda. El modelo les permite desplazarse al azar por todo el espacio. La difusión es la tendencia de las partículas a distribuirse desde las zonas donde se concentran más hacia otras menos ocupadas."
+      },
+      {
+        "title": "Un conteo puede esconder intercambios",
+        "text": "Aunque las cantidades de cada lado lleguen a parecerse, las partículas siguen moviéndose. Si en un intervalo pasan cinco a la derecha y otras cinco a la izquierda, los conteos finales no cambian. Hay que distinguir el movimiento individual de la diferencia entre los dos totales."
+      }
+    ],
+    "problem": "¿Los registros apoyan que las partículas se distribuyen de manera más pareja? ¿Demuestran que dejan de moverse?",
+    "steps": [
+      "Al inicio la diferencia es de 40 puntos. En el segundo registro la diferencia es de 16.",
+      "En el tercero las dos mitades tienen 20 puntos. En el cuarto tienen 19 y 21.",
+      "Observa que la diferencia termina cerca de cero y que hubo un cambio tras el reparto de 20 y 20."
+    ],
+    "answer": "Los conteos apoyan una distribución más pareja. El cambio de 20 a 19 en la izquierda muestra que el movimiento continuó después de la igualdad momentánea.",
+    "research": "Sobre papel, marca 20 puntos a cada lado y dibuja flechas para dos intercambios opuestos. Anota qué cambio verías al seguir un punto individual.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Crea un ejemplo de difusión con puntos dibujados y dos mitades. Pídeme distinguir un intercambio de partículas de una variación en la cantidad total. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué registro sería incompatible con el modelo cerrado de 40 puntos?",
+      "options": [
+        "22 a la izquierda y 20 a la derecha",
+        "27 a la izquierda y 13 a la derecha",
+        "18 a la izquierda y 22 a la derecha"
+      ],
+      "correct": 0,
+      "explanation": "Veintidós y veinte suman 42. Los otros dos registros conservan los 40 puntos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuál es la diferencia entre el lado con más puntos y el lado con menos al final del cuarto registro?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Compara 21 con 19.",
+        "explanation": "El lado derecho tiene 21 y el izquierdo 19. La diferencia es de dos puntos."
+      },
+      {
+        "type": "choice",
+        "hint": "La pregunta se refiere al recorrido de un punto concreto.",
+        "q": "¿Qué permitiría comprobar directamente si un punto sigue moviéndose?",
+        "options": [
+          "Cambiar el título de las columnas",
+          "Sumar una sola vez ambos lados",
+          "Seguir su posición en varios instantes de la simulación"
+        ],
+        "correct": 2,
+        "explanation": "Comparar sus posiciones revela si se desplazó aunque los conteos colectivos coincidan."
+      }
+    ],
+    "diagram": {
+      "title": "Mirar ambos lados",
+      "items": [
+        {
+          "label": "Puntos",
+          "detail": "Cuarenta en total."
+        },
+        {
+          "label": "Intercambio",
+          "detail": "Pueden cruzar en ambos sentidos."
+        },
+        {
+          "label": "Conteo",
+          "detail": "Los valores se acercan sin fijarse."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Difusión",
+        "url": "https://phet.colorado.edu/es/simulations/diffusion"
+      }
+    ],
+    "icono": "🟣",
+    "iconos": [
+      "🔵",
+      "↔️",
+      "🧮"
+    ],
+    "table": {
+      "caption": "Difusión simulada de 40 puntos",
+      "headers": [
+        "Registro",
+        "Izquierda",
+        "Derecha"
+      ],
+      "rows": [
+        [
+          "1",
+          "40",
+          "0"
+        ],
+        [
+          "2",
+          "28",
+          "12"
+        ],
+        [
+          "3",
+          "20",
+          "20"
+        ],
+        [
+          "4",
+          "19",
+          "21"
+        ]
+      ]
+    },
+    "fig": "datos6 dobles 10 Puntos_a_ambos_lados_en_cuatro_instantes Registro~Izquierda~Derecha 1~40~0 2~28~12 3~20~20 4~19~21"
+  },
+  {
+    "id": "g06cti06",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Hipótesis y controles en modelos",
+    "title": "El giro de una brújula ante un imán virtual",
+    "intro": "Diseña comparaciones que permitan separar la orientación del imán de su distancia a una brújula.",
+    "sections": [
+      {
+        "title": "Un escenario de simulación",
+        "text": "Una brújula virtual se orienta según el campo magnético que recibe. El fondo de la simulación es fijo. Se sitúa un imán a un costado y se registra hacia qué lado del norte se desvía la punta marcada. La primera hipótesis afirma que invertir el imán cambia el lado de la desviación. La segunda pregunta si acercarlo aumenta el ángulo."
+      },
+      {
+        "title": "Dos variables y cuatro casos",
+        "text": "Se llaman A y B las orientaciones opuestas del mismo imán. En cada una se ensayan dos distancias. Para estudiar el lado del giro se mantiene fija la distancia. Para medir cómo cambia el ángulo con la distancia se conserva la orientación."
+      }
+    ],
+    "problem": "¿Los registros de ejemplo respaldan las dos ideas?",
+    "steps": [
+      "A 10 cm la orientación A desvía la punta al este y B al oeste. A 20 cm se repite el cambio de lado.",
+      "Con A el ángulo es de 30° a 10 cm y de 8° a 20 cm.",
+      "Con B también se comparan 30° y 8°. El mayor ángulo corresponde a la distancia menor."
+    ],
+    "answer": "Las cuatro observaciones apoyan ambas ideas en esta disposición virtual. Invertir el imán cambia el lado y acercarlo aumenta el ángulo registrado.",
+    "research": "Dibuja una tabla para una tercera distancia sin inventar mediciones. Escribe qué lado esperas con A y con B, e identifica las dos predicciones como pendientes de prueba.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. En una simulación imaginaria, cambia la distancia y orientación de un imán virtual junto a una brújula. Dame cuatro observaciones y pídeme formar parejas comparables. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué dos casos permiten estudiar el efecto de la distancia manteniendo la orientación A?",
+      "options": [
+        "A a 20 cm y B a 20 cm",
+        "A a 10 cm y A a 20 cm",
+        "A a 10 cm y B a 20 cm"
+      ],
+      "correct": 1,
+      "explanation": "Las dos mediciones con A conservan la orientación mientras cambia la distancia."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con la orientación B, ¿en cuántos grados disminuye la desviación al pasar de 10 a 20 cm?",
+        "answers": [
+          "22"
+        ],
+        "hint": "Resta del ángulo mayor el menor.",
+        "explanation": "30° − 8° = 22° de diferencia."
+      },
+      {
+        "type": "choice",
+        "hint": "El mismo número puede corresponder al este o al oeste.",
+        "q": "Si se anotaran solo los ángulos sin el lado de giro, ¿qué hipótesis quedaría sin comprobar?",
+        "options": [
+          "Que se pueden comparar los tamaños de los ángulos",
+          "Que invertir el imán cambia el lado de la desviación",
+          "Que la desviación es mayor a la distancia menor"
+        ],
+        "correct": 1,
+        "explanation": "Sin el lado, dos giros opuestos de 30° se registrarían de la misma manera."
+      }
+    ],
+    "diagram": {
+      "title": "Un diseño de cuatro casos",
+      "items": [
+        {
+          "label": "Imán",
+          "detail": "Dos orientaciones opuestas."
+        },
+        {
+          "label": "Distancia",
+          "detail": "10 y 20 cm en pantalla."
+        },
+        {
+          "label": "Registro",
+          "detail": "Se anota lado y ángulo de giro."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Imán y brújula",
+        "url": "https://phet.colorado.edu/es/simulations/magnet-and-compass"
+      }
+    ],
+    "icono": "🧭",
+    "iconos": [
+      "🧲",
+      "↕️",
+      "🗒️"
+    ],
+    "table": {
+      "caption": "Brújula simulada · Valores ilustrativos",
+      "headers": [
+        "Caso",
+        "Distancia",
+        "Lado",
+        "Ángulo"
+      ],
+      "rows": [
+        [
+          "A",
+          "10 cm",
+          "Este",
+          "30°"
+        ],
+        [
+          "B",
+          "10 cm",
+          "Oeste",
+          "30°"
+        ],
+        [
+          "A",
+          "20 cm",
+          "Este",
+          "8°"
+        ],
+        [
+          "B",
+          "20 cm",
+          "Oeste",
+          "8°"
+        ]
+      ]
+    },
+    "fig": "datos6 tabla 0 El_ángulo_y_el_lado_responden_preguntas_distintas Caso~Distancia~Lado~Ángulo A~10_cm~Este~30° B~10_cm~Oeste~30° A~20_cm~Este~8° B~20_cm~Oeste~8°"
+  },
+  {
+    "id": "g06cti07",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Mediciones y calidad del diseño",
+    "title": "Distinguir el aumento de una lente del tamaño del objeto",
+    "intro": "Compara imágenes usando una medida que tenga en cuenta cuánto medía el objeto al inicio.",
+    "sections": [
+      {
+        "title": "Dos objetos en una pantalla virtual",
+        "text": "En un simulador de óptica, dos flechas de alturas diferentes se observan con una lente y una pantalla en las mismas posiciones. La imagen de una flecha mide 6 cm y la de la otra 12 cm. Un compañero piensa que la lente aumentó más la segunda."
+      },
+      {
+        "title": "Un cociente para comparar",
+        "text": "El aumento en tamaño se obtiene dividiendo la altura de la imagen entre la altura original, tomando ambas como longitudes positivas. Si quieres conocer la orientación de la imagen, registra por separado hacia dónde apunta la flecha."
+      }
+    ],
+    "problem": "¿La lente produjo un aumento en tamaño distinto para cada flecha?",
+    "steps": [
+      "La flecha A mide 2 cm y su imagen 6 cm. Calcula 6 ÷ 2 = 3.",
+      "La flecha B mide 4 cm y su imagen 12 cm. Calcula 12 ÷ 4 = 3.",
+      "Compara los dos cocientes. Después observa que la segunda flecha empezó siendo el doble de alta."
+    ],
+    "answer": "En ambos registros la imagen mide tres veces la altura del objeto. La mayor altura final de B se explica por su mayor tamaño inicial en este modelo.",
+    "research": "Añade una tercera flecha de 5 cm a la tabla y predice la altura de su imagen si se mantienen las posiciones. Marca el nuevo dato como predicción.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Presenta dos parejas de alturas de objetos e imágenes de una lente virtual. Pídeme comparar los cocientes en vez de mirar solo el tamaño final. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué cambio impediría atribuir la diferencia final solo al tamaño de las flechas?",
+      "options": [
+        "Identificar las flechas mediante letras",
+        "Medir ambas alturas con la misma escala",
+        "Cambiar también la distancia entre la segunda flecha y la lente"
+      ],
+      "correct": 2,
+      "explanation": "La distancia puede afectar al aumento. Hay que conservarla si se quiere aislar el tamaño inicial."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si el aumento siguiera siendo triple y una flecha midiera 5 cm, ¿cuántos centímetros mediría su imagen?",
+        "answers": [
+          "15"
+        ],
+        "hint": "Aplica el mismo cociente de las dos primeras flechas.",
+        "explanation": "5 × 3 = 15 cm. Es una predicción del modelo."
+      },
+      {
+        "type": "choice",
+        "hint": "Revisa qué rasgo se registraría aparte.",
+        "q": "¿Qué información no se recupera a partir de las alturas positivas de esta tabla?",
+        "options": [
+          "Cuántas veces mayor es la imagen A que su objeto",
+          "Cuánto mide la flecha B",
+          "Si la imagen apunta en sentido opuesto al objeto"
+        ],
+        "correct": 2,
+        "explanation": "La longitud por sí sola no identifica la orientación de una flecha."
+      }
+    ],
+    "diagram": {
+      "title": "Dos alturas por caso",
+      "items": [
+        {
+          "label": "Objeto",
+          "detail": "Se mide antes de comparar."
+        },
+        {
+          "label": "Imagen",
+          "detail": "Se mide con la misma unidad."
+        },
+        {
+          "label": "Aumento",
+          "detail": "Se divide imagen entre objeto."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Óptica Geométrica",
+        "url": "https://phet.colorado.edu/es/simulations/geometric-optics-basics"
+      }
+    ],
+    "icono": "🔍",
+    "iconos": [
+      "📏",
+      "🖼️",
+      "🧭"
+    ],
+    "table": {
+      "caption": "Simulación óptica · Alturas en centímetros",
+      "headers": [
+        "Flecha",
+        "Objeto",
+        "Imagen"
+      ],
+      "rows": [
+        [
+          "A",
+          "2",
+          "6"
+        ],
+        [
+          "B",
+          "4",
+          "12"
+        ]
+      ]
+    },
+    "fig": "datos6 dobles 2 Altura_del_objeto_y_de_su_imagen_(cm) Flecha~Objeto~Imagen A~2~6 B~4~12"
+  },
+  {
+    "id": "g06cti08",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Mediciones y calidad del diseño",
+    "title": "Encontrar la mejor posición de una pantalla virtual",
+    "intro": "Mejora un plan de observación cuando el primer recorrido tiene pasos demasiado grandes.",
+    "sections": [
+      {
+        "title": "¿Dónde se ve más nítido?",
+        "text": "En un modelo de lente, la posición del objeto permanece fija y solo cambia la distancia entre la lente y una pantalla virtual. Una imagen nítida permite distinguir líneas muy cercanas. El equipo cuenta cuántas de diez líneas impresas en la imagen consigue separar visualmente. Se conserva el mismo tamaño de visualización."
+      },
+      {
+        "title": "Explorar y luego afinar",
+        "text": "Una primera ronda con intervalos amplios permite ubicar una región de interés. Una segunda ronda con separaciones menores puede revelar una posición que la primera pasó por alto. Los datos son simulados. No se usan lentes ni fuentes reales de luz."
+      }
+    ],
+    "problem": "¿Con qué posiciones conviene continuar si la mayor nitidez observada fue a 30 cm?",
+    "steps": [
+      "Las posiciones 20 y 40 cm dieron cuatro y cinco líneas distinguibles. A 30 cm se distinguieron nueve.",
+      "Los intervalos de diez centímetros dejan sin observar muchas posiciones cercanas a 30.",
+      "Prueba en el modelo valores como 28, 29, 30, 31 y 32 cm, con el mismo criterio y repeticiones."
+    ],
+    "answer": "Conviene explorar más cerca de 30 cm con pasos de un centímetro. Esa fue la mejor de las posiciones observadas y todavía podría existir otra con una imagen más nítida.",
+    "research": "Diseña en papel una segunda tabla con las cinco posiciones cercanas y tres intentos en cada una. Explica qué resultado haría cambiar la elección inicial.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Dame un barrido simulado de nitidez con pocas posiciones. Pídeme elegir la zona para una segunda ronda con mayor detalle y justificar los controles. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué significa que a 30 cm se distingan nueve líneas?",
+      "options": [
+        "La pantalla tenía nueve centímetros de alto.",
+        "Esa posición dio el mayor conteo de la primera ronda.",
+        "Se probó cada posición posible del modelo."
+      ],
+      "correct": 1,
+      "explanation": "La variable registrada es la cantidad de líneas que se pueden distinguir. La ronda solo compara cinco posiciones."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se ensayan cinco posiciones con tres repeticiones en cada una, ¿cuántas observaciones se harán en esa segunda ronda?",
+        "answers": [
+          "15"
+        ],
+        "hint": "Multiplica posiciones por repeticiones.",
+        "explanation": "5 × 3 = 15 observaciones en total."
+      },
+      {
+        "type": "choice",
+        "hint": "El equipo quiere comparar el efecto de una sola variable.",
+        "q": "¿Por qué conviene conservar el mismo tamaño de visualización?",
+        "options": [
+          "Ampliar la pantalla también podría facilitar distinguir las líneas.",
+          "El tamaño de visualización determina cuántas posiciones se ensayan.",
+          "Así la distancia entre lente y pantalla nunca cambia."
+        ],
+        "correct": 0,
+        "explanation": "Cambiar la ampliación de la vista introduciría otra posible explicación del conteo."
+      }
+    ],
+    "diagram": {
+      "title": "Afinar la búsqueda",
+      "items": [
+        {
+          "label": "Nitidez",
+          "detail": "Se cuentan líneas distinguibles."
+        },
+        {
+          "label": "Distancia",
+          "detail": "Se cambia la posición de la pantalla."
+        },
+        {
+          "label": "Revisión",
+          "detail": "Se reduce el paso alrededor de 30 cm."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Óptica Geométrica",
+        "url": "https://phet.colorado.edu/es/simulations/geometric-optics"
+      }
+    ],
+    "icono": "🔎",
+    "iconos": [
+      "🎯",
+      "📐",
+      "🔁"
+    ],
+    "table": {
+      "caption": "Primera ronda simulada",
+      "headers": [
+        "Distancia",
+        "Líneas distinguibles"
+      ],
+      "rows": [
+        [
+          "10 cm",
+          "2"
+        ],
+        [
+          "20 cm",
+          "4"
+        ],
+        [
+          "30 cm",
+          "9"
+        ],
+        [
+          "40 cm",
+          "5"
+        ],
+        [
+          "50 cm",
+          "3"
+        ]
+      ]
+    },
+    "fig": "datos6 lineas 2 Líneas_que_se_distinguen_de_un_total_de_diez Distancia~Líneas_distinguibles 10_cm~2 20_cm~4 30_cm~9 40_cm~5 50_cm~3"
+  },
+  {
+    "id": "g06cti09",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Mediciones y calidad del diseño",
+    "title": "El eco hace un viaje de ida y vuelta",
+    "intro": "Revisa una explicación cuando un cálculo da la mitad de la rapidez esperada.",
+    "sections": [
+      {
+        "title": "Un modelo de eco en un valle",
+        "text": "Una animación representa un sonido breve y su reflexión en una pared rocosa. El emisor y quien escucha están en el mismo punto. El sonido viaja hasta la pared y regresa. En este ejemplo, el simulador usa una rapidez aproximada de 340 metros por segundo. Los registros son de pantalla y se analizan en silencio."
+      },
+      {
+        "title": "Elegir el recorrido correcto",
+        "text": "El tiempo del eco incluye dos tramos. Para estimar la rapidez, divide la longitud recorrida en ambos tramos entre el tiempo total. El valor de referencia del aire puede variar según las condiciones, como la temperatura."
+      }
+    ],
+    "problem": "Con una pared a 170 m y un eco que tarda 1 s, ¿por qué resulta incorrecto calcular 170 m por segundo?",
+    "steps": [
+      "Distingue la distancia a la pared del recorrido total.",
+      "El recorrido suma 170 m de ida y 170 m de vuelta, en total 340 m.",
+      "Divide 340 m entre 1 s y contrasta con otra fila. Para 340 m de distancia, 680 m de recorrido entre 2 s dan el mismo resultado."
+    ],
+    "answer": "El cálculo inicial omitía el regreso del sonido. Las dos filas apoyan la rapidez de 340 m por segundo utilizada en el modelo.",
+    "research": "Traza una línea con dos flechas para una pared virtual a 510 m. Marca el recorrido completo y predice el tiempo en las condiciones de la animación.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Crea registros ficticios de un eco en una animación silenciosa. Pídeme detectar si una explicación olvidó el recorrido de vuelta. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué observación apoya que el tiempo de retorno se duplica al duplicar la distancia?",
+      "options": [
+        "A 170 m tarda 1 s y a 340 m tarda 2 s.",
+        "El eco llega al punto de partida.",
+        "A 170 m el sonido recorre 340 m en total."
+      ],
+      "correct": 0,
+      "explanation": "La comparación de 170 y 340 m relaciona dos distancias y sus tiempos. Las demás describen un recorrido sin comparar dos casos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Para una pared virtual a 510 m, ¿cuántos segundos tardaría el eco si el sonido recorre 340 m cada segundo?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Duplica primero la distancia a la pared.",
+        "explanation": "510 × 2 = 1020 m. A 340 m por segundo se requieren tres segundos."
+      },
+      {
+        "type": "choice",
+        "hint": "El tiempo debe poder cambiar y la distancia es la variable elegida.",
+        "q": "¿Qué aspecto convendría conservar al repetir el modelo para comparar distancias?",
+        "options": [
+          "El tiempo de retorno registrado",
+          "La temperatura del aire representado",
+          "La distancia a la pared"
+        ],
+        "correct": 1,
+        "explanation": "Una variación de temperatura podría modificar la rapidez del sonido y complicar la comparación."
+      }
+    ],
+    "diagram": {
+      "title": "El recorrido del eco",
+      "items": [
+        {
+          "label": "Sonido",
+          "detail": "Parte de un punto."
+        },
+        {
+          "label": "Trayecto",
+          "detail": "Llega a la pared y regresa."
+        },
+        {
+          "label": "Tiempo",
+          "detail": "Se mide el viaje completo."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Ondas Sonoras",
+        "url": "https://phet.colorado.edu/es/simulations/sound-waves"
+      }
+    ],
+    "icono": "🏔️",
+    "iconos": [
+      "🔊",
+      "↔️",
+      "⏱️"
+    ],
+    "table": {
+      "caption": "Datos del modelo de eco",
+      "headers": [
+        "Pared (m)",
+        "Recorrido (m)",
+        "Tiempo (s)"
+      ],
+      "rows": [
+        [
+          "170",
+          "340",
+          "1"
+        ],
+        [
+          "340",
+          "680",
+          "2"
+        ],
+        [
+          "680",
+          "1360",
+          "4"
+        ]
+      ]
+    },
+    "fig": "datos6 tabla 0 La_ida_y_la_vuelta_forman_el_recorrido_total Pared_(m)~Recorrido_(m)~Tiempo_(s) 170~340~1 340~680~2 680~1360~4"
+  },
+  {
+    "id": "g06cti10",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Mediciones y calidad del diseño",
+    "title": "Una sombra más grande con la misma figura",
+    "intro": "Formula una hipótesis sobre la distancia a una fuente puntual usando un modelo de rayos.",
+    "sections": [
+      {
+        "title": "Una pared fija en el simulador",
+        "text": "En una pantalla de dibujo se representa una luz que sale de un solo punto. La pared virtual permanece a 100 cm de la fuente. Una tarjeta opaca de 6 cm de altura se coloca entre ambas, siempre vertical, centrada y paralela a la pared. El equipo modifica la distancia desde la fuente hasta la tarjeta."
+      },
+      {
+        "title": "Por qué varía la sombra",
+        "text": "Los rayos que pasan por los bordes de la tarjeta se separan mientras avanzan hasta la pared. Si la tarjeta se acerca a la fuente, bloquea una abertura mayor. La extensión de la sombra se puede medir en el dibujo sin usar lámparas ni observar el Sol."
+      }
+    ],
+    "problem": "¿Los registros respaldan que acercar la tarjeta a la fuente aumenta el tamaño de la sombra?",
+    "steps": [
+      "Con la tarjeta a 80 cm la sombra mide 7,5 cm. A 60 cm mide 10 cm.",
+      "A 40 cm mide 15 cm y a 20 cm mide 30 cm.",
+      "Compara dos reducciones a la mitad de la distancia. De 80 a 40 y de 40 a 20 se duplica la sombra."
+    ],
+    "answer": "Sí. En el modelo de fuente puntual y pared fija, una tarjeta más cercana a la fuente produce una sombra mayor. Los datos no describen todas las lámparas reales.",
+    "research": "En papel, representa la fuente con un punto y la pared con una recta. Dibuja dos tarjetas del mismo tamaño en posiciones distintas y prolonga los rayos de sus bordes.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Dame una tabla de sombras virtuales para una figura de altura fija. Pídeme contrastar cómo cambian las sombras al acercar la figura a una fuente puntual. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué variable se mide como resultado en el modelo?",
+      "options": [
+        "La altura de la tarjeta",
+        "La altura de la sombra",
+        "La distancia entre la fuente y la pared"
+      ],
+      "correct": 1,
+      "explanation": "El equipo observa cuánto mide la sombra al variar la posición de una tarjeta de tamaño fijo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿En cuántos centímetros aumenta la sombra al mover la tarjeta desde 60 cm hasta 40 cm de la fuente?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Compara las sombras de 10 y 15 cm.",
+        "explanation": "15 − 10 = 5 cm de aumento."
+      },
+      {
+        "type": "choice",
+        "hint": "Recuerda qué se quiere poner a prueba.",
+        "q": "¿Cuál sería una dificultad si también se cambiara la altura de la tarjeta?",
+        "options": [
+          "Habría dos cambios capaces de explicar la nueva sombra.",
+          "La sombra conservaría siempre la altura inicial.",
+          "La fuente dejaría de estar en el dibujo."
+        ],
+        "correct": 0,
+        "explanation": "La posición y el tamaño podrían alterar la sombra. Variar ambos impediría separar sus efectos con ese par de registros."
+      }
+    ],
+    "diagram": {
+      "title": "Una figura opaca",
+      "items": [
+        {
+          "label": "Pared",
+          "detail": "Se conserva a 100 cm de la fuente."
+        },
+        {
+          "label": "Tarjeta",
+          "detail": "Su altura es siempre de 6 cm."
+        },
+        {
+          "label": "Registro",
+          "detail": "La sombra varía con la posición."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Óptica Geométrica",
+        "url": "https://phet.colorado.edu/es/simulations/geometric-optics"
+      }
+    ],
+    "icono": "🔦",
+    "iconos": [
+      "🧱",
+      "📐",
+      "📝"
+    ],
+    "table": {
+      "caption": "Datos del modelo geométrico",
+      "headers": [
+        "Distancia",
+        "Altura de sombra (cm)"
+      ],
+      "rows": [
+        [
+          "20 cm",
+          "30"
+        ],
+        [
+          "40 cm",
+          "15"
+        ],
+        [
+          "60 cm",
+          "10"
+        ],
+        [
+          "80 cm",
+          "7,5"
+        ]
+      ]
+    },
+    "fig": "datos6 lineas 5 Altura_de_sombra_según_distancia_a_la_fuente Distancia~Altura_de_sombra_(cm) 20_cm~30 40_cm~15 60_cm~10 80_cm~7,5"
+  },
+  {
+    "id": "g06cti11",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Mediciones y calidad del diseño",
+    "title": "El giro del ventilador y la luz del panel",
+    "intro": "Distingue dos factores que pueden afectar el funcionamiento de un modelo de energía.",
+    "sections": [
+      {
+        "title": "Dos pruebas que dejan una duda",
+        "text": "Una simulación conecta un panel solar a un ventilador virtual. El panel transforma parte de la energía de la luz en energía eléctrica que permite mover el ventilador. Primero se compara un panel con poca sombra y ventilador pequeño con otro caso de mucha sombra y ventilador grande. Cambiaron dos condiciones."
+      },
+      {
+        "title": "Completar la comparación",
+        "text": "Para estudiar el efecto de la sombra, se usa el mismo panel y se comparan ambos niveles de sombra con un mismo ventilador. Se repite después con el otro tamaño. Se cuentan las vueltas en diez segundos una vez que el giro se estabiliza. Las cifras son ilustrativas."
+      }
+    ],
+    "problem": "¿La mayor sombra del panel se relaciona con menos vueltas en ambos tamaños del modelo?",
+    "steps": [
+      "Con el ventilador pequeño las vueltas bajan de 30 a 18. Son 12 vueltas menos.",
+      "Con el grande bajan de 24 a 15. Son 9 menos.",
+      "Los dos pares muestran disminución, aunque el tamaño del cambio es diferente."
+    ],
+    "answer": "Sí, al aumentar la sombra se cuentan menos vueltas con los dos ventiladores. Los datos del modelo no permiten asegurar que todos los equipos reales pierdan la misma cantidad de vueltas.",
+    "research": "Diseña una tabla para repetir tres veces cada combinación virtual. Anota el momento de inicio y la duración que tendrían que conservarse.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Propón cuatro datos ficticios de un panel y dos ventiladores virtuales con dos niveles de sombra. Pídeme evitar una comparación que mezcle las dos variables. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué par sería inadecuado para atribuir el cambio únicamente a la sombra?",
+      "options": [
+        "Pequeño con poca sombra frente a grande con mucha sombra",
+        "Pequeño con poca sombra frente a pequeño con mucha sombra",
+        "Grande con poca sombra frente a grande con mucha sombra"
+      ],
+      "correct": 0,
+      "explanation": "Comparar un ventilador pequeño con uno grande modifica también el tamaño del ventilador. Las otras conservan el equipo dentro de cada pareja."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas vueltas más da el ventilador pequeño que el grande con mucha sombra durante los diez segundos?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Compara las dos cantidades de la columna de mucha sombra.",
+        "explanation": "18 − 15 = 3 vueltas de diferencia."
+      },
+      {
+        "type": "choice",
+        "hint": "La duración afecta a la cantidad de vueltas observada.",
+        "q": "¿Qué control permite comparar de forma directa los conteos?",
+        "options": [
+          "Usar diez segundos tras estabilizarse el giro en todos los casos",
+          "Empezar a contar en momentos diferentes del arranque",
+          "Observar más tiempo al ventilador lento"
+        ],
+        "correct": 0,
+        "explanation": "Igualar duración y momento de inicio evita confundir tiempo disponible con rapidez de giro."
+      }
+    ],
+    "diagram": {
+      "title": "Dos condiciones por tamaño",
+      "items": [
+        {
+          "label": "Sombra",
+          "detail": "Dos niveles sobre el panel."
+        },
+        {
+          "label": "Equipo",
+          "detail": "Se compara el mismo tamaño."
+        },
+        {
+          "label": "Resultado",
+          "detail": "Vueltas en diez segundos."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Formas y Cambios de Energía",
+        "url": "https://phet.colorado.edu/es/simulations/energy-forms-and-changes"
+      }
+    ],
+    "icono": "☀️",
+    "iconos": [
+      "☁️",
+      "⚙️",
+      "📊"
+    ],
+    "table": {
+      "caption": "Vueltas en 10 s · Ejemplo simulado",
+      "headers": [
+        "Ventilador",
+        "Poca sombra",
+        "Mucha sombra"
+      ],
+      "rows": [
+        [
+          "Pequeño",
+          "30",
+          "18"
+        ],
+        [
+          "Grande",
+          "24",
+          "15"
+        ]
+      ]
+    },
+    "fig": "datos6 dobles 5 Vueltas_del_ventilador_en_10_segundos Ventilador~Poca_sombra~Mucha_sombra Pequeño~30~18 Grande~24~15"
+  },
+  {
+    "id": "g06cti12",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Mediciones y calidad del diseño",
+    "title": "Un sensor tarda más en estabilizarse",
+    "intro": "Reconoce cómo el momento de lectura puede crear una diferencia aparente entre dos mediciones.",
+    "sections": [
+      {
+        "title": "Sensores virtuales en el mismo ambiente",
+        "text": "Dos sensores parten de una lectura de 20 °C. En el modelo, ambos pasan al mismo ambiente estable de 28 °C. El equipo registra sus lecturas cada diez segundos. La hipótesis es que el sensor A responde antes que B. Se estudia la respuesta de los sensores con registros simulados."
+      },
+      {
+        "title": "Una regla antes de comparar",
+        "text": "Para esta práctica se considera estable una lectura si alcanza 28 °C y vuelve a marcar 28 °C en el registro siguiente. Se toma como inicio de esa estabilidad la primera de las dos lecturas iguales. Es una regla de análisis para esta tabla."
+      }
+    ],
+    "problem": "¿En qué momento cumple cada sensor la condición y cuánto antes la cumple A?",
+    "steps": [
+      "El sensor A llega a 28 °C a los 20 s y mantiene esa cifra a los 30 s.",
+      "B marca 27 °C a los 20 s. Llega a 28 °C a los 30 s y lo confirma a los 40 s.",
+      "Compara los inicios confirmados, 30 − 20 = 10 segundos."
+    ],
+    "answer": "A alcanza la condición de estabilidad diez segundos antes según la regla acordada. Las lecturas diferentes al inicio se explican por la respuesta de los sensores en el modelo.",
+    "research": "Cubre la fila de los 40 segundos y vuelve a aplicar la regla. Explica qué conclusión sobre B necesitaría esperar al siguiente registro.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Dame lecturas simuladas de dos sensores que se ajustan a ritmos distintos. Define una regla de estabilidad y pídeme identificar cuándo se confirma cada caso. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "Si solo se conocieran los datos hasta los 30 segundos, ¿qué faltaría para confirmar la estabilidad de B?",
+      "options": [
+        "Una lectura de A antes de comenzar",
+        "Una segunda lectura de 28 °C a los 40 s",
+        "La media de ambos sensores a los 10 s"
+      ],
+      "correct": 1,
+      "explanation": "La regla necesita dos lecturas consecutivas de 28 °C. Para B la de los 30 s es la primera."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos grados Celsius separan las lecturas de A y B a los diez segundos?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Compara 26 con 24 en la misma fila.",
+        "explanation": "26 − 24 = 2 °C de diferencia."
+      },
+      {
+        "type": "choice",
+        "hint": "Distingue rapidez de respuesta de exactitud en condiciones distintas.",
+        "q": "¿Qué conclusión sería demasiado amplia para los datos?",
+        "options": [
+          "Las lecturas del sensor B tardaron más en estabilizarse.",
+          "Los dos sensores acaban marcando 28 °C.",
+          "El sensor A siempre será más exacto en cualquier ambiente."
+        ],
+        "correct": 2,
+        "explanation": "Esta comparación estudia la rapidez en un solo ambiente y no prueba la exactitud de cada sensor en todos los casos."
+      }
+    ],
+    "diagram": {
+      "title": "Estabilidad según una regla",
+      "items": [
+        {
+          "label": "Intervalo",
+          "detail": "Cada diez segundos."
+        },
+        {
+          "label": "Sensor A",
+          "detail": "Primera pareja desde los 20 s."
+        },
+        {
+          "label": "Sensor B",
+          "detail": "Primera pareja desde los 30 s."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Formas y Cambios de Energía",
+        "url": "https://phet.colorado.edu/es/simulations/energy-forms-and-changes"
+      }
+    ],
+    "icono": "🌡️",
+    "iconos": [
+      "⏱️",
+      "🟦",
+      "🟩"
+    ],
+    "table": {
+      "caption": "Lecturas simuladas en grados Celsius",
+      "headers": [
+        "Tiempo (s)",
+        "Sensor A",
+        "Sensor B"
+      ],
+      "rows": [
+        [
+          "0",
+          "20",
+          "20"
+        ],
+        [
+          "10",
+          "26",
+          "24"
+        ],
+        [
+          "20",
+          "28",
+          "27"
+        ],
+        [
+          "30",
+          "28",
+          "28"
+        ],
+        [
+          "40",
+          "28",
+          "28"
+        ]
+      ]
+    },
+    "fig": "datos6 lineas 5 Lecturas_de_los_sensores_en_el_mismo_ambiente_(°C) Tiempo_(s)~Sensor_A~Sensor_B 0~20~20 10~26~24 20~28~27 30~28~28 40~28~28"
+  },
+  {
+    "id": "g06cti13",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Evidencias visuales de fauna",
+    "title": "¿El encuadre cambia lo que podemos comprobar del ala?",
+    "intro": "Separa la ausencia de una característica de la falta de una vista adecuada para observarla.",
+    "sections": [
+      {
+        "title": "Una pava aliblanca en Chaparrí",
+        "text": "La foto del atlas destaca la cabeza y la garganta de una pava aliblanca en Lambayeque. El nombre del ave alude al blanco de ciertas plumas del ala. Un grupo se pregunta si un acercamiento a la cabeza permite confirmar ese rasgo tan bien como una imagen completa con el ala extendida."
+      },
+      {
+        "title": "Comparar vistas del mismo material",
+        "text": "Para estudiarlo se plantean doce pares de vistas ficticias. Cada par procede de una misma foto completa y de un recorte de la cabeza. El equipo marca «visible» si distingue las plumas blancas y «sin vista suficiente» si el encuadre o la posición se lo impiden. Los conteos son de práctica."
+      }
+    ],
+    "problem": "¿Qué respaldan las diferencias entre las doce vistas completas y los doce recortes?",
+    "steps": [
+      "En diez vistas completas se distingue el blanco y en dos falta una vista suficiente.",
+      "En los doce recortes de la cabeza falta una vista útil del ala.",
+      "Compara lo que permitieron comprobar las dos presentaciones de las mismas fotos."
+    ],
+    "answer": "Las vistas completas permiten comprobar el rasgo en más casos. Los recortes aportan información de la cabeza, pero no permiten afirmar que falten plumas blancas en las alas.",
+    "research": "Observa solo la fotografía del atlas. Escribe un rasgo que puedas describir y una pregunta sobre el ala que necesite otra vista. No busques ni manipules animales.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Describe dos encuadres de un ave en fotografías ficticias. Hazme distinguir una característica ausente de otra que quedó fuera de la imagen. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué se plantearon recortes de las mismas doce fotografías?",
+      "options": [
+        "Para contar veinticuatro aves diferentes",
+        "Para demostrar que todas las aves lucen idénticas",
+        "Para estudiar el efecto del encuadre manteniendo la escena original"
+      ],
+      "correct": 2,
+      "explanation": "Cada vista recortada comparte escena con su foto de origen. La comparación se centra en qué información conserva el encuadre."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En las fotografías completas del ejercicio, ¿cuántas de las doce carecen de una vista suficiente para comprobar el blanco de las alas?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Descuenta de doce las diez vistas útiles.",
+        "explanation": "12 − 10 = 2 fotografías completas sin una vista suficiente."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa qué parte permite observar el recorte.",
+        "q": "¿Qué frase es adecuada para describir un recorte que solo muestra la cabeza?",
+        "options": [
+          "«El color del ala cambió al tomar la foto».",
+          "«El ave no tiene plumas en las alas».",
+          "«El ala quedó fuera de la vista»."
+        ],
+        "correct": 2,
+        "explanation": "La imagen puede excluir una parte sin aportar información sobre si existe o de qué color es."
+      }
+    ],
+    "diagram": {
+      "title": "Leer una foto de fauna",
+      "items": [
+        {
+          "label": "Ave",
+          "detail": "Se reconoce parte de la cabeza."
+        },
+        {
+          "label": "Encuadre",
+          "detail": "El recorte puede excluir el ala."
+        },
+        {
+          "label": "Registro",
+          "detail": "Se distingue lo visible de lo indeterminado."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "Wikimedia Commons · Partes externas de un ave",
+        "url": "https://commons.wikimedia.org/wiki/File:Birdmorphology-es.svg"
+      },
+      {
+        "name": "Atlas · Pava aliblanca de Chaparrí (CC BY-SA 3.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Penelope_albipennis1.jpg"
+      }
+    ],
+    "icono": "🪶",
+    "iconos": [
+      "🐦",
+      "🖼️",
+      "📋"
+    ],
+    "table": {
+      "caption": "Ejemplo simulado con 12 pares de vistas",
+      "headers": [
+        "Vista",
+        "Blanco visible",
+        "Sin vista útil"
+      ],
+      "rows": [
+        [
+          "Completa",
+          "10",
+          "2"
+        ],
+        [
+          "Cabeza",
+          "0",
+          "12"
+        ]
+      ]
+    },
+    "photo": "p616",
+    "fig": "datos6 dobles 2 Visibilidad_de_las_plumas_en_dos_encuadres Vista~Blanco_visible~Sin_vista_útil Completa~10~2 Cabeza~0~12"
+  },
+  {
+    "id": "g06cti14",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Evidencias visuales de fauna",
+    "title": "Cuánto avanzó el piquero entre dos imágenes",
+    "intro": "Evalúa si una fotografía o una serie con escala permite estimar la rapidez de un desplazamiento.",
+    "sections": [
+      {
+        "title": "Una imagen de las islas Ballestas",
+        "text": "El atlas muestra un piquero peruano en vuelo frente a la costa de Ica. Una foto fija permite observar la posición de las alas, pero para preguntar cómo varía su avance se necesitan tiempos y posiciones. Los datos del ejercicio proceden de una animación ficticia y no son mediciones del animal fotografiado."
+      },
+      {
+        "title": "Una escala para el movimiento",
+        "text": "En la animación, la cámara permanece fija. El movimiento se representa de izquierda a derecha, paralelo al plano de la imagen. Cada cuadrito equivale a dos metros. Las posiciones se anotan cada segundo desde el mismo origen. Para hallar el avance por intervalo se restan posiciones consecutivas."
+      }
+    ],
+    "problem": "¿El modelo muestra un avance horizontal constante durante los tres segundos?",
+    "steps": [
+      "Del inicio al segundo 1 se pasa de 1 a 5 cuadritos. Son 4 cuadritos, equivalentes a 8 m.",
+      "Del segundo 1 al 2 se pasa de 5 a 9, otros 8 m.",
+      "Del segundo 2 al 3 se pasa de 9 a 15. Son 6 cuadritos, equivalentes a 12 m."
+    ],
+    "answer": "El avance horizontal medio fue de ocho metros en cada uno de los dos primeros intervalos de un segundo y de doce en el último. El modelo muestra un cambio.",
+    "research": "Dibuja cuatro puntos sobre una línea cuadriculada con las posiciones del modelo. Explica por qué la marca del cuadrito 15 indica la posición final y cuál es la distancia recorrida desde el inicio.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Crea una animación descrita con posiciones y tiempos de una silueta de ave. Hazme calcular el avance horizontal por tramo y reconocer los límites del modelo. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué se especifica que la cámara permanece fija?",
+      "options": [
+        "Con cámara fija ya no es necesaria una escala.",
+        "Una cámara fija convierte el vuelo en reposo.",
+        "Su movimiento podría producir un cambio aparente de posición."
+      ],
+      "correct": 2,
+      "explanation": "Si cambia el punto de observación, una parte del movimiento en la imagen podría deberse a la cámara."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos metros avanzó horizontalmente la figura durante los tres segundos del modelo?",
+        "answers": [
+          "28"
+        ],
+        "hint": "Resta la posición inicial de la final y convierte los cuadritos a metros.",
+        "explanation": "15 − 1 = 14 cuadritos. A dos metros por cuadrito son 28 m."
+      },
+      {
+        "type": "choice",
+        "hint": "Distingue una figura simulada de la población real.",
+        "q": "¿Qué conclusión requeriría otros datos?",
+        "options": [
+          "Todos los piqueros de las islas vuelan siempre a esa rapidez.",
+          "La fotografía aislada carece de dos posiciones con tiempos.",
+          "La figura recorrió más cuadritos en el último intervalo."
+        ],
+        "correct": 0,
+        "explanation": "Un ejemplo inventado permite aprender a medir. Para describir aves reales se necesitarían observaciones apropiadas."
+      }
+    ],
+    "diagram": {
+      "title": "Un vuelo en una animación",
+      "items": [
+        {
+          "label": "Foto",
+          "detail": "Muestra la postura de las alas."
+        },
+        {
+          "label": "Tiempo",
+          "detail": "Las imágenes distan un segundo."
+        },
+        {
+          "label": "Escala",
+          "detail": "Dos metros por cuadrito."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "Sernanp · Recuperación de las aves guaneras (2026)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1414353-sernanp-impulsa-acciones-para-la-recuperacion-y-el-repoblamiento-de-las-aves-guaneras"
+      },
+      {
+        "name": "Atlas · Piquero peruano en vuelo (CC BY-SA 3.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Fou.varie1.jpg"
+      }
+    ],
+    "icono": "🪽",
+    "iconos": [
+      "📷",
+      "⏱️",
+      "📏"
+    ],
+    "table": {
+      "caption": "Animación de práctica · Posición horizontal",
+      "headers": [
+        "Tiempo",
+        "Posición (cuadritos)"
+      ],
+      "rows": [
+        [
+          "0 s",
+          "1"
+        ],
+        [
+          "1 s",
+          "5"
+        ],
+        [
+          "2 s",
+          "9"
+        ],
+        [
+          "3 s",
+          "15"
+        ]
+      ]
+    },
+    "photo": "p626",
+    "fig": "datos6 lineas 3 Posición_en_cuadritos_a_intervalos_de_un_segundo Tiempo~Posición_(cuadritos) 0_s~1 1_s~5 2_s~9 3_s~15"
+  },
+  {
+    "id": "g06cti15",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Evidencias visuales de fauna",
+    "title": "El tiempo entre dos apariciones en la superficie",
+    "intro": "Elige una unidad de registro y encuentra el intervalo más frecuente sin mezclar dos individuos.",
+    "sections": [
+      {
+        "title": "Una pregunta sobre el manatí",
+        "text": "En la foto del atlas se distinguen dos hocicos de manatíes amazónicos junto a la superficie. Para estudiar el tiempo entre apariciones de un mismo individuo harían falta imágenes sucesivas que permitan reconocerlo. La tabla da tiempos ficticios de un video de práctica que sigue a un solo individuo identificado como M."
+      },
+      {
+        "title": "De marcas de tiempo a intervalos",
+        "text": "Una aparición es un momento. Un intervalo es el tiempo entre dos apariciones. Al restar marcas consecutivas se obtiene una lista de duraciones. La moda es la duración que aparece más veces. El registro describe apariciones visibles y no verifica cada respiración."
+      }
+    ],
+    "problem": "¿Qué intervalo se repite más en el registro completo de M?",
+    "steps": [
+      "Las marcas son 0, 3, 7, 10, 15 y 18 minutos.",
+      "Resta cada par consecutivo. Se obtienen intervalos de 3, 4, 3, 5 y 3 minutos.",
+      "Cuenta las frecuencias. El intervalo de tres minutos aparece tres veces y cada una de las otras duraciones aparece una vez."
+    ],
+    "answer": "La moda fue tres minutos. Esta duración resume los cinco intervalos del ejemplo y no establece una regla de respiración para todos los manatíes.",
+    "research": "Traza una línea de tiempo para M. Agrega una letra diferente a los 8 minutos para un segundo individuo y explica por qué esa marca se excluye del cálculo de M.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Dame seis tiempos ficticios de apariciones de un animal en un registro de video y un dato de otro individuo. Pídeme elegir los datos y calcular la moda de los intervalos. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué hay cinco intervalos completos y seis apariciones?",
+      "options": [
+        "La última aparición corresponde a otro individuo.",
+        "Cada intervalo une una marca con la siguiente.",
+        "La primera marca debe eliminarse por ser cero."
+      ],
+      "correct": 1,
+      "explanation": "Seis marcas ordenadas forman cinco espacios entre marcas vecinas. La marca inicial de cero sí se usa."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos minutos duró el intervalo más largo entre apariciones consecutivas de M?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Busca la mayor diferencia entre dos marcas vecinas.",
+        "explanation": "Entre los minutos 10 y 15 transcurren cinco minutos, el mayor intervalo de la lista."
+      },
+      {
+        "type": "choice",
+        "hint": "M aparece en los minutos 7 y 10.",
+        "q": "¿Qué problema produciría incluir una aparición de otro manatí a los 8 minutos?",
+        "options": [
+          "Se duplicarían todas las duraciones del registro.",
+          "La primera aparición de M cambiaría de hora.",
+          "Se dividiría artificialmente un intervalo de M."
+        ],
+        "correct": 2,
+        "explanation": "Una marca ajena entre 7 y 10 haría parecer que M apareció dos veces en ese tramo aunque el registro no lo indica."
+      }
+    ],
+    "diagram": {
+      "title": "Un individuo por registro",
+      "items": [
+        {
+          "label": "Identidad",
+          "detail": "Se sigue a M en la simulación."
+        },
+        {
+          "label": "Marcas",
+          "detail": "Se anota cada aparición visible."
+        },
+        {
+          "label": "Duraciones",
+          "detail": "Se calculan cinco intervalos."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "Sernanp · Reserva Nacional Pacaya Samiria",
+        "url": "https://visitaareasnaturales.sernanp.gob.pe/anps/reserva-nacional-pacaya-samiria/"
+      },
+      {
+        "name": "Atlas · Manatí amazónico en Iquitos (CC BY 2.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Manati_amazonico_en_Iquitos.jpg"
+      }
+    ],
+    "icono": "🌊",
+    "iconos": [
+      "🐾",
+      "🕰️",
+      "📋"
+    ],
+    "table": {
+      "caption": "Video ficticio de M · Tiempos de aparición",
+      "headers": [
+        "Aparición",
+        "Minuto"
+      ],
+      "rows": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "3",
+          "7"
+        ],
+        [
+          "4",
+          "10"
+        ],
+        [
+          "5",
+          "15"
+        ],
+        [
+          "6",
+          "18"
+        ]
+      ]
+    },
+    "photo": "p619",
+    "fig": "datos6 tabla 0 Seis_marcas_delimitan_cinco_intervalos Aparición~Minuto 1~0 2~3 3~7 4~10 5~15 6~18"
+  },
+  {
+    "id": "g06cti16",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Evidencias visuales de fauna",
+    "title": "Lo que un registro de sonidos añade a una imagen",
+    "intro": "Organiza observaciones de dos medios sin contar dos veces los momentos que coinciden.",
+    "sections": [
+      {
+        "title": "Preguntas al mirar un mono aullador",
+        "text": "La fotografía del atlas muestra un mono aullador rojo en Loreto. Para estudiar en qué momentos se detecta una señal de estos animales, un equipo analiza sobre papel un registro audiovisual ficticio. Hay doce segmentos de igual duración. En cada segmento se anota si aparece una imagen clara y si se reconoce un aullido."
+      },
+      {
+        "title": "Unir evidencias del mismo momento",
+        "text": "Se clasifican los segmentos en cuatro grupos que no se superponen. Algunos tienen imagen y sonido, otros solo una de las dos señales y otros ninguna. Una señal sonora y una visual en un mismo tramo pueden provenir de distintos individuos. La unidad del conteo es el segmento."
+      }
+    ],
+    "problem": "¿En cuántos segmentos se detectó al menos una señal y cuánto aporta el sonido al registro visual?",
+    "steps": [
+      "Con imagen clara hay 3 segmentos que también tienen sonido y 2 con imagen sola, en total 5.",
+      "Añade solo los 4 que tienen sonido sin imagen. Así se obtienen 9 con alguna señal.",
+      "Comprueba restando a los 12 segmentos los 3 que no tienen ninguna señal."
+    ],
+    "answer": "El registro combinado detecta alguna señal en nueve segmentos. El sonido aporta cuatro segmentos que la revisión visual sola habría dejado fuera. Las cifras no cuentan animales distintos.",
+    "research": "Haz un diagrama de dos círculos en papel. Coloca los segmentos compartidos en la zona de cruce e identifica cuántos registran sonido en total.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Inventa una tabla de segmentos de un registro audiovisual de fauna. Pídeme calcular cuántos contienen imagen, sonido o ambos sin contar dos veces los compartidos. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué se contaría dos veces al sumar todos los segmentos con imagen y todos los que tienen sonido?",
+      "options": [
+        "Los cuatro segmentos con sonido solamente",
+        "Los tres segmentos sin ninguna señal",
+        "Los tres segmentos con las dos señales"
+      ],
+      "correct": 2,
+      "explanation": "Los segmentos con las dos señales aparecen tanto en el total visual como en el sonoro."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos segmentos presentan sonido, haya o no imagen clara?",
+        "answers": [
+          "7"
+        ],
+        "hint": "Reúne las dos categorías que incluyen sonido.",
+        "explanation": "Tres segmentos con ambas señales y cuatro con sonido solo suman siete."
+      },
+      {
+        "type": "choice",
+        "hint": "Se está contando tiempo dividido en segmentos.",
+        "q": "¿Por qué no se puede informar que hay nueve monos distintos?",
+        "options": [
+          "El sonido elimina la necesidad de distinguir individuos.",
+          "Los tres segmentos sin señal prueban que hay tres animales más.",
+          "Un individuo puede aparecer o escucharse en más de un segmento."
+        ],
+        "correct": 2,
+        "explanation": "El registro no incluye una identificación de cada individuo. La cifra nueve indica cuántos segmentos presentaron alguna señal."
+      }
+    ],
+    "diagram": {
+      "title": "Dos tipos de evidencia",
+      "items": [
+        {
+          "label": "Bosque",
+          "detail": "Puede ocultar parte de la escena."
+        },
+        {
+          "label": "Sonido",
+          "detail": "Hay cuatro segmentos solo sonoros."
+        },
+        {
+          "label": "Imagen",
+          "detail": "Hay cinco segmentos con señal visual."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "Sernanp · Parque Nacional del Manu",
+        "url": "https://visitaareasnaturales.sernanp.gob.pe/anps/parque-nacional-del-manu/"
+      },
+      {
+        "name": "Atlas · Mono aullador rojo en Loreto (CC BY-SA 2.5)",
+        "url": "https://commons.wikimedia.org/wiki/File:Alouatta_seniculus.jpg"
+      }
+    ],
+    "icono": "🐒",
+    "iconos": [
+      "🌳",
+      "🎧",
+      "👁️"
+    ],
+    "table": {
+      "caption": "Registro audiovisual ficticio · 12 segmentos",
+      "headers": [
+        "Imagen",
+        "Con sonido",
+        "Sin sonido"
+      ],
+      "rows": [
+        [
+          "Con imagen",
+          "3",
+          "2"
+        ],
+        [
+          "Sin imagen",
+          "4",
+          "3"
+        ]
+      ]
+    },
+    "photo": "p604",
+    "fig": "datos6 tabla 0 Cada_segmento_pertenece_a_una_sola_casilla Imagen~Con_sonido~Sin_sonido Con_imagen~3~2 Sin_imagen~4~3"
+  },
+  {
+    "id": "g06cti17",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Evidencias visuales de fauna",
+    "title": "El fondo cambia la facilidad para detectar una silueta",
+    "intro": "Haz una prueba en papel sobre contraste visual y delimita qué puedes afirmar del animal real.",
+    "sections": [
+      {
+        "title": "Un zorro en las lomas",
+        "text": "En la foto de La Libertad se distingue un zorro de Sechura con pelaje de tonos próximos a los del suelo. Una clase se pregunta si, en dibujos de igual tamaño, resultará más difícil encontrar una silueta marrón sobre un fondo de color parecido que sobre uno de tono muy diferente."
+      },
+      {
+        "title": "Un modelo de búsqueda visual",
+        "text": "En cada ronda ficticia se muestran diez láminas distintas por tipo de fondo. Se conserva el tamaño de la figura y el tiempo de observación. Se alterna qué fondo aparece primero y se cambia la posición de la figura. El equipo cuenta aciertos al localizar la silueta. No se realiza ninguna prueba con animales."
+      }
+    ],
+    "problem": "¿Las tres rondas apoyan la hipótesis sobre el contraste en estos dibujos?",
+    "steps": [
+      "Los fondos parecidos permiten localizar 4, 6 y 5 figuras, en total 15 de 30.",
+      "En los fondos diferentes se localizan 9, 8 y 9, en total 26 de 30.",
+      "Cada ronda favorece al fondo diferente. La diferencia total es 26 − 15 = 11 aciertos."
+    ],
+    "answer": "Las rondas apoyan que un contraste mayor facilitó detectar la silueta en este ejercicio. No bastan para afirmar cómo se comporta el zorro o cómo lo perciben otras especies.",
+    "research": "Dibuja la misma figura en dos fondos de papel. Decide qué tamaño y tiempo conservar y explica por qué conviene alternar el primer fondo de cada ronda.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Propón datos simulados de una búsqueda de siluetas sobre dos fondos. Pídeme elegir controles y separar una observación escolar de una afirmación sobre fauna silvestre. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué se alterna qué tipo de fondo aparece primero?",
+      "options": [
+        "Para reducir la influencia de la práctica o el cansancio sobre un solo fondo",
+        "Para asegurar que todas las personas vean el mismo color",
+        "Para cambiar la altura de la silueta en cada ronda"
+      ],
+      "correct": 0,
+      "explanation": "Si el mismo fondo quedara siempre al final, la experiencia adquirida o el cansancio podrían afectar más a esa condición."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos aciertos más se obtuvieron con fondo diferente que con fondo parecido solo en la primera ronda?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Compara 9 con 4 en la primera pareja.",
+        "explanation": "La primera ronda tiene una diferencia de 9 − 4 = 5 aciertos."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca un rasgo que podría facilitar ver la figura por sí solo.",
+        "q": "¿Qué cambio introduciría una segunda explicación para el resultado?",
+        "options": [
+          "Aumentar también el tamaño de la silueta solo en el fondo diferente",
+          "Conservar el mismo tiempo de observación",
+          "Usar diez dibujos por condición"
+        ],
+        "correct": 0,
+        "explanation": "Un dibujo más grande también puede ser más fácil de localizar. Así se mezclarían tamaño y contraste."
+      }
+    ],
+    "diagram": {
+      "title": "Una prueba con dibujos",
+      "items": [
+        {
+          "label": "Fondo",
+          "detail": "Se modifica el contraste."
+        },
+        {
+          "label": "Detección",
+          "detail": "Se cuentan ubicaciones correctas."
+        },
+        {
+          "label": "Control",
+          "detail": "La figura conserva su tamaño."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "Sernanp · Reserva Nacional de Lachay",
+        "url": "https://visitaareasnaturales.sernanp.gob.pe/anps/reserva-nacional-de-lachay/"
+      },
+      {
+        "name": "Atlas · Zorro de Sechura en las lomas (CC BY-SA 4.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Zorro_costero.jpg"
+      }
+    ],
+    "icono": "🦊",
+    "iconos": [
+      "🟫",
+      "👁️",
+      "📐"
+    ],
+    "table": {
+      "caption": "Aciertos de práctica entre diez dibujos por fondo",
+      "headers": [
+        "Ronda",
+        "Parecido",
+        "Diferente"
+      ],
+      "rows": [
+        [
+          "1",
+          "4",
+          "9"
+        ],
+        [
+          "2",
+          "6",
+          "8"
+        ],
+        [
+          "3",
+          "5",
+          "9"
+        ]
+      ]
+    },
+    "photo": "p596",
+    "fig": "datos6 dobles 2 Siluetas_localizadas_en_cada_tipo_de_fondo Ronda~Parecido~Diferente 1~4~9 2~6~8 3~5~9"
+  },
+  {
+    "id": "g06cti18",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Evidencias visuales de fauna",
+    "title": "Una regla de identificación necesita una prueba nueva",
+    "intro": "Evalúa un criterio de clasificación de fotografías sin forzar una decisión cuando falta información.",
+    "sections": [
+      {
+        "title": "Una colección de aves marinas",
+        "text": "La imagen del atlas muestra un guanay con pecho blanco y espalda oscura. Otra referencia del atlas muestra una chuita de cuerpo gris y patas rojas. En una colección ficticia de imágenes ya identificadas de esas dos especies, un equipo ensaya descripciones que combinan varios rasgos. Si la foto no los muestra, deja la identificación pendiente."
+      },
+      {
+        "title": "Separar el desarrollo de la prueba",
+        "text": "El grupo ajusta su regla mirando diez fotos. Para evaluarla usa otras diez del mismo tipo, sin ver sus rótulos hasta el final. Distingue acierto, confusión e imagen pendiente. Este ejercicio evalúa una regla escolar aplicada a fotos, no sustituye una identificación especializada."
+      }
+    ],
+    "problem": "¿Por qué conviene informar el resultado de las fotos nuevas aunque sea menos favorable?",
+    "steps": [
+      "En el grupo que ayudó a diseñar la regla hay nueve aciertos, ninguna confusión y una pendiente.",
+      "En el grupo nuevo se obtienen siete aciertos, una confusión y dos pendientes.",
+      "Revisa si las tres categorías suman diez en ambos grupos y compara los aciertos."
+    ],
+    "answer": "Las fotos nuevas prueban si la regla sirve fuera de los ejemplos conocidos. En ellas logró siete aciertos de diez oportunidades. Hay que revisar también una confusión y dos casos pendientes.",
+    "research": "Escribe una ficha de revisión en papel que distinga «rasgo visible», «rasgo fuera del encuadre» y «clasificación pendiente». Explica qué resolvería una nueva vista.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Dame dos pequeños conjuntos de fotografías ficticias de aves, uno usado para redactar una regla y otro para comprobarla. Pídeme distinguir aciertos, errores y casos pendientes. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué dejar una imagen pendiente puede ser una decisión razonable?",
+      "options": [
+        "Faltan rasgos visibles para aplicar la regla.",
+        "Toda foto pendiente cuenta como un acierto seguro.",
+        "Una fotografía borrosa identifica por sí sola a una especie."
+      ],
+      "correct": 0,
+      "explanation": "Reconocer que la evidencia es insuficiente evita adjudicar una identificación sin respaldo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En la colección nueva, ¿cuántas imágenes recibieron una identificación, acertada o confundida?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Suma los aciertos y la confusión. Excluye las pendientes.",
+        "explanation": "Siete aciertos y una confusión suman ocho identificaciones en diez fotos."
+      },
+      {
+        "type": "choice",
+        "hint": "Las fotos usadas para corregir la regla ya se conocen.",
+        "q": "Si se mejora la regla usando las diez fotos nuevas, ¿cómo conviene evaluarla después?",
+        "options": [
+          "Quitando del informe todas las imágenes pendientes",
+          "Solo con las siete fotografías que ya acertó",
+          "Con otro conjunto de fotos ya identificadas que el equipo no haya visto"
+        ],
+        "correct": 2,
+        "explanation": "Un tercer conjunto permite probar la regla revisada sin limitarse a ejemplos empleados durante el ajuste."
+      }
+    ],
+    "diagram": {
+      "title": "Comprobar una regla",
+      "items": [
+        {
+          "label": "Fotos",
+          "detail": "Dos conjuntos de diez imágenes."
+        },
+        {
+          "label": "Rasgos",
+          "detail": "Se usa más de una característica."
+        },
+        {
+          "label": "Revisión",
+          "detail": "Se registran también dudas y errores."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "Sernanp · Recuperación de las aves guaneras (2026)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1414353-sernanp-impulsa-acciones-para-la-recuperacion-y-el-repoblamiento-de-las-aves-guaneras"
+      },
+      {
+        "name": "Atlas · Guanay o cormorán guanay (CC BY-SA 3.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Cormoran.de.bougainville1.jpg"
+      },
+      {
+        "name": "Atlas · Chuita o cormorán de patas rojas (CC BY-SA 4.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Cormoran_gris_en_Puesto_del_japones.jpg"
+      }
+    ],
+    "icono": "🐦",
+    "iconos": [
+      "📸",
+      "🔍",
+      "🗃️"
+    ],
+    "table": {
+      "caption": "Resultados ficticios de una regla escolar",
+      "headers": [
+        "Conjunto",
+        "Aciertos",
+        "Errores",
+        "Pendientes"
+      ],
+      "rows": [
+        [
+          "Diseño",
+          "9",
+          "0",
+          "1"
+        ],
+        [
+          "Prueba",
+          "7",
+          "1",
+          "2"
+        ]
+      ]
+    },
+    "photo": "p627",
+    "fig": "datos6 tabla 0 Se_reservan_imágenes_distintas_para_la_prueba Conjunto~Aciertos~Errores~Pendientes Diseño~9~0~1 Prueba~7~1~2"
+  },
+  {
+    "id": "g06cti19",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Registros y modelos en San Martín",
+    "title": "El código del cielo más frecuente",
+    "intro": "Decide qué cálculo tiene sentido cuando los números representan categorías de observación.",
+    "sections": [
+      {
+        "title": "Una clave del Senamhi",
+        "text": "En la página 9 del cuaderno de campo de Copal Sacha se usan códigos para describir el cielo. En la clave, 1 corresponde a despejado, 2 a nublado parcial, 3 a nublado, 4 a cubierto con lluvia y 5 a cubierto con lluvia y tormenta. El ejercicio usa esa clave y nueve observaciones inventadas para una misma hora."
+      },
+      {
+        "title": "Categorías y medidas",
+        "text": "La hipótesis es que el cielo nublado fue la categoría más frecuente. Para probarla se busca la moda, es decir, el valor que más se repite. El número de cada categoría sirve para identificarla y no indica milímetros de lluvia ni una cantidad de nubes."
+      }
+    ],
+    "problem": "¿El recuento de los nueve días respalda la hipótesis y qué límite tiene esa conclusión?",
+    "steps": [
+      "Lee la columna de frecuencias. Despejado aparece una vez y nublado parcial dos.",
+      "Nublado aparece cuatro veces, cubierto con lluvia dos y con tormenta ninguna.",
+      "Suma 1 + 2 + 4 + 2 + 0 = 9 y comprueba que cuatro es la frecuencia máxima."
+    ],
+    "answer": "Sí. La moda es la categoría nublado, código 3, con cuatro apariciones. Fue la más frecuente, aunque cuatro de nueve es menos de la mitad de las observaciones.",
+    "research": "Reemplaza los códigos por letras en tu cuaderno. Comprueba si cambia la categoría más frecuente y explica por qué el valor de la moda debe interpretarse con la clave.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Usa cinco códigos de estado del cielo y una tabla escolar de frecuencias inventadas. Pídeme explicar qué se puede calcular y qué significaría promediar etiquetas. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué error habría en informar que el código 4 equivale a cuatro milímetros de lluvia?",
+      "options": [
+        "Suponer que dos días tuvieron el mismo tipo de cielo",
+        "Contar una frecuencia igual a cero",
+        "Confundir una categoría de cielo con una medición de precipitación"
+      ],
+      "correct": 2,
+      "explanation": "El 4 representa una categoría. La cantidad de lluvia requiere una medición con unidad de volumen por superficie o de altura de agua."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos registros adicionales de la categoría nublado se necesitan para que alcance seis apariciones, sin cambiar los anteriores?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Compara la frecuencia actual con la deseada.",
+        "explanation": "A las cuatro apariciones se agregan dos para llegar a seis."
+      },
+      {
+        "type": "choice",
+        "hint": "Comprueba el periodo y el tipo de información recogida.",
+        "q": "¿Qué frase presenta con precisión el resultado?",
+        "options": [
+          "«Se registraron cuatro milímetros de lluvia cada día».",
+          "«Nublado fue la categoría más frecuente a esa hora en estos nueve días».",
+          "«El tiempo de todo el año fue nublado»."
+        ],
+        "correct": 1,
+        "explanation": "Los nueve registros corresponden a una hora determinada y describen categorías de cielo."
+      }
+    ],
+    "diagram": {
+      "title": "Interpretar la clave",
+      "items": [
+        {
+          "label": "Cuaderno",
+          "detail": "La clave está en la página 9."
+        },
+        {
+          "label": "Categoría",
+          "detail": "Nublado corresponde al código 3."
+        },
+        {
+          "label": "Frecuencia",
+          "detail": "El código 3 aparece cuatro veces."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Cuaderno de campo del colegio Manuel Seoane Corrales (PDF, página digital 9)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674102/7177207-cuaderno-de-campo-copal-sacha.pdf#page=9"
+      }
+    ],
+    "icono": "🌥️",
+    "iconos": [
+      "📓",
+      "☁️",
+      "🔢"
+    ],
+    "table": {
+      "caption": "Ejemplo ficticio que aplica la clave del Senamhi",
+      "headers": [
+        "Código",
+        "Estado del cielo",
+        "Veces"
+      ],
+      "rows": [
+        [
+          "1",
+          "Despejado",
+          "1"
+        ],
+        [
+          "2",
+          "Nublado parcial",
+          "2"
+        ],
+        [
+          "3",
+          "Nublado",
+          "4"
+        ],
+        [
+          "4",
+          "Lluvia",
+          "2"
+        ],
+        [
+          "5",
+          "Lluvia y tormenta",
+          "0"
+        ]
+      ]
+    },
+    "document": "pub_gob7177207",
+    "docPage": 9,
+    "fig": "datos6 tabla 0 La_moda_es_la_categoría_con_más_observaciones Código~Estado_del_cielo~Veces 1~Despejado~1 2~Nublado_parcial~2 3~Nublado~4 4~Lluvia~2 5~Lluvia_y_tormenta~0"
+  },
+  {
+    "id": "g06cti20",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Registros y modelos en San Martín",
+    "title": "Dos lugares medidos a la misma hora",
+    "intro": "Contrasta una hipótesis con pares de mediciones y detecta cuánto puede confundir una diferencia de horario.",
+    "sections": [
+      {
+        "title": "Un plan de Copal Sacha",
+        "text": "La página 17 del atlas del Senamhi describe la propuesta de comparar una zona con cobertura forestal y una zona deforestada a las 07:00, 13:00 y 19:00. Para practicar se usa una tabla inventada, sin atribuir las temperaturas al colegio. La hipótesis de aula es que el sitio sin cobertura presenta una temperatura mayor en los tres horarios."
+      },
+      {
+        "title": "Qué debe mantenerse comparable",
+        "text": "Conviene usar instrumentos equivalentes, la misma altura de medición y condiciones de instalación comparables. Dentro de cada par interesa leer los dos lugares al mismo tiempo. Repetir en otros días ayudaría a saber si se mantiene la relación."
+      }
+    ],
+    "problem": "¿Los tres pares de datos respaldan la predicción para el día simulado?",
+    "steps": [
+      "A las 07:00 ambos sitios registran 22 °C. La diferencia es cero.",
+      "A las 13:00 el sitio sin cobertura marca 32 °C y el de bosque 28 °C. La diferencia es cuatro grados.",
+      "A las 19:00 se comparan 25 °C con 24 °C. La diferencia es un grado."
+    ],
+    "answer": "La predicción se cumple a las 13:00 y a las 19:00. La igualdad de las 07:00 impide decir que el sitio sin cobertura fue más cálido en los tres horarios.",
+    "research": "Crea una tabla vacía para repetir las tres comparaciones durante una semana. Señala cuándo revisarías si un sensor cambió de ubicación y cómo informarías esa dificultad.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Dame una hipótesis sobre dos sitios ficticios y seis temperaturas a tres horas. Pídeme buscar una excepción antes de redactar la conclusión. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué comparación confundiría el horario con la diferencia entre lugares?",
+      "options": [
+        "Ambos lugares a las 13:00",
+        "Ambos lugares a las 19:00",
+        "Bosque a las 07:00 frente a zona sin cobertura a las 13:00"
+      ],
+      "correct": 2,
+      "explanation": "Comparar la mañana de un sitio con el mediodía de otro introduce el cambio de hora como explicación adicional."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿En cuántos de los tres horarios fue estrictamente mayor la temperatura del lugar sin cobertura?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Una igualdad no cuenta como valor mayor.",
+        "explanation": "A las 13:00 y 19:00 se cumple la desigualdad. A las 07:00 las lecturas coinciden."
+      },
+      {
+        "type": "choice",
+        "hint": "Considera cuántos lugares y días se compararon.",
+        "q": "¿Qué afirmación necesitaría más evidencia?",
+        "options": [
+          "En el ejemplo se estudiaron tres horarios.",
+          "La pérdida de cobertura explica por sí sola toda diferencia de temperatura en la región.",
+          "La diferencia de las 13:00 fue cuatro grados."
+        ],
+        "correct": 1,
+        "explanation": "Una comparación de dos sitios durante un día no descarta todos los demás factores ni representa a toda la región."
+      }
+    ],
+    "diagram": {
+      "title": "Tres pares simultáneos",
+      "items": [
+        {
+          "label": "Horas",
+          "detail": "Se compara el mismo momento."
+        },
+        {
+          "label": "Temperatura",
+          "detail": "Se usan grados Celsius."
+        },
+        {
+          "label": "Revisión",
+          "detail": "La igualdad matinal limita la hipótesis."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (PDF, página digital 17)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf#page=17"
+      }
+    ],
+    "icono": "🌳",
+    "iconos": [
+      "🕖",
+      "🌡️",
+      "📋"
+    ],
+    "table": {
+      "caption": "Simulación escolar inspirada en el plan · Temperatura (°C)",
+      "headers": [
+        "Hora",
+        "Bosque",
+        "Sin cobertura"
+      ],
+      "rows": [
+        [
+          "07:00",
+          "22",
+          "22"
+        ],
+        [
+          "13:00",
+          "28",
+          "32"
+        ],
+        [
+          "19:00",
+          "24",
+          "25"
+        ]
+      ]
+    },
+    "document": "pub_gob7177170",
+    "docPage": 17,
+    "fig": "datos6 dobles 8 Temperaturas_de_práctica_a_la_misma_hora_(°C) Hora~Bosque~Sin_cobertura 07:00~22~22 13:00~28~32 19:00~24~25"
+  },
+  {
+    "id": "g06cti21",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Registros y modelos en San Martín",
+    "title": "Un tramo de quebrada y una pregunta sobre el agua",
+    "intro": "Distingue la rapidez de un objeto en la superficie del caudal de toda una corriente.",
+    "sections": [
+      {
+        "title": "Una experiencia documentada",
+        "text": "El atlas del Senamhi describe en su página 8 un trabajo con escolares de secundaria y especialistas en la quebrada Chumbakiwi, en San Martín. Se menciona un tramo de 20 m. Aquí solo se interpretan tiempos inventados en papel. No se realiza la actividad ni se ingresa a una corriente."
+      },
+      {
+        "title": "Qué indica la medición",
+        "text": "Dividir una distancia entre el tiempo da la rapidez media en ese recorrido. El caudal indica el volumen de agua que pasa por una sección durante cierto tiempo. Para estimarlo harían falta además datos de la sección de paso y de la rapidez del agua en distintas zonas."
+      }
+    ],
+    "problem": "Si un objeto demora menos en recorrer los mismos 20 m, ¿se ha demostrado que pasa más volumen de agua por segundo?",
+    "steps": [
+      "En el registro A, 20 m entre 10 s da 2 m por segundo.",
+      "En el registro B, 20 m entre 8 s da 2,5 m por segundo.",
+      "Compara las unidades. Metros por segundo describen rapidez y litros por segundo expresarían caudal."
+    ],
+    "answer": "El objeto del registro B avanza más rápido en la superficie. No se dispone de suficiente información sobre el ancho, la profundidad y la distribución de velocidades para comparar los caudales.",
+    "research": "Dibuja dos secciones imaginarias, una angosta y otra ancha. Explica por qué conocer solo el tiempo de un objeto superficial deja abierta la pregunta sobre el volumen.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Propón datos de papel sobre dos recorridos virtuales de igual longitud y tiempos distintos. Pídeme separar rapidez de caudal sin plantear salidas de campo. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué dato adicional se necesita para describir el tamaño de la sección por donde pasa el agua?",
+      "options": [
+        "El ancho y las profundidades del paso",
+        "La fecha de impresión del atlas",
+        "El nombre de la persona que anotó el tiempo"
+      ],
+      "correct": 0,
+      "explanation": "Las dimensiones permiten aproximar el área de paso. El nombre y la fecha editorial no aportan esa medida."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si un objeto recorriera en el modelo 20 m en 5 s, ¿cuál sería su rapidez media en metros por segundo?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Divide la longitud del tramo entre el tiempo.",
+        "explanation": "20 ÷ 5 = 4 metros por segundo."
+      },
+      {
+        "type": "choice",
+        "hint": "Identifica el tipo de dato y su procedencia.",
+        "q": "¿Qué título resulta más fiel a la tabla?",
+        "options": [
+          "«Tiempos de dos recorridos superficiales simulados»",
+          "«Volumen anual de la quebrada»",
+          "«Medición oficial del caudal de San Martín»"
+        ],
+        "correct": 0,
+        "explanation": "Los tiempos son inventados para practicar y corresponden a dos recorridos. La fuente proporciona el contexto y la longitud del tramo."
+      }
+    ],
+    "diagram": {
+      "title": "De un recorrido a una magnitud",
+      "items": [
+        {
+          "label": "Tramo",
+          "detail": "Los dos registros usan 20 m."
+        },
+        {
+          "label": "Tiempo",
+          "detail": "Las duraciones son distintas."
+        },
+        {
+          "label": "Sección",
+          "detail": "Faltan datos para estimar el caudal."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (PDF, página digital 8)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf#page=8"
+      }
+    ],
+    "icono": "🏞️",
+    "iconos": [
+      "📏",
+      "⏱️",
+      "📐"
+    ],
+    "table": {
+      "caption": "Tramo citado por el Senamhi y tiempos ficticios",
+      "headers": [
+        "Registro",
+        "Tramo (m)",
+        "Tiempo (s)"
+      ],
+      "rows": [
+        [
+          "A",
+          "20",
+          "10"
+        ],
+        [
+          "B",
+          "20",
+          "8"
+        ]
+      ]
+    },
+    "document": "pub_gob7177170",
+    "docPage": 8,
+    "fig": "datos6 tabla 0 El_tiempo_de_un_recorrido_permite_estimar_rapidez Registro~Tramo_(m)~Tiempo_(s) A~20~10 B~20~8"
+  },
+  {
+    "id": "g06cti22",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Registros y modelos en San Martín",
+    "title": "Dos climas comparten parte de sus intervalos",
+    "intro": "Revisa una hipótesis de clasificación cuando un valor cabe en más de un grupo.",
+    "sections": [
+      {
+        "title": "Los climas de San José de Sisa",
+        "text": "La página 22 del atlas del Senamhi presenta dos tipos de clima en este distrito de San Martín. El cálido tiene un intervalo de lluvia anual de 2000 a 3500 mm. El templado de las zonas altas registra un intervalo de 1200 a 3000 mm. La tabla conserva también los intervalos de temperatura máxima indicados en la publicación."
+      },
+      {
+        "title": "Un dato compatible puede ser insuficiente",
+        "text": "Un intervalo incluye valores entre sus extremos. Su parte común o intersección reúne los valores compatibles con ambos grupos. La hipótesis de aula sostiene que basta el intervalo de lluvia para distinguir siempre los dos climas."
+      }
+    ],
+    "problem": "¿Qué ocurre si se recoge como referencia una lluvia anual de 2500 mm?",
+    "steps": [
+      "Verifica que 2500 está entre 2000 y 3500, el intervalo cálido.",
+      "Comprueba que también está entre 1200 y 3000, el intervalo templado.",
+      "Identifica el tramo compartido, desde 2000 hasta 3000 mm."
+    ],
+    "answer": "El valor de 2500 mm es compatible con ambos intervalos y contradice la idea de que la lluvia siempre basta para distinguirlos. Conviene consultar también los indicadores de temperatura y el mapa climático.",
+    "research": "Marca en dos rectas los intervalos de lluvia de la tabla. Propón un valor solo compatible con cada intervalo y otro común. Explica por qué un solo año no define el clima de un lugar.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Dame dos intervalos climáticos ficticios con una parte compartida. Pídeme comprobar un criterio de clasificación con un valor que pueda pertenecer a ambos. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Cuál de estos valores está dentro del intervalo de lluvia templado y fuera del cálido de la tabla?",
+      "options": [
+        "1500 mm",
+        "3300 mm",
+        "2200 mm"
+      ],
+      "correct": 0,
+      "explanation": "1500 está entre 1200 y 3000 y por debajo de 2000. Los 2200 caben en ambos y los 3300 solo en el cálido."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos milímetros separan el extremo superior y el inferior del tramo común de lluvia anual?",
+        "answers": [
+          "1000"
+        ],
+        "hint": "Usa 3000 como extremo superior común y 2000 como inferior.",
+        "explanation": "3000 − 2000 = 1000 mm de amplitud."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara los dos intervalos de temperatura máxima.",
+        "q": "¿Qué otra pista de la tabla corresponde únicamente al intervalo de máxima del clima cálido?",
+        "options": [
+          "26 °C",
+          "30 °C",
+          "29 °C"
+        ],
+        "correct": 1,
+        "explanation": "30 °C está por encima de 29 °C, que es el extremo superior del intervalo templado, y dentro de 29 a 31 °C."
+      }
+    ],
+    "diagram": {
+      "title": "Intervalos superpuestos",
+      "items": [
+        {
+          "label": "Distrito",
+          "detail": "Se describen dos tipos de clima."
+        },
+        {
+          "label": "Temperatura",
+          "detail": "Ofrece un segundo indicador."
+        },
+        {
+          "label": "Coincidencia",
+          "detail": "La lluvia comparte un intervalo."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (PDF, página digital 22)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf#page=22"
+      }
+    ],
+    "icono": "🌧️",
+    "iconos": [
+      "🗺️",
+      "🌡️",
+      "🔍"
+    ],
+    "table": {
+      "caption": "Senamhi · San José de Sisa, intervalos de referencia",
+      "headers": [
+        "Clima",
+        "Lluvia anual (mm)",
+        "Máxima (°C)"
+      ],
+      "rows": [
+        [
+          "Cálido",
+          "2000 a 3500",
+          "29 a 31"
+        ],
+        [
+          "Templado",
+          "1200 a 3000",
+          "25 a 29"
+        ]
+      ]
+    },
+    "document": "pub_gob7177170",
+    "docPage": 22,
+    "fig": "datos6 tabla 0 Dos_tipos_de_clima_en_un_mismo_distrito Clima~Lluvia_anual_(mm)~Máxima_(°C) Cálido~2000_a_3500~29_a_31 Templado~1200_a_3000~25_a_29"
+  },
+  {
+    "id": "g06cti23",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Registros y modelos en San Martín",
+    "title": "Un mapa que admite tanto aumento como disminución",
+    "intro": "Interpreta una proyección con un intervalo de cambios porcentuales y diferencia un escenario de una observación.",
+    "sections": [
+      {
+        "title": "La zona de Copal Sacha",
+        "text": "El atlas del Senamhi presenta en la página 24 un mapa de cambios de precipitación anual hacia mediados de siglo. La zona de la comunidad de Copal Sacha corresponde a un intervalo entre una disminución del 5 % y un aumento del 5 %. Una proyección explora cambios bajo determinados supuestos y no equivale a una medición futura ya realizada."
+      },
+      {
+        "title": "Una base de cálculo inventada",
+        "text": "Para interpretar la escala del mapa, supongamos una referencia de 2000 mm de lluvia anual. Ese valor se usa solo para practicar. El 5 % representa cinco partes de cada cien. Se calcula del mismo modo para una disminución o un aumento."
+      }
+    ],
+    "problem": "¿El color de esa zona demuestra que la lluvia necesariamente aumentará? ¿Qué representan los dos extremos en el ejemplo?",
+    "steps": [
+      "Calcula 5 % de 2000. Divide 2000 entre 100 y multiplica 20 por 5 para obtener 100 mm.",
+      "Con una disminución de 100 mm quedarían 1900 mm.",
+      "Con un aumento de 100 mm se alcanzarían 2100 mm. El valor sin cambio de 2000 también cabe en el intervalo."
+    ],
+    "answer": "El mapa admite cambios en ambos sentidos y también un cambio nulo dentro de esa clase. Con la base ficticia, los extremos equivalen a 1900 y 2100 mm.",
+    "research": "Prueba otra base imaginaria de 3000 mm y calcula los dos extremos. Encierra el porcentaje que proviene de la fuente y subraya el número que elegiste solo para practicar.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Dame un intervalo de cambio porcentual con valores a ambos lados de cero y una base de lluvia inventada. Pídeme explicar qué predicciones serían demasiado seguras. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Cuál de estas afirmaciones respeta el alcance del mapa?",
+      "options": [
+        "El mapa garantiza un aumento del cinco por ciento.",
+        "La clase de la zona incluye un cambio de cero por ciento.",
+        "Ya se midieron 2100 mm en el año 2050."
+      ],
+      "correct": 1,
+      "explanation": "Un intervalo que va de menos cinco a más cinco incluye cero. Los otros enunciados convierten una proyección en una certeza."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con una referencia ficticia de 3000 mm, ¿a cuántos milímetros equivale un cambio del 5 % en magnitud?",
+        "answers": [
+          "150"
+        ],
+        "hint": "Calcula cinco veces la centésima parte de 3000.",
+        "explanation": "3000 ÷ 100 = 30 y 30 × 5 = 150 mm."
+      },
+      {
+        "type": "choice",
+        "hint": "Separa la información tomada de la publicación del número inventado.",
+        "q": "¿Qué rótulo evita que se confunda el ejemplo con una medición oficial?",
+        "options": [
+          "«Registro confirmado de la próxima década»",
+          "«Lluvia exacta medida por el colegio en 2050»",
+          "«Cálculo ilustrativo con una base supuesta de 2000 mm»"
+        ],
+        "correct": 2,
+        "explanation": "El rótulo explicita qué parte se usó para practicar y evita atribuir al Senamhi una medición inexistente."
+      }
+    ],
+    "diagram": {
+      "title": "El signo del cambio",
+      "items": [
+        {
+          "label": "Disminución",
+          "detail": "Se resta el cinco por ciento."
+        },
+        {
+          "label": "Referencia",
+          "detail": "2000 mm solo para el ejemplo."
+        },
+        {
+          "label": "Aumento",
+          "detail": "Se suma el cinco por ciento."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (PDF, página digital 24)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf#page=24"
+      }
+    ],
+    "icono": "🗺️",
+    "iconos": [
+      "➖",
+      "💧",
+      "➕"
+    ],
+    "table": {
+      "caption": "Ejemplo de cálculo con la clase del mapa",
+      "headers": [
+        "Escenario",
+        "Cambio",
+        "Lluvia (mm)"
+      ],
+      "rows": [
+        [
+          "Disminución",
+          "−5 %",
+          "1900"
+        ],
+        [
+          "Sin cambio",
+          "0 %",
+          "2000"
+        ],
+        [
+          "Aumento",
+          "+5 %",
+          "2100"
+        ]
+      ]
+    },
+    "document": "pub_gob7177170",
+    "docPage": 24,
+    "fig": "datos6 tabla 0 Los_milímetros_se_calcularon_con_una_base_ficticia Escenario~Cambio~Lluvia_(mm) Disminución~−5_%~1900 Sin_cambio~0_%~2000 Aumento~+5_%~2100"
+  },
+  {
+    "id": "g06cti24",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Registros y modelos en San Martín",
+    "title": "Cómo evaluar un pronóstico después de la fecha prevista",
+    "intro": "Organiza una verificación que conserve la fecha de emisión y compare las mismas horas y lugares.",
+    "sections": [
+      {
+        "title": "Dos fechas distintas en cada pronóstico",
+        "text": "El atlas de Copal Sacha describe productos meteorológicos a tres y a diez días en sus páginas 28 y 29. La fecha en que se emite una previsión puede diferir del día al que se refiere. El ejercicio usa cuatro temperaturas máximas pronosticadas con un día de anticipación y sus observaciones posteriores, todas ficticias para un mismo lugar."
+      },
+      {
+        "title": "Qué diferencia nos interesa",
+        "text": "Para evaluar la magnitud de un error, resta la temperatura menor de la mayor en cada pareja. Así una previsión dos grados por encima y otra dos grados por debajo cuentan como errores de dos grados cada una y no se cancelan."
+      }
+    ],
+    "problem": "¿En cuántos días quedó el pronóstico a un grado o menos de la temperatura observada?",
+    "steps": [
+      "El martes se comparan 28 y 29 °C. La diferencia es un grado. El miércoles se comparan 30 y 28 °C. Hay dos grados.",
+      "El jueves se comparan 29 y 29 °C. La diferencia es cero. El viernes se comparan 27 y 29 °C. Hay dos grados.",
+      "Selecciona las diferencias que cumplen el límite, 1 y 0."
+    ],
+    "answer": "El pronóstico quedó a un grado o menos en dos de cuatro días, martes y jueves. Una revisión más amplia necesitaría más fechas y mantener el mismo plazo de anticipación.",
+    "research": "Agrega a la tabla una columna con la fecha de emisión del pronóstico de cada día. Explica por qué usar una actualización publicada después de la observación alteraría la prueba.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Dame cuatro pronósticos ficticios y sus observaciones para la misma localidad. Pídeme comparar los errores sin dejar que se anulen los de signos opuestos. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué se conservan las previsiones emitidas antes de cada día?",
+      "options": [
+        "Permiten revisar lo que realmente se anticipó antes de conocer la observación.",
+        "Hacen que todas las temperaturas coincidan.",
+        "Eliminan el efecto de la diferencia entre lugares."
+      ],
+      "correct": 0,
+      "explanation": "Una evaluación válida compara la predicción disponible a tiempo con lo que se observó después."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos grados Celsius suman las magnitudes de los errores de los cuatro días?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Suma las diferencias 1, 2, 0 y 2.",
+        "explanation": "1 + 2 + 0 + 2 = 5 grados de diferencia acumulada en los cuatro pares."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca un pronóstico dos grados mayor y otro dos grados menor que lo observado.",
+        "q": "¿Qué días presentan errores de igual magnitud pero en sentidos opuestos?",
+        "options": [
+          "Jueves y viernes",
+          "Martes y jueves",
+          "Miércoles y viernes"
+        ],
+        "correct": 2,
+        "explanation": "El miércoles se pronosticaron dos grados de más y el viernes dos de menos."
+      }
+    ],
+    "diagram": {
+      "title": "Verificar la predicción",
+      "items": [
+        {
+          "label": "Pronóstico",
+          "detail": "Se conserva antes del día previsto."
+        },
+        {
+          "label": "Observación",
+          "detail": "Mismo lugar y misma variable."
+        },
+        {
+          "label": "Error",
+          "detail": "Se compara el tamaño de la diferencia."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (PDF, página digital 28)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf#page=28"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (PDF, página digital 29)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf#page=29"
+      }
+    ],
+    "icono": "📅",
+    "iconos": [
+      "🌦️",
+      "🗒️",
+      "📈"
+    ],
+    "table": {
+      "caption": "Temperaturas máximas ficticias en °C",
+      "headers": [
+        "Día",
+        "Pronóstico",
+        "Observación"
+      ],
+      "rows": [
+        [
+          "Martes",
+          "28",
+          "29"
+        ],
+        [
+          "Miércoles",
+          "30",
+          "28"
+        ],
+        [
+          "Jueves",
+          "29",
+          "29"
+        ],
+        [
+          "Viernes",
+          "27",
+          "29"
+        ]
+      ]
+    },
+    "document": "pub_gob7177170",
+    "docPage": 28,
+    "fig": "datos6 dobles 5 Se_conserva_el_pronóstico_del_día_anterior_(°C) Día~Pronóstico~Observación Martes~28~29 Miércoles~30~28 Jueves~29~29 Viernes~27~29"
+  },
+  {
+    "id": "g06cti25",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Lectura de estudios de conservación",
+    "title": "Un aumento de vicuñas con lugar y periodo definidos",
+    "intro": "Lee el alcance de una cifra y decide qué cantidades corresponden al mismo territorio.",
+    "sections": [
+      {
+        "title": "El territorio del recuento",
+        "text": "La nota del Sernanp de agosto de 2026 informa los registros de vicuñas de 2024 y 2025 en las áreas naturales protegidas del Perú, llamadas ANP. Incluye también una cifra para la Reserva Nacional de Salinas y Aguada Blanca. Esta reserva forma parte del conjunto de las ANP."
+      },
+      {
+        "title": "Dos modos de contar un cambio",
+        "text": "La diferencia cuenta cuántos ejemplares más se registraron. Para informar el aumento por cada cien del año inicial, se divide esa diferencia entre la cantidad de 2024 y se multiplica por cien. En ambos casos conviene precisar el territorio y las dos fechas que se comparan."
+      }
+    ],
+    "problem": "¿Qué cambio registraron las ANP en conjunto entre 2024 y 2025? ¿Cómo se relaciona con el 41,2 % de la noticia?",
+    "steps": [
+      "Elige las dos filas de todas las ANP. La fila de una sola reserva ya está incluida en la segunda.",
+      "Calcula el aumento de los registros. De 28 856 a 40 738 hay 11 882 ejemplares de diferencia.",
+      "Para verificar el porcentaje, calcula 11 882 ÷ 28 856 × 100. Redondeado a una cifra decimal, da 41,2 %."
+    ],
+    "answer": "En las ANP del Perú se registraron 11 882 vicuñas más en 2025 que en 2024. Es un aumento de aproximadamente 41,2 % respecto al registro inicial. La tabla por sí sola deja abiertas las causas del cambio.",
+    "research": "Redacta el titular de una noticia escolar con los años y el territorio. Haz un dibujo de dos recuadros, uno dentro de otro, para explicar dónde ubicas la reserva y dónde el conjunto de ANP.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Presenta cantidades de dos años para un conjunto y para una de sus partes. Guíame a elegir las filas comparables y a justificar qué número tomo como base de un cambio porcentual. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué sería un error sumar 36 219 a 40 738 para obtener las vicuñas de 2025 en las ANP?",
+      "options": [
+        "Ambos valores corresponden a 2024.",
+        "Las dos cantidades son porcentajes.",
+        "Se contaría dos veces a las vicuñas de una reserva."
+      ],
+      "correct": 2,
+      "explanation": "Los 36 219 ejemplares de la reserva forman parte del total de 40 738 de ese año."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas vicuñas se registraron en las demás ANP en 2025, al excluir Salinas y Aguada Blanca?",
+        "answers": [
+          "4519"
+        ],
+        "hint": "Resta del total de 2025 el dato de la reserva.",
+        "explanation": "40 738 − 36 219 = 4519 vicuñas en el resto de las ANP."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca un registro de los lugares incluidos en cada año.",
+        "q": "¿Qué información adicional pedirías para evaluar si se visitaron las mismas zonas en ambos años?",
+        "options": [
+          "El número de fotos de una vicuña",
+          "Los mapas de cobertura de cada recuento",
+          "El día de publicación de la noticia"
+        ],
+        "correct": 1,
+        "explanation": "Los mapas permitirían comparar el territorio cubierto y detectar zonas agregadas o retiradas."
+      }
+    ],
+    "diagram": {
+      "title": "Cómo informar una variación",
+      "items": [
+        {
+          "label": "Alcance",
+          "detail": "Áreas naturales protegidas del Perú."
+        },
+        {
+          "label": "Base",
+          "detail": "El punto de partida es 2024."
+        },
+        {
+          "label": "Cambio",
+          "detail": "Diferencia respecto de esa base."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "Sernanp · Vicuñas en áreas protegidas (2026)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1430811-poblacion-de-vicunas-en-areas-naturales-protegidas-crece-41-2-y-se-fortalece-su-conservacion"
+      },
+      {
+        "name": "Atlas · Vicuña (CC BY-SA 3.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Vicunacrop2.jpg"
+      }
+    ],
+    "icono": "🦙",
+    "iconos": [
+      "📍",
+      "📅",
+      "📈"
+    ],
+    "table": {
+      "caption": "Sernanp · Vicuñas registradas en las ANP",
+      "headers": [
+        "Año",
+        "Ámbito",
+        "Ejemplares"
+      ],
+      "rows": [
+        [
+          "2024",
+          "Todas las ANP",
+          "28 856"
+        ],
+        [
+          "2025",
+          "Todas las ANP",
+          "40 738"
+        ],
+        [
+          "2025",
+          "Salinas y Aguada Blanca",
+          "36 219"
+        ]
+      ]
+    },
+    "photo": "p047",
+    "fig": "datos6 tabla 0 Salinas_y_Aguada_Blanca_forma_parte_del_total Año~Ámbito~Ejemplares 2024~Todas_las_ANP~28_856 2025~Todas_las_ANP~40_738 2025~Solo_la_reserva~36_219"
+  },
+  {
+    "id": "g06cti26",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Lectura de estudios de conservación",
+    "title": "Pingüinos en dos recuentos con distinta cobertura",
+    "intro": "Pon a prueba una conclusión sobre un supuesto aumento cuando se añade un sector a la segunda visita.",
+    "sections": [
+      {
+        "title": "Lo que se conoce al inicio de un censo",
+        "text": "El Sernanp anunció en enero de 2026 el inicio del censo de pingüinos de Humboldt. Mencionó, entre otros lugares, las islas Asia y Pachacamac en Lima y Santa en Áncash. La noticia describe el comienzo del trabajo. Las cifras de la tabla son de práctica y corresponden a sectores imaginarios."
+      },
+      {
+        "title": "La comparación cambia al ampliar el recorrido",
+        "text": "Los sectores A y B tienen recuentos en las dos visitas, hechos con el mismo método. El sector C solo se visitó la segunda vez. Al comparar los totales, revisa qué parte del cambio podría explicarse por incluir un lugar adicional."
+      }
+    ],
+    "problem": "Un equipo sumó 44 y 54 pingüinos y anunció un aumento. ¿Qué ocurrió en los sectores que sí tienen dos recuentos?",
+    "steps": [
+      "Reúne los datos de la primera visita en A y B. La suma es 24 + 20 = 44.",
+      "En la segunda visita elige los mismos sectores. Suman 22 + 18 = 40.",
+      "Compara 40 con 44. La segunda visita dio cuatro registros menos en A y B. Los 14 de C elevan el total general de esa visita a 54."
+    ],
+    "answer": "En los dos sectores comparables se contaron cuatro pingüinos menos. Sumar el sector adicional invierte la impresión que dan los totales. Se desconoce cómo cambió el conjunto de los tres sectores.",
+    "research": "Imagina que aparece un registro antiguo de C. Prueba primero con 5 y luego con 18 pingüinos en la primera visita. Compara en ambos casos el conjunto de los tres sectores y explica por qué el dato faltante importa.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Diseña dos recuentos de aves con un lugar añadido en el segundo. Pregúntame qué puedo comparar y ensaya conmigo dos valores posibles para la visita faltante. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Cuál es el significado de «Sin visita» en el sector C?",
+      "options": [
+        "Se encontraron los mismos 14 que después.",
+        "Se confirmó que había cero pingüinos.",
+        "Se desconoce cuántos había durante el primer recuento."
+      ],
+      "correct": 2,
+      "explanation": "El equipo carece de un registro para esa fecha. Escribir cero supondría una visita con ausencia observada."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se suman todos los sectores visitados en cada fecha, ¿en cuánto supera el segundo total al primero?",
+        "answers": [
+          "10"
+        ],
+        "hint": "Compara 54 con 44.",
+        "explanation": "54 − 44 = 10. El segundo recorrido abarcó un sector más."
+      },
+      {
+        "type": "choice",
+        "hint": "Distingue la fuente institucional del ejemplo escolar.",
+        "q": "¿Qué recurso permite verificar que en la nota del Sernanp se está anunciando el comienzo del censo?",
+        "options": [
+          "El título y la fecha del comunicado oficial",
+          "La cantidad de pingüinos en una foto del álbum",
+          "La fila C de la tabla inventada"
+        ],
+        "correct": 0,
+        "explanation": "El comunicado ubica el inicio del trabajo en el tiempo. El álbum ilustra la especie y la tabla sirve para practicar."
+      }
+    ],
+    "diagram": {
+      "title": "Lugares que se comparan",
+      "items": [
+        {
+          "label": "Sectores A y B",
+          "detail": "Tienen datos de las dos visitas."
+        },
+        {
+          "label": "Revisión",
+          "detail": "Se suman los mismos lugares."
+        },
+        {
+          "label": "Sector C",
+          "detail": "Solo cuenta con un registro."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "Sernanp · Censo de pingüinos de Humboldt (2026)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1337105-se-inicia-censo-nacional-de-pinguinos-de-humboldt-para-fortalecer-estrategias-de-conservacion-en-el-litoral-peruano"
+      },
+      {
+        "name": "Ministerio del Ambiente del Perú · Refugios de vida. Áreas naturales protegidas (PDF, página digital 11)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10196689/8292609-refugios-de-vida-minam-1.pdf#page=11"
+      },
+      {
+        "name": "Atlas · Pingüino de Humboldt (CC BY-SA 3.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Spheniscus_humboldti_(Humboldt-Pinguine_-_Humboldt_Penguins)_-_Weltvogelpark_Walsrode_2013-01.jpg"
+      }
+    ],
+    "icono": "🐧",
+    "iconos": [
+      "🗺️",
+      "🔍",
+      "📋"
+    ],
+    "table": {
+      "caption": "Datos ficticios · Pingüinos contados",
+      "headers": [
+        "Sector",
+        "Visita 1",
+        "Visita 2"
+      ],
+      "rows": [
+        [
+          "A",
+          "24",
+          "22"
+        ],
+        [
+          "B",
+          "20",
+          "18"
+        ],
+        [
+          "C",
+          "Sin visita",
+          "14"
+        ]
+      ]
+    },
+    "photo": "p077",
+    "document": "pub_gob8292609",
+    "docPage": 11,
+    "fig": "datos6 tabla 0 Solo_A_y_B_tuvieron_dos_visitas Sector~Visita_1~Visita_2 A~24~22 B~20~18 C~Sin_visita~14"
+  },
+  {
+    "id": "g06cti27",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Lectura de estudios de conservación",
+    "title": "Taricayas de Loreto y la cifra que resume la noticia",
+    "intro": "Compara la cantidad aproximada que encabeza una noticia con el desglose de los resultados.",
+    "sections": [
+      {
+        "title": "Qué se contó en 2025",
+        "text": "El 19 de noviembre de 2025, el Sernanp informó sobre crías de taricaya procedentes de nidos de la quebrada Cashiboya, en Loreto. El resumen menciona «cerca de 500 taricayas». El cuerpo de la nota precisa las cantidades de crías nacidas en Monte Sinai y en Contamana que luego fueron liberadas."
+      },
+      {
+        "title": "Una cifra responde a una pregunta",
+        "text": "Para un cuadro de resultados interesa el número exacto. En un resumen breve puede servir una aproximación claramente señalada. Una foto de taricaya en el álbum del Sernanp ayuda a reconocer la especie, pero no permite calcular cuántas crías hubo en estos dos lugares."
+      }
+    ],
+    "problem": "¿Coincide el total de 488 crías indicado por la nota con el detalle por lugar? ¿Se contradice con el resumen?",
+    "steps": [
+      "Identifica dos grupos, 323 crías en Monte Sinai y 165 en Contamana.",
+      "Reúne las cantidades. Primero 323 + 100 = 423 y luego 423 + 65 = 488.",
+      "El total está más cerca de 500 que de 400. Al redondear a la centena más cercana se obtiene 500."
+    ],
+    "answer": "La suma comprueba el total exacto de 488 crías. La expresión «cerca de 500» comunica una aproximación compatible con los datos publicados.",
+    "research": "Escribe un pie para la tabla y una frase para un boletín escolar. Marca en cuál usaste una aproximación. Explica qué dato posterior necesitarías para saber cuántas de esas crías seguían vivas un año después.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Dame un resumen con una cantidad aproximada y dos subtotales exactos. Pregúntame si son compatibles y qué parte del resultado no se ha medido todavía. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué sería incorrecto afirmar que 488 crías sobrevivieron un año?",
+      "options": [
+        "Las crías proceden de dos lugares y por eso nunca se pueden sumar.",
+        "La cifra corresponde al nacimiento y la liberación, sin un recuento un año después.",
+        "Un total exacto siempre es menor que el número de sobrevivientes."
+      ],
+      "correct": 1,
+      "explanation": "Para hablar de supervivencia posterior hace falta un registro de lo ocurrido al cabo de ese tiempo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿En cuántas crías supera la cifra redondeada de 500 al total exacto?",
+        "answers": [
+          "12"
+        ],
+        "hint": "Calcula la distancia entre 488 y 500.",
+        "explanation": "500 − 488 = 12 crías de diferencia."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa qué dato permitiría volver a calcular la diferencia con otro año.",
+        "q": "¿Qué dato conviene guardar en una tabla para futuras comparaciones exactas?",
+        "options": [
+          "500 sin aclarar que se redondeó",
+          "488 con el año y la fuente",
+          "Únicamente la expresión «varias crías»"
+        ],
+        "correct": 1,
+        "explanation": "Con el total exacto, el año y la fuente, otro equipo puede revisar la comparación y el redondeo."
+      }
+    ],
+    "diagram": {
+      "title": "Cómo verificar el resumen",
+      "items": [
+        {
+          "label": "Resumen",
+          "detail": "Cerca de quinientas crías."
+        },
+        {
+          "label": "Desglose",
+          "detail": "Dos cantidades por lugar de nacimiento."
+        },
+        {
+          "label": "Alcance",
+          "detail": "El informe describe la liberación."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "Sernanp · Taricayas en la Sierra del Divisor (2025)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1292839-loreto-areas-naturales-protegidas-logran-autosostenibilidad-en-repoblamiento-de-taricayas-tras-10-anos-en-sierra-del-divisor"
+      },
+      {
+        "name": "Ministerio del Ambiente del Perú · Refugios de vida. Áreas naturales protegidas (PDF, página digital 14)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10196689/8292609-refugios-de-vida-minam-1.pdf#page=14"
+      }
+    ],
+    "icono": "🐢",
+    "iconos": [
+      "📰",
+      "🧮",
+      "🔎"
+    ],
+    "table": {
+      "caption": "Sernanp · Campaña de 2025 en Loreto",
+      "headers": [
+        "Lugar de nacimiento",
+        "Crías liberadas"
+      ],
+      "rows": [
+        [
+          "Monte Sinai",
+          "323"
+        ],
+        [
+          "Contamana",
+          "165"
+        ]
+      ]
+    },
+    "document": "pub_gob8292609",
+    "docPage": 14,
+    "fig": "datos6 tabla 0 Crías_según_el_lugar_de_nacimiento Lugar~Crías_liberadas Monte_Sinai~323 Contamana~165"
+  },
+  {
+    "id": "g06cti28",
+    "subject": "Ciencia y Tecnología",
+    "grade": 6,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Lectura de estudios de conservación",
+    "title": "Los puntos del mapa y los delfines de río",
+    "intro": "Distingue entre el número de ubicaciones registradas en un lugar y el número de animales que aportaron esas ubicaciones.",
+    "sections": [
+      {
+        "title": "Una misma silueta puede dejar muchos puntos",
+        "text": "En enero de 2019 el Sernanp informó sobre un estudio de cuatro delfines rosados en la Reserva Nacional Pacaya Samiria, en Loreto. Los registros de posición ayudan a estudiar su distribución. La tabla presenta otro caso, completamente inventado para practicar cómo se lee un registro de este tipo."
+      },
+      {
+        "title": "Dos preguntas para una tabla",
+        "text": "Un punto indica la ubicación registrada de un animal en un momento. Un mismo delfín puede aportar muchos puntos. Para averiguar si en cada delfín predominan los registros de la zona A, compara los dos valores de cada fila antes de sumar las columnas."
+      }
+    ],
+    "problem": "Una alumna dice que la mayoría de los puntos están en la zona A. Otro alumno afirma que la mayoría de los delfines tiene más puntos en A que fuera de ella. ¿Quién tiene sustento?",
+    "steps": [
+      "Suma los puntos de la zona A. Son 18 + 1 + 1 + 0 = 20. Fuera de A hay 2 + 3 + 3 + 4 = 12.",
+      "Compara fila por fila. Solo en el delfín I los puntos de A superan a los de las otras zonas juntas.",
+      "Observa que el delfín I aporta veinte puntos en total y cada uno de los otros apenas cuatro. El primero influye más en la suma."
+    ],
+    "answer": "La afirmación de la alumna se sostiene en el ejemplo. Hay 20 de 32 puntos en A. Solo uno de cuatro delfines tiene más puntos en A que fuera. Estos datos tampoco bastan para afirmar cuánto tiempo permanecieron allí.",
+    "research": "Supón que se pierden las horas de cada registro. Escribe qué información pedirías para comparar periodos de igual duración entre delfines. Propón una oración que describa los puntos sin atribuir una preferencia a toda la especie.",
+    "prompt": "Guíame en una indagación de 6.º de primaria del Perú. Inventa una tabla de ubicaciones con cantidades desiguales por individuo. Pídeme formular una conclusión sobre registros y otra sobre individuos. Solicita que indique la unidad que cuento en cada caso. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué precaución se necesita antes de usar el número de puntos como señal del tiempo en cada zona?",
+      "options": [
+        "Elegir el animal con menos puntos y borrar los demás.",
+        "Comprobar los intervalos entre registros y las horas sin datos.",
+        "Suponer que todos los puntos corresponden a animales distintos."
+      ],
+      "correct": 1,
+      "explanation": "Si hay registros muy seguidos en un lugar y largos vacíos en otro, cada punto puede representar periodos diferentes."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se retira la fila del delfín I, ¿cuántos puntos quedan entre todas las zonas?",
+        "answers": [
+          "12"
+        ],
+        "hint": "Suma los registros de II, III y IV, incluyendo las dos columnas de posiciones.",
+        "explanation": "Cada uno de los tres delfines restantes tiene cuatro registros. Quedan 4 + 4 + 4 = 12 puntos."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara ambos valores de cada fila, además del total.",
+        "q": "¿Qué par de delfines comparte la misma distribución en las dos columnas?",
+        "options": [
+          "I y IV",
+          "II y III",
+          "II y IV"
+        ],
+        "correct": 1,
+        "explanation": "Los delfines II y III tienen un punto en la zona A y tres en las otras zonas."
+      }
+    ],
+    "diagram": {
+      "title": "Dos unidades de recuento",
+      "items": [
+        {
+          "label": "Posición",
+          "detail": "Una ubicación en un momento."
+        },
+        {
+          "label": "Fila",
+          "detail": "Los puntos de un individuo."
+        },
+        {
+          "label": "Conclusión",
+          "detail": "Se aclara qué se está contando."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 6.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "Sernanp · Delfines de río en Pacaya Samiria (2019)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/77799-reserva-nacional-pacaya-samiria-culminara-en-marzo-monitoreo-satelital-a-delfines-de-rio"
+      },
+      {
+        "name": "Atlas · Delfín de río (CC BY-SA 3.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Inia-2.jpg"
+      }
+    ],
+    "icono": "🐬",
+    "iconos": [
+      "📍",
+      "📊",
+      "📝"
+    ],
+    "table": {
+      "caption": "Posiciones ficticias por delfín",
+      "headers": [
+        "Delfín",
+        "Zona A",
+        "Otras zonas"
+      ],
+      "rows": [
+        [
+          "I",
+          "18",
+          "2"
+        ],
+        [
+          "II",
+          "1",
+          "3"
+        ],
+        [
+          "III",
+          "1",
+          "3"
+        ],
+        [
+          "IV",
+          "0",
+          "4"
+        ]
+      ]
+    },
+    "photo": "p067",
+    "fig": "datos6 dobles 4 Puntos_de_práctica_de_cada_delfín Delfín~Zona_A~Otras_zonas I~18~2 II~1~3 III~1~3 IV~0~4"
+  }
+]

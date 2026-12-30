@@ -72,14 +72,15 @@ function listaRelacionada(d,coleccion,filtro=0){
 }
 function recursosDestacados(d){
  let video=listaRelacionada(d,D.videos,6)[0],foto=db.get(d.photo)||listaRelacionada(d,D.photos,4)[0],elemento=temasDeLibros(d)[0],publicacion=db.get(d.document);
- if(publicacion&&d.zone==='C'&&laminasDelTema(d).some(l=>l.booklet===publicacion.ref&&l.page===d.docPage))publicacion=null;
+ if(publicacion&&d.zone==='C'&&laminasDelTema(d).some(l=>l.booklet===publicacion.ref&&(l.page===d.docPage||(l.hojas||[]).includes(d.docPage))))publicacion=null;
  let tiras=d.zone==='C'&&d.grade>=4&&d.subject==='Matemática'&&/fraccion|denominador|numerador|partes iguales/.test(normalizar(d.title+' '+(d.unit||'')))?filaConEnlace('Tiras de fracciones','Pinta, compara y calcula','ruler',()=>mostrar('strips',{grade:d.grade,zone:'C'})):'';
  if(d.zone==='C'&&/chasqui|programo|direccion|recorrido|algoritmo|repeticion|bucle|coordenada|plano cuadriculado/.test(normalizar(d.title))&&['Competencias transversales','Matemática','Personal Social'].includes(d.subject))tiras+=enlaceRuta(d.grade);
  if(d.zone==='C'&&d.grade>=4&&/ahorro|^g05pse|presupuesto|ingresos y gastos/.test(d.id+' '+normalizar(d.title)))tiras+=enlaceAhorro(d.grade);
+ if(d.zone==='C'&&d.grade>=6&&/porcentaje|por ciento|descuento|cambios sucesivos|nueva base|^g06maq4[1-6]|^g06pse(11|12|24|25)/.test(d.id+' '+normalizar(d.title)))tiras+=enlaceDescuentos(d.grade);
  let enlaces=`${tiras}${publicacion?filaConEnlace(publicacion.title,publicacion.org+(d.docPage?' · pág. '+d.docPage:''),'book-marked',()=>abrirRecurso(publicacion.id,{sourcePage:d.docPage||0})):''}
  ${video?filaConEnlace(video.title,'Video sin conexión','circle-play',()=>abrirRecurso(video.id)):''}
- ${foto?filaConEnlace(foto.title,'Atlas del Perú','image',()=>abrirRecurso(foto.id)):''}
- ${(d.seeAlso||[]).map(id=>db.get(id)).filter(Boolean).map(v=>filaConEnlace(v.title,v.kind==='photos'?'Atlas del Perú':v.org,v.kind==='photos'?'image':'book-marked',()=>abrirRecurso(v.id))).join('')}
+ ${foto?filaConEnlace(foto.title,'Atlas escolar','image',()=>abrirRecurso(foto.id)):''}
+ ${(d.seeAlso||[]).map(id=>db.get(id)).filter(Boolean).map(v=>filaConEnlace(v.title,v.kind==='photos'?'Atlas escolar':v.org,v.kind==='photos'?'image':'book-marked',()=>abrirRecurso(v.id))).join('')}
  ${elemento&&d.zone!=='C'?filaConEnlace(elemento.heading||elemento.book.title,elemento.page?elemento.book.title+' · pág. '+elemento.page:'Libro de consulta sin conexión','book-open-text',()=>abrirRecurso(elemento.book.id,{start:elemento.page})):''}
  ${filaConEnlace('Material complementario','Ver más recursos de estudio','library',()=>mostrar('related',{id:d.id,zone:d.zone}))}`;
  return `<div class="lines related">${enlaces}</div>`;

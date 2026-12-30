@@ -15,4 +15,4 @@ function probar_interfaz_kantu(){
  fi
 }
 export -f probar_interfaz_kantu
-printf '%s\n' escritura escucha fragmentos espanol_peru oral idiomas dictado evaluacion consulta ahorro ruta repaso publicaciones planillas fracciones canjes estante biblioteca lupa cuadernos taller | xargs -P 3 -n 1 bash -c 'probar_interfaz_kantu "$1"' verificacion
+printf '%s\n' escritura escucha fragmentos espanol_peru oral idiomas dictado evaluacion consulta ahorro porcentajes informe glosario semana ruta repaso publicaciones planillas fracciones canjes estante biblioteca lupa cuadernos taller | xargs -P 3 -n 1 bash -c 'probar_interfaz_kantu "$1"' verificacion

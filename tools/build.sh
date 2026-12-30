@@ -2,16 +2,19 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 source qa/android/env.sh
-JAR="$ANDROID_HOME/android-35/android.jar"
+JAR="$KANTU_PLATAFORMA/android.jar"
+for archivo in "$JAR" "$KANTU_HERRAMIENTAS/core-lambda-stubs.jar";do
+  if [[ ! -f "$archivo" ]];then echo "Falta $archivo. Revisa SDK 35 y Build Tools en README.md." >&2;exit 1;fi
+done
 BUILD="$PWD/out/build"
-DEST="${1:-dist/Kantu-Peru.apk}"
+DEST="${1:-dist/Kantu.apk}"
 export LC_ALL=C.UTF-8
 mkdir -p "$BUILD" .secrets "$(dirname "$DEST")"
 rm -rf -- "$BUILD/generated" "$BUILD/classes" "$BUILD/dex"
 mkdir -p "$BUILD"/{generated,classes,dex}
 aapt2 compile --dir android/res -o "$BUILD/res.zip"
 aapt2 link --manifest android/AndroidManifest.xml --min-sdk-version 26 --target-sdk-version 35 -I "$JAR" --java "$BUILD/generated" -o "$BUILD/base.apk" "$BUILD/res.zip"
-java -m jdk.compiler/com.sun.tools.javac.Main -g:none -encoding UTF-8 -source 8 -target 8 -bootclasspath "$ANDROID_HOME/android-15/core-lambda-stubs.jar:$JAR" -d "$BUILD/classes" $(find android/src "$BUILD/generated" -name '*.java')
+java -m jdk.compiler/com.sun.tools.javac.Main -g:none -encoding UTF-8 -source 8 -target 8 -bootclasspath "$KANTU_HERRAMIENTAS/core-lambda-stubs.jar:$JAR" -d "$BUILD/classes" $(find android/src "$BUILD/generated" -name '*.java')
 d8 --min-api 26 --release --lib "$JAR" --output "$BUILD/dex" $(find "$BUILD/classes" -name '*.class')
 python3 - "$BUILD" <<'PY'
 import zipfile,sys,os

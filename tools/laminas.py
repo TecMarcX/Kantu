@@ -98,8 +98,8 @@ for obra in rd(PERU/'obras/museos.json'):
  mapa=obra['id']=='pub_mapam'
  atributos=dict(front=1,back=2,mapa=True) if mapa else dict(page=1)
  ls.append(dict(id='mapamuseos' if mapa else 'visitaenfamilia',title=obra['title'],intro=obra['intro'],lessons=['g05psg01','g01ara11'] if mapa else ['g01psh09','g01ara11'],keys=['mapa de museos','museos del perú']if mapa else ['visita al museo','planificar la visita'],zone='C',org=obra['org'],type='Mapa desplegable' if mapa else 'Guía ilustrada',subject='Personal Social',subjects=obra['subjects'],level='ambos',source=obra['url'],booklet=obra['ref'],**atributos))
-obras={libro['id']:libro for libro in rd(PERU/'obras/ciudadania.json')+rd(PERU/'obras/campo.json')}
-for fila in (PERU/'fichas_cultura.txt').read_text().splitlines()+(PERU/'fichas_ambientales.txt').read_text().splitlines():
+obras={libro['id']:libro for libro in rd(PERU/'obras/ciudadania.json')+rd(PERU/'obras/campo.json')+rd(PERU/'obras/economia.json')}
+for fila in (PERU/'fichas_cultura.txt').read_text().splitlines()+(PERU/'fichas_ambientales.txt').read_text().splitlines()+(PERU/'fichas_economia.txt').read_text().splitlines():
  clave,pagina,tipo,titulo,consigna,claves,temas=fila.split('|')
  libro=obras['pub_'+clave]
  assert 1<=int(pagina)<=libro['pages']
@@ -118,6 +118,20 @@ for fila in (PERU/'taller_pachacamac.txt').read_text().splitlines():
   rasgos.update(color=True,modelo=tipo=='Color con modelo')
  if len(numeros)>1:rasgos['hojas']=numeros
  ls.append(dict(id=clave+'f'+str(numeros[0]),title=titulo,intro=consigna,lessons=temas.split(),keys=claves.split('~'),zone='C',org='Museo Pachacamac',type=tipo,subject=obra['subjects'][0],subjects=obra['subjects'],page=numeros[0],level='ambos',source=obra['url'],booklet=obra['ref'],**rasgos))
+arte={obra['id']:obra for obra in rd(PERU/'obras/artepopular.json')}
+for fila in (PERU/'arte_museo.txt').read_text().splitlines():
+ clave,hojas,tipo,titulo,consigna,claves,temas,rotulos=fila.split('|')
+ obra=arte['pub_matp'+clave]
+ numeros=list(map(int,hojas.split(',')))
+ assert all(1<=n<=obra['pages']for n in numeros) and numeros==sorted(set(numeros))
+ ficha=dict(id='matp'+clave+'p'+str(numeros[0]),title=titulo,intro=consigna,lessons=temas.split(),keys=claves.split('~'),zone='C',org='Museo de Artes y Tradiciones Populares · PUCP',type=tipo,subject=obra['subjects'][0],subjects=obra['subjects'],grades=obra['grades'],page=numeros[0],level='ambos',source=obra['url'],booklet=obra['ref'])
+ if len(numeros)>1:
+  assert len(rotulos.split('~'))==len(numeros)
+  ficha.update(hojas=numeros,rotulos=rotulos.split('~'))
+ if tipo=='Recortable':ficha['cut']=True
+ if clave=='114' and numeros[0]==10:
+  ficha['aclaracion']=['Ministerio de Cultura · Mito, Concepción, Junín','https://www.gob.pe/institucion/cultura/noticias/1291690-ministerio-de-cultura-celebro-los-15-anos-de-la-huaconada-de-mito-como-patrimonio-cultural-inmaterial-de-la-humanidad']
+ ls.append(ficha)
 reg={d['id']:d for d in ls}
 assert len(reg)==len(ls)
 for line in (PERU/'temas_laminas.tsv').read_text().splitlines():

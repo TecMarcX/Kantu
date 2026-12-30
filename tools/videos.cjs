@@ -268,6 +268,193 @@ function digits(args,sec){
    text(819,y,String(Math.round(v*ease((sec-.4-j*.51)*1.1)*10)/10).replace('.',','),29,ink,true,95)
   })
 
+ }else if(t==='porcentaje'){
+   const a=Number(n),total=Number(k),v=ease((sec-.32)/2.5),celdas=Math.round(v*a);
+   if(!Number.isInteger(a)||a<0||a>100||!(total>0))throw new Error('Porcentaje fuera de rango');
+   const forma=x=>String(Math.round(x*1000)/1000).replace('.',',');
+   for(let j=0;j<100;j++){
+    const fila=Math.floor(j/10),col=j%10;
+    box(154+23*col,131+23*fila,20.4,20.4,j<celdas?m:'#dce7ed',3);
+   }
+   text(631,166,a+' % de '+forma(total),37,b,true,421);
+   text(631,237,forma(total)+' ÷ 100 = '+forma(total/100),29,ink,true,410);
+   ctx.save();ctx.globalAlpha=ease((sec-2.1)/.85);
+   text(631,305,forma(total/100)+' × '+a+' = '+forma(total*a/100),31,m,true,420);ctx.restore();
+ }else if(t==='dados'){
+   const modo=n,casillas=Number(k),tamaño=Math.floor(216/casillas);
+   if(casillas<2||casillas>6)throw new Error('Tablero de casos no válido');
+   const ancho=tamaño*casillas,ox=300-ancho/2,oy=261-ancho/2;
+   text(300,134,'Segundo resultado',21,b,true,223);
+   text(113,249,'Primer',21,m,true,95);text(113,275,'resultado',20,m,true,113);
+   let favorables=0;
+   for(let i=1;i<=casillas;i++){
+    for(let j=1;j<=casillas;j++){
+     const x=ox+(j-1)*tamaño,y=oy+(i-1)*tamaño;
+     const ok=modo==='igual'?i===j:modo==='suma'?i+j===args[3]:modo==='unico'?(i===args[3])!==(j===args[3]):modo==='uno'?i===args[3]||j===args[3]:false;
+     if(ok)favorables++;
+     const color=ok&&sec>.72+(i+j)*.2;
+     box(x+1.5,y+1.5,tamaño-3,tamaño-3,color?m:'#e4edf7',5);
+     text(x+tamaño/2,y+tamaño/2,(i+','+j),Math.min(27,tamaño*.46),color?white:b,true,tamaño-5);
+    }
+   }
+   text(666,179,args[4].replaceAll('_',' '),29,ink,true,400);
+   text(666,251,casillas+' × '+casillas+' = '+casillas**2+' casos',32,b,true,390);
+   if(modo!=='todos'){
+    ctx.save();ctx.globalAlpha=ease(sec-3.18);
+    text(666,317,favorables+' favorables de '+casillas**2,30,m,true,382);ctx.restore();
+   }
+ }else if(t==='paralelogramo'){
+   const [modo,largo,alto]=[n,k,args[3]],ox=199,oy=316,u=Math.min(338/largo,143/alto),w=largo*u,h=alto*u,dx=87;
+   const pieza=(puntos,color)=>{
+    ctx.beginPath();for(const [a,c] of puntos)ctx.lineTo(ox+a,oy+c);
+    ctx.closePath();ctx.fillStyle=color;ctx.fill();ctx.strokeStyle=white;ctx.lineWidth=4;ctx.stroke()
+   };
+   if(modo==='doble'||modo==='mitad'){
+    pieza([[0,0],[w,0],[dx,-h]],b);
+    if(modo==='doble'){
+     const v=ease((sec-.7)*.43);
+     ctx.save();ctx.globalAlpha=Math.min(1,v*1.35);
+     ctx.translate(ox+(w+dx)/2,oy-h/2);
+     ctx.rotate(v*Math.PI);ctx.translate(-ox-(w+dx)/2,-oy+h/2);
+     pieza([[0,0],[w,0],[dx,-h]],m);ctx.restore();
+    }
+   }else{
+    pieza([[dx,-h],[w+dx,-h],[w,0],[dx,0]],m);
+    const v=modo==='mueve'?ease((sec-.62)*.32):0;
+    pieza([[0+w*v,0],[dx+w*v,-h],[dx+w*v,0]],'#e39c25');
+   }
+   ctx.strokeStyle=ink;ctx.lineWidth=3;ctx.setLineDash([7,8]);ctx.beginPath();ctx.moveTo(ox+dx,oy-h);ctx.lineTo(ox+dx,oy);ctx.stroke();ctx.setLineDash([]);
+   ctx.beginPath();ctx.moveTo(ox+dx,oy-14);ctx.lineTo(ox+dx+14,oy-14);ctx.lineTo(ox+dx+14,oy);ctx.stroke();
+   text(ox+w/2+(modo==='mueve'?dx*ease((sec-.62)*.32):0),345,'base de '+largo+' cm',25,ink);
+   text(ox+dx,148,'altura de '+alto+' cm',24,ink);
+   text(748,221,args[4].replaceAll('_',' '),29,b,true,276);
+   text(748,279,args[5].replaceAll('_',' '),31,m,true,279);
+ }else if(t==='luna'){
+   // Diagrama visto desde el norte de la órbita. La fuente de luz queda a la derecha.
+   const paso=n+(k-n)*(.5-.5*Math.cos(Math.PI*clamp((sec-.18)/3.6))),a=paso*Math.PI/4;
+   const x=241,y=245,rad=94,oscuridad='#24395a',luz='#f8de8b',nr=79;
+   box(43,123,874,246,'#0a2040',19);
+   ctx.strokeStyle='#789cb8';ctx.lineWidth=1.8;ctx.setLineDash([6,5]);ctx.beginPath();ctx.arc(x,y,rad,0,2*Math.PI);ctx.stroke();ctx.setLineDash([]);
+   function esfera(cx,cy,r,c1,c2){
+    circle(cx,cy,r,c1);ctx.beginPath();ctx.arc(cx,cy,r,-Math.PI/2,Math.PI/2);ctx.closePath();ctx.fillStyle=c2;ctx.fill();
+   }
+   esfera(x,y,26,'#1a507d','#45c5d6');
+   text(x,y+46,'Tierra',16,'#d6f9ff');
+   esfera(x+rad*Math.cos(a),y-rad*Math.sin(a),15,'#627796',luz);
+   for(let j=0;j<3;j++)arrow(531,201+j*44,391,201+j*44,'#fedc75',3.6);
+   text(459,164,'Luz solar',21,'#ffedb4');
+   const cx=739,cy=221;
+   circle(cx,cy,nr,oscuridad);
+   // Columnas de la mitad visible de una esfera bajo luz paralela.
+   const sentido=Math.sin(a)>=0?1:-1;
+   if(1-Math.cos(a)>.0001){
+    ctx.fillStyle=luz;ctx.beginPath();
+    for(let j=0;j<=120;j++){
+     let z=-Math.PI/2+j*Math.PI/120;
+     ctx.lineTo(cx+sentido*nr*Math.cos(z),cy+nr*Math.sin(z));
+    }
+    for(let j=120;j>=0;j--){
+     let z=-Math.PI/2+j*Math.PI/120;
+     ctx.lineTo(cx+sentido*nr*Math.cos(z)*Math.cos(a),cy+nr*Math.sin(z));
+    }
+    ctx.closePath();ctx.fill();
+   }
+   text(740,334,sec<3.66&&n!==k?'Vista desde la Tierra':args[3].replaceAll('_',' '),24,white,true,304);
+   text(104,352,'Modelo sin escala',14,'#bfd2ee',false,106);
+
+ }else if(t==='entradas'){
+   // Tres intérpretes inician el mismo motivo con un pulso de desfase.
+   const momento=clamp((sec-.45)/5.9)*6,tiempo=Math.min(5,Math.floor(momento));
+   const colores=[m,b,p,g],acciones=['Juntar','Abrir','Volver','Pausa'];
+   for(let i=0;i<6;i++){
+    let x=222+112*i;
+    if(i===tiempo)box(x-53,124,106,239,'#d6efe6',16);
+    text(x,144,i+1,26,i===tiempo?m:ink);
+   }
+   for(let fila=0;fila<3;fila++){
+    const y=195+65*fila;
+    text(99,y,'Equipo '+(fila+1),22,ink,true,114);
+    for(let i=0;i<6;i++){
+     const parte=i-fila,x=222+112*i;
+     if(parte<0||parte>3){text(x,y,'·',38,'#76929e');continue}
+     ctx.save();
+     ctx.globalAlpha=i<=tiempo?1:.33;
+     box(x-48,y-23,96,46,colores[parte],12);
+     text(x,y+2,acciones[parte],23,parte===3?ink:white,true,90);
+     ctx.restore();
+     if(i===tiempo)box(x-33,y+25,66,4,ink,2);
+    }
+   }
+ }else if(t==='contacto'){
+   const a=Number(n),z=Number(k),suelo=306,radio=24;
+   if(!(a>=220&&a<=690&&z>a&&z<=838))throw new Error('Revisar las posiciones de la pelota.');
+   box(80,306,800,13,'#d6e1eb',5);box(404,306,263,13,m,5);
+   box(404,237,263,69,'#def5e8',3);
+   text(535,347,'Zona de llegada',26,m);
+   const tiempo=clamp((sec-.35)/5.65);
+   let x,y;
+   if(tiempo<.46){
+     const u=tiempo/.46;
+     x=101+(a-101)*u;y=suelo-radio-400*u*(1-u)-48*(1-u);
+   }else{
+     const u=(tiempo-.46)/.54;
+     x=a+(z-a)*(2*u-u*u);y=suelo-radio;
+     circle(a,suelo,7,r);text(a,169,'Primer contacto',25,r,true,196);
+     arrow(a,188,a,239,r,4);
+   }
+   if(tiempo>.88){
+     text(z,201,'Reposo',25,b,true,120);
+     arrow(z,218,z,246,b,4);
+   }
+   bullet(x,y,radio,g);
+   circle(x+Math.cos(x/radio)*12,y+Math.sin(x/radio)*12,6,ink);
+ }else if(t==='pulsos'){
+   const total=Number(n);
+   if(![8,12].includes(total))throw new Error('La frase requiere ocho o doce pulsos.');
+   const tiempo=clamp((sec-.28)/6.27)*total,foco=Math.min(total-1,Math.floor(tiempo)),ancho=800/total;
+   let nombres=total===12?['Mar en calma','Viento','Encuentro']:['Primera parte','Segunda parte'];
+   for(let i=0;i<total;i++){
+     const x=80+ancho*(i+.5),indice=Math.floor(i/4),color=[b,m,p][indice];
+     if(i%4===0){
+       box(x-ancho*.5+3,138,ancho*4-6,56,color,15);
+       text(x+ancho*1.5,166,nombres[indice],26,white,true,ancho*4-15);
+     }
+     let acento=args.slice(2).includes(i+1);
+     const radio=(acento?30:23)+(foco===i?3:0);
+     circle(x,261,radio,acento?g:i<=foco?color:'#d6e1eb');
+     text(x,262,i+1,25,acento||i>foco?ink:white);
+     if(i===foco)arrow(x,343,x,309,ink,5);
+   }
+ }else if(t==='calendario'){
+   const dias=['Miércoles','Jueves','Viernes'],acciones=['Preparar cajas','Llevar libros','Recoger opiniones'];
+   const pos=Number(n);
+   for(let i=0;i<3;i++){
+     const x=94+263*i,altura=166,v=ease((sec-i*.42)*2),color=[b,m,p][i];
+     ctx.save();ctx.globalAlpha=v;
+     box(x,140,242,altura,color,16);
+     box(x+3,197,236,106,white,13);
+     text(x+121,168,dias[i],34,white,true,225);
+     if(i===pos)box(x+17,202,208,43,'#ffe2a1',12);
+     text(x+121,224,['Ayer','Hoy','Mañana','En dos días'][i-pos+1],28,ink,true,210);
+     text(x+121,274,acciones[i],26,color,true,219);
+     if(i===pos)arrow(x+121,355,x+121,315,color,6);
+     ctx.restore();
+   }
+ }else if(t==='tablaestudio'){
+   const dias=['Lunes','Martes','Miércoles','Jueves','Viernes'],colores=[m,b,p];
+   const celdas=args.slice(1);
+   if(celdas.length!==5)throw new Error('Faltan días en la semana');
+   for(let i=0;i<5;i++){
+      const x=62+169*i,v=ease((sec-.5*i)*1.8);
+      box(x,160,157,145,'#eff4f8',17);
+      text(x+78,196,dias[i],25,ink,true,150);
+      if(!v)continue;
+      const celda=celdas[i].toString().replaceAll('_',' ');
+      ctx.save();ctx.globalAlpha=v;
+      box(x+6,228,145,57,celda==='Libre'?'#d3dfe2':colores[i%3],11);
+      text(x+79,255,celda,23,celda==='Libre'?ink:white,true,136);
+      ctx.restore();
+   }
  }else if(t==='cards'){
    let words=args.slice(1);
    words.forEach((word,i)=>{

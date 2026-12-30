@@ -46,7 +46,7 @@ try:
  assert page.locator('#compare-B').input_value()=='p218'
  button('Ficha y créditos de Una reconstrucción del Señor de Sipán')
  assert page.locator('.title').first.inner_text()=='Una reconstrucción del Señor de Sipán'
- assert page.evaluate("KQ.atlasPairs.every(p=>p[0]!==p[1]&&KQ.db.has(p[0])&&KQ.db.has(p[1]))")
+ assert page.evaluate("KQ.atlasPairs.length>=74&&KQ.atlasPairs.every(p=>Array.isArray(p)&&p.length===3&&p[0]!==p[1]&&KQ.db.has(p[0])&&KQ.db.has(p[1]))")
  for width,height in ((320,720),(420,770),(680,452),(865,655)):
   page.set_viewport_size(dict(width=width,height=height))
   page.evaluate("""()=>{KQ.S.size=1.16;KQ.show('comparePhotos',{id:'p296',second:'p257',zone:'C'},true)}""")

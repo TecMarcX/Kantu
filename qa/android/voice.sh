@@ -12,7 +12,7 @@ fi
 [ "$(adb -e shell settings get secure tts_default_synth | tr -d '\r')" = null ]
 D=tmp/voice
 V=qa/android/voice
-JAR="$ANDROID_HOME/android-35/android.jar"
+JAR="$KANTU_PLATAFORMA/android.jar"
 mkdir -p "$D"
 aapt2 compile --dir "$V/res" -o "$D/res.zip"
 aapt2 link -I "$JAR" --manifest "$V/AndroidManifest.xml" -o "$D/voice.apk" "$D/res.zip"

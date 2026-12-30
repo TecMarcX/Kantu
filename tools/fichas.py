@@ -123,11 +123,44 @@ class Book:
  def end(self):
   self.c.showPage()
  def save(self):self.c.save()
+ def tabla(self,datos,tamano,y=None):
+  """Mide y, al proporcionar la posición, dibuja el cuadro usado en la actividad."""
+  cabeceras=datos['headers']
+  filas=[[str(x) for x in fila] for fila in [cabeceras]+datos['rows']]
+  assert cabeceras and all(len(fila)==len(cabeceras) for fila in filas),self.d['id']
+  titulo=datos.get('caption') or 'Datos de la actividad'
+  tamano=min(13.4,tamano*.89)
+  margen=tamano*.62
+  # Repartir el espacio con preferencia a las columnas de texto largo.
+  pesos=[]
+  for col in range(len(cabeceras)):
+   ancho=max(width(fila[col],'B' if i==0 else 'K',tamano) for i,fila in enumerate(filas))
+   pesos.append(max(50,ancho)**.72)
+  anchos=[peso*U/sum(pesos) for peso in pesos]
+  alto=len(lines(titulo,'B',tamano*1.06,U))*tamano*1.06*1.32+margen
+  if y is not None:self.paragraph(X,y,titulo,tamano*1.06,'B',self.co)
+  for i,fila in enumerate(filas):
+   fuente='B' if not i else 'K'
+   partes=[lines(celda,fuente,tamano,a-2*margen) for a,celda in zip(anchos,fila)]
+   h=max(map(len,partes))*tamano*1.23+1.35*margen
+   if y is not None:
+    pos=y+alto
+    self.box(X,pos,U,h,self.co if i==0 else self.light if i%2==0 else white,0)
+    x=X
+    for j,(a,filasTexto) in enumerate(zip(anchos,partes)):
+     if j and i:self.stroke(x,pos,x,pos+h,line,.65)
+     for n,t in enumerate(filasTexto):
+      self.text(x+margen,pos+.54*margen+n*tamano*1.23,t,tamano,fuente,white if i==0 else ink,a-2*margen)
+     x+=a
+    if i:self.stroke(X,pos+h,W-X,pos+h,line,.7)
+   alto+=h
+  return alto
  def layout(self,y,bottom,blocks,maxsize=15):
   def measure(b,size):
    tag=b[0]
    if tag=='blank':return b[1]*size/15
    if tag=='source':return 1.8*size
+   if tag=='tabla':return self.tabla(b[1],size)
    if tag=='options':return (sum(len(lines(a,'K',size*.93,U-31)) for a in b[1])*1.21+.26*len(b[1]))*size
    size2=size*(1.18 if tag=='head' else 1)
    margin={'step':43,'high':34,'subtitle':0,'tip':34,'question':35}.get(tag,0)
@@ -142,6 +175,7 @@ class Book:
   for b in blocks:
    tag,val=b[:2];h=measure(b,size)
    if tag=='head':self.paragraph(X,y,val,size*1.18,'B',self.co)
+   elif tag=='tabla':self.tabla(val,size,y)
    elif tag=='subtitle':self.paragraph(X,y,val,size,'B')
    elif tag=='text':self.paragraph(X,y,val,size)
    elif tag in ('tip','high'):
@@ -189,6 +223,7 @@ class Book:
   y=self.title(d['title'],25);blocks=[('high',d['intro']),('blank',19)]
   if d.get('audioText'):blocks+=[('head','Para leer en voz alta'),('text',d['audioText']),('blank',14)]
   for part in d['sections']:blocks+=[('head',part['title']),('text',part['text']),('blank',19)]
+  if d.get('table'):blocks+=[('tabla',d['table']),('blank',17)]
   blocks+=[('head','Investiga en tu entorno'),('tip',d['research']),('blank',13)]
   y=self.layout(y,H-66,blocks,17 if d.get('grade',5)<=3 else 15.5)
   if y<H-149:

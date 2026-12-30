@@ -1,0 +1,1610 @@
+[
+ {
+  "id": "p0601",
+  "title": "Cien casillas para entender el porcentaje",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "porcentajes",
+   "cien casillas",
+   "descuento",
+   "por ciento",
+   "décima parte",
+   "1 %",
+   "25 %",
+   "50 %",
+   "fracción",
+   "decimal"
+  ],
+  "zone": "C",
+  "intro": "Usa una cuadrícula para entender qué parte de un total corresponde a un porcentaje y cuánto representa cada casilla.",
+  "task": "Si el 25 % de 80 figuritas son de animales, ¿cuántas figuritas son de otros temas?",
+  "answer": "Una cuarta parte de 80 son 20. Quedan 80 − 20 = 60 figuritas de otros temas. Eso equivale al 75 % del total.",
+  "cover": 3,
+  "frames": [
+   [
+    "Un cuadrado de cien partes",
+    "Hay diez filas de diez casillas iguales. Si todo representa 200 entradas para una feria, cada casilla vale 200 dividido entre 100, o sea 2 entradas.",
+    "porcentaje",
+    100,
+    200
+   ],
+   [
+    "Una sola casilla",
+    "Una de las cien casillas representa el uno por ciento. Aunque pintamos una sola casilla, su valor en este ejemplo es dos entradas.",
+    "porcentaje",
+    1,
+    200
+   ],
+   [
+    "Una fila entera",
+    "Una fila tiene diez de las cien casillas. Cada una vale dos entradas. El diez por ciento de doscientas entradas es veinte.",
+    "porcentaje",
+    10,
+    200
+   ],
+   [
+    "Dos filas y media",
+    "Se pintan veinticinco casillas. Multiplica veinticinco por dos entradas. Son cincuenta entradas, la cuarta parte de doscientas.",
+    "porcentaje",
+    25,
+    200
+   ],
+   [
+    "La mitad de la cuadrícula",
+    "Cinco filas completas representan la mitad de las casillas. Cincuenta por ciento de doscientas entradas son cien entradas.",
+    "porcentaje",
+    50,
+    200
+   ],
+   [
+    "¿Y si cambia la cantidad total?",
+    "Ahora las cien casillas representan cuatrocientas entradas y cada una vale cuatro. La mitad sigue ocupando cinco filas, pero vale doscientas entradas.",
+    "porcentaje",
+    50,
+    400
+   ],
+   [
+    "Una comprobación",
+    "Con el nuevo total, el veinticinco por ciento vale cien entradas. Comprueba que cuatro grupos de cien forman las cuatrocientas entradas.",
+    "porcentaje",
+    25,
+    400
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 242",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=242"
+   }
+  ]
+ },
+ {
+  "id": "p0602",
+  "title": "El descuento y la nueva base",
+  "subjects": [
+   "Matemática",
+   "Personal Social"
+  ],
+  "keys": [
+   "aumento",
+   "descuento",
+   "porcentaje",
+   "precio",
+   "cambios sucesivos",
+   "base de cálculo",
+   "consumo"
+  ],
+  "zone": "C",
+  "intro": "Una tienda baja un precio en 20 % y luego lo aumenta en 20 %. Sigue las etiquetas para averiguar por qué cambia el resultado.",
+  "task": "A S/ 50 se les aplica una rebaja de 10 % y luego se suma el 10 % del nuevo precio. ¿Cuál es el precio final?",
+  "answer": "Primero se descuentan S/ 5 y quedan S/ 45. Luego se agrega el 10 % de 45, o sea S/ 4,50. El precio final es S/ 49,50.",
+  "cover": 3,
+  "frames": [
+   [
+    "La etiqueta original",
+    "En la vitrina hay una mochila que cuesta cien soles. Una promoción ofrece una rebaja de veinte por ciento sobre ese precio.",
+    "cards",
+    "S/ 100",
+    "Rebaja del 20 %"
+   ],
+   [
+    "Calculamos la rebaja",
+    "El total inicial es cien. Cada casilla representa un sol. Las veinte casillas pintadas representan los veinte soles que se van a descontar.",
+    "porcentaje",
+    20,
+    100
+   ],
+   [
+    "Pagamos después de la rebaja",
+    "Resta veinte soles a los cien iniciales. El precio de oferta es ochenta soles. Guarda esta cifra para el siguiente paso.",
+    "label",
+    "100 − 20 = 80"
+   ],
+   [
+    "La base vuelve a cambiar",
+    "Cuando termina la oferta, aumentan veinte por ciento sobre los ochenta soles. Cada casilla ahora representa ochenta céntimos.",
+    "porcentaje",
+    20,
+    80
+   ],
+   [
+    "El aumento es de dieciséis soles",
+    "Multiplica veinte por ochenta céntimos. Los dieciséis soles del aumento se suman al precio de ochenta soles.",
+    "label",
+    "80 + 16 = 96"
+   ],
+   [
+    "Compara los precios",
+    "La primera variación restó veinte soles. La segunda añadió dieciséis. El precio final queda cuatro soles por debajo del precio original.",
+    "qty",
+    "Original",
+    100,
+    "Oferta",
+    80,
+    "Final",
+    96
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 242",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=242"
+   }
+  ]
+ },
+ {
+  "id": "p0603",
+  "title": "Las piezas que explican el área del triángulo",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "área",
+   "paralelogramo",
+   "romboide",
+   "triángulo",
+   "altura",
+   "base",
+   "diagonal",
+   "superficie",
+   "cm²"
+  ],
+  "zone": "C",
+  "intro": "Mueve un triángulo, conserva el área y descubre por qué se divide entre dos. Sigue la marca de ángulo recto.",
+  "task": "¿Cuál es el área de un triángulo de base 14 cm y altura perpendicular 5 cm?",
+  "answer": "Dos copias forman un paralelogramo de 14 × 5 = 70 cm². Cada copia ocupa la mitad. El área de un triángulo es 35 cm².",
+  "cover": 3,
+  "frames": [
+   [
+    "Una altura perpendicular",
+    "Observa el lado horizontal de doce centímetros. El segmento con la marca de ángulo recto mide cinco centímetros y representa la altura.",
+    "paralelogramo",
+    "quieto",
+    12,
+    5,
+    "Base_×_altura",
+    "12_cm_×_5_cm"
+   ],
+   [
+    "Una pieza pasa al otro lado",
+    "Deslizamos la pieza dorada hasta el lado derecho. Todas las piezas encajan en un rectángulo sin superponerse. El área total se conserva.",
+    "paralelogramo",
+    "mueve",
+    12,
+    5,
+    "La_misma_área",
+    "60_cm²"
+   ],
+   [
+    "Una sola copia",
+    "Ahora mira el triángulo azul. Tiene la misma base y la misma altura que la figura del comienzo. Falta averiguar cuánta superficie ocupa.",
+    "paralelogramo",
+    "mitad",
+    12,
+    5,
+    "¿Qué_parte_ocupa?",
+    "¿60_cm²_o_menos?"
+   ],
+   [
+    "Gira una segunda copia",
+    "Gira media vuelta una copia verde alrededor del punto medio del lado compartido. Las dos piezas forman el paralelogramo inicial.",
+    "paralelogramo",
+    "doble",
+    12,
+    5,
+    "Dos_copias",
+    "12_×_5_=_60"
+   ],
+   [
+    "El área de una pieza",
+    "Las copias son iguales y juntas ocupan sesenta centímetros cuadrados. Una sola ocupa treinta centímetros cuadrados.",
+    "paralelogramo",
+    "mitad",
+    12,
+    5,
+    "Un_triángulo",
+    "60_÷_2_=_30_cm²"
+   ],
+   [
+    "Cambia una medida",
+    "Con base de nueve centímetros y la misma altura de cinco, dos copias ocupan cuarenta y cinco centímetros cuadrados.",
+    "paralelogramo",
+    "doble",
+    9,
+    5,
+    "9_×_5",
+    "45_cm²"
+   ],
+   [
+    "La mitad puede ser decimal",
+    "Para un solo triángulo calcula la mitad de cuarenta y cinco. Son veintidós centímetros cuadrados y medio. La altura siempre se mide perpendicular a la base.",
+    "paralelogramo",
+    "mitad",
+    9,
+    5,
+    "45_÷_2",
+    "22,5_cm²"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 263",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=263"
+   }
+  ]
+ },
+ {
+  "id": "p0604",
+  "title": "Dos giros y una tabla de posibilidades",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "tabla de doble entrada",
+   "ruleta",
+   "probabilidad",
+   "giros",
+   "casos favorables",
+   "al menos",
+   "resultados equiprobables",
+   "azar"
+  ],
+  "zone": "C",
+  "intro": "Una ruleta bien equilibrada tiene cuatro sectores iguales. Usa un tablero para distinguir entre obtener al menos un tres y obtenerlo una sola vez.",
+  "task": "Al girar dos veces esta ruleta, ¿en cuántos pares aparece al menos un cuatro?",
+  "answer": "Cuatro tienen el cuatro al inicio y cuatro al final. El par 4,4 aparece en ambos grupos. Se cuenta una sola vez, así que quedan 4 + 4 − 1 = 7 pares de 16.",
+  "cover": 3,
+  "frames": [
+   [
+    "Los números de la ruleta",
+    "Una ruleta tiene cuatro partes iguales numeradas del uno al cuatro. Hacemos dos giros independientes y anotamos el resultado en orden.",
+    "cards",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   [
+    "Dieciséis pares con la misma posibilidad",
+    "Lee el primer resultado en las filas y el segundo en las columnas. Una fila tiene cuatro parejas. Las cuatro filas completan dieciséis.",
+    "dados",
+    "todos",
+    4,
+    0,
+    "Dos_giros"
+   ],
+   [
+    "El orden importa",
+    "La pareja uno y tres es distinta de tres y uno. Al sumar cuatro hay un tercer caso, dos y dos. Encuentra esas tres casillas verdes.",
+    "dados",
+    "suma",
+    4,
+    4,
+    "Suma_igual_a_4"
+   ],
+   [
+    "Dos giros iguales",
+    "Las cuatro casillas de la diagonal tienen el mismo número en ambos giros. Cuatro casos de dieciséis equivalen a un cuarto.",
+    "dados",
+    "igual",
+    4,
+    0,
+    "Números_iguales"
+   ],
+   [
+    "Al menos un tres",
+    "Revisa la fila del tres y la columna del tres. Comparten la casilla tres y tres. Contándola una sola vez resultan siete parejas favorables.",
+    "dados",
+    "uno",
+    4,
+    3,
+    "Al_menos_un_3"
+   ],
+   [
+    "Exactamente un tres",
+    "Si la condición exige un solo tres, la pareja tres y tres queda fuera. Ahora sirven seis casos de los dieciséis posibles.",
+    "dados",
+    "unico",
+    4,
+    3,
+    "Exactamente_un_3"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 272",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+   }
+  ]
+ },
+ {
+  "id": "p0605",
+  "title": "Una vuelta de la Luna vista desde dos lugares",
+  "subjects": [
+   "Ciencia y Tecnología"
+  ],
+  "keys": [
+   "luna",
+   "fases lunares",
+   "cuarto creciente",
+   "cuarto menguante",
+   "luz del Sol",
+   "luna llena",
+   "luna nueva",
+   "iluminada",
+   "eclipses"
+  ],
+  "zone": "C",
+  "intro": "A la izquierda mira el sistema desde arriba. A la derecha observa la parte iluminada que veríamos desde la Tierra en este modelo.",
+  "task": "¿Por qué en cuarto creciente vemos cerca de la mitad del disco iluminada si se llama cuarto?",
+  "answer": "Cuarto describe cuánto ha recorrido la Luna desde la fase nueva. Al completar cerca de un cuarto de vuelta vemos aproximadamente la mitad de la cara visible iluminada.",
+  "cover": 3,
+  "frames": [
+   [
+    "Dos vistas de la misma Luna",
+    "En este modelo la luz viene desde la derecha. Sigue la Luna pequeña alrededor de la Tierra. El disco grande muestra la vista desde nuestro planeta.",
+    "luna",
+    0,
+    0,
+    "Luna_nueva"
+   ],
+   [
+    "Cambia la porción visible",
+    "El Sol ilumina cerca de la mitad de la Luna. Al moverse, empezamos a ver parte de ese lado iluminado. La forma aparente cambia.",
+    "luna",
+    0,
+    1,
+    "Creciente"
+   ],
+   [
+    "Un cuarto del recorrido",
+    "Se ha recorrido un cuarto de la órbita a partir de la fase nueva. Desde la Tierra se ve iluminada cerca de la mitad del disco.",
+    "luna",
+    1,
+    2,
+    "Cuarto_creciente"
+   ],
+   [
+    "Una cara casi completa",
+    "La parte brillante que vemos sigue creciendo. El modelo fija la orientación. En el cielo, la Luna puede verse girada según el lugar y la hora.",
+    "luna",
+    2,
+    3,
+    "Gibosa_creciente"
+   ],
+   [
+    "La fase llena",
+    "La Luna queda al otro lado de la Tierra respecto del Sol. Su órbita está inclinada y casi siempre pasa por arriba o por abajo de la sombra terrestre.",
+    "luna",
+    3,
+    4,
+    "Luna_llena"
+   ],
+   [
+    "La parte visible disminuye",
+    "Ahora la parte iluminada que alcanzamos a ver empieza a reducirse. Es la etapa menguante. Las flechas de luz siguen apuntando hacia el mismo lado.",
+    "luna",
+    4,
+    5,
+    "Gibosa_menguante"
+   ],
+   [
+    "Tres cuartos del recorrido",
+    "Vuelve a verse media cara iluminada. Compara esta imagen con el cuarto creciente. En esta vista cambió el lado brillante.",
+    "luna",
+    5,
+    6,
+    "Cuarto_menguante"
+   ],
+   [
+    "Una nueva vuelta",
+    "Se ve una franja cada vez más delgada y vuelve la fase nueva. Entre dos lunas nuevas transcurren unos veintinueve días y medio.",
+    "luna",
+    6,
+    8,
+    "Luna_nueva"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 293",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+   }
+  ]
+ },
+ {
+  "id": "p0606",
+  "title": "La raíz y la hoja trabajan juntas",
+  "subjects": [
+   "Ciencia y Tecnología"
+  ],
+  "keys": [
+   "raíz",
+   "crecimiento",
+   "estomas",
+   "xilema",
+   "floema",
+   "hojas",
+   "tejidos",
+   "pelo absorbente",
+   "agua y sales"
+  ],
+  "zone": "C",
+  "intro": "Sigue el recorrido del agua desde el suelo hasta las hojas de una planta. Observa cómo la forma de las células se relaciona con su función.",
+  "task": "¿Por qué una planta puede perder menos agua si sus estomas se cierran y qué dificultad aparece?",
+  "answer": "Con los poros más cerrados suele escapar menos vapor de agua. También se limita la entrada de dióxido de carbono que la planta necesita para la fotosíntesis.",
+  "cover": 0,
+  "frames": [
+   [
+    "El extremo de una raíz",
+    "En el modelo aparecen tres células cerca del agua del suelo. Fíjate en la prolongación de la célula del centro. Es un pelo absorbente.",
+    "svg",
+    "g06ctv07"
+   ],
+   [
+    "Una superficie que llega más lejos",
+    "El pelo absorbente es parte de una célula. Amplía la superficie en contacto con el suelo húmedo y favorece la entrada de agua y sales minerales.",
+    "svg",
+    "g06ctv07"
+   ],
+   [
+    "Los tejidos de transporte",
+    "En azul está el xilema. Las flechas muestran cómo el agua y las sales minerales pueden viajar desde la raíz hasta las hojas.",
+    "svg",
+    "g06ctv09"
+   ],
+   [
+    "Poros que cambian de abertura",
+    "En las hojas hay poros llamados estomas. Dos células cambian la abertura. Por allí entran y salen gases, entre ellos vapor de agua.",
+    "svg",
+    "g06ctv08"
+   ],
+   [
+    "Dos efectos al mismo tiempo",
+    "Cuando el poro se cierra, la pérdida de agua disminuye. También puede entrar menos dióxido de carbono, que se utiliza en la fotosíntesis.",
+    "svg",
+    "g06ctv08"
+   ],
+   [
+    "Del lugar de origen al de uso",
+    "El floema conduce azúcares desde donde se producen o liberan hasta donde se necesitan. Aquí viajan hacia la raíz. También pueden ir hacia un brote.",
+    "svg",
+    "g06ctv09"
+   ],
+   [
+    "Un lugar que crece",
+    "En una raíz las células pueden dividirse y también alargarse. Llegan agua y azúcares que ayudan a sostener ese crecimiento.",
+    "svg",
+    "g06ctv10"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 293",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+   }
+  ]
+ },
+ {
+  "id": "p0607",
+  "title": "¿Qué luz recoge el telescopio?",
+  "subjects": [
+   "Ciencia y Tecnología"
+  ],
+  "keys": [
+   "planetario",
+   "telescopio",
+   "observación",
+   "Júpiter",
+   "Venus",
+   "óptica",
+   "luz",
+   "planetas",
+   "astronomía"
+  ],
+  "zone": "C",
+  "intro": "Una clase mira el cielo de tres maneras. Aprende a distinguir la proyección en una sala, la observación de un astro y la interpretación de varias noches.",
+  "task": "¿Qué cambiarías si quisieras comparar la posición de las lunas de Júpiter a lo largo de tres noches?",
+  "answer": "Cambia la fecha. Conserva la orientación, la escala y, si es posible, una hora de observación comparable. Anota las condiciones y ubica los puntos respecto de Júpiter.",
+  "cover": 2,
+  "frames": [
+   [
+    "Bajo una cúpula",
+    "Un planetario proyecta un cielo simulado. Podemos mirar cómo se vería el cielo de Lima en una fecha elegida aunque afuera sea de día.",
+    "svg",
+    "g06ctc21"
+   ],
+   [
+    "Del cielo al instrumento",
+    "Un telescopio óptico recoge luz del cielo real. En este modelo una lente desvía los rayos que llegan de un objeto lejano y los reúne cerca del foco.",
+    "svg",
+    "g06ctc22"
+   ],
+   [
+    "Una noche frente a tres noches",
+    "En cada fila aparece Júpiter con cuatro puntos de luz. Es una serie ilustrativa. Mira cómo cambia la posición de los puntos respecto del planeta.",
+    "svg",
+    "g06ctc23"
+   ],
+   [
+    "¿Qué podría explicar los cambios?",
+    "La secuencia es compatible con objetos que giran alrededor de Júpiter. Para estudiar sus órbitas harían falta más observaciones con fechas y escala.",
+    "svg",
+    "g06ctc23"
+   ],
+   [
+    "Otra pregunta sobre los planetas",
+    "Venus refleja luz del Sol. La parte de su cara iluminada que podemos observar desde la Tierra depende de la posición relativa de los tres astros.",
+    "svg",
+    "g06ctc24"
+   ],
+   [
+    "Otras señales del cielo",
+    "Estas antenas captan ondas de radio. Los científicos pueden representar los datos registrados y compararlos con los de otros instrumentos.",
+    "svg",
+    "g06ctc28"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 293",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+   }
+  ]
+ },
+ {
+  "id": "p0608",
+  "title": "Cuando dos piezas intercambian calor",
+  "subjects": [
+   "Ciencia y Tecnología",
+   "Matemática"
+  ],
+  "keys": [
+   "temperatura",
+   "equilibrio térmico",
+   "diferencia",
+   "calor",
+   "transferencia",
+   "medición",
+   "tabla de datos"
+  ],
+  "zone": "C",
+  "intro": "Dos piezas del mismo material y de igual masa empiezan a distintas temperaturas. Lee la tabla y descubre cuándo se igualan los valores registrados.",
+  "task": "A los dos minutos, una pieza está a 27 °C y otra a 21 °C. ¿Qué diferencia queda y hacia dónde se transfiere calor en conjunto?",
+  "answer": "Quedan 27 − 21 = 6 °C de diferencia. El calor se transfiere en conjunto de la pieza de mayor temperatura a la de menor temperatura.",
+  "cover": 2,
+  "frames": [
+   [
+    "Dos piezas en contacto",
+    "En un modelo de clase hay dos piezas iguales. A empieza a treinta y dos grados Celsius y B a dieciséis. Consideramos aislado el conjunto.",
+    "qty",
+    "Pieza_A",
+    32,
+    "Pieza_B",
+    16
+   ],
+   [
+    "La diferencia inicial",
+    "Al comenzar restamos dieciséis de treinta y dos. Hay dieciséis grados de diferencia. El calor se transfiere en conjunto de A hacia B.",
+    "label",
+    "32 °C − 16 °C = 16 °C"
+   ],
+   [
+    "Al cabo de dos minutos",
+    "Busca la fila del minuto dos. La pieza A bajó cinco grados y la pieza B subió cinco. Todavía se observan lecturas distintas.",
+    "svg",
+    "g06ctt11"
+   ],
+   [
+    "Ahora la distancia es menor",
+    "La temperatura de A es veintisiete grados y la de B es veintiuno. La diferencia se redujo a seis grados.",
+    "qty",
+    "Pieza_A",
+    27,
+    "Pieza_B",
+    21
+   ],
+   [
+    "Dos lecturas iguales",
+    "En el minuto seis, ambas piezas marcan veinticuatro grados. Si no hay otros cambios, este resultado es compatible con el equilibrio térmico.",
+    "qty",
+    "Pieza_A",
+    24,
+    "Pieza_B",
+    24
+   ],
+   [
+    "¿En qué instante ocurrió?",
+    "La primera igualdad registrada está en el minuto seis. Faltan lecturas intermedias para saber si las temperaturas se igualaron un poco antes.",
+    "svg",
+    "g06ctt11"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 282",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+   }
+  ]
+ },
+ {
+  "id": "p0609",
+  "title": "¿Buscamos divisores o múltiplos?",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "máximo común divisor",
+   "mínimo común múltiplo",
+   "divisibilidad",
+   "múltiplos",
+   "divisores",
+   "MCD",
+   "MCM",
+   "lote",
+   "reparto"
+  ],
+  "zone": "C",
+  "intro": "Un taller tiene cintas de ocho y doce metros. Compara dos pedidos. En uno se corta, en el otro se compran rollos completos.",
+  "task": "Con rollos de seis y nueve metros, ¿cuál es el mayor corte común sin sobrantes y cuál es el menor total positivo que se puede comprar de ambas formas?",
+  "answer": "El mayor corte es de tres metros. Los divisores comunes son uno y tres. El menor total positivo es dieciocho metros, con tres rollos de seis o dos rollos de nueve.",
+  "cover": 2,
+  "frames": [
+   [
+    "Dos longitudes",
+    "Hay una cinta de ocho metros y otra de doce. El primer pedido exige trozos iguales, tan largos como se pueda y sin sobrantes.",
+    "cards",
+    "8 metros",
+    "12 metros"
+   ],
+   [
+    "Ensaya longitudes de corte",
+    "En la de ocho, los cortes exactos pueden medir uno, dos, cuatro u ocho metros. Revisa cuáles de esas cantidades dividen también a doce.",
+    "cards",
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   [
+    "El mayor divisor común",
+    "Uno, dos y cuatro dividen las dos longitudes. Cuatro es el mayor. Con cortes de cuatro se obtienen dos trozos de la primera y tres de la segunda.",
+    "cards",
+    "8 ÷ 4 = 2",
+    "12 ÷ 4 = 3"
+   ],
+   [
+    "El pedido ahora es diferente",
+    "Se necesitan dos colores con la misma longitud total. Un color se vende en rollos de ocho y el otro en rollos de doce. Hay que comprar rollos completos.",
+    "cards",
+    "8, 16, 24…",
+    "12, 24, 36…"
+   ],
+   [
+    "El menor total común positivo",
+    "Con tres rollos de ocho se reúnen veinticuatro metros. Con dos rollos de doce se logra la misma cantidad. Es la primera coincidencia positiva.",
+    "label",
+    "3 × 8 = 2 × 12 = 24"
+   ],
+   [
+    "¿Qué representa cada resultado?",
+    "Cuatro metros es una longitud de corte que cabe en los dos rollos. Veinticuatro es una longitud que se arma con rollos enteros de cada tamaño.",
+    "svg",
+    "g06maq16"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 242",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=242"
+   }
+  ]
+ },
+ {
+  "id": "p0610",
+  "title": "Del proyecto al gasto del Perú",
+  "subjects": [
+   "Personal Social",
+   "Matemática"
+  ],
+  "keys": [
+   "proyecto de presupuesto",
+   "presupuesto público",
+   "ejecución",
+   "MEF",
+   "presupuesto modificado",
+   "ley",
+   "recursos públicos"
+  ],
+  "zone": "C",
+  "intro": "Compara las cifras de una propuesta de presupuesto con las de un informe de gasto. El año, la etapa y la unidad de medida hacen la diferencia.",
+  "task": "Si se encuentra una cifra en la guía del proyecto de presupuesto, ¿qué hay que consultar para saber cuánto se gastó en un mes?",
+  "answer": "Se necesita el informe de ejecución del periodo correspondiente. Hay que revisar si el monto es de un solo mes o si comprende varios meses acumulados.",
+  "cover": 0,
+  "frames": [
+   [
+    "Tres preguntas",
+    "¿Qué se propone? ¿Qué se aprueba? ¿Cuánto se registra como gasto? Para responder cada pregunta busca primero en qué etapa está el presupuesto.",
+    "cards",
+    "Propuesta",
+    "Aprobación",
+    "Ejecución"
+   ],
+   [
+    "Dos montos en millones de soles",
+    "La página diecinueve de la guía del proyecto 2027 del MEF compara el presupuesto inicial de 2026 con lo propuesto para el año siguiente.",
+    "qty",
+    "Inicio_2026",
+    257561,
+    "Proyecto_2027",
+    266506
+   ],
+   [
+    "Una diferencia en la propuesta",
+    "La diferencia era de ocho mil novecientos cuarenta y cinco millones de soles. Es una comparación con el monto inicial de 2026.",
+    "label",
+    "266 506 − 257 561 = 8 945"
+   ],
+   [
+    "Un cambio de documento",
+    "El informe Pulso MEF de octubre de 2026 usa el presupuesto modificado. Incluye los cambios aprobados desde el inicio del año.",
+    "cards",
+    "Enero de 2026",
+    "Octubre de 2026"
+   ],
+   [
+    "Presupuesto y ejecución",
+    "Hasta octubre de 2026 se habían ejecutado doscientos dieciséis mil trescientos setenta y un millones de soles. Compáralos con el monto asignado.",
+    "qty",
+    "Asignado",
+    291135,
+    "Ejecutado",
+    216371
+   ],
+   [
+    "Un corte durante el año",
+    "El informe calculaba un avance aproximado de setenta y cuatro coma tres por ciento. Para conocer el cierre del año faltaba revisar los meses posteriores.",
+    "label",
+    "74,3 % a octubre de 2026"
+   ],
+   [
+    "Revisa antes de compartir",
+    "Una propuesta muestra lo que se pensaba hacer. Para juzgar los resultados también hacen falta datos sobre los servicios que llegaron a la población.",
+    "cards",
+    "Periodo",
+    "Etapa",
+    "Resultados"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 110",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=110"
+   },
+   {
+    "name": "MEF · Guía del proyecto de presupuesto 2027, p. 19",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10886350/8776869-guia-de-orientacion-al-ciudadano-del-proyecto-de-ley-del-presupuesto-publico-2027.pdf#page=19"
+   },
+   {
+    "name": "MEF · Pulso a octubre de 2026, p. 4",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10841890/8751115-pulso-mef-octubre-2026.pdf#page=4"
+   }
+  ]
+ },
+ {
+  "id": "p0611",
+  "title": "¿Cuándo cuenta la llegada de la pelota?",
+  "subjects": [
+   "Educación Física",
+   "Matemática"
+  ],
+  "keys": [
+   "pelota",
+   "primer contacto",
+   "franja",
+   "reposo",
+   "criterio",
+   "lanzamientos",
+   "movimiento",
+   "resultado",
+   "trayectorias"
+  ],
+  "zone": "C",
+  "intro": "Prueba tres criterios de llegada con una misma pelota. Verás por qué dos personas que miran la misma jugada pueden anotar resultados diferentes.",
+  "task": "En cuatro intentos, la pelota toca primero la zona en 1, 2 y 4, y termina allí en 2 y 3. ¿Cuáles cumplen los dos acuerdos a la vez?",
+  "answer": "Solo el intento 2 aparece en ambas listas. El intento 3 cuenta para la regla de reposo y los intentos 1 y 4 para el primer contacto.",
+  "cover": 1,
+  "frames": [
+   [
+    "Un juego con dos instantes",
+    "Imagina una pelota blanda y una franja verde. Observa la trayectoria y el punto donde la pelota se detiene. Antes del juego, el equipo debe acordar qué va a observar.",
+    "contacto",
+    478,
+    814
+   ],
+   [
+    "Primera regla de llegada",
+    "Aquí solo importa la primera vez que la pelota toca el piso. Esa primera marca queda en la zona verde. Para esta regla, el intento cuenta.",
+    "contacto",
+    478,
+    814
+   ],
+   [
+    "Segunda regla de llegada",
+    "Repite la misma jugada. Ahora debe terminar en la zona. El punto de reposo está fuera, así que, con esta regla, el intento queda fuera.",
+    "contacto",
+    478,
+    814
+   ],
+   [
+    "Un nuevo recorrido",
+    "Observa otro intento. ¿Se cumplen ambas reglas? La pelota toca el piso dentro de la franja y también termina dentro de ella.",
+    "contacto",
+    446,
+    620
+   ],
+   [
+    "El orden puede cambiar",
+    "En este tercer intento, la pelota toca el piso antes de la zona. Luego sigue rodando y se queda en la parte verde. Solo cumple el criterio de reposo.",
+    "contacto",
+    304,
+    556
+   ],
+   [
+    "Una fila por lanzamiento",
+    "Lee los dos resultados de la primera fila antes de pasar a la segunda. Busca en qué fila aparecen dos marcas que dicen dentro.",
+    "svg",
+    "g06efm19"
+   ],
+   [
+    "La decisión de equipo",
+    "En el segundo intento coinciden los dos criterios. Contar las marcas por columna habría ocultado en qué jugada ocurrió la coincidencia.",
+    "cards",
+    "Intento 2",
+    "Dentro",
+    "Dentro"
+   ],
+   [
+    "Por turnos y con cuidado",
+    "Pueden observar la animación o mover una ficha sobre una mesa. Con una persona adulta, escojan un espacio despejado, sin objetos frágiles, y alternen los roles.",
+    "cards",
+    "Acordar",
+    "Observar",
+    "Registrar"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 118",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=118"
+   }
+  ]
+ },
+ {
+  "id": "p0612",
+  "title": "Una ola de gestos en seis cuentas",
+  "subjects": [
+   "Educación Física",
+   "Arte y Cultura"
+  ],
+  "keys": [
+   "entradas",
+   "pausa",
+   "gestos",
+   "ola",
+   "Paracas",
+   "ritmo",
+   "cuerpo",
+   "equipo",
+   "expresión corporal",
+   "acento"
+  ],
+  "zone": "C",
+  "intro": "Aprende a leer una secuencia de movimiento. Primero sigue a un participante y luego mira lo que hacen los tres durante la misma cuenta.",
+  "task": "Si invitamos a un cuarto equipo a empezar en la cuenta 4, ¿en qué cuenta llega su pausa y cuántas cuentas necesita el grupo completo?",
+  "answer": "El cuarto equipo empieza en 4, abre en 5, vuelve en 6 y hace su pausa en 7. Hacen falta siete cuentas para que los cuatro grupos terminen.",
+  "cover": 2,
+  "frames": [
+   [
+    "Cuatro acciones en un mismo orden",
+    "Reúne las manos, ábrelas, vuelve con suavidad y haz una pausa. También puedes marcar las cuatro acciones señalando tarjetas desde tu asiento.",
+    "cards",
+    "Juntar",
+    "Abrir",
+    "Volver",
+    "Pausa"
+   ],
+   [
+    "Sigue la primera fila",
+    "Mira al equipo uno. Empieza en la primera cuenta y acaba en la cuarta. Los dos puntos al final de la fila indican que terminó su participación.",
+    "entradas"
+   ],
+   [
+    "Nace la ola",
+    "El segundo equipo empieza una cuenta después del primero. El tercer equipo empieza en la tercera. Todos conservan los cuatro momentos del gesto.",
+    "entradas"
+   ],
+   [
+    "¿Qué pasa en la tercera cuenta?",
+    "Detén el video en la cuenta tres. Lee de arriba hacia abajo. Un grupo vuelve, otro abre y el tercero recién junta las manos.",
+    "entradas"
+   ],
+   [
+    "La pausa también cuenta",
+    "En la cuenta cinco el tercer grupo ya volvió. Todavía debe hacer su pausa. La secuencia termina en la cuenta seis.",
+    "entradas"
+   ],
+   [
+    "Destacar un gesto",
+    "En otra serie, las cuentas tres y siete llevan un acento. Puedes mostrar la palma o alzar una tarjeta. Conserva el ritmo sin añadir una cuenta.",
+    "pulsos",
+    8,
+    3,
+    7
+   ],
+   [
+    "Un paisaje de Paracas",
+    "Ahora prueba tres partes. Primero, mar en calma. Después, viento que pasa entre los equipos. Al final, un saludo común. Cada parte dura cuatro cuentas.",
+    "pulsos",
+    12
+   ],
+   [
+    "Tres turnos para ensayar",
+    "Con acompañamiento y espacio libre, una persona señala las cuentas, otra hace el gesto que le resulte cómodo y otra describe la transición. Luego cambien de rol.",
+    "cards",
+    "Señalar",
+    "Expresar",
+    "Describir"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 118",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=118"
+   }
+  ]
+ },
+ {
+  "id": "p0613",
+  "title": "Un pequeño escenario de dos pisos",
+  "subjects": [
+   "Arte y Cultura",
+   "Matemática"
+  ],
+  "keys": [
+   "retablo",
+   "caja",
+   "personaje",
+   "figura",
+   "pestaña",
+   "escenario",
+   "alto",
+   "horno",
+   "cartela",
+   "puertas",
+   "maqueta"
+  ],
+  "zone": "C",
+  "intro": "Un grupo quiere contar una historia de su barrio en una caja inspirada en un retablo. Sigue las pruebas de altura, apoyo y visibilidad.",
+  "task": "Un espacio mide 12 cm de alto. Quieres dejar 2 cm sobre el personaje y 3 cm de pestaña doblada. ¿Qué largo de papel se necesita para el personaje más alto posible?",
+  "answer": "El cuerpo puede medir 12 − 2 = 10 cm. Antes del doblez se necesitan 10 + 3 = 13 cm de papel. La pestaña quedó en la base.",
+  "cover": 3,
+  "frames": [
+   [
+    "Una referencia y una historia propia",
+    "El equipo observa cómo se organizan las escenas de un retablo ayacuchano. Para su propia caja elige contar cómo se prepara y se comparte el pan del barrio.",
+    "svg",
+    "g06arv22"
+   ],
+   [
+    "Una pista para unir las escenas",
+    "En la parte superior alguien hornea. Abajo, dos personas comparten. Mostrar el mismo tipo de pan en ambas escenas ayuda a seguir la historia.",
+    "svg",
+    "g06arv23"
+   ],
+   [
+    "Medir antes de armar",
+    "El piso mide diez centímetros de alto. El personaje de ocho deja dos centímetros libres arriba. El de once no cabe y el más bajo cuesta distinguirlo de lejos.",
+    "svg",
+    "g06arv24"
+   ],
+   [
+    "Reservar papel para la base",
+    "Para que el personaje se mantenga en pie se dobla una pestaña de dos centímetros. La parte que se dobla debe sumarse a la altura visible.",
+    "svg",
+    "g06arv25"
+   ],
+   [
+    "Primero la prueba de papel",
+    "Ocho centímetros del personaje más dos de la pestaña requieren una pieza de diez centímetros. Traza una línea suave donde vas a doblar con ayuda.",
+    "cards",
+    "8 cm",
+    "+ 2 cm",
+    "10 cm"
+   ],
+   [
+    "Cambiar la posición",
+    "El personaje tapa el horno. Al moverlo hacia un lado aparece la entrada del horno. Observa qué información recuperó la escena.",
+    "svg",
+    "g06arv26"
+   ],
+   [
+    "¿Se entiende la historia?",
+    "Muestra la caja a alguien antes de leerle tu texto. Pregúntale qué ocurrió en cada piso. Compara su relato con lo que querías expresar.",
+    "svg",
+    "g06arv28"
+   ],
+   [
+    "Reconocer la referencia",
+    "En una cartela escribe el título de tu obra, la autoría del grupo y dónde viste el retablo en el que te inspiraste. Cuenta qué transformaste.",
+    "cards",
+    "Autoría",
+    "Referencia",
+    "Decisiones"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 145",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=145"
+   },
+   {
+    "name": "IEP · El retablo ayacuchano, un arte de los Andes",
+    "url": "https://alicia.concytec.gob.pe/vufind/Record/IEPR_0509d0fcd833f74b0f0175c0e674bf98"
+   }
+  ]
+ },
+ {
+  "id": "p0614",
+  "title": "La pregunta que deja hablar",
+  "subjects": [
+   "Comunicación",
+   "Castellano como segunda lengua"
+  ],
+  "keys": [
+   "entrevista",
+   "preguntas abiertas",
+   "comunidad",
+   "oral",
+   "reformular",
+   "escucha",
+   "reportaje",
+   "información",
+   "noticia"
+  ],
+  "zone": "C",
+  "intro": "Aprende a preparar una entrevista escolar, escucha una respuesta y decide cómo preguntar sin suponer lo que piensa la otra persona.",
+  "task": "Reformula la pregunta «¿Verdad que todos aprendieron mucho en el taller?» y propón una repregunta si alguien dice que le sirvió una actividad.",
+  "answer": "Prueba con «¿Cómo fue tu experiencia en el taller?». Si menciona una actividad útil, sigue con «¿Qué lograste hacer después de esa actividad?».",
+  "cover": 2,
+  "frames": [
+   [
+    "Una entrevista para la radio escolar",
+    "La biblioteca abrió una hora por la tarde. Queremos averiguar qué cambió para estudiantes de sexto. Preparamos un ejemplo ficticio para practicar.",
+    "label",
+    "Una hora más"
+   ],
+   [
+    "Cuidado con sugerir la respuesta",
+    "«¿Por qué es tan bueno el nuevo horario?» ya presenta el cambio como favorable. Quien contesta podría sentirse obligado a estar de acuerdo.",
+    "cards",
+    "¿Por qué…?",
+    "…tan bueno?"
+   ],
+   [
+    "Evita dar por hecho que hubo cambios",
+    "Una alternativa es preguntar «¿Cómo usabas la biblioteca antes y cómo la usas ahora?». La persona puede contar un cambio o decir que todo sigue igual.",
+    "cards",
+    "Antes",
+    "Ahora"
+   ],
+   [
+    "Escucha una pista concreta",
+    "La estudiante responde «Voy los miércoles. Antes no me alcanzaba el tiempo». Escucha el día y el problema que menciona. Todavía no sabes qué hace en la biblioteca.",
+    "cards",
+    "Miércoles",
+    "Tiempo"
+   ],
+   [
+    "Pregunta a partir de lo que oíste",
+    "«¿Qué alcanzas a hacer ahora los miércoles?» retoma la respuesta y pide un ejemplo. Evita completar la experiencia de la entrevistada con tu imaginación.",
+    "label",
+    "¿Qué haces ese día?"
+   ],
+   [
+    "Aclara antes de difundir",
+    "La estudiante explica que termina una lectura. Puedes comprobar lo entendido diciendo «¿Entendí bien que ahora terminas tu lectura de los miércoles?» y esperar su respuesta.",
+    "cards",
+    "Escuchar",
+    "Comprobar"
+   ],
+   [
+    "Del caso a la noticia",
+    "Sabemos lo que ocurrió en este caso. Para hablar del salón entero necesitaríamos reunir más testimonios. Pide permiso antes de registrar o compartir una entrevista.",
+    "cards",
+    "Un caso",
+    "Más testimonios"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 158",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=158"
+   }
+  ]
+ },
+ {
+  "id": "p0615",
+  "title": "¿Qué día es mañana en un recado?",
+  "subjects": [
+   "Castellano como segunda lengua",
+   "Comunicación"
+  ],
+  "keys": [
+   "recado",
+   "mañana",
+   "hoy",
+   "fechas",
+   "horario",
+   "promotora",
+   "tiempo",
+   "antes de la visita",
+   "mensaje oral"
+  ],
+  "zone": "C",
+  "intro": "Cambia de día sin confundir el sentido de un recado. Para transmitirlo con claridad, identifica el momento de la primera conversación y el de la segunda.",
+  "task": "Una persona dice el viernes «Hoy terminé el dibujo. Mañana llevaré el afiche». ¿Cómo repites el aviso el sábado antes de que llegue?",
+  "answer": "Puedes decir «Terminó el dibujo el viernes y hoy sábado llevará el afiche». La entrega sigue siendo el sábado, aunque cambiemos las palabras de tiempo.",
+  "cover": 2,
+  "frames": [
+   [
+    "Una promotora de lectura en Puno",
+    "Imagina que es miércoles. La promotora deja un mensaje para el salón. Para recordarlo, escucha cada acción y apunta el día en que ocurrirá.",
+    "cards",
+    "Quién",
+    "Qué hará",
+    "Cuándo"
+   ],
+   [
+    "El recado original",
+    "«Hoy preparé las cajas de cuentos. Mañana visitaré su escuela con los libros. El viernes recogeré las opiniones de los lectores».",
+    "calendario",
+    0
+   ],
+   [
+    "Asigna los días",
+    "Cuando la promotora dijo «hoy», se refería al miércoles. «Mañana» era el jueves. La última actividad ya tenía un día explícito, el viernes.",
+    "calendario",
+    0
+   ],
+   [
+    "Un día después",
+    "Ya es jueves. Aún no llega la visita. Si el compañero repite «mañana traerá los libros», sus oyentes podrían esperarlos el viernes.",
+    "calendario",
+    1
+   ],
+   [
+    "Conserva los hechos",
+    "El compañero puede decir «Preparó las cajas ayer miércoles. Hoy jueves traerá los libros. Mañana viernes recogerá nuestras opiniones».",
+    "calendario",
+    1
+   ],
+   [
+    "Una comprobación",
+    "Ubica qué se hizo ayer y qué todavía está pendiente. Las tareas siguen en los mismos días de la semana. Cambió el día desde el que hablamos.",
+    "cards",
+    "Ayer",
+    "Hoy",
+    "Mañana"
+   ],
+   [
+    "Cuando el aviso va a durar",
+    "En un mensaje escrito que se leerá en días distintos, conviene usar el nombre del día y la fecha completa. Así nadie tiene que adivinar cuándo se redactó.",
+    "cards",
+    "Día",
+    "Fecha",
+    "Acción"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 191",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=191"
+   }
+  ]
+ },
+ {
+  "id": "p0616",
+  "title": "Más lugares para leer, ¿mejor acceso?",
+  "subjects": [
+   "Castellano como segunda lengua",
+   "Comunicación",
+   "Matemática"
+  ],
+  "keys": [
+   "red de lectura",
+   "espacios de lectura",
+   "informe",
+   "alcance",
+   "opinión",
+   "cifra",
+   "prensa",
+   "Ministerio de Cultura"
+  ],
+  "zone": "C",
+  "intro": "Una noticia peruana permite distinguir una cantidad registrada, una opinión y una pregunta que necesita información adicional.",
+  "task": "Dos distritos tienen cinco salas de lectura cada uno. ¿Puedes asegurar que se demora lo mismo en llegar a ellas?",
+  "answer": "Los cinco locales de cada distrito informan sobre cantidad. Para comparar el tiempo de viaje necesitas ubicación, medios de transporte y puntos de partida equivalentes.",
+  "cover": 1,
+  "frames": [
+   [
+    "Una fuente y una fecha",
+    "El Ministerio de Cultura publicó un balance por los diez años de la Red de Espacios de Lectura del Perú. Vamos a leer dos cifras comunicadas en diciembre de 2026.",
+    "label",
+    "Diciembre de 2026"
+   ],
+   [
+    "Dos momentos",
+    "En 2016 la iniciativa comenzó con doscientos espacios registrados. Al cumplir diez años, el ministerio informó de setecientos dos espacios.",
+    "qty",
+    "Año_2016",
+    200,
+    "Año_2026",
+    702
+   ],
+   [
+    "¿Cuánto aumentó la cantidad?",
+    "Restamos la cantidad de inicio a la cantidad final. Setecientos dos menos doscientos son quinientos dos espacios más en ese registro.",
+    "cards",
+    "702",
+    "− 200",
+    "= 502"
+   ],
+   [
+    "Un dato sobre el territorio",
+    "La noticia informa que la red llega a las veinticinco regiones del país. Esa frase permite afirmar que la red tiene presencia en todas ellas.",
+    "label",
+    "25 regiones"
+   ],
+   [
+    "Una opinión posible",
+    "Imagina que Carmen comenta «Me alegra que haya más espacios». Es una valoración personal. Puedes estar de acuerdo o pensar distinto y explicar por qué.",
+    "cards",
+    "Me alegra",
+    "Valoración"
+   ],
+   [
+    "Una pregunta pendiente",
+    "Carmen pregunta cuánto demoran en llegar las familias que viven lejos. Para contestar se necesitan datos de ubicación, transporte y tiempos de viaje.",
+    "cards",
+    "Lugar",
+    "Transporte",
+    "Tiempo"
+   ],
+   [
+    "Una conclusión cuidadosa",
+    "La cantidad registrada creció. Para decir si mejoró el acceso de cada comunidad habría que investigar cómo llega la gente y en qué horarios puede usar los espacios.",
+    "cards",
+    "Dato",
+    "Pregunta",
+    "Nueva evidencia"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 198",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=198"
+   },
+   {
+    "name": "Ministerio de Cultura · Diez años de la Red de Espacios de Lectura",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/1483857-red-de-espacios-de-lectura-cumple-diez-anos-con-presencia-en-las-25-regiones-del-pais"
+   }
+  ]
+ },
+ {
+  "id": "p0617",
+  "title": "Un pie de imagen que protege la privacidad",
+  "subjects": [
+   "Castellano como segunda lengua",
+   "Comunicación",
+   "Competencias transversales"
+  ],
+  "keys": [
+   "imagen",
+   "ilustración",
+   "pie de imagen",
+   "privacidad",
+   "datos personales",
+   "borrador",
+   "cuaderno",
+   "revisión",
+   "escritura"
+  ],
+  "zone": "C",
+  "intro": "Aprende a describir una actividad escolar con precisión sin divulgar nombres, direcciones ni otros datos privados de las personas.",
+  "task": "Una ilustración muestra dos reglas y un croquis en una mesa. El grupo compara las medidas del dibujo. Escribe un pie de imagen que describa la acción.",
+  "answer": "Una opción es «El equipo usa reglas para comparar las medidas del croquis». Explica qué hace el grupo con los objetos sin identificar a nadie.",
+  "cover": 1,
+  "frames": [
+   [
+    "El encargo",
+    "El aula prepara una publicación sobre cómo revisa sus textos. El grupo dibujó tres cuadernos abiertos. Necesita una oración breve que acompañe el dibujo.",
+    "cards",
+    "Tres cuadernos",
+    "Una oración"
+   ],
+   [
+    "La primera versión",
+    "«Aquí están nuestras cosas» cabe en el espacio, pero ¿qué puede aprender el público sobre la revisión de los textos con esa frase?",
+    "label",
+    "Aquí están nuestras cosas"
+   ],
+   [
+    "Lo que ya conocemos",
+    "El grupo confirma que comparó tres borradores para elegir el orden de los textos. Podemos usar la información sobre la actividad junto con lo que muestra la imagen.",
+    "cards",
+    "Comparar",
+    "Borradores",
+    "Elegir un orden"
+   ],
+   [
+    "Una versión más clara",
+    "«El equipo compara tres borradores antes de elegir el orden de los textos». El sujeto indica quién actúa y el verbo presenta la acción con precisión.",
+    "cards",
+    "El equipo",
+    "compara",
+    "tres borradores"
+   ],
+   [
+    "¿Qué se puede omitir?",
+    "Los nombres completos de los autores y las direcciones de sus casas no hacen falta para entender la tarea. Revisa también si el dibujo muestra datos personales.",
+    "cards",
+    "Revisar la frase",
+    "Revisar el dibujo"
+   ],
+   [
+    "Prueba con otra persona",
+    "Pide que lea el pie de imagen y te cuente qué hace el grupo. Si dice que compara sus escritos para decidir el orden, ya reconoció el propósito.",
+    "cards",
+    "Leer",
+    "Contar",
+    "Ajustar"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 204",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=204"
+   },
+   {
+    "name": "RAE y ASALE · Uso del punto",
+    "url": "https://www.rae.es/dpd/punto"
+   }
+  ]
+ },
+ {
+  "id": "p0618",
+  "title": "Organizar una celebración en Cabanaconde",
+  "subjects": [
+   "Educación Religiosa",
+   "Personal Social",
+   "Arte y Cultura"
+  ],
+  "keys": [
+   "Cabanaconde",
+   "reciprocidad",
+   "ayni",
+   "patrimonio",
+   "Semana Santa",
+   "Caylloma",
+   "Arequipa",
+   "celebración",
+   "comunidad"
+  ],
+  "zone": "C",
+  "intro": "Distingue los objetos que se observan en una festividad y las relaciones de ayuda que hacen posible su organización. Lee un caso documentado de Arequipa.",
+  "task": "Si una imagen muestra arreglos florales, ¿puedes afirmar solo con ella que luego se retribuirá el apoyo recibido?",
+  "answer": "Una foto puede mostrar las flores y parte de la tarea. Para conocer el compromiso de reciprocidad necesitas otra fuente, como un testimonio o la descripción del Ministerio de Cultura.",
+  "cover": 2,
+  "frames": [
+   [
+    "Dónde ocurre",
+    "Cabanaconde es un distrito de la provincia de Caylloma, en Arequipa. En 2026 el Ministerio de Cultura reconoció su Semana Santa como Patrimonio Cultural de la Nación.",
+    "cards",
+    "Arequipa",
+    "Caylloma",
+    "Cabanaconde"
+   ],
+   [
+    "Una tradición viva",
+    "La fuente describe una celebración cristiana vinculada a la historia de la comunidad. Además de las imágenes y los recorridos, explica cómo se organiza la participación.",
+    "cards",
+    "Historia",
+    "Celebración",
+    "Organización"
+   ],
+   [
+    "Coordinar por turnos",
+    "Una pareja asume voluntariamente el encargo de coordinar las actividades. Otras personas colaboran con trabajo, bienes y servicios.",
+    "cards",
+    "Encargo",
+    "Colaboración"
+   ],
+   [
+    "El apoyo de hoy",
+    "Preparar decoraciones florales es uno de los ejemplos de ayuda. Imagina que una familia apoya a otra que tiene el encargo este año.",
+    "cards",
+    "Familia A",
+    "Ayuda a B"
+   ],
+   [
+    "Corresponder después",
+    "En la práctica de reciprocidad descrita en la fuente, el apoyo puede retribuirse en otro momento. Años después se pueden intercambiar los papeles del ejemplo.",
+    "cards",
+    "Familia B",
+    "Ayuda a A"
+   ],
+   [
+    "Dos cosas distintas",
+    "Las flores son materiales que se usan en la celebración. La reciprocidad explica la relación de ayuda entre quienes participan. Investiga cómo la describe la fuente.",
+    "cards",
+    "Materiales",
+    "Relaciones"
+   ],
+   [
+    "Describir con respeto",
+    "Al explicar una tradición puedes indicar dónde se realiza y quiénes la organizan. Cada persona decide qué cree y si desea participar.",
+    "cards",
+    "Describir",
+    "Preguntar",
+    "Respetar"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 312",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=312"
+   },
+   {
+    "name": "Ministerio de Cultura · Patrimonio Cultural de la Nación en Cabanaconde",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/1397285-ministerio-de-cultura-declaro-patrimonio-cultural-de-la-nacion-a-la-semana-santa-de-cabanaconde-en-arequipa"
+   },
+   {
+    "name": "MINJUSDH · Libertad religiosa",
+    "url": "https://www.gob.pe/institucion/minjus/informes-publicaciones/1490786-cuanto-conoces-sobre-el-derecho-fundamental-de-libertad-religiosa"
+   }
+  ]
+ },
+ {
+  "id": "p0619",
+  "title": "Una semana para revisar un trabajo",
+  "subjects": [
+   "Competencias transversales",
+   "Comunicación"
+  ],
+  "keys": [
+   "metas",
+   "cronograma",
+   "autoevaluación",
+   "presentación",
+   "plazos",
+   "retroalimentación",
+   "planificar",
+   "organizar el tiempo"
+  ],
+  "zone": "C",
+  "intro": "Una exposición necesita algo más que una fecha de entrega. Aprende a reservar tiempo para ensayar, recibir comentarios y corregir tu trabajo.",
+  "task": "Si la exposición se adelanta al jueves y el miércoles ya no estás disponible, ¿cuándo puedes pedir un comentario y aplicar una mejora?",
+  "answer": "Pide un comentario el lunes después de preparar el primer esquema. Ensaya y corrige el martes. Conviene revisar el plan según la duración real de cada tarea.",
+  "cover": 2,
+  "frames": [
+   [
+    "Una meta observable",
+    "El viernes, el equipo explicará en tres minutos cómo cambió la cantidad de agua usada para regar el huerto. Debe presentar un dato y explicar la comparación.",
+    "cards",
+    "3 minutos",
+    "Un dato",
+    "Una explicación"
+   ],
+   [
+    "Un primer borrador del plan",
+    "En este plan dejamos el ensayo para el jueves y la exposición para el viernes. ¿Cuándo vamos a probar la duración y hacer cambios?",
+    "tablaestudio",
+    "Organizar",
+    "Preparar",
+    "Libre",
+    "Ensayar",
+    "Exponer"
+   ],
+   [
+    "Una alternativa",
+    "El miércoles alguien escucha un ensayo breve y comprueba si mencionamos el dato y qué significa. El jueves queda reservado para corregir.",
+    "tablaestudio",
+    "Organizar",
+    "Preparar",
+    "Ensayar",
+    "Corregir",
+    "Exponer"
+   ],
+   [
+    "Un comentario útil",
+    "El ensayo duró cuatro minutos. La compañera entendió la cantidad usada el lunes, pero faltó decir cuánto se usó el martes. Ya sabemos qué revisar.",
+    "cards",
+    "4 minutos",
+    "Falta un dato"
+   ],
+   [
+    "Elegir una mejora",
+    "Quitamos una explicación repetida y añadimos la cantidad del martes. Probamos otra vez con el reloj para comprobar si el cambio funcionó.",
+    "cards",
+    "Recortar",
+    "Completar",
+    "Volver a medir"
+   ],
+   [
+    "Revisar el resultado",
+    "El segundo ensayo dura dos minutos y cincuenta segundos. Cumple el límite. Falta comprobar si alguien puede explicar la comparación con sus propias palabras.",
+    "cards",
+    "Tiempo",
+    "Claridad"
+   ],
+   [
+    "Llevarlo a otro trabajo",
+    "Separa las acciones, reserva un momento para recibir comentarios y deja un espacio para mejorar. Después de entregar, anota qué ajuste te ayudó más.",
+    "tablaestudio",
+    "Preparar",
+    "Probar",
+    "Revisar",
+    "Mejorar",
+    "Entregar"
+   ]
+  ],
+  "grade": 6,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 340",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+   }
+  ]
+ }
+]

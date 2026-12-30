@@ -1,0 +1,28 @@
+
+.resumen-informe{margin:18px 0 10px;background:var(--soft);color:var(--ink);border-radius:22px;padding:18px 17px}
+.resumen-informe>.line{color:var(--accent);font-size:.88rem;flex-wrap:wrap;gap:3px 10px}
+.resumen-informe h2{margin:7px 0;font-size:1.45rem}
+.resumen-informe p,.fila-informe p{margin:5px 0 10px;font-size:.94rem}
+.resumen-informe p{line-height:1.42}
+.informe{--limpio:#08766a;--ayuda:#bd7517;--pendiente:#ba4432}
+:root[data-theme=dark] .informe{--limpio:#80e8d5;--ayuda:#f8c469;--pendiente:#ff9e88}
+.medida-informe{display:flex;border-radius:8px;overflow:hidden;height:12px;margin:16px 0 9px}
+.medida-informe span:first-child,.cuentas-informe span:first-child b::before{background:var(--limpio)}
+.medida-informe span:nth-child(2),.cuentas-informe span:nth-child(2) b::before{background:var(--ayuda)}
+.medida-informe span:last-child,.cuentas-informe span:last-child b::before{background:var(--pendiente)}
+.cuentas-informe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;font-size:.8rem;line-height:1.25}
+.cuentas-informe b{display:flex;align-items:center;gap:6px;font-size:1.23rem;margin-bottom:4px}
+.cuentas-informe b::before{content:"";width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.logro-informe,.titulo-informe{display:flex;gap:12px;align-items:center}
+.logro-informe{padding:15px;margin:16px 0;background:var(--soft);border-radius:17px;font-size:.94rem}
+.logro-informe svg{color:var(--accent);flex-shrink:0}
+.logro-informe p{margin:2px 0 0}
+.filas-informe{margin-bottom:22px}
+.fila-informe{padding:18px 0 12px;border-bottom:1px solid var(--line)}
+.titulo-informe h3{font-size:1.06rem;margin:0}
+.titulo-informe span:not([class]),.fila-informe p.fine{font-size:.87rem;color:var(--muted)}
+.fila-informe .track{margin-top:4px}
+.botones-informe{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px}
+.botones-informe button{min-height:44px;font-size:.92rem;padding:8px 14px}
+.botones-informe .plain{padding-left:0}
+@media(min-width:700px){.filas-informe{display:grid;grid-template-columns:1fr 1fr;gap:5px 26px}.fila-informe{display:flex;flex-direction:column}.botones-informe{margin-top:auto}}

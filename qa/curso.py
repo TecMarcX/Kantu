@@ -1,11 +1,13 @@
 """Verificación por grado y asignatura. Abre cada tema, su gráfico y las tres pestañas."""
 from screens import *
-import sys,json,re
+import sys,json,re,os
 import pymupdf as fitz
 sys.path.insert(0,str(ROOT/'tools'))
 from catalog import datas
 from collections import Counter
 def run(g,sub,visual=True):
+ def captura(nombre):
+  if not os.environ.get('KANTU_LOTE'):screenshot(nombre)
  arr=[x for x in datas() if x['zone']=='C' and x['grade']==g and x['subject']==sub]
  assert len(arr),str((g,sub))+' no figura'
  assert len(set(d['title'] for d in arr))==len(arr),'Títulos repetidos'
@@ -44,7 +46,7 @@ def run(g,sub,visual=True):
    window.quality={show:mostrar,db,questions:preguntas,pages:paginas,root:irAInicio,S,lessons:lecciones,courseItems:temasDelCurso,openItem:abrirRecurso,openCourse:abrirCurso,beginLesson:practicarLeccion,beginAttempt:iniciarPrueba,sample:elegirMuestra,poolFor:seleccionarPreguntas,textMatch:coincideRespuesta,finishAttempt:terminarPrueba,grade:nombreGrado};
    """+js[js.rfind('})();'):])
  page.route('**/app.js',testbundle)
- openpage();page.evaluate('([g,t])=>{quality.S.grade=g;quality.openCourse("C",g,t);}',[g,sub]);screenshot('last-course')
+ openpage();page.evaluate('([g,t])=>{quality.S.grade=g;quality.openCourse("C",g,t);}',[g,sub]);captura('last-course')
  r=page.evaluate("""async args=>{
   const inspect=window.quality,errors=[],t=inspect.courseItems('C',args.grade,args.subject);
   for(let d of t){
@@ -66,8 +68,8 @@ def run(g,sub,visual=True):
    return {errors,n:t.length}
  }""",{'grade':g,'subject':sub})
  assert r['n']==len(arr) and not r['errors'] and not errors,(r,errors[:3])
- page.evaluate("(id)=>quality.openItem(id,{tab:'sheet'})",arr[0]['id']);screenshot('last-sheet')
- page.evaluate("(id)=>quality.openItem(id)",arr[0]['id']);screenshot('last-lesson')
+ page.evaluate("(id)=>quality.openItem(id,{tab:'sheet'})",arr[0]['id']);captura('last-sheet')
+ page.evaluate("(id)=>quality.openItem(id)",arr[0]['id']);captura('last-lesson')
  print('Flujo verificado',r)
 if __name__=='__main__':
  try:run(int(sys.argv[1]),sys.argv[2],'--silent' not in sys.argv)
