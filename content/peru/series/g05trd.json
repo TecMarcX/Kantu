@@ -1,0 +1,2647 @@
+[
+  {
+    "id": "g05trd01",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Un espacio para crear y presentar",
+    "title": "Dos entradas al mismo plano",
+    "fig": "tic5 1",
+    "intro": "La clase consulta un plano a diario. ¿Cómo abrirlo rápidamente y seguir trabajando siempre en el mismo archivo? Ensaya con el dibujo de una pantalla.",
+    "sections": [
+      {
+        "title": "Qué es un acceso directo",
+        "text": "Un acceso directo es un enlace que permite abrir un elemento desde otro lugar. En el modelo, el archivo Plano se guarda en la carpeta Mapa del aula. El acceso de la pantalla de inicio apunta a ese original. Las opciones disponibles dependen del equipo y la aplicación."
+      },
+      {
+        "title": "Por qué importa distinguirlo de una copia",
+        "text": "Una copia independiente puede quedar desactualizada si editas solo el original. Con el acceso directo, al guardar un cambio en el archivo y volver a abrirlo desde el enlace, encontrarás ese cambio. El acceso necesita que el archivo siga disponible."
+      }
+    ],
+    "problem": "El grupo de Lorena añade una puerta al plano. ¿Qué debería observar si abre el acceso de Inicio después de guardar y qué indicaría una versión sin puerta?",
+    "steps": [
+      "Identifica en el esquema el archivo original y sigue hacia él la flecha del acceso.",
+      "Imagina que el equipo dibuja una puerta en ese archivo y guarda correctamente.",
+      "Abre de nuevo el acceso en la simulación y compara. Si falta la puerta, revisa si abriste una copia."
+    ],
+    "answer": "El acceso al mismo archivo actualizado debe mostrar la puerta. Antes de dibujarla otra vez conviene comprobar el destino del enlace y el guardado.",
+    "research": "Dibuja un archivo y dos caminos para abrirlo. Añade un elemento al original y explica qué se verá desde cada camino. Usa solo el dibujo, sin cambiar pantallas compartidas.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Simula una carpeta con un original, un acceso directo y una copia. Pregunta qué cambia al modificar el original y cómo comprobarlo. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Qué conviene crear para consultar a diario una sola versión de un archivo desde Inicio?",
+      "options": [
+        "Un acceso directo al archivo de trabajo.",
+        "Un dibujo del icono con el mismo nombre.",
+        "Una copia independiente cada mañana."
+      ],
+      "correct": 0,
+      "explanation": "El acceso abre el archivo de trabajo. Crear copias obliga a mantenerlas actualizadas por separado."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llama el enlace que abre un archivo desde otro lugar? Usa las dos palabras del tema.",
+        "answers": [
+          "acceso directo",
+          "un acceso directo",
+          "el acceso directo"
+        ],
+        "hint": "La segunda palabra es «directo».",
+        "explanation": "El acceso directo apunta al elemento original."
+      },
+      {
+        "q": "Un acceso dejó de abrir el plano. ¿Qué se debe verificar antes de concluir que se perdió el dibujo?",
+        "options": [
+          "Si apareció una copia dentro de cada acceso.",
+          "Si el original sigue disponible en su carpeta.",
+          "Si el icono combina con el fondo de pantalla."
+        ],
+        "correct": 1,
+        "explanation": "Un enlace puede dejar de funcionar. Conviene comprobar el elemento de destino antes de sacar conclusiones.",
+        "type": "choice",
+        "hint": "Distingue el enlace del archivo al que apunta."
+      }
+    ],
+    "diagram": {
+      "title": "Un archivo de trabajo",
+      "items": [
+        {
+          "label": "Carpeta",
+          "detail": "Guarda el original."
+        },
+        {
+          "label": "Enlace",
+          "detail": "Abre el mismo elemento."
+        },
+        {
+          "label": "Plano",
+          "detail": "Muestra el cambio guardado."
+        }
+      ]
+    },
+    "iconos": [
+      "📂",
+      "🔗",
+      "🗺️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "Google · Accesos directos en Drive",
+        "url": "https://support.google.com/drive/answer/9700156?hl=es"
+      },
+      {
+        "name": "Google · Organizar las pantallas Android",
+        "url": "https://support.google.com/android/answer/9450271?hl=es"
+      }
+    ]
+  },
+  {
+    "id": "g05trd02",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Un espacio para crear y presentar",
+    "title": "Carpetas por función en un proyecto",
+    "fig": "tic5 2",
+    "intro": "Para explicar un humedal, el aula de Tumbes reúne un croquis, los conteos y un informe. Los tres archivos tratan el mismo tema. Sus funciones son distintas.",
+    "sections": [
+      {
+        "title": "Un criterio útil",
+        "text": "Clasificar por función significa reunir los materiales que sirven para una tarea parecida. Fuentes guarda los documentos de consulta. Cálculos contiene los registros que permiten obtener resultados. Muestra reúne lo preparado para presentar."
+      },
+      {
+        "title": "Cuando dos archivos se parecen",
+        "text": "Dos tablas pueden cumplir funciones diferentes. Una contiene los datos originales con los que el equipo calcula. La otra resume las conclusiones para el público. Antes de guardar, pregunta para qué se volverá a abrir cada una."
+      }
+    ],
+    "problem": "El equipo recibe una tabla de conteos que usará para calcular y otra con dos resultados listos para exponer. ¿Dónde ubicar cada una según el esquema?",
+    "steps": [
+      "Recuerda que el criterio de las carpetas es el uso del archivo.",
+      "Relaciona la tabla que se seguirá trabajando con la carpeta Cálculos.",
+      "Ubica la tabla preparada para el público en Muestra y conserva nombres que describan sus contenidos."
+    ],
+    "answer": "La tabla de trabajo va en Cálculos y el resumen en Muestra. Ambas son tablas, pero el grupo las necesita en momentos diferentes.",
+    "research": "Dibuja las tres carpetas para una exposición ficticia sobre un río del Perú. Clasifica una guía de consulta, un registro de medidas y un gráfico para el público. Explica tu criterio.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Presenta cinco nombres y usos de archivos de una exposición escolar. Pide distribuirlos entre Fuentes, Cálculos y Muestra y justificar un caso dudoso. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Dónde iría una guía consultada para comprender el croquis, según el esquema?",
+      "options": [
+        "En Fuentes.",
+        "En Muestra por tener dibujos.",
+        "En Cálculos por incluir números de página."
+      ],
+      "correct": 0,
+      "explanation": "Se clasifica según el uso de la guía como material de consulta."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué nombre tiene la carpeta que reúne el informe listo para presentar?",
+        "answers": [
+          "Muestra",
+          "la carpeta Muestra"
+        ],
+        "hint": "Busca el destino del informe en el esquema.",
+        "explanation": "Muestra contiene el material que verá el público."
+      },
+      {
+        "q": "Una foto sirve como evidencia de consulta y otra como portada final. ¿Qué criterio sigue el sistema del proyecto?",
+        "options": [
+          "Separarlas según la función de cada una.",
+          "Guardarlas juntas solo porque ambas son fotos.",
+          "Clasificarlas según la cantidad de colores."
+        ],
+        "correct": 0,
+        "explanation": "Cada carpeta responde a una tarea distinta del proyecto, aunque los archivos sean del mismo tipo.",
+        "type": "choice",
+        "hint": "Pregúntate cuándo se abrirá cada imagen."
+      }
+    ],
+    "diagram": {
+      "title": "Organizar por uso",
+      "items": [
+        {
+          "label": "Fuentes",
+          "detail": "Croquis para consultar."
+        },
+        {
+          "label": "Cálculos",
+          "detail": "Conteos para analizar."
+        },
+        {
+          "label": "Muestra",
+          "detail": "Informe para presentar."
+        }
+      ]
+    },
+    "iconos": [
+      "🗂️",
+      "📊",
+      "🖼️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "Google · Organizar archivos",
+        "url": "https://support.google.com/drive/answer/2375091?hl=es"
+      },
+      {
+        "name": "Google · Buscar archivos",
+        "url": "https://support.google.com/drive/answer/2375114?hl=es"
+      },
+      {
+        "name": "MINAM · Protección de humedales (2026)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1422604-minam-impulsa-la-proteccion-de-los-humedales-para-conservar-la-biodiversidad-y-fortalecer-la-seguridad-hidrica"
+      }
+    ]
+  },
+  {
+    "id": "g05trd03",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Un espacio para crear y presentar",
+    "title": "Una diapositiva que reúne tres materiales",
+    "fig": "tic5 3",
+    "intro": "Un equipo de Puno prepara una diapositiva sobre las aves del estanque de un patio imaginario. El plano, el registro y la guía de aves aportan datos diferentes.",
+    "sections": [
+      {
+        "title": "Elegir una evidencia para cada idea",
+        "text": "El plano del patio permite ubicar el estanque. El registro de la visita aporta el conteo de seis aves. La guía describe rasgos de las garzas. Una fuente que explica cómo reconocer una especie no confirma que los seis animales observados pertenezcan a ella."
+      },
+      {
+        "title": "Convertir la selección en un objeto digital",
+        "text": "Una diapositiva puede combinar un pequeño plano propio, una cifra con su explicación y una nota sobre qué rasgos convendría observar. Añade el origen al lado de cada elemento para que el equipo pueda revisarlo."
+      }
+    ],
+    "problem": "La portada dice «Seis garzas en el estanque». El registro solo dice «seis aves». ¿Cómo aprovechar los tres materiales sin asegurar lo que el grupo no comprobó?",
+    "steps": [
+      "Marca el estanque en el plano del patio.",
+      "Escribe junto al recuento «Seis aves observadas durante la visita».",
+      "Usa la guía para formular una pregunta sobre la identificación de garzas y conserva la referencia."
+    ],
+    "answer": "La diapositiva puede titularse «Seis aves en el estanque». El plano ubica el lugar y la guía ayuda a plantear qué características faltaría observar.",
+    "research": "Diseña en papel una diapositiva sobre una plaza imaginaria. Usa un croquis, un registro de cuatro árboles y una guía de plantas. Indica qué dato obtienes de cada uno.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Proporciona un plano descrito en palabras, un conteo y una guía ficticia de animales. Pídeme diseñar una diapositiva que distinga observaciones y dudas. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Qué material respalda la cantidad de aves observadas?",
+      "options": [
+        "La guía que describe a las garzas.",
+        "El registro de la visita.",
+        "El plano que ubica el estanque."
+      ],
+      "correct": 1,
+      "explanation": "El número de aves proviene del registro. Los otros materiales responden a preguntas distintas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Según el esquema, ¿cuántas aves aparecen en el registro? Escribe el número.",
+        "answers": [
+          "6"
+        ],
+        "hint": "Busca la fila del registro de visita.",
+        "explanation": "La cantidad anotada fue seis, sin precisar la especie."
+      },
+      {
+        "q": "¿Qué dato faltaría para afirmar que todas las aves eran garzas?",
+        "options": [
+          "Otra copia del plano del estanque.",
+          "Un título más grande con la palabra garzas.",
+          "Una identificación de cada ave basada en los rasgos observados."
+        ],
+        "correct": 2,
+        "explanation": "La guía aporta rasgos para comparar, pero hacen falta observaciones de las aves reales del caso.",
+        "type": "choice",
+        "hint": "Piensa en la diferencia entre un número y una identificación."
+      }
+    ],
+    "diagram": {
+      "title": "Tres aportes",
+      "items": [
+        {
+          "label": "Plano",
+          "detail": "Ubica el estanque."
+        },
+        {
+          "label": "Registro",
+          "detail": "Cuenta seis aves."
+        },
+        {
+          "label": "Guía",
+          "detail": "Orienta la identificación."
+        }
+      ]
+    },
+    "iconos": [
+      "🗺️",
+      "📒",
+      "🪶"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "LibreOffice · Incluir tablas y hojas de cálculo en diapositivas",
+        "url": "https://help.libreoffice.org/latest/es/text/simpress/guide/table_insert.html"
+      },
+      {
+        "name": "LibreOffice · Leyendas para imágenes",
+        "url": "https://help.libreoffice.org/latest/es/text/swriter/guide/captions.html"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      }
+    ]
+  },
+  {
+    "id": "g05trd04",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Un espacio para crear y presentar",
+    "title": "Un patrón para títulos que se repiten",
+    "fig": "tic5 4",
+    "intro": "Tres diapositivas muestran un río, unas lomas y un bosque. En todas se repite la franja «Paisajes». ¿Cómo cambiar su aspecto en una sola operación?",
+    "sections": [
+      {
+        "title": "Qué hace un patrón",
+        "text": "En algunos programas de presentación, el patrón es un diseño común que varias diapositivas pueden utilizar. Allí se pueden colocar elementos fijos, como una franja de color y el nombre de la muestra. Los cambios del patrón se reflejan en las diapositivas que lo usan."
+      },
+      {
+        "title": "Lo común y lo particular",
+        "text": "El título «Paisajes» pertenece al diseño común del ejemplo. En cada diapositiva se agrega por separado el nombre del paisaje y su dibujo. Si se coloca la imagen del río en el patrón, podría aparecer también en las diapositivas del bosque y las lomas."
+      }
+    ],
+    "problem": "Para una exposición en Lima se pide cambiar a verde la franja de todas las diapositivas y reemplazar solo el dibujo del bosque. ¿Dónde se hace cada ajuste?",
+    "steps": [
+      "Separa el cambio compartido del que corresponde a una sola escena.",
+      "Modifica en el patrón la franja que usan las tres diapositivas.",
+      "Vuelve a la diapositiva Bosque, modifica solo esa imagen y comprueba las tres vistas."
+    ],
+    "answer": "El color común se ajusta en el patrón. El dibujo del bosque se cambia en su propia diapositiva.",
+    "research": "Dibuja tres pantallas para una exposición imaginaria sobre alimentos peruanos. Sombrea lo que colocarías en el patrón y dibuja aparte la información que debe cambiar.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Imagina cuatro diapositivas sobre paisajes. Propón cinco elementos y pide decidir cuáles pertenecen al patrón común y cuáles a pantallas individuales. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Qué elemento conviene poner en el patrón del ejemplo?",
+      "options": [
+        "La imagen del río detrás de cada paisaje.",
+        "El nombre Bosque como único subtítulo fijo.",
+        "La franja con el título Paisajes."
+      ],
+      "correct": 2,
+      "explanation": "La franja con el título se comparte. Cada nombre y cada imagen deben corresponder a su paisaje."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se denomina el diseño común de diapositivas que explica la ficha?",
+        "answers": [
+          "patrón",
+          "patron",
+          "el patrón",
+          "patrón de diapositivas"
+        ],
+        "hint": "Comienza por «pa» y termina en «ón».",
+        "explanation": "El patrón establece elementos comunes para las diapositivas que lo utilizan."
+      },
+      {
+        "q": "Una diapositiva conserva la franja anterior. ¿Qué conviene revisar primero?",
+        "options": [
+          "Si contiene la misma cantidad de palabras.",
+          "Si se presentó en último lugar.",
+          "Si utiliza el mismo patrón que las otras."
+        ],
+        "correct": 2,
+        "explanation": "Un cambio del patrón se aplica a las diapositivas vinculadas a él.",
+        "type": "choice",
+        "hint": "El orden de presentación y el diseño común son propiedades distintas."
+      }
+    ],
+    "diagram": {
+      "title": "Diseño compartido",
+      "items": [
+        {
+          "label": "Fondo",
+          "detail": "Franja con el título."
+        },
+        {
+          "label": "Páginas",
+          "detail": "Un paisaje en cada una."
+        },
+        {
+          "label": "Cambio",
+          "detail": "Editar lo común una vez."
+        }
+      ]
+    },
+    "iconos": [
+      "🖼️",
+      "📑",
+      "🎨"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "LibreOffice · Modificar y añadir un patrón de página",
+        "url": "https://help.libreoffice.org/latest/es/text/simpress/guide/masterpage.html"
+      },
+      {
+        "name": "LibreOffice · Plantillas y estilos",
+        "url": "https://help.libreoffice.org/latest/es/text/swriter/guide/templates_styles.html"
+      },
+      {
+        "name": "MINEDU · Semana de la Educación Artística Cultural 2026",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/140956-bienvenidos-a-la-semana-de-la-educacion-artistica-cultural-2026"
+      }
+    ]
+  },
+  {
+    "id": "g05trd05",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Un espacio para crear y presentar",
+    "title": "Lo que ve el público y lo que ve quien expone",
+    "fig": "tic5 5",
+    "intro": "En un ensayo, Vera quiere recordar una pregunta sin proyectar sus apuntes. El esquema representa un programa con dos vistas y pantallas diferentes.",
+    "sections": [
+      {
+        "title": "Dos vistas con fines distintos",
+        "text": "La vista del público muestra la diapositiva. Una consola de presentación puede mostrar además a quien expone sus notas, la siguiente pantalla y el tiempo. Para que las notas queden fuera de la proyección se necesitan pantallas configuradas con vistas separadas."
+      },
+      {
+        "title": "Un ensayo evita confusiones",
+        "text": "Si se duplica la pantalla, el proyector puede mostrar lo mismo que ve quien expone. Ensaya con apuntes ficticios y comprueba ambas vistas. En un equipo con una sola pantalla puedes usar una tarjeta de papel."
+      }
+    ],
+    "problem": "En la vista pública aparece «Preguntar dónde están», una indicación que Vera había preparado para sí misma. ¿Cómo decide si debe corregir el contenido o la configuración?",
+    "steps": [
+      "Revisa si la frase está escrita dentro de la diapositiva o en sus notas.",
+      "Si forma parte de la diapositiva, pásala a las notas. Si ya está allí, comprueba qué vista recibe el proyector.",
+      "Ensaya de nuevo y confirma que el público ve «La laguna» y «Tres garzas»."
+    ],
+    "answer": "La frase de apoyo debe quedar en las notas de Vera. Si las pantallas no permiten vistas distintas, puede usar una tarjeta de papel.",
+    "research": "Dibuja dos pantallas de una charla sobre una laguna de Junín. En una escribe lo que verá el público. En la otra incluye una pregunta que recordará hacer la expositora.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Presenta dos vistas ficticias de una exposición, una para quien expone y otra para el público. Coloca un recordatorio en la vista equivocada y pide corregir el ensayo. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Dónde conviene colocar un recordatorio para quien presenta?",
+      "options": [
+        "En el título visible de todas las diapositivas.",
+        "En sus notas o en una tarjeta de apoyo.",
+        "Encima del dato que necesita leer el público."
+      ],
+      "correct": 1,
+      "explanation": "Las notas y tarjetas apoyan la exposición sin ocupar el espacio de la imagen pública."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué palabra identifica los apuntes de la expositora en el esquema?",
+        "answers": [
+          "notas",
+          "las notas"
+        ],
+        "hint": "Se encuentra en la segunda pantalla.",
+        "explanation": "La pantalla de la expositora lleva el título Notas."
+      },
+      {
+        "q": "¿Qué ocurre si el equipo duplica exactamente la pantalla que contiene los apuntes?",
+        "options": [
+          "La duplicación mostrará automáticamente otra diapositiva.",
+          "Los apuntes se ocultarán solo por llamarse notas.",
+          "El público también podrá verlos."
+        ],
+        "correct": 2,
+        "explanation": "Duplicar transmite la misma vista. La separación requiere una configuración compatible.",
+        "type": "choice",
+        "hint": "Piensa qué significa mostrar dos copias de una vista."
+      }
+    ],
+    "diagram": {
+      "title": "Ensayo de proyección",
+      "items": [
+        {
+          "label": "Pantalla",
+          "detail": "Contenido de la charla."
+        },
+        {
+          "label": "Notas",
+          "detail": "Una pregunta de apoyo."
+        },
+        {
+          "label": "Público",
+          "detail": "Comprueba lo que se ve."
+        }
+      ]
+    },
+    "iconos": [
+      "🖥️",
+      "🗒️",
+      "👥"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "LibreOffice · Uso de la consola de presentación",
+        "url": "https://help.libreoffice.org/latest/es/text/simpress/guide/presenter_console.html"
+      },
+      {
+        "name": "LibreOffice · Muestra de un pase de diapositivas",
+        "url": "https://help.libreoffice.org/latest/es/text/simpress/guide/show.html"
+      },
+      {
+        "name": "Gran Teatro Nacional · Servicios de accesibilidad",
+        "url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional"
+      }
+    ]
+  },
+  {
+    "id": "g05trd06",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Un espacio para crear y presentar",
+    "title": "Un salto de página para empezar una sección",
+    "fig": "tic5 6",
+    "intro": "En una guía escolar, el subtítulo «Fauna» quedó solo al pie de una página. El texto que lo explica empieza en la siguiente. El equipo quiere que la sección comience siempre en una página nueva.",
+    "sections": [
+      {
+        "title": "Qué indica un salto de página",
+        "text": "Un salto de página es una instrucción del editor que lleva el contenido siguiente a una página nueva. Para empezar una sección completa allí, coloca el cursor antes de su subtítulo y elige la opción de insertar un salto de página."
+      },
+      {
+        "title": "Qué puede ocurrir con las líneas vacías",
+        "text": "Pulsar muchas veces la tecla de cambio de párrafo deja espacios que ocupan lugar. Si después se amplía el primer texto, esas líneas también se desplazan. Un salto de página expresa directamente dónde debe comenzar la nueva sección."
+      }
+    ],
+    "problem": "¿Dónde insertar el salto en la guía del lago y cómo comprobar que se conserva el resultado al exportar?",
+    "steps": [
+      "Ubica el cursor antes de la primera letra de «Fauna», sin seleccionar el resto del texto.",
+      "Inserta un solo salto de página y revisa que el subtítulo y su explicación comiencen juntos.",
+      "Abre la vista previa de las dos páginas o una copia en PDF y busca espacios vacíos inesperados."
+    ],
+    "answer": "El salto va antes de «Fauna». La sección comienza en la página siguiente y la primera conserva la explicación general del lago.",
+    "research": "Representa un documento con tiras de papel. Marca un salto antes del segundo subtítulo. Añade dos líneas al primer texto y explica dónde debe quedar la nueva sección.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame un documento escolar de dos secciones con un subtítulo aislado. Pregunta dónde insertar el salto y cómo verificar el resultado después de una edición. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Qué instrucción mantiene el inicio de una sección en una página nueva?",
+      "options": [
+        "Insertar un salto de página antes del subtítulo.",
+        "Cambiar el color de las letras del subtítulo.",
+        "Añadir espacios al final de cada línea anterior."
+      ],
+      "correct": 0,
+      "explanation": "El salto establece explícitamente un inicio de página para el contenido que sigue."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué subtítulo se quiere trasladar en la guía del lago?",
+        "answers": [
+          "Fauna"
+        ],
+        "hint": "En el primer dibujo aparece al pie de la página.",
+        "explanation": "Fauna encabeza la sección que debe empezar en la página siguiente."
+      },
+      {
+        "q": "¿Qué ocurre si se inserta el salto justo después del subtítulo aislado?",
+        "options": [
+          "El subtítulo pasa automáticamente junto con todo el contenido que ya lo precedía.",
+          "La explicación pasa a otra página y el subtítulo queda atrás.",
+          "Se eliminan el subtítulo y la explicación."
+        ],
+        "correct": 1,
+        "explanation": "El salto mueve el contenido que está después del cursor. El subtítulo ya quedó antes.",
+        "type": "choice",
+        "hint": "Imagina qué texto va antes del cursor."
+      }
+    ],
+    "diagram": {
+      "title": "Empezar otra sección",
+      "items": [
+        {
+          "label": "Problema",
+          "detail": "Subtítulo aislado."
+        },
+        {
+          "label": "Salto",
+          "detail": "Antes de la primera letra."
+        },
+        {
+          "label": "Revisión",
+          "detail": "Título y texto juntos."
+        }
+      ]
+    },
+    "iconos": [
+      "📄",
+      "↪️",
+      "📖"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "LibreOffice · Insertar y eliminar saltos de página",
+        "url": "https://help.libreoffice.org/latest/es/text/swriter/guide/page_break.html"
+      },
+      {
+        "name": "LibreOffice · Exportar a PDF",
+        "url": "https://help.libreoffice.org/latest/es/text/shared/01/ref_pdf_export.html"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      }
+    ]
+  },
+  {
+    "id": "g05trd07",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Herramientas para transformar imágenes",
+    "title": "Encuadrar una escena sin estirar el barco",
+    "fig": "tic5 7",
+    "intro": "Una imagen rectangular muestra un barco en un lago. Para la portada de un trabajo en Puno se necesita un recuadro cuadrado. El equipo quiere conservar la forma de la embarcación.",
+    "sections": [
+      {
+        "title": "El marco de recorte",
+        "text": "Recortar consiste en elegir la parte de una imagen que quedará visible. El marco señala esa zona. Mueve o ajusta sus bordes en una copia de práctica hasta que los elementos importantes estén dentro. La zona exterior quedará fuera del encuadre."
+      },
+      {
+        "title": "Cómo revisar el resultado",
+        "text": "Un recorte cuadrado puede quitar parte del paisaje de ambos lados. Si la explicación habla de dos montañas, revisa que sigan siendo reconocibles. Cuando necesitas conservar toda la escena, otra posibilidad es reducir la imagen proporcionalmente y dejar márgenes."
+      }
+    ],
+    "problem": "La portada debe mostrar el barco completo y el sol. ¿Qué permite comprobar el marco rojo antes de aceptar el recorte del esquema?",
+    "steps": [
+      "Localiza la base del barco, la vela y el borde del sol.",
+      "Sigue los cuatro lados del marco y comprueba que ninguna de esas partes quede fuera.",
+      "Compara la forma de la vela y el ancho del barco en el resultado."
+    ],
+    "answer": "El marco conserva el barco y el sol, y deja fuera dos franjas laterales del paisaje. La forma del barco se mantiene.",
+    "research": "Dibuja una imagen apaisada y arma un marco de papel con cuatro tiras. Prueba dos recortes cuadrados y explica qué información pierde cada uno. Trabaja con un dibujo propio.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Propón un dibujo rectangular con tres elementos importantes. Pide elegir un marco de recorte cuadrado y anticipar qué quedará fuera de él. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Qué efecto tiene el recorte central del esquema?",
+      "options": [
+        "Se dejan fuera dos zonas laterales de la imagen.",
+        "El barco gira junto con las montañas.",
+        "Se comprime todo el paisaje hasta volverlo angosto."
+      ],
+      "correct": 0,
+      "explanation": "El recorte selecciona una parte. No cambia por sí mismo la forma de los objetos conservados."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué herramienta permite seleccionar qué parte de una foto quedará visible? Usa el verbo de la ficha.",
+        "answers": [
+          "recortar",
+          "recorte",
+          "encuadrar"
+        ],
+        "hint": "Empieza por «re» y se relaciona con cortar.",
+        "explanation": "Recortar permite elegir el área que se conserva en el encuadre."
+      },
+      {
+        "q": "Si al recortar se pierde el elemento principal, ¿qué conviene probar antes de aceptar?",
+        "options": [
+          "Cambiar únicamente el nombre del archivo.",
+          "Cambiar la posición o el tamaño del marco.",
+          "Aumentar el brillo de la zona restante."
+        ],
+        "correct": 1,
+        "explanation": "Modificar el marco cambia qué elementos quedan incluidos en el recorte.",
+        "type": "choice",
+        "hint": "Observa qué controla los límites de la zona visible."
+      }
+    ],
+    "diagram": {
+      "title": "Un encuadre nuevo",
+      "items": [
+        {
+          "label": "Escena",
+          "detail": "Lago y embarcación."
+        },
+        {
+          "label": "Recorte",
+          "detail": "Conserva el área elegida."
+        },
+        {
+          "label": "Revisión",
+          "detail": "Verifica barco y sol."
+        }
+      ]
+    },
+    "iconos": [
+      "🖼️",
+      "✂️",
+      "⛵"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "Google · Recortar y ajustar imágenes",
+        "url": "https://support.google.com/docs/answer/4600160?hl=es"
+      },
+      {
+        "name": "MINEDU · Semana de la Educación Artística Cultural 2026",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/140956-bienvenidos-a-la-semana-de-la-educacion-artistica-cultural-2026"
+      }
+    ]
+  },
+  {
+    "id": "g05trd08",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Herramientas para transformar imágenes",
+    "title": "Píxeles y proporción al reducir un dibujo",
+    "fig": "tic5 8",
+    "intro": "Una imagen digital del lago mide 600 píxeles de ancho por 400 de alto. Para una ficha se necesita una versión de 300 píxeles de ancho. ¿Qué altura evita que el sol se vea ovalado?",
+    "sections": [
+      {
+        "title": "Medir con píxeles",
+        "text": "Un píxel es una pequeña unidad de una imagen formada por puntos de color. Las dimensiones indican cuántas columnas y filas de píxeles tiene. Escalar cambia las dimensiones de la imagen completa. Al reducirla mucho pueden perderse detalles pequeños."
+      },
+      {
+        "title": "Mantener la proporción",
+        "text": "Para conservar la forma se modifica el ancho y el alto en la misma proporción. Muchos editores muestran una cadena o una opción para vincular ambas medidas. Con ella activada, al escribir un ancho nuevo se calcula la altura correspondiente."
+      }
+    ],
+    "problem": "Una estudiante escribe 300 como ancho y deja 400 como altura. ¿Cómo puede corregir su versión para obtener la imagen del esquema?",
+    "steps": [
+      "Compara 300 con 600. El nuevo ancho es la mitad del original.",
+      "Calcula la mitad de 400, que es 200.",
+      "Prueba la opción de mantener la proporción y verifica que el sol conserve su forma circular."
+    ],
+    "answer": "La versión proporcional mide 300 por 200 píxeles. Se conserva toda la escena y cada dimensión queda reducida a la mitad.",
+    "research": "Dibuja una cuadrícula de ocho columnas por seis filas. Prueba cómo se vería una versión a la mitad de ancho y de alto. Explica cuántas casillas tiene cada versión.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Propón dimensiones pares para una imagen. Pídeme reducir a la mitad el ancho y el alto, y detectar una segunda versión deformada. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "Si una imagen de 800 por 600 píxeles se reduce a la mitad en ambas medidas, ¿qué dimensiones tendrá?",
+      "options": [
+        "400 por 600 píxeles.",
+        "400 por 300 píxeles.",
+        "800 por 300 píxeles."
+      ],
+      "correct": 1,
+      "explanation": "Cada dimensión se divide entre dos. Modificar solo una de las medidas cambia la proporción."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una imagen de 500 por 300 píxeles pasa a tener 250 de ancho. Si conserva su proporción, ¿cuántos píxeles tendrá de alto?",
+        "answers": [
+          "150"
+        ],
+        "hint": "El nuevo ancho es la mitad. Haz lo mismo con la altura.",
+        "explanation": "La mitad de 300 píxeles es 150."
+      },
+      {
+        "q": "¿Qué observación sugiere que se cambió solo una dimensión?",
+        "options": [
+          "Una rueda circular aparece alargada.",
+          "El dibujo entero es más pequeño y la rueda sigue circular.",
+          "La vista se acerca sin cambiar el tamaño guardado."
+        ],
+        "correct": 0,
+        "explanation": "Modificar solo la altura o el ancho estira la figura en una dirección.",
+        "type": "choice",
+        "hint": "Usa un círculo del dibujo como referencia de la forma."
+      }
+    ],
+    "diagram": {
+      "title": "Una reducción proporcional",
+      "items": [
+        {
+          "label": "Píxeles",
+          "detail": "600 de ancho y 400 de alto."
+        },
+        {
+          "label": "Factor",
+          "detail": "La mitad en cada medida."
+        },
+        {
+          "label": "Resultado",
+          "detail": "300 por 200 píxeles."
+        }
+      ]
+    },
+    "iconos": [
+      "🔎",
+      "📐",
+      "⛵"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "GIMP · Escalar la imagen",
+        "url": "https://docs.gimp.org/3.0/es/gimp-image-scale.html"
+      },
+      {
+        "name": "GIMP · Escalar",
+        "url": "https://docs.gimp.org/3.0/es/gimp-tool-scale.html"
+      },
+      {
+        "name": "MINEDU · Semana de la Educación Artística Cultural 2026",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/140956-bienvenidos-a-la-semana-de-la-educacion-artistica-cultural-2026"
+      }
+    ]
+  },
+  {
+    "id": "g05trd09",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Herramientas para transformar imágenes",
+    "title": "Girar una bandera o verla en el espejo",
+    "fig": "tic5 9",
+    "intro": "Tres dibujos muestran una bandera asimétrica. Para descubrir qué herramienta se usó, sigue la punta de la tela y el pie del asta.",
+    "sections": [
+      {
+        "title": "Un giro cambia la orientación",
+        "text": "Girar significa hacer que la imagen dé una vuelta alrededor de un punto. En el esquema central hay un cuarto de vuelta hacia la derecha, también llamado giro de 90 grados en sentido horario. La punta que miraba a la derecha ahora apunta hacia abajo."
+      },
+      {
+        "title": "Un reflejo intercambia lados",
+        "text": "Voltear horizontalmente produce una imagen de espejo que intercambia izquierda y derecha. La parte superior se mantiene arriba. Para distinguir el reflejo de media vuelta, comprueba dónde terminó también la base del asta."
+      }
+    ],
+    "problem": "La diseñadora quiere que la bandera apunte a la izquierda y siga apoyada en el suelo. ¿Qué transformación del esquema le sirve?",
+    "steps": [
+      "Identifica la punta hacia la derecha y el pie del asta abajo en el original.",
+      "Descarta el cuarto de vuelta porque deja la punta hacia abajo y el asta acostada.",
+      "Comprueba que en el reflejo la punta va a la izquierda y la base continúa abajo."
+    ],
+    "answer": "Conviene voltear horizontalmente la bandera. La orientación cambia de lado y la base se mantiene en la parte inferior.",
+    "research": "Dibuja una flecha con un punto arriba. Representa su reflejo horizontal y una media vuelta. Explica dónde queda el punto en cada caso.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame una figura con dos marcas diferentes. Pide anticipar su posición tras un cuarto de vuelta a la derecha y tras un reflejo horizontal. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Qué le sucede a la punta de la bandera inicial con un cuarto de vuelta hacia la derecha?",
+      "options": [
+        "Apunta hacia la izquierda.",
+        "Apunta hacia arriba.",
+        "Apunta hacia abajo."
+      ],
+      "correct": 2,
+      "explanation": "La punta sigue la dirección de las agujas del reloj desde la derecha hasta abajo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos grados tiene un cuarto de vuelta? Escribe solo el número.",
+        "answers": [
+          "90"
+        ],
+        "hint": "Una vuelta completa tiene 360 grados.",
+        "explanation": "360 dividido entre cuatro da 90 grados."
+      },
+      {
+        "q": "Una figura tiene una marca en la esquina superior izquierda. ¿Dónde queda al voltearla horizontalmente?",
+        "options": [
+          "En la esquina inferior derecha.",
+          "En la esquina superior derecha.",
+          "En la esquina inferior izquierda."
+        ],
+        "correct": 1,
+        "explanation": "El reflejo horizontal intercambia los lados y conserva la altura.",
+        "type": "choice",
+        "hint": "Mira qué cambia de izquierda a derecha."
+      }
+    ],
+    "diagram": {
+      "title": "Dos transformaciones",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "Punta hacia la derecha."
+        },
+        {
+          "label": "Giro",
+          "detail": "Punta hacia abajo."
+        },
+        {
+          "label": "Espejo",
+          "detail": "Punta hacia la izquierda."
+        }
+      ]
+    },
+    "iconos": [
+      "🚩",
+      "↪️",
+      "🪞"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "GIMP · Rotar",
+        "url": "https://docs.gimp.org/3.0/es/gimp-tool-rotate.html"
+      },
+      {
+        "name": "GIMP · Voltear",
+        "url": "https://docs.gimp.org/3.0/es/gimp-tool-flip.html"
+      },
+      {
+        "name": "MINEDU · Semana de la Educación Artística Cultural 2026",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/140956-bienvenidos-a-la-semana-de-la-educacion-artistica-cultural-2026"
+      }
+    ]
+  },
+  {
+    "id": "g05trd10",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Herramientas para transformar imágenes",
+    "title": "Agrandar el lienzo para añadir una nota",
+    "fig": "tic5 10",
+    "intro": "Una imagen cuadrada de 200 por 200 píxeles necesita una leyenda a su derecha. La ilustración debe conservar su tamaño y el texto debe quedar fuera del paisaje.",
+    "sections": [
+      {
+        "title": "El lienzo como espacio de trabajo",
+        "text": "El lienzo es el área visible de una imagen en el editor. Aumentar su ancho puede crear espacio adicional sin cambiar el tamaño del dibujo. En la simulación, el área nueva aparece en un tono claro para distinguirla."
+      },
+      {
+        "title": "Desde qué lado se amplía",
+        "text": "La posición inicial del dibujo determina dónde queda el espacio nuevo. Para conseguir una franja solo a la derecha, se conserva el dibujo junto al borde izquierdo. Si se centra, el espacio adicional se reparte entre los dos lados."
+      }
+    ],
+    "problem": "Se requiere una franja de 100 píxeles a la derecha del lago. ¿Qué dimensiones debe tener el nuevo lienzo y dónde queda el dibujo?",
+    "steps": [
+      "Conserva la altura original de 200 píxeles.",
+      "Suma los 100 píxeles de la franja a los 200 de ancho.",
+      "Alinea el dibujo con el borde izquierdo y coloca la nota en el área añadida."
+    ],
+    "answer": "El nuevo lienzo mide 300 por 200 píxeles. El lago conserva sus 200 por 200 y quedan 100 píxeles a la derecha.",
+    "research": "En papel cuadriculado dibuja un marco de seis por seis casillas. Añade dos columnas solo a la izquierda y explica dónde dejarías el dibujo inicial.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Plantea una imagen con medidas sencillas y una leyenda que necesite una franja nueva. Pide calcular el tamaño del lienzo y decidir dónde fijar la ilustración. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Qué herramienta permite añadir espacio sin estirar la imagen?",
+      "options": [
+        "Cambiar el tamaño del lienzo manteniendo el dibujo.",
+        "Voltear la imagen horizontalmente.",
+        "Escalar únicamente el ancho del dibujo."
+      ],
+      "correct": 0,
+      "explanation": "El tamaño del lienzo controla el espacio disponible. El dibujo puede conservar su forma y sus medidas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un dibujo mide 240 píxeles de ancho. Se agregan 60 píxeles de lienzo a la derecha. ¿Cuál es el nuevo ancho en píxeles?",
+        "answers": [
+          "300"
+        ],
+        "hint": "Suma la franja al ancho original.",
+        "explanation": "240 más 60 da 300 píxeles de ancho."
+      },
+      {
+        "q": "Si el dibujo queda centrado al añadir 100 píxeles de ancho, ¿cómo se reparte el espacio?",
+        "options": [
+          "100 píxeles solo a la derecha.",
+          "100 píxeles a cada lado.",
+          "50 píxeles a cada lado."
+        ],
+        "correct": 2,
+        "explanation": "Centrar distribuye el espacio añadido por igual. La mitad de 100 es 50.",
+        "type": "choice",
+        "hint": "La suma de las dos franjas debe ser 100."
+      }
+    ],
+    "diagram": {
+      "title": "Un espacio para texto",
+      "items": [
+        {
+          "label": "Medidas",
+          "detail": "200 por 200 píxeles."
+        },
+        {
+          "label": "Dibujo",
+          "detail": "Fijo al borde izquierdo."
+        },
+        {
+          "label": "Nota",
+          "detail": "100 píxeles a la derecha."
+        }
+      ]
+    },
+    "iconos": [
+      "📐",
+      "🖼️",
+      "📝"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "GIMP · Tamaño del lienzo",
+        "url": "https://docs.gimp.org/3.0/es/gimp-image-resize.html"
+      },
+      {
+        "name": "GIMP · Escalar la imagen",
+        "url": "https://docs.gimp.org/3.0/es/gimp-image-scale.html"
+      },
+      {
+        "name": "LibreOffice · Leyendas para imágenes",
+        "url": "https://help.libreoffice.org/latest/es/text/swriter/guide/captions.html"
+      }
+    ]
+  },
+  {
+    "id": "g05trd11",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Herramientas para transformar imágenes",
+    "title": "Alinear y distribuir tarjetas",
+    "fig": "tic5 11",
+    "intro": "Una presentación tiene tres tarjetas de flores. La primera está muy cerca de la segunda y las tres comienzan a distintas alturas. El equipo quiere ordenar la fila sin modificar los dibujos.",
+    "sections": [
+      {
+        "title": "Alinear con una referencia",
+        "text": "Alinear por el borde superior coloca las partes de arriba de los objetos a la misma altura. En una copia de la composición, selecciona las tres tarjetas completas y comprueba qué borde utiliza el editor como referencia."
+      },
+      {
+        "title": "Distribuir el espacio",
+        "text": "Distribuir horizontalmente con espacios iguales organiza los huecos entre objetos. Si todas las tarjetas miden lo mismo, también puedes repartir sus centros a distancias iguales. Alinear arriba y distribuir son operaciones distintas."
+      }
+    ],
+    "problem": "Después de alinear arriba, siguen quedando 10 píxeles entre las dos primeras tarjetas y 40 entre las dos últimas. ¿Cómo repartir ese espacio manteniendo fijas las dos tarjetas exteriores?",
+    "steps": [
+      "Identifica los dos huecos que quedan entre tres tarjetas.",
+      "Suma los huecos. Hay 50 píxeles disponibles en total.",
+      "Divide el espacio en dos partes iguales y comprueba el resultado con la tarjeta central."
+    ],
+    "answer": "Quedan dos espacios de 25 píxeles. La tarjeta central se mueve 15 píxeles hacia la derecha y los bordes superiores siguen alineados.",
+    "research": "Usa tres rectángulos de papel de igual ancho. Marca una línea superior y reparte ocho casillas vacías en dos espacios iguales. Explica qué ajuste hiciste primero.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Describe tres tarjetas del mismo ancho con alturas y espacios diferentes. Pídeme distinguir qué hace Alinear y qué hace Distribuir y comprobar las distancias. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Qué herramienta corrige que una tarjeta empiece más abajo que las otras?",
+      "options": [
+        "Distribuir los huecos horizontales.",
+        "Cambiar el tamaño del lienzo.",
+        "Alinear los bordes superiores."
+      ],
+      "correct": 2,
+      "explanation": "El borde superior permite comparar la altura a la que comienza cada tarjeta."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Tres tarjetas dejan 36 píxeles libres en total entre ellas. ¿Cuántos píxeles tendrá cada uno de los dos huecos iguales?",
+        "answers": [
+          "18"
+        ],
+        "hint": "Reparte el espacio libre entre dos huecos.",
+        "explanation": "36 dividido entre dos da 18 píxeles."
+      },
+      {
+        "q": "Los huecos de una fila ya son iguales, pero las tarjetas están a alturas distintas. ¿Qué cambio falta?",
+        "options": [
+          "Comprimir la fila hasta que desaparezcan los huecos.",
+          "Hacer más pequeñas las flores de la segunda tarjeta.",
+          "Alinear las tres por arriba."
+        ],
+        "correct": 2,
+        "explanation": "La separación horizontal ya se resolvió. Falta una referencia vertical común.",
+        "type": "choice",
+        "hint": "Mira el inicio de cada tarjeta."
+      }
+    ],
+    "diagram": {
+      "title": "Una fila ordenada",
+      "items": [
+        {
+          "label": "Objetos",
+          "detail": "Selecciona tres tarjetas."
+        },
+        {
+          "label": "Borde",
+          "detail": "Alinea por arriba."
+        },
+        {
+          "label": "Espacios",
+          "detail": "Reparte dos huecos."
+        }
+      ]
+    },
+    "iconos": [
+      "🌺",
+      "📏",
+      "📐"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "LibreOffice · Organizar, alinear y distribuir objetos",
+        "url": "https://help.libreoffice.org/latest/es/text/sdraw/guide/align_arrange.html"
+      },
+      {
+        "name": "MINEDU · Semana de la Educación Artística Cultural 2026",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/140956-bienvenidos-a-la-semana-de-la-educacion-artistica-cultural-2026"
+      }
+    ]
+  },
+  {
+    "id": "g05trd12",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Herramientas para transformar imágenes",
+    "title": "Brillo y contraste al observar una hoja",
+    "fig": "tic5 12",
+    "intro": "El equipo prepara una ilustración escolar de una hoja. En una versión cuesta separar la hoja del fondo. En otra desaparecieron sus detalles claros. Compara las tres pruebas del esquema.",
+    "sections": [
+      {
+        "title": "Luz y diferencia",
+        "text": "El brillo modifica la claridad general de una imagen. El contraste cambia la diferencia entre zonas claras y oscuras. Subir mucho el brillo puede volver blancas varias zonas que antes se distinguían. Un contraste excesivo también puede ocultar tonos intermedios."
+      },
+      {
+        "title": "Conservar información",
+        "text": "En una imagen de estudio, interesa distinguir el contorno y las partes que se están explicando. Prueba un ajuste cada vez sobre una copia y compáralo con el original. Si el color es parte del dato estudiado, conserva la imagen original como referencia y explica cualquier cambio."
+      }
+    ],
+    "problem": "¿Cuál de las versiones A, B y C sirve mejor para señalar el borde y la línea central de la hoja? ¿Qué revisarías antes de usarla?",
+    "steps": [
+      "Compara en A si se separan con claridad el fondo y la figura.",
+      "Observa en B el contorno y la línea central. Comprueba en C qué detalles se perdieron.",
+      "Elige la versión que muestre ambos rasgos y verifica con el original que siguen en el lugar correcto."
+    ],
+    "answer": "La versión B permite distinguir el borde y la línea central. La A ofrece poca separación y la C pierde la figura al quedar demasiado clara.",
+    "research": "Dibuja en papel tres cuadrados con una figura. Prueba un fondo parecido a la figura, otro muy distinto y un tercero casi blanco con una figura clara. Señala cuál conserva mejor los detalles.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Presenta tres versiones imaginarias de una ilustración escolar con diferencias de brillo y contraste. Pide elegir una para mostrar detalles y justificar el ajuste. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Qué ajuste modifica la diferencia entre zonas claras y oscuras?",
+      "options": [
+        "El giro de la imagen.",
+        "El contraste.",
+        "La posición del lienzo."
+      ],
+      "correct": 1,
+      "explanation": "El contraste cambia cuánto se distinguen los tonos entre sí."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué letra identifica la versión del esquema en la que se distinguen mejor el borde y la línea de la hoja?",
+        "answers": [
+          "B",
+          "la B",
+          "versión B"
+        ],
+        "hint": "Compara la tarjeta central con las otras dos.",
+        "explanation": "La versión B conserva tanto el contorno como el detalle central."
+      },
+      {
+        "q": "Si se estudia el color natural de una hoja, ¿qué precaución es especialmente importante?",
+        "options": [
+          "Aumentar el contraste al máximo y ocultar el original.",
+          "Dar por hecho que la imagen más intensa es la más fiel.",
+          "Conservar el original e indicar qué cambios se hicieron."
+        ],
+        "correct": 2,
+        "explanation": "La edición puede cambiar la apariencia del color que se quiere estudiar.",
+        "type": "choice",
+        "hint": "Distingue una ayuda visual de la evidencia original."
+      }
+    ],
+    "diagram": {
+      "title": "Comparar antes de elegir",
+      "items": [
+        {
+          "label": "Hoja",
+          "detail": "Rasgos que deben verse."
+        },
+        {
+          "label": "Ajuste",
+          "detail": "Prueba un cambio."
+        },
+        {
+          "label": "Revisión",
+          "detail": "Compara con el original."
+        }
+      ]
+    },
+    "iconos": [
+      "🍃",
+      "🔆",
+      "🔍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "GIMP · Brillo-Contraste",
+        "url": "https://docs.gimp.org/3.0/es/gimp-tool-brightness-contrast.html"
+      },
+      {
+        "name": "MDN · Color, contraste y diseño accesible",
+        "url": "https://developer.mozilla.org/es/docs/Learn_web_development/Core/Accessibility/CSS_and_JavaScript"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      }
+    ]
+  },
+  {
+    "id": "g05trd13",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Hoja de cálculo con datos del aula",
+    "title": "Una dirección para cada celda",
+    "fig": "tic5 13",
+    "intro": "La biblioteca de una escuela en Huaraz registra préstamos de cuentos y revistas. Para revisar un dato sin confundir días ni materiales, aprende a decir su dirección en la hoja de cálculo.",
+    "sections": [
+      {
+        "title": "Filas, columnas y celdas",
+        "text": "Una hoja de cálculo organiza información en filas horizontales y columnas verticales. Una celda es el espacio donde se cruzan. En el modelo, las columnas llevan letras y las filas llevan números. La dirección combina primero la letra y luego el número."
+      },
+      {
+        "title": "La primera fila también cuenta",
+        "text": "La fila 1 contiene los títulos Día, Cuentos y Revistas. La primera fila de datos es la 2. Antes de anotar una cifra, verifica el título de su columna y el día de su fila. Decir «B3» identifica el lugar, mientras que «14» es su contenido."
+      }
+    ],
+    "problem": "La encargada desea revisar cuántos cuentos se prestaron el martes. ¿Qué dirección y qué cantidad debe consultar en el esquema?",
+    "steps": [
+      "Busca el encabezado Cuentos y sigue su columna B.",
+      "Ubica Martes en la fila 3, contando la fila de títulos.",
+      "Encuentra el cruce B3 y lee el valor guardado allí."
+    ],
+    "answer": "La celda B3 registra 14 cuentos prestados el martes. Las seis revistas de ese día están en otra columna.",
+    "research": "Copia la tabla en papel y agrega una fila para el jueves. Inventa dos cantidades y escribe la dirección que corresponde a cada una.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Simula una hoja de cálculo con tres columnas y cuatro filas, incluida una fila de encabezados. Pregúntame primero una dirección y después el contenido de otra celda. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "En la tabla de préstamos, ¿qué representa C2?",
+      "options": [
+        "Las revistas prestadas el lunes.",
+        "Los cuentos prestados el martes.",
+        "Los cuentos prestados el lunes."
+      ],
+      "correct": 0,
+      "explanation": "C indica la columna Revistas. La fila 2 corresponde al lunes."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué dirección ocupa el dato de cuentos del miércoles? Escribe la letra y el número juntos.",
+        "answers": [
+          "B4"
+        ],
+        "hint": "La columna de cuentos es B y el miércoles está debajo del martes.",
+        "explanation": "B4 combina la columna de cuentos con la fila 4, que corresponde al miércoles."
+      },
+      {
+        "q": "Si el contenido de C3 cambia de 6 a 7 sin mover la tabla, ¿qué ocurre con la dirección?",
+        "options": [
+          "Pasa a la fila 7 de la columna B.",
+          "Se convierte en C7.",
+          "Sigue siendo C3."
+        ],
+        "correct": 2,
+        "explanation": "Cambiar el valor no mueve la celda. La dirección depende de su posición.",
+        "type": "choice",
+        "hint": "Distingue el lugar del dato que se guarda allí."
+      }
+    ],
+    "diagram": {
+      "title": "Leer una celda",
+      "items": [
+        {
+          "label": "Columna",
+          "detail": "B contiene cuentos."
+        },
+        {
+          "label": "Fila",
+          "detail": "3 corresponde al martes."
+        },
+        {
+          "label": "Cruce",
+          "detail": "B3 contiene 14."
+        }
+      ]
+    },
+    "iconos": [
+      "🔤",
+      "🔢",
+      "📚"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "LibreOffice · Introducir valores",
+        "url": "https://help.libreoffice.org/latest/es/text/scalc/guide/cell_enter.html"
+      },
+      {
+        "name": "LibreOffice · Referencias a celdas",
+        "url": "https://help.libreoffice.org/latest/es/text/scalc/guide/relativ_absolut_ref.html"
+      },
+      {
+        "name": "Casa de la Literatura Peruana · Sala de Literatura Infantil Cota Carvallo",
+        "url": "https://www.casadelaliteratura.gob.pe/salas-de-lectura/sala-de-literatura-infantil-cota-carvallo/"
+      }
+    ]
+  },
+  {
+    "id": "g05trd14",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Hoja de cálculo con datos del aula",
+    "title": "Sumar un rango sin contar el total dos veces",
+    "fig": "tic5 14",
+    "intro": "Cuatro grupos devuelven libros. La hoja registra 4, 6, 3 y 7 en celdas consecutivas. El equipo quiere que el total se actualice cuando se corrija una cantidad.",
+    "sections": [
+      {
+        "title": "Qué representa un rango",
+        "text": "Un rango es un conjunto de celdas. En la expresión B2:B5, los dos puntos indican que se incluyen las celdas desde B2 hasta B5, también las intermedias. En una sola columna, el recorrido es B2, B3, B4 y B5."
+      },
+      {
+        "title": "Cómo se escribe una suma",
+        "text": "En una hoja configurada en castellano, la fórmula =SUMA(B2:B5) empieza por el signo igual y usa la función SUMA. Se escribe en B6. Incluir B6 en su propia suma crearía una referencia circular, porque la fórmula intentaría usar su propio resultado."
+      }
+    ],
+    "problem": "¿Qué valor mostrará B6 y qué ocurrirá si el tercer grupo corrige su registro de 3 a 5 libros con el cálculo automático activado?",
+    "steps": [
+      "Ubica las cuatro cantidades marcadas y comprueba que la fórmula termina en B5.",
+      "Suma 4 + 6 + 3 + 7 para verificar el resultado inicial de 20.",
+      "Cambia solo la tercera cantidad. Al aumentar en dos libros, el total también aumenta en dos."
+    ],
+    "answer": "B6 mostrará 20 al inicio y 22 después de la corrección. Se mantiene la misma fórmula.",
+    "research": "Dibuja una columna con cinco equipos. Coloca el primer dato en B2, el último en B6 y el total en B7. Escribe la fórmula y comprueba el resultado a mano.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dibuja una hoja ficticia con cuatro cantidades en una columna. Pide una fórmula de suma y una explicación de por qué el rango termina antes del total. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Qué fórmula incluye solo los cuatro grupos de la tabla de libros?",
+      "options": [
+        "=SUMA(B2:B6)",
+        "=SUMA(B2:B4)",
+        "=SUMA(B2:B5)"
+      ],
+      "correct": 2,
+      "explanation": "B2 a B5 contiene los cuatro datos. B6 es el espacio reservado para el total."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas celdas incluye el rango C3:C7?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Cuenta la primera y la última, además de las intermedias.",
+        "explanation": "Son C3, C4, C5, C6 y C7. El rango contiene cinco celdas."
+      },
+      {
+        "q": "Si en vez de una fórmula se escribe directamente 20 en B6, ¿qué ocurre al corregir otro dato?",
+        "options": [
+          "La celda se mueve automáticamente a B7.",
+          "El 20 permanece hasta que alguien lo modifique.",
+          "El número se convierte en una fórmula de suma."
+        ],
+        "correct": 1,
+        "explanation": "Un valor escrito directamente no contiene referencias que permitan recalcular el resultado.",
+        "type": "choice",
+        "hint": "Compara un número fijo con una fórmula."
+      }
+    ],
+    "diagram": {
+      "title": "Total de devoluciones",
+      "items": [
+        {
+          "label": "Datos",
+          "detail": "Cuatro cantidades."
+        },
+        {
+          "label": "Rango",
+          "detail": "B2 hasta B5."
+        },
+        {
+          "label": "Suma",
+          "detail": "El resultado va en B6."
+        }
+      ]
+    },
+    "iconos": [
+      "📚",
+      "📌",
+      "🧮"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "LibreOffice · Función SUMA",
+        "url": "https://help.libreoffice.org/latest/es/text/scalc/01/func_sum.html"
+      },
+      {
+        "name": "Google · Función SUMA",
+        "url": "https://support.google.com/docs/answer/3093669?hl=es"
+      },
+      {
+        "name": "Casa de la Literatura Peruana · Sala de Literatura Infantil Cota Carvallo",
+        "url": "https://www.casadelaliteratura.gob.pe/salas-de-lectura/sala-de-literatura-infantil-cota-carvallo/"
+      }
+    ]
+  },
+  {
+    "id": "g05trd15",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Hoja de cálculo con datos del aula",
+    "title": "Copiar una fórmula que cambia de fila",
+    "fig": "tic5 15",
+    "intro": "Una feria en Arequipa registra cuántas personas visitaron dos mesas en dos turnos. La primera mesa recibió 8 y 2 visitantes. La segunda recibió 6 y 7. Cada fila necesita su propio total.",
+    "sections": [
+      {
+        "title": "Una referencia relativa",
+        "text": "Una referencia como A2 identifica una celda. Cuando una fórmula con referencias relativas se copia a otra fila, esas referencias se desplazan la misma distancia. En el esquema se muestran las fórmulas en lugar de sus resultados para poder examinarlas."
+      },
+      {
+        "title": "Copiar la operación",
+        "text": "La fórmula de C2 suma las dos celdas de su fila que están a la izquierda. Al copiarla una fila hacia abajo con el pegado normal de fórmulas, la operación sigue usando las dos celdas situadas a su izquierda en la nueva fila."
+      }
+    ],
+    "problem": "¿Qué fórmula quedará en C3 al copiar =A2+B2 desde C2 hacia abajo y qué cantidad calculará?",
+    "steps": [
+      "Comprueba que la copia baja una fila sin cambiar de columna.",
+      "Cambia el número de ambas referencias de 2 a 3. Las letras A y B permanecen.",
+      "Suma los datos de la nueva fila, 6 y 7."
+    ],
+    "answer": "En C3 queda =A3+B3 y el resultado es 13. En C2 se mantiene =A2+B2 con resultado 10.",
+    "research": "Agrega en papel una fila 4 para una tercera mesa con 5 y 8 visitas. Escribe la fórmula que aparecerá al copiar la de C3 y verifica el total.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Propón una fórmula con dos referencias relativas en una fila. Pide predecirlas al copiar hacia abajo y comprobar la suma de la fila nueva. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "Al copiar =A4+B4 de C4 a C5, ¿qué fórmula queda con referencias relativas?",
+      "options": [
+        "=B4+C4",
+        "=A4+B4",
+        "=A5+B5"
+      ],
+      "correct": 2,
+      "explanation": "Se baja una fila y se conserva la columna de cada referencia. Ambas pasan de la fila 4 a la 5."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si A3 contiene 6 y B3 contiene 7, ¿qué valor calcula =A3+B3?",
+        "answers": [
+          "13"
+        ],
+        "hint": "Las dos celdas son de la misma fila.",
+        "explanation": "La suma de 6 y 7 es 13."
+      },
+      {
+        "q": "¿Qué puede pasar si se pega solo el valor 10 de C2 en C3?",
+        "options": [
+          "Las visitas de la segunda fila se reemplazarán por los datos de la primera.",
+          "C3 mostrará 10 aunque los datos de su fila sumen 13.",
+          "C3 sumará automáticamente sus dos celdas vecinas."
+        ],
+        "correct": 1,
+        "explanation": "Pegar solo el valor conserva el número calculado. La operación relativa no se copia.",
+        "type": "choice",
+        "hint": "Piensa si se está transfiriendo la fórmula o su resultado."
+      }
+    ],
+    "diagram": {
+      "title": "Una fila más abajo",
+      "items": [
+        {
+          "label": "Origen",
+          "detail": "C2 suma A2 y B2."
+        },
+        {
+          "label": "Copia",
+          "detail": "Las referencias bajan."
+        },
+        {
+          "label": "Destino",
+          "detail": "C3 suma A3 y B3."
+        }
+      ]
+    },
+    "iconos": [
+      "📋",
+      "⬇️",
+      "🔢"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "LibreOffice · Referencias a celdas",
+        "url": "https://help.libreoffice.org/latest/es/text/scalc/guide/relativ_absolut_ref.html"
+      },
+      {
+        "name": "LibreOffice · Introducir fórmulas",
+        "url": "https://help.libreoffice.org/latest/es/text/scalc/guide/formula_enter.html"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      }
+    ]
+  },
+  {
+    "id": "g05trd16",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Hoja de cálculo con datos del aula",
+    "title": "Una fórmula para bolsas de semillas",
+    "fig": "tic5 16",
+    "intro": "En una muestra escolar ficticia, cada bolsa tiene tres semillas de papel para un juego. La hoja debe calcular cuántas se necesitan para preparar cuatro bolsas y luego seis.",
+    "sections": [
+      {
+        "title": "La operación corresponde a la pregunta",
+        "text": "Cada bolsa contiene la misma cantidad. Para conocer el número total de semillas se multiplica la cantidad de bolsas por las semillas de cada bolsa. Sumar esas dos columnas mezclaría cantidades con significados distintos."
+      },
+      {
+        "title": "El asterisco en una fórmula",
+        "text": "En una hoja de cálculo se utiliza el asterisco, escrito *, para multiplicar. La fórmula =A2*B2 toma los datos de la fila 2. En el esquema se ve la fórmula. Al confirmar la entrada, la hoja suele mostrar el resultado."
+      }
+    ],
+    "problem": "¿Qué resultados se esperan en C2 y C3? Si el equipo quiere probar cinco semillas por bolsa solo en la segunda fila de datos, ¿qué valor debe modificar?",
+    "steps": [
+      "Calcula en C2 el producto 4 por 3, que es 12.",
+      "Calcula en C3 el producto 6 por 3, que es 18.",
+      "En la segunda fila de datos cambia B3 de 3 a 5. Vuelve a calcular 6 por 5."
+    ],
+    "answer": "Los resultados iniciales son 12 y 18. Si solo B3 cambia a 5, el segundo total pasa a 30 y el primero queda en 12.",
+    "research": "Simula una tabla de paquetes de figuritas. Incluye dos filas con cantidades distintas de paquetes y de figuritas por paquete. Comprueba cada producto con una suma repetida.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Prepara dos filas ficticias de paquetes y unidades por paquete. Pide elegir una operación, escribir la fórmula y prever el cambio si se modifica una sola celda. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "Si A2 representa bolsas y B2 semillas por bolsa, ¿qué fórmula calcula el total de semillas?",
+      "options": [
+        "=A2+B2",
+        "=A2*B2",
+        "=A2-B2"
+      ],
+      "correct": 1,
+      "explanation": "El asterisco multiplica el número de bolsas por las unidades que contiene cada una."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Qué resultado muestra =A3*B3 si A3 vale 7 y B3 vale 4?",
+        "answers": [
+          "28"
+        ],
+        "hint": "Hay siete grupos de cuatro.",
+        "explanation": "Multiplicar siete por cuatro da 28."
+      },
+      {
+        "q": "¿Qué dato se cambia para pasar de seis a ocho bolsas sin modificar las semillas de cada bolsa en la fila 3?",
+        "options": [
+          "El signo de multiplicación de C3.",
+          "El valor de A3.",
+          "El valor de B3."
+        ],
+        "correct": 1,
+        "explanation": "La columna A registra el número de bolsas. La operación sigue siendo un producto.",
+        "type": "choice",
+        "hint": "Comprueba los títulos de las columnas."
+      }
+    ],
+    "diagram": {
+      "title": "Grupos iguales",
+      "items": [
+        {
+          "label": "Bolsas",
+          "detail": "Cantidad de grupos."
+        },
+        {
+          "label": "Asterisco",
+          "detail": "Multiplica dos celdas."
+        },
+        {
+          "label": "Semillas",
+          "detail": "Unidades en total."
+        }
+      ]
+    },
+    "iconos": [
+      "🛍️",
+      "✳️",
+      "🌱"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "LibreOffice · Calcular con fórmulas",
+        "url": "https://help.libreoffice.org/latest/es/text/scalc/guide/formulas.html"
+      },
+      {
+        "name": "LibreOffice · Introducir fórmulas",
+        "url": "https://help.libreoffice.org/latest/es/text/scalc/guide/formula_enter.html"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      }
+    ]
+  },
+  {
+    "id": "g05trd17",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Hoja de cálculo con datos del aula",
+    "title": "Ordenar puntajes sin separar los equipos",
+    "fig": "tic5 17",
+    "intro": "En un concurso escolar de acertijos en Tacna, se anotaron el nombre del equipo, sus puntos y la mesa asignada. Se quiere mostrar primero al equipo con mayor puntaje.",
+    "sections": [
+      {
+        "title": "Una fila representa un registro",
+        "text": "Un registro reúne los datos que pertenecen al mismo elemento. En la tabla, Río, 18 y B forman un registro. Si se mueve solo la columna de puntajes, un número puede quedar junto al nombre de otro equipo."
+      },
+      {
+        "title": "Una columna guía el orden",
+        "text": "Selecciona toda la tabla, identifica que tiene una fila de encabezados y elige Puntos como criterio. En orden descendente aparecen los valores de mayor a menor. La hoja debe mover juntas las celdas de cada registro. Practica con una copia o con tarjetas de papel."
+      }
+    ],
+    "problem": "¿Qué orden tendrán Sol, Río y Luna después de ordenar de mayor a menor? ¿Qué mesa debe quedar junto al primer equipo?",
+    "steps": [
+      "Identifica los registros completos. Sol tiene 12 puntos y mesa A. Río tiene 18 y mesa B. Luna tiene 15 y mesa C.",
+      "Ordena los puntajes como 18, 15 y 12 sin romper sus filas.",
+      "Revisa la fila de 18 puntos y confirma que siga mostrando Río y la mesa B."
+    ],
+    "answer": "El orden es Río, Luna y Sol. Río conserva la mesa B, Luna la C y Sol la A.",
+    "research": "Crea tres tarjetas de equipos ficticios con puntaje y mesa. Ordénalas de menor a mayor y luego de mayor a menor. Explica por qué mantuviste completa cada tarjeta.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame tres registros escolares ficticios con nombre, cantidad y código. Pide ordenarlos según la cantidad y detectar un cambio incorrecto de código. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Qué indica que se ordenó solo la columna de puntajes por error?",
+      "options": [
+        "Luna conserva sus 15 puntos y su mesa C.",
+        "Sol aparece con 18 puntos aunque tenía 12.",
+        "Río queda primero con 18 puntos y mesa B."
+      ],
+      "correct": 1,
+      "explanation": "Si cambia la relación entre el equipo y su puntaje original, los datos del registro se separaron."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué equipo queda segundo al ordenar de mayor a menor los puntajes del esquema?",
+        "answers": [
+          "Luna",
+          "equipo Luna",
+          "el equipo Luna"
+        ],
+        "hint": "Busca el puntaje que queda entre 18 y 12.",
+        "explanation": "Luna tiene 15 puntos y queda entre Río y Sol."
+      },
+      {
+        "q": "¿Qué debe ocurrir con los encabezados al ordenar los registros?",
+        "options": [
+          "Se convierten en el primer equipo del concurso.",
+          "Se ordenan como si fueran un puntaje más.",
+          "Permanecen arriba identificando las columnas."
+        ],
+        "correct": 2,
+        "explanation": "Los títulos describen los datos y deben quedar fuera del conjunto de registros que se mueve.",
+        "type": "choice",
+        "hint": "Distingue el nombre de una columna del nombre de un equipo."
+      }
+    ],
+    "diagram": {
+      "title": "Ordenar sin mezclar",
+      "items": [
+        {
+          "label": "Registro",
+          "detail": "Río, 18 y mesa B."
+        },
+        {
+          "label": "Criterio",
+          "detail": "Mayor a menor puntaje."
+        },
+        {
+          "label": "Verificación",
+          "detail": "Cada mesa viaja con su equipo."
+        }
+      ]
+    },
+    "iconos": [
+      "🏆",
+      "📊",
+      "🪑"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "LibreOffice · Ordenar",
+        "url": "https://help.libreoffice.org/latest/es/text/scalc/01/12030000.html"
+      },
+      {
+        "name": "Google · Ordenar y filtrar datos",
+        "url": "https://support.google.com/docs/answer/3540681?hl=es"
+      },
+      {
+        "name": "LibreOffice · Aplicar filtros",
+        "url": "https://help.libreoffice.org/latest/es/text/scalc/guide/filters.html"
+      }
+    ]
+  },
+  {
+    "id": "g05trd18",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Hoja de cálculo con datos del aula",
+    "title": "Filtrar observaciones y recuperar la tabla completa",
+    "fig": "tic5 18",
+    "intro": "Cuatro imágenes de una tarea de observación muestran aves en el lago, la plaza y el parque. El equipo necesita estudiar por un momento solo las del lago y conservar toda la tabla.",
+    "sections": [
+      {
+        "title": "Qué cambia un filtro",
+        "text": "Un filtro muestra las filas que cumplen una condición y oculta temporalmente las demás. Para estudiar las fotos del lago, se aplica en la columna Lugar el criterio «Lago». En el esquema están resaltadas las celdas que cumplen la condición antes de activar el filtro."
+      },
+      {
+        "title": "Comprobar el conjunto visible",
+        "text": "Después de filtrar, identifica los números de imagen que siguen visibles. El número de la imagen es un dato diferente del número de fila. Si quieres volver a ver todas, quita el criterio de filtro. No hace falta volver a ingresar las filas ocultas."
+      }
+    ],
+    "problem": "¿Qué imágenes quedarán visibles y cuántas aves se ven en ellas en conjunto? Cuenta a mano solo las filas elegidas.",
+    "steps": [
+      "Busca Lago en B2 y B4. Los otros lugares quedan ocultos al filtrar.",
+      "Lee los números de imagen en la columna A de esas mismas filas, 1 y 3.",
+      "Suma manualmente los datos visibles de la columna C, 3 y 4."
+    ],
+    "answer": "Quedan las imágenes 1 y 3. Entre ambas se cuentan siete apariciones de aves. Una misma ave podría salir en más de una foto.",
+    "research": "Simula el filtro con cuatro tarjetas y voltea las que no cumplan la condición. Cambia después el criterio a «Plaza» y finalmente vuelve a mostrar todo.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Presenta una tabla ficticia de cuatro observaciones con dos lugares repetidos. Pide identificar las filas visibles tras filtrar, contar solo esos datos y recuperar la tabla completa. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Qué acción permite volver a ver la plaza y el parque tras filtrar por Lago?",
+      "options": [
+        "Volver a escribir los cuatro registros.",
+        "Eliminar las dos filas del lago.",
+        "Quitar el criterio de filtro."
+      ],
+      "correct": 2,
+      "explanation": "El filtro solo ocultó las filas que no cumplían el criterio. Al quitarlo, vuelven a verse."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se elige solo Parque en la columna Lugar, ¿cuántas aves registra esa imagen?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Ubica Parque y lee la cifra de la misma fila en la columna Aves.",
+        "explanation": "La imagen 4 corresponde al parque y registra cinco aves."
+      },
+      {
+        "q": "¿Por qué la imagen 3 aparece en la fila 4 de la hoja?",
+        "options": [
+          "La fila 1 está ocupada por los encabezados.",
+          "Se añadió una foto nueva al activar el filtro.",
+          "El filtro cambia el número de cada imagen."
+        ],
+        "correct": 0,
+        "explanation": "El número de fila incluye la fila de títulos, mientras que la primera imagen se registró en la fila 2.",
+        "type": "choice",
+        "hint": "Compara la posición de la imagen 1 con el número de su fila."
+      }
+    ],
+    "diagram": {
+      "title": "Filtrar sin borrar",
+      "items": [
+        {
+          "label": "Criterio",
+          "detail": "Lugar igual a Lago."
+        },
+        {
+          "label": "Visibles",
+          "detail": "Imágenes 1 y 3."
+        },
+        {
+          "label": "Restaurar",
+          "detail": "Quita el filtro."
+        }
+      ]
+    },
+    "iconos": [
+      "🔍",
+      "🦆",
+      "📋"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "LibreOffice · Aplicar filtros",
+        "url": "https://help.libreoffice.org/latest/es/text/scalc/guide/filters.html"
+      },
+      {
+        "name": "LibreOffice · Filtro automático",
+        "url": "https://help.libreoffice.org/latest/es/text/scalc/01/12040100.html"
+      },
+      {
+        "name": "Google · Ordenar y filtrar datos",
+        "url": "https://support.google.com/docs/answer/3540681?hl=es"
+      },
+      {
+        "name": "MINAM · Protección de humedales (2026)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1422604-minam-impulsa-la-proteccion-de-los-humedales-para-conservar-la-biodiversidad-y-fortalecer-la-seguridad-hidrica"
+      }
+    ]
+  },
+  {
+    "id": "g05trd19",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Programas que simulan movimientos",
+    "title": "Un ascensor virtual con cinco pisos",
+    "fig": "tic5 19",
+    "intro": "Un edificio dibujado en pantalla tiene cinco pisos. Un ascensor virtual empieza en el segundo. Programa en papel dónde debe detenerse antes de abrir sus puertas.",
+    "sections": [
+      {
+        "title": "Qué representa un modelo",
+        "text": "Una simulación representa algunos aspectos de un objeto y deja otros fuera. Este modelo solo registra el piso actual y la apertura final. Cada bloque de movimiento cambia el piso desde la posición alcanzada. Es un ejercicio de pantalla, sin usar un ascensor real."
+      },
+      {
+        "title": "Una secuencia lineal",
+        "text": "Una secuencia lineal sigue instrucciones en orden. Aquí se leen de arriba abajo. Antes de pasar al siguiente bloque, anota el piso al que llegaste. Comprueba también que ningún paso lleve fuera del edificio, aunque el resultado final parezca posible."
+      }
+    ],
+    "problem": "El programa comienza en el piso 2, sube 3 pisos, baja 1 y abre las puertas. ¿Dónde se abren y qué ocurriría si comenzara en el piso 3?",
+    "steps": [
+      "Desde el piso 2, suma tres pisos para llegar al 5.",
+      "Desde el 5, baja uno y abre las puertas en el piso 4.",
+      "Si empezara en el piso 3, el primer movimiento intentaría llegar al 6. Ese piso no existe en el modelo."
+    ],
+    "answer": "Con el inicio indicado, se abren en el cuarto piso. Si cambia el inicio al tercer piso, hay que revisar el primer movimiento antes de ejecutar.",
+    "research": "Dibuja cinco pisos en papel y usa una ficha como ascensor virtual. Crea una secuencia para ir del piso 1 al 4 pasando primero por el 5. Comprueba cada posición.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Simula un ascensor de cinco pisos con movimientos secuenciales. Pide anotar cada posición e incluye un caso cuyo primer movimiento salga del edificio. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Por qué se revisa cada piso intermedio de la secuencia?",
+      "options": [
+        "Cada movimiento vuelve por sí solo al punto de partida.",
+        "Un movimiento puede salir de los límites aunque el resultado final parezca válido.",
+        "Todos los programas empiezan siempre en el primer piso."
+      ],
+      "correct": 1,
+      "explanation": "La simulación debe respetar el edificio en cada instrucción, no únicamente al terminar."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "El ascensor virtual empieza en el piso 1, sube tres y baja dos. ¿En qué piso termina?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Anota primero el piso alcanzado después de subir.",
+        "explanation": "Llega al piso 4 y después baja dos pisos, hasta el 2."
+      },
+      {
+        "q": "¿Cuál es una limitación del modelo de esta ficha?",
+        "options": [
+          "No permite saber el piso de inicio.",
+          "No representa cambios de piso.",
+          "No informa cuánto dura cada viaje."
+        ],
+        "correct": 2,
+        "explanation": "Los bloques especifican los desplazamientos y el piso inicial, pero no incluyen tiempos.",
+        "type": "choice",
+        "hint": "Busca un dato que no figure en ningún bloque."
+      }
+    ],
+    "diagram": {
+      "title": "Seguir el estado",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "Piso 2."
+        },
+        {
+          "label": "Movimientos",
+          "detail": "Sube 3 y baja 1."
+        },
+        {
+          "label": "Final",
+          "detail": "Abre en el piso 4."
+        }
+      ]
+    },
+    "iconos": [
+      "🏢",
+      "⬆️",
+      "🚪"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "Fundación Sadosky · Pilas Bloques",
+        "url": "https://pilasbloques.program.ar/"
+      },
+      {
+        "name": "Fundación Sadosky · Pilas Bloques sin dispositivos",
+        "url": "https://pilasbloques.program.ar/pilas-bloques-desenchufado/"
+      },
+      {
+        "name": "Fundación Sadosky · Recursos para docentes",
+        "url": "https://pilasbloques.program.ar/docentes/"
+      }
+    ]
+  },
+  {
+    "id": "g05trd20",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Programas que simulan movimientos",
+    "title": "Ruta 1 del chasqui con dos bloques",
+    "fig": "tic5 20",
+    "intro": "El primer plano de La ruta del chasqui tiene cuatro filas y cinco columnas. La K marca el inicio y la casa representa el tambo. Usa la cuadrícula del esquema si tu partida ya avanzó.",
+    "sections": [
+      {
+        "title": "Cómo se leen las flechas",
+        "text": "Cada flecha desplaza a Kantu una casilla en la dirección de la pantalla. Las filas se cuentan desde arriba y las columnas desde la izquierda. Los cerros bloquean casillas. En la ruta 1 no hay un mensaje que recoger."
+      },
+      {
+        "title": "Ampliación con repeticiones",
+        "text": "Un bloque puede representar varios pasos iguales. Antes de elegir la dirección, toca el control de repetición hasta que muestre la cantidad deseada, de una a cuatro. Luego añade la flecha. El control vuelve a uno para el siguiente bloque. El botón Paso ejecuta un movimiento individual."
+      }
+    ],
+    "problem": "Desde la fila 4 y columna 1, ¿dónde termina el programa «derecha por cuatro, arriba por dos»? ¿Cuántos pasos ejecuta?",
+    "steps": [
+      "Recorre la fila inferior hacia la derecha cuatro veces, pasando por las columnas 2, 3, 4 y 5.",
+      "Desde la última columna sube a la fila 3 y después a la fila 2.",
+      "Verifica que la casa está en la fila 2, columna 5, y suma los movimientos de ambos bloques."
+    ],
+    "answer": "Kantu llega al tambo en seis pasos agrupados en dos bloques. Ninguna casilla recorrida tiene un cerro.",
+    "research": "Ensaya la ruta en el esquema o en el taller si tienes abierto el primer plano. Detente después del cuarto paso y compara la casilla alcanzada con tu predicción.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Simula una cuadrícula de cuatro filas y cinco columnas con inicio abajo a la izquierda. Pídeme distinguir el número de bloques del número de pasos y señalar la casilla intermedia. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "Tras ejecutar solo «derecha por cuatro» desde el inicio de la ruta 1, ¿dónde queda Kantu?",
+      "options": [
+        "Fila 4, columna 5.",
+        "Fila 1, columna 5.",
+        "Fila 4, columna 4."
+      ],
+      "correct": 0,
+      "explanation": "La posición inicial está en la columna 1 y no cuenta como movimiento. Cuatro pasos conducen a la columna 5."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos movimientos individuales ejecutan dos bloques, uno de cuatro pasos y otro de dos?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Suma las cantidades que acompañan a las flechas.",
+        "explanation": "Los dos bloques representan cuatro más dos movimientos, es decir, seis."
+      },
+      {
+        "q": "¿Qué ocurre al tocar el botón Paso una vez al comenzar este programa?",
+        "options": [
+          "Kantu avanza una casilla a la derecha.",
+          "Kantu completa las cuatro casillas del primer bloque.",
+          "Kantu ejecuta los dos bloques completos."
+        ],
+        "correct": 0,
+        "explanation": "Paso ejecuta una sola flecha individual, incluso dentro de una repetición.",
+        "type": "choice",
+        "hint": "Distingue un movimiento individual de un bloque con cantidad."
+      }
+    ],
+    "diagram": {
+      "title": "La ruta 1",
+      "items": [
+        {
+          "label": "Kantu",
+          "detail": "Fila 4, columna 1."
+        },
+        {
+          "label": "Tramo",
+          "detail": "Cuatro a la derecha."
+        },
+        {
+          "label": "Tambo",
+          "detail": "Dos hacia arriba."
+        }
+      ]
+    },
+    "iconos": [
+      "🦙",
+      "➡️",
+      "🏠"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "Fundación Sadosky · Pilas Bloques",
+        "url": "https://pilasbloques.program.ar/"
+      },
+      {
+        "name": "Fundación Sadosky · Pilas Bloques sin dispositivos",
+        "url": "https://pilasbloques.program.ar/pilas-bloques-desenchufado/"
+      },
+      {
+        "name": "Fundación Sadosky · Recursos para docentes",
+        "url": "https://pilasbloques.program.ar/docentes/"
+      }
+    ]
+  },
+  {
+    "id": "g05trd21",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Programas que simulan movimientos",
+    "title": "Ruta 2 y el primer paso que falla",
+    "fig": "tic5 21",
+    "intro": "En la segunda ruta, Kantu empieza en la esquina inferior izquierda. Prueba el programa del esquema. La casilla de inicio cuenta como posición inicial, antes del paso 1.",
+    "sections": [
+      {
+        "title": "Detectar el primer error",
+        "text": "Depurar un programa es localizar y corregir una falla. Sigue las instrucciones con el botón Paso o mueve una ficha en el dibujo. Anota la última casilla alcanzada y la siguiente casilla que se intentó ocupar. Así distingues el paso fallido de los que sí funcionaron."
+      },
+      {
+        "title": "Ampliación para corregir una repetición",
+        "text": "Si una flecha se repite demasiado, conserva los avances válidos y cambia el bloque. En el taller, Deshacer quita el último bloque. Puedes volver a añadirlo con otra cantidad. Al editar, el recorrido comienza de nuevo. Revisa desde el inicio."
+      }
+    ],
+    "problem": "La ruta 2 comienza en fila 4, columna 1. El programa de prueba dice «arriba una vez y derecha tres veces». ¿Cuál es el primer movimiento inválido y cómo continuar hasta el tambo?",
+    "steps": [
+      "Sube a la fila 3, columna 1. Los dos avances siguientes llegan a las columnas 2 y 3.",
+      "El paso 4 intenta ocupar la columna 4 de la fila 3, donde hay un cerro. Reduce a dos los pasos a la derecha.",
+      "Desde la fila 3, columna 3, baja una vez, avanza dos a la derecha y sube tres veces hasta la casa."
+    ],
+    "answer": "Una ruta corregida es arriba 1, derecha 2, abajo 1, derecha 2 y arriba 3. Son nueve movimientos válidos. El primer intento fallaba en el paso 4.",
+    "research": "Reproduce solo el intento fallido en el plano dibujado. Marca una señal en la última casilla válida y otra sobre la que causó el error. Después prueba el recorrido corregido.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Recrea la ruta 2 con inicio en fila 4, columna 1 y cerro en fila 3, columna 4. Pide ubicar el primer error de arriba 1 y derecha 3 sin revelar la respuesta. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Qué posición ocupa Kantu justo antes del tropiezo del programa de prueba?",
+      "options": [
+        "Fila 3, columna 3.",
+        "Fila 3, columna 4.",
+        "Fila 4, columna 1."
+      ],
+      "correct": 0,
+      "explanation": "El avance hacia el cerro falla y Kantu no llega a ocupar la casilla bloqueada."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos pasos válidos se completaron antes del primer tropiezo de la ruta 2 en el programa de prueba?",
+        "answers": [
+          "3"
+        ],
+        "hint": "El intento que falla es el cuarto movimiento.",
+        "explanation": "Se completaron uno hacia arriba y dos hacia la derecha. El siguiente no pudo ejecutarse."
+      },
+      {
+        "q": "Si el último bloque repite tres veces una flecha correcta y se necesita repetirla solo dos veces, ¿qué ajuste sirve?",
+        "options": [
+          "Girar el bloque una vez para que cambie de dirección.",
+          "Deshacer el último bloque y añadirlo de nuevo con dos repeticiones.",
+          "Añadir una cuarta repetición a la misma flecha."
+        ],
+        "correct": 1,
+        "explanation": "El problema es la cantidad de pasos. Volver a insertar el bloque permite elegir una cantidad distinta.",
+        "type": "choice",
+        "hint": "Revisa si hay que modificar la cantidad o el sentido."
+      }
+    ],
+    "diagram": {
+      "title": "Depurar un bloque",
+      "items": [
+        {
+          "label": "Rastro",
+          "detail": "Tres pasos válidos."
+        },
+        {
+          "label": "Falla",
+          "detail": "El cuarto intenta pisar un cerro."
+        },
+        {
+          "label": "Corrección",
+          "detail": "Acorta el tramo y prueba."
+        }
+      ]
+    },
+    "iconos": [
+      "🔍",
+      "⛰️",
+      "🔧"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "Fundación Sadosky · Pilas Bloques sin dispositivos",
+        "url": "https://pilasbloques.program.ar/pilas-bloques-desenchufado/"
+      },
+      {
+        "name": "Fundación Sadosky · Recursos para docentes",
+        "url": "https://pilasbloques.program.ar/docentes/"
+      },
+      {
+        "name": "Fundación Sadosky · Pilas Bloques",
+        "url": "https://pilasbloques.program.ar/"
+      }
+    ]
+  },
+  {
+    "id": "g05trd22",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Programas que simulan movimientos",
+    "title": "Ruta 3 y dos movimientos que se anulan",
+    "fig": "tic5 22",
+    "intro": "El tercer plano empieza arriba a la izquierda y termina abajo a la derecha. Un programa llega bien, aunque tarda dos pasos más de lo necesario. Descubre dónde se produce el rodeo.",
+    "sections": [
+      {
+        "title": "Registrar una ida y vuelta",
+        "text": "Dos movimientos opuestos seguidos devuelven a Kantu a la misma casilla cuando ambos son válidos. Antes de quitarlos, revisa si el recorrido intermedio cumple una tarea, como recoger un mensaje. En la ruta 3 no se necesita recoger ninguno."
+      },
+      {
+        "title": "Ampliación para abreviar el programa",
+        "text": "La secuencia de prueba es derecha 2, abajo 1, arriba 1, abajo 3 y derecha 2. Para saber si puedes acortarla, compara la posición antes y después del segundo y tercer bloque. Después ejecuta los bloques restantes en el mismo orden."
+      }
+    ],
+    "problem": "¿Qué dos movimientos se pueden retirar del programa de la ruta 3 sin cambiar el resultado y cuántos pasos quedan?",
+    "steps": [
+      "Desde la fila 1, columna 1, avanza dos a la derecha hasta la columna 3.",
+      "Baja una vez y vuelve a subir una vez. Regresas a la fila 1, columna 3 sin recoger nada.",
+      "Elimina esa ida y vuelta. Desde la columna 3 baja tres casillas y avanza dos a la derecha."
+    ],
+    "answer": "El programa queda en derecha 2, abajo 3 y derecha 2. Usa siete pasos en lugar de nueve y llega al tambo de la fila 4, columna 5.",
+    "research": "Traza en dos copias del esquema los programas de nueve y siete pasos. Compara la casilla final y explica por qué aquí la visita intermedia era innecesaria.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Da un recorrido sin mensajes con dos movimientos opuestos seguidos. Pídeme probar que vuelvo al mismo lugar y comprobar si es seguro retirar ese par. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Qué dos bloques consecutivos forman el rodeo de la ruta 3?",
+      "options": [
+        "Derecha 2 y abajo 3.",
+        "Abajo 3 y derecha 2.",
+        "Abajo 1 y arriba 1."
+      ],
+      "correct": 2,
+      "explanation": "Bajar una casilla y subir la misma casilla devuelve a Kantu a la posición anterior."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos pasos se ahorran al pasar de un programa de nueve movimientos a otro de siete?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Calcula la diferencia entre ambas longitudes.",
+        "explanation": "Se retiran dos movimientos, uno hacia abajo y otro hacia arriba."
+      },
+      {
+        "q": "¿Cuándo sería importante conservar una ida y vuelta parecida en otro plano?",
+        "options": [
+          "Cuando permite recoger un mensaje obligatorio.",
+          "Cuando se vuelve al mismo punto sin completar ninguna tarea.",
+          "Cuando se puede llegar de forma idéntica con dos pasos menos."
+        ],
+        "correct": 0,
+        "explanation": "Un movimiento puede cumplir una tarea aunque después se vuelva a la misma posición.",
+        "type": "choice",
+        "hint": "Comprueba qué cambió además del lugar."
+      }
+    ],
+    "diagram": {
+      "title": "Un rodeo evitable",
+      "items": [
+        {
+          "label": "Bajada",
+          "detail": "Fila 2, columna 3."
+        },
+        {
+          "label": "Subida",
+          "detail": "Regresa al mismo lugar."
+        },
+        {
+          "label": "Meta",
+          "detail": "Se alcanza en siete pasos."
+        }
+      ]
+    },
+    "iconos": [
+      "⬇️",
+      "⬆️",
+      "🎯"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "Fundación Sadosky · Pilas Bloques",
+        "url": "https://pilasbloques.program.ar/"
+      },
+      {
+        "name": "Fundación Sadosky · Pilas Bloques sin dispositivos",
+        "url": "https://pilasbloques.program.ar/pilas-bloques-desenchufado/"
+      },
+      {
+        "name": "Fundación Sadosky · Recursos para docentes",
+        "url": "https://pilasbloques.program.ar/docentes/"
+      }
+    ]
+  },
+  {
+    "id": "g05trd23",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Programas que simulan movimientos",
+    "title": "Ruta 4 y el mensaje olvidado",
+    "fig": "tic5 23",
+    "intro": "En la cuarta ruta aparece un sobre. El programa del esquema llega a la casa en seis pasos, pero el taller indica que falta el mensaje. ¿Qué condición se pasó por alto?",
+    "sections": [
+      {
+        "title": "Dos datos que cambian",
+        "text": "Una simulación puede registrar la posición de Kantu y también si lleva el mensaje. Pasar por el sobre cambia ese segundo dato. El reto se completa al terminar en el tambo con el mensaje recogido. Llegar a la casa sin el sobre deja una tarea pendiente."
+      },
+      {
+        "title": "Ampliación con un desvío necesario",
+        "text": "El inicio está en la fila 3, columna 1. El sobre está en la fila 4, columna 3. Al avanzar dos casillas a la derecha se llega justo encima del mensaje. Desde allí se puede bajar, recogerlo y subir a la misma posición."
+      }
+    ],
+    "problem": "El programa inicial es derecha 3, arriba 1, derecha 1 y arriba 1. ¿Cómo ajustar el primer tramo para recoger el mensaje y terminar en la casa?",
+    "steps": [
+      "Divide los tres primeros pasos a la derecha en un tramo de dos y otro de uno.",
+      "Entre esos tramos inserta abajo 1 y arriba 1. Kantu regresa a la fila 3, columna 3 con el mensaje.",
+      "Completa derecha 1, arriba 1, derecha 1 y arriba 1. Comprueba que la última casilla sea el tambo."
+    ],
+    "answer": "La secuencia corregida es derecha 2, abajo 1, arriba 1, derecha 1, arriba 1, derecha 1 y arriba 1. Kantu entrega el mensaje en ocho pasos.",
+    "research": "Con una ficha de papel y un sobre dibujado, representa el recorrido inicial y el corregido. Anota en qué paso se recoge el mensaje y en cuál se entrega.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Representa una cuadrícula donde se debe recoger una carta y terminar en una casa. Pide explicar por qué dos recorridos pueden terminar en la misma casilla con resultados distintos. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Qué dato cambia durante la bajada y la subida de la ruta 4 corregida?",
+      "options": [
+        "Desaparece uno de los cerros que bloqueaban el camino.",
+        "El tambo se traslada a la casilla del sobre.",
+        "Kantu regresa a la misma casilla con el mensaje."
+      ],
+      "correct": 2,
+      "explanation": "Al pasar por el sobre queda registrado que Kantu lleva la carta, incluso tras volver a subir."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En la secuencia corregida de la ficha, ¿en qué número de paso recoge Kantu el mensaje?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Cuenta primero dos pasos a la derecha y luego el movimiento que alcanza el sobre.",
+        "explanation": "El paso 3 es la bajada desde la fila 3 hasta el sobre en la fila 4."
+      },
+      {
+        "q": "¿Qué debe comprobarse al terminar un programa de una ruta con sobre?",
+        "options": [
+          "Que se haya pasado por el tambo en cualquier momento.",
+          "Que el recorrido termine junto al sobre sin entrar en la casa.",
+          "Que la posición final sea el tambo y ya se tenga el mensaje."
+        ],
+        "correct": 2,
+        "explanation": "La meta exige dos condiciones al final del recorrido, carta recogida y llegada al tambo.",
+        "type": "choice",
+        "hint": "Revisa la posición y la tarea cumplida."
+      }
+    ],
+    "diagram": {
+      "title": "Una tarea pendiente",
+      "items": [
+        {
+          "label": "Sobre",
+          "detail": "Fila 4, columna 3."
+        },
+        {
+          "label": "Kantu",
+          "detail": "Baja y vuelve con la carta."
+        },
+        {
+          "label": "Casa",
+          "detail": "Entrega en ocho pasos."
+        }
+      ]
+    },
+    "iconos": [
+      "✉️",
+      "🦙",
+      "🏠"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "Fundación Sadosky · Pilas Bloques sin dispositivos",
+        "url": "https://pilasbloques.program.ar/pilas-bloques-desenchufado/"
+      },
+      {
+        "name": "Fundación Sadosky · Recursos para docentes",
+        "url": "https://pilasbloques.program.ar/docentes/"
+      },
+      {
+        "name": "Fundación Sadosky · Pilas Bloques",
+        "url": "https://pilasbloques.program.ar/"
+      }
+    ]
+  },
+  {
+    "id": "g05trd24",
+    "grade": 5,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Programas que simulan movimientos",
+    "title": "Ruta 5 y dos soluciones igual de cortas",
+    "fig": "tic5 24",
+    "intro": "En la ruta 5, dos estudiantes llegan al tambo con el mensaje en ocho pasos. Para explicar sus programas quieren contar también cuántos bloques necesitan al agrupar las flechas.",
+    "sections": [
+      {
+        "title": "Ampliación con dos formas de medir",
+        "text": "Un paso mueve a Kantu una casilla. Un bloque puede dar entre uno y cuatro pasos consecutivos en la misma dirección. Para reducir bloques, une únicamente flechas iguales que estén juntas. No juntes movimientos separados por un cambio de dirección."
+      },
+      {
+        "title": "Comparar sin cambiar la meta",
+        "text": "En el plano, Kantu sale de la fila 1, columna 1. El sobre está en la fila 3, columna 3 y el tambo en la fila 1, columna 5. Primero verifica que cada ruta evita cerros y cumple el encargo. Después compara los pasos y los bloques."
+      }
+    ],
+    "problem": "El programa A usa abajo 2, derecha 2, arriba 1, derecha 1, arriba 1 y derecha 1. El B usa abajo 2, derecha 3, arriba 2 y derecha 1. ¿Cuál usa menos bloques y cuál usa menos pasos?",
+    "steps": [
+      "Sigue los cuatro primeros movimientos individuales de ambos programas. Los dos pasan por el mensaje en el paso 4.",
+      "Completa las dos rutas. A suma 2 + 2 + 1 + 1 + 1 + 1 y B suma 2 + 3 + 2 + 1. Ambas llegan al tambo en ocho pasos.",
+      "Cuenta los grupos de flechas consecutivas iguales. Hay seis bloques en A y cuatro en B."
+    ],
+    "answer": "B usa dos bloques menos. Los dos recorridos empatan con ocho pasos. Kantu recorre la misma cantidad de casillas aunque se escriban programas distintos.",
+    "research": "Usa el esquema para comparar ambas rutas sin conexión. Marca la primera casilla en la que se separan. Si tienes la ruta 5 abierta, prueba una solución y verifica el número de pasos.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Propón dos secuencias válidas de ocho pasos con grupos de flechas distintos. Pídeme contar bloques consecutivos de hasta cuatro flechas iguales y explicar si ambas mueven la misma distancia. Usa datos inventados y ejemplos simulados solo en castellano. Trabaja en papel o con herramientas escolares disponibles, sin pedir cuentas, archivos ni datos personales. Plantea una pregunta por vez y espera mi intento.",
+    "quiz": {
+      "q": "¿Por qué el programa B usa menos bloques que A?",
+      "options": [
+        "Evita recoger el mensaje para acortar la tarea.",
+        "Elimina dos pasos de la distancia total.",
+        "Tiene tramos más largos de pasos iguales seguidos."
+      ],
+      "correct": 2,
+      "explanation": "B concentra varios movimientos consecutivos en una misma dirección. A cambia de dirección más veces."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En el programa B, ¿en qué número de paso se recoge el mensaje? Cuenta movimientos individuales.",
+        "answers": [
+          "4"
+        ],
+        "hint": "Empieza con dos pasos abajo y necesita dos a la derecha para llegar al sobre.",
+        "explanation": "El sobre se alcanza en el cuarto paso, antes de terminar el bloque de tres a la derecha."
+      },
+      {
+        "q": "En un tramo libre, ¿cuántos bloques hacen falta como mínimo para avanzar cinco pasos seguidos a la derecha si cada bloque admite hasta cuatro?",
+        "options": [
+          "Dos bloques, uno de cuatro y otro de uno.",
+          "Un solo bloque de cinco.",
+          "Cinco bloques de una casilla obligatoriamente."
+        ],
+        "correct": 0,
+        "explanation": "Un bloque admite cuatro pasos como máximo. El quinto paso requiere un bloque adicional.",
+        "type": "choice",
+        "hint": "Distingue la distancia del límite de repeticiones por bloque."
+      }
+    ],
+    "diagram": {
+      "title": "Comparar programas",
+      "items": [
+        {
+          "label": "Bloques",
+          "detail": "A usa seis y B usa cuatro."
+        },
+        {
+          "label": "Pasos",
+          "detail": "Los dos usan ocho."
+        },
+        {
+          "label": "Meta",
+          "detail": "Tambo con mensaje."
+        }
+      ]
+    },
+    "iconos": [
+      "🧱",
+      "👣",
+      "🏆"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales de 5.º de primaria (PDF, pág. digital 333, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=333"
+      },
+      {
+        "name": "Fundación Sadosky · Pilas Bloques",
+        "url": "https://pilasbloques.program.ar/"
+      },
+      {
+        "name": "Fundación Sadosky · Pilas Bloques sin dispositivos",
+        "url": "https://pilasbloques.program.ar/pilas-bloques-desenchufado/"
+      },
+      {
+        "name": "Fundación Sadosky · Recursos para docentes",
+        "url": "https://pilasbloques.program.ar/docentes/"
+      }
+    ]
+  }
+]

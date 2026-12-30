@@ -1,0 +1,3040 @@
+[
+  {
+    "id": "g05tra01",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Metas según los recursos",
+    "title": "Una sola dificultad detrás de tres cuentas",
+    "intro": "Encuentra el aprendizaje que conviene priorizar cuando un error inicial afecta varias respuestas.",
+    "sections": [
+      {
+        "title": "La compra de Vera",
+        "text": "En una tienda imaginaria de Tarma, Vera copia S/ 2,05 como S/ 2,50 y suma correctamente el segundo precio, S/ 1,20. Usa su total para calcular el vuelto de S/ 5. Al revisar con el precio original encuentra tres resultados equivocados en la hoja, el precio copiado, el total y el vuelto."
+      },
+      {
+        "title": "La causa común",
+        "text": "Una misma confusión puede pasar de una operación a la siguiente. Reconstruye la cuenta desde el dato original y comprueba si las demás operaciones funcionan al sustituirlo. Así eliges qué necesitas practicar."
+      }
+    ],
+    "problem": "¿Qué meta le conviene a Vera si dispone de diez minutos y tres etiquetas de práctica?",
+    "steps": [
+      "Compara cinco céntimos con cincuenta céntimos.",
+      "Suma S/ 2,05 y S/ 1,20 para obtener S/ 3,25.",
+      "Resta S/ 3,25 de S/ 5 y comprueba el vuelto de S/ 1,75."
+    ],
+    "answer": "Puede proponerse leer tres precios en soles y céntimos, escribirlos y comprobar su valor antes de calcular. La confusión inicial explica los otros dos resultados.",
+    "research": "Escribe dos precios ficticios que se diferencien por el lugar del cero. Compáralos oralmente y ensaya una suma con cada precio.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Presenta una compra inventada en soles en la que un precio mal leído altere dos cálculos posteriores. Pídeme decidir qué practicar primero. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué evidencia mostraría que Vera avanzó en la dificultad detectada?",
+      "options": [
+        "Recuerda el vuelto de la primera compra.",
+        "Distingue S/ 3,06 de S/ 3,60 y explica ambos precios.",
+        "Resta tres cantidades enteras correctamente."
+      ],
+      "correct": 1,
+      "explanation": "La evidencia debe exigir leer el valor de las cifras en precios nuevos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos céntimos de más anotó Vera al copiar el primer precio? Escribe solo el número.",
+        "answers": [
+          "45"
+        ],
+        "hint": "Compara 50 céntimos con 5 céntimos.",
+        "explanation": "El exceso fue de 50 menos 5, es decir, 45 céntimos."
+      },
+      {
+        "type": "choice",
+        "hint": "Se corrigió el dato inicial y queda una dificultad específica.",
+        "q": "Si al usar el precio correcto aún falla el vuelto, ¿qué debe revisar después?",
+        "options": [
+          "La cantidad de etiquetas impresas",
+          "El nombre de la tienda",
+          "La resta usada para dar el vuelto"
+        ],
+        "correct": 2,
+        "explanation": "Al aislar el error de lectura se puede comprobar si hace falta practicar también la resta."
+      }
+    ],
+    "diagram": {
+      "title": "De la etiqueta al vuelto",
+      "items": [
+        {
+          "label": "Etiqueta",
+          "detail": "S/ 2,05 se copió como S/ 2,50."
+        },
+        {
+          "label": "Diferencia",
+          "detail": "Se confundieron 5 y 50 céntimos."
+        },
+        {
+          "label": "Vuelto",
+          "detail": "Cambia al corregir el precio."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Matemática de 5.º de primaria (PDF, página digital 243, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=243"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 4)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=4"
+      }
+    ],
+    "icono": "🛒",
+    "iconos": [
+      "🧾",
+      "🔎",
+      "🪙"
+    ],
+    "table": {
+      "caption": "Reconstrucción de la compra",
+      "headers": [
+        "Dato",
+        "Con la copia",
+        "Con la etiqueta"
+      ],
+      "rows": [
+        [
+          "Precio 1",
+          "S/ 2,50",
+          "S/ 2,05"
+        ],
+        [
+          "Precio 2",
+          "S/ 1,20",
+          "S/ 1,20"
+        ],
+        [
+          "Total",
+          "S/ 3,70",
+          "S/ 3,25"
+        ],
+        [
+          "Vuelto",
+          "S/ 1,30",
+          "S/ 1,75"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05tra02",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Metas según los recursos",
+    "title": "Dos fallos entre cuatro o tres entre doce",
+    "intro": "Elige una prioridad de práctica cuando la cantidad de oportunidades fue distinta.",
+    "sections": [
+      {
+        "title": "Un registro desigual",
+        "text": "En preguntas sobre un gráfico de visitantes, Marcos falló tres veces al leer una barra entre doce preguntas de ese tipo. En comparaciones entre barras falló dos veces entre cuatro. Hoy tiene tiempo para preparar una sola clase de ejercicio. Ambas habilidades son importantes para su próxima tarea."
+      },
+      {
+        "title": "Comparaciones con el mismo total",
+        "text": "Para comparar la parte que representan los fallos, expresa ambas fracciones con el mismo denominador. Conviene tratar el resultado como una pista inicial, sobre todo cuando hay pocas preguntas."
+      }
+    ],
+    "problem": "¿Qué habilidad convendría practicar primero según la proporción de fallos?",
+    "steps": [
+      "Escribe las fracciones 3/12 y 2/4.",
+      "Transforma 2/4 en 6/12 al multiplicar arriba y abajo por 3.",
+      "Compara 6/12 con 3/12 y vuelve al nombre de la habilidad."
+    ],
+    "answer": "Conviene empezar por comparar barras. En la práctica registrada falló la mitad de esas preguntas y la cuarta parte de las de lectura directa.",
+    "research": "Crea un registro de dos habilidades con distintos totales. Representa los fallos en dos rectángulos del mismo tamaño y explica qué prioridad sugieren.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Dame dos resultados de práctica ficticios con cantidades distintas de preguntas. Pídeme usar fracciones equivalentes para elegir una prioridad provisional. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Por qué contar solo tres errores frente a dos puede confundir?",
+      "options": [
+        "Todas las preguntas eran de comparación.",
+        "Los dos grupos tienen el mismo tamaño.",
+        "Se ofrecieron distintas cantidades de preguntas."
+      ],
+      "correct": 2,
+      "explanation": "El total de oportunidades cambia el significado de cada cantidad de errores."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si 2/4 se expresa con denominador 8, ¿qué número ocupa el numerador?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Multiplica ambos términos por 2.",
+        "explanation": "Dos cuartos y cuatro octavos representan la misma mitad."
+      },
+      {
+        "type": "choice",
+        "hint": "La primera muestra de comparaciones fue pequeña.",
+        "q": "¿Qué haría más firme la decisión de Marcos?",
+        "options": [
+          "Volver a leer solo las respuestas que recuerda",
+          "Probar otra tanda de dificultad parecida para ambas habilidades",
+          "Descartar todas las preguntas que le cuestan"
+        ],
+        "correct": 1,
+        "explanation": "Con más intentos comparables se puede revisar si la dificultad se repite."
+      }
+    ],
+    "diagram": {
+      "title": "Elegir con datos",
+      "items": [
+        {
+          "label": "Lectura",
+          "detail": "3 fallos en 12 intentos."
+        },
+        {
+          "label": "Comparación",
+          "detail": "2 fallos en 4 intentos."
+        },
+        {
+          "label": "Prioridad",
+          "detail": "Ensayar comparaciones."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Matemática de 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 4)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=4"
+      }
+    ],
+    "icono": "📊",
+    "iconos": [
+      "📋",
+      "🔢",
+      "🎯"
+    ],
+    "table": {
+      "caption": "Práctica de Marcos",
+      "headers": [
+        "Acción",
+        "Preguntas",
+        "Fallos"
+      ],
+      "rows": [
+        [
+          "Leer una barra",
+          "12",
+          "3"
+        ],
+        [
+          "Comparar barras",
+          "4",
+          "2"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05tra03",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Metas según los recursos",
+    "title": "Una meta del tamaño de los datos disponibles",
+    "intro": "Aprende a recortar el alcance de una pregunta sin perder lo que quieres averiguar.",
+    "sections": [
+      {
+        "title": "La carpeta de lluvia",
+        "text": "A Julia le interesa saber en qué mes de todo el año llovió más en una localidad. Su carpeta solo contiene los acumulados de tres meses consecutivos del mismo año. En este ejemplo inventado, enero tuvo 48 mm de lluvia, febrero 65 mm y marzo 52 mm."
+      },
+      {
+        "title": "Lo que sí puedo averiguar",
+        "text": "El alcance es el conjunto de casos al que llegará una respuesta. Puedes mantener la comparación y cambiar el periodo. Si después aparecen registros de más meses, volverás a ampliar la pregunta."
+      }
+    ],
+    "problem": "¿Qué meta de aprendizaje puede cumplir Julia hoy con la carpeta?",
+    "steps": [
+      "Identifica los meses disponibles.",
+      "Decide qué operación mental quiere aprender, comparar acumulados.",
+      "Redacta una conclusión que nombre el periodo y sus datos."
+    ],
+    "answer": "Puede aprender a comparar los tres meses y justificar cuál registró más lluvia. Febrero tuvo 65 mm, más que enero y marzo en ese periodo.",
+    "research": "Prepara tres tarjetas con cantidades ficticias de lluvia. Redacta una pregunta posible y anota qué tarjetas adicionales necesitarías para comparar un semestre completo.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Dame un registro de lluvia de una parte del año. Pídeme ajustar una pregunta demasiado amplia y especificar qué datos faltan. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué frase respeta el alcance del registro?",
+      "options": [
+        "Febrero fue el más lluvioso de todo el año.",
+        "Febrero fue el más lluvioso de los tres meses registrados.",
+        "Febrero siempre es el más lluvioso en esa localidad."
+      ],
+      "correct": 1,
+      "explanation": "El registro solo cubre tres meses de un año."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos meses distintos faltan para completar el año de doce meses? Responde con el número.",
+        "answers": [
+          "9"
+        ],
+        "hint": "Descuenta los tres meses disponibles.",
+        "explanation": "De 12 meses se conocen 3 y quedan 9 por consultar."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa qué parte del año quedó fuera de la carpeta.",
+        "q": "¿Qué recurso permite recuperar la pregunta anual original?",
+        "options": [
+          "Un segundo dibujo de las tres barras",
+          "Los datos de otra localidad para marzo",
+          "Los acumulados de los demás meses del mismo año y lugar"
+        ],
+        "correct": 2,
+        "explanation": "La pregunta anual exige completar el periodo manteniendo el lugar de la observación."
+      }
+    ],
+    "diagram": {
+      "title": "Alcance de la pregunta",
+      "items": [
+        {
+          "label": "Periodo",
+          "detail": "Hay datos de enero a marzo."
+        },
+        {
+          "label": "Comparación",
+          "detail": "Febrero registra 65 mm."
+        },
+        {
+          "label": "Conclusión",
+          "detail": "Se limita a esos tres meses."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 4)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=4"
+      }
+    ],
+    "icono": "🌧️",
+    "iconos": [
+      "📅",
+      "🌧️",
+      "📖"
+    ],
+    "table": {
+      "caption": "Ejemplo de lluvias",
+      "headers": [
+        "Mes",
+        "Acumulado (mm)"
+      ],
+      "rows": [
+        [
+          "Enero",
+          "48"
+        ],
+        [
+          "Febrero",
+          "65"
+        ],
+        [
+          "Marzo",
+          "52"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05tra04",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Metas según los recursos",
+    "title": "Una meta artística que se puede poner a prueba",
+    "intro": "Aprende a formular un propósito expresivo y a comprobarlo sin imponer un único estilo.",
+    "sections": [
+      {
+        "title": "Un mercado en dos dibujos",
+        "text": "Renzo quiere dibujar una feria de Ayacucho y lograr que se note el momento en que una vendedora entrega una canasta. Tiene dos hojas y un lápiz. Su primer plan dice «haré el dibujo más bonito del salón». Esa frase depende de muchos gustos y ofrece poca orientación para decidir cómo dibujar."
+      },
+      {
+        "title": "Una intención visible",
+        "text": "La intención es lo que buscas comunicar. Renzo puede variar la posición de las manos o de la canasta y recoger la interpretación de quien observa. Diferentes soluciones pueden cumplir el mismo propósito."
+      }
+    ],
+    "problem": "¿Qué meta serviría para decidir entre dos bocetos de Renzo?",
+    "steps": [
+      "Nombra la acción que debe entenderse.",
+      "Reserva una hoja para cada posición de las manos.",
+      "Pide que alguien describa lo que ocurre sin contarle de antemano la escena."
+    ],
+    "answer": "Puede intentar que se reconozca la entrega de la canasta al mirar el boceto. Comparará qué detalles usa otra persona para explicar la acción.",
+    "research": "Dibuja en papel dos maneras de representar a alguien que ofrece una fruta. Tapa el título e identifica qué gesto da la pista más clara.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Propón una escena de feria y dos opciones de composición en palabras. Pídeme elegir qué gesto ayudaría a entender la acción. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué comentario aporta información útil sobre esa meta?",
+      "options": [
+        "«Mi color favorito es el verde».",
+        "«Parece que ambos jalan la canasta hacia sí».",
+        "«Prefiero siempre el papel más grande»."
+      ],
+      "correct": 1,
+      "explanation": "El comentario sobre el gesto revela una interpretación distinta de la entrega que se quería mostrar."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué objeto quiere mostrar Renzo en el momento de la entrega?",
+        "answers": [
+          "canasta",
+          "una canasta",
+          "la canasta"
+        ],
+        "hint": "Está en la primera oración del caso.",
+        "explanation": "La canasta ayuda a mostrar la relación entre las dos personas."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca el detalle que sirvió como pista.",
+        "q": "Si una observadora reconoce la entrega por las manos, ¿qué conviene conservar al pasar en limpio?",
+        "options": [
+          "La cantidad de letras del título",
+          "La postura de las manos que permitió reconocerla",
+          "El orden en que se usaron las hojas"
+        ],
+        "correct": 1,
+        "explanation": "La postura ya comunicó la acción y puede mantenerse en la siguiente versión."
+      }
+    ],
+    "diagram": {
+      "title": "Una acción dibujada",
+      "items": [
+        {
+          "label": "Escena",
+          "detail": "Una persona entrega una canasta."
+        },
+        {
+          "label": "Bocetos",
+          "detail": "Cambia la posición de las manos."
+        },
+        {
+          "label": "Mirada",
+          "detail": "Se comprueba qué acción se entiende."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Arte y Cultura de 5.º de primaria (PDF, página digital 145, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=145"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 4)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=4"
+      }
+    ],
+    "icono": "🎨",
+    "iconos": [
+      "🖼️",
+      "🖍️",
+      "👀"
+    ]
+  },
+  {
+    "id": "g05tra05",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Metas según los recursos",
+    "title": "Lo indispensable en un minuto de explicación",
+    "intro": "Decide cuándo conviene ampliar una presentación y cuándo cuidar la parte esencial.",
+    "sections": [
+      {
+        "title": "Una charla para la feria escolar",
+        "text": "Para explicar un molino de papel, Irma debe nombrar lo que se mueve, indicar qué provoca el movimiento y dar un ejemplo. Puede añadir una segunda comparación si hay tiempo. Su turno dura 60 segundos. En el ensayo usa 12 segundos para señalar las aspas, 22 para explicar el efecto del aire y 18 para presentar un ejemplo."
+      },
+      {
+        "title": "Meta básica y ampliación",
+        "text": "La meta básica contiene todo lo necesario para demostrar el aprendizaje. Una ampliación agrega algo valioso después de asegurar esa parte. Reserva unos segundos para una pausa o un cambio de ritmo."
+      }
+    ],
+    "problem": "Irma quiere agregar una comparación de 15 segundos. ¿Cabe en su turno actual?",
+    "steps": [
+      "Suma los tres tiempos indispensables, 12 + 22 + 18.",
+      "Compara los 52 segundos usados con el minuto disponible.",
+      "Añade 15 segundos al ensayo y compara de nuevo."
+    ],
+    "answer": "Con la ampliación usaría 67 segundos. Conviene presentar las tres partes esenciales y usar los 8 segundos libres para hablar con tranquilidad o hacer una pausa.",
+    "research": "Planifica una explicación de tres ideas en seis líneas. Añade una idea opcional aparte y explica qué condición permitiría incluirla.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Dame tiempos de una presentación escolar con tres ideas obligatorias y una opcional. Pídeme proteger la meta principal al ajustar la duración. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué propuesta conserva la meta básica?",
+      "options": [
+        "Usar un ejemplo y dejar fuera la segunda comparación",
+        "Mencionar las aspas sin explicar qué las mueve",
+        "Dar dos ejemplos sin identificar lo que se mueve"
+      ],
+      "correct": 0,
+      "explanation": "El primer ejemplo completa la meta y la comparación adicional es opcional."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si la parte básica durara 50 segundos, ¿cuántos segundos quedarían de un minuto?",
+        "answers": [
+          "10"
+        ],
+        "hint": "Un minuto tiene 60 segundos.",
+        "explanation": "60 menos 50 deja 10 segundos."
+      },
+      {
+        "type": "choice",
+        "hint": "La explicación debe seguir siendo comprensible y completa.",
+        "q": "¿Qué conviene hacer si se reduce el turno a 45 segundos?",
+        "options": [
+          "Ensayar una versión con frases más breves que conserve las tres ideas",
+          "Eliminar la causa del movimiento",
+          "Leer la misma versión cada vez más rápido sin probarla"
+        ],
+        "correct": 0,
+        "explanation": "Acortar las frases y comprobar el nuevo tiempo protege el contenido y la claridad."
+      }
+    ],
+    "diagram": {
+      "title": "El turno de Irma",
+      "items": [
+        {
+          "label": "Límite",
+          "detail": "Tiene un minuto."
+        },
+        {
+          "label": "Explicación",
+          "detail": "Las tres partes ocupan 52 s."
+        },
+        {
+          "label": "Ampliación",
+          "detail": "Requeriría 15 s extra."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Comunicación de 5.º de primaria (PDF, página digital 158, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=158"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 4)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=4"
+      }
+    ],
+    "icono": "🎤",
+    "iconos": [
+      "⏳",
+      "📣",
+      "💡"
+    ],
+    "table": {
+      "caption": "Ensayo del molino",
+      "headers": [
+        "Parte",
+        "Tiempo (s)"
+      ],
+      "rows": [
+        [
+          "Identificar las aspas",
+          "12"
+        ],
+        [
+          "Explicar el movimiento",
+          "22"
+        ],
+        [
+          "Dar un ejemplo",
+          "18"
+        ],
+        [
+          "Comparación opcional",
+          "15"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05tra06",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Metas según los recursos",
+    "title": "Investigar un recorrido con evidencia verificable",
+    "intro": "Delimita una meta cuando dispones de un plano y un texto que ofrecen datos diferentes.",
+    "sections": [
+      {
+        "title": "El encargo de Inés",
+        "text": "Inés quiere comparar cómo llegar a una plaza ficticia desde la biblioteca. Un plano de calles muestra dos recorridos y los nombres de los cruces. Carece de escala y de distancias. Una nota municipal del ejemplo informa que el pasaje Azul permanece cerrado por obras durante la semana de la visita. Una de las rutas lo atraviesa."
+      },
+      {
+        "title": "Separar criterios posibles",
+        "text": "La escala relaciona las distancias del plano con las reales. Para decidir qué camino figura habilitado conviene consultar la nota y el plano. Para calcular qué ruta es más corta en metros harían falta otras medidas."
+      }
+    ],
+    "problem": "¿Qué comparación puede aprender a justificar Inés esta semana?",
+    "steps": [
+      "Reconoce qué dato aporta cada fuente.",
+      "Localiza en el plano la ruta que pasa por el pasaje Azul.",
+      "Usa la fecha de la nota para decidir qué ruta evitar en el ejercicio."
+    ],
+    "answer": "Puede justificar cuál recorrido evita el cierre durante esa semana. Para declarar una distancia en metros necesita una escala o medidas adicionales.",
+    "research": "Traza un plano ficticio con dos recorridos de colores y escribe una nota de cierre temporal. Intercambia el día del cierre y revisa qué parte de la conclusión cambia.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Inventa un plano descrito en palabras y una nota con un cierre temporal. Pídeme separar las preguntas que puedo resolver de las que necesitan otro recurso. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "Si la visita cambia al mes siguiente, ¿qué información conviene actualizar primero?",
+      "options": [
+        "El tamaño de la letra de la biblioteca",
+        "La vigencia del cierre",
+        "El color de los recorridos"
+      ],
+      "correct": 1,
+      "explanation": "La nota informa sobre una semana concreta. La situación del pasaje podría cambiar."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué elemento del plano permitiría convertir una distancia dibujada en una distancia real?",
+        "answers": [
+          "escala",
+          "la escala",
+          "escala del plano"
+        ],
+        "hint": "Busca la definición al comenzar el segundo apartado.",
+        "explanation": "La escala relaciona una distancia del dibujo con la correspondiente en el terreno."
+      },
+      {
+        "type": "choice",
+        "hint": "Une un dato del plano con otro de la nota.",
+        "q": "¿Qué respuesta muestra que Inés combinó las dos fuentes?",
+        "options": [
+          "«Conozco el nombre de la plaza».",
+          "«Evito el recorrido que usa el pasaje cerrado esta semana».",
+          "«En la nota aparece la palabra obras»."
+        ],
+        "correct": 1,
+        "explanation": "Reconocer el recorrido requiere el plano y saber del cierre requiere la nota."
+      }
+    ],
+    "diagram": {
+      "title": "Qué permite cada recurso",
+      "items": [
+        {
+          "label": "Nota",
+          "detail": "Indica un cierre temporal."
+        },
+        {
+          "label": "Plano",
+          "detail": "Muestra qué ruta usa el pasaje."
+        },
+        {
+          "label": "Conclusión",
+          "detail": "Se justifica qué ruta evita el cierre."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Personal Social de 5.º de primaria (PDF, página digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 4)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=4"
+      }
+    ],
+    "icono": "🗺️",
+    "iconos": [
+      "📚",
+      "🧭",
+      "📝"
+    ]
+  },
+  {
+    "id": "g05tra07",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Planes para proyectos de aula",
+    "title": "Qué puede adelantarse antes del último voto",
+    "intro": "Organiza un proyecto de gráficos distinguiendo los trabajos que dependen del resultado de una votación.",
+    "sections": [
+      {
+        "title": "Una encuesta de recreos",
+        "text": "Faltan dos votos en una encuesta ficticia. Hasta ahora hay 8 votos por ajedrez, 7 por dibujo y 5 por cuentos. Solo se elige una opción por persona. El equipo quiere preparar el gráfico en una cartulina y anunciar qué actividad recibió más votos."
+      },
+      {
+        "title": "Preparar lo que se conoce",
+        "text": "Una tarea depende de otra si necesita su resultado para poder terminarse. Los nombres de las opciones ya permiten rotular el gráfico. La altura definitiva de cada barra y la conclusión dependen del conteo completo."
+      }
+    ],
+    "problem": "¿Qué conviene adelantar si todavía se puede producir un cambio de ganador?",
+    "steps": [
+      "Calcula el caso en que ambos votos restantes favorecen a dibujo.",
+      "Compara sus posibles 9 votos con los 8 actuales de ajedrez.",
+      "Prepara los rótulos y una escala que alcance hasta 10, el máximo posible de una opción."
+    ],
+    "answer": "Pueden adelantar ejes, escala y nombres. Al completar el conteo dibujarán las barras definitivas y escribirán el resultado.",
+    "research": "Dibuja la base del gráfico en papel. Prueba dos repartos de los votos pendientes y marca qué parte del trabajo se conserva.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Dame resultados parciales de una encuesta de aula con posibilidad de empate o cambio del primer lugar. Pregúntame qué se puede adelantar. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué reparto de los dos votos produciría un empate en el primer lugar?",
+      "options": [
+        "Uno por ajedrez y otro por cuentos",
+        "Dos por dibujo",
+        "Uno por dibujo y otro por cuentos"
+      ],
+      "correct": 2,
+      "explanation": "Dibujo alcanzaría 8 y cuentos llegaría a 6. Ajedrez se quedaría con 8."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se cuentan todos los votos previstos, ¿cuántos votos habrá en total?",
+        "answers": [
+          "22"
+        ],
+        "hint": "Suma los votos de las tres opciones y los dos pendientes.",
+        "explanation": "8 + 7 + 5 + 2 da 22 votos."
+      },
+      {
+        "type": "choice",
+        "hint": "Distingue las opciones de las cantidades.",
+        "q": "¿Por qué se puede escribir desde ahora el nombre de cada actividad?",
+        "options": [
+          "El último voto siempre repite el primero.",
+          "Ya se sabe quién ocupará el primer lugar.",
+          "Las opciones ya están definidas."
+        ],
+        "correct": 2,
+        "explanation": "Solo faltan dos decisiones entre opciones ya conocidas."
+      }
+    ],
+    "diagram": {
+      "title": "Orden del gráfico",
+      "items": [
+        {
+          "label": "Votos",
+          "detail": "Faltan dos decisiones."
+        },
+        {
+          "label": "Escala",
+          "detail": "Puede prepararse hasta 10."
+        },
+        {
+          "label": "Barras",
+          "detail": "Se completan al cerrar la votación."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Matemática de 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 6)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=6"
+      }
+    ],
+    "icono": "📊",
+    "iconos": [
+      "🗳️",
+      "📏",
+      "🖍️"
+    ],
+    "table": {
+      "caption": "Resultados provisionales",
+      "headers": [
+        "Actividad",
+        "Votos contados"
+      ],
+      "rows": [
+        [
+          "Ajedrez",
+          "8"
+        ],
+        [
+          "Dibujo",
+          "7"
+        ],
+        [
+          "Cuentos",
+          "5"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05tra08",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Planes para proyectos de aula",
+    "title": "Un solo libro para dos investigadores",
+    "intro": "Coordina el uso de una fuente compartida sin dejar tiempos de espera innecesarios.",
+    "sections": [
+      {
+        "title": "La historia de una estación",
+        "text": "Nora y Beto estudian una antigua estación en un caso inventado. Nora consultará la foto del único libro del aula durante 6 minutos y luego redactará una descripción en 5. Beto necesita 3 minutos para preparar dos preguntas y después 5 para consultar el mismo libro. Cuentan con 12 minutos y pueden escribir por separado."
+      },
+      {
+        "title": "Hacer coincidir horarios",
+        "text": "Dibuja una fila por estudiante. Marca cuándo necesita el libro cada uno. Las actividades que usan recursos diferentes pueden coincidir. El tiempo total va desde el comienzo hasta que ambos terminan."
+      }
+    ],
+    "problem": "¿Pueden terminar dentro del plazo si empieza Nora con el libro?",
+    "steps": [
+      "Nora usa el libro del minuto 0 al 6 y redacta del 6 al 11.",
+      "Beto prepara sus preguntas del minuto 0 al 3 y puede revisarlas hasta el 6.",
+      "Beto consulta el libro del 6 al 11 mientras Nora escribe."
+    ],
+    "answer": "Sí. Ambos terminan al minuto 11 y les queda un minuto para comprobar los datos. En ningún momento usan el único libro a la vez.",
+    "research": "Dibuja dos franjas de doce casillas y sombrea los minutos de uso del libro. Cambia a siete minutos la primera consulta y revisa si basta el plazo.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Propón dos tareas escolares con un atlas compartido y un tiempo máximo. Pídeme decidir quién lo usa primero y justificar si se puede terminar. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué actividad de Nora puede coincidir con la consulta de Beto?",
+      "options": [
+        "Redactar a partir de sus apuntes",
+        "Comprobar una foto en el libro",
+        "Mirar otra página del único libro"
+      ],
+      "correct": 0,
+      "explanation": "La redacción puede hacerse con sus propias notas y deja libre la fuente."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si Beto recibe el libro al minuto 7 y tarda 5 minutos, ¿en qué minuto termina?",
+        "answers": [
+          "12"
+        ],
+        "hint": "Suma la hora de inicio expresada en minutos y la duración.",
+        "explanation": "7 + 5 da el minuto 12."
+      },
+      {
+        "type": "choice",
+        "hint": "Revisa cuántos ejemplares hay.",
+        "q": "¿Qué problema surgiría si ambos reservan el libro del minuto 4 al 6?",
+        "options": [
+          "Coincidirían dos consultas de un recurso único.",
+          "Beto ya no necesitaría preparar preguntas.",
+          "La descripción de Nora estaría terminada antes de empezar."
+        ],
+        "correct": 0,
+        "explanation": "Un solo ejemplar exige separar los turnos de consulta en este caso."
+      }
+    ],
+    "diagram": {
+      "title": "Dos filas de trabajo",
+      "items": [
+        {
+          "label": "Libro",
+          "detail": "Nora lo usa primero."
+        },
+        {
+          "label": "Relevo",
+          "detail": "Beto lo recibe al minuto 6."
+        },
+        {
+          "label": "Textos",
+          "detail": "Ambos terminan al minuto 11."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Personal Social de 5.º de primaria (PDF, página digital 96, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=96"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 6)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=6"
+      }
+    ],
+    "icono": "🏛️",
+    "iconos": [
+      "📖",
+      "🕰️",
+      "✍️"
+    ],
+    "table": {
+      "caption": "Plan de uso del único libro",
+      "headers": [
+        "Momento",
+        "Nora",
+        "Beto"
+      ],
+      "rows": [
+        [
+          "Minutos 0 a 3",
+          "Consulta",
+          "Prepara preguntas"
+        ],
+        [
+          "Minutos 3 a 6",
+          "Consulta",
+          "Revisa preguntas"
+        ],
+        [
+          "Minutos 6 a 11",
+          "Redacta",
+          "Consulta"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05tra09",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Planes para proyectos de aula",
+    "title": "Un índice personal para volver a la evidencia",
+    "intro": "Diseña apuntes que permitan recuperar una prueba cuando la fuente solo está disponible por turnos.",
+    "sections": [
+      {
+        "title": "Dos mapas y una guía",
+        "text": "José prepara una explicación sobre una ciudad imaginaria. Una guía del ejercicio incluye un mapa de barrios en la página 8 y otro de rutas de buses en la página 18. Al devolverla, tiene en su papel la frase «hay dos recorridos cerca del parque». Después le preguntan cómo ubicar el dato para revisarlo."
+      },
+      {
+        "title": "Una referencia breve",
+        "text": "En el margen de la hoja puedes anotar qué afirmación quieres sostener, el título de la fuente, la página y el detalle que debes volver a mirar. Distingue tus conclusiones de los datos que viste directamente."
+      }
+    ],
+    "problem": "¿Qué apunte facilitaría comprobar los dos recorridos en el próximo turno?",
+    "steps": [
+      "Identifica qué mapa contiene recorridos.",
+      "Asocia el dato con la página 18 de la guía.",
+      "Anota qué detalle debe revisarse, las dos líneas de bus junto al parque."
+    ],
+    "answer": "Un apunte útil sería «Guía de la ciudad, p. 18, mapa de rutas. Comprobar las dos líneas de bus junto al parque». Permite volver al lugar preciso.",
+    "research": "Numera dos hojas de un cuaderno ficticio. Dibuja un barrio en una y un recorrido en otra. Escribe una referencia para que otra persona encuentre cada detalle.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Inventa tres títulos y páginas de una guía local. Pídeme diseñar una referencia que permita localizar y revisar una afirmación. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué dato debe buscar José en el mapa de barrios si quiere comprobar los límites del barrio central?",
+      "options": [
+        "Los horarios de los buses",
+        "El contorno que separa los barrios",
+        "El precio de cada pasaje"
+      ],
+      "correct": 1,
+      "explanation": "El contorno permite revisar qué zonas corresponden a cada barrio."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Qué número de página corresponde al mapa de barrios en la guía del ejemplo?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Fíjate en el primer mapa mencionado.",
+        "explanation": "La página 8 contiene el mapa de barrios y la 18 el de rutas."
+      },
+      {
+        "type": "choice",
+        "hint": "Distingue el pendiente de la conclusión.",
+        "q": "¿Qué ventaja ofrece anotar «comprobar» junto al dato?",
+        "options": [
+          "Demuestra que ambas rutas funcionan todos los días.",
+          "Recuerda que aún se debe verificar la afirmación.",
+          "Reemplaza la necesidad de consultar la fuente."
+        ],
+        "correct": 1,
+        "explanation": "La anotación ayuda a volver a una duda sin darla por resuelta."
+      }
+    ],
+    "diagram": {
+      "title": "Un apunte que se puede rastrear",
+      "items": [
+        {
+          "label": "Mapa",
+          "detail": "Elige el de rutas."
+        },
+        {
+          "label": "Página",
+          "detail": "Señala la 18."
+        },
+        {
+          "label": "Apunte",
+          "detail": "Indica qué líneas revisar."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Personal Social de 5.º de primaria (PDF, página digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 6)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=6"
+      }
+    ],
+    "icono": "📚",
+    "iconos": [
+      "🗺️",
+      "🔖",
+      "🧾"
+    ]
+  },
+  {
+    "id": "g05tra10",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Planes para proyectos de aula",
+    "title": "Preparar un caso que pueda hacer fallar mi regla",
+    "intro": "Planea una comprobación que permita decidir entre dos explicaciones posibles.",
+    "sections": [
+      {
+        "title": "La máquina de números",
+        "text": "Una tarjeta muestra una máquina que convierte 2 en 4. Mario propone sumar 2 y Diana propone multiplicar por 2. La maestra tiene otras tarjetas de esa misma máquina. Solo les deja escoger una para consultar y después deben indicar cuál de las dos reglas explica mejor lo que vieron."
+      },
+      {
+        "title": "Una prueba que distingue",
+        "text": "Antes de pedir la tarjeta, escribe qué resultado esperas con cada regla. Si ambas predicen el mismo resultado, esa entrada aporta poco para decidir entre ellas. Busca una donde se separen las predicciones."
+      }
+    ],
+    "problem": "¿Conviene volver a pedir la entrada 2 o solicitar la entrada 5?",
+    "steps": [
+      "Con la entrada 2 las dos reglas dan 4.",
+      "Con la entrada 5, sumar 2 daría 7 y duplicar daría 10.",
+      "Anota ambas predicciones antes de consultar el resultado."
+    ],
+    "answer": "Conviene elegir 5. Una salida de 7 apoyaría la regla de Mario y una de 10 apoyaría la de Diana. Otro resultado exigiría revisar ambas propuestas.",
+    "research": "Inventa dos reglas que conviertan 3 en 6. Elige otra entrada y explica por qué permite distinguirlas.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Presenta dos reglas que coincidan para un número. Déjame escoger un segundo número y justificar por qué sirve para ponerlas a prueba. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "Si la entrada 5 produce 9, ¿cómo debe cambiar el plan?",
+      "options": [
+        "Revisar ambas reglas y pedir otro ejemplo si es posible",
+        "Elegir la regla de sumar 2 porque es más corta",
+        "Elegir duplicar porque da un número cercano"
+      ],
+      "correct": 0,
+      "explanation": "El 9 difiere de las dos predicciones. Una aproximación no explica la salida exacta."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con la regla de Diana, ¿qué salida se espera para la entrada 6?",
+        "answers": [
+          "12"
+        ],
+        "hint": "Diana multiplica por 2.",
+        "explanation": "6 por 2 da 12."
+      },
+      {
+        "type": "choice",
+        "hint": "Recuerda en qué momento se prepara la prueba.",
+        "q": "¿Qué anotación ayuda a evitar que cambien la explicación después de ver la respuesta?",
+        "options": [
+          "El nombre del dueño de la tarjeta",
+          "La cantidad de colores de la máquina",
+          "Las dos predicciones hechas antes de consultar"
+        ],
+        "correct": 2,
+        "explanation": "Las predicciones previas permiten comparar lo esperado con lo que ocurre."
+      }
+    ],
+    "diagram": {
+      "title": "Probar dos ideas",
+      "items": [
+        {
+          "label": "Entrada",
+          "detail": "2 produce 4 con ambas reglas."
+        },
+        {
+          "label": "Predicción",
+          "detail": "5 podría dar 7 o 10."
+        },
+        {
+          "label": "Prueba",
+          "detail": "Se consulta la tarjeta elegida."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Matemática de 5.º de primaria (PDF, página digital 253, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=253"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 6)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=6"
+      }
+    ],
+    "icono": "🧩",
+    "iconos": [
+      "🔢",
+      "💭",
+      "🧪"
+    ],
+    "table": {
+      "caption": "Dos predicciones",
+      "headers": [
+        "Entrada",
+        "Sumar 2",
+        "Duplicar"
+      ],
+      "rows": [
+        [
+          "2",
+          "4",
+          "4"
+        ],
+        [
+          "5",
+          "7",
+          "10"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05tra11",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Planes para proyectos de aula",
+    "title": "Cuándo pasar del ensayo a un molde",
+    "intro": "Fija por adelantado una señal que te indique si vale la pena cambiar de procedimiento.",
+    "sections": [
+      {
+        "title": "Un borde para el mural",
+        "text": "En una tira cuadriculada, Julia necesita repetir ocho triángulos de tres cuadritos de base y dos de altura. Decide dibujar primero tres. Si al menos dos de esos tres tienen una medida equivocada, usará como molde una tarjeta triangular que ya comprobó con la cuadrícula. Si falla uno solo, lo corregirá y seguirá midiendo."
+      },
+      {
+        "title": "Una decisión prevista",
+        "text": "Escribir una condición antes de empezar evita cambiar de método por una impresión. La condición debe relacionarse con la calidad esperada. Aquí importa conservar las medidas de cada triángulo."
+      }
+    ],
+    "problem": "Los primeros triángulos miden 3 por 2, 4 por 2 y 3 por 3 cuadritos de base y altura. ¿Qué corresponde hacer?",
+    "steps": [
+      "Compara cada par con la meta de 3 por 2.",
+      "El segundo falla en la base y el tercero en la altura.",
+      "Revisa si dos figuras incorrectas activan el cambio previsto."
+    ],
+    "answer": "Le corresponde usar el molde y corregir los dos triángulos. Conviene volver a medir la siguiente figura para comprobar que el cambio funciona.",
+    "research": "En papel cuadriculado marca tres rectángulos de cuatro por dos cuadritos. Define de antemano qué resultado te llevaría a usar un modelo ya trazado.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Dame una meta de medidas para tres figuras, una regla de cambio y resultados posibles. Pídeme decidir si conviene cambiar de estrategia. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué debería revisar Julia antes de extender el uso del molde a todo el borde?",
+      "options": [
+        "Si la tarjeta es de su color favorito",
+        "Si el mural llevará título",
+        "Si la primera copia conserva base y altura"
+      ],
+      "correct": 2,
+      "explanation": "La comprobación debe medir lo que originó el cambio de método."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si en otro ensayo solo falla una figura de tres, ¿cuántas figuras cumplen las medidas?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Descuenta el único fallo.",
+        "explanation": "De tres figuras, dos cumplen ambas medidas."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara un solo fallo con el límite de dos.",
+        "q": "Si en otro ensayo solo una base mide de más, ¿qué había acordado hacer Julia?",
+        "options": [
+          "Corregir esa figura y seguir midiendo",
+          "Cambiar obligatoriamente de molde",
+          "Dejar todo el borde sin revisar"
+        ],
+        "correct": 0,
+        "explanation": "El cambio se reservó para dos o más fallos en la muestra."
+      }
+    ],
+    "diagram": {
+      "title": "Señal de cambio",
+      "items": [
+        {
+          "label": "Medidas",
+          "detail": "Base 3 y altura 2."
+        },
+        {
+          "label": "Ensayo",
+          "detail": "Dos de tres figuras fallan."
+        },
+        {
+          "label": "Ajuste",
+          "detail": "Se prueba el molde verificado."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Matemática de 5.º de primaria (PDF, página digital 262, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 6)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=6"
+      }
+    ],
+    "icono": "🟦",
+    "iconos": [
+      "📐",
+      "🧱",
+      "🔄"
+    ],
+    "table": {
+      "caption": "Medidas del primer ensayo",
+      "headers": [
+        "Triángulo",
+        "Base (cuadritos)",
+        "Altura (cuadritos)"
+      ],
+      "rows": [
+        [
+          "1",
+          "3",
+          "2"
+        ],
+        [
+          "2",
+          "4",
+          "2"
+        ],
+        [
+          "3",
+          "3",
+          "3"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05tra12",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Planes para proyectos de aula",
+    "title": "Un turno para practicar lo que aún cuesta",
+    "intro": "Organiza funciones que permitan aprender a todos y cumplir un encargo común.",
+    "sections": [
+      {
+        "title": "Una asamblea simulada",
+        "text": "En un ensayo sobre el uso de la biblioteca, Elsa sabe resumir acuerdos pero quiere aprender a moderar. Joel suele dirigir la conversación y necesita practicar cómo resumir. El grupo hará dos rondas cortas. En cada una debe haber una persona que modere y otra que recoja por escrito los acuerdos."
+      },
+      {
+        "title": "Un turno con apoyo y otro de práctica",
+        "text": "Moderar implica dar la palabra y mantener el tema. Resumir exige recoger las decisiones principales. Ver un ejemplo y luego asumir la función permite aprender algo distinto de lo que cada uno ya dominaba."
+      }
+    ],
+    "problem": "¿Cómo repartir las funciones para que ambos cuenten con un modelo antes de su reto?",
+    "steps": [
+      "Anota qué sabe hacer cada participante.",
+      "En la primera ronda deja que cada uno muestre esa habilidad.",
+      "En la segunda intercambia las funciones y acuerda qué evidencia se revisará."
+    ],
+    "answer": "Joel empieza moderando y Elsa resume. Luego Elsa regula los turnos y Joel escribe el acuerdo. Al final revisan si se respetó el orden y si el resumen conserva la decisión.",
+    "research": "Traza un cuadro con dos personas ficticias y dos tareas escolares. Muestra cómo cambiarían de función y qué observarías en el segundo turno.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Inventa una reunión de aula con dos funciones y dos necesidades de aprendizaje. Pídeme organizar un intercambio y una prueba de avance para cada participante. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué evidencia permitiría revisar el resumen de Joel?",
+      "options": [
+        "Contar cuántas veces Elsa pidió la palabra",
+        "Comparar su texto con lo acordado en la ronda",
+        "Medir cuánto duró la primera ronda"
+      ],
+      "correct": 1,
+      "explanation": "Un resumen útil conserva la decisión tomada y puede compararse con ella."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Quién necesita practicar cómo moderar la asamblea?",
+        "answers": [
+          "Elsa"
+        ],
+        "hint": "Busca a quien ya sabe resumir acuerdos.",
+        "explanation": "Elsa desea pasar de recoger acuerdos a organizar las intervenciones."
+      },
+      {
+        "type": "choice",
+        "hint": "Distingue terminar la tarea de aprender la habilidad elegida.",
+        "q": "¿Qué riesgo tiene dejar fijas las funciones que ya dominan?",
+        "options": [
+          "Podrían cumplir el encargo sin practicar sus retos personales.",
+          "Desaparecería la necesidad de tener un tema.",
+          "Sería imposible escribir un acuerdo en la primera ronda."
+        ],
+        "correct": 0,
+        "explanation": "Mantener solo las funciones conocidas elimina la oportunidad de ensayar lo nuevo."
+      }
+    ],
+    "diagram": {
+      "title": "Dos rondas para aprender",
+      "items": [
+        {
+          "label": "Equipo",
+          "detail": "Ambos muestran una habilidad."
+        },
+        {
+          "label": "Moderación",
+          "detail": "Elsa asume los turnos después."
+        },
+        {
+          "label": "Intercambio",
+          "detail": "Joel pasa a resumir."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Personal Social de 5.º de primaria (PDF, página digital 82, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=82"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 6)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=6"
+      }
+    ],
+    "icono": "🤝",
+    "iconos": [
+      "🧑‍🤝‍🧑",
+      "🎙️",
+      "🔄"
+    ],
+    "table": {
+      "caption": "Funciones en cada ronda",
+      "headers": [
+        "Ronda",
+        "Modera",
+        "Resume"
+      ],
+      "rows": [
+        [
+          "Primera",
+          "Joel",
+          "Elsa"
+        ],
+        [
+          "Segunda",
+          "Elsa",
+          "Joel"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05tra13",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Evidencias durante la práctica",
+    "title": "Diez respuestas pueden venir de seis preguntas",
+    "intro": "Interpreta la diferencia entre cantidad de intentos y variedad de ejercicios antes de decidir si amplías tu práctica.",
+    "sections": [
+      {
+        "title": "Un registro en Kantu o en papel",
+        "text": "En «Mi avance», Kantu reúne los intentos corregidos. En un ejemplo, Lía resolvió seis preguntas distintas de gráficos y acertó cuatro. Después repitió cuatro de esas preguntas y acertó las cuatro. Su cuaderno identifica cada pregunta con una letra para que pueda reconocer las repeticiones."
+      },
+      {
+        "title": "Dos medidas para dos decisiones",
+        "text": "Contar intentos permite saber cuánto se practicó. Contar preguntas distintas ayuda a comprobar cuánta variedad tuvo el ensayo. Un acierto al volver a intentar puede mostrar una corrección importante, aunque todavía convenga ensayar con un gráfico nuevo."
+      }
+    ],
+    "problem": "¿Qué significan ocho aciertos en diez respuestas en el caso de Lía?",
+    "steps": [
+      "Suma los seis primeros intentos y los cuatro repetidos.",
+      "Reúne los cuatro aciertos iniciales y los cuatro posteriores.",
+      "Revisa cuántas preguntas nuevas aparecieron al repetir."
+    ],
+    "answer": "Son ocho aciertos entre diez intentos sobre seis preguntas distintas. Para comprobar si puede interpretar otros gráficos, le conviene resolver uno diferente y explicar cómo lo leyó.",
+    "research": "En papel, identifica cinco preguntas con las letras A a E. Inventa una segunda práctica que repita dos y agregue una nueva. Cuenta intentos y preguntas diferentes.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Dame un registro ficticio de prácticas con algunas preguntas repetidas. Pídeme separar intentos, aciertos y preguntas distintas para decidir qué falta probar. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué información adicional facilita contar las preguntas diferentes?",
+      "options": [
+        "Una letra fija para cada pregunta",
+        "El color elegido para los aciertos",
+        "El tiempo total de toda la práctica"
+      ],
+      "correct": 0,
+      "explanation": "Un identificador que se conserva permite reconocer los ejercicios repetidos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si Lía agrega dos preguntas nuevas y distintas entre sí, ¿cuántas preguntas diferentes habrá probado en total?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Suma las dos nuevas al conjunto de seis.",
+        "explanation": "La variedad aumenta de seis a ocho preguntas."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca una evidencia que requiera interpretar de nuevo.",
+        "q": "¿Qué mostraría mejor que Lía aplica lo aprendido en otro contexto?",
+        "options": [
+          "Repetir el número total de aciertos",
+          "Explicar un gráfico nuevo con otra escala",
+          "Decir de memoria la letra que marcó antes"
+        ],
+        "correct": 1,
+        "explanation": "Una escala diferente obliga a revisar cómo se relacionan las marcas con los valores."
+      }
+    ],
+    "diagram": {
+      "title": "Qué cuenta el registro",
+      "items": [
+        {
+          "label": "Preguntas",
+          "detail": "Hay seis diferentes."
+        },
+        {
+          "label": "Repetición",
+          "detail": "Cuatro se vuelven a resolver."
+        },
+        {
+          "label": "Registro",
+          "detail": "Suman diez intentos."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Matemática de 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 22)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=22"
+      }
+    ],
+    "icono": "📈",
+    "iconos": [
+      "📘",
+      "🔁",
+      "🧮"
+    ],
+    "table": {
+      "caption": "Ejemplo de registro",
+      "headers": [
+        "Tanda",
+        "Preguntas",
+        "Aciertos"
+      ],
+      "rows": [
+        [
+          "Primera",
+          "A, B, C, D, E, F",
+          "4"
+        ],
+        [
+          "Segunda",
+          "B, C, E, F",
+          "4"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05tra14",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Evidencias durante la práctica",
+    "title": "Qué aprendí con una pista y qué puedo hacer a solas",
+    "intro": "Revisa el tipo de ayuda recibida para decidir cuál será la siguiente oportunidad de práctica.",
+    "sections": [
+      {
+        "title": "El caso de Paula",
+        "text": "En seis repartos de fracciones, Paula obtuvo cinco aciertos. En su hoja anotó que dos de los aciertos fueron con pista y tres sin ayuda. El otro intento terminó con error. En Kantu, «Mi avance» también cuenta respuestas con pista y la sección «Para repasar» permite volver a trabajar preguntas que necesitaron apoyo."
+      },
+      {
+        "title": "Dos decisiones distintas",
+        "text": "Una pista puede enseñar a empezar. Para saber si ya puedes decidir el procedimiento, intenta explicar el primer paso de otro reparto antes de mirar la ayuda. En papel puedes doblar la parte donde está la pista y destaparla si la necesitas."
+      }
+    ],
+    "problem": "¿Qué parte de los cinco aciertos demuestra que Paula resolvió sin consultar la pista?",
+    "steps": [
+      "Ubica los cinco aciertos.",
+      "Identifica dentro de ellos los dos con ayuda.",
+      "Separa esos dos de los cinco y revisa la nota del cuaderno."
+    ],
+    "answer": "Tres aciertos se lograron sin ayuda. Conviene retomar los dos casos con pista y el error, anotando en qué paso necesita apoyo.",
+    "research": "Dibuja seis casillas y registra aciertos con ayuda, sin ayuda y errores inventados. Propón una pregunta nueva para practicar una dificultad concreta.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Crea una práctica ficticia de fracciones con aciertos apoyados y autónomos. Pregunta qué tipo de evidencia falta para reconocer un aprendizaje independiente. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Por qué puede volver a aparecer para repaso una pregunta acertada en Kantu?",
+      "options": [
+        "Todo acierto se convierte en error.",
+        "La pregunta tenía números decimales.",
+        "Se resolvió usando una pista."
+      ],
+      "correct": 2,
+      "explanation": "El repaso incluye preguntas con ayuda para dar otra oportunidad de resolverlas de manera independiente."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si en una nueva tanda logra siete aciertos y tres de ellos fueron con pista, ¿cuántos obtuvo sin pista?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Descuenta los aciertos que tuvieron ayuda.",
+        "explanation": "7 menos 3 da 4 aciertos sin ayuda."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca el punto preciso donde surgió la duda matemática.",
+        "q": "Si Paula vuelve a necesitar una pista, ¿qué nota le ayudaría a preparar el siguiente intento?",
+        "options": [
+          "«Me costó decidir en cuántas partes iguales dividir».",
+          "«Volví a usar papel».",
+          "«La tarde ya terminó»."
+        ],
+        "correct": 0,
+        "explanation": "La nota identifica una decisión del reparto que puede practicar con otro ejemplo."
+      }
+    ],
+    "diagram": {
+      "title": "Interpretar la ayuda",
+      "items": [
+        {
+          "label": "Aciertos",
+          "detail": "Cinco en total."
+        },
+        {
+          "label": "Con pista",
+          "detail": "Dos aciertos tuvieron apoyo."
+        },
+        {
+          "label": "Sin pista",
+          "detail": "Tres se lograron de manera independiente."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Matemática de 5.º de primaria (PDF, página digital 243, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=243"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 22)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=22"
+      }
+    ],
+    "icono": "💡",
+    "iconos": [
+      "✅",
+      "📝",
+      "🧠"
+    ],
+    "table": {
+      "caption": "Registro de seis intentos",
+      "headers": [
+        "Resultado",
+        "Cantidad"
+      ],
+      "rows": [
+        [
+          "Acierto sin ayuda",
+          "3"
+        ],
+        [
+          "Acierto con pista",
+          "2"
+        ],
+        [
+          "Error",
+          "1"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05tra15",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Evidencias durante la práctica",
+    "title": "Guardar una predicción y volver a ella",
+    "intro": "Convierte un apunte en una prueba de cómo cambió tu interpretación al leer.",
+    "sections": [
+      {
+        "title": "Un relato por entregas",
+        "text": "Primera parte. «Al ver la silla vacía en el escenario, Delia dejó el estuche de su títere junto al telón». Martín anotó que faltaba un actor.\nSegunda parte. «La silla era para el títere más alto. Delia lo sacó del estuche, lo sentó y empezó la función». Martín quiere explicar qué le hizo cambiar de opinión."
+      },
+      {
+        "title": "Dos momentos en el mismo apunte",
+        "text": "En una hoja o en «Mis apuntes» de una ficha de Kantu, conserva la primera idea y escribe debajo el detalle que la cambia. Así puedes mostrar qué palabra o acción sirve de evidencia para corregir tu interpretación."
+      }
+    ],
+    "problem": "¿Cómo puede Martín explicar su cambio sin borrar lo que pensó primero?",
+    "steps": [
+      "Recupera la predicción a partir de la silla vacía.",
+      "Localiza a quién sienta Delia en la silla.",
+      "Escribe qué nueva interpretación se apoya en esa acción."
+    ],
+    "answer": "Puede escribir «Imaginé que faltaba un actor. Cuando Delia sentó al títere, entendí que la silla era parte de la función». El segundo detalle permite revisar la primera suposición.",
+    "research": "Inventa dos oraciones sobre un paraguas abierto dentro del aula. Tras la primera, escribe una predicción. Usa la segunda para confirmarla o cambiarla y subraya la pista.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Dame un relato en dos entregas. Espera mi predicción antes de presentar el final y pídeme señalar qué detalle la confirmó o cambió. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué ventaja ofrece conservar el apunte inicial?",
+      "options": [
+        "Permite explicar cómo se modificó la interpretación.",
+        "Demuestra que toda silla vacía anuncia una ausencia.",
+        "Obliga a defender la primera idea aunque cambie la historia."
+      ],
+      "correct": 0,
+      "explanation": "Comparar la predicción con el final permite reconstruir el razonamiento."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué objeto estaba vacío al inicio y luego fue ocupado por el títere?",
+        "answers": [
+          "silla",
+          "la silla"
+        ],
+        "hint": "Es el mueble que motivó la primera predicción.",
+        "explanation": "La silla une el inicio con la explicación posterior."
+      },
+      {
+        "type": "choice",
+        "hint": "Recuerda qué creyó Martín sobre el actor.",
+        "q": "¿Qué nuevo detalle confirmaría mejor la predicción original en otro final?",
+        "options": [
+          "«Llamaron al actor ausente para saber si venía».",
+          "«Delia comprobó el color del telón».",
+          "«El títere llevaba sombrero»."
+        ],
+        "correct": 0,
+        "explanation": "Una llamada al actor ausente aportaría una prueba sobre su falta."
+      }
+    ],
+    "diagram": {
+      "title": "Un apunte en dos tiempos",
+      "items": [
+        {
+          "label": "Predicción",
+          "detail": "Tal vez faltaba un actor."
+        },
+        {
+          "label": "Lectura",
+          "detail": "Delia sienta al títere."
+        },
+        {
+          "label": "Corrección",
+          "detail": "La silla forma parte de la escena."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Comunicación de 5.º de primaria (PDF, página digital 169, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=169"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 22)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=22"
+      }
+    ],
+    "icono": "📓",
+    "iconos": [
+      "💭",
+      "📖",
+      "🖊️"
+    ]
+  },
+  {
+    "id": "g05tra16",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Evidencias durante la práctica",
+    "title": "Cambiar una frase y comprobar si cambió la idea",
+    "intro": "Revisa una mejora de contenido aunque la cantidad de palabras sea casi la misma.",
+    "sections": [
+      {
+        "title": "Dos versiones en «Mis escritos»",
+        "text": "Borrador ficticio. «La sala abrió tarde. Llegamos temprano. Esperamos».\nNueva versión. «Como llegamos antes de que abriera la sala, tuvimos que esperar».\nQuien redacta quiere explicar la causa de la espera sin asegurar que la sala incumplió su horario. En el taller de escritura de Kantu se puede revisar una primera versión, editar una copia y comparar ambas. También puedes usar dos columnas de papel."
+      },
+      {
+        "title": "El sentido lo revisas tú",
+        "text": "Las pistas de puntuación y repetición pueden ayudar a revisar la forma. Para saber si una afirmación está respaldada, identifica qué se sabe y qué se añadió por suposición. Llegar antes de la apertura puede ocurrir aunque la sala abra puntualmente."
+      }
+    ],
+    "problem": "¿Qué mejora de contenido aparece en la nueva versión?",
+    "steps": [
+      "Separa «abrió tarde» de «llegamos temprano».",
+      "Comprueba si hay un horario oficial que pruebe un retraso.",
+      "Localiza la relación que introduce la palabra «como» al inicio."
+    ],
+    "answer": "La nueva versión explica la espera a partir de la llegada anterior a la apertura. Evita afirmar un retraso que el relato no demuestra.",
+    "research": "Redacta una versión que sí pueda afirmar que la sala se retrasó usando dos horas ficticias, la anunciada y la real. Compara la evidencia con la del borrador.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Dame dos versiones cortas de un hecho escolar. Haz que una atribuya una causa sin evidencia y pídeme corregirla con palabras propias. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué par de datos permitiría comprobar si la sala abrió tarde?",
+      "options": [
+        "Hora anunciada y hora real de apertura",
+        "Número de visitantes y tamaño de la sala",
+        "Duración de la espera y color del cartel"
+      ],
+      "correct": 0,
+      "explanation": "Solo al comparar la hora comprometida con la efectiva se puede establecer el retraso."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Con qué palabra comienza la nueva versión para introducir la causa de la espera?",
+        "answers": [
+          "Como"
+        ],
+        "hint": "Copia la primera palabra del segundo texto.",
+        "explanation": "«Como» al inicio enlaza la causa con la consecuencia."
+      },
+      {
+        "type": "choice",
+        "hint": "La puntuación y la evidencia cumplen funciones distintas.",
+        "q": "Si el taller no detecta fallas de puntuación, ¿qué revisión sigue siendo útil?",
+        "options": [
+          "Añadir frases para aumentar la extensión",
+          "Suponer que ya se confirmaron todas las causas",
+          "Comprobar que las afirmaciones tienen respaldo"
+        ],
+        "correct": 2,
+        "explanation": "La revisión del contenido requiere contrastar lo escrito con los datos del caso."
+      }
+    ],
+    "diagram": {
+      "title": "Una revisión de sentido",
+      "items": [
+        {
+          "label": "Borrador",
+          "detail": "Asegura que la sala abrió tarde."
+        },
+        {
+          "label": "Relación",
+          "detail": "Llegaron antes de la apertura."
+        },
+        {
+          "label": "Revisión",
+          "detail": "Se explica la espera con lo conocido."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Comunicación de 5.º de primaria (PDF, página digital 179, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 15)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=15"
+      }
+    ],
+    "icono": "✍️",
+    "iconos": [
+      "📄",
+      "🧩",
+      "📑"
+    ]
+  },
+  {
+    "id": "g05tra17",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Evidencias durante la práctica",
+    "title": "Recalcular un plan con lo que ocurrió en la primera ronda",
+    "intro": "Ajusta el tiempo que falta sin recortar la explicación de los resultados.",
+    "sections": [
+      {
+        "title": "Un registro de sombras ya recogido",
+        "text": "Un grupo tiene 24 minutos para pasar a limpio cuatro series de observaciones de sombras y explicar la tendencia. Reservó 4 minutos por serie y 8 para interpretar. Las dos primeras series le tomaron 6 minutos cada una porque volvió a dibujar la misma cabecera. Faltan dos series de igual tamaño."
+      },
+      {
+        "title": "Lo gastado y lo que queda",
+        "text": "Un plan inicial se puede revisar con el tiempo real. Descuenta lo gastado, protege el tiempo de la explicación y calcula cuánto queda para cada parte pendiente. Prueba un cambio de procedimiento antes de contar con un ahorro."
+      }
+    ],
+    "problem": "Si quieren conservar los ocho minutos finales, ¿cuánto tiempo les queda por serie pendiente?",
+    "steps": [
+      "Descuenta 12 minutos usados de los 24 disponibles.",
+      "Separa los 8 destinados a explicar la tendencia.",
+      "Reparte los 4 minutos restantes entre las dos series."
+    ],
+    "answer": "Quedan dos minutos por serie. Pueden ensayar una tabla con cabecera común. Si aún falta tiempo, deben comunicarlo y pedir un ajuste de plazo o de alcance.",
+    "research": "En una hoja calcula qué pasaría si el docente concediera cuatro minutos más. Explica cuánto podrías dedicar a cada serie sin reducir el tiempo de interpretación.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Plantea un proyecto escolar con un tiempo total, una reserva para interpretar datos y una demora comprobada. Pídeme recalcular y justificar una modificación. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué cambio responde al motivo observado de la demora?",
+      "options": [
+        "Volver a copiar las primeras dos series",
+        "Eliminar la explicación final",
+        "Usar una cabecera común para las series"
+      ],
+      "correct": 2,
+      "explanation": "El grupo detectó que repetía el trazado de los mismos encabezados."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si el plazo total aumenta a 28 minutos y se mantienen 12 ya usados y 8 para explicar, ¿cuántos minutos quedan en total para las dos series?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Descuenta del nuevo plazo los dos tiempos comprometidos.",
+        "explanation": "28 menos 12 menos 8 deja 8 minutos para las dos series."
+      },
+      {
+        "type": "choice",
+        "hint": "Distingue una duración calculada de una duración ya comprobada.",
+        "q": "¿Qué haría el nuevo plan más confiable?",
+        "options": [
+          "Borrar las observaciones largas",
+          "Suponer que cada serie tomará exactamente dos minutos",
+          "Cronometrar una serie con la cabecera común"
+        ],
+        "correct": 2,
+        "explanation": "Un ensayo permite comprobar si el procedimiento cabe en el tiempo disponible."
+      }
+    ],
+    "diagram": {
+      "title": "Actualizar el presupuesto",
+      "items": [
+        {
+          "label": "Registro",
+          "detail": "Ya se usaron 12 minutos."
+        },
+        {
+          "label": "Cálculo",
+          "detail": "Se reservan 8 para interpretar."
+        },
+        {
+          "label": "Pendiente",
+          "detail": "Quedan 2 minutos por serie."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 22)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=22"
+      }
+    ],
+    "icono": "⏱️",
+    "iconos": [
+      "🗒️",
+      "🧮",
+      "📆"
+    ],
+    "table": {
+      "caption": "Plan inicial y registro",
+      "headers": [
+        "Parte",
+        "Plan (min)",
+        "Tiempo usado (min)"
+      ],
+      "rows": [
+        [
+          "Serie 1",
+          "4",
+          "6"
+        ],
+        [
+          "Serie 2",
+          "4",
+          "6"
+        ],
+        [
+          "Series 3 y 4",
+          "8",
+          "Pendiente"
+        ],
+        [
+          "Explicación",
+          "8",
+          "Pendiente"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05tra18",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Evidencias durante la práctica",
+    "title": "¿Qué cambio hizo más legible el afiche?",
+    "intro": "Separa los efectos de dos modificaciones para decidir cuál vale la pena conservar.",
+    "sections": [
+      {
+        "title": "Una prueba de lectura del afiche",
+        "text": "En la primera versión, el título de una exposición de cerámica tenía letras pequeñas de color amarillo sobre blanco. Cuatro de diez lectores lo reconocieron desde una marca del aula. En la segunda se usaron letras grandes de color azul oscuro sobre blanco. Nueve de diez lectores lo reconocieron desde la misma marca."
+      },
+      {
+        "title": "Dos cambios simultáneos",
+        "text": "La nueva versión dio mejor resultado en esa prueba. Sin embargo, cambiaron el color y el tamaño al mismo tiempo. Para revisar uno por separado, prepara dos títulos donde solo varíe ese rasgo y conserva el mismo fondo, texto y distancia."
+      }
+    ],
+    "problem": "¿Se puede asegurar que solo el tamaño explica la mejora?",
+    "steps": [
+      "Compara las cantidades de lectores que reconocen el título.",
+      "Enumera qué cambió entre la primera y la segunda versión.",
+      "Diseña una comparación donde se conserve el color y se varíe el tamaño."
+    ],
+    "answer": "No se puede separar todavía el efecto de cada cambio. Una prueba con letras azul oscuro de dos tamaños permitiría explorar el papel del tamaño.",
+    "research": "Dibuja dos títulos de igual tamaño, uno claro y otro oscuro, sobre papel blanco. Examina el contraste desde la misma posición y anota qué rasgo mantuviste fijo.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Propón dos diseños para un afiche escolar que difieran en dos rasgos. Pídeme crear una tercera versión que ayude a revisar uno de ellos. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué par de versiones permite comparar solo el color de las letras?",
+      "options": [
+        "Pequeñas amarillas y grandes amarillas sobre blanco",
+        "Grandes azules y pequeñas amarillas sobre blanco",
+        "Grandes amarillas y grandes azul oscuro sobre blanco"
+      ],
+      "correct": 2,
+      "explanation": "Conservar tamaño y fondo deja el color de la letra como único cambio del par."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos lectores más reconocieron el título en la segunda prueba?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Compara 9 con 4.",
+        "explanation": "La diferencia es de cinco lectores."
+      },
+      {
+        "type": "choice",
+        "hint": "Limita la conclusión a lo que se observó.",
+        "q": "¿Qué conclusión se sostiene con los resultados actuales?",
+        "options": [
+          "El tamaño de letra fue la única causa del cambio.",
+          "En esta prueba el segundo diseño fue reconocido por más lectores.",
+          "Todas las personas leerán cualquier título azul."
+        ],
+        "correct": 1,
+        "explanation": "Las cantidades permiten describir el resultado del afiche completo y dejan abierta la causa exacta."
+      }
+    ],
+    "diagram": {
+      "title": "Ensayo de legibilidad",
+      "items": [
+        {
+          "label": "Color",
+          "detail": "Amarillo o azul oscuro."
+        },
+        {
+          "label": "Tamaño",
+          "detail": "Pequeño o grande."
+        },
+        {
+          "label": "Lectura",
+          "detail": "Se mantiene la distancia."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Arte y Cultura de 5.º de primaria (PDF, página digital 145, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=145"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 22)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=22"
+      }
+    ],
+    "icono": "🎨",
+    "iconos": [
+      "🟨",
+      "🔤",
+      "👓"
+    ],
+    "table": {
+      "caption": "Dos diseños en el mismo fondo",
+      "headers": [
+        "Versión",
+        "Letras",
+        "Lectores que reconocen el título"
+      ],
+      "rows": [
+        [
+          "Inicial",
+          "Pequeñas amarillas",
+          "4 de 10"
+        ],
+        [
+          "Revisada",
+          "Grandes azul oscuro",
+          "9 de 10"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05tra19",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Decisiones que puedo explicar",
+    "title": "Pedir que me cuenten lo que entendieron",
+    "intro": "Usa las palabras de quien escucha para ubicar una parte confusa de tu explicación.",
+    "sections": [
+      {
+        "title": "Una visita al museo escolar",
+        "text": "Al ensayar una visita guiada, Luis explica «Primero pintamos el paisaje de la pared. Las piezas de cerámica ya estaban en el aula desde el mes anterior». Una compañera resume «Trajeron las piezas después de pintar». Luis quería dejar clara la secuencia de preparación del museo."
+      },
+      {
+        "title": "Escuchar el resumen ajeno",
+        "text": "Pedir que otra persona reconstruya la secuencia permite comparar lo que dijiste con lo que llegó a entender. Si aparece una diferencia, revisa primero cómo presentaste el momento de cada hecho. Una duda ofrece una oportunidad para ensayar otra forma de explicar."
+      }
+    ],
+    "problem": "¿Qué cambio puede probar Luis para evitar la inversión de los hechos?",
+    "steps": [
+      "Ubica las piezas de cerámica en el mes anterior.",
+      "Observa que el relato empieza con la pintura y la palabra «primero».",
+      "Ordena los hechos desde el más antiguo y pide un nuevo resumen."
+    ],
+    "answer": "Puede decir «El mes pasado llegaron las piezas de cerámica. Este mes pintamos el paisaje». Luego comprobará si su compañera identifica que las piezas llegaron antes.",
+    "research": "Imagina dos hechos de un taller de arte. Escríbelos empezando por el más reciente. Reordénalos y explica qué frase ayuda a recuperar la secuencia.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Representa a una persona que escuchó una breve explicación escolar y confundió el orden de dos hechos. Pídeme aclararla y vuelve a resumirla. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué respuesta de la compañera mostraría una mejora en la meta de Luis?",
+      "options": [
+        "«Primero llegaron las piezas y luego pintaron».",
+        "«La pared tenía un paisaje».",
+        "«Me gustó mucho el museo»."
+      ],
+      "correct": 0,
+      "explanation": "El objetivo era reconocer la relación temporal entre las dos acciones."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué palabra al comienzo de la explicación original pudo hacer pensar que la pintura ocurrió antes?",
+        "answers": [
+          "primero"
+        ],
+        "hint": "Busca la palabra que anuncia el inicio de una secuencia.",
+        "explanation": "«Primero» puede hacer que se interprete la pintura como la primera acción de todo el proceso."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca una pregunta que permita reconstruir la secuencia libremente.",
+        "q": "¿Qué pregunta permitiría obtener evidencia sin adelantar el orden correcto?",
+        "options": [
+          "«¿Es cierto que primero llegaron las piezas?»",
+          "«¿Te parece bonito el museo?»",
+          "«¿Qué pasó antes y qué pasó después?»"
+        ],
+        "correct": 2,
+        "explanation": "Pedir la secuencia abierta evita sugerir cuál de los hechos debe ir primero."
+      }
+    ],
+    "diagram": {
+      "title": "Verificar lo que se entendió",
+      "items": [
+        {
+          "label": "Relato",
+          "detail": "El inicio generó una confusión."
+        },
+        {
+          "label": "Escucha",
+          "detail": "El resumen invierte los hechos."
+        },
+        {
+          "label": "Revisión",
+          "detail": "Se ordenan los dos momentos."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Comunicación de 5.º de primaria (PDF, página digital 158, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=158"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 14)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=14"
+      }
+    ],
+    "icono": "🎙️",
+    "iconos": [
+      "🗣️",
+      "👂",
+      "📝"
+    ]
+  },
+  {
+    "id": "g05tra20",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Decisiones que puedo explicar",
+    "title": "Ganar rapidez sin perder precisión",
+    "intro": "Decide si una estrategia nueva merece conservarse cuando mejora un resultado y empeora otro.",
+    "sections": [
+      {
+        "title": "Dos métodos de trazado",
+        "text": "Para un plano a cuadrícula, Elisa necesita copiar seis segmentos en un máximo de ocho minutos. Aceptará como mínimo cinco segmentos con la longitud exacta. Con regla tarda nueve minutos y acierta seis. Con marcas rápidas tarda seis minutos y acierta cuatro. En cada ensayo copia segmentos de dificultad similar."
+      },
+      {
+        "title": "Una meta con dos condiciones",
+        "text": "Revisa por separado el tiempo y la precisión. Una estrategia puede acercarte a una parte de tu meta y alejarte de otra. Una combinación puede ser útil si compruebas de nuevo las dos condiciones."
+      }
+    ],
+    "problem": "¿Alguna estrategia alcanza ya la meta completa y qué podría probar Elisa?",
+    "steps": [
+      "Con regla alcanza la precisión pero supera el tiempo por un minuto.",
+      "Con marcas rápidas quedan dos minutos disponibles y falta un acierto.",
+      "Usa ese margen para verificar con regla los segmentos dudosos y repetir la prueba."
+    ],
+    "answer": "Ningún ensayo cumple ambas condiciones. Puede probar marcas rápidas seguidas de verificación y registrar de nuevo el tiempo y los aciertos.",
+    "research": "En papel, imagina tres ensayos con tiempos y aciertos diferentes. Encierra únicamente los que cumplan ambas condiciones y explica un descarte.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Dame dos métodos de trazado con resultados de precisión y tiempo. Pídeme evaluar ambos límites y proponer una combinación que deba verificarse. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué resultado nuevo cumpliría exactamente los dos límites?",
+      "options": [
+        "Cinco aciertos en ocho minutos",
+        "Cuatro aciertos en siete minutos",
+        "Seis aciertos en nueve minutos"
+      ],
+      "correct": 0,
+      "explanation": "Cinco aciertos alcanzan el mínimo y ocho minutos coinciden con el máximo admitido."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si usa seis minutos para trazar, ¿cuántos minutos como máximo quedan para comprobar sin pasar del límite?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Resta del límite el tiempo usado.",
+        "explanation": "Ocho menos seis deja dos minutos."
+      },
+      {
+        "type": "choice",
+        "hint": "El resultado de una combinación aún no se ha observado.",
+        "q": "¿Por qué conviene probar el método combinado antes de recomendarlo?",
+        "options": [
+          "Falta comprobar si la revisión cabe en el tiempo y corrige lo suficiente.",
+          "Cualquier combinación siempre tarda menos.",
+          "El método más rápido siempre es el mejor."
+        ],
+        "correct": 0,
+        "explanation": "Los resultados previos corresponden a métodos separados y no permiten asegurar cómo funcionarán juntos."
+      }
+    ],
+    "diagram": {
+      "title": "Dos condiciones simultáneas",
+      "items": [
+        {
+          "label": "Precisión",
+          "detail": "Se exigen 5 de 6 segmentos exactos."
+        },
+        {
+          "label": "Tiempo",
+          "detail": "Hay hasta 8 minutos."
+        },
+        {
+          "label": "Decisión",
+          "detail": "El ensayo debe respetar ambos límites."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Matemática de 5.º de primaria (PDF, página digital 262, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 23)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=23"
+      }
+    ],
+    "icono": "📐",
+    "iconos": [
+      "📏",
+      "⏳",
+      "⚖️"
+    ],
+    "table": {
+      "caption": "Resultados de los dos métodos",
+      "headers": [
+        "Método",
+        "Minutos",
+        "Longitudes exactas"
+      ],
+      "rows": [
+        [
+          "Regla",
+          "9",
+          "6 de 6"
+        ],
+        [
+          "Marcas rápidas",
+          "6",
+          "4 de 6"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05tra21",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Decisiones que puedo explicar",
+    "title": "Cuando ya acierto, ¿qué puedo aprender después?",
+    "intro": "Distingue entre continuar una secuencia conocida y justificar una regla que funciona en otras posiciones.",
+    "sections": [
+      {
+        "title": "La secuencia de las bancas",
+        "text": "En una feria de aula, el grupo numera las filas desde 1. La primera fila del dibujo tiene cuatro asientos y cada fila siguiente tiene tres más. Micaela acierta las cinco preguntas sobre el número que viene después. Su explicación siempre dice «seguí contando». Quiere entender cómo calcular una fila lejana."
+      },
+      {
+        "title": "Una meta de mayor profundidad",
+        "text": "Después de varios aciertos similares, puedes cambiar la clase de explicación que buscas. En la fila 1 ya están los cuatro asientos iniciales. Desde esa fila hasta otra, cuenta cuántos saltos de tres hacen falta."
+      }
+    ],
+    "problem": "¿Qué nueva meta permitiría a Micaela explicar los asientos de la fila 10 sin dibujarlas todas?",
+    "steps": [
+      "Separa los cuatro asientos iniciales de los aumentos.",
+      "Desde la fila 1 a la 10 hay nueve saltos de tres.",
+      "Calcula 4 + 9 × 3 y verifica la regla con la fila 2."
+    ],
+    "answer": "Puede aprender a justificar por qué multiplica por uno menos que el número de fila. En la fila 10 hay 31 asientos y en la segunda hay 7.",
+    "research": "Dibuja las tres primeras filas abreviadas con puntos. Escribe una regla para otra fila y marca dónde aparecen en tu dibujo la cantidad inicial y los aumentos.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Crea un patrón que empiece con una cantidad y crezca con un aumento distinto. Pídeme explicar cuántos saltos hay hasta una fila lejana y verificar un caso pequeño. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué respuesta muestra comprensión del número de aumentos?",
+      "options": [
+        "«Uso seis saltos porque la fila se llama 6».",
+        "«En la fila 6 ya di cinco saltos porque partí de la fila 1».",
+        "«Multiplico siempre por cuatro porque así empieza»."
+      ],
+      "correct": 1,
+      "explanation": "Los aumentos cuentan los cambios entre filas. Desde la primera a la sexta hay cinco cambios."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con la misma regla, ¿cuántos asientos tiene la fila 8?",
+        "answers": [
+          "25"
+        ],
+        "hint": "Usa los cuatro iniciales y siete aumentos de tres.",
+        "explanation": "4 + 7 × 3 = 25 asientos."
+      },
+      {
+        "type": "choice",
+        "hint": "La fila inicial todavía no tiene aumentos.",
+        "q": "¿Qué prueba detectaría enseguida el error de contar un salto adicional?",
+        "options": [
+          "Aplicar la regla a la fila 1 y comprobar si da cuatro",
+          "Anotar solo el número de aciertos previos",
+          "Colorear otra vez la última fila"
+        ],
+        "correct": 0,
+        "explanation": "Una regla que ya agrega tres en la primera fila daría siete y fallaría en el dato inicial."
+      }
+    ],
+    "diagram": {
+      "title": "De continuar a justificar",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "Cuatro asientos en la fila 1."
+        },
+        {
+          "label": "Explicación",
+          "detail": "Cada fila nueva agrega tres."
+        },
+        {
+          "label": "Saltos",
+          "detail": "La fila 10 requiere nueve aumentos."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Matemática de 5.º de primaria (PDF, página digital 253, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=253"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 23)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=23"
+      }
+    ],
+    "icono": "🧠",
+    "iconos": [
+      "🔢",
+      "💬",
+      "🪜"
+    ],
+    "table": {
+      "caption": "Filas y aumentos",
+      "headers": [
+        "Fila",
+        "Aumentos",
+        "Asientos"
+      ],
+      "rows": [
+        [
+          "1",
+          "0",
+          "4"
+        ],
+        [
+          "2",
+          "1",
+          "7"
+        ],
+        [
+          "3",
+          "2",
+          "10"
+        ],
+        [
+          "10",
+          "9",
+          "31"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05tra22",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Decisiones que puedo explicar",
+    "title": "Explicar una mejora sin inventar su causa",
+    "intro": "Redacta un balance honesto cuando modificaste varias partes del trabajo a la vez.",
+    "sections": [
+      {
+        "title": "El cuaderno de distancias",
+        "text": "Sofía debía copiar ocho lecturas de distancia con su unidad. En la primera ronda omitió la unidad en cinco. Para la segunda preparó una columna de unidades y dedicó los dos minutos finales a revisar. En otra serie de ocho omitió la unidad una sola vez. Al presentar su trabajo dijo «La columna resolvió todo el problema»."
+      },
+      {
+        "title": "Qué se logró y qué queda abierto",
+        "text": "Un balance incluye lo observado, los ajustes y aquello que no puedes asegurar aún. Si cambias dos cosas, una mejora puede relacionarse con cualquiera de ellas o con las dos. Un error pendiente también aporta información para el siguiente intento."
+      }
+    ],
+    "problem": "¿Cómo corregirías el balance de Sofía para que otra persona comprenda su proceso?",
+    "steps": [
+      "Compara cinco omisiones al comienzo con una al final.",
+      "Incluye tanto la columna como el tiempo de revisión.",
+      "Indica qué queda por mejorar y qué efecto aún no puedes separar."
+    ],
+    "answer": "«Agregué una columna y revisé dos minutos. Las omisiones bajaron de cinco a una en ocho datos. Aún debo comprobar qué ajuste ayudó más y revisar la unidad que faltó».",
+    "research": "Escribe una versión de tres oraciones que informe cuántas lecturas quedaron completas en cada ronda. Explica cómo obtuviste esos números.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Dame dos registros ficticios de mediciones escolares con omisiones. Propón un balance que exagere la mejora y pídeme corregirlo con los datos. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué parte de «resolvió todo el problema» contradice el registro?",
+      "options": [
+        "Se destinaron dos minutos a la revisión.",
+        "Todavía quedó una unidad sin escribir.",
+        "La segunda ronda también tuvo ocho datos."
+      ],
+      "correct": 1,
+      "explanation": "Si se hubiera resuelto todo, las omisiones finales habrían sido cero."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas de las ocho lecturas quedaron completas en la segunda ronda?",
+        "answers": [
+          "7"
+        ],
+        "hint": "Descuenta una omisión del total de ocho.",
+        "explanation": "Ocho menos una da siete lecturas con unidad."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca dos momentos dentro de la misma ronda.",
+        "q": "¿Qué dato conviene añadir para estudiar el efecto de revisar al final?",
+        "options": [
+          "El tamaño de la tapa del cuaderno",
+          "El número de hojas de la carpeta",
+          "Cuántas unidades faltaban justo antes de revisar y cuántas después"
+        ],
+        "correct": 2,
+        "explanation": "Contar las correcciones durante la revisión ayuda a conocer el aporte de ese paso."
+      }
+    ],
+    "diagram": {
+      "title": "Un balance comprobable",
+      "items": [
+        {
+          "label": "Registro",
+          "detail": "Ocho lecturas por ronda."
+        },
+        {
+          "label": "Ajustes",
+          "detail": "Columna y dos minutos de revisión."
+        },
+        {
+          "label": "Informe",
+          "detail": "Se reconoce la omisión pendiente."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 23)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=23"
+      }
+    ],
+    "icono": "🔎",
+    "iconos": [
+      "📏",
+      "🗂️",
+      "✏️"
+    ],
+    "table": {
+      "caption": "Dos rondas de Sofía",
+      "headers": [
+        "Ronda",
+        "Lecturas",
+        "Unidades omitidas"
+      ],
+      "rows": [
+        [
+          "Primera",
+          "8",
+          "5"
+        ],
+        [
+          "Segunda",
+          "8",
+          "1"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05tra23",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Decisiones que puedo explicar",
+    "title": "Una prueba inmediata y otra con una compra distinta",
+    "intro": "Prepara dos comprobaciones para distinguir lo que recuerdas de lo que logras aplicar días después.",
+    "sections": [
+      {
+        "title": "Un presupuesto de aula",
+        "text": "El lunes Pilar practicó con un presupuesto ficticio de S/ 30. Comparó una compra de S/ 28 y otra de S/ 33. Aprendió a restar el costo del dinero disponible o calcular cuánto le faltaba. Ese mismo día explicó el ejemplo con su hoja a la vista. Quiere saber si podrá usar la idea el jueves en otra situación."
+      },
+      {
+        "title": "Dos preguntas diferentes",
+        "text": "Para explorar cuánto recuerdas, vuelve a explicar el criterio de decisión después de un intervalo y sin consultar tu hoja. Para comprobar si sabes aplicarlo, cambia los productos y los montos. Conserva por separado el resultado de cada prueba."
+      }
+    ],
+    "problem": "El jueves dispone de S/ 25 y compara materiales por S/ 22 o S/ 27. ¿Qué evidencia puede registrar?",
+    "steps": [
+      "Antes de calcular, explica cómo decidir si una compra cabe en el presupuesto.",
+      "Comprueba que con S/ 22 le sobran S/ 3 y con S/ 27 le faltan S/ 2.",
+      "Anota si pudo explicar el criterio y si lo aplicó bien con estos datos nuevos."
+    ],
+    "answer": "Puede registrar dos logros por separado, recordar que debe comparar costo y dinero disponible y justificar por qué solo la compra de S/ 22 se ajusta a S/ 25.",
+    "research": "Imagina un nuevo presupuesto sin usar datos económicos de tu familia. Diseña una pregunta para recordar el criterio y otra con montos diferentes para aplicarlo.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Prepara dos pruebas breves sobre un presupuesto de útiles inventado. Primero pide que explique el criterio sin cifras y después dame cantidades distintas para aplicarlo. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Qué mostraría que Pilar recuerda la idea pero aún necesita practicar el cálculo?",
+      "options": [
+        "Resuelve y justifica ambos presupuestos correctamente.",
+        "Copia solo la respuesta del lunes.",
+        "Explica el criterio y se equivoca al hallar el saldo."
+      ],
+      "correct": 2,
+      "explanation": "La explicación correcta muestra que conserva la idea. El saldo equivocado revela otra dificultad."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si una tercera opción cuesta S/ 24 y Pilar dispone de S/ 25, ¿cuántos soles le sobran? Responde solo con el número.",
+        "answers": [
+          "1"
+        ],
+        "hint": "Resta el costo del presupuesto.",
+        "explanation": "25 menos 24 deja un sol disponible."
+      },
+      {
+        "type": "choice",
+        "hint": "Cada comprobación responde una pregunta diferente.",
+        "q": "¿Por qué guardar los resultados de las dos pruebas en líneas distintas?",
+        "options": [
+          "Para reemplazar la explicación por la fecha",
+          "Para saber si debe repasar la idea, el cálculo o ambos",
+          "Para que cada respuesta parezca una práctica distinta aunque sea idéntica"
+        ],
+        "correct": 1,
+        "explanation": "Separar las evidencias orienta mejor la próxima decisión de aprendizaje."
+      }
+    ],
+    "diagram": {
+      "title": "Dos comprobaciones",
+      "items": [
+        {
+          "label": "Criterio",
+          "detail": "Comparar el costo con el dinero disponible."
+        },
+        {
+          "label": "Compra",
+          "detail": "Cambian productos y cantidades."
+        },
+        {
+          "label": "Revisión",
+          "detail": "Se valoran explicación y cálculo."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Personal Social de 5.º de primaria (PDF, página digital 110, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=110"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 23)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=23"
+      }
+    ],
+    "icono": "🪙",
+    "iconos": [
+      "📒",
+      "🧾",
+      "🔄"
+    ]
+  },
+  {
+    "id": "g05tra24",
+    "subject": "Competencias transversales",
+    "grade": 5,
+    "competency": "Gestiona su aprendizaje de manera autónoma",
+    "unit": "Decisiones que puedo explicar",
+    "title": "La defensa final de un plano para la feria",
+    "intro": "Reúne una meta, decisiones, sugerencias y pruebas de dos revisiones en una explicación que otra persona pueda seguir.",
+    "sections": [
+      {
+        "title": "Tres versiones de un plano escolar",
+        "text": "En una feria ficticia, Sara quiere que cuatro lectores ubiquen el puesto de libros desde la entrada sin instrucciones orales. En el primer plano solo uno lo logra. Una compañera comenta que hay dos puertas idénticas. Sara rotula la entrada y en la siguiente prueba tres lectores llegan al puesto. Otro lector señala que la ruta desaparece bajo un dibujo. Sara mueve el dibujo. En la tercera prueba los cuatro lectores ubican el puesto."
+      },
+      {
+        "title": "Una defensa apoyada en cambios",
+        "text": "Para explicar un proyecto, señala qué querías conseguir y con qué recursos contabas. Luego relaciona cada dificultad con un ajuste y un resultado. Cierra indicando hasta dónde llega tu evidencia y qué convendría comprobar en otra ocasión."
+      }
+    ],
+    "problem": "¿Cómo puede Sara demostrar que escuchó sugerencias y revisó la utilidad de cada versión?",
+    "steps": [
+      "Recupera la meta de cuatro lectores y el resultado inicial de uno.",
+      "Relaciona la confusión de puertas con el rótulo y el avance a tres.",
+      "Relaciona el tramo tapado con el dibujo movido y el resultado de cuatro."
+    ],
+    "answer": "«Usé un plano en papel y probé tres versiones. Al rotular la entrada pasamos de uno a tres lectores que ubicaron el puesto. Al despejar la ruta llegaron los cuatro en la última prueba. Quiero probarlo con lectores nuevos».",
+    "research": "Dibuja una feria imaginaria con dos puertas y un puesto. Escribe un comentario ficticio de un visitante y muestra con una segunda versión qué cambiaste para atenderlo.",
+    "prompt": "Guíame para aprender con autonomía en 5.º de primaria del Perú. Dame tres resultados de prueba de un plano ficticio y dos observaciones de lectores. Pídeme defender cada ajuste y explicar el límite de la prueba final. Haz una pregunta por turno y espera mi propuesta. Solicita una evidencia concreta y ayúdame a explicar mi decisión. Usa ejemplos ficticios y evita pedir datos personales.",
+    "quiz": {
+      "q": "¿Por qué sirve conservar el resultado de la segunda versión?",
+      "options": [
+        "Demuestra que el plano inicial ya servía a todos.",
+        "Permite asegurar que jamás habrá otra confusión.",
+        "Permite explicar el avance observado después del primer ajuste."
+      ],
+      "correct": 2,
+      "explanation": "El dato intermedio ayuda a reconstruir qué pasó al rotular la entrada antes de mover el dibujo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos lectores más ubicaron el puesto en la tercera prueba que en la primera?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Compara los cuatro logros finales con un logro inicial.",
+        "explanation": "La diferencia entre cuatro y uno es tres lectores."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa cómo separar el recuerdo de la ruta de la lectura del plano.",
+        "q": "¿Qué comparación ayudaría a revisar si ya conocían el recorrido por haberlo visto antes?",
+        "options": [
+          "Decirles a todos por dónde deben ir antes de empezar",
+          "Probar el plano final con otras personas que no hayan visto el recorrido",
+          "Repetir de inmediato la ruta con quienes la memorizaron"
+        ],
+        "correct": 1,
+        "explanation": "Lectores nuevos permiten comprobar si el plano orienta sin depender de ensayos anteriores."
+      }
+    ],
+    "diagram": {
+      "title": "Tres planos, dos ajustes",
+      "items": [
+        {
+          "label": "Entrada",
+          "detail": "Se distingue con un rótulo."
+        },
+        {
+          "label": "Ruta",
+          "detail": "Se deja libre de dibujos."
+        },
+        {
+          "label": "Defensa",
+          "detail": "Se explican los resultados de las tres pruebas."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 29 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=156"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Aprendizaje autónomo de 5.º de primaria (PDF, página digital 340, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=340"
+      },
+      {
+        "name": "MINEDU · Personal Social de 5.º de primaria (PDF, página digital 103, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=103"
+      },
+      {
+        "name": "MINEDU · Cartilla de planificación curricular, documento de trabajo para docentes (PDF, página digital 23)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/cartilla-planificacion-curricular.pdf#page=23"
+      }
+    ],
+    "icono": "🗺️",
+    "iconos": [
+      "📍",
+      "🔍",
+      "🗣️"
+    ],
+    "table": {
+      "caption": "Pruebas del plano",
+      "headers": [
+        "Versión",
+        "Cambio registrado",
+        "Lectores que ubican el puesto"
+      ],
+      "rows": [
+        [
+          "1",
+          "Diseño inicial",
+          "1 de 4"
+        ],
+        [
+          "2",
+          "Entrada rotulada",
+          "3 de 4"
+        ],
+        [
+          "3",
+          "Ruta despejada",
+          "4 de 4"
+        ]
+      ]
+    }
+  }
+]

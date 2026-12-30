@@ -1,0 +1,556 @@
+[
+ {
+  "id": "p0301",
+  "title": "Restar cuando hay dos ceros",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "centena",
+   "canje",
+   "tablero",
+   "dos ceros",
+   "desagrupar"
+  ],
+  "zone": "C",
+  "intro": "Aprende a desarmar una centena sin perder unidades. Vamos a resolver 500 menos 236.",
+  "task": "¿Cómo representarías 400 antes de restar 187? Comprueba el resultado con una suma.",
+  "answer": "Cambia 400 por 3 centenas, 9 decenas y 10 unidades. Quedan 2 centenas, 1 decena y 3 unidades. Se verifica con 213 + 187 = 400.",
+  "cover": 3,
+  "frames": [
+   [
+    "Tenemos 500 mandarinas",
+    "Un comedor recibe cinco centenas de mandarinas y reparte 236. ¿Cuántas quedan?",
+    "cdu",
+    5,
+    0,
+    0
+   ],
+   [
+    "¿Qué necesitamos retirar?",
+    "Para quitar 236 hay que retirar dos centenas, tres decenas y seis unidades. Ahora no hay unidades sueltas.",
+    "cdu",
+    2,
+    3,
+    6
+   ],
+   [
+    "Canjeamos una centena",
+    "Una centena vale diez decenas. Mira cómo se pueden representar las mismas 500 mandarinas de otra forma.",
+    "cdu",
+    4,
+    10,
+    0
+   ],
+   [
+    "Canjeamos una decena",
+    "Usamos una de las diez decenas para formar diez unidades. Quedan nueve decenas. Revisa el valor total.",
+    "cdu",
+    4,
+    9,
+    10
+   ],
+   [
+    "Ahora quitamos 6 unidades",
+    "De las diez unidades se reparten seis. Quedan cuatro. Las centenas y las decenas no han cambiado en este paso.",
+    "cdu",
+    4,
+    9,
+    4
+   ],
+   [
+    "Quitamos 3 decenas",
+    "Ahora quitamos tres grupos de diez. De las nueve decenas quedan seis.",
+    "cdu",
+    4,
+    6,
+    4
+   ],
+   [
+    "Retiramos 2 centenas",
+    "De las cuatro centenas se reparten dos. Ahora quedan dos centenas, seis decenas y cuatro unidades.",
+    "cdu",
+    2,
+    6,
+    4
+   ],
+   [
+    "Comprobamos el resultado",
+    "Al juntar las 264 que quedan con las 236 que se repartieron, recuperamos las 500 del inicio.",
+    "cards",
+    "264",
+    "+",
+    "236",
+    "= 500"
+   ]
+  ],
+  "grade": 3,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 241",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   }
+  ]
+ },
+ {
+  "id": "p0302",
+  "title": "Las tablas del seis y del siete",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "multiplicación",
+   "tablas del seis",
+   "tablas del siete",
+   "filas",
+   "arreglo rectangular",
+   "descomponer"
+  ],
+  "zone": "C",
+  "intro": "Separa las siete filas de un arreglo en dos grupos. Así puedes calcular un producto que aún no recuerdas.",
+  "task": "¿Cómo calcularías 7 por 9 separando cinco filas y dos más?",
+  "answer": "En cinco filas de nueve hay 45 puntos. En las otras dos hay 18. Junta 45 + 18 para obtener 63.",
+  "cover": 4,
+  "frames": [
+   [
+    "Una fila de ocho",
+    "Cada punto representa una cuenta. En esta primera fila hay ocho cuentas.",
+    "matrix",
+    1,
+    8
+   ],
+   [
+    "Dos filas iguales",
+    "Si una fila tiene ocho y agregamos otra igual, tenemos dieciséis cuentas. Recuerda ese resultado.",
+    "matrix",
+    2,
+    8
+   ],
+   [
+    "Cinco filas de ocho",
+    "Cada fila nueva aporta ocho. Cuenta 8, 16, 24, 32 y 40. Ya conocemos cinco veces ocho.",
+    "matrix",
+    5,
+    8
+   ],
+   [
+    "El producto por seis",
+    "Al agregar una fila verde quedan seis filas. Las cinco azules dan 40 y la verde 8. En conjunto suman 48.",
+    "matrix",
+    6,
+    8,
+    5
+   ],
+   [
+    "El producto por siete",
+    "Agregamos otra fila verde. Ahora hay cinco filas azules y dos verdes, todas de ocho puntos.",
+    "matrix",
+    7,
+    8,
+    5
+   ],
+   [
+    "Juntamos las dos partes",
+    "Las filas azules tienen 40 cuentas. Las verdes tienen 16. Al sumar se obtienen 56 cuentas.",
+    "cards",
+    "40",
+    "+",
+    "16",
+    "= 56"
+   ],
+   [
+    "Una comprobación",
+    "Si ya sabías que seis veces ocho es 48, puedes agregar ocho a ese resultado. Llegas a 56 por otro camino.",
+    "cards",
+    "48",
+    "+",
+    "8",
+    "= 56"
+   ]
+  ],
+  "grade": 3,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 241",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   }
+  ]
+ },
+ {
+  "id": "p0303",
+  "title": "Cómo leer barras con una escala",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "escala",
+   "gráficos",
+   "datos",
+   "cantidad de votos",
+   "comparar barras",
+   "frecuencia"
+  ],
+  "zone": "C",
+  "intro": "Una encuesta de práctica presenta tres frutas. Cambiaremos de grupos de cinco a cantidades exactas de votos.",
+  "task": "Si en la nueva encuesta una barra llega a seis grupos de cinco, ¿cuántos votos representa?",
+  "answer": "6 × 5 = 30. Mira siempre el valor de cada grupo antes de leer la cantidad.",
+  "cover": 3,
+  "frames": [
+   [
+    "Tenemos tres opciones",
+    "En una encuesta imaginaria cada estudiante eligió una fruta. Las barras se miden en grupos de cinco votos.",
+    "qty",
+    "Mango",
+    3,
+    "Pera",
+    4,
+    "Uva",
+    2
+   ],
+   [
+    "La unidad de la escala",
+    "Cada grupo representa cinco votos. Para saber el total, multiplica la cantidad de grupos por cinco.",
+    "cards",
+    "1 grupo",
+    "5 votos"
+   ],
+   [
+    "De grupos a votos",
+    "Mango tiene tres grupos. Pera tiene cuatro y uva dos. Calcula cada producto antes de avanzar.",
+    "cards",
+    "3 × 5",
+    "4 × 5",
+    "2 × 5"
+   ],
+   [
+    "Comparamos los votos",
+    "Las barras muestran ahora votos individuales. Hay 15 para mango, 20 para pera y 10 para uva.",
+    "qty",
+    "Mango",
+    15,
+    "Pera",
+    20,
+    "Uva",
+    10
+   ],
+   [
+    "¿Cuál tiene más?",
+    "Pera tiene la barra más larga. Son cinco votos más que mango. Calculamos la diferencia con una resta.",
+    "cards",
+    "20",
+    "−",
+    "15",
+    "= 5"
+   ],
+   [
+    "¿Cuántas personas votaron?",
+    "Cada estudiante eligió una fruta. Al sumar 15, 20 y 10 obtenemos 45 votos de 45 participantes.",
+    "cards",
+    "15",
+    "+ 20",
+    "+ 10",
+    "= 45"
+   ]
+  ],
+  "grade": 3,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 270",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=270"
+   }
+  ]
+ },
+ {
+  "id": "p0304",
+  "title": "Cómo cambia una coma el mensaje",
+  "subjects": [
+   "Comunicación"
+  ],
+  "keys": [
+   "coma",
+   "vocativo",
+   "llamado",
+   "puntuación",
+   "pedir algo"
+  ],
+  "zone": "C",
+  "intro": "Observa cómo una coma transforma una descripción en un pedido dirigido a una persona.",
+  "task": "¿Qué cambia entre «Marta canta» y «Marta, canta»?",
+  "answer": "La primera oración cuenta qué hace Marta. La segunda le pide que cante. La coma separa el nombre de la persona a quien se dirige el pedido.",
+  "cover": 2,
+  "frames": [
+   [
+    "Imagina el patio de una escuela",
+    "La profesora describe lo que ve en el patio. Lee esta oración y piensa qué está haciendo Leo.",
+    "label",
+    "Leo salta."
+   ],
+   [
+    "Una acción",
+    "La palabra Leo identifica al niño que está saltando. La profesora cuenta lo que ocurre.",
+    "cards",
+    "Leo",
+    "salta."
+   ],
+   [
+    "Ahora escucha un pedido",
+    "Aquí la profesora se dirige al niño. La coma separa su nombre del pedido.",
+    "label",
+    "Leo, salta."
+   ],
+   [
+    "Cambia la posición del nombre",
+    "Puedes decir el pedido primero y después el nombre. La coma sigue separando a la persona a quien hablas.",
+    "label",
+    "Salta, Leo."
+   ],
+   [
+    "Una frase más larga",
+    "Paola es la persona que recibe el pedido. Al abrir el enunciado con su nombre, después de él va la coma.",
+    "label",
+    "Paola, trae el mapa."
+   ],
+   [
+    "Vuelve a leer",
+    "¿En cuál de estas dos oraciones se le pide algo a Jorge? Fíjate en el signo después de su nombre.",
+    "cards",
+    "Jorge canta.",
+    "Jorge, canta."
+   ],
+   [
+    "Encuentra la diferencia",
+    "La oración con coma separa el nombre de Jorge del pedido. Léela imaginando que se lo dices a él.",
+    "label",
+    "Jorge, canta."
+   ]
+  ],
+  "grade": 3,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 177",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=177"
+   }
+  ]
+ },
+ {
+  "id": "p0305",
+  "title": "Elegir una pista para leer",
+  "subjects": [
+   "Comunicación"
+  ],
+  "keys": [
+   "pistas del texto",
+   "inferir",
+   "deducir",
+   "información implícita",
+   "lectura",
+   "personajes"
+  ],
+  "zone": "C",
+  "intro": "Un cuento breve no siempre explica todo. Reúne indicios para proponer una interpretación razonable.",
+  "task": "Si al entrar al aula Nati deja un paraguas mojado en la puerta, ¿qué hipótesis puedes proponer? ¿Hay otras posibilidades?",
+  "answer": "Es posible que haya llovido. El paraguas mojado apoya esa idea. También pudo mojarse de otra manera, así que conviene buscar otra pista.",
+  "cover": 1,
+  "frames": [
+   [
+    "Lee la primera parte",
+    "Al amanecer, Mila miró el patio. Vio pequeñas huellas que cruzaban la tierra húmeda.",
+    "label",
+    "¿Quién pasó por el patio?"
+   ],
+   [
+    "Primera pista",
+    "Cada huella mostraba tres dedos hacia delante y otro hacia atrás. ¿A qué tipo de animal podría corresponder?",
+    "cards",
+    "3 delante",
+    "1 detrás"
+   ],
+   [
+    "Segunda pista",
+    "Al lado del último rastro, Mila encontró una pluma de color gris. Piensa qué nueva información aporta.",
+    "cards",
+    "Huellas",
+    "Pluma"
+   ],
+   [
+    "Una hipótesis",
+    "Mila piensa que pasó un ave. Los dedos de las huellas y la pluma apoyan su idea.",
+    "label",
+    "Tal vez pasó un ave."
+   ],
+   [
+    "¿Hasta dónde llega la evidencia?",
+    "La pluma es gris, pero solo con estas pistas no podemos identificar con certeza la especie ni la hora en que pasó.",
+    "cards",
+    "Pistas",
+    "Hipótesis",
+    "Duda"
+   ],
+   [
+    "Una pregunta para seguir",
+    "¿Qué observarías a distancia para averiguar si el ave vuelve al patio? Explica cómo cambiaría tu interpretación.",
+    "label",
+    "¿Qué prueba buscarías?"
+   ]
+  ],
+  "grade": 3,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 167",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=167"
+   }
+  ]
+ },
+ {
+  "id": "p0306",
+  "title": "Temperaturas en Lima Oeste",
+  "subjects": [
+   "Ciencia y Tecnología"
+  ],
+  "keys": [
+   "temperatura",
+   "Lima Oeste",
+   "estación meteorológica",
+   "clima",
+   "meses más cálidos",
+   "SENAMHI"
+  ],
+  "zone": "C",
+  "intro": "Compara dos meses usando datos de temperatura máxima media publicados por el SENAMHI para Lima Oeste.",
+  "task": "En la misma tabla, marzo registra 26 °C y julio 18,7 °C de máxima media. ¿Qué mes presenta el valor mayor?",
+  "answer": "Marzo. En esa columna 26 es mayor que 18,7. Son valores de referencia para Lima Oeste, no pronósticos diarios.",
+  "cover": 2,
+  "frames": [
+   [
+    "Elige una zona y una medida",
+    "Usamos una sola zona, Lima Oeste. Comparamos la temperatura máxima media en grados Celsius.",
+    "cards",
+    "Lima Oeste",
+    "Máxima media",
+    "°C"
+   ],
+   [
+    "Una temperatura de referencia",
+    "La tabla del SENAMHI muestra 26,5 grados para febrero. Es un promedio de máximas, no la medida de un día concreto.",
+    "qty",
+    "Febrero",
+    "26.5"
+   ],
+   [
+    "Comparamos dos meses",
+    "Agosto registra 18,4 grados. Su barra es más corta. Los dos datos corresponden a la misma columna.",
+    "qty",
+    "Febrero",
+    "26.5",
+    "Agosto",
+    "18.4"
+   ],
+   [
+    "Otro par de meses",
+    "Observa marzo y julio. En marzo la máxima media es de 26 grados y en julio de 18,7 grados.",
+    "qty",
+    "Marzo",
+    26,
+    "Julio",
+    "18.7"
+   ],
+   [
+    "¿Qué mes tiene mayor valor?",
+    "Entre estos cuatro meses, el valor mayor corresponde a febrero. No hemos descrito a todas las localidades del Perú.",
+    "qty",
+    "Febrero",
+    "26.5",
+    "Marzo",
+    26,
+    "Julio",
+    "18.7",
+    "Agosto",
+    "18.4"
+   ],
+   [
+    "Promedio y pronóstico",
+    "La tabla resume lo habitual en cada mes. Para planear una salida mañana, consulta con un adulto el pronóstico actualizado de tu localidad.",
+    "cards",
+    "Referencia",
+    "Pronóstico"
+   ]
+  ],
+  "grade": 3,
+  "sources": [
+   {
+    "name": "Material de consulta",
+    "url": "https://www.senamhi.gob.pe/?p=pronostico-detalle"
+   }
+  ]
+ },
+ {
+  "id": "p0307",
+  "title": "La ruta del aire y del oxígeno",
+  "subjects": [
+   "Ciencia y Tecnología"
+  ],
+  "keys": [
+   "vías respiratorias",
+   "aire",
+   "oxígeno",
+   "pulmones",
+   "alvéolos",
+   "capilares",
+   "órganos y sistemas"
+  ],
+  "zone": "C",
+  "intro": "Sigue el camino del aire y descubre cómo el oxígeno se incorpora a la sangre y llega a los tejidos.",
+  "task": "Una compañera dice que el aire llega al estómago para que el cuerpo reciba oxígeno. ¿Qué le explicarías?",
+  "answer": "El aire recorre las vías respiratorias hasta los pulmones. En los alvéolos parte del oxígeno pasa a la sangre. El estómago participa en la digestión.",
+  "cover": 2,
+  "frames": [
+   [
+    "Un recorrido que empieza al respirar",
+    "Imagina una bocanada de aire. Entra por la nariz o la boca, recorre las vías respiratorias y llega a la tráquea.",
+    "svg",
+    "g03ctc05"
+   ],
+   [
+    "Dos ramas principales",
+    "La tráquea se divide en dos bronquios principales. Uno conduce aire hacia cada pulmón.",
+    "cards",
+    "Tráquea",
+    "Dos bronquios"
+   ],
+   [
+    "Los pulmones",
+    "En el interior de los pulmones los conductos se vuelven cada vez más pequeños. Al final hay pequeños sacos llamados alvéolos.",
+    "svg",
+    "g03ctc06"
+   ],
+   [
+    "El intercambio",
+    "Cerca de los alvéolos hay capilares. Parte del oxígeno del aire cruza hacia la sangre a través de paredes muy delgadas.",
+    "cards",
+    "Alvéolos",
+    "Oxígeno",
+    "Sangre"
+   ],
+   [
+    "Un recorrido por todo el cuerpo",
+    "El corazón impulsa la sangre. Por los vasos sanguíneos el oxígeno llega a los tejidos de distintas partes del cuerpo.",
+    "svg",
+    "g03ctc07"
+   ],
+   [
+    "Dos sistemas trabajan juntos",
+    "Un sistema permite el intercambio de gases. El otro transporta la sangre. Juntos ayudan a que el oxígeno llegue a los tejidos.",
+    "cards",
+    "Respiración",
+    "Circulación"
+   ]
+  ],
+  "grade": 3,
+  "sources": [
+   {
+    "name": "Material de consulta",
+    "url": "https://kidshealth.org/es/kids/lungs.html"
+   }
+  ]
+ }
+]

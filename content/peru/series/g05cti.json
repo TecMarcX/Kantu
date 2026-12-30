@@ -1,0 +1,3552 @@
+[
+  {
+    "id": "g05cti01",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Fuerza y movimiento en modelos",
+    "title": "¿Qué superficie detiene antes al bloque?",
+    "intro": "Determina si se puede atribuir una diferencia de recorrido a la superficie usando los datos de un modelo horizontal.",
+    "sections": [
+      {
+        "title": "Una hipótesis medible",
+        "text": "En una simulación, un bloque empieza a deslizarse con la misma rapidez en dos pistas. Después del inicio nadie lo empuja. El rozamiento se opone al deslizamiento. La hipótesis es que el bloque recorrerá menos centímetros en la superficie de mayor rozamiento."
+      },
+      {
+        "title": "Comparar intentos equivalentes",
+        "text": "Se mantienen el bloque, la inclinación horizontal y la rapidez inicial. Se cambia solo la superficie. Una regla del modelo mide desde la misma marca inicial hasta la posición final del mismo borde del bloque."
+      }
+    ],
+    "problem": "En la pista lisa se registran 80, 82 y 78 cm. En la de mayor rozamiento, 48, 51 y 51 cm. ¿Qué indican las repeticiones?",
+    "steps": [
+      "Suma los recorridos de la pista lisa y divide entre tres. 240 ÷ 3 = 80 cm.",
+      "Calcula la media de la otra pista. 150 ÷ 3 = 50 cm.",
+      "Compara los intervalos observados. Hasta el mayor recorrido de la segunda pista, 51 cm, es menor que 78 cm."
+    ],
+    "answer": "En estas pruebas el bloque recorrió en promedio treinta centímetros menos con mayor rozamiento. Las tres repeticiones apoyan la hipótesis para las condiciones del modelo.",
+    "research": "Dibuja una recta de 0 a 90 cm en escala reducida. Marca las seis distancias usando dos formas distintas y señala el espacio que separa los grupos.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Propón dos superficies virtuales, un bloque y tres distancias por superficie. Pídeme comprobar si la rapidez de inicio está controlada y comparar los recorridos. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué cambio impediría separar el efecto de la superficie?",
+      "options": [
+        "Iniciar la segunda pista con menor rapidez.",
+        "Repetir tres veces cada condición.",
+        "Usar el mismo borde del bloque para leer la regla."
+      ],
+      "correct": 0,
+      "explanation": "Si la rapidez inicial también cambia, un recorrido menor podría deberse a esa diferencia."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos centímetros separan el recorrido más corto de la pista lisa del más largo de la otra?",
+        "answers": [
+          "27"
+        ],
+        "hint": "Compara 78 cm con 51 cm.",
+        "explanation": "78 − 51 = 27 cm. Los intervalos observados quedan separados."
+      },
+      {
+        "type": "choice",
+        "hint": "La media resume tres intentos que no son idénticos.",
+        "q": "¿Qué predicción está mejor respaldada si repetimos en las mismas condiciones?",
+        "options": [
+          "La próxima diferencia será obligatoriamente de 30 cm.",
+          "Todos los intentos darán exactamente 50 cm.",
+          "Se espera un recorrido menor en la pista de mayor rozamiento."
+        ],
+        "correct": 2,
+        "explanation": "El patrón observado permite anticipar una tendencia. No fija de antemano cada medida."
+      }
+    ],
+    "diagram": {
+      "title": "Deslizamiento simulado",
+      "items": [
+        {
+          "label": "Pista",
+          "detail": "Cambia la superficie"
+        },
+        {
+          "label": "Regla",
+          "detail": "Desde el mismo borde"
+        },
+        {
+          "label": "Pruebas",
+          "detail": "Tres por pista"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Fuerzas y Movimiento",
+        "url": "https://phet.colorado.edu/es/simulations/forces-and-motion-basics"
+      }
+    ],
+    "icono": "🛞",
+    "iconos": [
+      "🟦",
+      "📏",
+      "🔁"
+    ],
+    "table": {
+      "caption": "Distancias simuladas en centímetros",
+      "headers": [
+        "Intento",
+        "Lisa (cm)",
+        "Más roce (cm)"
+      ],
+      "rows": [
+        [
+          "1",
+          "80",
+          "48"
+        ],
+        [
+          "2",
+          "82",
+          "51"
+        ],
+        [
+          "3",
+          "78",
+          "51"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti02",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Fuerza y movimiento en modelos",
+    "title": "Dos fuerzas opuestas y un bloque en reposo",
+    "intro": "Selecciona pares de pruebas que permitan explicar hacia qué lado empieza a moverse un bloque virtual.",
+    "sections": [
+      {
+        "title": "Una comparación con dirección",
+        "text": "En un modelo sin rozamiento, el bloque comienza en reposo. Dos fuerzas horizontales actúan en sentidos opuestos. Se expresan en newtons, cuya abreviatura es N. Si se compensan, el bloque que estaba quieto sigue quieto."
+      },
+      {
+        "title": "Hacer una predicción",
+        "text": "Para predecir el sentido de inicio, compara ambas cantidades. La diferencia indica la magnitud de la fuerza resultante. Una diferencia de 3 N hacia la derecha y otra de 3 N hacia la izquierda tienen sentidos distintos."
+      }
+    ],
+    "problem": "En A se aplican 6 N a la izquierda y 6 N a la derecha. En B son 6 y 9 N. En C son 9 y 6 N. ¿Qué comparación aísla el aumento de la fuerza derecha?",
+    "steps": [
+      "Compara A con B. La fuerza izquierda se mantiene en 6 N.",
+      "En A, 6 − 6 = 0 N. En B, 9 − 6 = 3 N hacia la derecha.",
+      "Revisa C. Allí cambia la fuerza izquierda respecto de A, lo que permite estudiar otro cambio."
+    ],
+    "answer": "A y B aíslan el aumento de la derecha. El bloque pasa de permanecer quieto a comenzar a moverse hacia ese lado.",
+    "research": "Dibuja las fuerzas como flechas, con un cuadrito por cada 3 N. En cada par tacha longitudes iguales y compara qué parte queda.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Dame una tabla de dos fuerzas horizontales opuestas sobre un bloque virtual inicialmente en reposo y sin rozamiento. Pide escoger pruebas que cambien solo una fuerza. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué predice el modelo para C al comenzar?",
+      "options": [
+        "Movimiento hacia la derecha.",
+        "Permanecerá quieto.",
+        "Movimiento hacia la izquierda."
+      ],
+      "correct": 2,
+      "explanation": "Los 9 N hacia la izquierda superan a los 6 N hacia la derecha. Queda una resultante hacia la izquierda."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con 7 N hacia la izquierda y 12 N hacia la derecha, ¿cuántos newtons mide la fuerza resultante?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Las dos fuerzas tienen sentidos opuestos.",
+        "explanation": "12 − 7 = 5 N. El sentido es hacia la derecha."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara cuál fuerza es la mayor en B y en C.",
+        "q": "¿Qué dato falta si solo informamos «la diferencia fue de 3 N» para B y C?",
+        "options": [
+          "La unidad de fuerza.",
+          "La cantidad de fuerzas comparadas en cada prueba de la tabla.",
+          "El sentido de la fuerza resultante."
+        ],
+        "correct": 2,
+        "explanation": "La misma diferencia puede apuntar a lados opuestos según cuál sea la fuerza mayor."
+      }
+    ],
+    "diagram": {
+      "title": "Comparar dos sentidos",
+      "items": [
+        {
+          "label": "Izquierda",
+          "detail": "6 N en A y B"
+        },
+        {
+          "label": "Bloque",
+          "detail": "Parte en reposo"
+        },
+        {
+          "label": "Derecha",
+          "detail": "De 6 a 9 N"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Fuerzas y Movimiento",
+        "url": "https://phet.colorado.edu/es/simulations/forces-and-motion-basics"
+      }
+    ],
+    "icono": "↔️",
+    "iconos": [
+      "⬅️",
+      "📦",
+      "➡️"
+    ],
+    "table": {
+      "caption": "Fuerzas simuladas sobre el mismo bloque",
+      "headers": [
+        "Caso",
+        "Izquierda (N)",
+        "Derecha (N)"
+      ],
+      "rows": [
+        [
+          "A",
+          "6",
+          "6"
+        ],
+        [
+          "B",
+          "6",
+          "9"
+        ],
+        [
+          "C",
+          "9",
+          "6"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti03",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Fuerza y movimiento en modelos",
+    "title": "Dos explicaciones para un cambio de rapidez",
+    "intro": "Separa los efectos de la masa y del empuje al elegir qué datos de una simulación son comparables.",
+    "sections": [
+      {
+        "title": "Un resultado que tiene dos posibles causas",
+        "text": "Una caja virtual parte del reposo sobre una superficie sin rozamiento. La rapidez final puede depender de su masa y de la fuerza aplicada. En todos los casos se empuja durante 2 segundos. La rapidez se mide en metros por segundo, escritos m/s."
+      },
+      {
+        "title": "Elegir una pareja adecuada",
+        "text": "Para investigar la masa, busca dos filas con la misma fuerza y distinta masa. Para investigar la fuerza, conserva la masa. En los dos casos mantén iguales la duración y el inicio en reposo."
+      }
+    ],
+    "problem": "En A, 2 kg con 4 N llegan a 4 m/s. En B, 4 kg con 4 N llegan a 2 m/s. En C, 4 kg con 8 N llegan a 4 m/s. ¿Qué indica A frente a B y por qué A frente a C no basta?",
+    "steps": [
+      "Revisa A y B. La fuerza es 4 N en ambos y la masa aumenta de 2 a 4 kg.",
+      "La rapidez final baja de 4 a 2 m/s al duplicar la masa en esta prueba.",
+      "En A y C cambian a la vez la masa y la fuerza, aunque la rapidez final sea la misma."
+    ],
+    "answer": "A y B apoyan que la caja de mayor masa gana menos rapidez bajo el mismo empuje y tiempo. A y C no permiten estudiar por separado la masa.",
+    "research": "En la tabla, encierra la pareja que permite estudiar la fuerza. Dibuja una barra por rapidez final y explica qué se mantuvo igual.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Construye tres ensayos simulados de cajas en reposo inicial sin rozamiento, con dos masas y dos empujes. Pídeme separar las dos comparaciones útiles. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué filas permiten investigar el efecto de duplicar la fuerza sin cambiar la masa?",
+      "options": [
+        "A y B.",
+        "A y C.",
+        "B y C."
+      ],
+      "correct": 2,
+      "explanation": "En B y C la masa es 4 kg y el empuje cambia de 4 a 8 N."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿En cuántos metros por segundo aumenta la rapidez final de B a C?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Compara las últimas cifras de las filas con masa de 4 kg.",
+        "explanation": "La rapidez pasa de 2 a 4 m/s. El aumento es de 2 m/s."
+      },
+      {
+        "type": "choice",
+        "hint": "Recuerda el tiempo de B.",
+        "q": "Si C hubiese durado cuatro segundos, ¿qué dificultad surgiría al compararla con B?",
+        "options": [
+          "Cambiarían la duración y la fuerza.",
+          "Ambas cajas partirían necesariamente en movimiento.",
+          "Cambiaría únicamente la masa."
+        ],
+        "correct": 0,
+        "explanation": "Comparar tiempos distintos impediría atribuir el aumento solo al empuje."
+      }
+    ],
+    "diagram": {
+      "title": "Cambiar un solo factor",
+      "items": [
+        {
+          "label": "Masa",
+          "detail": "Dos valores posibles"
+        },
+        {
+          "label": "Tiempo",
+          "detail": "Siempre 2 segundos"
+        },
+        {
+          "label": "Rapidez",
+          "detail": "Se mide al final"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Fuerzas y Movimiento",
+        "url": "https://phet.colorado.edu/es/simulations/forces-and-motion-basics"
+      }
+    ],
+    "icono": "📦",
+    "iconos": [
+      "🧱",
+      "⏱️",
+      "📈"
+    ],
+    "table": {
+      "caption": "Modelo ideal con empuje de dos segundos",
+      "headers": [
+        "Caso",
+        "Masa (kg)",
+        "Fuerza (N)",
+        "Rapidez (m/s)"
+      ],
+      "rows": [
+        [
+          "A",
+          "2",
+          "4",
+          "4"
+        ],
+        [
+          "B",
+          "4",
+          "4",
+          "2"
+        ],
+        [
+          "C",
+          "4",
+          "8",
+          "4"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti04",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Fuerza y movimiento en modelos",
+    "title": "La altura que se recupera al subir por otra pendiente",
+    "intro": "Contrasta el comportamiento de una pista virtual ideal con el de otra donde hay rozamiento.",
+    "sections": [
+      {
+        "title": "Una pista con dos lados",
+        "text": "En el dibujo de una pista en forma de U, un objeto se suelta en reposo a 6 metros sobre el punto más bajo. Al descender gana rapidez. Luego sube por el otro lado. Se registra solo la mayor altura alcanzada en la primera subida."
+      },
+      {
+        "title": "Explicar una diferencia",
+        "text": "Sin rozamiento ni otras pérdidas, el modelo permite volver a la altura inicial. Con rozamiento una parte de la energía del movimiento se transforma en energía térmica. La altura recuperada puede ser menor sin que desaparezca la energía total."
+      }
+    ],
+    "problem": "En la simulación sin roce la primera subida llega a 6 m. Con roce suave llega a 5 m y con roce mayor a 3 m. ¿Qué observación apoya la explicación?",
+    "steps": [
+      "Usa una misma referencia de altura para las tres pistas.",
+      "Resta cada altura final de los 6 m iniciales. Las diferencias son 0, 1 y 3 m.",
+      "Compara el orden de las diferencias con el aumento del rozamiento."
+    ],
+    "answer": "A mayor roce en estas pruebas se recuperó menos altura. Para estudiar adónde fue la energía sería útil consultar también el indicador de energía térmica del modelo.",
+    "research": "En papel, traza tres pistas iguales y marca las alturas iniciales y finales. Explica por qué una diferencia en metros no es una medida de energía.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Presenta una pista virtual en U con tres niveles de rozamiento y una misma altura de salida. Pídeme interpretar los datos y distinguir una altura observada de una explicación sobre energía. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué registro complementaría mejor la hipótesis de transformación de energía?",
+      "options": [
+        "El color de la pista.",
+        "La energía térmica indicada por el simulador.",
+        "El nombre dado a la pendiente de salida."
+      ],
+      "correct": 1,
+      "explanation": "Una medida de energía térmica se relaciona directamente con la explicación propuesta para el efecto del rozamiento."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos metros más alto termina la primera subida con roce suave que con roce mayor?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Compara los dos valores finales con roce.",
+        "explanation": "5 − 3 = 2 metros de diferencia entre las subidas."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa en la energía disponible al inicio.",
+        "q": "¿Qué comparación dejaría una duda sobre la causa?",
+        "options": [
+          "Leer siempre la primera subida.",
+          "Cambiar la altura de salida al mismo tiempo que el roce.",
+          "Conservar la pista y la masa."
+        ],
+        "correct": 1,
+        "explanation": "Otra altura de salida también modifica el resultado. No se podría aislar el efecto del roce."
+      }
+    ],
+    "diagram": {
+      "title": "Primera subida",
+      "items": [
+        {
+          "label": "Altura",
+          "detail": "Inicio en 6 m"
+        },
+        {
+          "label": "Subida",
+          "detail": "Termina en 6, 5 o 3 m"
+        },
+        {
+          "label": "Modelo",
+          "detail": "Ajuste del roce"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Energía en la pista de patinaje",
+        "url": "https://phet.colorado.edu/es/simulations/energy-skate-park-basics"
+      }
+    ],
+    "icono": "🛹",
+    "iconos": [
+      "🏔️",
+      "📉",
+      "⚙️"
+    ],
+    "table": {
+      "caption": "Alturas de una pista virtual",
+      "headers": [
+        "Rozamiento",
+        "Inicio (m)",
+        "Primera subida (m)"
+      ],
+      "rows": [
+        [
+          "Ninguno",
+          "6",
+          "6"
+        ],
+        [
+          "Suave",
+          "6",
+          "5"
+        ],
+        [
+          "Mayor",
+          "6",
+          "3"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti05",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Fuerza y movimiento en modelos",
+    "title": "El equilibrio depende de dónde se coloca la masa",
+    "intro": "Explora con un balancín virtual si una masa pequeña puede equilibrar otra mayor.",
+    "sections": [
+      {
+        "title": "Una hipótesis sobre la posición",
+        "text": "En el modelo la barra está equilibrada sin cargas. A la izquierda hay una masa fija de 4 kg a 2 marcas del apoyo. A la derecha se coloca una masa de 2 kg. Todas las marcas están a igual distancia. La pregunta es si alejar la masa derecha puede compensar su menor valor."
+      },
+      {
+        "title": "Poner a prueba una regla",
+        "text": "Para esta barra ideal comparamos masa por cantidad de marcas a cada lado. A la izquierda el producto es 4 × 2 = 8. La barra queda equilibrada al igualarse los dos productos. La regla supone el mismo modo de medir las distancias desde el apoyo."
+      }
+    ],
+    "problem": "La masa derecha se sitúa a 2, 4 y 5 marcas. ¿En qué posición se equilibra y qué resultado esperarías en las otras dos?",
+    "steps": [
+      "Con dos marcas a la derecha, 2 × 2 = 4. El producto izquierdo es mayor.",
+      "Con cuatro marcas, 2 × 4 = 8, igual al producto izquierdo.",
+      "Con cinco marcas, 2 × 5 = 10. El producto derecho es mayor."
+    ],
+    "answer": "Se equilibra a cuatro marcas. Antes, a dos, baja el lado izquierdo. A cinco baja el derecho. La posición importa junto con la masa.",
+    "research": "Dibuja otra barra en papel con 3 kg a dos marcas en un lado. Encuentra dos combinaciones de masa y distancia que la equilibren en el modelo.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Dibuja con palabras una barra ideal equilibrada sin cargas. Da una masa fija a un lado y tres posiciones para una masa menor al otro. Pídeme predecir y contrastar. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué se cambia entre las tres pruebas de la tabla?",
+      "options": [
+        "La masa colocada a la izquierda.",
+        "La separación entre las marcas de la barra.",
+        "La distancia desde la masa derecha hasta el apoyo."
+      ],
+      "correct": 2,
+      "explanation": "La masa derecha siempre es 2 kg. Lo que varía es su ubicación."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si la masa derecha fuera de 1 kg, ¿a cuántas marcas del apoyo equilibraría a la izquierda original en una barra suficientemente larga?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Busca un producto igual a 4 × 2.",
+        "explanation": "Para obtener ocho con una masa de uno, se necesitan ocho marcas."
+      },
+      {
+        "type": "choice",
+        "hint": "La regla usa distancias medidas con el mismo patrón.",
+        "q": "Si las marcas de la derecha se dibujan al doble de distancia entre sí, ¿qué conviene hacer?",
+        "options": [
+          "Cambiar solo el nombre de los lados.",
+          "Medir ambos lados en una misma unidad de longitud.",
+          "Contar las marcas como si siguieran siendo iguales."
+        ],
+        "correct": 1,
+        "explanation": "Un número igual de marcas puede indicar distancias distintas. Se necesita una misma unidad para comparar."
+      }
+    ],
+    "diagram": {
+      "title": "Dos lados de una barra",
+      "items": [
+        {
+          "label": "Izquierda",
+          "detail": "4 kg a 2 marcas"
+        },
+        {
+          "label": "Apoyo",
+          "detail": "Desde aquí se mide"
+        },
+        {
+          "label": "Derecha",
+          "detail": "2 kg a 4 marcas"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Ley de equilibrio",
+        "url": "https://phet.colorado.edu/es/simulations/balancing-act"
+      }
+    ],
+    "icono": "⚖️",
+    "iconos": [
+      "🟦",
+      "📏",
+      "🟧"
+    ],
+    "table": {
+      "caption": "Resultados de un balancín simulado",
+      "headers": [
+        "Prueba",
+        "Distancia derecha en marcas",
+        "Resultado"
+      ],
+      "rows": [
+        [
+          "A",
+          "2",
+          "Baja la izquierda"
+        ],
+        [
+          "B",
+          "4",
+          "Equilibrio"
+        ],
+        [
+          "C",
+          "5",
+          "Baja la derecha"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti06",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Oscilaciones, medidas y ondas",
+    "title": "Medir diez oscilaciones para estimar una",
+    "intro": "Diseña una medición de tiempo que reduzca el efecto de iniciar o detener tarde el cronómetro virtual.",
+    "sections": [
+      {
+        "title": "Definir una oscilación",
+        "text": "En la pantalla se ve un péndulo que va de un extremo al otro y regresa. Una oscilación completa empieza en el extremo izquierdo y termina cuando el péndulo regresa allí por primera vez. Ese tiempo se llama periodo."
+      },
+      {
+        "title": "Elegir cuántas repeticiones cronometrar",
+        "text": "Una pequeña demora al pulsar el botón afecta más al tiempo de una sola oscilación. Si se miden diez seguidas y se divide el tiempo entre diez, el efecto de esa demora se reparte. Se conserva el mismo péndulo y el mismo punto de partida."
+      }
+    ],
+    "problem": "Tres pruebas de diez oscilaciones duraron 19, 20 y 21 segundos. ¿Cómo estimarías el periodo usando todos los datos?",
+    "steps": [
+      "Cuenta las oscilaciones cronometradas. 3 × 10 = 30.",
+      "Suma los tiempos. 19 + 20 + 21 = 60 segundos.",
+      "Divide el tiempo total entre los treinta recorridos completos. 60 ÷ 30 = 2."
+    ],
+    "answer": "El periodo estimado es de dos segundos. Las diferencias pequeñas entre registros muestran que la lectura del cronómetro merece atención.",
+    "research": "Traza un recorrido de ida y vuelta en una hoja. Señala el inicio y el regreso. Después compara qué pasaría si contaras cada llegada al otro extremo como un ciclo completo.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Dame tres tiempos simulados para diez oscilaciones de un péndulo. Pídeme definir el movimiento completo, sumar los tiempos y evaluar cómo influye la lectura del cronómetro. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué debe mantenerse igual para comparar los tres registros?",
+      "options": [
+        "La forma de decidir cuándo termina una oscilación.",
+        "La cifra final del cronómetro aunque cambie la lectura.",
+        "El orden de los nombres de quienes leerán la tabla."
+      ],
+      "correct": 0,
+      "explanation": "Contar un ciclo completo con el mismo criterio permite que diez oscilaciones signifiquen lo mismo en cada prueba."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si en un registro de diez oscilaciones se añade por error un segundo al tiempo, ¿cuántos segundos de más resultan por oscilación al dividir?",
+        "answers": [
+          "0.1"
+        ],
+        "hint": "Reparte un segundo entre diez ciclos.",
+        "explanation": "1 ÷ 10 = 0,1 segundos añadidos a la estimación de cada ciclo."
+      },
+      {
+        "type": "choice",
+        "hint": "Una definición equivocada sigue equivocada al repetirla.",
+        "q": "¿Qué error no se resuelve por medir muchos ciclos si se repite siempre?",
+        "options": [
+          "Contar media oscilación como si fuera una entera.",
+          "Observar desde la misma marca de referencia.",
+          "Sumar los tiempos de todas las pruebas."
+        ],
+        "correct": 0,
+        "explanation": "Si se cuentan medios recorridos se calcula otro tiempo, aunque se repita muchas veces."
+      }
+    ],
+    "diagram": {
+      "title": "Una vuelta completa",
+      "items": [
+        {
+          "label": "Ciclo",
+          "detail": "Ida y regreso"
+        },
+        {
+          "label": "Cuenta",
+          "detail": "30 oscilaciones"
+        },
+        {
+          "label": "Periodo",
+          "detail": "2 segundos"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Laboratorio de péndulo",
+        "url": "https://phet.colorado.edu/es/simulations/pendulum-lab"
+      }
+    ],
+    "icono": "⏱️",
+    "iconos": [
+      "🔁",
+      "🧮",
+      "📏"
+    ],
+    "table": {
+      "caption": "Cronómetro virtual de tres pruebas",
+      "headers": [
+        "Prueba",
+        "Oscilaciones",
+        "Tiempo (s)"
+      ],
+      "rows": [
+        [
+          "1",
+          "10",
+          "19"
+        ],
+        [
+          "2",
+          "10",
+          "20"
+        ],
+        [
+          "3",
+          "10",
+          "21"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti07",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Oscilaciones, medidas y ondas",
+    "title": "¿Influye más la longitud o la masa del péndulo?",
+    "intro": "Examina cuatro combinaciones para estudiar dos posibles causas sin cambiarlas a la vez en cada comparación.",
+    "sections": [
+      {
+        "title": "El plan de cuatro filas",
+        "text": "En la simulación se usan dos longitudes y dos masas. Se mantiene pequeño e igual el ángulo de inicio, se conserva la gravedad y se ignora el rozamiento. En cada fila se mide el tiempo de diez oscilaciones completas."
+      },
+      {
+        "title": "Dos maneras de agrupar",
+        "text": "Compara primero filas de la misma longitud y masas diferentes. Luego compara filas de la misma masa y distinta longitud. Si el patrón se repite con las dos masas habrá más apoyo para la relación propuesta."
+      }
+    ],
+    "problem": "Con 25 cm ambas masas dan 10 segundos para diez ciclos. Con 100 cm ambas dan 20 segundos. ¿Qué variable se relaciona con la diferencia observada?",
+    "steps": [
+      "Compara A con B y C con D. Al cambiar la masa, el registro se mantiene en cada pareja.",
+      "Contrasta A con C y B con D. En ambas parejas aumenta la longitud de 25 a 100 cm.",
+      "Comprueba que el tiempo de diez ciclos pasa de 10 a 20 s en las dos comparaciones de longitud."
+    ],
+    "answer": "En este péndulo ideal, la mayor longitud se asocia con un periodo mayor. Al cambiar solo la masa entre los dos valores probados no se observa diferencia con esta precisión.",
+    "research": "Reorganiza la tabla con las longitudes como filas y las masas como columnas. Explica qué comparación se lee ahora de izquierda a derecha.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Presenta cuatro ensayos simulados de un péndulo ideal a dos longitudes y dos masas, con igual ángulo pequeño. Pide que compare parejas para separar los dos efectos. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué pareja mantiene la masa de 1 kg y cambia solo la longitud?",
+      "options": [
+        "A y C.",
+        "A y B.",
+        "B y C."
+      ],
+      "correct": 0,
+      "explanation": "A y C usan 1 kg y se distinguen por la longitud del péndulo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En las pruebas con 100 cm, ¿cuántos segundos corresponden a una oscilación según la tabla?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Reparte el tiempo de diez oscilaciones.",
+        "explanation": "20 segundos entre diez oscilaciones dan dos segundos por ciclo."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara cuánto cambió realmente la longitud.",
+        "q": "¿Qué afirmación va más allá de los datos?",
+        "options": [
+          "Con cada masa probada, el péndulo largo tardó más.",
+          "En A y B el tiempo registrado coincide.",
+          "Al duplicar la longitud de cualquier péndulo se duplicará siempre el periodo."
+        ],
+        "correct": 2,
+        "explanation": "La longitud se multiplicó por cuatro y el tiempo por dos. No se estudió toda longitud ni un cambio al doble."
+      }
+    ],
+    "diagram": {
+      "title": "Dos factores, cuatro pruebas",
+      "items": [
+        {
+          "label": "Longitud",
+          "detail": "25 y 100 cm"
+        },
+        {
+          "label": "Masa",
+          "detail": "1 y 2 kg"
+        },
+        {
+          "label": "Comparación",
+          "detail": "Una diferencia por vez"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Laboratorio de péndulo",
+        "url": "https://phet.colorado.edu/es/simulations/pendulum-lab"
+      }
+    ],
+    "icono": "🕰️",
+    "iconos": [
+      "📐",
+      "⚖️",
+      "🔍"
+    ],
+    "table": {
+      "caption": "Datos redondeados de un modelo ideal",
+      "headers": [
+        "Caso",
+        "Masa (kg)",
+        "Longitud (cm)",
+        "10 ciclos (s)"
+      ],
+      "rows": [
+        [
+          "A",
+          "1",
+          "25",
+          "10"
+        ],
+        [
+          "B",
+          "2",
+          "25",
+          "10"
+        ],
+        [
+          "C",
+          "1",
+          "100",
+          "20"
+        ],
+        [
+          "D",
+          "2",
+          "100",
+          "20"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti08",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Oscilaciones, medidas y ondas",
+    "title": "La longitud del resorte y lo que se estira",
+    "intro": "Construye una columna nueva al distinguir una lectura directa del cambio respecto del estado inicial.",
+    "sections": [
+      {
+        "title": "Antes de añadir una carga",
+        "text": "En una animación de un resorte virtual, la distancia entre sus extremos sin carga es de 12 cm. Con masas de 50, 100 y 150 gramos se registran longitudes de 14, 16 y 18 cm una vez que deja de oscilar."
+      },
+      {
+        "title": "Medir un cambio",
+        "text": "El alargamiento se obtiene restando la longitud sin carga a cada lectura final. Un resorte de 16 cm no necesariamente se estiró 16 cm. La diferencia entre lo que mide ahora y lo que medía originalmente responde a otra pregunta."
+      }
+    ],
+    "problem": "Si la masa añadida pasa de 50 a 100 gramos, ¿se duplican la longitud final y el alargamiento?",
+    "steps": [
+      "A 50 g, calcula 14 − 12 = 2 cm de alargamiento.",
+      "A 100 g, calcula 16 − 12 = 4 cm de alargamiento.",
+      "Compara 2 y 4, luego 14 y 16. Solo la primera pareja muestra el doble."
+    ],
+    "answer": "Se duplica el alargamiento en esas dos pruebas. La longitud final aumenta de 14 a 16 cm. Conservar la medida inicial permite distinguir los resultados.",
+    "research": "Copia la tabla y añade una columna de alargamientos. Predice qué pasaría con 200 g si el mismo patrón continuara en la simulación y marca ese dato como predicción.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Dame una tabla virtual de un resorte sin carga y con tres masas pequeñas. Pídeme calcular alargamientos y distinguir un patrón de una extrapolación. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué conviene esperar a que termine la oscilación en el modelo?",
+      "options": [
+        "La masa virtual aumenta si se espera más.",
+        "La longitud cambia mientras el extremo sigue moviéndose.",
+        "La longitud inicial desaparece al añadir una carga."
+      ],
+      "correct": 1,
+      "explanation": "Durante la oscilación se podrían registrar valores distintos según el instante. Se busca comparar posiciones finales estables."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos centímetros se alarga el resorte con 150 g en la simulación?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Compara 18 cm con la longitud sin carga.",
+        "explanation": "18 − 12 = 6 cm de alargamiento."
+      },
+      {
+        "type": "choice",
+        "hint": "Distingue lo que se leyó y lo que se calculó suponiendo que continúa el patrón.",
+        "q": "¿Cómo registrarías una longitud estimada para 200 g si no hay una lectura de esa prueba?",
+        "options": [
+          "Como un valor confirmado para todos los resortes.",
+          "Como predicción basada en el patrón observado.",
+          "Como una medición tomada con la regla."
+        ],
+        "correct": 1,
+        "explanation": "La tabla llega a 150 g. Un valor para 200 g todavía requiere comprobación."
+      }
+    ],
+    "diagram": {
+      "title": "Longitud y cambio",
+      "items": [
+        {
+          "label": "Medida inicial",
+          "detail": "12 cm"
+        },
+        {
+          "label": "Carga",
+          "detail": "100 g"
+        },
+        {
+          "label": "Diferencia",
+          "detail": "16 menos 12"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Masas y Resortes",
+        "url": "https://phet.colorado.edu/es/simulations/masses-and-springs-basics"
+      }
+    ],
+    "icono": "🌀",
+    "iconos": [
+      "📏",
+      "⚖️",
+      "📝"
+    ],
+    "table": {
+      "caption": "Resorte simulado en reposo final",
+      "headers": [
+        "Masa añadida (g)",
+        "Longitud (cm)"
+      ],
+      "rows": [
+        [
+          "0",
+          "12"
+        ],
+        [
+          "50",
+          "14"
+        ],
+        [
+          "100",
+          "16"
+        ],
+        [
+          "150",
+          "18"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti09",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Oscilaciones, medidas y ondas",
+    "title": "Cuatro crestas forman tres separaciones",
+    "intro": "Define una medida de la distancia entre repeticiones de una onda representada en papel.",
+    "sections": [
+      {
+        "title": "Una fotografía fija del modelo",
+        "text": "Una onda de agua simulada tiene partes elevadas llamadas crestas. En un mismo instante, cuatro crestas consecutivas están en las posiciones 2, 8, 14 y 20 cm de una regla horizontal. La longitud de onda es la distancia entre dos crestas vecinas en este patrón regular."
+      },
+      {
+        "title": "Contar intervalos",
+        "text": "Si se mide desde la primera hasta la cuarta cresta se abarcan tres separaciones. Dividir entre cuatro confundiría el número de puntos marcados con el número de intervalos que hay entre ellos."
+      }
+    ],
+    "problem": "El grupo propone que la longitud de onda es 4,5 cm porque dividió 18 entre 4. ¿Cómo revisarías esa conclusión?",
+    "steps": [
+      "Resta las posiciones extremas. 20 − 2 = 18 cm.",
+      "Traza tres arcos que unan las parejas consecutivas. Divide 18 entre 3 y obtén 6 cm.",
+      "Comprueba 8 − 2, 14 − 8 y 20 − 14. Las tres diferencias son 6 cm."
+    ],
+    "answer": "La separación es de seis centímetros. La propuesta de 4,5 cm empleó las cuatro posiciones en vez de los tres espacios medidos.",
+    "research": "Dibuja cinco crestas con ocho cuadritos entre vecinas. Mide desde la primera hasta la última y explica qué divisor usarías para recuperar la separación.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Propón una onda virtual con cinco crestas sobre una escala en centímetros. Pídeme detectar un error al contar intervalos y comprobar cada distancia vecina. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué característica debe tener el dibujo para que las distancias se puedan comparar directamente?",
+      "options": [
+        "Cada posición se mide desde un origen distinto sin indicarlo.",
+        "Las crestas se marcan en instantes diferentes mientras la onda avanza.",
+        "Las posiciones se leen sobre una sola escala uniforme."
+      ],
+      "correct": 2,
+      "explanation": "Una sola escala y un mismo instante permiten comparar la posición de las crestas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si el patrón continúa, ¿en qué posición de la regla, en centímetros, estaría la cresta siguiente a la de 20 cm?",
+        "answers": [
+          "26"
+        ],
+        "hint": "Suma una separación al último dato.",
+        "explanation": "20 + 6 = 26 cm. Esta posición es una predicción del patrón."
+      },
+      {
+        "type": "choice",
+        "hint": "La tabla contiene posiciones de un único instante.",
+        "q": "¿Qué dato adicional necesitaríamos para estudiar cuánto avanza una cresta en un segundo?",
+        "options": [
+          "Otra imagen del mismo modelo un segundo después.",
+          "Solo el número de crestas de la imagen inicial.",
+          "Un dibujo ampliado sin referencia de tiempo."
+        ],
+        "correct": 0,
+        "explanation": "Para estudiar el avance hay que seguir la misma cresta y conocer el tiempo entre dos posiciones."
+      }
+    ],
+    "diagram": {
+      "title": "La distancia entre vecinas",
+      "items": [
+        {
+          "label": "Crestas",
+          "detail": "Cuatro posiciones"
+        },
+        {
+          "label": "Extremos",
+          "detail": "18 cm entre ambas"
+        },
+        {
+          "label": "Arcos",
+          "detail": "Tres intervalos"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Ondas",
+        "url": "https://phet.colorado.edu/es/simulations/waves-intro"
+      }
+    ],
+    "icono": "🌊",
+    "iconos": [
+      "📍",
+      "📏",
+      "✏️"
+    ],
+    "table": {
+      "caption": "Posiciones simultáneas en un modelo de ondas",
+      "headers": [
+        "Cresta",
+        "Posición (cm)"
+      ],
+      "rows": [
+        [
+          "Primera",
+          "2"
+        ],
+        [
+          "Segunda",
+          "8"
+        ],
+        [
+          "Tercera",
+          "14"
+        ],
+        [
+          "Cuarta",
+          "20"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti10",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Oscilaciones, medidas y ondas",
+    "title": "Ondas que se repiten más rápido o suben más",
+    "intro": "Separa dos preguntas sobre una señal dibujada en una pantalla, sin producir ni escuchar sonidos.",
+    "sections": [
+      {
+        "title": "Dos características de un trazo",
+        "text": "La amplitud es la distancia desde la línea central hasta una cresta. La frecuencia indica cuántos ciclos completos ocurren en un segundo. En este gráfico virtual medimos la amplitud del trazo en cuadritos y contamos ciclos en la misma ventana de tiempo."
+      },
+      {
+        "title": "Una prueba para cada idea",
+        "text": "¿Aumentar la amplitud cambia necesariamente el número de ciclos? Para revisarlo, compara dos señales de distinta altura que ocupen el mismo tiempo. Comprueba además qué ocurre cuando cambia el número de ciclos sin modificar la altura."
+      }
+    ],
+    "problem": "En un segundo A presenta 4 ciclos y 2 cuadritos de amplitud. B presenta 4 ciclos y 5 cuadritos. C presenta 8 ciclos y 2 cuadritos. ¿Qué contradice la idea de que una señal más alta siempre se repite más rápido?",
+    "steps": [
+      "Compara A con B usando la misma duración de un segundo.",
+      "Observa que el trazo sube de 2 a 5 cuadritos y conserva los cuatro ciclos.",
+      "Contrasta A con C. En este par hay más ciclos sin cambiar la amplitud."
+    ],
+    "answer": "B es más alta que A y no tiene mayor frecuencia. Las dos características pueden variar por separado en el modelo.",
+    "research": "En papel cuadriculado dibuja dos señales inventadas con tres ciclos cada una y distintas alturas. Usa el mismo ancho para representar un segundo en ambas.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Describe tres trazos de ondas como datos en papel. Mantén el mismo segundo de observación y cambia amplitud o frecuencia por separado. Pídeme buscar un contraejemplo sin generar sonidos. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué pareja permite comparar frecuencias con la misma amplitud?",
+      "options": [
+        "A y B.",
+        "A y C.",
+        "B y C."
+      ],
+      "correct": 1,
+      "explanation": "A y C llegan a dos cuadritos desde la línea central y tienen distinta cantidad de ciclos por segundo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si C mantuviera su frecuencia, ¿cuántos ciclos completos habría en tres segundos?",
+        "answers": [
+          "24"
+        ],
+        "hint": "La señal C presenta ocho ciclos en un segundo.",
+        "explanation": "8 × 3 = 24 ciclos, bajo la condición de que se mantenga la frecuencia."
+      },
+      {
+        "type": "choice",
+        "hint": "Agrandar una imagen modifica la altura que vemos.",
+        "q": "Si se aumenta solo el tamaño de la imagen en pantalla, ¿qué hay que comprobar antes de comparar amplitudes?",
+        "options": [
+          "La cantidad de letras usadas como etiquetas.",
+          "El color utilizado para rotular cada trazo.",
+          "La escala vertical con que se representa la señal."
+        ],
+        "correct": 2,
+        "explanation": "La misma señal puede verse más alta al ampliar el gráfico. Hace falta una escala común."
+      }
+    ],
+    "diagram": {
+      "title": "Una señal en pantalla",
+      "items": [
+        {
+          "label": "Tiempo",
+          "detail": "Un segundo"
+        },
+        {
+          "label": "Altura",
+          "detail": "Desde la línea central"
+        },
+        {
+          "label": "Frecuencia",
+          "detail": "Ciclos por segundo"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Ondas Sonoras",
+        "url": "https://phet.colorado.edu/es/simulations/sound-waves"
+      }
+    ],
+    "icono": "📈",
+    "iconos": [
+      "⏲️",
+      "📊",
+      "🔍"
+    ],
+    "table": {
+      "caption": "Señales virtuales vistas durante un segundo",
+      "headers": [
+        "Señal",
+        "Amplitud en cuadritos",
+        "Ciclos en 1 s"
+      ],
+      "rows": [
+        [
+          "A",
+          "2",
+          "4"
+        ],
+        [
+          "B",
+          "5",
+          "4"
+        ],
+        [
+          "C",
+          "2",
+          "8"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti11",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Luz y propiedades físicas",
+    "title": "Un ángulo medido desde la línea equivocada",
+    "intro": "Investiga si las medidas de un dibujo de reflexión contradicen la regla del modelo o usan referencias distintas.",
+    "sections": [
+      {
+        "title": "Una línea de referencia",
+        "text": "En un esquema de un espejo plano se dibuja una recta perpendicular al espejo en el punto donde llega la luz. Esa recta se llama normal. El ángulo de llegada y el de salida se miden desde ella. El modelo predice que ambos son iguales."
+      },
+      {
+        "title": "Una pista de noventa grados",
+        "text": "La normal forma un ángulo de 90° con la superficie. Si alguien lee el ángulo de salida desde el espejo, puede recuperar la medida desde la normal restando la primera de 90°. Trabajamos solo con un dibujo de rayos."
+      }
+    ],
+    "problem": "En la prueba B el ángulo de llegada es 35° desde la normal y la salida está rotulada como 55° desde el espejo. ¿Se incumple la regla?",
+    "steps": [
+      "Identifica la referencia de cada anotación.",
+      "Convierte la salida. 90° menos 55° da 35° desde la normal.",
+      "Compara ahora los dos ángulos medidos desde la misma recta."
+    ],
+    "answer": "Ambos ángulos miden 35° desde la normal. La primera comparación reunía medidas tomadas desde dos referencias diferentes.",
+    "research": "Dibuja una línea horizontal y una perpendicular. En papel señala dos ángulos que juntos completen 90°. Explica cómo se podría evitar confundir los encabezados.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Propón una tabla de ángulos de reflexión de un espejo dibujado. Registra la salida desde la superficie y la entrada desde la normal. Pídeme convertir ambas referencias sin usar fuentes reales de luz. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué detalle de la tabla previene la confusión?",
+      "options": [
+        "Los encabezados indican la recta desde la que se midió.",
+        "Las filas se llaman A, B y C.",
+        "Los datos se presentan como números enteros."
+      ],
+      "correct": 0,
+      "explanation": "Los encabezados permiten reconocer que los ángulos tienen referencias distintas y que antes de comparar se debe convertir una medida."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En C se leen 30° desde el espejo para la salida. ¿Cuántos grados corresponden a la salida desde la normal?",
+        "answers": [
+          "60"
+        ],
+        "hint": "Resta de 90 la medida desde la superficie.",
+        "explanation": "90 − 30 = 60 grados desde la normal. Coincide con la llegada."
+      },
+      {
+        "type": "choice",
+        "hint": "La definición de normal exige una dirección concreta.",
+        "q": "Si se dibuja la normal inclinada respecto de la perpendicular, ¿qué debe hacerse primero?",
+        "options": [
+          "Promediar los ángulos medidos desde cualquier recta.",
+          "Cambiar la regla sin revisar el dibujo.",
+          "Corregir la referencia y volver a leer las medidas."
+        ],
+        "correct": 2,
+        "explanation": "Una referencia mal trazada cambia lo que se mide. Primero hay que corregir la perpendicular."
+      }
+    ],
+    "diagram": {
+      "title": "Antes de comparar",
+      "items": [
+        {
+          "label": "Normal",
+          "detail": "Perpendicular al espejo"
+        },
+        {
+          "label": "Referencia",
+          "detail": "Separa 90 grados"
+        },
+        {
+          "label": "Registro",
+          "detail": "Unificar la medida"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Reflexión y Refracción de la Luz",
+        "url": "https://phet.colorado.edu/es/simulations/bending-light"
+      }
+    ],
+    "icono": "🪞",
+    "iconos": [
+      "📐",
+      "📏",
+      "📝"
+    ],
+    "table": {
+      "caption": "Dibujo de reflexión con referencias diferentes",
+      "headers": [
+        "Caso",
+        "Llegada desde la normal (°)",
+        "Salida desde el espejo (°)"
+      ],
+      "rows": [
+        [
+          "A",
+          "20",
+          "70"
+        ],
+        [
+          "B",
+          "35",
+          "55"
+        ],
+        [
+          "C",
+          "60",
+          "30"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti12",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Luz y propiedades físicas",
+    "title": "¿Siempre se desvía la luz al pasar a otro material?",
+    "intro": "Pon a prueba una palabra de una hipótesis usando registros de un dibujo virtual de refracción.",
+    "sections": [
+      {
+        "title": "Dos materiales en la pantalla",
+        "text": "La refracción es el cambio de dirección que puede ocurrir al pasar la luz de un medio a otro. En un dibujo virtual, un rayo viaja desde el aire al agua o al vidrio. Las medidas se leen desde una perpendicular a la superficie de separación."
+      },
+      {
+        "title": "Buscar un caso decisivo",
+        "text": "La hipótesis dice «Al pasar del aire al agua la luz siempre cambia de dirección». Basta un caso bien identificado sin desviación para revisar la palabra «siempre». Comparar dos materiales exige conservar el ángulo de entrada."
+      }
+    ],
+    "problem": "Al entrar en el agua a 0° desde la perpendicular, el rayo continúa a 0°. Al entrar a 40°, sigue a unos 29° en agua y 25° en vidrio. ¿Qué hipótesis sería más prudente?",
+    "steps": [
+      "Busca un dato del agua que contradiga «siempre».",
+      "Compara los dos registros en agua con distinta dirección de llegada.",
+      "Compara ahora los dos materiales a 40°, manteniendo el mismo ángulo inicial."
+    ],
+    "answer": "En el modelo el rayo cambia de dirección al entrar oblicuamente en estos materiales. Cuando llega por la perpendicular al agua sigue recto. El cambio depende de cómo llega y de los medios.",
+    "research": "En papel, señala con una flecha la dirección perpendicular a una superficie. Explica cuál de las filas representa ese caso y qué comparación permite estudiar el material.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Dame medidas redondeadas de tres esquemas de refracción. Incluye un caso de entrada perpendicular y dos oblicuos en materiales diferentes. Guía mi revisión de la palabra «siempre» sin manipular luces. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué dos filas permiten comparar agua y vidrio sin cambiar el ángulo inicial?",
+      "options": [
+        "A y B.",
+        "A y C.",
+        "B y C."
+      ],
+      "correct": 2,
+      "explanation": "B y C tienen una entrada de 40° desde la perpendicular. Cambia el material al que pasa la luz."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En B, ¿cuántos grados de diferencia hay entre los ángulos de llegada y de paso al agua según los valores redondeados?",
+        "answers": [
+          "11"
+        ],
+        "hint": "Compara 40° y 29°.",
+        "explanation": "40 − 29 = 11 grados de diferencia en el registro."
+      },
+      {
+        "type": "choice",
+        "hint": "Limita tu frase al material y a la entrada de esa fila.",
+        "q": "¿Qué se puede concluir de la fila A por sí sola?",
+        "options": [
+          "Para esa entrada perpendicular al agua no se observa desviación.",
+          "El vidrio siempre produce el mismo ángulo que el agua.",
+          "El agua nunca cambia la dirección de un rayo."
+        ],
+        "correct": 0,
+        "explanation": "A muestra únicamente el caso de entrada a 0° en agua. La fila B da otro resultado."
+      }
+    ],
+    "diagram": {
+      "title": "Tres recorridos de luz",
+      "items": [
+        {
+          "label": "Ángulo",
+          "detail": "Desde la perpendicular"
+        },
+        {
+          "label": "Vidrio",
+          "detail": "Entrada oblicua"
+        },
+        {
+          "label": "Agua",
+          "detail": "Dos direcciones de llegada"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Reflexión y Refracción de la Luz",
+        "url": "https://phet.colorado.edu/es/simulations/bending-light"
+      }
+    ],
+    "icono": "💧",
+    "iconos": [
+      "📐",
+      "🪟",
+      "🔎"
+    ],
+    "table": {
+      "caption": "Rayos simulados desde el aire con ángulos redondeados",
+      "headers": [
+        "Caso",
+        "Destino",
+        "Entrada (°)",
+        "En el material (°)"
+      ],
+      "rows": [
+        [
+          "A",
+          "Agua",
+          "0",
+          "0"
+        ],
+        [
+          "B",
+          "Agua",
+          "40",
+          "29"
+        ],
+        [
+          "C",
+          "Vidrio",
+          "40",
+          "25"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti13",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Luz y propiedades físicas",
+    "title": "Un filtro que deja pasar un color de luz",
+    "intro": "Combina la descripción del color con el número de señales que atraviesa un filtro virtual ideal.",
+    "sections": [
+      {
+        "title": "Cómo representa la luz el modelo",
+        "text": "En una pantalla de práctica, cada marca roja, verde o azul representa una unidad de luz de ese color. El filtro ideal rojo deja pasar las rojas y bloquea las demás. Es una regla simplificada para interpretar el dibujo. Los materiales reales pueden dejar pasar algo de otros colores."
+      },
+      {
+        "title": "Cambiar la iluminación",
+        "text": "En tres pruebas se envían doce marcas en total y se mantiene el filtro. Lo que cambia es cuántas son rojas. Registramos dos resultados, el número de marcas que salen y su color si llega alguna."
+      }
+    ],
+    "problem": "En A entran doce marcas rojas. En B entran cuatro de cada color. En C entran seis verdes y seis azules. ¿Cómo explicar que el mismo filtro deje pasar cantidades diferentes?",
+    "steps": [
+      "Identifica las marcas rojas que llegan en cada fila. Hay 12, 4 y 0.",
+      "Aplica la regla del filtro ideal. Solo esas marcas pueden atravesarlo.",
+      "Compara el color de salida en A y B con la ausencia de marcas en C."
+    ],
+    "answer": "La cantidad de luz roja que llega cambia entre pruebas. Salen doce marcas rojas en A, cuatro rojas en B y ninguna en C. El filtro no crea rojo cuando falta en la entrada.",
+    "research": "Colorea en papel doce cuadritos con tu propia combinación. Señala cuántos pasarían por el filtro virtual rojo y cuántos por uno azul ideal.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Representa un filtro ideal con fichas dibujadas de tres colores. Mantén doce unidades por entrada y cambia su composición. Pide una predicción de cantidad y color para cada fila. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué característica se controla en las tres pruebas?",
+      "options": [
+        "La cantidad de marcas rojas que llegan.",
+        "El número total de marcas que llegan.",
+        "La cantidad de marcas que salen."
+      ],
+      "correct": 1,
+      "explanation": "Cada fila suma doce unidades de entrada. La proporción de cada color es la diferencia entre las pruebas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En B, ¿cuántas de las doce marcas quedan bloqueadas por el filtro rojo?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Cuenta las verdes y las azules de B.",
+        "explanation": "4 + 4 = 8 marcas bloqueadas. Las cuatro rojas sí pasan."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca un resultado excluido por el filtro ideal.",
+        "q": "¿Qué observación exigiría revisar la regla si se estudiara un filtro real?",
+        "options": [
+          "Que también atravesara el filtro parte de la luz verde.",
+          "Que llegaran cuatro rojas y pasaran las cuatro rojas.",
+          "Que faltaran marcas rojas en la prueba C."
+        ],
+        "correct": 0,
+        "explanation": "Una salida verde contradice el bloqueo total del modelo y muestra una limitación para describir ese material real."
+      }
+    ],
+    "diagram": {
+      "title": "Un filtro rojo ideal",
+      "items": [
+        {
+          "label": "Rojo",
+          "detail": "Puede atravesarlo"
+        },
+        {
+          "label": "Verde",
+          "detail": "Queda bloqueado"
+        },
+        {
+          "label": "Registro",
+          "detail": "Cantidad y color"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Visión del color",
+        "url": "https://phet.colorado.edu/es/simulations/color-vision"
+      }
+    ],
+    "icono": "🟦",
+    "iconos": [
+      "🟥",
+      "🟩",
+      "📊"
+    ],
+    "table": {
+      "caption": "Unidades de luz de entrada en la simulación",
+      "headers": [
+        "Caso",
+        "Rojas",
+        "Verdes",
+        "Azules"
+      ],
+      "rows": [
+        [
+          "A",
+          "12",
+          "0",
+          "0"
+        ],
+        [
+          "B",
+          "4",
+          "4",
+          "4"
+        ],
+        [
+          "C",
+          "0",
+          "6",
+          "6"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti14",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Luz y propiedades físicas",
+    "title": "Una comparación térmica con la misma energía",
+    "intro": "Identifica qué condiciones debe compartir un modelo para estudiar el cambio de temperatura de dos materiales.",
+    "sections": [
+      {
+        "title": "Una pregunta que se puede comparar",
+        "text": "En una animación se representan una pieza sólida y una porción de agua de igual masa, ambas a 20 °C. En pruebas separadas se les transfiere la misma cantidad de energía durante el mismo tiempo. El modelo ignora intercambios con el ambiente y cambios de estado. Las lecturas de práctica incluyen una variación de un grado hacia arriba o abajo para representar la incertidumbre de lectura."
+      },
+      {
+        "title": "Por qué importa el material",
+        "text": "Con masas iguales, distintos materiales pueden necesitar diferente cantidad de energía para aumentar su temperatura en un grado. El cambio se calcula restando la temperatura inicial de la final. Solo analizamos números de una simulación."
+      }
+    ],
+    "problem": "En dos repeticiones la pieza termina a 30 °C y 32 °C. El agua llega a 22 °C y 24 °C. ¿En cuál aumenta más la temperatura en promedio?",
+    "steps": [
+      "Calcula los aumentos de la pieza. Son 10 y 12 °C, con media de 11 °C.",
+      "Calcula los aumentos del agua. Son 2 y 4 °C, con media de 3 °C.",
+      "Compara 11 con 3 y revisa si la misma tendencia está en las dos repeticiones."
+    ],
+    "answer": "La pieza aumenta en promedio ocho grados Celsius más que el agua en estos registros simulados. La comparación depende de las masas y de la energía transferida.",
+    "research": "Dibuja dos barras con los aumentos medios. Al lado escribe por qué sería necesario mencionar la masa de cada material al comunicar los resultados.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Dame datos en papel de dos materiales virtuales con igual masa y aporte de energía. Pídeme comparar aumentos medios e identificar los controles. Evita indicar prácticas de calentamiento real. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué se fijan masas iguales en la comparación?",
+      "options": [
+        "La cantidad de material puede influir en el aumento de temperatura.",
+        "Dos sustancias de igual masa deben terminar a la misma temperatura.",
+        "Una masa igual elimina la necesidad de medir temperatura."
+      ],
+      "correct": 0,
+      "explanation": "Cambiar la masa junto con el material haría difícil atribuir la diferencia a una sola condición."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En la segunda prueba, ¿cuántos grados Celsius subió la temperatura del agua?",
+        "answers": [
+          "4"
+        ],
+        "hint": "La temperatura inicial de ambas pruebas fue 20 °C.",
+        "explanation": "La segunda lectura del agua es 24 °C. El aumento es 24 − 20 = 4 °C."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca una afirmación limitada a los dos ensayos.",
+        "q": "¿Qué resultado es una observación del registro y no una regla universal?",
+        "options": [
+          "Todo sólido cambia siempre más que el agua.",
+          "En las dos pruebas la pieza terminó con mayor temperatura.",
+          "Los objetos reales nunca intercambian energía con el ambiente."
+        ],
+        "correct": 1,
+        "explanation": "La tabla solo compara una pieza y una porción de agua en condiciones concretas."
+      }
+    ],
+    "diagram": {
+      "title": "Energía y temperatura",
+      "items": [
+        {
+          "label": "Sólido",
+          "detail": "Sube 11 °C en promedio"
+        },
+        {
+          "label": "Agua",
+          "detail": "Sube 3 °C en promedio"
+        },
+        {
+          "label": "Duración",
+          "detail": "Se mantiene"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Formas y Cambios de Energía",
+        "url": "https://phet.colorado.edu/es/simulations/energy-forms-and-changes"
+      }
+    ],
+    "icono": "🌡️",
+    "iconos": [
+      "🧱",
+      "💧",
+      "⏲️"
+    ],
+    "table": {
+      "caption": "Lecturas finales simuladas con inicio común a 20 °C",
+      "headers": [
+        "Intento",
+        "Pieza (°C)",
+        "Agua (°C)"
+      ],
+      "rows": [
+        [
+          "1",
+          "30",
+          "22"
+        ],
+        [
+          "2",
+          "32",
+          "24"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti15",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Luz y propiedades físicas",
+    "title": "La temperatura no cambia, pero el hielo sí",
+    "intro": "Relaciona medidas numéricas y descripciones de estado para detectar un cambio que el termómetro por sí solo no revela.",
+    "sections": [
+      {
+        "title": "Una hipótesis para el registro",
+        "text": "En una animación de agua pura a presión atmosférica normal, se transfiere energía de forma continua. Una hipótesis inicial propone que la lectura de temperatura subirá en cada intervalo. Para comprobarlo se anota también qué fases aparecen en el dibujo."
+      },
+      {
+        "title": "Dos clases de evidencia",
+        "text": "Durante la fusión pueden coexistir hielo y agua líquida a unos 0 °C. La energía transferida permite el cambio de estado aunque la temperatura se mantenga. Una descripción de lo que se ve complementa las cifras."
+      }
+    ],
+    "problem": "Entre los minutos 1 y 3 el indicador se queda en 0 °C. El registro pasa de mucho hielo a los últimos trozos. ¿Qué parte de la hipótesis debes revisar?",
+    "steps": [
+      "Localiza el intervalo que conserva la misma temperatura.",
+      "Contrasta las descripciones al comienzo y al final de ese intervalo.",
+      "Vuelve a la palabra «cada» y busca un cambio distinto al aumento de temperatura."
+    ],
+    "answer": "La temperatura no subió en cada intervalo. El hielo fue pasando a agua líquida mientras el indicador permanecía en cero. La descripción de las fases revela el cambio.",
+    "research": "Dibuja los cuatro momentos de la tabla en papel y anota la temperatura debajo. Indica qué observación perderías si recortaras la última columna.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Prepara una animación descrita solo con una tabla de temperaturas y fases durante la fusión del hielo. Pídeme identificar un intervalo estable y revisar una hipótesis. Usa únicamente el modelo escrito. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué dato es cualitativo, es decir, describe una característica sin expresarla como una medida?",
+      "options": [
+        "Quedan pocos trozos de hielo.",
+        "Han pasado tres minutos.",
+        "La pantalla indica 0 °C."
+      ],
+      "correct": 0,
+      "explanation": "La cantidad descrita como «pocos trozos» expresa una observación sin dar una medida numérica exacta."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos minutos transcurren desde la primera hasta la última lectura de 0 °C que aparecen en la tabla?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Resta el minuto 1 al minuto 3.",
+        "explanation": "3 − 1 = 2 minutos entre ambas observaciones. Se están contando intervalos."
+      },
+      {
+        "type": "choice",
+        "hint": "Lee las dos últimas columnas de la fila final.",
+        "q": "¿Qué información aporta el minuto 5?",
+        "options": [
+          "El agua permaneció siempre a cero.",
+          "La energía dejó de transferirse en el minuto 1.",
+          "Una vez que solo aparece líquido, la lectura ya es mayor que cero."
+        ],
+        "correct": 2,
+        "explanation": "En el minuto 5 se informa agua líquida a 4 °C, lo que permite comparar con el periodo de fusión."
+      }
+    ],
+    "diagram": {
+      "title": "Mientras se funde el hielo",
+      "items": [
+        {
+          "label": "Temperatura",
+          "detail": "Se mantiene en 0 °C"
+        },
+        {
+          "label": "Líquido",
+          "detail": "Cada vez hay más"
+        },
+        {
+          "label": "Registro",
+          "detail": "Tiempo y estado"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Estados de la Materia",
+        "url": "https://phet.colorado.edu/es/simulations/states-of-matter-basics"
+      }
+    ],
+    "icono": "🧊",
+    "iconos": [
+      "🌡️",
+      "💧",
+      "🧾"
+    ],
+    "table": {
+      "caption": "Registro de una fusión virtual",
+      "headers": [
+        "Minuto",
+        "Temperatura (°C)",
+        "Observación"
+      ],
+      "rows": [
+        [
+          "1",
+          "0",
+          "Mucho hielo y algo de agua"
+        ],
+        [
+          "2",
+          "0",
+          "Menos hielo y más agua"
+        ],
+        [
+          "3",
+          "0",
+          "Últimos trozos de hielo"
+        ],
+        [
+          "5",
+          "4",
+          "Solo agua líquida"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti16",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Luz y propiedades físicas",
+    "title": "Bloques de igual tamaño que flotan de manera distinta",
+    "intro": "Evalúa una explicación sobre la flotación conservando el volumen y cambiando la masa en un modelo.",
+    "sections": [
+      {
+        "title": "Qué significa el volumen",
+        "text": "El volumen mide el espacio ocupado. Tres bloques virtuales macizos tienen el mismo volumen exterior de un litro. Sus masas son 400, 800 y 1200 gramos. En el modelo, un litro de agua tiene una masa de 1000 gramos."
+      },
+      {
+        "title": "Comparar masas para el mismo volumen",
+        "text": "La densidad relaciona masa y volumen. Un bloque menos denso que el agua flota y uno más denso se hunde. Si dos bloques flotan, el de mayor masa para el mismo volumen necesita quedar más sumergido en el agua."
+      }
+    ],
+    "problem": "El equipo afirma «Los tres flotarán igual porque ocupan el mismo espacio». ¿Qué datos contradicen esa idea?",
+    "steps": [
+      "Compara cada masa con los 1000 g del mismo volumen de agua.",
+      "A y B tienen menor masa que el agua de igual volumen. C la supera.",
+      "Revisa en la tabla qué parte de A y de B queda bajo el agua y qué ocurre con C."
+    ],
+    "answer": "A y B flotan a distintas profundidades y C se hunde en el modelo. Igualar el volumen permite notar la influencia de la masa.",
+    "research": "En papel, representa un litro mediante diez casillas y colorea cuatro para A y ocho para B. Relaciona el número de casillas con la parte que queda bajo el agua.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Dame tres bloques virtuales de un litro y distintas masas en agua con una referencia de 1000 gramos por litro. Pídeme comprobar una predicción usando densidad y volumen. Evita prácticas físicas. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué se usa un litro de agua como referencia?",
+      "options": [
+        "Cualquier objeto de un litro tiene masa de 1000 g.",
+        "Se compara su masa con la de bloques del mismo volumen.",
+        "El volumen deja de ser importante para todos los objetos."
+      ],
+      "correct": 1,
+      "explanation": "Al comparar masas de volúmenes iguales se puede determinar qué material tiene mayor densidad en el modelo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿En cuántos gramos supera la masa de C a la masa de un litro de agua del modelo?",
+        "answers": [
+          "200"
+        ],
+        "hint": "Compara 1200 g con 1000 g.",
+        "explanation": "1200 − 1000 = 200 gramos."
+      },
+      {
+        "type": "choice",
+        "hint": "La comparación depende del material en el que se colocan los bloques.",
+        "q": "¿Qué habría que comprobar antes de usar la misma predicción en otro líquido?",
+        "options": [
+          "La masa de un litro del nuevo líquido.",
+          "El orden de las filas en la tabla.",
+          "La letra que identifica al bloque."
+        ],
+        "correct": 0,
+        "explanation": "Otro líquido puede tener distinta densidad y cambiar el resultado de la flotación."
+      }
+    ],
+    "diagram": {
+      "title": "En el mismo líquido",
+      "items": [
+        {
+          "label": "Bloques",
+          "detail": "Un litro cada uno"
+        },
+        {
+          "label": "Masas",
+          "detail": "400, 800 y 1200 g"
+        },
+        {
+          "label": "Comparación",
+          "detail": "Igual volumen"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Flotabilidad",
+        "url": "https://phet.colorado.edu/es/simulations/buoyancy-basics"
+      },
+      {
+        "name": "PhET · Densidad",
+        "url": "https://phet.colorado.edu/es/simulations/density"
+      }
+    ],
+    "icono": "💧",
+    "iconos": [
+      "🧊",
+      "⚖️",
+      "📐"
+    ],
+    "table": {
+      "caption": "Simulación con bloques de un litro en agua",
+      "headers": [
+        "Bloque",
+        "Masa (g)",
+        "Resultado"
+      ],
+      "rows": [
+        [
+          "A",
+          "400",
+          "Flota, 4 de 10 partes sumergidas"
+        ],
+        [
+          "B",
+          "800",
+          "Flota, 8 de 10 partes sumergidas"
+        ],
+        [
+          "C",
+          "1200",
+          "Se hunde"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti17",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Registros del clima peruano",
+    "title": "Dos estaciones de Amazonas ponen a prueba una idea",
+    "intro": "Contrasta una predicción sobre altitud y lluvia con las cifras publicadas para Aramango y Jazán.",
+    "sections": [
+      {
+        "title": "La hipótesis de partida",
+        "text": "El grupo propone que entre dos estaciones de Amazonas la más alta tendrá mayor precipitación anual. El SENAMHI describe Aramango, en la provincia de Bagua, y Jazán, en la provincia de Bongará. La altitud está en metros sobre el nivel del mar y la precipitación en milímetros de agua."
+      },
+      {
+        "title": "Una comparación de lugares reales",
+        "text": "Los datos de la tabla se tomaron de la página digital 22 de Climas del Perú. Son referencias climáticas, no lecturas de hoy. Las estaciones pertenecen a lugares distintos. Además de la altitud pueden variar el relieve y los recorridos del aire húmedo."
+      }
+    ],
+    "problem": "Aramango está a 508 m y registra 1832 mm anuales. Jazán está a 1354 m y registra 1102 mm. ¿Se cumple la predicción en esta pareja?",
+    "steps": [
+      "Identifica la estación a mayor altitud. Jazán supera a Aramango en 1354 − 508 = 846 m.",
+      "Compara la lluvia anual. Aramango registra 1832 − 1102 = 730 mm más.",
+      "Revisa si el orden por lluvia coincide con el orden por altitud."
+    ],
+    "answer": "En esta pareja la estación más alta registra menos precipitación anual. La predicción queda contradicha para estos lugares. Harían falta más estaciones y otras características para explicar la diferencia.",
+    "research": "Consulta la página digital 22 y localiza los meses de mayor lluvia de Aramango. Anota si el periodo coincide con alguno de los dos periodos que el texto describe para Jazán.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Usa los datos climáticos del SENAMHI de Aramango, 508 m y 1832 mm anuales, y Jazán, 1354 m y 1102 mm anuales. Pídeme revisar una hipótesis sin presentar una relación local como regla para todo el Perú. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Cuál es la conclusión de mayor alcance que permiten por sí solos estos datos?",
+      "options": [
+        "En todo el Perú llueve menos cada vez que aumenta la altitud.",
+        "En las dos estaciones estudiadas, la de mayor altitud tiene el menor acumulado anual.",
+        "La altitud por sí sola explica la diferencia entre las dos estaciones."
+      ],
+      "correct": 1,
+      "explanation": "El registro permite comparar esta pareja. Las demás estaciones y posibles causas requieren más evidencia."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos metros de diferencia hay entre las altitudes de las dos estaciones?",
+        "answers": [
+          "846"
+        ],
+        "hint": "Usa la columna de altitud y resta el valor menor del mayor.",
+        "explanation": "1354 − 508 = 846 metros. Los valores en milímetros pertenecen a la precipitación."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca condiciones que también puedan variar entre lugares.",
+        "q": "¿Qué dato adicional ayudaría a estudiar mejor la explicación propuesta?",
+        "options": [
+          "Solo las temperaturas de un día en una de las dos provincias.",
+          "Registros comparables de otras estaciones y características de su relieve.",
+          "Otra copia de las dos filas sin nueva información."
+        ],
+        "correct": 1,
+        "explanation": "Más lugares y datos de relieve ayudan a comprobar si se repite el patrón y a considerar explicaciones alternativas."
+      }
+    ],
+    "diagram": {
+      "title": "Amazonas en dos columnas",
+      "items": [
+        {
+          "label": "Altitud",
+          "detail": "Jazán está más alto"
+        },
+        {
+          "label": "Estaciones",
+          "detail": "Dos provincias"
+        },
+        {
+          "label": "Lluvia",
+          "detail": "Aramango registra más"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "SENAMHI · Climas del Perú (2021, PDF, página digital 22)",
+        "url": "https://www.senamhi.gob.pe/load/file/01404SENA-4.pdf#page=22"
+      }
+    ],
+    "icono": "🌧️",
+    "iconos": [
+      "⛰️",
+      "📍",
+      "📊"
+    ],
+    "table": {
+      "caption": "SENAMHI · Climas del Perú, página digital 22",
+      "headers": [
+        "Estación",
+        "Altitud (m)",
+        "Precipitación anual (mm)"
+      ],
+      "rows": [
+        [
+          "Aramango",
+          "508",
+          "1832"
+        ],
+        [
+          "Jazán",
+          "1354",
+          "1102"
+        ]
+      ]
+    },
+    "document": "pub_sena00",
+    "docPage": 22
+  },
+  {
+    "id": "g05cti18",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Registros del clima peruano",
+    "title": "¿Una sola estación representa a todo Áncash?",
+    "intro": "Compara dos localidades de un departamento y evalúa hasta dónde puedes extender una descripción climática.",
+    "sections": [
+      {
+        "title": "Dos lugares de una misma región",
+        "text": "Buena Vista se encuentra en la zona costera de la provincia de Casma. Recuay está en el Callejón de Huaylas. El SENAMHI describe ambos lugares en la página digital 24 de Climas del Perú. La fotografía del nevado Huascarán ilustra el paisaje andino regional. Las cifras corresponden a las dos estaciones señaladas."
+      },
+      {
+        "title": "Dos indicadores separados",
+        "text": "Una temperatura mínima en invierno se expresa en grados Celsius. La precipitación anual se expresa en milímetros. Podemos comparar cada columna por separado y luego preguntar si los dos lugares tienen condiciones semejantes."
+      }
+    ],
+    "problem": "Una ficha dice «Áncash registra solo 4 mm de lluvia anual y una temperatura mínima de invierno de 14 °C». ¿Cómo comprobarías el alcance de esa frase?",
+    "steps": [
+      "Busca qué fila reúne los dos valores de la ficha. Corresponden a Buena Vista.",
+      "Lee Recuay. El SENAMHI indica 861 mm anuales y mínima de invierno de 1 °C.",
+      "Compara las diferencias. 861 − 4 = 857 mm y 14 − 1 = 13 °C."
+    ],
+    "answer": "Los datos de la ficha describen Buena Vista. Presentarlos como valores de todo Áncash oculta la diferencia con Recuay. Conviene identificar la localidad de cada registro.",
+    "research": "Prepara dos carteles de papel con los nombres de las estaciones y una cifra por cartel. Pide a un lector que identifique qué unidad y qué periodo necesita para interpretarlos.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Compara Buena Vista, con 4 mm anuales y mínima de invierno de 14 °C, con Recuay, con 861 mm y 1 °C, según Climas del Perú. Pídeme revisar una afirmación sobre todo Áncash. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué cambio vuelve precisa la primera parte de la ficha?",
+      "options": [
+        "Cambiar «Áncash» por «la estación Buena Vista, en la costa de Áncash».",
+        "Atribuir los 4 mm a Recuay.",
+        "Cambiar el nombre por «todas las estaciones de Áncash»."
+      ],
+      "correct": 0,
+      "explanation": "La cifra de 4 mm está vinculada a Buena Vista. Nombrar la estación delimita el lugar de la observación."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos grados Celsius separan las temperaturas mínimas de invierno indicadas para las estaciones?",
+        "answers": [
+          "13"
+        ],
+        "hint": "Compara los datos en grados Celsius.",
+        "explanation": "14 − 1 = 13 °C. La columna de lluvia tiene otra unidad."
+      },
+      {
+        "type": "choice",
+        "hint": "Identifica qué se obtuvo del informe y qué muestra una foto.",
+        "q": "¿Qué función cumple la fotografía del Huascarán en esta ficha?",
+        "options": [
+          "Demuestra cuántos milímetros llueven en Buena Vista.",
+          "Permite leer la temperatura mínima del invierno en Recuay.",
+          "Aporta una referencia visual regional sin reemplazar los datos de estación."
+        ],
+        "correct": 2,
+        "explanation": "Los valores se consultan en la publicación del SENAMHI. Una vista del paisaje no mide esos indicadores."
+      }
+    ],
+    "diagram": {
+      "title": "Dos registros de Áncash",
+      "items": [
+        {
+          "label": "Sitios",
+          "detail": "Casma y Recuay"
+        },
+        {
+          "label": "Clima",
+          "detail": "Lluvia y temperatura"
+        },
+        {
+          "label": "Alcance",
+          "detail": "Nombrar la estación"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "SENAMHI · Climas del Perú (2021, PDF, página digital 24)",
+        "url": "https://www.senamhi.gob.pe/load/file/01404SENA-4.pdf#page=24"
+      },
+      {
+        "name": "Atlas · Nevado Huascarán (CC BY-SA 4.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Nevado_Huascar%C3%A1n3.jpg"
+      }
+    ],
+    "icono": "🏔️",
+    "iconos": [
+      "📍",
+      "🌦️",
+      "🔎"
+    ],
+    "table": {
+      "caption": "SENAMHI · Climas del Perú, página digital 24",
+      "headers": [
+        "Estación",
+        "Lluvia anual (mm)",
+        "Mínima de invierno (°C)"
+      ],
+      "rows": [
+        [
+          "Buena Vista",
+          "4",
+          "14"
+        ],
+        [
+          "Recuay",
+          "861",
+          "1"
+        ]
+      ]
+    },
+    "photo": "p027",
+    "document": "pub_sena00",
+    "docPage": 24
+  },
+  {
+    "id": "g05cti19",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Registros del clima peruano",
+    "title": "El mes más lluvioso frente al resto del año en Arequipa",
+    "intro": "Utiliza una referencia climática para comprobar si la lluvia se reparte de forma similar a lo largo del año.",
+    "sections": [
+      {
+        "title": "Una propuesta para comprobar",
+        "text": "Si en la ciudad de Arequipa los doce meses aportaran cantidades parecidas de precipitación, esperaríamos que cada uno reuniera cerca de una doceava parte del total. Es una suposición de trabajo que podemos comparar con el registro publicado."
+      },
+      {
+        "title": "El mes que destaca",
+        "text": "En la página digital 26 de Climas del Perú, el SENAMHI indica una precipitación anual de 70 mm en la ciudad de Arequipa y señala febrero como el mes más lluvioso con 28 mm. Febrero ya forma parte del total anual."
+      }
+    ],
+    "problem": "¿Puede sostenerse que cada mes aporta una cantidad parecida a la de febrero?",
+    "steps": [
+      "Calcula cuánto queda para los otros once meses. 70 − 28 = 42 mm.",
+      "Si cada uno de los doce aportara 28 mm, el total sería 12 × 28 = 336 mm.",
+      "Compara ese resultado con 70 mm. Incluso tres meses de 28 mm ya sumarían 84 mm."
+    ],
+    "answer": "La distribución no es uniforme. Febrero, con 28 mm, reúne una parte considerable de los 70 mm anuales. El total restante no indica cuánto cayó en cada uno de los otros meses.",
+    "research": "Representa los 70 mm mediante una barra de diez partes iguales de 7 mm. Colorea las que corresponden a febrero. Explica qué información falta para completar un calendario mensual.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Usa el registro climático de la ciudad de Arequipa de 70 mm anuales y 28 mm en febrero. Pídeme evaluar un reparto uniforme y explicar por qué no se suman un mes y un año que ya lo incluye. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué no es correcto calcular 70 + 28 como total anual?",
+      "options": [
+        "Los dos valores usan unidades de longitud diferentes.",
+        "Los 70 mm ya incluyen el aporte de febrero.",
+        "Los 28 mm corresponden a otra ciudad."
+      ],
+      "correct": 1,
+      "explanation": "Sumarlos contaría dos veces el mismo mes. La cifra anual incluye todo el año."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si divides la barra anual en partes de 7 mm, ¿cuántas partes debes colorear para representar febrero?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Busca cuántas veces cabe siete en veintiocho.",
+        "explanation": "28 ÷ 7 = 4 partes. La barra anual tiene diez partes de ese tamaño."
+      },
+      {
+        "type": "choice",
+        "hint": "Solo un mes aparece por separado.",
+        "q": "¿Qué pregunta queda abierta con los datos de esta tabla?",
+        "options": [
+          "¿Cuánto corresponde únicamente a julio?",
+          "¿Cuál es la referencia anual para la ciudad?",
+          "¿Cuál fue el mes más lluvioso indicado?"
+        ],
+        "correct": 0,
+        "explanation": "Sabemos cuánto suman los otros once meses, pero falta el registro particular de julio."
+      }
+    ],
+    "diagram": {
+      "title": "Un mes dentro del año",
+      "items": [
+        {
+          "label": "Febrero",
+          "detail": "28 mm"
+        },
+        {
+          "label": "Otros meses",
+          "detail": "42 mm juntos"
+        },
+        {
+          "label": "Ciudad",
+          "detail": "Arequipa"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "SENAMHI · Climas del Perú (2021, PDF, página digital 26)",
+        "url": "https://www.senamhi.gob.pe/load/file/01404SENA-4.pdf#page=26"
+      },
+      {
+        "name": "Atlas · Volcán Misti (CC BY 2.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Volcano_Misti,_Peru.jpg"
+      }
+    ],
+    "icono": "☔",
+    "iconos": [
+      "📆",
+      "🧮",
+      "⛰️"
+    ],
+    "table": {
+      "caption": "SENAMHI · Ciudad de Arequipa, página digital 26",
+      "headers": [
+        "Periodo",
+        "Precipitación (mm)"
+      ],
+      "rows": [
+        [
+          "Año completo",
+          "70"
+        ],
+        [
+          "Febrero, incluido en el año",
+          "28"
+        ]
+      ]
+    },
+    "photo": "p058",
+    "document": "pub_sena00",
+    "docPage": 26
+  },
+  {
+    "id": "g05cti20",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Registros del clima peruano",
+    "title": "Comparar intervalos de temperatura en Ica",
+    "intro": "Conserva los límites de las cifras publicadas al estimar diferencias entre estaciones del año.",
+    "sections": [
+      {
+        "title": "Un intervalo no es una cifra única",
+        "text": "Para Hacienda Bernales, en la provincia de Pisco, el SENAMHI describe máximas entre 28 y 29 °C en verano y entre 22 y 23 °C en invierno. En estos datos se indica un intervalo para cada época. Elegir solo un extremo puede exagerar o reducir la diferencia."
+      },
+      {
+        "title": "Probar las dos comparaciones límite",
+        "text": "Para calcular la diferencia más pequeña compatible con los intervalos se comparan los extremos más próximos. Para la más grande se usan los extremos más alejados. La imagen de Huacachina ilustra otra localidad del departamento de Ica."
+      }
+    ],
+    "problem": "«Las máximas de verano superan a las de invierno por exactamente 7 °C». ¿Qué precisión admite la fuente?",
+    "steps": [
+      "Resta los extremos más cercanos. 28 − 23 = 5 °C.",
+      "Resta los más alejados. 29 − 22 = 7 °C.",
+      "Revisa que los dos intervalos estén separados y que las diferencias posibles no tengan por qué ser idénticas."
+    ],
+    "answer": "Las máximas de verano descritas son mayores. Al comparar los límites publicados se obtienen diferencias de 5 a 7 °C. Siete es un extremo posible, no una distancia fija para cada comparación.",
+    "research": "Dibuja una recta de 20 a 30 °C y marca ambos intervalos. Indica con dos flechas la separación menor y la mayor. Consulta la página digital 35 para comprobar los límites.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Usa los intervalos de máximas de Hacienda Bernales en Pisco, de 28 a 29 °C en verano y de 22 a 23 °C en invierno. Ayúdame a distinguir una diferencia posible de una diferencia única. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué par de datos permite obtener la separación más grande?",
+      "options": [
+        "28 °C y 22 °C.",
+        "29 °C y 22 °C.",
+        "28 °C y 23 °C."
+      ],
+      "correct": 1,
+      "explanation": "La máxima del intervalo cálido y la mínima del otro intervalo dan la mayor separación entre sus extremos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos grados Celsius hay de diferencia entre el extremo inferior de verano y el extremo inferior de invierno?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Usa los dos valores más bajos, uno de cada intervalo.",
+        "explanation": "28 − 22 = 6 °C. Es una comparación entre extremos correspondientes."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara 28 con 23.",
+        "q": "¿Qué parte de la afirmación inicial se sostiene al revisar ambos intervalos?",
+        "options": [
+          "Toda comparación da exactamente siete grados.",
+          "Las máximas de verano son mayores que las de invierno en la descripción.",
+          "Los intervalos de ambas épocas se superponen."
+        ],
+        "correct": 1,
+        "explanation": "Hasta el límite más bajo del verano supera el mayor límite del invierno según los datos."
+      }
+    ],
+    "diagram": {
+      "title": "Conservar los intervalos",
+      "items": [
+        {
+          "label": "Temperatura",
+          "detail": "Grados Celsius"
+        },
+        {
+          "label": "Verano",
+          "detail": "28 a 29 °C"
+        },
+        {
+          "label": "Invierno",
+          "detail": "22 a 23 °C"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "SENAMHI · Climas del Perú (2021, PDF, página digital 35)",
+        "url": "https://www.senamhi.gob.pe/load/file/01404SENA-4.pdf#page=35"
+      },
+      {
+        "name": "Atlas · Oasis de Huacachina (CC BY-SA 4.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Oasis_de_Huacachina,_Ica,_Per%C3%BA,_2015-07-29,_DD_18.JPG"
+      }
+    ],
+    "icono": "🏜️",
+    "iconos": [
+      "🌡️",
+      "📊",
+      "📌"
+    ],
+    "table": {
+      "caption": "SENAMHI · Hacienda Bernales, página digital 35",
+      "headers": [
+        "Época",
+        "Límite inferior de máximas (°C)",
+        "Límite superior de máximas (°C)"
+      ],
+      "rows": [
+        [
+          "Verano",
+          "28",
+          "29"
+        ],
+        [
+          "Invierno",
+          "22",
+          "23"
+        ]
+      ]
+    },
+    "photo": "p052",
+    "document": "pub_sena00",
+    "docPage": 35
+  },
+  {
+    "id": "g05cti21",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Registros del clima peruano",
+    "title": "Máximas y mínimas que cambian en distinta medida",
+    "intro": "Comprueba si dos indicadores del clima varían por igual entre febrero y agosto en una estación de Lima.",
+    "sections": [
+      {
+        "title": "Una hipótesis con dos predicciones",
+        "text": "El equipo propone que, al pasar de los valores de febrero a los de agosto, la temperatura máxima y la mínima descritas para la estación Campo de Marte bajan la misma cantidad de grados. La comparación usa la página digital 41 de Climas del Perú."
+      },
+      {
+        "title": "Seguir una columna a la vez",
+        "text": "Para estudiar la máxima, resta su valor de agosto al de febrero. Repite con las mínimas. Comparar la máxima de un mes con la mínima del otro mezclaría dos cambios. La foto del río Rímac es una vista de la ciudad, no de los instrumentos de esa estación."
+      }
+    ],
+    "problem": "En febrero se indican una máxima de 26,7 °C y una mínima de 19 °C. En agosto corresponden 18 °C y 13,5 °C. ¿Cuánto cambia cada indicador?",
+    "steps": [
+      "Resta las máximas. 26,7 − 18 = 8,7 °C.",
+      "Resta las mínimas. 19 − 13,5 = 5,5 °C.",
+      "Compara los descensos. 8,7 − 5,5 = 3,2 °C."
+    ],
+    "answer": "Ambos indicadores tienen valores menores en agosto, pero la diferencia entre máximas supera en 3,2 °C a la diferencia entre mínimas. La hipótesis de cambios iguales no se sostiene.",
+    "research": "Representa en papel las dos diferencias con barras horizontales. Explica qué comparación distinta harías si necesitaras conocer la separación entre máxima y mínima dentro de febrero.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Compara los datos de Campo de Marte de febrero, máxima 26,7 °C y mínima 19 °C, con agosto, máxima 18 °C y mínima 13,5 °C. Pídeme contrastar la hipótesis de que ambos cambios son iguales. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué operación compara solo la variación de las mínimas entre meses?",
+      "options": [
+        "18 − 13,5.",
+        "26,7 − 13,5.",
+        "19 − 13,5."
+      ],
+      "correct": 2,
+      "explanation": "19 y 13,5 pertenecen a la columna de mínimas. Las otras operaciones incluyen una máxima."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En febrero, ¿cuántos grados Celsius separan la máxima y la mínima indicadas en Campo de Marte?",
+        "answers": [
+          "7.7"
+        ],
+        "hint": "Esta vez compara dos columnas de una misma fila.",
+        "explanation": "26,7 − 19 = 7,7 °C en las referencias de febrero."
+      },
+      {
+        "type": "choice",
+        "hint": "Considera la diferencia entre una descripción del clima y una lista diaria.",
+        "q": "¿Qué dato no permite afirmar la tabla?",
+        "options": [
+          "Que las mínimas de referencia también son diferentes.",
+          "Que la máxima indicada para agosto es menor que la de febrero.",
+          "Que todos los días de agosto alcanzan exactamente 18 °C."
+        ],
+        "correct": 2,
+        "explanation": "La fuente caracteriza meses. No presenta las mediciones individuales de cada día."
+      }
+    ],
+    "diagram": {
+      "title": "Dos cambios en Lima",
+      "items": [
+        {
+          "label": "Máximas",
+          "detail": "Bajan 8,7 °C"
+        },
+        {
+          "label": "Mínimas",
+          "detail": "Bajan 5,5 °C"
+        },
+        {
+          "label": "Comparación",
+          "detail": "3,2 °C de diferencia"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "SENAMHI · Climas del Perú (2021, PDF, página digital 41)",
+        "url": "https://www.senamhi.gob.pe/load/file/01404SENA-4.pdf#page=41"
+      },
+      {
+        "name": "Atlas · El río Rímac en la ciudad (CC BY 2.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:MINISTRO_DE_DEFENSA_SOBREVOL%C3%93_LIMA_PARA_SUPERVISAR_ACATAMIENTO_DE_AISLAMIENTO_SOCIAL_OBLIGATORIO.jpg"
+      }
+    ],
+    "icono": "🏙️",
+    "iconos": [
+      "📉",
+      "🌡️",
+      "📝"
+    ],
+    "table": {
+      "caption": "SENAMHI · Campo de Marte, página digital 41",
+      "headers": [
+        "Mes",
+        "Máxima (°C)",
+        "Mínima (°C)"
+      ],
+      "rows": [
+        [
+          "Febrero",
+          "26,7",
+          "19"
+        ],
+        [
+          "Agosto",
+          "18",
+          "13,5"
+        ]
+      ]
+    },
+    "photo": "p350",
+    "document": "pub_sena00",
+    "docPage": 41
+  },
+  {
+    "id": "g05cti22",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Registros del clima peruano",
+    "title": "¿Llueve el doble en Cabo Inga que en Puerto Pizarro?",
+    "intro": "Distingue una comparación aproximada de una igualdad exacta mediante registros de Tumbes.",
+    "sections": [
+      {
+        "title": "Dos estaciones con una semejanza",
+        "text": "En la página digital 54 de Climas del Perú, el SENAMHI describe para Puerto Pizarro 464 mm de precipitación anual y para Cabo Inga alrededor de 935 mm. En ambos casos una parte importante de las lluvias se concentra entre febrero y abril."
+      },
+      {
+        "title": "Lo que significa «alrededor»",
+        "text": "Una expresión aproximada avisa que la cifra se usa como referencia. Para estudiar si una cantidad es cercana al doble de otra, calcula primero el doble exacto y luego la diferencia con el valor señalado en la fuente."
+      }
+    ],
+    "problem": "¿Qué frase es más fiel al registro, «Cabo Inga recibe exactamente el doble» o «Cabo Inga registra cerca del doble»?",
+    "steps": [
+      "Calcula 464 × 2 = 928 mm.",
+      "Compara la referencia de Cabo Inga con el doble. 935 − 928 = 7 mm.",
+      "Recupera la expresión «alrededor de» y evita atribuir exactitud adicional al dato."
+    ],
+    "answer": "«Cerca del doble» comunica mejor el resultado. Los dos valores de referencia difieren en 7 mm al comparar Cabo Inga con el doble de Puerto Pizarro.",
+    "research": "Dibuja dos segmentos consecutivos que representen 464 mm cada uno. Señala dónde quedaría el valor aproximado de 935 mm. Usa una escala reducida y anótala.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Usa la referencia anual del SENAMHI para Puerto Pizarro de 464 mm y para Cabo Inga de alrededor de 935 mm. Pide que contraste la expresión «exactamente el doble» y justifique una frase precisa. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué dato comparten las dos estaciones según la fuente?",
+      "options": [
+        "La concentración de lluvias entre febrero y abril.",
+        "Una precipitación idéntica en cada uno de los doce meses.",
+        "La misma cantidad de lluvia anual."
+      ],
+      "correct": 0,
+      "explanation": "La época de mayor concentración coincide, aunque los acumulados sean distintos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Al restar las dos cifras anuales de la tabla, ¿cuántos milímetros se obtienen como diferencia aproximada?",
+        "answers": [
+          "471"
+        ],
+        "hint": "Resta 464 de 935 sin duplicar ningún valor.",
+        "explanation": "935 − 464 = 471 mm. Se conserva el sentido aproximado de la cifra de Cabo Inga."
+      },
+      {
+        "type": "choice",
+        "hint": "Distingue «mayormente» de «únicamente».",
+        "q": "¿Por qué no podemos asignar toda la lluvia del año a febrero, marzo y abril?",
+        "options": [
+          "La fuente habla de concentración, no de exclusividad.",
+          "Un acumulado anual siempre se reparte en doce partes iguales.",
+          "Los dos valores anuales son referencias de un solo día."
+        ],
+        "correct": 0,
+        "explanation": "El registro señala el periodo que concentra gran parte de la lluvia y deja abierta la cantidad de otros meses."
+      }
+    ],
+    "diagram": {
+      "title": "Lluvias de Tumbes",
+      "items": [
+        {
+          "label": "Estaciones",
+          "detail": "Dos referencias"
+        },
+        {
+          "label": "Temporada",
+          "detail": "Febrero a abril"
+        },
+        {
+          "label": "Doble",
+          "detail": "928 frente a unos 935"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "SENAMHI · Climas del Perú (2021, PDF, página digital 54)",
+        "url": "https://www.senamhi.gob.pe/load/file/01404SENA-4.pdf#page=54"
+      },
+      {
+        "name": "Atlas · Valle del río Tumbes (CC BY 2.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Valle_del_r%C3%ADo_Tumbes_(9103997357).jpg"
+      }
+    ],
+    "icono": "🗺️",
+    "iconos": [
+      "🌧️",
+      "📆",
+      "⚖️"
+    ],
+    "table": {
+      "caption": "SENAMHI · Estaciones de Tumbes, página digital 54",
+      "headers": [
+        "Estación",
+        "Precipitación anual (mm)"
+      ],
+      "rows": [
+        [
+          "Puerto Pizarro",
+          "464"
+        ],
+        [
+          "Cabo Inga",
+          "Aproximadamente 935"
+        ]
+      ]
+    },
+    "photo": "p369",
+    "document": "pub_sena00",
+    "docPage": 54
+  },
+  {
+    "id": "g05cti23",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Modelos y límites de la evidencia",
+    "title": "Una explicación de las estaciones que debe servir en dos hemisferios",
+    "intro": "Contrasta dos predicciones con un modelo de la duración del día al norte y al sur del ecuador.",
+    "sections": [
+      {
+        "title": "Dos hipótesis rivales",
+        "text": "Una propuesta dice que las estaciones se deben solo a la distancia de la Tierra al Sol. Si esa fuera toda la explicación, quedaría por aclarar por qué dos lugares del mismo planeta tienen comportamientos opuestos en un mismo mes. Otra propuesta considera la inclinación del eje terrestre durante el recorrido alrededor del Sol."
+      },
+      {
+        "title": "Una comparación en espejo",
+        "text": "La tabla presenta duraciones redondeadas de luz en dos lugares imaginarios a igual distancia angular del ecuador, uno al norte y otro al sur. Se consideran los momentos cercanos a los solsticios de junio y diciembre. Los datos son de un modelo didáctico."
+      }
+    ],
+    "problem": "En junio el norte tiene 14 horas de luz y el sur 10. En diciembre se invierten las cantidades. ¿Cuál propuesta explica mejor este contraste?",
+    "steps": [
+      "Observa que en la misma fecha los lugares tienen duraciones diferentes.",
+      "Comprueba que al pasar de junio a diciembre el cambio tiene sentidos opuestos.",
+      "Relaciona los días más largos con el hemisferio inclinado hacia el Sol en cada parte de la órbita."
+    ],
+    "answer": "La inclinación del eje explica que los hemisferios alternen cuál recibe más horas de luz. La distancia del planeta al Sol por sí sola no explica esa oposición.",
+    "research": "Dibuja dos líneas de veinticuatro casillas y marca las horas iluminadas del modelo en junio. Intercambia los valores para diciembre. Evita observar directamente el Sol.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Compara dos puntos ficticios en hemisferios opuestos con días de 14 y 10 horas cerca de un solsticio y el orden inverso en el otro. Pídeme distinguir las predicciones de dos explicaciones sin observación solar directa. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué se mantiene comparable al escoger los dos lugares del modelo?",
+      "options": [
+        "El hemisferio en que se encuentran.",
+        "La cantidad de horas de luz de junio.",
+        "Su distancia angular al ecuador."
+      ],
+      "correct": 2,
+      "explanation": "Los dos lugares están a igual distancia angular del ecuador en lados opuestos. Así se compara una posición equivalente al norte y al sur."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En el punto sur, ¿cuántas horas aumenta la duración del día de junio a diciembre en este modelo?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Compara la fila del sur en los dos meses.",
+        "explanation": "14 − 10 = 4 horas de luz adicionales."
+      },
+      {
+        "type": "choice",
+        "hint": "Revisa cómo se eligieron los puntos y qué tipo de datos se usan.",
+        "q": "¿Qué límite debe mencionarse al explicar la tabla?",
+        "options": [
+          "La tabla es una medición tomada hoy en Lima.",
+          "Todos los lugares de un hemisferio tienen la misma cantidad de horas de luz.",
+          "Las cifras se eligieron para dos posiciones concretas del modelo."
+        ],
+        "correct": 2,
+        "explanation": "La duración cambia según el lugar y la fecha. Estos valores son ilustrativos."
+      }
+    ],
+    "diagram": {
+      "title": "Un cambio en sentidos opuestos",
+      "items": [
+        {
+          "label": "Día largo",
+          "detail": "14 horas de luz"
+        },
+        {
+          "label": "Fechas",
+          "detail": "Junio y diciembre"
+        },
+        {
+          "label": "Eje",
+          "detail": "Está inclinado"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Gravedad y Órbitas",
+        "url": "https://phet.colorado.edu/es/simulations/gravity-and-orbits"
+      },
+      {
+        "name": "NASA Space Place · ¿Cuál es la causa de las estaciones?",
+        "url": "https://spaceplace.nasa.gov/seasons/sp/"
+      }
+    ],
+    "icono": "🌍",
+    "iconos": [
+      "🌅",
+      "🗓️",
+      "📐"
+    ],
+    "table": {
+      "caption": "Duración aproximada de luz en un modelo didáctico",
+      "headers": [
+        "Ubicación",
+        "Junio (h)",
+        "Diciembre (h)"
+      ],
+      "rows": [
+        [
+          "Punto norte",
+          "14",
+          "10"
+        ],
+        [
+          "Punto sur",
+          "10",
+          "14"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti24",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Modelos y límites de la evidencia",
+    "title": "La misma cantidad de luz sobre superficies de diferente tamaño",
+    "intro": "Utiliza una cuadrícula para interpretar qué muestra un modelo de iluminación y qué no llega a medir.",
+    "sections": [
+      {
+        "title": "La pregunta del dibujo",
+        "text": "Un mismo conjunto de doce unidades de energía luminosa alcanza dos superficies cuadriculadas en el mismo intervalo. En A la luz llega de frente y cubre cuatro casillas. En B llega inclinada y cubre seis. Se supone que el reparto es uniforme dentro de cada zona y que todas las casillas son iguales."
+      },
+      {
+        "title": "Un modelo con límites",
+        "text": "Se calcula cuánto recibe en promedio una casilla al repartir las doce unidades entre las casillas iluminadas. La idea sirve para pensar cómo influye la inclinación de la luz. Una temperatura real también depende de los materiales, del aire y de otros intercambios de energía."
+      }
+    ],
+    "problem": "¿El cambio de inclinación modifica la energía total del dibujo o la cantidad que corresponde a cada casilla?",
+    "steps": [
+      "Calcula el reparto en A. 12 ÷ 4 = 3 unidades por casilla.",
+      "Calcula el reparto en B. 12 ÷ 6 = 2 unidades por casilla.",
+      "Recupera los totales. 4 × 3 y 6 × 2 dan doce."
+    ],
+    "answer": "La energía total representada es igual. Al cubrir una superficie mayor, cada casilla recibe menos en promedio. El dibujo no mide grados de temperatura.",
+    "research": "Sobre una hoja, distribuye doce puntos en tres casillas y después en cuatro. Explica por qué el tamaño de cada casilla debe permanecer igual. Trabaja únicamente con el dibujo.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Dame dos repartos virtuales de la misma energía luminosa sobre cuadrículas de distinto número de casillas iguales. Pídeme interpretar el reparto sin convertirlo en una temperatura real. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué condición debe cumplirse para comparar las casillas de A y B?",
+      "options": [
+        "Ambas zonas deben cubrir exactamente cuatro casillas.",
+        "Todas deben recibir siempre tres unidades.",
+        "Todas deben representar la misma área."
+      ],
+      "correct": 2,
+      "explanation": "Comparar por casilla equivale a comparar por la misma cantidad de superficie solo si las casillas tienen igual área."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si las doce unidades se reparten de manera uniforme en tres casillas, ¿cuántas unidades recibe cada una?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Divide la energía representada entre las tres casillas.",
+        "explanation": "12 ÷ 3 = 4 unidades por casilla."
+      },
+      {
+        "type": "choice",
+        "hint": "Revisa qué magnitud se midió realmente.",
+        "q": "¿Qué dato adicional necesitarías para afirmar que una superficie real está dos grados más caliente?",
+        "options": [
+          "Lecturas comparables de temperatura.",
+          "El número de puntos de una sola casilla.",
+          "Los colores elegidos para el esquema."
+        ],
+        "correct": 0,
+        "explanation": "La cuadrícula representa reparto de energía. Comparar temperaturas exige una medición de temperatura."
+      }
+    ],
+    "diagram": {
+      "title": "Repartir doce unidades",
+      "items": [
+        {
+          "label": "Casillas",
+          "detail": "Cuatro frente a seis"
+        },
+        {
+          "label": "Inclinación",
+          "detail": "Cambia el área cubierta"
+        },
+        {
+          "label": "Límite",
+          "detail": "Sin medir temperatura"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "NASA Space Place · ¿Cuál es la causa de las estaciones?",
+        "url": "https://spaceplace.nasa.gov/seasons/sp/"
+      }
+    ],
+    "icono": "☀️",
+    "iconos": [
+      "🟨",
+      "📐",
+      "🔎"
+    ],
+    "table": {
+      "caption": "Reparto uniforme en una cuadrícula simulada",
+      "headers": [
+        "Iluminación",
+        "Energía total en unidades",
+        "Casillas iluminadas"
+      ],
+      "rows": [
+        [
+          "De frente",
+          "12",
+          "4"
+        ],
+        [
+          "Inclinada",
+          "12",
+          "6"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti25",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Modelos y límites de la evidencia",
+    "title": "El día y el año en una animación acelerada",
+    "intro": "Descubre si una sola escala de tiempo permite explicar dos movimientos de un modelo de la Tierra.",
+    "sections": [
+      {
+        "title": "Dos fenómenos, dos duraciones",
+        "text": "La Tierra gira alrededor de su eje y se traslada alrededor del Sol. Para esta comparación escolar tomamos un día de 24 horas y un año aproximado de 365 días. Una animación dibuja un ciclo de día y noche en 2 segundos y completa una vuelta alrededor del Sol en 20 segundos."
+      },
+      {
+        "title": "Una escala temporal",
+        "text": "Si se usa la misma aceleración para ambos procesos, el número de días por año debe mantenerse. Algunas animaciones cambian por separado la duración de cada movimiento para que se vean con claridad. Es útil explicitar esa decisión."
+      }
+    ],
+    "problem": "¿Se puede usar la animación para contar cuántos días tiene un año terrestre?",
+    "steps": [
+      "Divide 20 segundos entre 2 segundos por ciclo. La animación presenta diez ciclos por vuelta.",
+      "Compara diez ciclos con los 365 días de la referencia aproximada.",
+      "Calcula cuánto duraría una vuelta con un solo criterio de escala. 365 × 2 = 730 segundos."
+    ],
+    "answer": "La animación sirve para distinguir dos movimientos, pero sus tiempos no conservan la relación real. Con dos segundos por día, un año aproximado requeriría 730 segundos.",
+    "research": "Traza una banda de diez casillas para el año de la animación. Junto a ella escribe qué aviso añadirías para que nadie confunda esos diez ciclos con el año terrestre.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Presenta una animación descrita sobre papel que acelere de forma distinta el día y el año. Pídeme comprobar su escala y redactar una advertencia para otra clase. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué se conserva en la propuesta aunque las duraciones estén modificadas?",
+      "options": [
+        "La distinción entre girar sobre el eje y recorrer una órbita.",
+        "La cantidad real de días que tiene un año.",
+        "La duración de un día real en segundos."
+      ],
+      "correct": 0,
+      "explanation": "El modelo muestra dos movimientos distintos. La relación de tiempo entre ellos fue alterada."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se muestran 3 vueltas de 20 segundos y el ciclo diario dura 2 segundos, ¿cuántos ciclos diarios aparecen en pantalla?",
+        "answers": [
+          "30"
+        ],
+        "hint": "Calcula primero los segundos de las tres vueltas.",
+        "explanation": "3 × 20 = 60 segundos de pantalla. 60 ÷ 2 = 30 ciclos."
+      },
+      {
+        "type": "choice",
+        "hint": "Multiplica los segundos por día por el número de días de referencia.",
+        "q": "¿Qué ajuste conservaría la relación aproximada de 365 días por año si se usara un segundo por día?",
+        "options": [
+          "Una vuelta de 24 segundos.",
+          "Una vuelta de 365 segundos.",
+          "Una vuelta de 10 segundos."
+        ],
+        "correct": 1,
+        "explanation": "365 días de un segundo cada uno ocupan 365 segundos de animación."
+      }
+    ],
+    "diagram": {
+      "title": "Escalas de una animación",
+      "items": [
+        {
+          "label": "Ciclo diario",
+          "detail": "2 segundos de pantalla"
+        },
+        {
+          "label": "Vuelta",
+          "detail": "20 segundos de pantalla"
+        },
+        {
+          "label": "Órbita",
+          "detail": "10 ciclos representados"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "PhET · Gravedad y Órbitas",
+        "url": "https://phet.colorado.edu/es/simulations/gravity-and-orbits"
+      },
+      {
+        "name": "NASA Space Place · Nuestro planeta Tierra",
+        "url": "https://spaceplace.nasa.gov/all-about-earth/sp/"
+      }
+    ],
+    "icono": "🌎",
+    "iconos": [
+      "🔁",
+      "🕰️",
+      "🪐"
+    ],
+    "table": {
+      "caption": "Referencia escolar y tiempo simulado",
+      "headers": [
+        "Proceso",
+        "Duración aproximada real",
+        "En pantalla (s)"
+      ],
+      "rows": [
+        [
+          "Ciclo de día y noche",
+          "1 día",
+          "2"
+        ],
+        [
+          "Vuelta alrededor del Sol",
+          "365 días",
+          "20"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g05cti26",
+    "subject": "Ciencia y Tecnología",
+    "grade": 5,
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Modelos y límites de la evidencia",
+    "title": "Una segunda región obliga a cambiar la conclusión",
+    "intro": "Integra registros de cuatro estaciones para contrastar una regla que parecía explicar una sola pareja.",
+    "sections": [
+      {
+        "title": "Una afirmación para revisar",
+        "text": "En Amazonas, Jazán está a mayor altitud que Aramango y presenta menor precipitación anual. Un grupo propone «La estación más alta de cada pareja siempre tendrá menos lluvia». Para probar esa regla consulta otra pareja del departamento de Ica en el mismo estudio del SENAMHI."
+      },
+      {
+        "title": "Comprobar sin mezclar departamentos",
+        "text": "En Ica, Hacienda Bernales se sitúa a 293 m y registra 2 mm anuales. San Juan de Yánac está a 2513 m y registra 145 mm. La comparación se realiza dentro de cada pareja. El propósito es buscar si el sentido de la diferencia se repite."
+      }
+    ],
+    "problem": "¿Qué respuesta darías al grupo si el informe debe incluir los resultados, una dificultad y una mejora del estudio?",
+    "steps": [
+      "Ordena las estaciones de Amazonas por altitud. De 508 a 1354 m, la lluvia pasa de 1832 a 1102 mm.",
+      "Ordena las de Ica. De 293 a 2513 m, la precipitación sube de 2 a 145 mm.",
+      "Contrasta los sentidos. La relación cambia entre parejas y también hay otras características del lugar que no se han controlado."
+    ],
+    "answer": "La segunda pareja contradice la regla general. En estos datos no basta la altitud para predecir qué estación tendrá más lluvia. Conviene ampliar el estudio a lugares con condiciones de relieve y cercanía al mar comparables.",
+    "research": "Redacta un informe de cuatro líneas con pregunta, un dato de cada departamento y una mejora. Contrasta los registros con las páginas digitales 22 y 35 de Climas del Perú.",
+    "prompt": "Guíame en una indagación de 5.º de primaria del Perú. Usa estas parejas del SENAMHI con altitud en metros y precipitación anual en milímetros. Aramango 508 y 1832, Jazán 1354 y 1102, Hacienda Bernales 293 y 2, San Juan de Yánac 2513 y 145. Pídeme contrastar una regla sobre altitud y lluvia y proponer una mejora. Trabaja solo con datos en papel y modelos simulados. Identifica las cifras de práctica. Haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué observación contradice el «siempre» de la afirmación inicial?",
+      "options": [
+        "Las dos parejas de estaciones se ubican en Perú.",
+        "En Ica la estación de mayor altitud tiene más precipitación que la de menor altitud.",
+        "En Amazonas Jazán está a mayor altitud que Aramango."
+      ],
+      "correct": 1,
+      "explanation": "La regla predice menos lluvia en el lugar más alto. En Ica los valores de la pareja se ordenan en el sentido opuesto."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En la pareja de Ica, ¿cuántos milímetros más de precipitación anual registra San Juan de Yánac que Hacienda Bernales?",
+        "answers": [
+          "143"
+        ],
+        "hint": "Compara los dos datos de lluvia de Ica.",
+        "explanation": "145 − 2 = 143 mm. En esa pareja la estación más alta presenta el valor mayor."
+      },
+      {
+        "type": "choice",
+        "hint": "Una regla que falla no prueba que una característica carezca de importancia.",
+        "q": "¿Cuál es la conclusión más prudente sobre la causa de las diferencias?",
+        "options": [
+          "Se ha demostrado que la altitud nunca influye en las lluvias.",
+          "Falta estudiar otras condiciones además de la altitud.",
+          "Ica y Amazonas deben tener siempre resultados contrarios."
+        ],
+        "correct": 1,
+        "explanation": "Los registros cuestionan una explicación única. Se necesitan más comparaciones para evaluar cómo intervienen distintos factores."
+      }
+    ],
+    "diagram": {
+      "title": "Comparaciones entre regiones",
+      "items": [
+        {
+          "label": "Altitud",
+          "detail": "Ordenar cada pareja"
+        },
+        {
+          "label": "Lluvia",
+          "detail": "Dos sentidos distintos"
+        },
+        {
+          "label": "Mejora",
+          "detail": "Buscar otras variables"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 20 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 282, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=282"
+      },
+      {
+        "name": "MINEDU · Indagación en 5.º de primaria (PDF, página digital 283, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=283"
+      },
+      {
+        "name": "SENAMHI · Climas del Perú (2021, PDF, página digital 35)",
+        "url": "https://www.senamhi.gob.pe/load/file/01404SENA-4.pdf#page=35"
+      },
+      {
+        "name": "SENAMHI · Climas del Perú (2021, PDF, página digital 22)",
+        "url": "https://www.senamhi.gob.pe/load/file/01404SENA-4.pdf#page=22"
+      },
+      {
+        "name": "SENAMHI · Red de estaciones",
+        "url": "https://www.senamhi.gob.pe/?p=estaciones"
+      }
+    ],
+    "icono": "📋",
+    "iconos": [
+      "⛰️",
+      "🌧️",
+      "🔍"
+    ],
+    "table": {
+      "caption": "SENAMHI · Climas del Perú, páginas digitales 22 y 35",
+      "headers": [
+        "Estación",
+        "Departamento",
+        "Altitud (m)",
+        "Lluvia anual (mm)"
+      ],
+      "rows": [
+        [
+          "Aramango",
+          "Amazonas",
+          "508",
+          "1832"
+        ],
+        [
+          "Jazán",
+          "Amazonas",
+          "1354",
+          "1102"
+        ],
+        [
+          "Hacienda Bernales",
+          "Ica",
+          "293",
+          "2"
+        ],
+        [
+          "San Juan de Yánac",
+          "Ica",
+          "2513",
+          "145"
+        ]
+      ]
+    },
+    "document": "pub_sena00",
+    "docPage": 35
+  }
+]

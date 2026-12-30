@@ -1,0 +1,21 @@
+# Edición escolar de Kantu Perú
+
+Trabajamos un grado y un curso por turno. Coordinación valida el curso reunido y autoriza el siguiente. La pauta es el Programa Curricular de Primaria o Secundaria del Perú. La distribución en temas de la aplicación es una propuesta propia. Los desempeños por grado mandan sobre las listas genéricas y las actividades de ampliación deben quedar señaladas como tales.
+
+## Encargo de cada autor
+
+Recibe el grado numérico, el curso, su parte y un prefijo. El grado 1 a 6 coincide con primaria, 7 a 11 corresponde a 1.º a 5.º de secundaria. Revisa las entradas del mismo grado y área de content/colegio/lessons.json y las ya escritas en content/peru/series para evitar reiteraciones. Puedes ver un esquema del encargo con `.venv/bin/python tools/plan.py GRADO SIGLA`. Usa las fuentes del programa curricular que correspondan al grado y otras pertinentes, de preferencia peruanas y con URL directa comprobada. Evita afirmar que la secuencia exacta es oficial.
+
+- Guarda una lista válida de fichas en `content/peru/series/PREFIJO.json`. Usa ids PREFIJO01, PREFIJO02 y así sucesivamente, sin espacios, con solo letras y dígitos. Revisa que la materia y la competencia coincidan exactamente con content/colegio/competencias.json. El número de competencia simboliza el texto completo en la propiedad competency. Agrupa la secuencia en unidades con nombres breves. Mira un archivo g01 del mismo curso si necesitas el esquema.
+- Cada tema enseña una idea concreta con ejemplos distintos. Define la idea antes de evaluarla, desarrolla dos apartados útiles, resuelve un problema explicado paso a paso, propón un reto aplicable y un prompt que sirva como tutor guiado. Respeta el nivel de lectura. Evita respuestas ya dadas por el enunciado, frases de relleno y opciones absurdas. En los mayores ofrece razonamiento cada vez más rico y problemas de varias etapas.
+- Incluye `quiz` y dos `extras` con enunciados nuevos y claves explicadas, al menos una pregunta de marcado y una de respuesta corta inequívoca (word o number). Da variantes válidas y usa `strict:true` cuando la ortografía forme parte de lo que se evalúa. Los cálculos deben tener solución verificable. Soluciones numéricas sin unidades en answers, especifica en el enunciado qué unidad se pide.
+- Agrega diagram e iconos con tres partes vinculadas al tema. Comprueba que existan en node_modules/@twemoji/svg o usa esquemas matemáticos con fig compatible con tools/figures.py. Identifica posibles láminas ya publicadas cuando correspondan y comunica la referencia y licencia a coordinación, sin inventarlas. No llames lámina a tu esquema.
+- Los temas se pueden escribir con las herramientas que ya usaste, con tools/autor.py o directamente en JSON. Todos los campos son necesarios. Si necesitas un guion particular, úsalo en tmp/ con nombre exclusivo, el JSON es la fuente definitiva. Escribe a un archivo temporal y renombra al final cuando puedas para evitar lecturas incompletas.
+- Verifica tu bloque antes de informar. No sobrescribas catálogos globales, la interfaz ni otras partes del curso. No subas cambios a la red ni hagas commits. Reporta a coordinación con el total real de fichas, fuentes y cualquier incidencia. Espera para avanzar.
+
+## Mapa y alcance
+
+Los códigos de curso para los archivos son ma Matemática, co Comunicación, ct Ciencia y Tecnología, ps Personal Social, hs Ciencias Sociales, in Inglés, ar Arte y Cultura, dp Desarrollo Personal, Ciudadanía y Cívica, ef Educación Física, et Educación para el Trabajo, er Educación Religiosa, cs Castellano como segunda lengua, tr Competencias transversales. Mantén el nombre íntegro del curso en la ficha.
+
+En primaria, Inglés queda como curso adicional que se puede activar por grado. El castellano como segunda lengua se dirige a quienes aprenden en un contexto multilingüe. En religión evaluamos la comprensión y el diálogo, con respeto a la libertad de conciencia. Educación Física permite participación adaptada y con supervisión. Al escribir sobre el patrimonio, las localidades o las lenguas se distinguen hechos comprobables de ejemplos o historias inventadas para practicar. Evita que el trabajo solicite datos personales o exponga a un menor a riesgos.
+

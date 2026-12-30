@@ -1,0 +1,1269 @@
+[
+ {
+  "id": "jm02001",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Numeración y valor posicional",
+  "title": "El tablero de valor posicional",
+  "intro": "Una cifra cambia de valor cuando cambia de lugar. Las unidades se escriben en la última columna y las decenas justo antes.",
+  "sections": [
+   {
+    "title": "Estrategia",
+    "text": "Empieza por la derecha y avanza una posición por cada grupo de diez."
+   },
+   {
+    "title": "Practica con este caso",
+    "text": "¿Qué número forman 4 decenas y 7 unidades?"
+   }
+  ],
+  "problem": "¿Qué número forman 4 decenas y 7 unidades?",
+  "steps": [
+   "Cada decena vale diez. Agrupa 4 × 10 = 40 unidades.",
+   "Añade 7 unidades sin reagrupar. El número queda en 47."
+  ],
+  "answer": "Resultado: 47.",
+  "quiz": {
+   "q": "¿Qué número forman 2 decenas y 5 unidades?",
+   "options": [
+    "35",
+    "50",
+    "24",
+    "25"
+   ],
+   "correct": 3,
+   "explanation": "Cada decena vale diez. Agrupa 2 × 10 = 20 unidades. Añade 5 unidades sin reagrupar. El número queda en 25.",
+   "hint": "Empieza por la derecha y avanza una posición por cada grupo de diez."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Qué número forman 9 decenas y 6 unidades?",
+    "answers": [
+     "96"
+    ],
+    "explanation": "Cada decena vale diez. Agrupa 9 × 10 = 90 unidades. Añade 6 unidades sin reagrupar. El número queda en 96.",
+    "hint": "Empieza por la derecha y avanza una posición por cada grupo de diez."
+   },
+   {
+    "type": "number",
+    "q": "¿Qué número forman 8 decenas y 9 unidades?",
+    "answers": [
+     "89"
+    ],
+    "explanation": "Cada decena vale diez. Agrupa 8 × 10 = 80 unidades. Añade 9 unidades sin reagrupar. El número queda en 89.",
+    "hint": "Empieza por la derecha y avanza una posición por cada grupo de diez."
+   }
+  ],
+  "research": "Fabrica dos tarjetas con cifras distintas y permuta sus lugares. Compara los valores.",
+  "diagram": {
+   "title": "Numeración y valor posicional",
+   "items": [
+    {
+     "label": "Pregunta",
+     "detail": "¿Qué número forman 4 decenas y 7 unidades?"
+    },
+    {
+     "label": "Pista",
+     "detail": "Cada decena vale diez. Agrupa 4 × 10 = 40 unidades."
+    },
+    {
+     "label": "Explicación",
+     "detail": "Añade 7 unidades sin reagrupar. El número queda en 47."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · 2.º de primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «El tablero de valor posicional» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. ¿Qué número forman 4 decenas y 7 unidades? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre numeración y valor posicional.",
+  "fig": "base 47"
+ },
+ {
+  "id": "jm02002",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Numeración y valor posicional",
+  "title": "La cifra de las unidades",
+  "intro": "La cifra ubicada al final de un número natural indica cuántas unidades sueltas quedan después de formar todos los grupos de diez posibles.",
+  "sections": [
+   {
+    "title": "Estrategia",
+    "text": "Separa los grupos de diez. Cuenta solo las unidades que quedaron sin agrupar."
+   },
+   {
+    "title": "Practica con este caso",
+    "text": "Con 46 botones se arman bolsitas completas de diez. ¿Cuántos botones quedan sueltos?"
+   }
+  ],
+  "problem": "Con 46 botones se arman bolsitas completas de diez. ¿Cuántos botones quedan sueltos?",
+  "steps": [
+   "El número se puede escribir 46 = 40 + 6.",
+   "En 40 hay 4 grupos de diez. Los otros 6 botones son unidades sueltas."
+  ],
+  "answer": "Resultado: 6.",
+  "quiz": {
+   "q": "Con 18 botones se arman bolsitas completas de diez. ¿Cuántos botones quedan sueltos?",
+   "options": [
+    "13",
+    "8",
+    "18",
+    "10"
+   ],
+   "correct": 1,
+   "explanation": "El número se puede escribir 18 = 10 + 8. En 10 hay 1 grupos de diez. Los otros 8 botones son unidades sueltas.",
+   "hint": "Separa los grupos de diez. Cuenta solo las unidades que quedaron sin agrupar."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Con 45 botones se arman bolsitas completas de diez. ¿Cuántos botones quedan sueltos?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "El número se puede escribir 45 = 40 + 5. En 40 hay 4 grupos de diez. Los otros 5 botones son unidades sueltas.",
+    "hint": "Separa los grupos de diez. Cuenta solo las unidades que quedaron sin agrupar."
+   },
+   {
+    "type": "number",
+    "q": "Con 33 botones se arman bolsitas completas de diez. ¿Cuántos botones quedan sueltos?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "El número se puede escribir 33 = 30 + 3. En 30 hay 3 grupos de diez. Los otros 3 botones son unidades sueltas.",
+    "hint": "Separa los grupos de diez. Cuenta solo las unidades que quedaron sin agrupar."
+   }
+  ],
+  "research": "Prueba con un número que termine en cero y explica por qué se llenan todas las bolsitas sin que sobre nada.",
+  "diagram": {
+   "title": "Numeración y valor posicional",
+   "items": [
+    {
+     "label": "Pregunta",
+     "detail": "Con 46 botones se arman bolsitas completas de diez. ¿Cuántos botones quedan sueltos?"
+    },
+    {
+     "label": "Pista",
+     "detail": "El número se puede escribir 46 = 40 + 6."
+    },
+    {
+     "label": "Explicación",
+     "detail": "En 40 hay 4 grupos de diez. Los otros 6 botones son unidades sueltas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · 2.º de primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «La cifra de las unidades» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. Con 46 botones se arman bolsitas completas de diez. ¿Cuántos botones quedan sueltos? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre numeración y valor posicional."
+ },
+ {
+  "id": "jm02003",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Numeración y valor posicional",
+  "title": "Agrupar unidades en paquetes",
+  "intro": "Una decena se puede formar intercambiando diez unidades por un paquete. Los paquetes se cuentan completos.",
+  "sections": [
+   {
+    "title": "Estrategia",
+    "text": "Cuenta decenas enteras y deja aparte las unidades sueltas."
+   },
+   {
+    "title": "Practica con este caso",
+    "text": "De 21 naranjas se hacen mallas de 10. ¿Cuántas mallas completas se obtienen?"
+   }
+  ],
+  "problem": "De 21 naranjas se hacen mallas de 10. ¿Cuántas mallas completas se obtienen?",
+  "steps": [
+   "Busca el múltiplo de diez más cercano por debajo o igual a 21. Es 20.",
+   "Esa cantidad llena 2 mallas. Quedan 1 naranjas, menos de diez."
+  ],
+  "answer": "Resultado: 2.",
+  "quiz": {
+   "q": "De 30 naranjas se hacen mallas de 10. ¿Cuántas mallas completas se obtienen?",
+   "options": [
+    "5",
+    "1",
+    "3",
+    "8"
+   ],
+   "correct": 2,
+   "explanation": "Busca el múltiplo de diez más cercano por debajo o igual a 30. Es 30. Esa cantidad llena 3 mallas. Quedan 0 naranjas, menos de diez.",
+   "hint": "Cuenta decenas enteras y deja aparte las unidades sueltas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "De 15 naranjas se hacen mallas de 10. ¿Cuántas mallas completas se obtienen?",
+    "answers": [
+     "1"
+    ],
+    "explanation": "Busca el múltiplo de diez más cercano por debajo o igual a 15. Es 10. Esa cantidad llena 1 mallas. Quedan 5 naranjas, menos de diez.",
+    "hint": "Cuenta decenas enteras y deja aparte las unidades sueltas."
+   },
+   {
+    "type": "number",
+    "q": "De 45 naranjas se hacen mallas de 10. ¿Cuántas mallas completas se obtienen?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "Busca el múltiplo de diez más cercano por debajo o igual a 45. Es 40. Esa cantidad llena 4 mallas. Quedan 5 naranjas, menos de diez.",
+    "hint": "Cuenta decenas enteras y deja aparte las unidades sueltas."
+   }
+  ],
+  "research": "Representa 25, 29 y 30 con marcas agrupadas. Describe cuándo se completa una malla nueva.",
+  "diagram": {
+   "title": "Numeración y valor posicional",
+   "items": [
+    {
+     "label": "Pregunta",
+     "detail": "De 21 naranjas se hacen mallas de 10. ¿Cuántas mallas completas se obtienen?"
+    },
+    {
+     "label": "Pista",
+     "detail": "Busca el múltiplo de diez más cercano por debajo o igual a 21. Es 20."
+    },
+    {
+     "label": "Explicación",
+     "detail": "Esa cantidad llena 2 mallas. Quedan 1 naranjas, menos de diez."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · 2.º de primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Agrupar unidades en paquetes» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. De 21 naranjas se hacen mallas de 10. ¿Cuántas mallas completas se obtienen? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre numeración y valor posicional."
+ },
+ {
+  "id": "jm02004",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Numeración y valor posicional",
+  "title": "La decena siguiente",
+  "intro": "La recta numérica permite encontrar cuántas unidades faltan para llegar al próximo grupo de diez.",
+  "sections": [
+   {
+    "title": "Estrategia",
+    "text": "Mira las unidades y pregúntate qué les falta para llegar a diez."
+   },
+   {
+    "title": "Practica con este caso",
+    "text": "Un álbum tiene 38 figuritas. ¿Cuántas faltan para llegar a 40?"
+   }
+  ],
+  "problem": "Un álbum tiene 38 figuritas. ¿Cuántas faltan para llegar a 40?",
+  "steps": [
+   "La última decena incompleta tiene 8 unidades.",
+   "Calcula 10 − 8 = 2. Si sumas 2 a 38, llegas a 40."
+  ],
+  "answer": "Resultado: 2.",
+  "quiz": {
+   "q": "Un álbum tiene 46 figuritas. ¿Cuántas faltan para llegar a 50?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "14"
+   ],
+   "correct": 1,
+   "explanation": "La última decena incompleta tiene 6 unidades. Calcula 10 − 6 = 4. Si sumas 4 a 46, llegas a 50.",
+   "hint": "Mira las unidades y pregúntate qué les falta para llegar a diez."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un álbum tiene 45 figuritas. ¿Cuántas faltan para llegar a 50?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "La última decena incompleta tiene 5 unidades. Calcula 10 − 5 = 5. Si sumas 5 a 45, llegas a 50.",
+    "hint": "Mira las unidades y pregúntate qué les falta para llegar a diez."
+   },
+   {
+    "type": "number",
+    "q": "Un álbum tiene 42 figuritas. ¿Cuántas faltan para llegar a 50?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "La última decena incompleta tiene 2 unidades. Calcula 10 − 2 = 8. Si sumas 8 a 42, llegas a 50.",
+    "hint": "Mira las unidades y pregúntate qué les falta para llegar a diez."
+   }
+  ],
+  "research": "Elige tres números terminados en siete. Observa qué se repite al completar la siguiente decena.",
+  "diagram": {
+   "title": "Numeración y valor posicional",
+   "items": [
+    {
+     "label": "Pregunta",
+     "detail": "Un álbum tiene 38 figuritas. ¿Cuántas faltan para llegar a 40?"
+    },
+    {
+     "label": "Pista",
+     "detail": "La última decena incompleta tiene 8 unidades."
+    },
+    {
+     "label": "Explicación",
+     "detail": "Calcula 10 − 8 = 2. Si sumas 2 a 38, llegas a 40."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · 2.º de primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «La decena siguiente» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. Un álbum tiene 38 figuritas. ¿Cuántas faltan para llegar a 40? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre numeración y valor posicional."
+ },
+ {
+  "id": "jm02005",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Numeración y valor posicional",
+  "title": "Ordenar tarjetas y buscar el mayor",
+  "intro": "Entre dos números con la misma cantidad de cifras, la primera diferencia que encuentras desde la izquierda decide cuál es mayor.",
+  "sections": [
+   {
+    "title": "Estrategia",
+    "text": "Lee cada columna en orden. Solo pasa a la siguiente si las cifras coinciden."
+   },
+   {
+    "title": "Practica con este caso",
+    "text": "¿Cuál es el número mayor entre 15, 41 y 2?"
+   }
+  ],
+  "problem": "¿Cuál es el número mayor entre 15, 41 y 2?",
+  "steps": [
+   "2 tiene una sola cifra y los otros tienen más. Compara 41 con 15.",
+   "La primera posición en que difieren favorece a 41. También puedes comprobar que 41 − 15 = 26, una diferencia positiva."
+  ],
+  "answer": "Resultado: 41.",
+  "quiz": {
+   "q": "¿Cuál es el número mayor entre 44, 48 y 8?",
+   "options": [
+    "96",
+    "48",
+    "53",
+    "49"
+   ],
+   "correct": 1,
+   "explanation": "8 tiene una sola cifra y los otros tienen más. Compara 48 con 44. La primera posición en que difieren favorece a 48. También puedes comprobar que 48 − 44 = 4, una diferencia positiva.",
+   "hint": "Lee cada columna en orden. Solo pasa a la siguiente si las cifras coinciden."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuál es el número mayor entre 38, 45 y 5?",
+    "answers": [
+     "45"
+    ],
+    "explanation": "5 tiene una sola cifra y los otros tienen más. Compara 45 con 38. La primera posición en que difieren favorece a 45. También puedes comprobar que 45 − 38 = 7, una diferencia positiva.",
+    "hint": "Lee cada columna en orden. Solo pasa a la siguiente si las cifras coinciden."
+   },
+   {
+    "type": "number",
+    "q": "¿Cuál es el número mayor entre 21, 32 y 7?",
+    "answers": [
+     "32"
+    ],
+    "explanation": "7 tiene una sola cifra y los otros tienen más. Compara 32 con 21. La primera posición en que difieren favorece a 32. También puedes comprobar que 32 − 21 = 11, una diferencia positiva.",
+    "hint": "Lee cada columna en orden. Solo pasa a la siguiente si las cifras coinciden."
+   }
+  ],
+  "research": "Elige tres números de dos cifras que empiecen por la misma decena. Ordénalos usando solo las unidades.",
+  "diagram": {
+   "title": "Numeración y valor posicional",
+   "items": [
+    {
+     "label": "Pregunta",
+     "detail": "¿Cuál es el número mayor entre 15, 41 y 2?"
+    },
+    {
+     "label": "Pista",
+     "detail": "2 tiene una sola cifra y los otros tienen más. Compara 41 con 15."
+    },
+    {
+     "label": "Explicación",
+     "detail": "La primera posición en que difieren favorece a 41. También puedes comprobar que 41 − 15 = 26, una diferencia positiva."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · 2.º de primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Ordenar tarjetas y buscar el mayor» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. ¿Cuál es el número mayor entre 15, 41 y 2? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre numeración y valor posicional."
+ },
+ {
+  "id": "jm02006",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Operaciones y problemas",
+  "title": "Sumas sin canje",
+  "intro": "Puedes sumar por separado las unidades y las decenas cuando en cada posición obtienes una sola cifra.",
+  "sections": [
+   {
+    "title": "Estrategia",
+    "text": "Alinea las unidades de ambos sumandos. Después junta las decenas."
+   },
+   {
+    "title": "Practica con este caso",
+    "text": "En la biblioteca de Puno hay 45 cuentos y 31 poemas. ¿Cuántos libros son?"
+   }
+  ],
+  "problem": "En la biblioteca de Puno hay 45 cuentos y 31 poemas. ¿Cuántos libros son?",
+  "steps": [
+   "Suma las unidades. 5 + 1 = 6.",
+   "Las decenas suman 4 + 3 = 7. El resultado es 7 decenas y 6 unidades."
+  ],
+  "answer": "Resultado: 76.",
+  "quiz": {
+   "q": "En la biblioteca de Puno hay 32 cuentos y 51 poemas. ¿Cuántos libros son?",
+   "options": [
+    "83",
+    "82",
+    "85",
+    "84"
+   ],
+   "correct": 0,
+   "explanation": "Suma las unidades. 2 + 1 = 3. Las decenas suman 3 + 5 = 8. El resultado es 8 decenas y 3 unidades.",
+   "hint": "Alinea las unidades de ambos sumandos. Después junta las decenas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En la biblioteca de Puno hay 36 cuentos y 41 poemas. ¿Cuántos libros son?",
+    "answers": [
+     "77"
+    ],
+    "explanation": "Suma las unidades. 6 + 1 = 7. Las decenas suman 3 + 4 = 7. El resultado es 7 decenas y 7 unidades.",
+    "hint": "Alinea las unidades de ambos sumandos. Después junta las decenas."
+   },
+   {
+    "type": "number",
+    "q": "En la biblioteca de Puno hay 54 cuentos y 21 poemas. ¿Cuántos libros son?",
+    "answers": [
+     "75"
+    ],
+    "explanation": "Suma las unidades. 4 + 1 = 5. Las decenas suman 5 + 2 = 7. El resultado es 7 decenas y 5 unidades.",
+    "hint": "Alinea las unidades de ambos sumandos. Después junta las decenas."
+   }
+  ],
+  "research": "Inventa una suma de dos números de dos cifras que no requiera reagrupar. Explica cómo elegiste las unidades.",
+  "diagram": {
+   "title": "Operaciones y problemas",
+   "items": [
+    {
+     "label": "Pregunta",
+     "detail": "En la biblioteca de Puno hay 45 cuentos y 31 poemas. ¿Cuántos libros son?"
+    },
+    {
+     "label": "Pista",
+     "detail": "Suma las unidades. 5 + 1 = 6."
+    },
+    {
+     "label": "Explicación",
+     "detail": "Las decenas suman 4 + 3 = 7. El resultado es 7 decenas y 6 unidades."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · 2.º de primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Sumas sin canje» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. En la biblioteca de Puno hay 45 cuentos y 31 poemas. ¿Cuántos libros son? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre operaciones y problemas."
+ },
+ {
+  "id": "jm02007",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Operaciones y problemas",
+  "title": "Sumas con canje de unidades",
+  "intro": "Diez unidades se convierten en una nueva decena. Si sumas unidades y juntas diez o más, haz el canje antes de sumar las decenas.",
+  "sections": [
+   {
+    "title": "Estrategia",
+    "text": "Anota las unidades que quedan sueltas y suma la nueva decena a las demás."
+   },
+   {
+    "title": "Practica con este caso",
+    "text": "Una tienda vendió 28 panes por la mañana y 63 por la tarde. Calcula el total."
+   }
+  ],
+  "problem": "Una tienda vendió 28 panes por la mañana y 63 por la tarde. Calcula el total.",
+  "steps": [
+   "Las unidades suman 8 + 3 = 11. Cambia diez por una decena y quedan 1 unidades.",
+   "Suma 2 + 6 + 1 = 9 decenas. Por tanto hay 91 panes."
+  ],
+  "answer": "Resultado: 91.",
+  "quiz": {
+   "q": "Una tienda vendió 58 panes por la mañana y 38 por la tarde. Calcula el total.",
+   "options": [
+    "94",
+    "97",
+    "96",
+    "101"
+   ],
+   "correct": 2,
+   "explanation": "Las unidades suman 8 + 8 = 16. Cambia diez por una decena y quedan 6 unidades. Suma 5 + 3 + 1 = 9 decenas. Por tanto hay 96 panes.",
+   "hint": "Anota las unidades que quedan sueltas y suma la nueva decena a las demás."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una tienda vendió 28 panes por la mañana y 36 por la tarde. Calcula el total.",
+    "answers": [
+     "64"
+    ],
+    "explanation": "Las unidades suman 8 + 6 = 14. Cambia diez por una decena y quedan 4 unidades. Suma 2 + 3 + 1 = 6 decenas. Por tanto hay 64 panes.",
+    "hint": "Anota las unidades que quedan sueltas y suma la nueva decena a las demás."
+   },
+   {
+    "type": "number",
+    "q": "Una tienda vendió 48 panes por la mañana y 23 por la tarde. Calcula el total.",
+    "answers": [
+     "71"
+    ],
+    "explanation": "Las unidades suman 8 + 3 = 11. Cambia diez por una decena y quedan 1 unidades. Suma 4 + 2 + 1 = 7 decenas. Por tanto hay 71 panes.",
+    "hint": "Anota las unidades que quedan sueltas y suma la nueva decena a las demás."
+   }
+  ],
+  "research": "Escribe la suma en columnas. Colorea la decena nueva para no olvidarla en la siguiente columna.",
+  "diagram": {
+   "title": "Operaciones y problemas",
+   "items": [
+    {
+     "label": "Pregunta",
+     "detail": "Una tienda vendió 28 panes por la mañana y 63 por la tarde. Calcula el total."
+    },
+    {
+     "label": "Pista",
+     "detail": "Las unidades suman 8 + 3 = 11. Cambia diez por una decena y quedan 1 unidades."
+    },
+    {
+     "label": "Explicación",
+     "detail": "Suma 2 + 6 + 1 = 9 decenas. Por tanto hay 91 panes."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · 2.º de primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Sumas con canje de unidades» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. Una tienda vendió 28 panes por la mañana y 63 por la tarde. Calcula el total. Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre operaciones y problemas."
+ },
+ {
+  "id": "jm02008",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Operaciones y problemas",
+  "title": "Restas con desagrupación",
+  "intro": "Podemos cambiar una decena por diez unidades sin cambiar el número. Así es posible quitar más unidades de las que aparecen sueltas.",
+  "sections": [
+   {
+    "title": "Estrategia",
+    "text": "Cambia una decena y señala cuántas quedan. Después resta columna por columna."
+   },
+   {
+    "title": "Practica con este caso",
+    "text": "En una canasta hay 81 mandarinas. Si salen 69, ¿cuántas quedan?"
+   }
+  ],
+  "problem": "En una canasta hay 81 mandarinas. Si salen 69, ¿cuántas quedan?",
+  "steps": [
+   "En 81 hay una unidad suelta. Cambia una decena y tendrás 7 decenas y 11 unidades.",
+   "Quita 9 de las 11 unidades y 6 de las 7 decenas. Resultan 1 decenas y 2 unidades."
+  ],
+  "answer": "Resultado: 12.",
+  "quiz": {
+   "q": "En una canasta hay 71 mandarinas. Si salen 24, ¿cuántas quedan?",
+   "options": [
+    "46",
+    "52",
+    "49",
+    "47"
+   ],
+   "correct": 3,
+   "explanation": "En 71 hay una unidad suelta. Cambia una decena y tendrás 6 decenas y 11 unidades. Quita 4 de las 11 unidades y 2 de las 6 decenas. Resultan 4 decenas y 7 unidades.",
+   "hint": "Cambia una decena y señala cuántas quedan. Después resta columna por columna."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En una canasta hay 91 mandarinas. Si salen 54, ¿cuántas quedan?",
+    "answers": [
+     "37"
+    ],
+    "explanation": "En 91 hay una unidad suelta. Cambia una decena y tendrás 8 decenas y 11 unidades. Quita 4 de las 11 unidades y 5 de las 8 decenas. Resultan 3 decenas y 7 unidades.",
+    "hint": "Cambia una decena y señala cuántas quedan. Después resta columna por columna."
+   },
+   {
+    "type": "number",
+    "q": "En una canasta hay 51 mandarinas. Si salen 24, ¿cuántas quedan?",
+    "answers": [
+     "27"
+    ],
+    "explanation": "En 51 hay una unidad suelta. Cambia una decena y tendrás 4 decenas y 11 unidades. Quita 4 de las 11 unidades y 2 de las 4 decenas. Resultan 2 decenas y 7 unidades.",
+    "hint": "Cambia una decena y señala cuántas quedan. Después resta columna por columna."
+   }
+  ],
+  "research": "Comprueba tu resultado sumando la cantidad que salió. ¿Reconstruyes la cantidad original?",
+  "diagram": {
+   "title": "Operaciones y problemas",
+   "items": [
+    {
+     "label": "Pregunta",
+     "detail": "En una canasta hay 81 mandarinas. Si salen 69, ¿cuántas quedan?"
+    },
+    {
+     "label": "Pista",
+     "detail": "En 81 hay una unidad suelta. Cambia una decena y tendrás 7 decenas y 11 unidades."
+    },
+    {
+     "label": "Explicación",
+     "detail": "Quita 9 de las 11 unidades y 6 de las 7 decenas. Resultan 1 decenas y 2 unidades."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · 2.º de primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Restas con desagrupación» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. En una canasta hay 81 mandarinas. Si salen 69, ¿cuántas quedan? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre operaciones y problemas."
+ },
+ {
+  "id": "jm02009",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Operaciones y problemas",
+  "title": "Buscar la cantidad inicial",
+  "intro": "Si conocemos cuánto se agregó y cuánto quedó al final, podemos averiguar el inicio al deshacer la suma.",
+  "sections": [
+   {
+    "title": "Estrategia",
+    "text": "Dibuja el total como una barra. Separa el tramo que llegó al final."
+   },
+   {
+    "title": "Practica con este caso",
+    "text": "Después de recibir 13 nuevos libros, una biblioteca tiene 39 libros. ¿Cuántos tenía antes?"
+   }
+  ],
+  "problem": "Después de recibir 13 nuevos libros, una biblioteca tiene 39 libros. ¿Cuántos tenía antes?",
+  "steps": [
+   "El total final incluye tanto los anteriores como los nuevos. Resta los nuevos. 39 − 13 = 26.",
+   "Comprueba devolviendo los libros recibidos. 26 + 13 = 39."
+  ],
+  "answer": "Resultado: 26.",
+  "quiz": {
+   "q": "Después de recibir 40 nuevos libros, una biblioteca tiene 44 libros. ¿Cuántos tenía antes?",
+   "options": [
+    "5",
+    "6",
+    "4",
+    "2"
+   ],
+   "correct": 2,
+   "explanation": "El total final incluye tanto los anteriores como los nuevos. Resta los nuevos. 44 − 40 = 4. Comprueba devolviendo los libros recibidos. 4 + 40 = 44.",
+   "hint": "Dibuja el total como una barra. Separa el tramo que llegó al final."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Después de recibir 12 nuevos libros, una biblioteca tiene 34 libros. ¿Cuántos tenía antes?",
+    "answers": [
+     "22"
+    ],
+    "explanation": "El total final incluye tanto los anteriores como los nuevos. Resta los nuevos. 34 − 12 = 22. Comprueba devolviendo los libros recibidos. 22 + 12 = 34.",
+    "hint": "Dibuja el total como una barra. Separa el tramo que llegó al final."
+   },
+   {
+    "type": "number",
+    "q": "Después de recibir 26 nuevos libros, una biblioteca tiene 42 libros. ¿Cuántos tenía antes?",
+    "answers": [
+     "16"
+    ],
+    "explanation": "El total final incluye tanto los anteriores como los nuevos. Resta los nuevos. 42 − 26 = 16. Comprueba devolviendo los libros recibidos. 16 + 26 = 42.",
+    "hint": "Dibuja el total como una barra. Separa el tramo que llegó al final."
+   }
+  ],
+  "research": "Inventa una historia inversa en la que salgan objetos. Explica qué harías para descubrir el inicio.",
+  "diagram": {
+   "title": "Operaciones y problemas",
+   "items": [
+    {
+     "label": "Pregunta",
+     "detail": "Después de recibir 13 nuevos libros, una biblioteca tiene 39 libros. ¿Cuántos tenía antes?"
+    },
+    {
+     "label": "Pista",
+     "detail": "El total final incluye tanto los anteriores como los nuevos. Resta los nuevos. 39 − 13 = 26."
+    },
+    {
+     "label": "Explicación",
+     "detail": "Comprueba devolviendo los libros recibidos. 26 + 13 = 39."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · 2.º de primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Buscar la cantidad inicial» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. Después de recibir 13 nuevos libros, una biblioteca tiene 39 libros. ¿Cuántos tenía antes? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre operaciones y problemas."
+ },
+ {
+  "id": "jm02010",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Operaciones y problemas",
+  "title": "Juntar y quitar en dos pasos",
+  "intro": "Cuando una historia tiene dos cambios hay que seguir el orden en que ocurren. Guarda el resultado después del primer cambio.",
+  "sections": [
+   {
+    "title": "Estrategia",
+    "text": "Usa una flecha para cada llegada o salida. Anota el nuevo total antes de continuar."
+   },
+   {
+    "title": "Practica con este caso",
+    "text": "En una estación hay 17 pasajeros. Llegan 9 y se van 3. ¿Cuántos quedan?"
+   }
+  ],
+  "problem": "En una estación hay 17 pasajeros. Llegan 9 y se van 3. ¿Cuántos quedan?",
+  "steps": [
+   "Primero llegan personas, por eso sumas 17 + 9 = 26.",
+   "Ahora usa el nuevo total. Se van 3, entonces 26 − 3 = 23."
+  ],
+  "answer": "Resultado: 23.",
+  "quiz": {
+   "q": "En una estación hay 20 pasajeros. Llegan 7 y se van 9. ¿Cuántos quedan?",
+   "options": [
+    "36",
+    "20",
+    "18",
+    "16"
+   ],
+   "correct": 2,
+   "explanation": "Primero llegan personas, por eso sumas 20 + 7 = 27. Ahora usa el nuevo total. Se van 9, entonces 27 − 9 = 18.",
+   "hint": "Usa una flecha para cada llegada o salida. Anota el nuevo total antes de continuar."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En una estación hay 28 pasajeros. Llegan 7 y se van 3. ¿Cuántos quedan?",
+    "answers": [
+     "32"
+    ],
+    "explanation": "Primero llegan personas, por eso sumas 28 + 7 = 35. Ahora usa el nuevo total. Se van 3, entonces 35 − 3 = 32.",
+    "hint": "Usa una flecha para cada llegada o salida. Anota el nuevo total antes de continuar."
+   },
+   {
+    "type": "number",
+    "q": "En una estación hay 15 pasajeros. Llegan 7 y se van 9. ¿Cuántos quedan?",
+    "answers": [
+     "13"
+    ],
+    "explanation": "Primero llegan personas, por eso sumas 15 + 7 = 22. Ahora usa el nuevo total. Se van 9, entonces 22 − 9 = 13.",
+    "hint": "Usa una flecha para cada llegada o salida. Anota el nuevo total antes de continuar."
+   }
+  ],
+  "research": "Haz una recta con los dos cambios. Decide si quedaste por encima o por debajo de donde comenzaste.",
+  "diagram": {
+   "title": "Operaciones y problemas",
+   "items": [
+    {
+     "label": "Pregunta",
+     "detail": "En una estación hay 17 pasajeros. Llegan 9 y se van 3. ¿Cuántos quedan?"
+    },
+    {
+     "label": "Pista",
+     "detail": "Primero llegan personas, por eso sumas 17 + 9 = 26."
+    },
+    {
+     "label": "Explicación",
+     "detail": "Ahora usa el nuevo total. Se van 3, entonces 26 − 3 = 23."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · 2.º de primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Juntar y quitar en dos pasos» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. En una estación hay 17 pasajeros. Llegan 9 y se van 3. ¿Cuántos quedan? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre operaciones y problemas."
+ },
+ {
+  "id": "jm02011",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Operaciones y problemas",
+  "title": "La suma repetida y los grupos",
+  "intro": "Cuando cada paquete contiene la misma cantidad podemos sumar esa cantidad tantas veces como paquetes haya.",
+  "sections": [
+   {
+    "title": "Estrategia",
+    "text": "Cuenta primero los paquetes. Después revisa cuántas unidades tiene cada paquete."
+   },
+   {
+    "title": "Practica con este caso",
+    "text": "En 3 platos colocan 2 aceitunas en cada uno. ¿Cuántas aceitunas hay?"
+   }
+  ],
+  "problem": "En 3 platos colocan 2 aceitunas en cada uno. ¿Cuántas aceitunas hay?",
+  "steps": [
+   "Cada plato añade exactamente 2 aceitunas. Escribe 2 + 2 + 2.",
+   "Hay 3 grupos de 2. En total se cuentan 6 aceitunas."
+  ],
+  "answer": "Resultado: 6.",
+  "quiz": {
+   "q": "En 5 platos colocan 6 aceitunas en cada uno. ¿Cuántas aceitunas hay?",
+   "options": [
+    "32",
+    "35",
+    "30",
+    "60"
+   ],
+   "correct": 2,
+   "explanation": "Cada plato añade exactamente 6 aceitunas. Escribe 6 + 6 + 6 + 6 + 6. Hay 5 grupos de 6. En total se cuentan 30 aceitunas.",
+   "hint": "Cuenta primero los paquetes. Después revisa cuántas unidades tiene cada paquete."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En 5 platos colocan 4 aceitunas en cada uno. ¿Cuántas aceitunas hay?",
+    "answers": [
+     "20"
+    ],
+    "explanation": "Cada plato añade exactamente 4 aceitunas. Escribe 4 + 4 + 4 + 4 + 4. Hay 5 grupos de 4. En total se cuentan 20 aceitunas.",
+    "hint": "Cuenta primero los paquetes. Después revisa cuántas unidades tiene cada paquete."
+   },
+   {
+    "type": "number",
+    "q": "En 5 platos colocan 7 aceitunas en cada uno. ¿Cuántas aceitunas hay?",
+    "answers": [
+     "35"
+    ],
+    "explanation": "Cada plato añade exactamente 7 aceitunas. Escribe 7 + 7 + 7 + 7 + 7. Hay 5 grupos de 7. En total se cuentan 35 aceitunas.",
+    "hint": "Cuenta primero los paquetes. Después revisa cuántas unidades tiene cada paquete."
+   }
+  ],
+  "research": "Representa el reparto con círculos y puntos. Compara el total con otro dibujo donde intercambies las cantidades.",
+  "diagram": {
+   "title": "Operaciones y problemas",
+   "items": [
+    {
+     "label": "Pregunta",
+     "detail": "En 3 platos colocan 2 aceitunas en cada uno. ¿Cuántas aceitunas hay?"
+    },
+    {
+     "label": "Pista",
+     "detail": "Cada plato añade exactamente 2 aceitunas. Escribe 2 + 2 + 2."
+    },
+    {
+     "label": "Explicación",
+     "detail": "Hay 3 grupos de 2. En total se cuentan 6 aceitunas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · 2.º de primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «La suma repetida y los grupos» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. En 3 platos colocan 2 aceitunas en cada uno. ¿Cuántas aceitunas hay? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre operaciones y problemas.",
+  "fig": "array 3 2",
+  "plus": true
+ },
+ {
+  "id": "jm02012",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Operaciones y problemas",
+  "title": "El triple y los tres grupos",
+  "intro": "El triple de una cantidad reúne tres grupos de ese tamaño. Se puede calcular como el doble más un grupo.",
+  "sections": [
+   {
+    "title": "Estrategia",
+    "text": "Forma dos grupos iguales y añade un tercero del mismo tamaño."
+   },
+   {
+    "title": "Practica con este caso",
+    "text": "En una mesa hay 9 trompos. En otra hay el triple. ¿Cuántos hay solo en la otra mesa?"
+   }
+  ],
+  "problem": "En una mesa hay 9 trompos. En otra hay el triple. ¿Cuántos hay solo en la otra mesa?",
+  "steps": [
+   "El doble es 9 + 9 = 18.",
+   "Para el triple agrega un grupo más. 18 + 9 = 27."
+  ],
+  "answer": "Resultado: 27.",
+  "quiz": {
+   "q": "En una mesa hay 6 trompos. En otra hay el triple. ¿Cuántos hay solo en la otra mesa?",
+   "options": [
+    "16",
+    "36",
+    "20",
+    "18"
+   ],
+   "correct": 3,
+   "explanation": "El doble es 6 + 6 = 12. Para el triple agrega un grupo más. 12 + 6 = 18.",
+   "hint": "Forma dos grupos iguales y añade un tercero del mismo tamaño."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En una mesa hay 4 trompos. En otra hay el triple. ¿Cuántos hay solo en la otra mesa?",
+    "answers": [
+     "12"
+    ],
+    "explanation": "El doble es 4 + 4 = 8. Para el triple agrega un grupo más. 8 + 4 = 12.",
+    "hint": "Forma dos grupos iguales y añade un tercero del mismo tamaño."
+   },
+   {
+    "type": "number",
+    "q": "En una mesa hay 3 trompos. En otra hay el triple. ¿Cuántos hay solo en la otra mesa?",
+    "answers": [
+     "9"
+    ],
+    "explanation": "El doble es 3 + 3 = 6. Para el triple agrega un grupo más. 6 + 3 = 9.",
+    "hint": "Forma dos grupos iguales y añade un tercero del mismo tamaño."
+   }
+  ],
+  "research": "Dibuja el doble y el triple de la misma cantidad. Explica de dónde sale la diferencia.",
+  "diagram": {
+   "title": "Operaciones y problemas",
+   "items": [
+    {
+     "label": "Pregunta",
+     "detail": "En una mesa hay 9 trompos. En otra hay el triple. ¿Cuántos hay solo en la otra mesa?"
+    },
+    {
+     "label": "Pista",
+     "detail": "El doble es 9 + 9 = 18."
+    },
+    {
+     "label": "Explicación",
+     "detail": "Para el triple agrega un grupo más. 18 + 9 = 27."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · 2.º de primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «El triple y los tres grupos» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. En una mesa hay 9 trompos. En otra hay el triple. ¿Cuántos hay solo en la otra mesa? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre operaciones y problemas.",
+  "fig": "array 3 9",
+  "plus": true
+ },
+ {
+  "id": "jm02013",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Operaciones y problemas",
+  "title": "Repartos exactos",
+  "intro": "Un reparto equitativo da la misma cantidad a cada persona. Cuando no queda nada sin repartir, el reparto es exacto.",
+  "sections": [
+   {
+    "title": "Estrategia",
+    "text": "Dibuja a quienes reciben y coloca un objeto en cada grupo por turno."
+   },
+   {
+    "title": "Practica con este caso",
+    "text": "En Huancayo se reparten 28 duraznos por igual entre 4 familias. ¿Cuántos recibe cada una?"
+   }
+  ],
+  "problem": "En Huancayo se reparten 28 duraznos por igual entre 4 familias. ¿Cuántos recibe cada una?",
+  "steps": [
+   "Forma 4 grupos. Cada ronda utiliza 4 duraznos.",
+   "Después de 7 rondas se usaron 4 × 7 = 28 duraznos. Cada familia recibió 7."
+  ],
+  "answer": "Resultado: 7.",
+  "quiz": {
+   "q": "En Huancayo se reparten 12 duraznos por igual entre 2 familias. ¿Cuántos recibe cada una?",
+   "options": [
+    "16",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 1,
+   "explanation": "Forma 2 grupos. Cada ronda utiliza 2 duraznos. Después de 6 rondas se usaron 2 × 6 = 12 duraznos. Cada familia recibió 6.",
+   "hint": "Dibuja a quienes reciben y coloca un objeto en cada grupo por turno."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En Huancayo se reparten 32 duraznos por igual entre 4 familias. ¿Cuántos recibe cada una?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "Forma 4 grupos. Cada ronda utiliza 4 duraznos. Después de 8 rondas se usaron 4 × 8 = 32 duraznos. Cada familia recibió 8.",
+    "hint": "Dibuja a quienes reciben y coloca un objeto en cada grupo por turno."
+   },
+   {
+    "type": "number",
+    "q": "En Huancayo se reparten 12 duraznos por igual entre 3 familias. ¿Cuántos recibe cada una?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "Forma 3 grupos. Cada ronda utiliza 3 duraznos. Después de 4 rondas se usaron 3 × 4 = 12 duraznos. Cada familia recibió 4.",
+    "hint": "Dibuja a quienes reciben y coloca un objeto en cada grupo por turno."
+   }
+  ],
+  "research": "Representa un reparto con fichas y cambia la cantidad de grupos. Prueba si aún es exacto.",
+  "diagram": {
+   "title": "Operaciones y problemas",
+   "items": [
+    {
+     "label": "Pregunta",
+     "detail": "En Huancayo se reparten 28 duraznos por igual entre 4 familias. ¿Cuántos recibe cada una?"
+    },
+    {
+     "label": "Pista",
+     "detail": "Forma 4 grupos. Cada ronda utiliza 4 duraznos."
+    },
+    {
+     "label": "Explicación",
+     "detail": "Después de 7 rondas se usaron 4 × 7 = 28 duraznos. Cada familia recibió 7."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · 2.º de primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Repartos exactos» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. En Huancayo se reparten 28 duraznos por igual entre 4 familias. ¿Cuántos recibe cada una? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre operaciones y problemas.",
+  "fig": "array 4 7",
+  "plus": true
+ },
+ {
+  "id": "jm02014",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Operaciones y problemas",
+  "title": "El vuelto de dos compras",
+  "intro": "Para hallar el vuelto de varias compras, primero junta todos los precios. Al pago se le quita el gasto total.",
+  "sections": [
+   {
+    "title": "Estrategia",
+    "text": "Calcula el gasto una sola vez y comprueba que vuelto más gasto sea el monto entregado."
+   },
+   {
+    "title": "Practica con este caso",
+    "text": "Compras un cuaderno de S/ 5 y colores de S/ 6. Si pagas con S/ 20, ¿cuántos soles te devuelven?"
+   }
+  ],
+  "problem": "Compras un cuaderno de S/ 5 y colores de S/ 6. Si pagas con S/ 20, ¿cuántos soles te devuelven?",
+  "steps": [
+   "Sumas los dos precios. 5 + 6 = 11 soles.",
+   "Del pago quitas el gasto total. 20 − 11 = 9 soles."
+  ],
+  "answer": "Resultado: 9.",
+  "quiz": {
+   "q": "Compras un cuaderno de S/ 2 y colores de S/ 3. Si pagas con S/ 20, ¿cuántos soles te devuelven?",
+   "options": [
+    "15",
+    "20",
+    "16",
+    "14"
+   ],
+   "correct": 0,
+   "explanation": "Sumas los dos precios. 2 + 3 = 5 soles. Del pago quitas el gasto total. 20 − 5 = 15 soles.",
+   "hint": "Calcula el gasto una sola vez y comprueba que vuelto más gasto sea el monto entregado."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Compras un cuaderno de S/ 5 y colores de S/ 7. Si pagas con S/ 20, ¿cuántos soles te devuelven?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "Sumas los dos precios. 5 + 7 = 12 soles. Del pago quitas el gasto total. 20 − 12 = 8 soles.",
+    "hint": "Calcula el gasto una sola vez y comprueba que vuelto más gasto sea el monto entregado."
+   },
+   {
+    "type": "number",
+    "q": "Compras un cuaderno de S/ 7 y colores de S/ 2. Si pagas con S/ 20, ¿cuántos soles te devuelven?",
+    "answers": [
+     "11"
+    ],
+    "explanation": "Sumas los dos precios. 7 + 2 = 9 soles. Del pago quitas el gasto total. 20 − 9 = 11 soles.",
+    "hint": "Calcula el gasto una sola vez y comprueba que vuelto más gasto sea el monto entregado."
+   }
+  ],
+  "research": "Diseña una lista de dos compras distintas que dejen el mismo vuelto al pagar con S/ 20.",
+  "diagram": {
+   "title": "Operaciones y problemas",
+   "items": [
+    {
+     "label": "Pregunta",
+     "detail": "Compras un cuaderno de S/ 5 y colores de S/ 6. Si pagas con S/ 20, ¿cuántos soles te devuelven?"
+    },
+    {
+     "label": "Pista",
+     "detail": "Sumas los dos precios. 5 + 6 = 11 soles."
+    },
+    {
+     "label": "Explicación",
+     "detail": "Del pago quitas el gasto total. 20 − 11 = 9 soles."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · 2.º de primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «El vuelto de dos compras» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. Compras un cuaderno de S/ 5 y colores de S/ 6. Si pagas con S/ 20, ¿cuántos soles te devuelven? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre operaciones y problemas."
+ }
+]

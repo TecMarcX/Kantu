@@ -1,0 +1,4344 @@
+[
+  {
+    "id": "g05mad01",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Encuestas y recuentos",
+    "title": "¿Contamos libros, préstamos o lectores?",
+    "intro": "Distingue qué representa cada registro antes de responder una pregunta sobre una biblioteca.",
+    "sections": [
+      {
+        "title": "Tres unidades de conteo",
+        "text": "La población es el conjunto que interesa estudiar. Para conocer la lectura de quinto podemos estudiar a sus estudiantes. El registro de préstamos, en cambio, tiene una fila por operación. Un mismo lector puede aparecer en varias fechas."
+      },
+      {
+        "title": "Agrupar sin perder libros",
+        "text": "En la tabla de práctica, una letra identifica siempre al mismo lector ficticio. Para contar lectores, junta las filas con la misma letra. Para contar libros prestados, suma las cantidades de todas las filas, aunque se repita la letra."
+      }
+    ],
+    "problem": "La biblioteca registró cinco operaciones en tres días. ¿Cuántos lectores distintos participaron y cuántos libros se prestaron en total?",
+    "steps": [
+      "Reúne las filas A y A, B y B, y deja C aparte.",
+      "Suma por lector. A retiró 2 + 1 = 3 libros, B retiró 1 + 2 = 3 y C retiró 3.",
+      "Comprueba el total con la columna original. 2 + 1 + 1 + 3 + 2 = 9."
+    ],
+    "answer": "Participaron tres lectores en cinco operaciones. Se prestaron nueve libros. El registro no indica cuántos llegaron a leerse.",
+    "research": "Agrega un préstamo ficticio de dos libros a la letra C. Explica qué totales cambian y qué total permanece.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Crea una lista de préstamos con letras repetidas y varios libros por operación. Pídeme contar por separado lectores, préstamos y libros. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Cuál es la población de interés si queremos saber qué leen todos los estudiantes de quinto de la escuela?",
+      "options": [
+        "Los libros de la mesa de préstamos.",
+        "Todo el estudiantado de quinto de esa escuela.",
+        "Las cinco operaciones registradas."
+      ],
+      "correct": 1,
+      "explanation": "La pregunta trata de los estudiantes de quinto, incluso de quienes no aparezcan en el registro de esos días."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos libros se prestaron el miércoles según el registro?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Suma las dos filas de ese día.",
+        "explanation": "C retiró tres y B retiró dos. En conjunto son cinco libros."
+      },
+      {
+        "type": "choice",
+        "hint": "Distingue retirar un libro de terminar de leerlo.",
+        "q": "¿Qué afirmación requeriría datos adicionales?",
+        "options": [
+          "El martes hubo una operación.",
+          "Cada lector terminó los tres libros que retiró.",
+          "B pidió libros en dos días distintos."
+        ],
+        "correct": 1,
+        "explanation": "La tabla documenta préstamos. Para saber si se terminó la lectura habría que preguntar por ella."
+      }
+    ],
+    "diagram": {
+      "title": "Un registro y tres cuentas",
+      "items": [
+        {
+          "label": "Lectores",
+          "detail": "Tres letras distintas"
+        },
+        {
+          "label": "Días",
+          "detail": "Cinco operaciones"
+        },
+        {
+          "label": "Libros",
+          "detail": "Nueve libros prestados"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "MINEDU · Estadística escolar ESCALE",
+        "url": "https://escale.minedu.gob.pe/"
+      }
+    ],
+    "icono": "📚",
+    "iconos": [
+      "🏫",
+      "🗓️",
+      "📒"
+    ],
+    "table": {
+      "caption": "Registro ficticio de biblioteca",
+      "headers": [
+        "Día",
+        "Lector",
+        "Libros"
+      ],
+      "rows": [
+        [
+          "Lunes",
+          "A",
+          "2"
+        ],
+        [
+          "Lunes",
+          "B",
+          "1"
+        ],
+        [
+          "Martes",
+          "A",
+          "1"
+        ],
+        [
+          "Miércoles",
+          "C",
+          "3"
+        ],
+        [
+          "Miércoles",
+          "B",
+          "2"
+        ]
+      ]
+    },
+    "fig": "datos5 tabla 0 Una_fila_por_operación_de_préstamo Día~Lector~Libros Lunes~A~2 Lunes~B~1 Martes~A~1 Miércoles~C~3 Miércoles~B~2"
+  },
+  {
+    "id": "g05mad02",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Encuestas y recuentos",
+    "title": "Probar una encuesta antes de aplicarla",
+    "intro": "Descubre cuándo preguntar por dos productos a la vez oculta información necesaria para decidir.",
+    "sections": [
+      {
+        "title": "Prueba con cuatro respuestas",
+        "text": "El grupo quiere elegir qué cultivo investigar. Ensaya «¿Te interesa estudiar el maíz o el mango?» con respuestas sí o no. Tres personas contestan sí. El resultado todavía no permite saber qué cultivo prefiere cada una."
+      },
+      {
+        "title": "Una pregunta para la decisión",
+        "text": "La segunda versión dice «Para la exposición, ¿qué cultivo investigarías primero? Elige maíz, mango u otro». Incluye «otro» para que nadie deba escoger un cultivo que no le interesa. Se hace una sola marca por respuesta."
+      }
+    ],
+    "problem": "En la segunda prueba con las mismas cuatro personas, dos eligen maíz, una mango y una otro cultivo. ¿Se podía obtener ese reparto usando solo los tres síes iniciales?",
+    "steps": [
+      "Identifica qué cultivos reúne la primera pregunta.",
+      "Imagina tres síes de personas que prefieren únicamente mango. También darían tres síes.",
+      "Comprueba el recuento nuevo. 2 + 1 + 1 = 4."
+    ],
+    "answer": "Los tres síes admiten distintos repartos. La segunda pregunta identifica una elección por persona y permite comparar las opciones.",
+    "research": "Cambia una pregunta que mezcle dos actividades por una que pida escoger cuál practicar primero. Simula cinco respuestas y comprueba el total.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Muéstrame una encuesta escolar de práctica con una pregunta ambigua y dos versiones mejoradas. Pídeme elegir cuál recoge la información necesaria para una decisión. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué condición permite sumar las frecuencias de la segunda versión y obtener cuatro personas?",
+      "options": [
+        "Todas las opciones nombran un cultivo preciso.",
+        "Las personas respondieron dos encuestas distintas.",
+        "Cada persona eligió una sola opción."
+      ],
+      "correct": 2,
+      "explanation": "Al haber una marca por persona se cuentan cuatro respuestas distintas. La categoría «otro» puede incluir varios cultivos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Se agregan tres respuestas nuevas a favor del mango. ¿Qué frecuencia tendrá ahora el mango?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Busca el conteo de mango en la segunda versión.",
+        "explanation": "Había una respuesta a favor del mango. 1 + 3 = 4."
+      },
+      {
+        "type": "choice",
+        "hint": "Conviene conservar la posibilidad de una elección diferente.",
+        "q": "¿Qué mejora permitiría saber qué incluye la categoría «otro»?",
+        "options": [
+          "Eliminar todas las respuestas de esa categoría.",
+          "Cambiar «otro» por una segunda casilla de mango.",
+          "Pedir que se indique el cultivo elegido en ese caso."
+        ],
+        "correct": 2,
+        "explanation": "Una respuesta breve junto a «otro» identifica la alternativa y conserva una elección por participante."
+      }
+    ],
+    "diagram": {
+      "title": "Una decisión de aula",
+      "items": [
+        {
+          "label": "Mango",
+          "detail": "Una primera elección"
+        },
+        {
+          "label": "Maíz",
+          "detail": "Dos elecciones"
+        },
+        {
+          "label": "Otro",
+          "detail": "Una elección"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "MINEDU · Estadística escolar ESCALE",
+        "url": "https://escale.minedu.gob.pe/"
+      }
+    ],
+    "icono": "🧺",
+    "iconos": [
+      "🥭",
+      "🌽",
+      "🗳️"
+    ],
+    "table": {
+      "caption": "Segunda versión de la encuesta simulada",
+      "headers": [
+        "Cultivo",
+        "Elecciones"
+      ],
+      "rows": [
+        [
+          "Maíz",
+          "2"
+        ],
+        [
+          "Mango",
+          "1"
+        ],
+        [
+          "Otro",
+          "1"
+        ]
+      ]
+    },
+    "fig": "datos5 puntos 0 Cada_punto_representa_una_primera_elección Maíz~2 Mango~1 Otro~1"
+  },
+  {
+    "id": "g05mad03",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Encuestas y recuentos",
+    "title": "Un periodo común para una entrevista",
+    "intro": "Revisa si las cantidades se pueden comparar antes de reunir las respuestas de dos equipos.",
+    "sections": [
+      {
+        "title": "Elegir un periodo",
+        "text": "Un equipo pregunta cuántos días se usó la biblioteca de aula durante los últimos cinco días de clase. Otro pregunta por los últimos diez. Las dos preguntas producen números enteros, pero las oportunidades de visita son distintas."
+      },
+      {
+        "title": "Recuperar el dato adecuado",
+        "text": "Para estudiar los últimos cinco días podemos pedir al segundo equipo que consulte su registro diario y cuente solo esas fechas. Dividir su dato de diez días entre dos supondría que las visitas se repartieron por igual."
+      }
+    ],
+    "problem": "La entrevista A registró 4 días de uso entre los últimos 5. La B registró 6 entre los últimos 10. Al revisar B se encuentran 2 días de uso en los primeros 5. ¿Quién usó más días la biblioteca en los últimos 5?",
+    "steps": [
+      "Separa en B los primeros cinco días de los últimos cinco.",
+      "Resta los dos días de uso del primer periodo. 6 − 2 = 4 en el segundo.",
+      "Compara A y B en el mismo periodo de cinco días."
+    ],
+    "answer": "Ambos registran cuatro días de uso en el periodo solicitado. El seis correspondía a un intervalo mayor.",
+    "research": "Crea un registro de diez casillas con seis días marcados. Cambia la ubicación de las marcas para obtener tres recuentos posibles de los últimos cinco días.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Dame dos entrevistas sobre un hábito de lectura con periodos distintos y una lista diaria de apoyo. Pídeme calcular un recuento comparable antes de concluir. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué sería arriesgado decir que B usó la biblioteca más días solo porque 6 supera a 4?",
+      "options": [
+        "Las respuestas iniciales cubren periodos de distinta duración.",
+        "Toda entrevista de diez días vale exactamente el doble.",
+        "La entrevista A no puede incluir más de un día de uso."
+      ],
+      "correct": 0,
+      "explanation": "Un periodo más largo ofrece más oportunidades. Se debe fijar un intervalo común para responder a la pregunta."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En otro registro hubo 7 días de uso en 10 y 3 de ellos ocurrieron en los últimos 5. ¿Cuántos ocurrieron en los primeros 5?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Separa del total los que corresponden al final.",
+        "explanation": "7 − 3 = 4 días en la primera parte."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca una cantidad y un periodo bien definidos.",
+        "q": "¿Qué pregunta evita el problema desde el comienzo?",
+        "options": [
+          "¿Usaste mucho la biblioteca últimamente?",
+          "¿En cuántos de los últimos cinco días de clase usaste la biblioteca del aula?",
+          "¿Qué día te gustó más visitar la biblioteca?"
+        ],
+        "correct": 1,
+        "explanation": "La primera pregunta establece qué se cuenta y en qué intervalo se cuentan los días."
+      }
+    ],
+    "diagram": {
+      "title": "Comparar los mismos días",
+      "items": [
+        {
+          "label": "Periodo",
+          "detail": "Últimos cinco días"
+        },
+        {
+          "label": "Equipos",
+          "detail": "A y B"
+        },
+        {
+          "label": "Recuento",
+          "detail": "Cuatro en cada uno"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "MINEDU · Estadística escolar ESCALE",
+        "url": "https://escale.minedu.gob.pe/"
+      }
+    ],
+    "icono": "🎙️",
+    "iconos": [
+      "📅",
+      "👥",
+      "✍️"
+    ],
+    "table": {
+      "caption": "Entrevistas de práctica",
+      "headers": [
+        "Registro",
+        "Días del periodo",
+        "Días de uso"
+      ],
+      "rows": [
+        [
+          "A, final",
+          "5",
+          "4"
+        ],
+        [
+          "B, total",
+          "10",
+          "6"
+        ],
+        [
+          "B, inicio",
+          "5",
+          "2"
+        ]
+      ]
+    },
+    "fig": "datos5 tabla 0 En_B,_los_cinco_primeros_días_están_dentro_de_los_diez Registro~Días_del_periodo~Días_de_uso A,_final~5~4 B,_total~10~6 B,_inicio~5~2"
+  },
+  {
+    "id": "g05mad04",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Encuestas y recuentos",
+    "title": "Códigos numéricos y cantidades que sí se suman",
+    "intro": "Distingue una variable cualitativa escrita con números de una variable cuantitativa discreta.",
+    "sections": [
+      {
+        "title": "Una característica por columna",
+        "text": "En una feria se usa 1 para tejido, 2 para pintura y 3 para cerámica. La técnica es una variable cualitativa porque describe una clase de trabajo. El código sirve para reconocerla. Podríamos cambiar los tres números por letras sin cambiar las técnicas."
+      },
+      {
+        "title": "El conteo de piezas",
+        "text": "El número de piezas terminadas en un puesto es una variable cuantitativa discreta. Se cuenta en unidades enteras. Aquí sí tiene sentido sumar los valores para saber cuántas piezas se exhibieron."
+      }
+    ],
+    "problem": "Hay cuatro puestos con códigos 1, 3, 1 y 2. Sus cantidades respectivas son 8, 6, 5 y 9 piezas. ¿Qué técnica reúne más piezas al juntar sus puestos?",
+    "steps": [
+      "Agrupa los puestos por código sin sumar las etiquetas.",
+      "Para tejido suma 8 + 5 = 13. Para pintura hay 9 y para cerámica 6.",
+      "Compara las cantidades y verifica 13 + 9 + 6 = 28 piezas."
+    ],
+    "answer": "Tejido reúne trece piezas entre dos puestos. El puesto individual con más piezas es el de pintura, con nueve.",
+    "research": "Cambia los códigos por T, P y C. Comprueba con la tabla que el total de piezas y la técnica más frecuente no varían.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Escribe una tabla de puestos de feria con números que sean códigos y otros que sean cantidades. Pídeme decidir qué se puede sumar y agrupar por técnica. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "Si se cambia el código de tejido de 1 a 8, ¿qué ocurrirá con el conteo de piezas de tejido?",
+      "options": [
+        "Cada puesto de tejido tendrá 8 piezas.",
+        "Habrá 16 porque dos puestos usan el 8.",
+        "Seguirá habiendo 13 piezas de tejido."
+      ],
+      "correct": 2,
+      "explanation": "Cambiar la etiqueta deja intactas las piezas observadas en los puestos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas piezas más reúne el tejido que la cerámica?",
+        "answers": [
+          "7"
+        ],
+        "hint": "Suma los dos puestos de tejido antes de restar.",
+        "explanation": "Tejido reúne 13 y cerámica 6. La diferencia es 7 piezas."
+      },
+      {
+        "type": "choice",
+        "hint": "Distingue cantidad contada de etiqueta.",
+        "q": "¿Qué columna corresponde a una variable cuantitativa discreta?",
+        "options": [
+          "Piezas terminadas.",
+          "Letra del puesto.",
+          "Código de técnica."
+        ],
+        "correct": 0,
+        "explanation": "Las piezas se cuentan. El código y la letra ayudan a reconocer una categoría o un puesto."
+      }
+    ],
+    "diagram": {
+      "title": "Qué dice cada número",
+      "items": [
+        {
+          "label": "Pintura",
+          "detail": "Código 2"
+        },
+        {
+          "label": "Tejido",
+          "detail": "Código 1 en dos puestos"
+        },
+        {
+          "label": "Conteo",
+          "detail": "Se suman las piezas"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "MINEDU · Estadística escolar ESCALE",
+        "url": "https://escale.minedu.gob.pe/"
+      }
+    ],
+    "icono": "🔢",
+    "iconos": [
+      "🎨",
+      "🧵",
+      "🧮"
+    ],
+    "table": {
+      "caption": "Feria imaginaria de artesanía",
+      "headers": [
+        "Puesto",
+        "Código",
+        "Piezas"
+      ],
+      "rows": [
+        [
+          "A",
+          "1",
+          "8"
+        ],
+        [
+          "B",
+          "3",
+          "6"
+        ],
+        [
+          "C",
+          "1",
+          "5"
+        ],
+        [
+          "D",
+          "2",
+          "9"
+        ]
+      ]
+    },
+    "fig": "datos5 tabla 0 Los_códigos_representan_técnicas_de_artesanía Puesto~Código~Piezas A~1~8 B~3~6 C~1~5 D~2~9"
+  },
+  {
+    "id": "g05mad05",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Encuestas y recuentos",
+    "title": "Una encuesta que permite hasta dos marcas",
+    "intro": "Averigua cuántas personas hicieron más de una elección sin confundir marcas y participantes.",
+    "sections": [
+      {
+        "title": "Intereses del huerto",
+        "text": "Cada uno de 24 participantes de una encuesta de práctica marcó una o dos tareas. Se registraron 15 marcas para riego, 10 para siembra y 7 para observación. Nadie dejó su encuesta vacía ni repitió una opción."
+      },
+      {
+        "title": "Una marca inicial por persona",
+        "text": "La suma de frecuencias cuenta todas las marcas. Para saber cuántas personas añadieron una segunda, aparta una primera marca por cada participante. Como se admitían dos como máximo, cada marca sobrante corresponde a una persona diferente."
+      }
+    ],
+    "problem": "¿Cuántos participantes eligieron dos tareas y cuántos eligieron solo una?",
+    "steps": [
+      "Suma las marcas. 15 + 10 + 7 = 32.",
+      "Reserva una marca por participante. 32 − 24 = 8 segundas marcas.",
+      "Calcula 24 − 8 = 16 y comprueba 16 + 2 × 8 = 32."
+    ],
+    "answer": "Ocho participantes eligieron dos tareas y dieciséis escogieron una sola.",
+    "research": "Usa diez tarjetas para representar diez personas. Escribe una o dos tareas en cada una. Calcula cuántas tienen dos por medio del total de marcas y luego cuéntalas.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Crea una encuesta simulada en que cada participante elija una o dos actividades. Dame el total de personas y las frecuencias para averiguar cuántas hicieron doble elección. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué representa el total 32 en el caso del huerto?",
+      "options": [
+        "Todas las marcas de las encuestas.",
+        "Personas distintas que respondieron.",
+        "Personas que eligieron solo riego."
+      ],
+      "correct": 0,
+      "explanation": "Una persona pudo dejar dos marcas. La población participante fue de 24 personas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En otra encuesta, 30 personas hicieron 42 marcas, con una o dos por persona. ¿Cuántas eligieron dos opciones?",
+        "answers": [
+          "12"
+        ],
+        "hint": "Quita una marca inicial por participante.",
+        "explanation": "42 − 30 = 12 segundas marcas y por tanto 12 personas con dos opciones."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa en una persona que elige tres tareas.",
+        "q": "¿Por qué el mismo procedimiento no bastaría si se permitieran tres marcas?",
+        "options": [
+          "Toda persona tendría que elegir las tres tareas.",
+          "El total de marcas siempre coincidiría con el de personas.",
+          "Una persona podría aportar dos marcas adicionales."
+        ],
+        "correct": 2,
+        "explanation": "Una tercera elección suma otra marca extra de la misma persona. Ya no hay una persona distinta por cada marca sobrante."
+      }
+    ],
+    "diagram": {
+      "title": "Dos formas de contar",
+      "items": [
+        {
+          "label": "Riego",
+          "detail": "15 marcas"
+        },
+        {
+          "label": "Siembra",
+          "detail": "10 marcas"
+        },
+        {
+          "label": "Personas",
+          "detail": "24 participantes"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "MINEDU · Estadística escolar ESCALE",
+        "url": "https://escale.minedu.gob.pe/"
+      }
+    ],
+    "icono": "🌱",
+    "iconos": [
+      "🪴",
+      "🌻",
+      "✋"
+    ],
+    "table": {
+      "caption": "Elecciones del huerto de práctica",
+      "headers": [
+        "Tarea",
+        "Marcas"
+      ],
+      "rows": [
+        [
+          "Riego",
+          "15"
+        ],
+        [
+          "Siembra",
+          "10"
+        ],
+        [
+          "Observación",
+          "7"
+        ]
+      ]
+    },
+    "fig": "datos5 tabla 0 24_personas_podían_elegir_una_o_dos_tareas Tarea~Marcas Riego~15 Siembra~10 Observación~7"
+  },
+  {
+    "id": "g05mad06",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Encuestas y recuentos",
+    "title": "Un taller que funcione en las dos sedes",
+    "intro": "Combina datos de dos columnas para tomar una decisión que debe funcionar en ambos locales.",
+    "sections": [
+      {
+        "title": "Dos condiciones simultáneas",
+        "text": "En una feria escolar hay tres horarios. El taller se realizará en dos sedes a la misma hora. Cada sede debe contar con 12 interesados como mínimo. Entre los horarios que cumplan esa condición se busca el de mayor participación total."
+      },
+      {
+        "title": "Primero filtrar y después comparar",
+        "text": "Un total grande puede esconder una sede con muy pocas personas. Lee cada pareja de datos y conserva solo las filas en que ambos llegan a 12. Después suma dentro de cada fila admitida."
+      }
+    ],
+    "problem": "A las 9 hay 20 y 9 interesados. A las 10 hay 14 y 13. A las 11 hay 12 y 16. ¿Qué hora conviene elegir para las dos sedes?",
+    "steps": [
+      "A las 9 el total es 29, pero en la segunda sede hay solo 9.",
+      "A las 10 ambas sedes cumplen y reúnen 14 + 13 = 27.",
+      "A las 11 también cumplen y reúnen 12 + 16 = 28. Compara 28 con 27."
+    ],
+    "answer": "Conviene abrir a las 11. Reúne a 28 personas y cada sede alcanza como mínimo doce.",
+    "research": "Modifica el requisito a 13 por sede. Indica qué horario conservarías y por qué la nueva condición cambia la decisión.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Crea una tabla con tres horarios y dos sedes. Fija un mínimo para cada sede y una meta de participación total. Pídeme justificar por qué descarto un horario de total alto. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "Si únicamente se tomara en cuenta el total, ¿qué horario saldría elegido?",
+      "options": [
+        "Las 11.",
+        "Las 9.",
+        "Las 10."
+      ],
+      "correct": 1,
+      "explanation": "A las 9 suman 29, frente a 27 y 28. El mínimo por sede impide elegir ese horario."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas personas más necesitaría la segunda sede a las 9 para alcanzar el mínimo de 12?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Compara la cifra de esa sede con el mínimo.",
+        "explanation": "12 − 9 = 3 interesados adicionales."
+      },
+      {
+        "type": "choice",
+        "hint": "Revisa el valor más pequeño de cada pareja.",
+        "q": "Si el requisito sube a 13 en ambas sedes, ¿qué horario cumple ahora?",
+        "options": [
+          "Las 10.",
+          "Las 9.",
+          "Las 11."
+        ],
+        "correct": 0,
+        "explanation": "A las 10 hay 14 y 13. A las 11 la primera sede tiene solo 12 y a las 9 la segunda tiene 9."
+      }
+    ],
+    "diagram": {
+      "title": "Un horario en dos sedes",
+      "items": [
+        {
+          "label": "Taller",
+          "detail": "Misma actividad"
+        },
+        {
+          "label": "Hora",
+          "detail": "Solo una elección"
+        },
+        {
+          "label": "Condición",
+          "detail": "12 por sede"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "MINEDU · Estadística escolar ESCALE",
+        "url": "https://escale.minedu.gob.pe/"
+      }
+    ],
+    "icono": "🥁",
+    "iconos": [
+      "🎭",
+      "🕓",
+      "🎟️"
+    ],
+    "table": {
+      "caption": "Inscripciones ficticias por horario",
+      "headers": [
+        "Hora",
+        "Sede 1",
+        "Sede 2"
+      ],
+      "rows": [
+        [
+          "9 a. m.",
+          "20",
+          "9"
+        ],
+        [
+          "10 a. m.",
+          "14",
+          "13"
+        ],
+        [
+          "11 a. m.",
+          "12",
+          "16"
+        ]
+      ]
+    },
+    "fig": "datos5 tabla 0 Una_persona_eligió_una_sola_hora_y_una_sede Hora~Sede_1~Sede_2 9_a._m.~20~9 10_a._m.~14~13 11_a._m.~12~16"
+  },
+  {
+    "id": "g05mad07",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Encuestas y recuentos",
+    "title": "Una marca en la categoría equivocada",
+    "intro": "Reconoce un error de clasificación que deja intacto el total de una encuesta.",
+    "sections": [
+      {
+        "title": "Dos registros del mismo grupo",
+        "text": "En una votación sobre lecturas, cada persona eligió una sola opción. El recuento de papeletas dio 12 votos para relato, 9 para noticia y 7 para poema. En la copia del informe aparecen 11, 10 y 7, en ese orden."
+      },
+      {
+        "title": "Buscar diferencias opuestas",
+        "text": "Tanto el informe como las papeletas suman 28. Compara cada categoría por separado. Si en una falta un voto y en otra sobra uno, una posible explicación es que se haya trasladado una marca al copiar. Hay que revisar la fuente antes de afirmar la causa."
+      }
+    ],
+    "problem": "Las papeletas se han comprobado dos veces. ¿Cómo corregirías el informe sin cambiar el total?",
+    "steps": [
+      "Compara relato. En la copia falta un voto.",
+      "Compara noticia. En la copia hay un voto de más. En poema no hay diferencia.",
+      "Aumenta relato en uno y disminuye noticia en uno. Comprueba 12 + 9 + 7 = 28."
+    ],
+    "answer": "El informe corregido queda en 12, 9 y 7. Comparar solo los totales no habría permitido detectar la diferencia.",
+    "research": "Copia un recuento ficticio en otra hoja. Pasa dos votos entre categorías y pide a alguien que encuentre la diferencia o revísala tú usando las filas originales.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Dame un registro original y un informe con el mismo total pero con dos categorías alteradas. Pídeme detectar las diferencias, corregir la copia y distinguir un dato de una posible causa. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué categoría conservó exactamente su valor en ambos registros?",
+      "options": [
+        "Relato.",
+        "Noticia.",
+        "Poema."
+      ],
+      "correct": 2,
+      "explanation": "Poema mantiene siete votos. Las otras categorías cambian en sentidos opuestos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Después de corregir, ¿cuántos votos separan la categoría de mayor frecuencia de la de menor frecuencia?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Usa la columna de papeletas comprobadas.",
+        "explanation": "La diferencia entre 12 de relato y 7 de poema es 5."
+      },
+      {
+        "type": "choice",
+        "hint": "Mira qué datos sobre la copia aparecen realmente.",
+        "q": "¿Qué sería excesivo concluir a partir de las dos columnas?",
+        "options": [
+          "Los dos registros suman 28.",
+          "Sabemos con certeza quién cometió el error y por qué.",
+          "La copia cambia dos frecuencias."
+        ],
+        "correct": 1,
+        "explanation": "Las diferencias se pueden medir. La tabla no identifica a la persona ni la causa de la copia."
+      }
+    ],
+    "diagram": {
+      "title": "De la fuente al informe",
+      "items": [
+        {
+          "label": "Papeletas",
+          "detail": "12, 9 y 7"
+        },
+        {
+          "label": "Copia",
+          "detail": "11, 10 y 7"
+        },
+        {
+          "label": "Revisión",
+          "detail": "Mismo total, distinto reparto"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "MINEDU · Estadística escolar ESCALE",
+        "url": "https://escale.minedu.gob.pe/"
+      }
+    ],
+    "icono": "🔍",
+    "iconos": [
+      "📋",
+      "🗳️",
+      "🔁"
+    ],
+    "table": {
+      "caption": "Votación de práctica",
+      "headers": [
+        "Lectura",
+        "Papeletas",
+        "Informe"
+      ],
+      "rows": [
+        [
+          "Relato",
+          "12",
+          "11"
+        ],
+        [
+          "Noticia",
+          "9",
+          "10"
+        ],
+        [
+          "Poema",
+          "7",
+          "7"
+        ]
+      ]
+    },
+    "fig": "datos5 tabla 0 Compara_cada_categoría_antes_de_aceptar_el_total Lectura~Papeletas~Informe Relato~12~11 Noticia~9~10 Poema~7~7"
+  },
+  {
+    "id": "g05mad08",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Pictogramas y barras a escala",
+    "title": "Reconstruir la clave con el total del envío",
+    "intro": "Descubre cuánto representa cada estrella de un pictograma horizontal usando información de todas las filas.",
+    "sections": [
+      {
+        "title": "Una clave compartida",
+        "text": "Una red de bibliotecas de práctica envió 180 cuadernos. En la fila de Ica hay 5 estrellas, en Nasca hay 3, en Pisco hay 4 y en Chincha hay 6. Se perdió la clave original. Cada estrella representa la misma cantidad de cuadernos."
+      },
+      {
+        "title": "Dividir por los símbolos",
+        "text": "Cuenta los símbolos de todas las filas antes de dividir. Si repartes el envío por igual entre las cuatro ciudades, estarías suponiendo que todas recibieron lo mismo. La igualdad corresponde a los símbolos."
+      }
+    ],
+    "problem": "¿Cómo recuperarías la clave y comprobarías cuántos cuadernos llegaron a Pisco y a Chincha en conjunto?",
+    "steps": [
+      "Suma los símbolos. 5 + 3 + 4 + 6 = 18 estrellas.",
+      "Calcula 180 ÷ 18 = 10 cuadernos por estrella.",
+      "Pisco y Chincha tienen 4 + 6 = 10 estrellas. Multiplica 10 × 10 = 100."
+    ],
+    "answer": "Cada estrella representa diez cuadernos. Pisco y Chincha reúnen cien. Ica y Nasca suman los otros ochenta.",
+    "research": "Dibuja las mismas filas con otra clave de 20 cuadernos por estrella. Calcula el total nuevo y explica por qué ya no representa el envío inicial.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Dame cuatro filas de un pictograma con la clave cubierta y un total divisible por el número de símbolos. Pídeme recuperar la clave y comprobar dos subtotales. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué el cálculo 180 ÷ 4 no recupera la clave?",
+      "options": [
+        "Divide entre ciudades en vez de entre estrellas.",
+        "Usa un total de cuadernos que debería multiplicarse por cuatro.",
+        "Solo sería correcto si la clave valiera cuatro."
+      ],
+      "correct": 0,
+      "explanation": "Para encontrar la cantidad por símbolo hay que dividir entre los 18 símbolos. Cuatro es la cantidad de ciudades."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos cuadernos más llegaron a Chincha que a Nasca?",
+        "answers": [
+          "30"
+        ],
+        "hint": "Compara seis estrellas con tres y aplica la clave.",
+        "explanation": "La diferencia es de tres símbolos. 3 × 10 = 30 cuadernos."
+      },
+      {
+        "type": "choice",
+        "hint": "Se mueve un símbolo completo sin añadir ni quitar ninguno.",
+        "q": "Si se pasa una estrella de Chincha a Nasca, ¿qué se conserva?",
+        "options": [
+          "La diferencia original entre ambas ciudades.",
+          "La cantidad que recibió Nasca.",
+          "El total de cuadernos del envío."
+        ],
+        "correct": 2,
+        "explanation": "Una fila baja en diez y la otra sube en diez. El total se mantiene."
+      }
+    ],
+    "diagram": {
+      "title": "Una clave perdida",
+      "items": [
+        {
+          "label": "Envío",
+          "detail": "180 cuadernos"
+        },
+        {
+          "label": "Símbolos",
+          "detail": "18 estrellas"
+        },
+        {
+          "label": "Cálculo",
+          "detail": "180 entre 18"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      }
+    ],
+    "icono": "⭐",
+    "iconos": [
+      "📦",
+      "⭐",
+      "🧮"
+    ],
+    "table": {
+      "caption": "Pictograma escolar de práctica",
+      "headers": [
+        "Destino",
+        "Estrellas"
+      ],
+      "rows": [
+        [
+          "Ica",
+          "5"
+        ],
+        [
+          "Nasca",
+          "3"
+        ],
+        [
+          "Pisco",
+          "4"
+        ],
+        [
+          "Chincha",
+          "6"
+        ]
+      ]
+    },
+    "fig": "datos5 estrellas 10 Envío_total_de_180_cuadernos_·_Clave_por_descubrir Ica~50 Nasca~30 Pisco~40 Chincha~60"
+  },
+  {
+    "id": "g05mad09",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Pictogramas y barras a escala",
+    "title": "Pictograma vertical y asientos por turno",
+    "intro": "Calcula los asientos que se necesitan por horario y explica por qué un total general puede engañar.",
+    "sections": [
+      {
+        "title": "Leer por columnas",
+        "text": "Un paseo escolar simulado tiene cuatro turnos. Cada estrella representa 15 pasajeros. De arriba abajo o de abajo arriba, cuenta todas las estrellas de una columna y multiplica por 15 para obtener la cantidad de pasajeros del turno."
+      },
+      {
+        "title": "Vehículos que salen en momentos distintos",
+        "text": "Cada vehículo ofrece 30 asientos, equivalentes a dos estrellas. Un asiento libre en el primer horario no puede recibir a quien parte en el segundo. Si queda media carga hacen falta igualmente asientos en otro vehículo."
+      }
+    ],
+    "problem": "Las columnas de A, B, C y D tienen 3, 5, 4 y 2 estrellas. ¿Cuántas salidas de vehículos se requieren para respetar todos los turnos?",
+    "steps": [
+      "Convierte las columnas en 45, 75, 60 y 30 pasajeros.",
+      "Para A se necesitan 2 salidas y para B se necesitan 3. Para C bastan 2 y para D basta 1.",
+      "Suma 2 + 3 + 2 + 1 = 8. Con solo siete salidas habría que mezclar horarios."
+    ],
+    "answer": "Se necesitan ocho salidas. Aunque 210 pasajeros cabrían en siete vehículos juntos, los turnos A y B dejan quince lugares libres cada uno.",
+    "research": "Dibuja dos columnas con tres y cinco estrellas. Traslada una estrella del turno mayor al menor y comprueba cómo cambiaría la cantidad de salidas si las personas pudieran cambiar de turno.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Representa cuatro turnos en un pictograma vertical. Da una capacidad igual al valor de dos símbolos y pídeme calcular salidas por turno antes de sumar. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Cuál es el menor número de salidas que necesita el turno B?",
+      "options": [
+        "2.",
+        "3.",
+        "5."
+      ],
+      "correct": 1,
+      "explanation": "Sus cinco estrellas valen 75 pasajeros. Dos vehículos solo ofrecen 60 asientos. Con tres hay 90."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos asientos quedan libres en total en las ocho salidas de 30 plazas?",
+        "answers": [
+          "30"
+        ],
+        "hint": "Resta el total de pasajeros al total de asientos.",
+        "explanation": "8 × 30 = 240 asientos. Al quitar 210 pasajeros quedan 30 asientos libres."
+      },
+      {
+        "type": "choice",
+        "hint": "Agrupa las ocho estrellas de A y B por pares.",
+        "q": "Si A y B se reúnen en un solo horario, ¿cuántas salidas necesitarían entre ambos?",
+        "options": [
+          "4.",
+          "6.",
+          "5."
+        ],
+        "correct": 0,
+        "explanation": "45 + 75 = 120 pasajeros. En cuatro vehículos de 30 plazas caben exactamente."
+      }
+    ],
+    "diagram": {
+      "title": "Pasajeros y lugares",
+      "items": [
+        {
+          "label": "Estrella",
+          "detail": "15 pasajeros"
+        },
+        {
+          "label": "Vehículo",
+          "detail": "30 asientos"
+        },
+        {
+          "label": "Turnos",
+          "detail": "Se calculan aparte"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      }
+    ],
+    "icono": "🚌",
+    "iconos": [
+      "⭐",
+      "🚌",
+      "📋"
+    ],
+    "table": {
+      "caption": "Pasajeros de práctica por turno",
+      "headers": [
+        "Turno",
+        "Pasajeros"
+      ],
+      "rows": [
+        [
+          "A",
+          "45"
+        ],
+        [
+          "B",
+          "75"
+        ],
+        [
+          "C",
+          "60"
+        ],
+        [
+          "D",
+          "30"
+        ]
+      ]
+    },
+    "fig": "datos5 torres 15 Una_estrella_representa_15_pasajeros A~45 B~75 C~60 D~30"
+  },
+  {
+    "id": "g05mad10",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Pictogramas y barras a escala",
+    "title": "Una clave que respete el espacio del papel",
+    "intro": "Escoge una equivalencia que permita representar todas las cantidades con símbolos completos y sin desbordar ninguna fila.",
+    "sections": [
+      {
+        "title": "Dos requisitos",
+        "text": "Un taller de tejido reunió 24, 36, 48 y 60 ovillos en cuatro cajas. Hay espacio para cinco estrellas por fila. Se puede elegir una clave de 6, 10 o 12 ovillos por estrella. El diseño pide usar solo estrellas completas."
+      },
+      {
+        "title": "Cómo descartar una clave",
+        "text": "La cantidad mayor sirve para revisar el espacio. Las demás cantidades permiten comprobar que no sobren ovillos. Una clave puede satisfacer el primer requisito y fallar en el segundo o al revés."
+      }
+    ],
+    "problem": "¿Qué clave de las tres cumple las condiciones y cuántas estrellas ocupa el dibujo entero?",
+    "steps": [
+      "Con 6, la caja de 60 necesita 10 estrellas. Con 10 necesita 6 y además 24 deja sobrante.",
+      "Con 12, divide cada cantidad. Se necesitan 2, 3, 4 y 5 estrellas.",
+      "Suma 2 + 3 + 4 + 5 = 14 y comprueba 14 × 12 = 168 ovillos."
+    ],
+    "answer": "La clave de doce ovillos permite usar catorce estrellas completas. La fila más larga ocupa los cinco espacios disponibles.",
+    "research": "Reduce el espacio a cuatro estrellas por fila y prueba de nuevo las tres claves. Explica si sería necesario modificar las cajas, el diseño o las opciones.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Plantea cuatro cantidades de materiales y tres posibles claves. Limita cuántos símbolos se pueden dibujar por fila y pregúntame cuál funciona en todas. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué demuestra que la clave de 6 falla aunque todas las cantidades sean divisibles entre 6?",
+      "options": [
+        "La caja de 36 no se puede dividir exactamente entre 6.",
+        "La caja de 24 ocuparía cuatro espacios.",
+        "La caja de 60 ocuparía diez espacios."
+      ],
+      "correct": 2,
+      "explanation": "Diez estrellas superan el límite de cinco. Poder dividir sin sobrantes es solo una parte de la decisión."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con la clave válida, ¿cuántos ovillos faltan en la caja de 36 para llegar a cinco estrellas?",
+        "answers": [
+          "24"
+        ],
+        "hint": "Cinco estrellas representan 60 ovillos.",
+        "explanation": "60 − 36 = 24 ovillos, es decir, dos estrellas."
+      },
+      {
+        "type": "choice",
+        "hint": "Comprueba cuánto sobra después de formar dos grupos de doce.",
+        "q": "Llega otra caja con 30 ovillos. ¿Qué falla al usar la misma clave de 12?",
+        "options": [
+          "Haría falta más de cinco estrellas.",
+          "Las cajas anteriores dejan de sumar 168.",
+          "La cantidad no se representa con estrellas completas."
+        ],
+        "correct": 2,
+        "explanation": "Dos estrellas representan 24 y quedan seis ovillos. La nueva fila requiere revisar la condición de símbolos enteros."
+      }
+    ],
+    "diagram": {
+      "title": "Dos condiciones de diseño",
+      "items": [
+        {
+          "label": "Ovillos",
+          "detail": "24, 36, 48 y 60"
+        },
+        {
+          "label": "Espacio",
+          "detail": "Cinco por fila"
+        },
+        {
+          "label": "Clave",
+          "detail": "12 por estrella"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      }
+    ],
+    "icono": "🧩",
+    "iconos": [
+      "🧶",
+      "📐",
+      "⭐"
+    ],
+    "table": {
+      "caption": "Ovillos de cuatro cajas de práctica",
+      "headers": [
+        "Caja",
+        "Ovillos"
+      ],
+      "rows": [
+        [
+          "A",
+          "24"
+        ],
+        [
+          "B",
+          "36"
+        ],
+        [
+          "C",
+          "48"
+        ],
+        [
+          "D",
+          "60"
+        ]
+      ]
+    },
+    "fig": "datos5 estrellas 12 Diseño_final_·_12_ovillos_por_estrella A~24 B~36 C~48 D~60"
+  },
+  {
+    "id": "g05mad11",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Pictogramas y barras a escala",
+    "title": "Dos dibujos del mismo reparto de semillas",
+    "intro": "Comprueba la equivalencia de un pictograma vertical y un gráfico de barras con escala diferente.",
+    "sections": [
+      {
+        "title": "La tabla de referencia",
+        "text": "Los equipos del huerto recibieron sobres de semillas. La tabla indica 40 para Sol, 80 para Río, 60 para Nube y 100 para Mar. Un pictograma usa una estrella por cada 20 sobres. El eje de un gráfico de barras avanza de 10 en 10."
+      },
+      {
+        "title": "Un cambio de representación",
+        "text": "Una estrella equivale a dos intervalos de la escala de barras. Para comparar hay que leer el nombre del equipo y expresar ambos dibujos en sobres. Dos dibujos con distinta altura pueden comunicar la misma cantidad."
+      }
+    ],
+    "problem": "Un compañero dibujó barras de 4, 8, 5 y 10 intervalos para Sol, Río, Nube y Mar. ¿Qué debe corregir?",
+    "steps": [
+      "Cuenta las estrellas del pictograma. Hay 2, 4, 3 y 5.",
+      "Convierte cada estrella en dos intervalos. Deben aparecer 4, 8, 6 y 10 intervalos.",
+      "Compara con el borrador. Para Nube dibujó cinco en lugar de seis."
+    ],
+    "answer": "La barra de Nube debe subir un intervalo de diez sobres. Sus tres estrellas representan sesenta.",
+    "research": "Dibuja barras con una escala de 20 en 20 a partir del mismo pictograma. Comprueba qué relación tiene ahora cada estrella con un intervalo.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Dame los datos de un pictograma y un borrador de barras con una escala diferente. Incluye una sola equivocación de conversión para encontrar y corregir. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "Si se ve una barra de ocho intervalos de diez, ¿cuántas estrellas de veinte le corresponden?",
+      "options": [
+        "16.",
+        "4.",
+        "8."
+      ],
+      "correct": 1,
+      "explanation": "Ocho intervalos equivalen a 80 sobres. Se representan con cuatro estrellas de veinte."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos sobres recibieron entre los cuatro equipos?",
+        "answers": [
+          "280"
+        ],
+        "hint": "Suma las catorce estrellas y aplica la clave.",
+        "explanation": "2 + 4 + 3 + 5 = 14 estrellas. 14 × 20 = 280 sobres."
+      },
+      {
+        "type": "choice",
+        "hint": "Divide el total de Mar entre el valor nuevo.",
+        "q": "Si cada intervalo cambia de 10 a 20, ¿qué pasa con la barra de Mar para los mismos 100 sobres?",
+        "options": [
+          "Necesita veinte intervalos.",
+          "Necesita cinco intervalos.",
+          "Conserva diez intervalos."
+        ],
+        "correct": 1,
+        "explanation": "100 ÷ 20 = 5. El valor real se mantiene aunque cambie la cantidad de intervalos."
+      }
+    ],
+    "diagram": {
+      "title": "Dos formas de contar sobres",
+      "items": [
+        {
+          "label": "Semillas",
+          "detail": "Mismo reparto"
+        },
+        {
+          "label": "Barras",
+          "detail": "10 por intervalo"
+        },
+        {
+          "label": "Estrellas",
+          "detail": "20 por símbolo"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      }
+    ],
+    "icono": "🌽",
+    "iconos": [
+      "📊",
+      "⭐",
+      "🔎"
+    ],
+    "table": {
+      "caption": "Reparto simulado de sobres",
+      "headers": [
+        "Equipo",
+        "Sobres"
+      ],
+      "rows": [
+        [
+          "Sol",
+          "40"
+        ],
+        [
+          "Río",
+          "80"
+        ],
+        [
+          "Nube",
+          "60"
+        ],
+        [
+          "Mar",
+          "100"
+        ]
+      ]
+    },
+    "fig": "datos5 torres 20 Una_estrella_equivale_a_20_sobres Sol~40 Río~80 Nube~60 Mar~100"
+  },
+  {
+    "id": "g05mad12",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Pictogramas y barras a escala",
+    "title": "Una escala de cuarenta y cajas de treinta",
+    "intro": "Interpreta barras horizontales con una escala distinta de la capacidad de las cajas que usarás.",
+    "sections": [
+      {
+        "title": "De la longitud a las botellas",
+        "text": "Una campaña ficticia de reciclaje recogió 80, 120, 160 y 200 botellas en cuatro zonas. El eje horizontal avanza de 40 en 40. Cada barra comienza en cero y señala el total de botellas, no el número de cajas."
+      },
+      {
+        "title": "Del total a grupos completos",
+        "text": "Una caja admite 30 botellas. Para saber cuántas cajas se llenan por completo, divide la cantidad de botellas entre 30 y revisa el sobrante. Cuando se admite juntar zonas, se pueden aprovechar los sobrantes."
+      }
+    ],
+    "problem": "¿Cuántas cajas completas se consiguen con las zonas Norte y Centro juntas? ¿Aumenta el número de cajas respecto de separarlas?",
+    "steps": [
+      "Lee 80 en Norte y 120 en Centro. Juntas suman 200.",
+      "Con 200 se llenan seis cajas de 30 y quedan 20 botellas.",
+      "Separadas, Norte llena dos y le sobran 20. Centro llena cuatro y no deja sobrantes."
+    ],
+    "answer": "En ambos casos se completan seis cajas. Juntar los sobrantes de esas dos zonas no alcanza para otra caja.",
+    "research": "Repite el análisis con Norte y Sur. Dibuja los grupos sobrantes y explica si al juntarlos se logra una caja más.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Prepara cuatro barras horizontales con escala de cuarenta y cajas de treinta unidades. Pídeme comparar los grupos llenos al separar y juntar dos filas. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Cuántos intervalos de la escala ocupa una barra de 160 botellas?",
+      "options": [
+        "4.",
+        "5.",
+        "6."
+      ],
+      "correct": 0,
+      "explanation": "La escala avanza en grupos de 40. Cuatro intervalos representan 160 botellas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se juntan las 80 botellas de Norte y las 160 de Sur, ¿cuántas cajas de 30 se llenan exactamente?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Suma las dos zonas antes de formar cajas.",
+        "explanation": "80 + 160 = 240 y 240 ÷ 30 = 8 cajas completas."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara los sobrantes de 80 y de 160 al agrupar por 30.",
+        "q": "¿Qué sucede al juntar Norte y Sur frente a llenar cajas por separado?",
+        "options": [
+          "Se llena una caja adicional.",
+          "Queda la misma cantidad de cajas completas.",
+          "Se llenan dos cajas adicionales."
+        ],
+        "correct": 0,
+        "explanation": "Por separado se llenan 2 y 5 cajas. Los sobrantes de 20 y 10 completan una octava."
+      }
+    ],
+    "diagram": {
+      "title": "Escala y empaque",
+      "items": [
+        {
+          "label": "Barras",
+          "detail": "40 por intervalo"
+        },
+        {
+          "label": "Caja",
+          "detail": "30 botellas"
+        },
+        {
+          "label": "Reunir",
+          "detail": "Aprovechar sobrantes"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      }
+    ],
+    "icono": "🧃",
+    "iconos": [
+      "📊",
+      "🧺",
+      "🚚"
+    ],
+    "table": {
+      "caption": "Campaña de práctica",
+      "headers": [
+        "Zona",
+        "Botellas"
+      ],
+      "rows": [
+        [
+          "Norte",
+          "80"
+        ],
+        [
+          "Centro",
+          "120"
+        ],
+        [
+          "Sur",
+          "160"
+        ],
+        [
+          "Este",
+          "200"
+        ]
+      ]
+    },
+    "fig": "datos5 bandas 40 Botellas_recogidas_·_Escala_de_40_en_40 Norte~80 Centro~120 Sur~160 Este~200"
+  },
+  {
+    "id": "g05mad13",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Pictogramas y barras a escala",
+    "title": "Cómo se acorta una ventaja al trasladar votos",
+    "intro": "Analiza qué sucede con dos barras cuando una elección pasa de una opción a otra.",
+    "sections": [
+      {
+        "title": "Una comparación con dos cambios",
+        "text": "En una consulta ficticia, 90 personas eligen cometas, 60 eligen dibujo, 40 eligen origami y 30 eligen ajedrez. Se propone ensayar un escenario en el que algunas cambian de cometas a dibujo. Cada persona mantiene un único voto."
+      },
+      {
+        "title": "Una diferencia que se mueve por los dos lados",
+        "text": "Un cambio reduce en uno la primera barra y aumenta en uno la segunda. Por eso la diferencia disminuye en dos. El total de participantes se conserva. Este ejercicio imagina otras elecciones sin alterar el recuento original."
+      }
+    ],
+    "problem": "¿Cuántas personas tendrían que cambiar de cometas a dibujo para que ambas opciones empaten?",
+    "steps": [
+      "Calcula la ventaja inicial. 90 − 60 = 30 votos.",
+      "Como cada traslado reduce dos votos de ventaja, calcula 30 ÷ 2 = 15.",
+      "Comprueba 90 − 15 = 75 y 60 + 15 = 75."
+    ],
+    "answer": "Quince cambios producen el empate. El total de las dos barras sigue siendo 150.",
+    "research": "Dibuja las cuatro barras después de diez cambios. Usa una escala de diez en diez y explica qué pasa con las barras que nadie eligió de nuevo.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Simula una votación con cuatro categorías y una diferencia par entre las dos primeras. Hazme prever y comprobar cuánto cambia la ventaja al trasladar votos. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "En el escenario de diez cambios de cometas a dibujo, ¿qué ventaja conserva cometas?",
+      "options": [
+        "30 votos.",
+        "20 votos.",
+        "10 votos."
+      ],
+      "correct": 2,
+      "explanation": "Tras los cambios quedan 80 y 70. La diferencia es ahora de diez votos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas personas participaron en toda la consulta, antes o después del traslado imaginario?",
+        "answers": [
+          "220"
+        ],
+        "hint": "Suma las cuatro barras del gráfico inicial.",
+        "explanation": "90 + 60 + 40 + 30 = 220. Cambiar de opción mantiene esa cantidad."
+      },
+      {
+        "type": "choice",
+        "hint": "Las personas nuevas agregan votos sin quitar ninguno.",
+        "q": "Si llegan 30 participantes nuevos y todos eligen dibujo, ¿qué cambia respecto al traslado de 15 votos?",
+        "options": [
+          "Hay empate, pero aumenta el total general.",
+          "El empate sigue en 75 por opción.",
+          "Solo cambia cometas y disminuye el total."
+        ],
+        "correct": 0,
+        "explanation": "Dibujo sube a 90 y cometas permanece en 90. El total pasa a 250."
+      }
+    ],
+    "diagram": {
+      "title": "Una elección se traslada",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "90 frente a 60"
+        },
+        {
+          "label": "Cambio",
+          "detail": "Una baja y otra sube"
+        },
+        {
+          "label": "Empate",
+          "detail": "75 frente a 75"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      }
+    ],
+    "icono": "🪁",
+    "iconos": [
+      "📊",
+      "↔️",
+      "🧮"
+    ],
+    "table": {
+      "caption": "Votación inicial de práctica",
+      "headers": [
+        "Actividad",
+        "Votos"
+      ],
+      "rows": [
+        [
+          "Cometas",
+          "90"
+        ],
+        [
+          "Dibujo",
+          "60"
+        ],
+        [
+          "Origami",
+          "40"
+        ],
+        [
+          "Ajedrez",
+          "30"
+        ]
+      ]
+    },
+    "fig": "datos5 barras 20 Votos_iniciales_·_Escala_de_20_en_20 Cometas~90 Dibujo~60 Origami~40 Ajedrez~30"
+  },
+  {
+    "id": "g05mad14",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Pictogramas y barras a escala",
+    "title": "Diseñar un eje con una cantidad limitada de marcas",
+    "intro": "Escoge una escala de múltiplos de diez que quepa en el espacio previsto para el eje.",
+    "sections": [
+      {
+        "title": "El encargo",
+        "text": "Un gráfico de plantones entregados a cuatro viveros debe partir de cero y tener como máximo seis intervalos iguales. Las cantidades son 150, 200, 100 y 250. El grupo evalúa escalas de 20, 40 y 50 plantones por intervalo."
+      },
+      {
+        "title": "Revisar el máximo y las posiciones",
+        "text": "Multiplica el tamaño de un intervalo por seis para saber hasta dónde llegaría el eje. Después revisa si las barras pueden terminar justo en una marca, como pide el diseño de esta tarea."
+      }
+    ],
+    "problem": "¿Qué escala permite representar los cuatro valores con seis intervalos o menos y sin marcas intermedias?",
+    "steps": [
+      "Con 20 se llega a 6 × 20 = 120. Con 40 se llega a 240. Ambos límites quedan debajo de 250.",
+      "Con 50 bastan cinco intervalos para llegar a 250.",
+      "Comprueba las barras. 150, 200, 100 y 250 corresponden a 3, 4, 2 y 5 intervalos."
+    ],
+    "answer": "La escala de cincuenta cumple los dos requisitos. Hay cinco intervalos entre cero y 250, con seis marcas si contamos el cero.",
+    "research": "Añade un vivero con 300 plantones. Dibuja un eje de seis intervalos y anota las siete marcas, desde cero hasta el nuevo máximo.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Dame tres alternativas de escala en múltiplos de diez y un ancho fijo para un eje. Pregúntame cuál permite incluir el máximo y colocar todos los datos sobre las marcas. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué seis intervalos de 40 son insuficientes?",
+      "options": [
+        "El eje llegaría a 280 y sobraría demasiado espacio.",
+        "El eje llegaría a 240 y faltaría llegar a 250.",
+        "La escala de 40 no es múltiplo de diez."
+      ],
+      "correct": 1,
+      "explanation": "6 × 40 = 240. El valor mayor supera ese límite en diez plantones."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se usan los seis intervalos permitidos con la escala elegida, ¿qué cantidad de plantones marca el extremo del eje?",
+        "answers": [
+          "300"
+        ],
+        "hint": "Multiplica la cantidad de intervalos por el valor de cada intervalo.",
+        "explanation": "6 × 50 = 300 plantones. El cero es una marca inicial, no otro intervalo."
+      },
+      {
+        "type": "choice",
+        "hint": "Cuenta los números y después los espacios que los separan.",
+        "q": "¿Cuántas marcas hay al escribir 0, 50, 100, 150, 200 y 250?",
+        "options": [
+          "Seis marcas y seis intervalos.",
+          "Cinco marcas y seis intervalos.",
+          "Seis marcas y cinco intervalos."
+        ],
+        "correct": 2,
+        "explanation": "Los seis números forman cinco espacios iguales entre vecinos."
+      }
+    ],
+    "diagram": {
+      "title": "Cómo elegir una escala",
+      "items": [
+        {
+          "label": "Eje",
+          "detail": "Empieza en cero"
+        },
+        {
+          "label": "Máximo",
+          "detail": "250 plantones"
+        },
+        {
+          "label": "Escala",
+          "detail": "50 por intervalo"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      }
+    ],
+    "icono": "🌳",
+    "iconos": [
+      "📏",
+      "📊",
+      "🧾"
+    ],
+    "table": {
+      "caption": "Viveros de práctica",
+      "headers": [
+        "Vivero",
+        "Plantones"
+      ],
+      "rows": [
+        [
+          "A",
+          "150"
+        ],
+        [
+          "B",
+          "200"
+        ],
+        [
+          "C",
+          "100"
+        ],
+        [
+          "D",
+          "250"
+        ]
+      ]
+    },
+    "fig": "datos5 bandas 50 Plantones_por_vivero_·_Escala_de_50_en_50 A~150 B~200 C~100 D~250"
+  },
+  {
+    "id": "g05mad15",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Pictogramas y barras a escala",
+    "title": "Distribuir un lote según las diferencias entre barras",
+    "intro": "Calcula qué sedes necesitan materiales para alcanzar una cantidad mínima sin retirar lo que ya recibieron.",
+    "sections": [
+      {
+        "title": "Una meta por sede",
+        "text": "La tabla representa cuatro bibliotecas escolares en una simulación. Tienen 120, 180, 90 y 210 libros de consulta. Cada una necesita por lo menos 150. Llega un nuevo lote de 100 libros y los libros antiguos permanecen en cada local."
+      },
+      {
+        "title": "Calcular solamente los faltantes",
+        "text": "Para una sede por debajo de la meta, resta su cantidad a 150. Una sede que ya supera la meta necesita cero libros adicionales para cumplirla. No se pueden usar sus libros sobrantes para completar otro local."
+      }
+    ],
+    "problem": "¿Alcanza el lote de 100 libros? ¿Cuál sería el menor reparto que permite cumplir el mínimo en todas las sedes?",
+    "steps": [
+      "Busca las barras debajo de 150. Son A con 120 y C con 90.",
+      "Calcula los faltantes. A necesita 30 y C necesita 60.",
+      "Suma 30 + 60 = 90 y compara con el lote de 100."
+    ],
+    "answer": "Sí alcanza. El reparto mínimo entrega treinta libros a A y sesenta a C. Quedan diez para una decisión posterior.",
+    "research": "Cambia el mínimo a 160 libros y vuelve a calcular los faltantes. Explica si la cantidad nueva alcanza con el mismo lote.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Propón cuatro sedes con una meta mínima por local y un lote compartido. Evita mover lo que ya tienen. Pregúntame por el reparto mínimo y el sobrante. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "Al comienzo las cuatro bibliotecas suman 600 libros, justo 4 × 150. ¿Por qué se necesitan libros nuevos?",
+      "options": [
+        "El gráfico muestra que todas tienen exactamente 150.",
+        "La cantidad mínima solo se aplica a la sede con más libros.",
+        "El total está repartido de forma desigual y no se pueden trasladar los libros antiguos."
+      ],
+      "correct": 2,
+      "explanation": "El total conjunto no garantiza el mínimo en cada lugar. A y C están debajo del requisito."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si la meta sube a 160 por biblioteca, ¿cuántos libros nuevos se necesitan en total para llegar a ese mínimo?",
+        "answers": [
+          "110"
+        ],
+        "hint": "Suma lo que falta a A y C para llegar a 160.",
+        "explanation": "A necesita 40 y C necesita 70. B y D ya superan el mínimo. Se requieren 110 libros."
+      },
+      {
+        "type": "choice",
+        "hint": "Cada sede recibiría 25 ejemplares.",
+        "q": "¿Qué pasaría al repartir los 100 libros por igual entre las cuatro bibliotecas?",
+        "options": [
+          "Las cuatro llegarían al mínimo.",
+          "A y C seguirían por debajo de 150.",
+          "Solo C quedaría por debajo de 150."
+        ],
+        "correct": 1,
+        "explanation": "A tendría 145 y C tendría 115. Las dos quedarían por debajo del mínimo."
+      }
+    ],
+    "diagram": {
+      "title": "Distribuir lo que falta",
+      "items": [
+        {
+          "label": "Sedes",
+          "detail": "Dos debajo de 150"
+        },
+        {
+          "label": "Barras",
+          "detail": "120 y 90"
+        },
+        {
+          "label": "Faltante",
+          "detail": "30 más 60"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      }
+    ],
+    "icono": "🧱",
+    "iconos": [
+      "🏫",
+      "📊",
+      "🧮"
+    ],
+    "table": {
+      "caption": "Libros disponibles antes del reparto",
+      "headers": [
+        "Biblioteca",
+        "Libros"
+      ],
+      "rows": [
+        [
+          "A",
+          "120"
+        ],
+        [
+          "B",
+          "180"
+        ],
+        [
+          "C",
+          "90"
+        ],
+        [
+          "D",
+          "210"
+        ]
+      ]
+    },
+    "fig": "datos5 barras 30 Libros_por_biblioteca_·_Escala_de_30_en_30 A~120 B~180 C~90 D~210"
+  },
+  {
+    "id": "g05mad16",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "La moda y sus cambios",
+    "title": "El valor más frecuente y la cantidad de veces",
+    "intro": "Distingue tres números que cumplen funciones diferentes en una tabla de resultados deportivos.",
+    "sections": [
+      {
+        "title": "La lectura del gráfico de puntos",
+        "text": "En un registro ficticio se contaron las canastas de doce equipos durante una ronda. Dos equipos hicieron 0, cinco hicieron 1, tres hicieron 2 y dos hicieron 3. Cada punto representa a un equipo. El número bajo la columna indica las canastas."
+      },
+      {
+        "title": "Valor y frecuencia",
+        "text": "La moda es el valor que aparece con mayor frecuencia. En el gráfico busca primero la columna con más puntos. Luego baja a su etiqueta para saber cuál es la moda. La cantidad de puntos indica cuántas veces se registró ese valor."
+      }
+    ],
+    "problem": "Julia dice «La moda es 5». Pedro dice «La moda es 3 porque es el mayor resultado». ¿Cómo explicarías la diferencia?",
+    "steps": [
+      "Busca la frecuencia mayor entre 2, 5, 3 y 2. Es 5.",
+      "Lee a qué resultado corresponden esos cinco equipos. Hicieron una canasta cada uno.",
+      "Distingue el máximo de tres canastas, que solo alcanzaron dos equipos."
+    ],
+    "answer": "La moda es una canasta. Su frecuencia es cinco equipos y el resultado mayor es tres canastas.",
+    "research": "Escribe una lista con los doce resultados y comprueba la frecuencia de cada uno. Cambia un 3 por un 2 y revisa si cambia la moda.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Crea un gráfico sencillo de frecuencias de resultados con una moda, una frecuencia máxima y un valor mayor diferentes. Pregúntame qué expresa cada uno. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué representa la suma 2 + 5 + 3 + 2 del registro?",
+      "options": [
+        "La cantidad de equipos observados.",
+        "Las canastas logradas entre todos.",
+        "Las posibles cantidades de canastas."
+      ],
+      "correct": 0,
+      "explanation": "Cada frecuencia cuenta equipos. Las cuatro frecuencias reúnen a los doce equipos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas canastas lograron entre todos los equipos que hicieron exactamente dos cada uno?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Busca cuántos equipos corresponden a la etiqueta 2.",
+        "explanation": "Tres equipos lograron dos canastas cada uno. 3 × 2 = 6 canastas."
+      },
+      {
+        "type": "choice",
+        "hint": "Revisa las frecuencias de 1 y 2 al cambiar un resultado.",
+        "q": "Si un equipo pasa de 3 a 2 canastas, ¿cuál es la nueva moda?",
+        "options": [
+          "3 canastas.",
+          "2 canastas.",
+          "1 canasta."
+        ],
+        "correct": 2,
+        "explanation": "La frecuencia de dos sube a cuatro. La de uno continúa en cinco y sigue siendo mayor."
+      }
+    ],
+    "diagram": {
+      "title": "Tres números distintos",
+      "items": [
+        {
+          "label": "Resultado",
+          "detail": "Una canasta"
+        },
+        {
+          "label": "Frecuencia",
+          "detail": "Cinco equipos"
+        },
+        {
+          "label": "Máximo",
+          "detail": "Tres canastas"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "PhET · Centro y variabilidad",
+        "url": "https://phet.colorado.edu/es/simulations/center-and-variability"
+      }
+    ],
+    "icono": "🏀",
+    "iconos": [
+      "🔢",
+      "🟢",
+      "🏀"
+    ],
+    "table": {
+      "caption": "Ronda ficticia de canastas",
+      "headers": [
+        "Canastas",
+        "Equipos"
+      ],
+      "rows": [
+        [
+          "0",
+          "2"
+        ],
+        [
+          "1",
+          "5"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "3",
+          "2"
+        ]
+      ]
+    },
+    "fig": "datos5 puntos 0 Canastas_por_equipo_·_Cada_punto_es_un_equipo 0~2 1~5 2~3 3~2"
+  },
+  {
+    "id": "g05mad17",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "La moda y sus cambios",
+    "title": "Dos preferencias comparten el primer puesto",
+    "intro": "Averigua qué hacer cuando más de una categoría alcanza la mayor frecuencia.",
+    "sections": [
+      {
+        "title": "Una consulta en la feria",
+        "text": "De 28 votos, cometas recibe 9, mosaicos 9, origami 6 y arcilla 4. Un empate en la frecuencia mayor significa que hay dos modas en estos datos. La lista puede comenzar por cualquiera de las dos."
+      },
+      {
+        "title": "De los datos a la decisión",
+        "text": "La comisión dispone de un solo espacio. La encuesta identifica las preferencias principales, pero decidir entre opciones empatadas requiere un acuerdo adicional, como una nueva consulta entre ellas. El acuerdo debe quedar separado del recuento original."
+      }
+    ],
+    "problem": "Una compañera eligió cometas porque aparece antes en el gráfico. ¿Qué respuesta darías a la comisión?",
+    "steps": [
+      "Compara todas las frecuencias con nueve.",
+      "Comprueba que mosaicos también alcanza nueve y las otras opciones quedan debajo.",
+      "Propón comunicar ambas modas y acordar una manera de elegir si hay una sola vacante."
+    ],
+    "answer": "Cometas y mosaicos empatan con nueve votos cada una. El orden en que se dibujaron sus columnas no decide el resultado.",
+    "research": "Reordena las categorías de menor a mayor frecuencia y anota qué cambia en el dibujo. Explica por qué las modas se mantienen.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Dame una consulta ficticia con dos modas entre cuatro actividades. Pídeme justificar el empate y proponer una forma transparente de decidir si hay una sola vacante. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Cuántos votos suman las opciones que comparten la frecuencia mayor?",
+      "options": [
+        "9.",
+        "18.",
+        "28."
+      ],
+      "correct": 1,
+      "explanation": "Cometas tiene nueve y mosaicos otros nueve. Juntas reúnen dieciocho."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se agregan únicamente votos para origami, ¿cuántos se requieren para que empate con las dos categorías que van primeras?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Compara los seis votos de origami con la frecuencia mayor.",
+        "explanation": "9 − 6 = 3 votos. Con ellos quedarían tres categorías empatadas en nueve."
+      },
+      {
+        "type": "choice",
+        "hint": "Actualiza una sola frecuencia.",
+        "q": "Si solo llega un voto nuevo para mosaicos, ¿qué ocurre?",
+        "options": [
+          "Cometas conserva el primer lugar en solitario.",
+          "Las dos primeras opciones siguen empatadas.",
+          "Mosaicos pasa a ser la única moda."
+        ],
+        "correct": 2,
+        "explanation": "Mosaicos sube a diez y cometas permanece en nueve. Ahora diez es la única frecuencia máxima."
+      }
+    ],
+    "diagram": {
+      "title": "Un empate en la feria",
+      "items": [
+        {
+          "label": "Cometas",
+          "detail": "9 preferencias"
+        },
+        {
+          "label": "Mosaicos",
+          "detail": "9 preferencias"
+        },
+        {
+          "label": "Acuerdo",
+          "detail": "Elegir entre ambas"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "PhET · Centro y variabilidad",
+        "url": "https://phet.colorado.edu/es/simulations/center-and-variability"
+      }
+    ],
+    "icono": "🪁",
+    "iconos": [
+      "🎨",
+      "🧩",
+      "🤝"
+    ],
+    "table": {
+      "caption": "Votos de una feria imaginaria",
+      "headers": [
+        "Actividad",
+        "Votos"
+      ],
+      "rows": [
+        [
+          "Cometas",
+          "9"
+        ],
+        [
+          "Mosaicos",
+          "9"
+        ],
+        [
+          "Origami",
+          "6"
+        ],
+        [
+          "Arcilla",
+          "4"
+        ]
+      ]
+    },
+    "fig": "datos5 puntos 0 Cada_punto_marca_una_preferencia_de_la_feria Cometas~9 Mosaicos~9 Origami~6 Arcilla~4"
+  },
+  {
+    "id": "g05mad18",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "La moda y sus cambios",
+    "title": "¿Puede cambiar la moda con votos pendientes?",
+    "intro": "Usa la ventaja actual para decidir si las respuestas que faltan pueden cambiar el primer lugar.",
+    "sections": [
+      {
+        "title": "Primera parte del recuento",
+        "text": "En una encuesta escolar ficticia de frutas, el mango tiene 8 votos, la pera 5 y la piña 3. Faltan tres respuestas. Cada persona marcará una sola opción. Para estudiar qué podría pasar, imagina los casos más favorables a cada fruta."
+      },
+      {
+        "title": "Alcanzar y superar",
+        "text": "Si todas las respuestas pendientes van a la pera, su frecuencia será 5 + 3 = 8. Para pasar de ocho necesitaría otra más. Si las tres van a la piña, solo llegará a seis. Los casos permiten anticipar los límites sin saber aún qué elegirán."
+      }
+    ],
+    "problem": "¿Se puede asegurar que al terminar el mango será la única moda? ¿Alguna opción puede superarlo?",
+    "steps": [
+      "Calcula el mayor valor posible para la pera y para la piña.",
+      "Compáralos con los ocho votos que el mango ya tiene.",
+      "Distingue empatar con ocho de superar ocho."
+    ],
+    "answer": "Ninguna opción puede superar al mango con tres votos pendientes. La pera todavía podría empatarlo. Por eso el mango estará entre las modas, aunque podría compartir el puesto.",
+    "research": "Prueba con dos respuestas pendientes y luego con cuatro. En cada caso calcula qué puede alcanzar la pera si obtiene todas las respuestas.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Crea una votación parcial con tres opciones y algunas respuestas pendientes. Pídeme calcular el mayor valor posible de la segunda opción y distinguir un empate de una victoria. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "Si dos respuestas nuevas van a la pera y una a la piña, ¿cuál será la moda?",
+      "options": [
+        "Mango.",
+        "Pera.",
+        "Mango y pera."
+      ],
+      "correct": 0,
+      "explanation": "El resultado sería 8, 7 y 4. Ocho continúa como frecuencia máxima única."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con las cifras iniciales, ¿cuántos votos adicionales necesitaría la pera para superar por uno al mango si este se queda en ocho?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Debe llegar a nueve desde cinco.",
+        "explanation": "9 − 5 = 4 votos adicionales. En el caso planteado solo faltan tres."
+      },
+      {
+        "type": "choice",
+        "hint": "Calcula el máximo de la piña si obtiene las tres respuestas.",
+        "q": "¿Qué frase es segura antes de conocer los tres votos finales?",
+        "options": [
+          "El mango recibirá por lo menos un voto nuevo.",
+          "La piña no puede alcanzar al mango.",
+          "Las tres respuestas irán a la pera."
+        ],
+        "correct": 1,
+        "explanation": "La piña llegaría a seis, por debajo de los ocho ya registrados para el mango."
+      }
+    ],
+    "diagram": {
+      "title": "Votos que faltan",
+      "items": [
+        {
+          "label": "Mango",
+          "detail": "Ya tiene 8"
+        },
+        {
+          "label": "Pera",
+          "detail": "Podría subir a 8"
+        },
+        {
+          "label": "Pendientes",
+          "detail": "Solo tres votos"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "PhET · Centro y variabilidad",
+        "url": "https://phet.colorado.edu/es/simulations/center-and-variability"
+      }
+    ],
+    "icono": "📥",
+    "iconos": [
+      "🥭",
+      "🍐",
+      "🗳️"
+    ],
+    "table": {
+      "caption": "Votación simulada antes del cierre",
+      "headers": [
+        "Fruta",
+        "Votos iniciales"
+      ],
+      "rows": [
+        [
+          "Mango",
+          "8"
+        ],
+        [
+          "Pera",
+          "5"
+        ],
+        [
+          "Piña",
+          "3"
+        ]
+      ]
+    },
+    "fig": "datos5 puntos 0 Recuento_parcial_·_Cada_punto_representa_un_voto Mango~8 Pera~5 Piña~3"
+  },
+  {
+    "id": "g05mad19",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "La moda y sus cambios",
+    "title": "La moda al reunir nombres equivalentes",
+    "intro": "Examina si dos etiquetas distintas describen la misma opción antes de anunciar una moda.",
+    "sections": [
+      {
+        "title": "Cuatro rótulos en el cuaderno",
+        "text": "En una consulta sobre técnicas de arte se anotaron cinco respuestas como «tejido», tres como «tejer», seis como «pintura» y dos como «modelado». Se revisó la pregunta original y quienes dijeron «tejer» se referían al mismo taller de tejido."
+      },
+      {
+        "title": "Cuándo unir categorías",
+        "text": "Agrupa expresiones solo si representan la misma opción en esa encuesta. Conserva los registros originales para mostrar qué hiciste. La agrupación puede cambiar la moda sin añadir ni quitar respuestas."
+      }
+    ],
+    "problem": "¿Qué categoría parece encabezar el primer recuento y qué técnica queda como moda tras comprobar los nombres?",
+    "steps": [
+      "Compara las cuatro frecuencias originales. Pintura tiene seis, la mayor de las cuatro.",
+      "Reúne tejido y tejer. 5 + 3 = 8 respuestas para el mismo taller.",
+      "Comprueba que 8 + 6 + 2 y 5 + 3 + 6 + 2 dan 16 en ambos casos."
+    ],
+    "answer": "Pintura encabezaba el recuento por rótulos. Después de agrupar los dos nombres comprobados, la moda de los talleres es tejido con ocho respuestas.",
+    "research": "Simula una consulta con dos nombres para una misma actividad y con dos actividades parecidas pero diferentes. Explica qué comprobación harías antes de agrupar.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Crea una consulta ficticia de talleres con dos rótulos que puedan representar una misma opción. Primero pregúntame qué debo verificar. Después confirma el significado para recalcular la moda. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué aquí se pueden agrupar «tejido» y «tejer»?",
+      "options": [
+        "Se confirmó que nombraban el mismo taller.",
+        "Toda palabra que comienza con «te» debe agruparse.",
+        "Al juntarlos se obtiene el resultado más alto."
+      ],
+      "correct": 0,
+      "explanation": "El criterio es la opción elegida por quienes respondieron. El parecido de las palabras, por sí solo, puede confundir."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Tras agrupar, ¿por cuántas respuestas supera la frecuencia de tejido a la de pintura?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Compara el total reunido de ocho con los seis de pintura.",
+        "explanation": "8 − 6 = 2 respuestas de ventaja."
+      },
+      {
+        "type": "choice",
+        "hint": "En ese caso conserva las cuatro filas originales.",
+        "q": "Si «tejer» fuera un segundo taller distinto de «tejido», ¿cuál sería la moda por taller?",
+        "options": [
+          "Tejer.",
+          "Pintura.",
+          "Tejido."
+        ],
+        "correct": 1,
+        "explanation": "Pintura mantendría la mayor frecuencia individual con seis respuestas."
+      }
+    ],
+    "diagram": {
+      "title": "De rótulos a opciones",
+      "items": [
+        {
+          "label": "Tejido",
+          "detail": "5 marcas"
+        },
+        {
+          "label": "Tejer",
+          "detail": "3 marcas"
+        },
+        {
+          "label": "Mismo taller",
+          "detail": "8 respuestas"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "PhET · Centro y variabilidad",
+        "url": "https://phet.colorado.edu/es/simulations/center-and-variability"
+      }
+    ],
+    "icono": "🧵",
+    "iconos": [
+      "🟥",
+      "🟦",
+      "🪢"
+    ],
+    "table": {
+      "caption": "Registro inicial de práctica",
+      "headers": [
+        "Rótulo",
+        "Respuestas"
+      ],
+      "rows": [
+        [
+          "Tejido",
+          "5"
+        ],
+        [
+          "Tejer",
+          "3"
+        ],
+        [
+          "Pintura",
+          "6"
+        ],
+        [
+          "Modelado",
+          "2"
+        ]
+      ]
+    },
+    "fig": "datos5 puntos 0 Antes_de_agrupar_·_Un_punto_por_cada_respuesta Tejido~5 Tejer~3 Pintura~6 Modelado~2"
+  },
+  {
+    "id": "g05mad20",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Media y equilibrio",
+    "title": "Ajustar una media propuesta sin empezar de cero",
+    "intro": "Averigua hacia dónde mover el nivel de equilibrio cuando los excesos y los faltantes son distintos.",
+    "sections": [
+      {
+        "title": "La línea de referencia",
+        "text": "Cinco mesas de trabajo tienen 3, 5, 6, 8 y 13 fichas. Se dibuja una línea a la altura de 6 en cada columna. Las fichas que pasan la línea son excesos y los espacios que faltan para alcanzarla son faltantes."
+      },
+      {
+        "title": "Cómo se corrige el nivel",
+        "text": "Si el exceso total supera al faltante, queda material para elevar el nivel de todas las mesas. Si aún faltan fichas después de mover todo el exceso, hay que bajar la línea. La media es el nivel donde se compensan ambas cantidades."
+      }
+    ],
+    "problem": "¿La media es 6? Si sobra material después de nivelar a 6, ¿qué nivel corresponde?",
+    "steps": [
+      "Frente a 6, faltan 3 y 1 fichas. En total faltan 4.",
+      "Sobran 2 y 7, en total 9. Después de cubrir los faltantes quedan 9 − 4 = 5.",
+      "Las cinco mesas pueden subir una unidad. Comprueba 3 + 5 + 6 + 8 + 13 = 35 y 35 ÷ 5 = 7."
+    ],
+    "answer": "La media es siete. La línea de seis quedaba una unidad por debajo del equilibrio.",
+    "research": "Prueba con el nivel 8 y los mismos datos. Cuenta cuánto falta después de usar todos los excesos y averigua cuánto debe bajar el nivel.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Dame cinco cantidades y una línea de referencia un poco menor que la media. Hazme sumar excesos y faltantes, corregir la línea y comprobar el resultado mediante la suma. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué significa que el saldo sea de cinco fichas después de nivelar a seis?",
+      "options": [
+        "La media tiene que subir cinco fichas en cada mesa.",
+        "La mesa mayor perdió exactamente cinco fichas.",
+        "Cada una de las cinco mesas puede subir una ficha."
+      ],
+      "correct": 2,
+      "explanation": "El saldo de cinco pertenece al conjunto. Al distribuirlo entre cinco mesas se añade una a cada una."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas fichas faltan en conjunto para que las cinco mesas tengan 8 cada una si solo se dispone de las 35 iniciales?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Compara 5 × 8 con 35.",
+        "explanation": "Se necesitarían 40 y solo hay 35. Faltan cinco fichas."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa si alcanza para completar todas las columnas hasta la altura propuesta.",
+        "q": "Si en otro conjunto los faltantes superan a los excesos, ¿dónde está la media respecto de la línea probada?",
+        "options": [
+          "Exactamente sobre la línea.",
+          "Encima de la línea.",
+          "Debajo de la línea."
+        ],
+        "correct": 2,
+        "explanation": "Si faltan unidades incluso después de mover los excesos, la referencia es demasiado alta."
+      }
+    ],
+    "diagram": {
+      "title": "Prueba con el nivel seis",
+      "items": [
+        {
+          "label": "Mesas",
+          "detail": "Cinco cantidades"
+        },
+        {
+          "label": "Exceso",
+          "detail": "9 fichas"
+        },
+        {
+          "label": "Faltante",
+          "detail": "4 fichas"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "PhET · Media, comparte y equilibra",
+        "url": "https://phet.colorado.edu/es/simulations/mean-share-and-balance"
+      }
+    ],
+    "icono": "⚖️",
+    "iconos": [
+      "🧱",
+      "➕",
+      "➖"
+    ],
+    "table": {
+      "caption": "Fichas de cinco mesas de práctica",
+      "headers": [
+        "Mesa",
+        "Fichas"
+      ],
+      "rows": [
+        [
+          "A",
+          "3"
+        ],
+        [
+          "B",
+          "5"
+        ],
+        [
+          "C",
+          "6"
+        ],
+        [
+          "D",
+          "8"
+        ],
+        [
+          "E",
+          "13"
+        ]
+      ]
+    },
+    "fig": "datos5 nivel 6 Línea_de_prueba_en_6_fichas_por_mesa A~3 B~5 C~6 D~8 E~13"
+  },
+  {
+    "id": "g05mad21",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Media y equilibrio",
+    "title": "Una media que incluye grupos con cero",
+    "intro": "Explica por qué una observación de cero cuenta al calcular el promedio y cómo se distingue de un dato ausente.",
+    "sections": [
+      {
+        "title": "El registro de seis días",
+        "text": "Un huerto escolar ficticio anotó 0, 5, 8, 0, 7 y 4 frutos recogidos en seis jornadas. El equipo confirmó que en dos jornadas se revisó el huerto y no se recogieron frutos. Esos ceros son observaciones válidas."
+      },
+      {
+        "title": "La pregunta determina el grupo",
+        "text": "El promedio por jornada de observación incluye las seis. Si alguien pregunta solo por jornadas con cosecha, la pregunta cambia y el divisor también. La suma de frutos es la misma en ambos cálculos."
+      }
+    ],
+    "problem": "Una estudiante obtiene una media de 6 frutos y otra obtiene 4. ¿Qué pregunta podría responder cada resultado?",
+    "steps": [
+      "Suma los frutos. 0 + 5 + 8 + 0 + 7 + 4 = 24.",
+      "Para todas las jornadas divide 24 entre 6. Se obtienen 4 frutos por jornada.",
+      "Para las jornadas con cosecha divide 24 entre 4. Se obtienen 6 frutos por jornada con cosecha."
+    ],
+    "answer": "Cuatro es la media de las seis jornadas. Seis es la media de las cuatro jornadas que registraron cosecha.",
+    "research": "Agrega un día más sin cosecha y otro con ocho frutos. Compara los nuevos promedios según las dos preguntas.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Dame una lista de observaciones de un huerto con dos ceros confirmados. Pregúntame por la media de todas las jornadas y luego por la de las jornadas con cosecha. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué los ceros sí cuentan en el divisor para las seis jornadas?",
+      "options": [
+        "Un cero aumenta en uno la suma de frutos.",
+        "Se observó el huerto y se confirmó una cantidad de cero.",
+        "Los ceros representan días sin información."
+      ],
+      "correct": 1,
+      "explanation": "Son dos jornadas en las que se recogieron cero frutos. Forman parte del periodo observado."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se agregan una jornada con cero y otra con ocho frutos, ¿cuál es la nueva media de frutos por jornada contando todas?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Suma los ocho frutos y aumenta en dos el número de jornadas.",
+        "explanation": "24 + 8 = 32 frutos en ocho jornadas. 32 ÷ 8 = 4."
+      },
+      {
+        "type": "choice",
+        "hint": "Diferencia un conteo conocido de una observación ausente.",
+        "q": "Si la segunda jornada estuviera en blanco porque nadie pudo observar, ¿qué convendría hacer?",
+        "options": [
+          "Aclarar que falta el dato antes de informar la media de las seis jornadas.",
+          "Asignarle la misma cantidad que tuvo el día anterior sin comprobar.",
+          "Tratar el espacio como un cero confirmado."
+        ],
+        "correct": 0,
+        "explanation": "Sin observación, la cantidad podría ser distinta de cero. Se debe comunicar la falta de información."
+      }
+    ],
+    "diagram": {
+      "title": "Dos preguntas diferentes",
+      "items": [
+        {
+          "label": "Cosecha",
+          "detail": "24 frutos"
+        },
+        {
+          "label": "Registro",
+          "detail": "Seis jornadas"
+        },
+        {
+          "label": "Media",
+          "detail": "4 por jornada"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "PhET · Media, comparte y equilibra",
+        "url": "https://phet.colorado.edu/es/simulations/mean-share-and-balance"
+      }
+    ],
+    "icono": "🧺",
+    "iconos": [
+      "🟢",
+      "📒",
+      "➗"
+    ],
+    "table": {
+      "caption": "Cosecha ficticia por jornada",
+      "headers": [
+        "Día",
+        "Frutos"
+      ],
+      "rows": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "2",
+          "5"
+        ],
+        [
+          "3",
+          "8"
+        ],
+        [
+          "4",
+          "0"
+        ],
+        [
+          "5",
+          "7"
+        ],
+        [
+          "6",
+          "4"
+        ]
+      ]
+    },
+    "fig": "datos5 nivel 4 Nivel_de_4_frutos_en_las_seis_jornadas 1~0 2~5 3~8 4~0 5~7 6~4"
+  },
+  {
+    "id": "g05mad22",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Media y equilibrio",
+    "title": "Calcular la media desde una tabla de frecuencias",
+    "intro": "Reconstruye un total a partir de valores que se repiten sin tener que escribir uno por uno.",
+    "sections": [
+      {
+        "title": "Leer bien las columnas",
+        "text": "En diez sobres de lectura se guardaron tarjetas. Dos sobres tienen 1 tarjeta, tres tienen 2, dos tienen 3 y tres tienen 4. En la primera columna aparece una cantidad por sobre. En la segunda se cuenta cuántos sobres tienen esa cantidad."
+      },
+      {
+        "title": "Repeticiones que pesan",
+        "text": "Para calcular cuántas tarjetas aporta una fila, multiplica las tarjetas por sobre por el número de sobres. Luego suma esos productos. El divisor es la cantidad de sobres que se revisaron."
+      }
+    ],
+    "problem": "¿Cuántas tarjetas guardan los diez sobres y cuál es la media de tarjetas por sobre?",
+    "steps": [
+      "Multiplica en cada fila. 1 × 2 = 2, 2 × 3 = 6, 3 × 2 = 6 y 4 × 3 = 12.",
+      "Suma los aportes. 2 + 6 + 6 + 12 = 26 tarjetas. Verifica que hay 2 + 3 + 2 + 3 = 10 sobres.",
+      "Divide 26 entre 10 y obtén 2,6."
+    ],
+    "answer": "En total hay 26 tarjetas y la media es 2,6 tarjetas por sobre. Una media puede quedar entre dos valores aunque las tarjetas se guarden enteras.",
+    "research": "Escribe los diez valores individuales en papel y calcula su suma. Compara ese resultado con el que obtuviste multiplicando en cada fila de la tabla.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Dame una tabla con cantidades de objetos por caja y la frecuencia de cada cantidad. Pide que reconstruya el total mediante productos y elija el divisor de la media. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué sería incorrecto dividir el total de tarjetas entre cuatro?",
+      "options": [
+        "Cuatro es la cantidad de filas de datos, pero se observaron diez sobres.",
+        "Hay cuatro tarjetas en todos los sobres.",
+        "Cada sobre debe contarse cuatro veces."
+      ],
+      "correct": 0,
+      "explanation": "La media por sobre se calcula contando todos los sobres de las frecuencias. Cada fila puede representar más de uno."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas tarjetas hay en los sobres que contienen tres o cuatro tarjetas cada uno, juntos?",
+        "answers": [
+          "18"
+        ],
+        "hint": "Suma los aportes de las dos últimas filas.",
+        "explanation": "Dos sobres de tres más tres sobres de cuatro aportan 6 + 12 = 18 tarjetas."
+      },
+      {
+        "type": "choice",
+        "hint": "Recuerda que la media describe el conjunto.",
+        "q": "¿Cómo interpretarías la media de 2,6 tarjetas por sobre?",
+        "options": [
+          "La cantidad más repetida es necesariamente 2,6.",
+          "Es un valor de equilibrio entre dos y tres.",
+          "Un sobre debe contener exactamente seis décimos de tarjeta."
+        ],
+        "correct": 1,
+        "explanation": "Al sumar diez veces 2,6 se recuperan las 26 tarjetas. Los sobres reales contienen números enteros."
+      }
+    ],
+    "diagram": {
+      "title": "Cada fila aporta al total",
+      "items": [
+        {
+          "label": "Valores",
+          "detail": "De 1 a 4 tarjetas"
+        },
+        {
+          "label": "Sobres",
+          "detail": "10 observados"
+        },
+        {
+          "label": "Productos",
+          "detail": "26 tarjetas"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "PhET · Media, comparte y equilibra",
+        "url": "https://phet.colorado.edu/es/simulations/mean-share-and-balance"
+      }
+    ],
+    "icono": "📗",
+    "iconos": [
+      "🔢",
+      "📦",
+      "🧮"
+    ],
+    "table": {
+      "caption": "Sobres de un juego de práctica",
+      "headers": [
+        "Tarjetas por sobre",
+        "Sobres"
+      ],
+      "rows": [
+        [
+          "1",
+          "2"
+        ],
+        [
+          "2",
+          "3"
+        ],
+        [
+          "3",
+          "2"
+        ],
+        [
+          "4",
+          "3"
+        ]
+      ]
+    },
+    "fig": "datos5 puntos 0 Cada_punto_es_un_sobre_·_Abajo_se_leen_las_tarjetas 1~2 2~3 3~2 4~3"
+  },
+  {
+    "id": "g05mad23",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Media y equilibrio",
+    "title": "Unir grupos de tamaños distintos para hallar la media",
+    "intro": "Descubre por qué conviene recuperar los totales antes de combinar dos promedios.",
+    "sections": [
+      {
+        "title": "Dos equipos de lectura",
+        "text": "En un juego escolar de lectura, el equipo Río tiene dos integrantes con media de 9 páginas leídas. El equipo Valle tiene cuatro con media de 6. Para imaginar el equilibrio, el dibujo coloca la media en cada lugar de su equipo. Las lecturas individuales reales pueden haber variado."
+      },
+      {
+        "title": "Del promedio al total",
+        "text": "La media multiplicada por la cantidad de integrantes recupera el total del grupo. Si los equipos tienen distinto tamaño, dar el mismo peso a cada promedio dejaría fuera la diferencia de integrantes."
+      }
+    ],
+    "problem": "¿Cuál es la media de páginas por integrante al reunir los equipos Río y Valle?",
+    "steps": [
+      "Recupera los totales. Río suma 2 × 9 = 18 páginas y Valle suma 4 × 6 = 24.",
+      "Junta 18 + 24 = 42 páginas y 2 + 4 = 6 integrantes.",
+      "Divide 42 entre 6. Verifica que 6 × 7 recupera 42."
+    ],
+    "answer": "La media conjunta es siete páginas por integrante. Promediar directamente nueve y seis daría 7,5 y no tendría en cuenta los tamaños.",
+    "research": "Imagina que ambos equipos tienen ahora cuatro integrantes y mantienen sus medias. Calcula el nuevo promedio conjunto y comenta por qué esta vez sí coincide con el promedio de las dos medias.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Crea dos equipos de diferente tamaño con una media por integrante en cada uno. Pídeme recuperar ambos totales y explicar por qué el grupo mayor influye más en el resultado conjunto. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué equipo aportó más páginas leídas en total?",
+      "options": [
+        "Valle, con 24.",
+        "Ambos aportaron 15.",
+        "Río, con 18."
+      ],
+      "correct": 0,
+      "explanation": "Aunque su media es menor, Valle tiene el doble de integrantes. Cuatro veces seis supera a dos veces nueve."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si ambos equipos tuvieran cuatro integrantes, con medias de 9 y 6 páginas, ¿cuál sería la media conjunta de páginas por integrante?",
+        "answers": [
+          "7.5"
+        ],
+        "hint": "Calcula el total de ocho integrantes y divide entre ocho.",
+        "explanation": "4 × 9 + 4 × 6 = 60 páginas. 60 ÷ 8 = 7,5."
+      },
+      {
+        "type": "choice",
+        "hint": "Revisa qué información se conoce sobre los equipos.",
+        "q": "¿Qué muestra cada columna de la figura que acompaña este caso?",
+        "options": [
+          "La media del equipo asignada a un lugar para representar el equilibrio.",
+          "El dato individual real confirmado de cada participante.",
+          "El total de todo un equipo."
+        ],
+        "correct": 0,
+        "explanation": "Solo se conocen las medias y la cantidad de integrantes. La figura usa valores equilibrados para visualizar ambas medias."
+      }
+    ],
+    "diagram": {
+      "title": "Reunir dos equipos",
+      "items": [
+        {
+          "label": "Río",
+          "detail": "18 páginas"
+        },
+        {
+          "label": "Valle",
+          "detail": "24 páginas"
+        },
+        {
+          "label": "Conjunto",
+          "detail": "42 entre 6"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "PhET · Media, comparte y equilibra",
+        "url": "https://phet.colorado.edu/es/simulations/mean-share-and-balance"
+      }
+    ],
+    "icono": "📚",
+    "iconos": [
+      "⚖️",
+      "📦",
+      "🔍"
+    ],
+    "table": {
+      "caption": "Datos simulados de lectura",
+      "headers": [
+        "Equipo",
+        "Integrantes",
+        "Media en páginas"
+      ],
+      "rows": [
+        [
+          "Río",
+          "2",
+          "9"
+        ],
+        [
+          "Valle",
+          "4",
+          "6"
+        ]
+      ]
+    },
+    "fig": "datos5 nivel 7 Medias_por_equipo_y_línea_conjunta_en_7 Río_1~9 Río_2~9 Valle_1~6 Valle_2~6 Valle_3~6 Valle_4~6"
+  },
+  {
+    "id": "g05mad24",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Media y equilibrio",
+    "title": "Cuánto cambia la media al corregir un registro",
+    "intro": "Calcula el efecto de corregir un dato sin repetir toda la suma de la tabla.",
+    "sections": [
+      {
+        "title": "Un error de copia",
+        "text": "En una actividad ficticia, cinco grupos registraron 5, 7, 8, 9 y 11 dibujos. La media anotada fue 8. Al comprobar la última caja, encontraron 16 dibujos en vez de 11. Los cuatro primeros datos estaban bien."
+      },
+      {
+        "title": "Repartir solo el cambio",
+        "text": "Si el número de grupos se mantiene y una cantidad aumenta, el total aumenta en esa misma diferencia. Para saber cuánto sube la media, reparte el aumento entre todos los grupos. Comprueba con la suma nueva."
+      }
+    ],
+    "problem": "¿En cuánto aumenta la media al corregir la última cantidad y cuál es su nuevo valor?",
+    "steps": [
+      "Calcula la diferencia. 16 − 11 = 5 dibujos más.",
+      "Como siguen siendo cinco grupos, la media aumenta 5 ÷ 5 = 1. Sube de 8 a 9.",
+      "Comprueba el recuento. 5 + 7 + 8 + 9 + 16 = 45 y 45 ÷ 5 = 9."
+    ],
+    "answer": "La media aumenta en un dibujo por grupo y queda en nueve. El aumento de cinco corresponde al total.",
+    "research": "Vuelve al registro inicial y cambia solo 11 por 6. Predice el efecto sobre el promedio antes de calcular la nueva suma.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Propón un registro con cinco cantidades enteras y una corrección en una sola fila. Pide que anticipe cuánto cambia la media antes de volver a sumar. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Por qué se sigue dividiendo entre cinco después de corregir?",
+      "options": [
+        "El número de dibujos aumentó en cinco.",
+        "El primer grupo tiene cinco dibujos.",
+        "Se cuentan los mismos cinco grupos."
+      ],
+      "correct": 2,
+      "explanation": "El divisor representa el número de grupos observados. Corregir una cantidad no aumenta el número de grupos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si el dato inicial de 11 se corrige a 6 en lugar de a 16, ¿cuál es la media de dibujos de los cinco grupos?",
+        "answers": [
+          "7"
+        ],
+        "hint": "Se restan cinco dibujos al total inicial de cuarenta.",
+        "explanation": "40 − 5 = 35. Al repartir entre cinco grupos, la media queda en 7."
+      },
+      {
+        "type": "choice",
+        "hint": "El total adicional se reparte entre los cinco grupos.",
+        "q": "En otro registro de cinco grupos el total aumenta en 10. ¿En cuánto sube la media?",
+        "options": [
+          "5 unidades.",
+          "10 unidades.",
+          "2 unidades."
+        ],
+        "correct": 2,
+        "explanation": "10 ÷ 5 = 2. La cantidad de grupos se mantiene."
+      }
+    ],
+    "diagram": {
+      "title": "Efecto de corregir",
+      "items": [
+        {
+          "label": "Registro",
+          "detail": "Se anotó 11"
+        },
+        {
+          "label": "Corrección",
+          "detail": "Había 16"
+        },
+        {
+          "label": "Media",
+          "detail": "Sube una unidad"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "PhET · Media, comparte y equilibra",
+        "url": "https://phet.colorado.edu/es/simulations/mean-share-and-balance"
+      }
+    ],
+    "icono": "🔧",
+    "iconos": [
+      "🧾",
+      "✏️",
+      "⚖️"
+    ],
+    "table": {
+      "caption": "Registro de práctica antes de corregir",
+      "headers": [
+        "Grupo",
+        "Dibujos anotados"
+      ],
+      "rows": [
+        [
+          "A",
+          "5"
+        ],
+        [
+          "B",
+          "7"
+        ],
+        [
+          "C",
+          "8"
+        ],
+        [
+          "D",
+          "9"
+        ],
+        [
+          "E",
+          "11"
+        ]
+      ]
+    },
+    "fig": "datos5 nivel 8 Antes_del_ajuste_·_Línea_en_8_dibujos_por_grupo A~5 B~7 C~8 D~9 E~11"
+  },
+  {
+    "id": "g05mad25",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Media y equilibrio",
+    "title": "Dos repartos con la misma media y distinta forma",
+    "intro": "Busca semejanzas y diferencias que un promedio por sí solo no permite reconocer.",
+    "sections": [
+      {
+        "title": "Una colección en dos mesas",
+        "text": "Dos equipos empacaron cuentas de colores en cuatro bolsas cada uno. En A guardaron 5, 5, 5 y 5. En B guardaron 2, 4, 6 y 8. En el gráfico se muestran solo las bolsas de B y una línea de referencia en cinco."
+      },
+      {
+        "title": "Comparar las cantidades con el equilibrio",
+        "text": "Cada equipo empacó veinte cuentas en total. En A cada bolsa ya coincide con la media. En B hay dos bolsas por debajo de cinco y dos por encima. Para saber cuál tiene cantidades más parecidas, revisa los datos individuales."
+      }
+    ],
+    "problem": "Si queremos cinco cuentas en cada bolsa, ¿cuántas cuentas del equipo B hace falta mover como mínimo y de qué bolsas pueden salir?",
+    "steps": [
+      "La primera necesita tres y la segunda una para llegar a cinco.",
+      "La tercera tiene una de más y la cuarta tres de más.",
+      "Pasa tres de la cuarta a la primera y una de la tercera a la segunda. Se cubren cuatro faltantes."
+    ],
+    "answer": "Se deben mover por lo menos cuatro cuentas. Cada traslado completa un lugar que faltaba. Las dos colecciones tienen media cinco, pero solo A empezó equilibrada.",
+    "research": "Forma cuatro cantidades diferentes a las de A y B que sumen veinte. Comprueba su media y calcula cuántas cuentas moverías para nivelarlas.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Muestra dos repartos de cuatro cantidades con la misma media y diferente distribución. Pregúntame qué comparaciones permiten las listas que no puedo responder solo con el promedio. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué afirmación es verdadera para los dos equipos?",
+      "options": [
+        "Todas sus bolsas contienen cinco cuentas.",
+        "Tienen la misma suma y el mismo número de bolsas.",
+        "Las cantidades más alta y más baja coinciden en los dos."
+      ],
+      "correct": 1,
+      "explanation": "Ambos reúnen veinte cuentas en cuatro bolsas. Los valores individuales son distintos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En el equipo B, ¿cuántas cuentas más contiene la bolsa más llena que la menos llena?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Compara las cantidades extremas del equipo B.",
+        "explanation": "La bolsa de ocho contiene 8 − 2 = 6 cuentas más que la de dos."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca información sobre las diferencias internas.",
+        "q": "¿Qué dato adicional sería más útil si quisieras saber si todas las bolsas contienen lo mismo?",
+        "options": [
+          "Las cantidades de cada bolsa.",
+          "La media de cinco escrita otra vez.",
+          "El total de cuentas de ambos equipos juntos."
+        ],
+        "correct": 0,
+        "explanation": "Una lista individual permite comprobar si cada valor coincide con los demás."
+      }
+    ],
+    "diagram": {
+      "title": "La media no cuenta todo",
+      "items": [
+        {
+          "label": "Bolsas",
+          "detail": "Cuatro por equipo"
+        },
+        {
+          "label": "Equilibrio",
+          "detail": "Cinco por bolsa"
+        },
+        {
+          "label": "Equipo B",
+          "detail": "Necesita traslados"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      },
+      {
+        "name": "PhET · Media, comparte y equilibra",
+        "url": "https://phet.colorado.edu/es/simulations/mean-share-and-balance"
+      }
+    ],
+    "icono": "🧮",
+    "iconos": [
+      "🧱",
+      "⚖️",
+      "🔎"
+    ],
+    "table": {
+      "caption": "Bolsas de una colección simulada",
+      "headers": [
+        "Equipo",
+        "Bolsa 1",
+        "Bolsa 2",
+        "Bolsa 3",
+        "Bolsa 4"
+      ],
+      "rows": [
+        [
+          "A",
+          "5",
+          "5",
+          "5",
+          "5"
+        ],
+        [
+          "B",
+          "2",
+          "4",
+          "6",
+          "8"
+        ]
+      ]
+    },
+    "fig": "datos5 nivel 5 Equipo_B_·_Línea_de_equilibrio_en_5_cuentas B1~2 B2~4 B3~6 B4~8"
+  },
+  {
+    "id": "g05mad26",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Posibilidades y predicciones",
+    "title": "Etiquetas distintas y resultados posibles",
+    "intro": "Separa los objetos que pueden salir de las respuestas que podrías dar al observarlos.",
+    "sections": [
+      {
+        "title": "Una bolsa bien mezclada",
+        "text": "Hay siete fichas del mismo tamaño y forma. Tres llevan la letra A, tres la B y una la C. Se saca una sin mirar y cada ficha tiene la misma oportunidad de salir. Para distinguirlas al contar, imagina que las llamas A1, A2, A3, B1, B2, B3 y C1."
+      },
+      {
+        "title": "Definir lo que se observa",
+        "text": "Si solo preguntas por la letra, hay tres respuestas posibles. Si preguntas qué ficha individual salió, hay siete posibilidades. Las letras A y B tienen más fichas que C. Por eso las tres respuestas no tienen la misma posibilidad."
+      }
+    ],
+    "problem": "Una compañera dice «Como hay tres letras, todas tienen la misma oportunidad». ¿Cómo lo comprobarías con una lista?",
+    "steps": [
+      "Escribe cada una de las siete fichas por separado.",
+      "Agrupa las fichas que dan la misma respuesta al mirar la letra.",
+      "Compara tres fichas para A, tres para B y una para C."
+    ],
+    "answer": "A y B tienen la misma posibilidad. Cada una es más probable que C porque aparece en tres de las fichas, mientras C solo aparece en una.",
+    "research": "Dibuja una bolsa con ocho fichas y tres letras. Busca dos repartos que den a A y B la misma posibilidad y dejen a C como la menos probable.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Crea una bolsa de fichas iguales con tres letras repetidas. Pídeme enumerar objetos individuales y luego resultados por letra antes de comparar posibilidades. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué es seguro al extraer una ficha de esta bolsa?",
+      "options": [
+        "La letra será la que tiene una sola ficha.",
+        "Aparecerá la letra A o B.",
+        "Aparecerá una de las letras A, B o C."
+      ],
+      "correct": 2,
+      "explanation": "A, B y C abarcan todas las fichas posibles. La opción A o B deja fuera la C."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se añaden dos fichas C y nada más, ¿cuántas letras distintas quedan con la misma cantidad de fichas?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Suma dos a la cantidad inicial de C.",
+        "explanation": "C pasa de una a tres fichas. A, B y C tienen tres cada una."
+      },
+      {
+        "type": "choice",
+        "hint": "Revisa las letras que estaban en la bolsa.",
+        "q": "¿Qué suceso cambia de imposible a posible al añadir una sola ficha D a la bolsa inicial?",
+        "options": [
+          "Obtener C.",
+          "Obtener D.",
+          "Obtener B."
+        ],
+        "correct": 1,
+        "explanation": "D no figuraba entre las siete fichas y aparece al añadir la nueva. Las otras letras ya podían salir."
+      }
+    ],
+    "diagram": {
+      "title": "Objetos y respuestas",
+      "items": [
+        {
+          "label": "Letra A",
+          "detail": "Tres fichas"
+        },
+        {
+          "label": "Letra B",
+          "detail": "Tres fichas"
+        },
+        {
+          "label": "Letra C",
+          "detail": "Una ficha"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      }
+    ],
+    "icono": "🧺",
+    "iconos": [
+      "🟦",
+      "🟩",
+      "🟪"
+    ],
+    "table": {
+      "caption": "Bolsa imaginaria de siete fichas",
+      "headers": [
+        "Letra",
+        "Fichas"
+      ],
+      "rows": [
+        [
+          "A",
+          "3"
+        ],
+        [
+          "B",
+          "3"
+        ],
+        [
+          "C",
+          "1"
+        ]
+      ]
+    },
+    "fig": "datos5 bolsa 0 Se_extrae_una_ficha_sin_mirar_·_Fichas_de_igual_forma A~3 B~3 C~1"
+  },
+  {
+    "id": "g05mad27",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Posibilidades y predicciones",
+    "title": "Comparar un resultado con otros dos juntos",
+    "intro": "Cuenta los sectores que sirven a cada suceso cuando una ruleta tiene partes iguales.",
+    "sections": [
+      {
+        "title": "La ruleta del paseo",
+        "text": "La ruleta de práctica tiene diez sectores iguales. Cuatro dicen río, tres cerro, dos playa y uno bosque. El giro es equilibrado, de modo que todos los sectores tienen la misma posibilidad. La leyenda asocia una letra con cada destino."
+      },
+      {
+        "title": "El significado de «o»",
+        "text": "El suceso «cerro o playa» ocurre si la flecha cae en cualquiera de esos sectores. Como cada sector lleva un solo destino, podemos sumar los sectores de cerro y playa sin repetir ninguno."
+      }
+    ],
+    "problem": "¿Cuál es más probable en un giro, «río» o «cerro o playa»? ¿Por qué no basta con buscar el destino más repetido?",
+    "steps": [
+      "Cuenta los cuatro sectores de río.",
+      "Para el otro suceso reúne 3 + 2 = 5 sectores.",
+      "Compara 5 con 4. La comparación incluye dos destinos en el segundo suceso."
+    ],
+    "answer": "Es más probable obtener cerro o playa que obtener río. Río sigue siendo el destino individual que aparece más veces.",
+    "research": "Reparte diez sectores de otra manera entre los cuatro destinos. Intenta que río tenga la misma posibilidad que cerro o playa juntos y quede al menos un bosque.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Construye una ruleta de diez sectores iguales y cuatro categorías. Compara un destino con una pareja distinta y pídeme explicar cuándo puedo sumar sus sectores. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué pareja de destinos tiene la misma posibilidad que río?",
+      "options": [
+        "Cerro o bosque.",
+        "Cerro o playa.",
+        "Playa o bosque."
+      ],
+      "correct": 0,
+      "explanation": "Cerro y bosque reúnen 3 + 1 = 4 sectores, tantos como río."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos sectores de la ruleta inicial permiten obtener un destino diferente de río?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Quita los sectores de río del total de diez.",
+        "explanation": "Quedan 10 − 4 = 6 sectores. También se obtiene 3 + 2 + 1 = 6."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara cada opción con los dos sectores de playa.",
+        "q": "¿Qué suceso es menos probable que playa?",
+        "options": [
+          "Bosque.",
+          "Cerro.",
+          "Río."
+        ],
+        "correct": 0,
+        "explanation": "Bosque ocupa un solo sector de los diez. Cerro y río ocupan más de dos."
+      }
+    ],
+    "diagram": {
+      "title": "Diez sectores iguales",
+      "items": [
+        {
+          "label": "Río",
+          "detail": "Cuatro sectores"
+        },
+        {
+          "label": "Cerro",
+          "detail": "Tres sectores"
+        },
+        {
+          "label": "Playa",
+          "detail": "Dos sectores"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      }
+    ],
+    "icono": "🎡",
+    "iconos": [
+      "🔵",
+      "🟢",
+      "🟣"
+    ],
+    "table": {
+      "caption": "Destinos de una ruleta simulada",
+      "headers": [
+        "Destino",
+        "Sectores"
+      ],
+      "rows": [
+        [
+          "Río",
+          "4"
+        ],
+        [
+          "Cerro",
+          "3"
+        ],
+        [
+          "Playa",
+          "2"
+        ],
+        [
+          "Bosque",
+          "1"
+        ]
+      ]
+    },
+    "fig": "datos5 ruleta 0 Diez_sectores_iguales_y_un_solo_giro Río~4 Cerro~3 Playa~2 Bosque~1"
+  },
+  {
+    "id": "g05mad28",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Posibilidades y predicciones",
+    "title": "Cambiar una predicción después de retirar fichas",
+    "intro": "Actualiza los resultados posibles cuando se conoce qué fichas han salido y se dejan fuera de la bolsa.",
+    "sections": [
+      {
+        "title": "Una condición que cambia",
+        "text": "Una bolsa contiene cinco fichas A, cuatro B y dos C. Se extrae una ficha al azar por turno. Todas tienen la misma forma y tamaño y se mezclan antes de cada extracción. En este juego las fichas retiradas se quedan sobre la mesa."
+      },
+      {
+        "title": "Usar la información nueva",
+        "text": "En los primeros turnos se ven dos fichas A sobre la mesa. Para predecir la próxima extracción, vuelve a contar solo las fichas que continúan dentro. Las letras que salieron no desaparecen por completo si quedan más fichas de esa letra."
+      }
+    ],
+    "problem": "¿Qué letra era más probable al inicio y cuál es más probable después de retirar las dos A?",
+    "steps": [
+      "Al inicio compara 5, 4 y 2. A tiene la mayor cantidad.",
+      "Quita dos fichas a la categoría A. Quedan 3 A, 4 B y 2 C.",
+      "Comprueba que dentro quedan nueve fichas. B tiene cuatro, más que las otras letras."
+    ],
+    "answer": "Al inicio era más probable A. Ahora es más probable B. Sigue siendo posible obtener A o C.",
+    "research": "Representa las once fichas con papel. Ensaya qué pasaría si primero salieran una B y una C. Anota qué letra tendría menos fichas entre las que quedan.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Dame una bolsa con tres tipos de fichas y dos resultados conocidos que se retiran. Pídeme actualizar el inventario y comparar la siguiente extracción con una en que se devuelven. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "Si las dos fichas A se hubieran devuelto antes del nuevo turno, ¿qué letra tendría más opciones?",
+      "options": [
+        "C.",
+        "A.",
+        "B."
+      ],
+      "correct": 1,
+      "explanation": "Al devolver las fichas se recupera el reparto de 5, 4 y 2. A vuelve a tener el mayor número."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si después de retirar las dos A se saca también una B y se deja fuera, ¿cuántas fichas quedan dentro en total?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Parte de las once iniciales y cuenta todas las que están fuera.",
+        "explanation": "Se retiraron tres fichas. 11 − 3 = 8 dentro de la bolsa."
+      },
+      {
+        "type": "choice",
+        "hint": "Calcula las cantidades restantes de cada letra.",
+        "q": "Si salen las dos A y después una B sin devolverlas, ¿qué letras tienen la misma posibilidad en el siguiente turno?",
+        "options": [
+          "B y C.",
+          "A y B.",
+          "A y C."
+        ],
+        "correct": 1,
+        "explanation": "Quedan tres A, tres B y dos C. Las dos primeras tienen cantidades iguales."
+      }
+    ],
+    "diagram": {
+      "title": "Inventario en cada turno",
+      "items": [
+        {
+          "label": "Bolsa",
+          "detail": "Once al empezar"
+        },
+        {
+          "label": "Mesa",
+          "detail": "Dos A afuera"
+        },
+        {
+          "label": "Nueva ventaja",
+          "detail": "Quedan cuatro B"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      }
+    ],
+    "icono": "🌟",
+    "iconos": [
+      "🧺",
+      "👁️",
+      "🟢"
+    ],
+    "table": {
+      "caption": "Contenido inicial de la bolsa de práctica",
+      "headers": [
+        "Letra",
+        "Fichas"
+      ],
+      "rows": [
+        [
+          "A",
+          "5"
+        ],
+        [
+          "B",
+          "4"
+        ],
+        [
+          "C",
+          "2"
+        ]
+      ]
+    },
+    "fig": "datos5 bolsa 0 Contenido_inicial_·_Se_dejan_fuera_dos_fichas_A A~5 B~4 C~2"
+  },
+  {
+    "id": "g05mad29",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Posibilidades y predicciones",
+    "title": "Un mismo número puede cumplir dos condiciones",
+    "intro": "Compara sucesos que comparten resultados sin contar una tarjeta dos veces.",
+    "sections": [
+      {
+        "title": "Cinco tarjetas posibles",
+        "text": "En un juego de aula hay cinco tarjetas iguales salvo por su número, del 1 al 5. Se elige una al azar sin mirar. Para cada número se registra si es par y si es mayor que tres. Cada tarjeta tiene la misma posibilidad de salir."
+      },
+      {
+        "title": "Reunir respuestas sin repetir",
+        "text": "Los números pares son 2 y 4. Los mayores que tres son 4 y 5. Para el suceso «par o mayor que tres», sirve una tarjeta que cumpla una de las condiciones o las dos. El 4 se cuenta una sola vez."
+      }
+    ],
+    "problem": "¿Es más probable obtener un número par o mayor que tres, o un número menor que tres?",
+    "steps": [
+      "Reúne los resultados del primer suceso. Son 2, 4 y 5.",
+      "Para el segundo suceso enumera 1 y 2.",
+      "Compara tres tarjetas con dos. El 2 puede servir en ambas listas, pero dentro de cada una aparece solo una vez."
+    ],
+    "answer": "Es más probable obtener un número par o mayor que tres. Tres tarjetas sirven para ese suceso y dos para el otro.",
+    "research": "Repite las listas con seis tarjetas del 1 al 6. Usa dos círculos que se crucen en papel y coloca en la parte común los números que cumplen ambas condiciones.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Plantea dos condiciones sobre tarjetas del 1 al 6 que compartan algún número. Pídeme escribir por separado los resultados de «o» y de «y» sin contar dos veces una tarjeta. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué tarjeta cumple a la vez «par» y «mayor que tres» en el juego inicial?",
+      "options": [
+        "2.",
+        "4.",
+        "5."
+      ],
+      "correct": 1,
+      "explanation": "El 4 es par y supera a tres. El 2 solo es par y el 5 cumple únicamente la segunda condición."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas tarjetas del 1 al 5 quedan fuera del suceso «par o mayor que tres»?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Aparta las tarjetas 2, 4 y 5.",
+        "explanation": "Las tarjetas 1 y 3 no son pares ni mayores que tres. Quedan dos."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara la lista de pares con la de números mayores que tres.",
+        "q": "¿Por qué no se debe sumar 2 + 2 para contar las tarjetas del primer suceso?",
+        "options": [
+          "El 4 aparecería dos veces.",
+          "Todos los números pares superan a tres.",
+          "El número 2 está repetido en la baraja."
+        ],
+        "correct": 0,
+        "explanation": "Cada condición tiene dos resultados, pero el 4 pertenece a ambas. Hay tres tarjetas diferentes en total."
+      }
+    ],
+    "diagram": {
+      "title": "Dos condiciones en el juego",
+      "items": [
+        {
+          "label": "Tarjetas",
+          "detail": "Del 1 al 5"
+        },
+        {
+          "label": "Pares",
+          "detail": "2 y 4"
+        },
+        {
+          "label": "En común",
+          "detail": "El 4"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      }
+    ],
+    "icono": "🎫",
+    "iconos": [
+      "📋",
+      "🔢",
+      "🔍"
+    ],
+    "table": {
+      "caption": "Juego simulado con cinco tarjetas",
+      "headers": [
+        "Tarjeta",
+        "Par",
+        "Mayor que 3"
+      ],
+      "rows": [
+        [
+          "1",
+          "No",
+          "No"
+        ],
+        [
+          "2",
+          "Sí",
+          "No"
+        ],
+        [
+          "3",
+          "No",
+          "No"
+        ],
+        [
+          "4",
+          "Sí",
+          "Sí"
+        ],
+        [
+          "5",
+          "No",
+          "Sí"
+        ]
+      ]
+    },
+    "fig": "datos5 tabla 0 Una_fila_por_tarjeta_·_Compara_las_dos_condiciones Tarjeta~Par~Mayor_que_3 1~No~No 2~Sí~No 3~No~No 4~Sí~Sí 5~No~Sí"
+  },
+  {
+    "id": "g05mad30",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Posibilidades y predicciones",
+    "title": "Dos lanzamientos y tres cantidades de caras",
+    "intro": "Enumera resultados ordenados para comparar sucesos que parecen tener la misma posibilidad.",
+    "sections": [
+      {
+        "title": "El primer lanzamiento y el segundo",
+        "text": "Imagina una moneda equilibrada que se lanza dos veces. En cada lanzamiento pueden aparecer cara o sello. El primer resultado no modifica las posibilidades del siguiente. La tabla separa los dos turnos para que ningún orden quede fuera."
+      },
+      {
+        "title": "Agrupar después de enumerar",
+        "text": "Hay cuatro pares igualmente posibles. Cara y luego sello es un par diferente de sello y luego cara. Los dos pares sirven al preguntar por una sola cara. Dos caras y dos sellos corresponden cada uno a un solo par."
+      }
+    ],
+    "problem": "¿Son igualmente probables obtener cero caras, una cara o dos caras al lanzar la moneda dos veces?",
+    "steps": [
+      "Escribe las cuatro parejas ordenadas de la tabla.",
+      "Cuenta las caras de cada pareja. Se obtienen 2, 1, 1 y 0.",
+      "Compara cuántas parejas corresponden a cada cantidad de caras."
+    ],
+    "answer": "Una cara es más probable que cero caras o dos caras por separado. Cero y dos caras tienen la misma posibilidad.",
+    "research": "Dibuja dos ramas desde un punto para el primer lanzamiento. Desde cada una, traza dos ramas más para el segundo. Comprueba que las cuatro puntas coinciden con la tabla.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Presenta dos lanzamientos independientes de una moneda equilibrada. Pídeme organizar los pares en orden y comparar resultados agrupados por cantidad de sellos. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué pareja de sucesos tiene la misma posibilidad?",
+      "options": [
+        "Obtener un sello y obtener dos sellos.",
+        "Obtener una cara y obtener dos caras.",
+        "Obtener dos caras y obtener dos sellos."
+      ],
+      "correct": 2,
+      "explanation": "Dos caras ocurre en una sola pareja. Dos sellos también. Obtener exactamente una cara o un sello reúne dos parejas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿En cuántos pares ordenados aparece por lo menos un sello?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Descarta el único par formado por dos caras.",
+        "explanation": "Cara y sello, sello y cara, y sello y sello contienen al menos un sello. Son tres pares."
+      },
+      {
+        "type": "choice",
+        "hint": "Conserva las filas que comienzan por cara.",
+        "q": "Si ya vimos cara en el primer lanzamiento, ¿qué resultados finales siguen siendo posibles?",
+        "options": [
+          "Sello y cara, o sello y sello.",
+          "Cara y cara, o cara y sello.",
+          "Solo cara y sello."
+        ],
+        "correct": 1,
+        "explanation": "El primer resultado conocido descarta las filas que empiezan por sello. El segundo lanzamiento aún puede dar cualquiera de sus dos resultados."
+      }
+    ],
+    "diagram": {
+      "title": "Dos turnos de moneda",
+      "items": [
+        {
+          "label": "Cara",
+          "detail": "Puede salir primero"
+        },
+        {
+          "label": "Segundo turno",
+          "detail": "Cara o sello"
+        },
+        {
+          "label": "Lista",
+          "detail": "Cuatro pares ordenados"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      }
+    ],
+    "icono": "🪙",
+    "iconos": [
+      "🟡",
+      "🔄",
+      "📋"
+    ],
+    "table": {
+      "caption": "Pares de una moneda equilibrada",
+      "headers": [
+        "Primero",
+        "Segundo",
+        "Caras"
+      ],
+      "rows": [
+        [
+          "Cara",
+          "Cara",
+          "2"
+        ],
+        [
+          "Cara",
+          "Sello",
+          "1"
+        ],
+        [
+          "Sello",
+          "Cara",
+          "1"
+        ],
+        [
+          "Sello",
+          "Sello",
+          "0"
+        ]
+      ]
+    },
+    "fig": "datos5 tabla 0 El_orden_distingue_cara_y_sello_de_sello_y_cara Primero~Segundo~Caras Cara~Cara~2 Cara~Sello~1 Sello~Cara~1 Sello~Sello~0"
+  },
+  {
+    "id": "g05mad31",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Posibilidades y predicciones",
+    "title": "Diseñar una ruleta que cumpla tres condiciones",
+    "intro": "Construye una distribución posible cuando se conoce el número de sectores y el orden de las posibilidades.",
+    "sections": [
+      {
+        "title": "Reglas del diseño",
+        "text": "Una ruleta de doce partes iguales permite elegir entre cuento, dibujo y juego. Debe tener exactamente dos sectores de juego. Cuento debe tener dos sectores más que dibujo. El giro debe dar a cada sector la misma oportunidad de salir."
+      },
+      {
+        "title": "Probar un reparto",
+        "text": "Después de reservar los dos sectores de juego quedan diez para cuento y dibujo. Si se asignaran cinco a cada uno, empatarían. Cambiar un sector de dibujo a cuento aumenta en dos la diferencia sin modificar el total."
+      }
+    ],
+    "problem": "¿Cómo repartir los doce sectores para que cuento sea más probable que dibujo y juego sea la opción menos probable?",
+    "steps": [
+      "Reserva dos sectores para juego y calcula 12 − 2 = 10.",
+      "Reparte inicialmente cinco y cinco. Traslada uno de dibujo a cuento para obtener seis y cuatro.",
+      "Comprueba que 6 + 4 + 2 = 12, que 6 − 4 = 2 y que 2 es el menor número de sectores."
+    ],
+    "answer": "El diseño usa seis sectores para cuento, cuatro para dibujo y dos para juego. Cumple las tres condiciones de la propuesta.",
+    "research": "Dibuja doce casillas iguales en una tira de papel. Intenta que cuento sea tan probable como las otras dos opciones juntas y que dibujo y juego tengan distintas cantidades.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Dame una ruleta de doce sectores con condiciones de igualdad y diferencia entre opciones. Hazme proponer una distribución y verificar cada condición sin usar porcentajes. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué comparación adicional se cumple en el diseño obtenido?",
+      "options": [
+        "Juego es más probable que cuento.",
+        "Dibujo tiene la misma posibilidad que juego.",
+        "Cuento tiene la misma posibilidad que dibujo o juego juntos."
+      ],
+      "correct": 2,
+      "explanation": "Cuento ocupa seis sectores y las otras dos opciones reúnen 4 + 2 = 6."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se pasan dos sectores de cuento a juego, ¿cuántos sectores quedarán para cada opción en el nuevo empate?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Resta dos a seis y suma dos a dos. Dibujo queda igual.",
+        "explanation": "Después del traslado cuento, dibujo y juego tienen cuatro sectores cada uno."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara las cantidades de cuento y dibujo.",
+        "q": "¿Qué condición se rompe en el reparto de 5 para cuento, 5 para dibujo y 2 para juego?",
+        "options": [
+          "Juego debe tener dos sectores.",
+          "Debe haber doce sectores en total.",
+          "Cuento debe tener dos sectores más que dibujo."
+        ],
+        "correct": 2,
+        "explanation": "El total es doce y juego tiene dos, pero cuento y dibujo empatan."
+      }
+    ],
+    "diagram": {
+      "title": "Una ruleta diseñada",
+      "items": [
+        {
+          "label": "Reglas",
+          "detail": "Doce partes iguales"
+        },
+        {
+          "label": "Cuento",
+          "detail": "Seis sectores"
+        },
+        {
+          "label": "Dibujo",
+          "detail": "Cuatro sectores"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      }
+    ],
+    "icono": "🎡",
+    "iconos": [
+      "⚖️",
+      "🟦",
+      "🟩"
+    ],
+    "table": {
+      "caption": "Propuesta de ruleta de práctica",
+      "headers": [
+        "Actividad",
+        "Sectores"
+      ],
+      "rows": [
+        [
+          "Cuento",
+          "6"
+        ],
+        [
+          "Dibujo",
+          "4"
+        ],
+        [
+          "Juego",
+          "2"
+        ]
+      ]
+    },
+    "fig": "datos5 ruleta 0 Propuesta_final_·_Doce_sectores_iguales Cuento~6 Dibujo~4 Juego~2"
+  },
+  {
+    "id": "g05mad32",
+    "subject": "Matemática",
+    "grade": 5,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Posibilidades y predicciones",
+    "title": "Una racha de resultados frente al diseño del juego",
+    "intro": "Contrasta las frecuencias observadas en una tanda con las posibilidades de un nuevo giro.",
+    "sections": [
+      {
+        "title": "Lo que indica la ruleta",
+        "text": "Una ruleta equilibrada tiene ocho sectores iguales. Cuatro corresponden a A, tres a B y uno a C. Antes de girarla, A es la opción más probable y C es la menos probable. Cada giro vuelve a empezar con el mismo diseño y no depende del anterior."
+      },
+      {
+        "title": "Lo que sucedió en una prueba",
+        "text": "En una tanda simulada de doce giros salieron cuatro A, seis B y dos C. La moda observada es B. Una tanda corta puede dar un orden distinto al de las posibilidades del juego. Un resultado frecuente en la tabla no obliga a repetirlo en el siguiente giro."
+      }
+    ],
+    "problem": "Si alguien pregunta qué letra apareció más y cuál es más probable en el siguiente giro, ¿darías la misma respuesta?",
+    "steps": [
+      "Compara las frecuencias de la tanda. B apareció seis veces, más que las demás.",
+      "Para el giro siguiente vuelve a los sectores. A ocupa cuatro de los ocho y B solo tres.",
+      "Revisa que la ruleta no haya cambiado y separa la descripción de la predicción."
+    ],
+    "answer": "B fue la más frecuente en la tanda. Para el próximo giro A sigue siendo la más probable, aunque también pueden salir B o C.",
+    "research": "Agrega una segunda tanda simulada de doce giros con siete A, tres B y dos C. Suma las frecuencias de ambas tandas y contrasta la nueva moda con el diseño.",
+    "prompt": "Guíame en Matemática de 5.º de primaria del Perú. Dame el diseño de una ruleta equilibrada y una tanda corta donde la moda observada difiera de la letra con más sectores. Pide que explique los dos resultados y sus límites. Usa datos ficticios de práctica y haz una pregunta por turno. Espera mi razonamiento antes de mostrar la solución. Ayúdame a comprobar la respuesta con los datos y a explicar sus límites.",
+    "quiz": {
+      "q": "¿Qué afirmación se apoya en los doce giros observados?",
+      "options": [
+        "B apareció dos veces más que A.",
+        "C no puede volver a salir.",
+        "La ruleta tiene más sectores B que A."
+      ],
+      "correct": 0,
+      "explanation": "La tabla registra seis B y cuatro A. La diferencia observada es dos, sin cambiar el diseño."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si en otra tanda salen 7 A, 3 B y 2 C, ¿cuántas veces apareció A sumando las dos tandas?",
+        "answers": [
+          "11"
+        ],
+        "hint": "Usa las veces que salió A en la primera tanda, no el total de giros.",
+        "explanation": "En la primera tanda salió cuatro veces y en la segunda siete. 4 + 7 = 11."
+      },
+      {
+        "type": "choice",
+        "hint": "Revisa qué altera físicamente el reparto de sectores.",
+        "q": "¿Qué hecho sí cambiaría la comparación de posibilidades del próximo giro?",
+        "options": [
+          "Que alguien anote los resultados en otro orden.",
+          "Que B haya aparecido en dos giros seguidos.",
+          "Que se cambien dos sectores A por dos sectores C."
+        ],
+        "correct": 2,
+        "explanation": "Al modificar sectores quedan dos A, tres B y tres C. Registrar otra racha no modifica el reparto de la ruleta."
+      }
+    ],
+    "diagram": {
+      "title": "Distinguir dos preguntas",
+      "items": [
+        {
+          "label": "Ruleta",
+          "detail": "A tiene cuatro sectores"
+        },
+        {
+          "label": "Registro",
+          "detail": "B salió seis veces"
+        },
+        {
+          "label": "Próximo giro",
+          "detail": "Hay varias posibilidades"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Gestión de datos en 5.º de primaria (PDF, página digital 272, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=272"
+      },
+      {
+        "name": "MINEDU · Capacidades y ciclo V (PDF, página digital 271, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=271"
+      }
+    ],
+    "icono": "📊",
+    "iconos": [
+      "🎡",
+      "📈",
+      "🤔"
+    ],
+    "table": {
+      "caption": "Una tanda simulada y el diseño inicial",
+      "headers": [
+        "Letra",
+        "Sectores",
+        "Veces que salió"
+      ],
+      "rows": [
+        [
+          "A",
+          "4",
+          "4"
+        ],
+        [
+          "B",
+          "3",
+          "6"
+        ],
+        [
+          "C",
+          "1",
+          "2"
+        ]
+      ]
+    },
+    "fig": "datos5 ruleta 0 La_rueda_muestra_sectores,_no_resultados_anteriores A~4~4 B~3~6 C~1~2"
+  }
+]

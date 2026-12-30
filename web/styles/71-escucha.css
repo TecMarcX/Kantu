@@ -1,0 +1,27 @@
+.oral-box .dictar{background:var(--panel);margin:14px 0 0}
+.oir-taller .title{font-size:1.32rem;margin:16px 0 12px}
+.oir-taller .line{flex-wrap:wrap;gap:7px}
+.oir-numeros{display:flex;gap:6px;margin:10px 0 16px;flex-wrap:wrap}
+.oir-numeros button{font-weight:690;flex:1;min-width:46px;min-height:44px;border:1px solid var(--mid);background:var(--bg);border-radius:13px;gap:3px}
+.oir-numeros button.elegida{border-color:var(--accent);background:var(--soft);box-shadow:inset 0 0 0 1px var(--accent);color:var(--accent)}
+.oir-juego{margin:0 0 18px;text-align:center;background:var(--soft);padding:21px 20px 7px;border-radius:20px}
+.oir-sonido{display:flex;gap:5px;align-items:center;justify-content:center;height:60px;margin:0 0 13px;color:var(--accent)}
+.oir-sonido i{width:5px;background:currentColor;border-radius:5px}
+.oir-juego .oral-player{padding-inline:22px;font-size:1rem}
+.oir-taller label{display:block;font-weight:750;margin:10px 0}
+.oir-taller textarea{width:100%;font-size:1.05rem;line-height:1.5;border-radius:15px}
+.oir-cotejo{background:var(--shade);padding:15px 18px;border-radius:16px;margin-bottom:12px}
+.oir-cotejo h2{font-size:1.2rem;margin:0 0 12px}
+.oir-taller .oir-cotejo .fine{margin:12px 0 4px}
+.oir-taller .oir-linea{font-size:1.1rem;white-space:pre-wrap;line-height:1.45;margin:10px 0}
+.oir-taller .oir-cotejo .oir-linea{margin:0 0 6px}
+.oir-taller .oir-cotejo ul{padding-left:20px;margin:14px 0 6px}
+.oir-cotejo li::marker{color:var(--accent)}
+.oir-cotejo li{margin-top:8px}
+.oir-taller .outline+.solid{margin-top:10px}
+.oir-taller .fine{line-height:1.42}
+
+.oir-juego .ritmo-lectura{margin:0 -7px 12px;background:var(--panel)}
+.oir-juego .ritmo-lectura button{padding-inline:3px}
+.oir-juego .ritmo-lectura .picked{background:var(--accent);color:var(--accent-text)}
+.prueba-ritmo{margin:12px 0 2px}

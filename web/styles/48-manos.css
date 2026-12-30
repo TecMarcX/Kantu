@@ -1,0 +1,94 @@
+/* La feria de Kantu */
+.inner.feria{max-width:570px;padding-top:3px}
+.feria .feria-tabs{margin:0 0 8px}
+.feria .feria-tabs button{padding:7px 2px;font-size:.93rem}
+.feria-score{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;padding:6px 0 13px;text-align:center;color:var(--muted);font-size:.87rem;line-height:1.5;font-weight:650}
+.feria-score span+span{border-left:1px solid var(--line)}
+.feria-score b{display:inline-block;white-space:nowrap;font-size:1.01rem;margin-left:2px;color:var(--ink);font-variant-numeric:tabular-nums}
+.feria-score span:nth-child(2) b{color:var(--accent)}
+.feria-market{background:var(--soft);border-radius:21px;overflow:hidden}
+.feria-awning{display:block;width:100%;height:32px}
+.feria-market h2{padding:10px 15px 7px;font-size:1.2rem;line-height:1.32;text-align:center;letter-spacing:-.02em}
+.feria-math{margin:0 0 4px;font:800 1.42rem/1.3 var(--headline);letter-spacing:.02em;text-align:center;color:var(--accent)}
+.feria-tray{position:relative;margin:7px 12px 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-gap:6px}
+.feria-cell{display:flex;justify-content:center;align-items:center;position:relative;background:#fffdf6;color:#17524c;min-width:0;height:15vw;min-height:48px;max-height:74px;border-radius:15px;box-shadow:inset 0 -3px 0 #e4e9df;border:2px solid transparent}
+.feria-cell.vacant{border:2px dashed #7aaba1;background:none;box-shadow:none}
+.feria-hole{display:block}
+button.feria-cell.vacant .feria-hole{width:18px;height:18px;border-radius:0;background:none;position:relative}
+button.feria-cell.vacant .feria-hole::after,button.feria-cell.vacant .feria-hole::before{content:'';position:absolute;top:8px;left:1px;width:16px;height:3px;background:var(--accent);border-radius:2px}
+button.feria-cell.vacant .feria-hole::after{transform:rotate(90deg)}
+.feria-fruit{display:block;flex:none;width:85%;height:85%;pointer-events:none;overflow:visible}
+.feria-cell:disabled{opacity:1}
+.feria-cell:disabled .feria-hole{visibility:hidden}
+.feria-cell.numbered{border-color:#147667;background:#f3fff9}
+.feria-cell.extra{border-color:#b9701a;background:#fff6d4}
+.feria-cell.removed{border-color:#b63525;background:#ffece5}
+.feria-cell.removed .feria-fruit{opacity:.42}
+.feria-cell.numbered .feria-fruit,.feria-cell.extra .feria-fruit{transform:translate(-5%,5%) scale(.89)}
+.feria-mark{position:absolute;right:-3px;top:-4px;border-radius:50%;display:flex;align-items:center;justify-content:center;min-width:23px;height:23px;padding:2px;color:#fff;background:#076b5d;font-size:.86rem;font-style:normal;font-weight:800;line-height:1;box-shadow:0 0 0 2px #fff}
+.feria-cell.extra .feria-mark{background:#94451a;font-size:1.1rem}
+.feria-strike{height:5px;width:95%;border-radius:4px;position:absolute;top:48%;left:2.5%;background:#a92f20;box-shadow:0 0 0 2px #fff;transform:rotate(-42deg)}
+.feria-help{display:flex;align-items:center;justify-content:space-between;min-height:54px;padding:3px 6px 3px 15px;font-weight:650;color:var(--accent);line-height:1.35;font-size:.95rem}
+.feria .feria-reset{border-radius:50%;margin-left:3px}
+.feria .feria-reset:disabled{opacity:.5}
+.feria-tray:last-child{margin-bottom:17px}
+.feria-options{margin:15px 0 10px;display:grid;grid-gap:10px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.feria-prompt{display:flex;align-items:center;justify-content:space-between;line-height:1.3;min-height:49px;margin-top:6px;padding-left:2px}
+.feria-prompt button.feria-tip{padding:7px 9px;font-size:.95rem;gap:5px}
+.feria-prompt .feria-tip[aria-expanded=true]{background:var(--idea);color:var(--idea-ink)}
+.feria #feria-hint{margin:5px 0 12px;padding:11px 14px;line-height:1.42;background:var(--idea);color:var(--idea-ink);border-radius:14px}
+.feria #feria-hint+.feria-options{margin-top:5px}
+.feria-answer{position:relative;display:flex;min-height:63px;border:2px solid var(--mid);border-radius:17px;background:var(--panel);color:var(--ink);font:800 1.68rem/1.15 var(--headline);box-shadow:0 3px 0 var(--shade);padding:8px 3px}
+.feria-answer .icon{position:absolute;right:5px;top:4px;stroke-width:2.6}
+.feria-answer:active:not(:disabled){color:var(--accent-text);background:var(--accent);transform:translateY(2px);opacity:1}
+.feria-answer:disabled{box-shadow:none}
+.feria-answer.right{opacity:1;color:var(--ok);background:var(--good-bg);border-color:var(--ok)}
+.feria-answer.missed{opacity:1;color:var(--bad);background:var(--bad-bg);border-color:var(--bad)}
+.feria-feedback{margin-top:14px;border-radius:16px;padding:12px 15px;font-size:1rem;line-height:1.45}
+.feria-feedback.correct{color:var(--ok);background:var(--good-bg)}
+.feria-feedback.help{color:var(--idea-ink);background:var(--idea)}
+.feria-feedback b{display:flex;align-items:center;font-size:1.05rem;gap:0}
+.feria-feedback b .icon{margin-right:7px}
+.feria-feedback p{margin:4px 0 0}
+.feria button.feria-next{min-height:54px;margin-top:12px;font-size:1.04rem}
+.feria-end{padding:8px 15px 16px;text-align:center}
+.feria-end h2{padding:9px 0 3px}
+.feria-end p{margin:5px 0 14px}
+.feria-end ul{list-style:none;padding:6px 13px;margin:0;background:var(--panel);border-radius:15px}
+.feria-end li{display:grid;align-items:center;text-align:left;grid-template-columns:38px minmax(0,1fr) auto;grid-gap:10px;padding:8px 0;font-size:1rem;font-weight:700}
+.feria-end li+li{border-top:1px solid var(--line)}
+.feria-end li span:last-child{font-weight:600;font-size:.82rem}
+.feria-end li .feria-fruit{width:38px;height:38px}
+:root[data-theme=dark] .feria-cell.fixed{background:#fcf5e5;box-shadow:none}
+:root[data-theme=dark] .feria-cell.vacant{border-color:#74a8a2}
+:root[data-theme=dark] .feria-cell.numbered{border-color:#87ebc7;background:#d9f5ea}
+:root[data-theme=dark] .feria-cell.extra{border-color:#ffca79;background:#fae8be}
+:root:not([data-zoom=md]) .feria-mark{font-size:15px;min-width:25px;height:25px}
+:root:not([data-zoom=md]) .feria-score span{display:flex;align-items:center;flex-direction:column}
+:root:not([data-zoom=md]) .feria-end li{grid-template-columns:38px minmax(0,1fr);grid-row-gap:1px}
+:root:not([data-zoom=md]) .feria-end li .feria-fruit{grid-row:1 / 3}
+@media(max-width:355px){
+ .feria .feria-tabs button{font-size:.84rem}
+ .feria-tray{margin-left:7px;margin-right:7px;grid-gap:5px}
+ .feria-cell{border-radius:12px}
+ .feria-score{font-size:.8rem}
+ .feria-score b{font-size:.93rem}
+ .feria-market h2{font-size:1.08rem}
+ .feria-answer .icon{width:16px;height:16px;right:3px}
+ .feria-options{grid-gap:7px}
+ .feria-mark{min-width:20px;height:20px;font-size:13px}
+ .feria-end{padding-left:8px;padding-right:8px}
+ .feria-end li{grid-gap:6px;font-size:.92rem}
+}
+@media(min-width:700px){.feria .feria-tabs button{font-size:1rem}.feria-market h2{padding-top:15px;font-size:1.42rem}.feria-math{font-size:1.66rem}.feria-tray{margin:14px 16px 4px;grid-gap:10px}}
+@media(max-height:660px){
+ .feria .feria-tabs{margin:0 0 4px}
+ .feria-score{padding-bottom:8px}
+ .feria-awning{height:22px}
+ .feria-cell{height:48px}
+ .feria-answer{min-height:54px}
+ .feria-market h2{padding-top:7px;padding-bottom:4px}
+ .feria-options{margin-top:9px}
+}
+@keyframes feria-pick{from{opacity:.15;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:no-preference){.feria-mark,.feria-answer.right .icon{animation:feria-pick .18s ease-out}}

@@ -1,0 +1,478 @@
+[
+ {
+  "id": "p0201",
+  "title": "Contar de diez en diez",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "tablero de valor posicional",
+   "decenas",
+   "canje de unidades",
+   "cifra de las unidades",
+   "decena siguiente"
+  ],
+  "zone": "C",
+  "intro": "Ordena una colección de botones en grupos de diez y descubre cuánto vale cada cifra.",
+  "task": "Representa 62 con barras y cuadrados. ¿Qué pasaría si intercambias el 6 y el 2?",
+  "answer": "Seis barras de diez y dos unidades forman 62. Al cambiar las cifras se obtiene 26, un número menor.",
+  "cover": 1,
+  "frames": [
+   [
+    "¿Qué representa una barra?",
+    "Cada barra azul reúne diez cuadrados. Los cuadrados verdes son las unidades que quedan sueltas.",
+    "base",
+    13
+   ],
+   [
+    "Una colección de 47",
+    "Cuenta cuatro barras y siete cuadrados sueltos. Cada barra equivale a una decena.",
+    "base",
+    47
+   ],
+   [
+    "El 4 vale cuarenta",
+    "Al escribir 47, el 4 ocupa la posición de las decenas. Por eso vale 40.",
+    "cards",
+    "40",
+    "+",
+    "7",
+    "= 47"
+   ],
+   [
+    "¿Y si cambia el orden?",
+    "Mira ahora siete barras y cuatro unidades. En 74, el 7 representa setenta.",
+    "base",
+    74
+   ],
+   [
+    "Compara ambas colecciones",
+    "Empieza por las decenas. Siete decenas son más que cuatro, aunque haya menos cuadrados sueltos.",
+    "cards",
+    "47",
+    "<",
+    "74"
+   ],
+   [
+    "Una caja sin unidades sueltas",
+    "Hay seis grupos completos y ningún cuadrado suelto. Escribe 60, con el cero en las unidades.",
+    "base",
+    60
+   ]
+  ],
+  "grade": 2,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ]
+ },
+ {
+  "id": "p0202",
+  "title": "La hora y la media hora",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "media hora",
+   "reloj",
+   "hora en punto",
+   "hora a otra",
+   "horario"
+  ],
+  "zone": "C",
+  "intro": "Observa cómo se mueven las dos agujas mientras transcurre una hora.",
+  "task": "El ensayo empieza a las cinco y media y dura media hora. ¿Cuándo termina?",
+  "answer": "A las seis en punto. Al avanzar treinta minutos desde las 5:30 se completan sesenta minutos desde las cinco.",
+  "cover": 1,
+  "frames": [
+   [
+    "Comenzamos a las cuatro",
+    "La aguja corta está en el 4. La larga señala el 12. Todavía no han pasado minutos de esta hora.",
+    "clock",
+    240,
+    240
+   ],
+   [
+    "Avanza treinta minutos",
+    "Sigue la aguja larga. Da media vuelta y llega al 6. La corta también avanza un poco.",
+    "clock",
+    240,
+    270
+   ],
+   [
+    "Las cuatro y media",
+    "La corta está entre el 4 y el 5. Han pasado treinta minutos desde las cuatro en punto.",
+    "clock",
+    270,
+    270
+   ],
+   [
+    "Otra media vuelta",
+    "La larga completa su recorrido hasta el 12. Al mismo tiempo, la corta llega al 5.",
+    "clock",
+    270,
+    300
+   ],
+   [
+    "Una hora completa",
+    "Dos medias horas equivalen a una hora. La lectura empezó a las cuatro y terminó a las cinco.",
+    "cards",
+    "30 min",
+    "+",
+    "30 min",
+    "60 min"
+   ],
+   [
+    "Compruébalo a las siete",
+    "El reloj empieza a las 7:00. Observa el recorrido entero y comprueba dónde se detiene la aguja corta.",
+    "clock",
+    420,
+    480
+   ]
+  ],
+  "grade": 2,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ]
+ },
+ {
+  "id": "p0203",
+  "title": "Sumar con un canje",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "sumas con canje",
+   "sumar decenas",
+   "reagrupación",
+   "una decena",
+   "panes",
+   "números de dos cifras"
+  ],
+  "zone": "C",
+  "intro": "Para sumar 28 y 63 panes, primero reúne las unidades. ¿Qué puedes cambiar por una decena?",
+  "task": "En la tarde se vendieron 36 panes y en la mañana 47. ¿Cuál es el total de ese otro día?",
+  "answer": "6 + 7 = 13 unidades. Cambia 10 por una decena y conserva 3. Las decenas son 3 + 4 + 1 = 8. En total hay 83 panes.",
+  "cover": 3,
+  "frames": [
+   [
+    "Los panes de la mañana",
+    "Organiza los 28 panes en dos grupos de diez y ocho panes sueltos.",
+    "base",
+    28
+   ],
+   [
+    "Los panes de la tarde",
+    "Se vendieron 63 panes. Hay seis grupos de diez y tres panes sueltos.",
+    "base",
+    63
+   ],
+   [
+    "Primero, las unidades",
+    "Ocho y tres hacen once. De las once unidades junta diez en una nueva decena. Queda una unidad.",
+    "base",
+    11
+   ],
+   [
+    "Después, las decenas",
+    "Ya teníamos 2 decenas y 6 decenas. Agrega la nueva decena para obtener 9 en total.",
+    "cards",
+    "2",
+    "+ 6",
+    "+ 1",
+    "= 9"
+   ],
+   [
+    "Escribe la suma",
+    "Mira la columna derecha. Se queda una unidad. Las nueve decenas ocupan la columna izquierda.",
+    "svg",
+    "jm02007"
+   ],
+   [
+    "Verifica el total",
+    "Noventa y un panes equivalen a nueve decenas y una unidad. Este es el total de las dos ventas.",
+    "base",
+    91
+   ]
+  ],
+  "grade": 2,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ]
+ },
+ {
+  "id": "p0204",
+  "title": "Dos rutas y una meta",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "flechas",
+   "ruta",
+   "casilla",
+   "camino de vuelta",
+   "rutas",
+   "recorridos"
+  ],
+  "zone": "C",
+  "intro": "Cada flecha indica un paso entre casillas vecinas. Cuenta los pasos de estas rutas.",
+  "task": "Inventa un camino de dos pasos a la derecha y uno hacia arriba. ¿Cómo vuelves por las mismas casillas?",
+  "answer": "Baja una casilla y da dos pasos a la izquierda. Para regresar se invierte el orden y el sentido de cada paso.",
+  "cover": 1,
+  "frames": [
+   [
+    "Mira el tablero",
+    "La casilla de la cruz roja está bloqueada. Busca otra forma de llegar a la meta sin pasar por ella.",
+    "svg",
+    "g02mag10"
+   ],
+   [
+    "Dibuja un rodeo",
+    "Sube una casilla, avanza dos a la derecha y baja una casilla. Son cuatro pasos.",
+    "cards",
+    "Subo",
+    "Derecha",
+    "Derecha",
+    "Bajo"
+   ],
+   [
+    "Ahora el camino está libre",
+    "Hay dos caminos desde el mismo inicio. Intenta contar las flechas de cada ruta antes de seguir.",
+    "svg",
+    "g02mag12"
+   ],
+   [
+    "¿Cuál usa menos pasos?",
+    "La ruta directa tiene tres pasos. El recorrido por la fila superior incluye subir y bajar, así que tiene cinco.",
+    "cards",
+    "Directo · 3",
+    "Rodeo · 5"
+   ],
+   [
+    "Calcula la diferencia",
+    "Los dos caminos llegan a la misma meta. Si eliges el directo ahorras dos pasos.",
+    "label",
+    "5 − 3 = 2"
+   ]
+  ],
+  "grade": 2,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 258",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   }
+  ]
+ },
+ {
+  "id": "p0205",
+  "title": "Palabras a ritmo de sílabas",
+  "subjects": [
+   "Comunicación"
+  ],
+  "keys": [
+   "sílabas",
+   "golpes de voz",
+   "palmadas",
+   "consonantes que suenan",
+   "leo y comparo"
+  ],
+  "zone": "C",
+  "intro": "Acompaña cada parte de la palabra con una palmada o un gesto. Compara el número de sílabas.",
+  "task": "Compara las palabras «pan», «plato» y «camiseta». ¿Cuántos golpes de voz tiene cada una?",
+  "answer": "Pan tiene uno. Pla-to tiene dos. Ca-mi-se-ta tiene cuatro. Todas las letras de pla se dicen en un único golpe de voz.",
+  "cover": 3,
+  "frames": [
+   [
+    "Una palabra corta",
+    "Sol tiene tres letras, pero se dice en un solo golpe de voz. Da una palmada.",
+    "syll",
+    "sol"
+   ],
+   [
+    "Cuenta dos impulsos",
+    "Di luna en voz alta. Con lu haces un gesto y con na haces otro. Son dos sílabas.",
+    "syll",
+    "lu",
+    "na"
+   ],
+   [
+    "Las letras que viajan juntas",
+    "Pronuncia estrella. En la parte tre, las letras t y r van juntas con la vocal e.",
+    "syll",
+    "es",
+    "tre",
+    "lla"
+   ],
+   [
+    "Cuatro partes para mariposa",
+    "Di la palabra despacio. Al decir ma, ri, po y sa aparecen cuatro golpes de voz.",
+    "syll",
+    "ma",
+    "ri",
+    "po",
+    "sa"
+   ],
+   [
+    "Te toca a ti",
+    "Haz una pausa y piensa cuántas sílabas tiene la palabra pelota. Dila antes de mirar la respuesta.",
+    "label",
+    "pelota"
+   ],
+   [
+    "Comprobamos",
+    "Se pronuncia en tres golpes de voz. Cambia la primera sílaba de pelota e intenta inventar una palabra nueva.",
+    "syll",
+    "pe",
+    "lo",
+    "ta"
+   ]
+  ],
+  "grade": 2,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 165",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=165"
+   }
+  ]
+ },
+ {
+  "id": "p0206",
+  "title": "¿Por qué «perro» tiene dos erres?",
+  "subjects": [
+   "Comunicación"
+  ],
+  "keys": [
+   "rr",
+   "r fuerte",
+   "r suave",
+   "sonidos distintos",
+   "perro"
+  ],
+  "zone": "C",
+  "intro": "Compara «caro» y «carro». Una letra cambia el sonido y el sentido de la palabra.",
+  "task": "Elige «pero» o «perro» para completar «El ___ del vecino ladra». Explica tu elección.",
+  "answer": "Perro nombra al animal. Para representar ese sonido fuerte entre e y o escribimos dos erres.",
+  "cover": 1,
+  "frames": [
+   [
+    "Una sola r entre vocales",
+    "Lee «El libro está caro». Caro significa que cuesta mucho. La r está entre a y o.",
+    "syll",
+    "ca",
+    "ro"
+   ],
+   [
+    "Dos erres entre vocales",
+    "Ahora lee «El carro está listo». Para nombrar el vehículo se escribe rr entre las mismas vocales.",
+    "syll",
+    "ca",
+    "rro"
+   ],
+   [
+    "El contexto ayuda",
+    "«El carro está caro» quiere decir que el vehículo cuesta mucho. Busca las dos palabras en la frase.",
+    "cards",
+    "El carro",
+    "está",
+    "caro."
+   ],
+   [
+    "¿Y al inicio?",
+    "En rana, la r suena fuerte y va al principio de la palabra. En esta posición escribimos una sola r.",
+    "syll",
+    "ra",
+    "na"
+   ],
+   [
+    "Haz la prueba",
+    "Prueba a leer «Quiero salir, pero llueve». En este caso, «pero» une las dos ideas con una sola r.",
+    "cards",
+    "Quiero salir,",
+    "pero",
+    "llueve."
+   ]
+  ],
+  "grade": 2,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 175",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=175"
+   }
+  ]
+ },
+ {
+  "id": "p0207",
+  "title": "Los dos puntos sobre la u",
+  "subjects": [
+   "Comunicación"
+  ],
+  "keys": [
+   "diéresis",
+   "gue y gui",
+   "güi",
+   "guitarra",
+   "gü",
+   "pingüino"
+  ],
+  "zone": "C",
+  "intro": "Descubre cuándo la u se escribe y no se oye, y cuándo hay que ponerle dos puntos.",
+  "task": "Escribe el nombre del ave «cigüeña». ¿Qué indican los dos puntos sobre la u?",
+  "answer": "La diéresis indica que debemos pronunciar la u en la sílaba güe. La palabra se separa ci-güe-ña.",
+  "cover": 1,
+  "frames": [
+   [
+    "Primero mira «guitarra»",
+    "La primera sílaba se escribe gui. Al decir guitarra, la u de ese grupo no se oye.",
+    "syll",
+    "gui",
+    "ta",
+    "rra"
+   ],
+   [
+    "Ahora pronuncia «pingüino»",
+    "La u sí suena en la segunda sílaba. Los dos puntos sobre la u se llaman diéresis.",
+    "syll",
+    "pin",
+    "güi",
+    "no"
+   ],
+   [
+    "Compara al leer",
+    "Pronuncia guiso y luego pingüino. En gui la u es muda. En güi se oye.",
+    "cards",
+    "gui",
+    "güi"
+   ],
+   [
+    "También ocurre ante e",
+    "En manguera, la u de gue no se pronuncia. En desagüe, los dos puntos de güe indican que suena.",
+    "cards",
+    "manguera",
+    "desagüe"
+   ],
+   [
+    "Una palabra para probar",
+    "Lee cada sílaba. Observa güe en cigüeña. Al escribirla, conserva los dos puntos sobre la u.",
+    "syll",
+    "ci",
+    "güe",
+    "ña"
+   ]
+  ],
+  "grade": 2,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Primaria, pág. 175",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=175"
+   }
+  ]
+ }
+]

@@ -1,0 +1,2444 @@
+[
+  {
+    "id": "g04trd01",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Organizar y ubicar archivos",
+    "title": "Dos trabajos con el mismo nombre",
+    "fig": "tic4 1",
+    "intro": "En la feria imaginaria de la escuela hay dos archivos llamados Costa. Uno contiene un relato y el otro un mapa. Encuentra el correcto siguiendo una ruta de carpetas en papel.",
+    "sections": [
+      {
+        "title": "Una carpeta dentro de otra",
+        "text": "La carpeta Feria contiene dos subcarpetas, Relatos y Mapas. Cada una guarda un archivo Costa. Una subcarpeta es una carpeta que está dentro de otra."
+      },
+      {
+        "title": "Una ruta completa",
+        "text": "La ruta indica el orden de los lugares por los que pasas hasta llegar a un archivo. «Feria, Relatos, Costa» identifica el cuento. Revisa la carpeta que contiene el trabajo antes de elegirlo."
+      }
+    ],
+    "problem": "Si estás viendo el relato Costa, ¿qué camino seguirías para encontrar el mapa del mismo nombre?",
+    "steps": [
+      "Cierra el relato simulado y ubícate en Relatos.",
+      "Regresa a la carpeta Feria, que reúne las dos subcarpetas.",
+      "Entra en Mapas y selecciona Costa."
+    ],
+    "answer": "«Desde Feria abro Mapas y luego Costa». La diferencia está en la carpeta intermedia.",
+    "research": "Dibuja una carpeta Escuela con las subcarpetas Fotos y Cuentos. Pon una tarjeta Valle en cada una y dicta la ruta para hallar solo el cuento.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Crea un árbol de carpetas con dos trabajos del mismo nombre. Pídeme describir la ruta de uno y comprobar dónde se diferencia de la otra. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué ruta lleva al dibujo de la costa?",
+      "options": [
+        "Feria, Relatos, Costa.",
+        "Mapas, Feria, Costa.",
+        "Feria, Mapas, Costa."
+      ],
+      "correct": 2,
+      "explanation": "Mapas está dentro de Feria y contiene el archivo que representa el territorio."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llama la carpeta que contiene a Relatos y Mapas?",
+        "answers": [
+          "Feria",
+          "la feria"
+        ],
+        "hint": "Es el primer nivel del dibujo.",
+        "explanation": "Feria reúne ambas subcarpetas."
+      },
+      {
+        "q": "¿Qué dato falta en la indicación «Abre Costa dentro de Feria»?",
+        "options": [
+          "El color del fondo de la pantalla.",
+          "La subcarpeta que se debe elegir.",
+          "La fecha del próximo encuentro."
+        ],
+        "correct": 1,
+        "explanation": "El nombre final se repite en dos rutas. La subcarpeta distingue cuál abrir.",
+        "type": "choice",
+        "hint": "Busca dónde se separan los caminos."
+      }
+    ],
+    "diagram": {
+      "title": "Ruta del mapa",
+      "items": [
+        {
+          "label": "Feria",
+          "detail": "Carpeta principal"
+        },
+        {
+          "label": "Mapas",
+          "detail": "Subcarpeta elegida"
+        },
+        {
+          "label": "Costa",
+          "detail": "Archivo del mapa"
+        }
+      ]
+    },
+    "iconos": [
+      "📁",
+      "🗺️",
+      "📄"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Google · Organizar archivos",
+        "url": "https://support.google.com/drive/answer/2375091?hl=es"
+      },
+      {
+        "name": "MINEDU · Tinkuy 2025",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/117500-tinkuy-2025"
+      }
+    ]
+  },
+  {
+    "id": "g04trd02",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Organizar y ubicar archivos",
+    "title": "Mover un dibujo o dejar una copia",
+    "fig": "tic4 2",
+    "intro": "Representa con tarjetas un dibujo llamado Río. Solo existe uno en la carpeta Bocetos. El equipo quiere usarlo también en la carpeta Muestra. Decide cómo debe quedar cada carpeta.",
+    "sections": [
+      {
+        "title": "Copiar",
+        "text": "En esta simulación, copiar y pegar en Muestra deja un ejemplar en cada carpeta. Cada uno se puede modificar por separado. Una segunda tarjeta representa el nuevo ejemplar."
+      },
+      {
+        "title": "Mover",
+        "text": "Mover cambia el lugar de un archivo. Tras mover Río desde Bocetos hasta Muestra, el único ejemplar aparece en Muestra. Comprueba tanto el origen como el destino."
+      }
+    ],
+    "problem": "El equipo necesita conservar el boceto para otra actividad y decorar una versión para la muestra. ¿Qué acción conviene?",
+    "steps": [
+      "Deja una tarjeta Río en Bocetos.",
+      "Haz una segunda tarjeta y colócala en Muestra.",
+      "Añade adornos solo a la tarjeta de Muestra y revisa las dos."
+    ],
+    "answer": "Conviene copiar y pegar en Muestra. Así pueden decorar la copia y conservar el boceto inicial.",
+    "research": "Dibuja dos carpetas vacías. Simula primero una copia y luego, partiendo otra vez de una sola tarjeta, un traslado. Cuenta cuántos archivos quedan en cada caso.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Plantea tres encargos de organización de dibujos ficticios. Pídeme decidir entre copiar y mover y describir qué queda en cada carpeta. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué resultado indica que se movió el único dibujo Río?",
+      "options": [
+        "Aparece en Bocetos y en Muestra.",
+        "Solo está en Muestra.",
+        "Sigue solo en Bocetos."
+      ],
+      "correct": 1,
+      "explanation": "Mover cambia la ubicación del mismo dibujo y deja libre su lugar anterior."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos ejemplares quedan en total tras copiar una vez el único dibujo y pegarlo en otra carpeta?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Cuenta el original y la copia.",
+        "explanation": "Hay un ejemplar de partida y uno nuevo en el destino."
+      },
+      {
+        "q": "¿Dónde se debe comprobar que el boceto se conserva sin adornos?",
+        "options": [
+          "Solo en la carpeta Muestra.",
+          "En la lista de nombres de carpetas sin abrir ninguna.",
+          "En la carpeta Bocetos."
+        ],
+        "correct": 2,
+        "explanation": "La comprobación del original exige mirar su contenido en Bocetos.",
+        "type": "choice",
+        "hint": "Recuerda dónde quedó la primera tarjeta."
+      }
+    ],
+    "diagram": {
+      "title": "Un archivo y dos posibilidades",
+      "items": [
+        {
+          "label": "Origen",
+          "detail": "Un dibujo en Bocetos"
+        },
+        {
+          "label": "Copiar",
+          "detail": "Quedan dos ejemplares"
+        },
+        {
+          "label": "Mover",
+          "detail": "Solo cambia el lugar"
+        }
+      ]
+    },
+    "iconos": [
+      "🗃️",
+      "📄",
+      "📂"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Google · Organizar archivos",
+        "url": "https://support.google.com/drive/answer/2375091?hl=es"
+      },
+      {
+        "name": "LibreOffice · Copiar",
+        "url": "https://help.libreoffice.org/latest/es/text/shared/01/02050000.html"
+      },
+      {
+        "name": "LibreOffice · Pegar",
+        "url": "https://help.libreoffice.org/latest/es/text/shared/01/02060000.html"
+      }
+    ]
+  },
+  {
+    "id": "g04trd03",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Organizar y ubicar archivos",
+    "title": "Nombres que anticipan el orden",
+    "fig": "tic4 3",
+    "intro": "Un cuento digital de diez partes necesita un orden claro. En una lista de práctica aparecen 01_Carátula, 02_Relato y 10_Créditos. El número al inicio indica el lugar de cada parte.",
+    "sections": [
+      {
+        "title": "Un criterio de orden",
+        "text": "Ordenar por nombre y ordenar por fecha pueden producir listas diferentes. En esta carpeta imaginaria se comparan los nombres de izquierda a derecha, carácter por carácter."
+      },
+      {
+        "title": "Números de dos cifras",
+        "text": "Con este criterio, «10» puede aparecer antes de «2», porque se compara primero el 1 con el 2. Al escribir «02», el 0 se compara con el 1 y la segunda parte queda antes de la décima. Algunas aplicaciones ordenan números automáticamente."
+      }
+    ],
+    "problem": "¿Cómo nombrarías la tercera parte, titulada Viaje, para que se ubique entre 02_Relato y 10_Créditos?",
+    "steps": [
+      "Identifica el número de la parte.",
+      "Escríbelo con dos cifras, como en los otros nombres.",
+      "Añade el título y comprueba el orden en la lista simulada."
+    ],
+    "answer": "03_Viaje sigue a 02_Relato y antecede a 10_Créditos cuando se ordena por nombre de forma ascendente.",
+    "research": "Crea seis tarjetas con las partes 1, 2, 3, 8, 9 y 10 de una historia. Añade un cero donde corresponda y ordénalas comparando los nombres.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Simula una lista ordenada carácter por carácter. Dame cuatro títulos desordenados y pídeme preparar nombres con dos cifras que indiquen su lugar. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué nombre respeta el formato para la parte ocho, titulada Lago?",
+      "options": [
+        "08_Lago",
+        "80_Lago",
+        "Lago_08"
+      ],
+      "correct": 0,
+      "explanation": "El orden se indica al comienzo del nombre con dos cifras y después se coloca el título."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Qué carácter se agrega delante del 7 para completar dos cifras? Escribe una cifra.",
+        "answers": [
+          "0"
+        ],
+        "hint": "No cambia el valor del número siete.",
+        "explanation": "Con un cero delante, la parte siete queda escrita como 07."
+      },
+      {
+        "q": "¿Por qué el orden por fecha podría mostrar primero los créditos?",
+        "options": [
+          "Porque 10 siempre va antes de 01.",
+          "Porque todos los nombres terminan en una letra.",
+          "Porque los créditos pudieron crearse antes que otras partes."
+        ],
+        "correct": 2,
+        "explanation": "La fecha de creación y el lugar en la historia son datos diferentes.",
+        "type": "choice",
+        "hint": "Piensa si el equipo pudo elaborar primero la última parte."
+      }
+    ],
+    "diagram": {
+      "title": "Una lista en orden",
+      "items": [
+        {
+          "label": "Número",
+          "detail": "Dos cifras al inicio"
+        },
+        {
+          "label": "Título",
+          "detail": "Después del número"
+        },
+        {
+          "label": "Criterio",
+          "detail": "Por nombre ascendente"
+        }
+      ]
+    },
+    "iconos": [
+      "🔢",
+      "📑",
+      "🔤"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Google · Ordenar archivos",
+        "url": "https://support.google.com/drive/answer/2375177?hl=es"
+      },
+      {
+        "name": "Casa de la Literatura Peruana",
+        "url": "https://www.casadelaliteratura.gob.pe/"
+      }
+    ]
+  },
+  {
+    "id": "g04trd04",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Organizar y ubicar archivos",
+    "title": "Cruzar el nombre con el tipo de archivo",
+    "fig": "tic4 4",
+    "intro": "En la carpeta de práctica hay una imagen Río al amanecer, un audio Río al amanecer y una imagen Nubes bajas. Encuentra la ilustración del río combinando dos condiciones.",
+    "sections": [
+      {
+        "title": "Buscar por una parte del nombre",
+        "text": "El buscador de este ejemplo encuentra los nombres que contienen «río» aunque comiencen con mayúscula. Quedan dos resultados. El nombre todavía no indica cuál se puede usar como ilustración."
+      },
+      {
+        "title": "Filtrar por tipo",
+        "text": "Un filtro muestra los elementos que cumplen una condición. Elige Imágenes dentro de los resultados de «río». Los demás archivos siguen en la carpeta y reaparecen cuando quitas las condiciones."
+      }
+    ],
+    "problem": "¿Qué ocurriría si eligieras solo Imágenes sin escribir una palabra en el buscador?",
+    "steps": [
+      "Localiza los dos archivos identificados como imagen.",
+      "Descarta el audio, aunque tenga el mismo nombre del río.",
+      "Observa que la imagen Nubes bajas también queda visible."
+    ],
+    "answer": "Se verían las imágenes Río al amanecer y Nubes bajas. Para mostrar solo la primera falta buscar «río».",
+    "research": "Prepara cuatro tarjetas con nombres y tipos de archivo inventados. Da dos condiciones y cuenta los resultados que cumplen ambas al mismo tiempo.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Crea una lista ficticia de imágenes y audios con nombres repetidos. Hazme combinar parte del nombre y tipo de archivo. Pide una predicción al retirar un filtro. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué combinación encuentra solo la narración del río?",
+      "options": [
+        "Buscar «amanecer» sin elegir tipo.",
+        "Elegir Imágenes y buscar «río».",
+        "Buscar «río» y elegir Audio."
+      ],
+      "correct": 2,
+      "explanation": "Los dos archivos del río incluyen «amanecer», pero solo la narración es de tipo Audio."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos resultados quedan al buscar solo «río» en la carpeta del ejemplo?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Revisa el nombre tanto de las imágenes como del audio.",
+        "explanation": "Hay una imagen y una grabación con la palabra «Río» en el nombre."
+      },
+      {
+        "q": "¿Cómo vuelves a ver todos los trabajos de la carpeta?",
+        "options": [
+          "Quitas el filtro y borras el texto de búsqueda.",
+          "Dejas solo el filtro Imágenes.",
+          "Buscas «nubes» manteniendo el filtro Audio."
+        ],
+        "correct": 0,
+        "explanation": "Ambas condiciones limitan lo visible. Al retirarlas vuelven a aparecer los tres archivos.",
+        "type": "choice",
+        "hint": "Quita cada condición usada para buscar."
+      }
+    ],
+    "diagram": {
+      "title": "Dos condiciones",
+      "items": [
+        {
+          "label": "Nombre",
+          "detail": "Contiene río"
+        },
+        {
+          "label": "Tipo",
+          "detail": "Solo imágenes"
+        },
+        {
+          "label": "Exclusión",
+          "detail": "El audio queda oculto"
+        }
+      ]
+    },
+    "iconos": [
+      "🔎",
+      "🖼️",
+      "🎧"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Google · Buscar archivos",
+        "url": "https://support.google.com/drive/answer/2375114?hl=es"
+      },
+      {
+        "name": "Google · Ordenar archivos",
+        "url": "https://support.google.com/drive/answer/2375177?hl=es"
+      }
+    ]
+  },
+  {
+    "id": "g04trd05",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Configurar el espacio de creación",
+    "title": "Ajustar figuras a una cuadrícula",
+    "fig": "tic4 5",
+    "intro": "Tres puntos representan paraderos de una ruta imaginaria. El equipo quiere sus centros en una sola fila y con la misma separación. Prueba en papel cómo ayuda la cuadrícula de un editor.",
+    "sections": [
+      {
+        "title": "Mostrar y ajustar",
+        "text": "Mostrar la cuadrícula permite ver líneas guía. Activar el ajuste hace que, al mover una figura, su punto de referencia pueda quedar en un cruce cercano. En nuestro editor simulado usamos el centro."
+      },
+      {
+        "title": "Elegir los cruces",
+        "text": "En una fila marca los cruces 1, 3 y 5 contando desde la izquierda. Hay dos espacios entre centros vecinos. Activar la opción por sí sola no elige los tres lugares."
+      }
+    ],
+    "problem": "El segundo punto está una fila más arriba que los demás. ¿Cómo lo alineas manteniendo la separación horizontal?",
+    "steps": [
+      "Observa en qué columna está el centro del segundo punto.",
+      "Conserva esa columna y baja hasta la fila de los otros dos.",
+      "Comprueba los dos espacios a cada lado."
+    ],
+    "answer": "El punto central baja una fila sin moverse a los lados. Los tres centros quedan sobre la misma línea.",
+    "research": "Dibuja una cuadrícula en un papel y usa tres círculos de papel como figuras. Prueba primero una fila horizontal y luego una columna con espacios iguales.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Propón tres posiciones en una cuadrícula de papel. Pídeme alinear sus centros sobre una fila y comprobar la separación contando espacios. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué acción aprovecha el ajuste de esta simulación?",
+      "options": [
+        "Arrastrar el centro cerca del cruce que se necesita.",
+        "Mostrar las líneas y esperar que ellas elijan la fila.",
+        "Cambiar el color de las figuras sin moverlas."
+      ],
+      "correct": 0,
+      "explanation": "El ajuste ayuda a fijar una posición cercana al mover la figura. El lugar se elige a propósito."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos espacios hay entre los cruces 3 y 5 de la misma fila?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Cuenta los pasos del 3 al 4 y del 4 al 5.",
+        "explanation": "Pasar de 3 a 5 requiere avanzar dos espacios."
+      },
+      {
+        "q": "Los centros están en los cruces 1, 2 y 5 de la misma fila. ¿Qué falta ajustar?",
+        "options": [
+          "Llevar el último al cruce 4.",
+          "Llevar el centro del medio al cruce 3.",
+          "Mover el primero a otra fila."
+        ],
+        "correct": 1,
+        "explanation": "En 1, 3 y 5 hay dos espacios a cada lado del centro.",
+        "type": "choice",
+        "hint": "Compara cuántos espacios quedan a la izquierda y a la derecha."
+      }
+    ],
+    "diagram": {
+      "title": "Una guía al mover",
+      "items": [
+        {
+          "label": "Centro",
+          "detail": "Punto de referencia"
+        },
+        {
+          "label": "Cruces",
+          "detail": "Fila común"
+        },
+        {
+          "label": "Distancia",
+          "detail": "Dos espacios entre centros"
+        }
+      ]
+    },
+    "iconos": [
+      "🔘",
+      "📐",
+      "📏"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "LibreOffice · Ajuste a la cuadrícula",
+        "url": "https://help.libreoffice.org/latest/es/text/shared/optionen/01050100.html"
+      },
+      {
+        "name": "LibreOffice · Organizar, alinear y distribuir objetos",
+        "url": "https://help.libreoffice.org/latest/es/text/sdraw/guide/align_arrange.html"
+      }
+    ]
+  },
+  {
+    "id": "g04trd06",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Configurar el espacio de creación",
+    "title": "El tema de la aplicación y el fondo del dibujo",
+    "fig": "tic4 6",
+    "intro": "Compara dos pantallas imaginarias de un editor. Cambian el fondo de los menús y el color de sus letras. El dibujo Valle mantiene el mismo cielo y los mismos cerros.",
+    "sections": [
+      {
+        "title": "La apariencia de los controles",
+        "text": "Un tema es un conjunto de colores para mostrar una aplicación. En nuestro ejemplo hay un tema claro y otro oscuro. Para elegir uno, revisa si lees los avisos y distingues las herramientas con comodidad."
+      },
+      {
+        "title": "Lo que contiene la obra",
+        "text": "El documento es el dibujo que se está creando. En esta simulación, cambiar el tema del editor deja intactos sus colores. Otras aplicaciones pueden mostrar los documentos de otra manera. Comprueba la vista previa."
+      }
+    ],
+    "problem": "Se quiere leer un menú de prueba con fondo oscuro sin cambiar los colores del dibujo. ¿Qué se debe revisar?",
+    "steps": [
+      "Ubica el borde de la aplicación y separa el dibujo central.",
+      "Elige el tema oscuro en la tarjeta de ajustes imaginarios.",
+      "Compara el cielo y los cerros con la vista previa del dibujo original."
+    ],
+    "answer": "El menú queda oscuro y el dibujo conserva sus colores. Se modificó la apariencia de los controles.",
+    "research": "Dibuja dos marcos, uno claro y otro oscuro, alrededor de dos copias del mismo paisaje. Describe cuál te permite distinguir mejor los nombres de las herramientas y por qué.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Simula en papel un editor con temas claro y oscuro. Pídeme diferenciar un cambio de apariencia de un cambio en el contenido del dibujo. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Cuál sería un cambio en el documento Valle?",
+      "options": [
+        "Cambiar el tema del menú de la aplicación.",
+        "Pintar el cielo del dibujo de otro color.",
+        "Mostrar los controles sobre fondo oscuro."
+      ],
+      "correct": 1,
+      "explanation": "Pintar el cielo modifica el contenido de la obra. Las otras opciones se refieren a los controles de este editor."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llama el dibujo de la simulación?",
+        "answers": [
+          "Valle",
+          "el valle"
+        ],
+        "hint": "El nombre aparece sobre los cerros en ambas pantallas.",
+        "explanation": "En las dos vistas se conserva el dibujo Valle."
+      },
+      {
+        "q": "¿Qué comparación ayuda a verificar que solo se cambió el tema?",
+        "options": [
+          "Contar cuántas carpetas hay fuera del editor.",
+          "Observar únicamente el borde de la segunda pantalla.",
+          "Comparar los controles y revisar el mismo paisaje en ambas vistas."
+        ],
+        "correct": 2,
+        "explanation": "Hay que revisar tanto lo que debía cambiar como lo que debía mantenerse.",
+        "type": "choice",
+        "hint": "Observa el marco y el centro de cada pantalla."
+      }
+    ],
+    "diagram": {
+      "title": "Pantallas del editor",
+      "items": [
+        {
+          "label": "Claro",
+          "detail": "Menú sobre fondo blanco"
+        },
+        {
+          "label": "Oscuro",
+          "detail": "Menú sobre fondo oscuro"
+        },
+        {
+          "label": "Obra",
+          "detail": "Paisaje sin cambios"
+        }
+      ]
+    },
+    "iconos": [
+      "☀️",
+      "🌙",
+      "🏞️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Google · Android y colores",
+        "url": "https://support.google.com/android/answer/9730472?hl=es"
+      },
+      {
+        "name": "Google · Cambiar los ajustes de texto y de visualización",
+        "url": "https://support.google.com/accessibility/android/answer/11183305?hl=es"
+      }
+    ]
+  },
+  {
+    "id": "g04trd07",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Editar una historia multimedia",
+    "title": "Medir tres escenas en una línea de tiempo",
+    "fig": "tic4 7",
+    "intro": "Planea un video de papel sobre un río del Perú. Usa tres tarjetas seguidas, sin espacios ni escenas superpuestas. El título dura 2 segundos, el recorrido 4 y el cierre 3.",
+    "sections": [
+      {
+        "title": "Una franja de tiempo",
+        "text": "La línea de tiempo indica cuándo comienza y termina cada fragmento. En el esquema, «s» significa segundos. El comienzo está en 0 y cada espacio vale un segundo."
+      },
+      {
+        "title": "Comienzo y duración",
+        "text": "El recorrido empieza en el segundo 2. Como dura 4 segundos, termina en el 6. Ese es el instante en que empieza el cierre. La duración de una escena indica cuánto ocupa."
+      }
+    ],
+    "problem": "El taller permite videos de hasta 10 segundos. ¿Cuánto dura el proyecto y cuánto tiempo queda disponible?",
+    "steps": [
+      "Cuenta 2 segundos para el título.",
+      "Suma los 4 del recorrido y luego los 3 del cierre.",
+      "Compara el total con el límite de 10 segundos."
+    ],
+    "answer": "El video dura 9 segundos. Queda disponible 1 segundo antes del límite.",
+    "research": "Recorta tres tiras de papel con la mano o dibújalas en cuadrícula. Alarga el título un segundo y explica qué dos comienzos cambian al mantener juntas las escenas.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Dame una línea de tiempo con tres escenas contiguas de duración entera. Pregunta cuándo empieza cada parte y si el video entra en un límite. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué se ve cuando han pasado 5 segundos desde el inicio?",
+      "options": [
+        "El título.",
+        "El recorrido del río.",
+        "El cierre."
+      ],
+      "correct": 1,
+      "explanation": "El recorrido va del segundo 2 al 6. El instante 5 está entre ambos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿En qué segundo empieza el cierre del proyecto original? Escribe el número.",
+        "answers": [
+          "6"
+        ],
+        "hint": "Suma las duraciones de las dos primeras partes.",
+        "explanation": "Dos segundos del título y cuatro del recorrido suman seis."
+      },
+      {
+        "q": "¿Qué cambio produce un video de exactamente 10 segundos?",
+        "options": [
+          "Aumentar el título de 2 a 3 segundos y mantener el resto.",
+          "Aumentar el cierre de 3 a 5 segundos y mantener el resto.",
+          "Reducir el recorrido de 4 a 3 segundos y mantener el resto."
+        ],
+        "correct": 0,
+        "explanation": "La duración original es 9 segundos. Aumentar el título en un segundo completa 10.",
+        "type": "choice",
+        "hint": "Calcula cuánto falta antes de elegir qué modificar."
+      }
+    ],
+    "diagram": {
+      "title": "El río en tres escenas",
+      "items": [
+        {
+          "label": "Título",
+          "detail": "Del segundo 0 al 2"
+        },
+        {
+          "label": "Recorrido",
+          "detail": "Del 2 al 6"
+        },
+        {
+          "label": "Cierre",
+          "detail": "Del 6 al 9"
+        }
+      ]
+    },
+    "iconos": [
+      "📋",
+      "🌊",
+      "⏱️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Kdenlive · Línea de tiempo",
+        "url": "https://docs.kdenlive.org/es/user_interface/timeline.html"
+      },
+      {
+        "name": "Kdenlive · Montaje",
+        "url": "https://docs.kdenlive.org/es/cutting_and_assembling/editing.html"
+      }
+    ]
+  },
+  {
+    "id": "g04trd08",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Editar una historia multimedia",
+    "title": "Recortar silencios sin perder palabras",
+    "fig": "tic4 8",
+    "intro": "Una grabación ficticia dura 8 segundos. Hay silencio hasta el segundo 2, una narración desde el 2 hasta el 7 y silencio al final. Simula la edición con una tira de ocho casillas.",
+    "sections": [
+      {
+        "title": "Elegir qué conservar",
+        "text": "La forma de onda es un dibujo de los cambios del sonido. Una parte de poca altura puede corresponder a una voz suave. Antes de recortar conviene comprobar qué se escucha en los extremos. Aquí el guion ya identifica los silencios."
+      },
+      {
+        "title": "Dos marcas",
+        "text": "Coloca una marca de entrada y otra de salida. La función «Conservar selección» del ejercicio retiene lo que está entre ambas. En una prueba se trabaja sobre una copia imaginaria para poder comparar."
+      }
+    ],
+    "problem": "¿Qué marcas conservan toda la narración y cuánto dura ese fragmento?",
+    "steps": [
+      "Coloca la entrada donde termina el primer silencio, en 2.",
+      "Coloca la salida donde acaba la voz, en 7.",
+      "Cuenta los espacios de tiempo entre las marcas, desde 2 hasta 7."
+    ],
+    "answer": "Quedan 5 segundos de narración. Se retiran 2 segundos al comienzo y 1 al final.",
+    "research": "Dibuja diez casillas de tiempo y marca una voz entre los segundos 1 y 9. Sombrea el tramo que conservarías y explica cómo cuidarías el inicio y el final de las palabras.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Crea un guion de voz y silencios con tiempos enteros. Pídeme señalar la parte que se conserva y comprobar si se pierde una palabra. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Por qué no conviene comenzar la selección en el segundo 3?",
+      "options": [
+        "Se mantendría todo el silencio inicial.",
+        "La voz recién empezaría en el segundo 7.",
+        "Se perdería el primer segundo de la narración."
+      ],
+      "correct": 2,
+      "explanation": "La voz empieza en el segundo 2. El tramo de 2 a 3 contiene parte del relato."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos segundos de silencio se retiran en total del audio de 8 segundos?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Suma el silencio inicial y el final.",
+        "explanation": "Los dos segundos del comienzo más el segundo del final suman tres."
+      },
+      {
+        "q": "¿Qué revisión ayuda a detectar un recorte excesivo?",
+        "options": [
+          "Mirar únicamente el nombre de la grabación.",
+          "Comprobar que se oyen completas la primera y la última palabra.",
+          "Asegurar que todas las ondas tengan la misma altura."
+        ],
+        "correct": 1,
+        "explanation": "La prueba de los extremos permite detectar palabras que quedaron incompletas.",
+        "type": "choice",
+        "hint": "Piensa dónde se aplicaron los dos cortes."
+      }
+    ],
+    "diagram": {
+      "title": "Una selección de voz",
+      "items": [
+        {
+          "label": "Entrada",
+          "detail": "La voz empieza en 2"
+        },
+        {
+          "label": "Salida",
+          "detail": "Termina en 7"
+        },
+        {
+          "label": "Resultado",
+          "detail": "Cinco segundos de relato"
+        }
+      ]
+    },
+    "iconos": [
+      "🔈",
+      "✂️",
+      "🗣️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Audacity · Seleccionar audio (en inglés)",
+        "url": "https://manual.audacityteam.org/man/selecting_audio_the_basics.html"
+      },
+      {
+        "name": "Audacity · Cortar audio (en inglés)",
+        "url": "https://manual.audacityteam.org/man/edit_menu_remove_special.html"
+      },
+      {
+        "name": "Kdenlive · Montaje",
+        "url": "https://docs.kdenlive.org/es/cutting_and_assembling/editing.html"
+      }
+    ]
+  },
+  {
+    "id": "g04trd09",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Editar una historia multimedia",
+    "title": "Una voz sobre el sonido de la lluvia",
+    "fig": "tic4 9",
+    "intro": "En un cuento de la selva, la lluvia cubre algunas palabras de quien narra. Imagina un editor con dos pistas, una para la voz y otra para la lluvia. Puedes regularlas por separado.",
+    "sections": [
+      {
+        "title": "Dos pistas a la vez",
+        "text": "Una pista reúne sonidos que se pueden ajustar juntos. En el esquema, cada fila tiene su propio control. Las dos se escuchan al mismo tiempo para crear la escena."
+      },
+      {
+        "title": "Escuchar y comparar",
+        "text": "Si la lluvia tapa la voz, prueba bajando solo la lluvia en la mezcla. Subir el volumen general haría más fuertes los dos sonidos. Representa los cambios en papel sin aumentar el volumen de un equipo real."
+      }
+    ],
+    "problem": "En la primera prueba se entiende «Llegamos al…» y la lluvia tapa «río». ¿Cómo probarías una mejora sin perder el ambiente?",
+    "steps": [
+      "Conserva la posición del control de voz.",
+      "Desliza en el esquema el control de lluvia hacia un nivel más bajo.",
+      "Comprueba en el guion si ya se entiende «río» y sigue presente la lluvia."
+    ],
+    "answer": "La segunda mezcla debe permitir entender «Llegamos al río» y distinguir la lluvia detrás de la voz.",
+    "research": "Dibuja dos controles y dos versiones de una mezcla ficticia. Explica qué dato pedirías a un oyente para saber si entiende el mensaje. No necesitas reproducir sonido.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Simula una escena con narración y sonido de ambiente. Dame dos resultados de prueba y pídeme elegir el ajuste que mejora la comprensión de la voz. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué control conviene cambiar primero cuando el ambiente tapa las palabras?",
+      "options": [
+        "El de la pista de lluvia.",
+        "El volumen general de todos los sonidos.",
+        "La duración de cada palabra del relato."
+      ],
+      "correct": 0,
+      "explanation": "Bajar el nivel de la lluvia permite comparar su presencia con la voz sin modificar ambas pistas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas pistas se regulan por separado en el cuento del ejemplo?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Cuenta una por cada fila del esquema.",
+        "explanation": "Una pista contiene la voz y la otra contiene la lluvia."
+      },
+      {
+        "q": "¿Qué resultado cumple mejor la meta de esta mezcla?",
+        "options": [
+          "Se reconoce la lluvia y solo se escucha media frase.",
+          "Se entiende la frase y se reconoce la lluvia de fondo.",
+          "Se entiende la voz y se eliminan todos los sonidos del ambiente."
+        ],
+        "correct": 1,
+        "explanation": "La meta incluye dos condiciones, entender el relato y conservar el ambiente.",
+        "type": "choice",
+        "hint": "Recuerda las dos razones para tener pistas separadas."
+      }
+    ],
+    "diagram": {
+      "title": "Una mezcla con dos pistas",
+      "items": [
+        {
+          "label": "Voz",
+          "detail": "Se debe entender la frase"
+        },
+        {
+          "label": "Lluvia",
+          "detail": "Acompaña la escena"
+        },
+        {
+          "label": "Control",
+          "detail": "Ajusta una pista a la vez"
+        }
+      ]
+    },
+    "iconos": [
+      "🎙️",
+      "🌦️",
+      "🎚️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Audacity · Mezclar pistas (en inglés)",
+        "url": "https://manual.audacityteam.org/man/mixing.html"
+      },
+      {
+        "name": "LibreOffice · Reproductor multimedia",
+        "url": "https://help.libreoffice.org/latest/es/text/shared/01/mediaplayer.html"
+      },
+      {
+        "name": "Google · Cambiar los ajustes de volumen, sonido y vibración",
+        "url": "https://support.google.com/android/answer/9082609?hl=es"
+      }
+    ]
+  },
+  {
+    "id": "g04trd10",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Del dibujo al video",
+    "title": "Una pelota que sube y baja en cinco cuadros",
+    "fig": "tic4 10",
+    "intro": "Diseña en papel tres dibujos de una pelota, A en el suelo, B a media altura y C arriba. Organiza cinco cuadros para representar el movimiento completo.",
+    "sections": [
+      {
+        "title": "Un cuadro de animación",
+        "text": "Un cuadro es una imagen que se muestra durante un momento. Al mostrar varios cuadros seguidos con cambios pequeños de posición, parece que la pelota se mueve."
+      },
+      {
+        "title": "El regreso",
+        "text": "A, B y C muestran la subida. Para mostrar la bajada desde C, vuelve a usar B y después A. Si repites C justo al llegar arriba, parecerá que la pelota se queda allí un tiempo extra."
+      }
+    ],
+    "problem": "La tira A, B, C, A baja de golpe. ¿Qué cuadro falta para que la bajada pase por la misma altura intermedia?",
+    "steps": [
+      "Ubica la posición más alta en C.",
+      "Observa qué dibujo muestra la altura entre C y el suelo.",
+      "Inserta ese dibujo antes de volver a A."
+    ],
+    "answer": "La secuencia A, B, C, B, A usa cinco cuadros y tres dibujos distintos. La pelota pasa dos veces por la altura intermedia.",
+    "research": "Dibuja las cinco posiciones en tarjetas. Cambia la presentación para que la pelota se detenga un momento arriba y compara ambas tiras.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Propón tres posiciones de una pelota imaginaria. Pídeme ordenar cinco cuadros para una ida y vuelta y añadir una pausa en el punto más alto. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué secuencia representa una subida y una bajada por los mismos lugares?",
+      "options": [
+        "A, C, B, C, A.",
+        "A, B, C, B, A.",
+        "C, B, A, B, C."
+      ],
+      "correct": 1,
+      "explanation": "Se parte del suelo, se pasa por la mitad y se llega arriba antes de recorrer el camino inverso."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos dibujos diferentes hacen falta para la secuencia A, B, C, B, A?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Cuenta cada letra distinta una sola vez.",
+        "explanation": "Los dibujos A y B se vuelven a utilizar."
+      },
+      {
+        "q": "Si cada cuadro dura lo mismo, ¿dónde se detiene más la pelota en A, B, C, C, B, A?",
+        "options": [
+          "En lo más alto.",
+          "A media altura.",
+          "En el suelo al comenzar."
+        ],
+        "correct": 0,
+        "explanation": "Dos cuadros C seguidos mantienen la pelota arriba durante dos intervalos.",
+        "type": "choice",
+        "hint": "Busca dos posiciones iguales y consecutivas."
+      }
+    ],
+    "diagram": {
+      "title": "Un movimiento de ida y vuelta",
+      "items": [
+        {
+          "label": "A",
+          "detail": "En el suelo"
+        },
+        {
+          "label": "B",
+          "detail": "A media altura"
+        },
+        {
+          "label": "C",
+          "detail": "En el punto más alto"
+        }
+      ]
+    },
+    "iconos": [
+      "🏐",
+      "🟠",
+      "🔴"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "LibreOffice · Imagen animada",
+        "url": "https://help.libreoffice.org/latest/es/text/simpress/guide/animated_gif_create.html"
+      },
+      {
+        "name": "MINEDU · Semana de la Educación Artística (2025)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/60708-bienvenidos-a-la-semana-de-la-educacion-artistica-2025"
+      }
+    ]
+  },
+  {
+    "id": "g04trd11",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Del dibujo al video",
+    "title": "El subtítulo aparece a tiempo",
+    "fig": "tic4 11",
+    "intro": "En un video ficticio, la voz habla del río durante los primeros 3 segundos y del bosque durante los siguientes 3. Una pista de texto acompaña la explicación para quienes siguen la lectura.",
+    "sections": [
+      {
+        "title": "El subtítulo",
+        "text": "Un subtítulo presenta por escrito lo que se dice en un momento del video. El gráfico usa las palabras Río y Bosque como etiquetas breves de los dos fragmentos."
+      },
+      {
+        "title": "Hacer coincidir los tiempos",
+        "text": "Sincronizar consiste en hacer que cada parte del texto aparezca cuando corresponde. Marca el instante en que cambia el tema de la voz y alinea con él el inicio del segundo texto."
+      }
+    ],
+    "problem": "La voz ya habla del bosque en el segundo 4, pero sigue el texto del río hasta el 5. ¿Qué cambio harías en los subtítulos?",
+    "steps": [
+      "Busca el segundo en que la voz pasa al bosque.",
+      "Termina el primer texto en esa misma marca.",
+      "Haz comenzar allí el segundo texto y comprueba la lectura en el segundo 4."
+    ],
+    "answer": "La separación entre los dos textos debe pasar del segundo 5 al 3. En el segundo 4 ya se verá el texto del bosque.",
+    "research": "Dibuja una tira de seis espacios para la voz y otra para el texto. Mueve la separación un segundo y señala dónde dejarían de coincidir.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Simula dos fragmentos de video con un cambio de subtítulo atrasado. Pídeme ajustar el inicio del segundo texto y el final del primero. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué texto debe estar visible cuando han pasado dos segundos?",
+      "options": [
+        "El que corresponde al bosque.",
+        "Los dos textos completos al mismo tiempo.",
+        "El que corresponde al río."
+      ],
+      "correct": 2,
+      "explanation": "Durante los primeros tres segundos la voz se refiere al río."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos segundos dura todo el video de este ejemplo?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Suma las dos partes consecutivas de la voz.",
+        "explanation": "Tres segundos para el río y tres para el bosque suman seis."
+      },
+      {
+        "q": "¿Qué prueba ayuda a revisar el cambio de subtítulo?",
+        "options": [
+          "Leer solo el primer segundo de la presentación.",
+          "Comparar el texto con la voz justo antes y después del segundo 3.",
+          "Cambiar de lugar el título del archivo."
+        ],
+        "correct": 1,
+        "explanation": "Cerca del cambio se puede observar si el texto termina tarde o comienza antes de tiempo.",
+        "type": "choice",
+        "hint": "Revisa ambos lados de la marca que separa los temas."
+      }
+    ],
+    "diagram": {
+      "title": "Dos pistas al mismo tiempo",
+      "items": [
+        {
+          "label": "Voz",
+          "detail": "Dos partes de tres segundos"
+        },
+        {
+          "label": "Cambio",
+          "detail": "En el segundo 3"
+        },
+        {
+          "label": "Texto",
+          "detail": "Sigue la explicación"
+        }
+      ]
+    },
+    "iconos": [
+      "🗣️",
+      "⏱️",
+      "📝"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Kdenlive · Subtítulos",
+        "url": "https://docs.kdenlive.org/es/effects_and_filters/subtitles.html"
+      },
+      {
+        "name": "Kdenlive · Línea de tiempo",
+        "url": "https://docs.kdenlive.org/es/user_interface/timeline.html"
+      }
+    ]
+  },
+  {
+    "id": "g04trd12",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Del dibujo al video",
+    "title": "Un mapa aparece por partes",
+    "fig": "tic4 12",
+    "intro": "Para explicar un paisaje, una clase de Áncash preparó un mapa imaginario con cerro, río y puente. Al pulsar una vez aparece el cerro. Con otra pulsación se suma el río. El puente aparece al final.",
+    "sections": [
+      {
+        "title": "Una entrada por objeto",
+        "text": "En la simulación, cada dibujo tiene un efecto de entrada. El objeto aparece cuando llega su turno. Al permanecer visible, se combina con los anteriores para formar una escena completa."
+      },
+      {
+        "title": "El orden ayuda a explicar",
+        "text": "Si primero se muestra el río, el público entenderá después qué cruza el puente. El orden de los efectos se puede ensayar con tres recortes de papel sin cambiar su posición final."
+      }
+    ],
+    "problem": "En el segundo paso se ve el puente y falta el río. ¿Cómo corregirías la lista de entradas?",
+    "steps": [
+      "Conserva el cerro en el primer turno.",
+      "Pasa el río al segundo turno.",
+      "Ubica el puente en el tercero y revisa qué se ve después de cada pulsación."
+    ],
+    "answer": "El orden queda cerro, río y puente. Al terminar se verán los tres elementos juntos.",
+    "research": "Dibuja una plaza con un árbol, una banca y un sendero. Imagina que cada elemento aparece en un turno. Justifica cuál explicarías primero.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Crea una lista de tres dibujos con efecto de entrada acumulativa. Pídeme predecir lo visible en cada paso y corregir un orden que dificulte la explicación. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué debe verse después de la segunda pulsación del mapa correcto?",
+      "options": [
+        "El cerro y el río.",
+        "El río solamente.",
+        "El río y el puente."
+      ],
+      "correct": 0,
+      "explanation": "La segunda entrada suma el río al cerro que ya se veía."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos elementos aparecen juntos después de la tercera pulsación?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Cada elemento que entra sigue visible.",
+        "explanation": "Cerro, río y puente permanecen en la escena."
+      },
+      {
+        "q": "¿Qué cambio permite explicar primero qué se va a cruzar?",
+        "options": [
+          "Hacer entrar el puente antes que el río.",
+          "Ocultar el río cada vez que aparezca el puente.",
+          "Hacer entrar el río antes que el puente."
+        ],
+        "correct": 2,
+        "explanation": "Mostrar el río da una referencia para comprender la función del puente.",
+        "type": "choice",
+        "hint": "Piensa qué elemento cruza el puente en esta escena."
+      }
+    ],
+    "diagram": {
+      "title": "Aparición por turnos",
+      "items": [
+        {
+          "label": "Cerro",
+          "detail": "Primer dibujo"
+        },
+        {
+          "label": "Río",
+          "detail": "Entra en segundo lugar"
+        },
+        {
+          "label": "Puente",
+          "detail": "Se suma al final"
+        }
+      ]
+    },
+    "iconos": [
+      "⛰️",
+      "🌊",
+      "🌉"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "LibreOffice · Animación",
+        "url": "https://help.libreoffice.org/latest/es/text/simpress/guide/animated_objects.html"
+      },
+      {
+        "name": "LibreOffice · Organizar, alinear y distribuir objetos",
+        "url": "https://help.libreoffice.org/latest/es/text/sdraw/guide/align_arrange.html"
+      }
+    ]
+  },
+  {
+    "id": "g04trd13",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Del dibujo al video",
+    "title": "Comprobar el video que sale del editor",
+    "fig": "tic4 13",
+    "intro": "Una clase prepara en papel dos tarjetas, «Proyecto del valle» y «Video del valle». Una representa el trabajo con las partes editables. La otra representa lo que podrá reproducirse en la muestra.",
+    "sections": [
+      {
+        "title": "Proyecto y recursos",
+        "text": "El proyecto conserva decisiones de edición, como el orden de los dibujos, los tiempos y las pistas. Algunos editores necesitan tener disponibles los archivos de origen para poder seguir trabajando."
+      },
+      {
+        "title": "Exportar",
+        "text": "Exportar un video reúne lo seleccionado en un archivo que se puede reproducir. En el ensayo conviene comprobar la primera escena, la voz y el final del resultado. Una vista previa del proyecto no garantiza que se haya exportado todo."
+      }
+    ],
+    "problem": "En el proyecto hay tres escenas, pero el video termina después de la segunda. ¿Qué revisarías antes de volver a exportar?",
+    "steps": [
+      "Confirma que la tercera escena sigue en el proyecto.",
+      "Comprueba si el tramo elegido para exportar termina demasiado pronto.",
+      "Selecciona el recorrido completo y prueba el nuevo resultado hasta el final."
+    ],
+    "answer": "Si solo estaban elegidas las dos primeras escenas, hay que incluir la tercera al exportar y comprobar el nuevo video.",
+    "research": "Usa tres tarjetas de escenas y un marco de papel que cubra solo dos. Cambia el marco para incluir las tres y dicta una lista de comprobaciones para una proyección imaginaria.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Simula la exportación incompleta de un video de tres escenas. Pídeme comparar el proyecto con el resultado y proponer una prueba final. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Cuál es el recurso adecuado para modificar el orden de los dibujos antes de exportar otra vez?",
+      "options": [
+        "El nombre del archivo de video.",
+        "La portada impresa de la muestra.",
+        "El proyecto con sus recursos disponibles."
+      ],
+      "correct": 2,
+      "explanation": "El proyecto conserva las partes y las decisiones de edición que se pueden ajustar."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué acción reúne las escenas elegidas en un archivo de video? Responde con el verbo.",
+        "answers": [
+          "exportar"
+        ],
+        "hint": "La acción se explica en el segundo apartado.",
+        "explanation": "Exportar crea el archivo de salida para su reproducción."
+      },
+      {
+        "q": "¿Qué comprobación detecta mejor que falta el cierre?",
+        "options": [
+          "Revisar los últimos segundos del video exportado.",
+          "Mirar el primer dibujo del proyecto.",
+          "Leer el nombre de la carpeta donde se guardaría."
+        ],
+        "correct": 0,
+        "explanation": "El cierre debe estar en el resultado que verá el público.",
+        "type": "choice",
+        "hint": "Busca la parte de la proyección donde debería aparecer la última escena."
+      }
+    ],
+    "diagram": {
+      "title": "Dos productos distintos",
+      "items": [
+        {
+          "label": "Proyecto",
+          "detail": "Conserva las decisiones"
+        },
+        {
+          "label": "Video",
+          "detail": "Se puede reproducir"
+        },
+        {
+          "label": "Prueba",
+          "detail": "Revisar voz y cierre"
+        }
+      ]
+    },
+    "iconos": [
+      "🧩",
+      "🎞️",
+      "✅"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Kdenlive · Procesamiento",
+        "url": "https://docs.kdenlive.org/es/exporting/render.html"
+      },
+      {
+        "name": "Kdenlive · Montaje",
+        "url": "https://docs.kdenlive.org/es/cutting_and_assembling/editing.html"
+      }
+    ]
+  },
+  {
+    "id": "g04trd14",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Programar con bloques de papel",
+    "title": "Dos dibujos, dos formas de empezar",
+    "fig": "tic4 14",
+    "intro": "En una tarjeta digital simulada hay una flor y un sol. Tocar la flor activa el saludo «Hola». Tocar el sol activa «Buenos días». Imagina cada toque colocando una ficha sobre el dibujo elegido.",
+    "sections": [
+      {
+        "title": "Un suceso da la señal",
+        "text": "Un evento es algo que sucede y pone en marcha una serie de instrucciones. En este tablero, «Al tocar la flor» y «Al tocar el sol» son dos eventos diferentes."
+      },
+      {
+        "title": "Seguir una sola serie",
+        "text": "Empieza por el bloque que coincide con el toque. Lee hacia abajo solo los bloques unidos a ese inicio. Para activar la otra serie hace falta su propio evento."
+      }
+    ],
+    "problem": "Lía toca primero el sol y espera a que termine el saludo. Después toca la flor. ¿Qué se escucha en ese orden?",
+    "steps": [
+      "Busca el inicio que corresponde al sol.",
+      "Lee la respuesta unida a ese bloque.",
+      "Al tocar la flor, vuelve al inicio de su propia serie."
+    ],
+    "answer": "Se escucha «Buenos días» y luego «Hola». El orden depende de los toques y no de la altura de los bloques en el papel.",
+    "research": "Dibuja una estrella y una nube. Asigna un saludo diferente a cada una. Prueba tres toques en un orden elegido por otra persona.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Prepara dos grupos de bloques activados por dibujos distintos. Dame una secuencia de toques separados y pídeme anticipar las respuestas. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "Si solo se toca la flor, ¿qué ocurre?",
+      "options": [
+        "Se activa únicamente «Hola».",
+        "Se escuchan los dos saludos seguidos.",
+        "Se activa únicamente «Buenos días»."
+      ],
+      "correct": 0,
+      "explanation": "La serie de la flor termina tras su saludo. El sol necesita su propio toque."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué dibujo activa el saludo «Buenos días»?",
+        "answers": [
+          "sol",
+          "el sol"
+        ],
+        "hint": "Revisa el bloque que está unido a ese saludo.",
+        "explanation": "La instrucción pertenece al inicio que menciona el sol."
+      },
+      {
+        "q": "¿Cómo harías que la flor respondiera «Bienvenida» sin cambiar el sol?",
+        "options": [
+          "Cambiar el mensaje unido al sol.",
+          "Intercambiar los lugares de los dos dibujos en el papel sin cambiar los bloques.",
+          "Cambiar el mensaje unido a la flor."
+        ],
+        "correct": 2,
+        "explanation": "La respuesta se define en el bloque de mensaje que sigue al evento elegido.",
+        "type": "choice",
+        "hint": "Localiza el grupo que comienza al tocar la flor."
+      }
+    ],
+    "diagram": {
+      "title": "Eventos independientes",
+      "items": [
+        {
+          "label": "Flor",
+          "detail": "Activa Hola"
+        },
+        {
+          "label": "Sol",
+          "detail": "Activa Buenos días"
+        },
+        {
+          "label": "Mensaje",
+          "detail": "Responde al toque elegido"
+        }
+      ]
+    },
+    "iconos": [
+      "🌸",
+      "☀️",
+      "💬"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "ScratchJr · Explorar con bloques",
+        "url": "https://www.scratchjr.org/learn/blocks"
+      },
+      {
+        "name": "Scratch Foundation · Aprendizaje creativo",
+        "url": "https://www.scratchfoundation.org/learn"
+      }
+    ]
+  },
+  {
+    "id": "g04trd15",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Programar con bloques de papel",
+    "title": "Tres avances de dos casillas",
+    "fig": "tic4 15",
+    "intro": "Numera siete casillas de izquierda a derecha. Pon una ficha en la 1. El bloque Repetir indica 3 veces y dentro tiene Avanzar 2. Cada avance se hace hacia la derecha.",
+    "sections": [
+      {
+        "title": "Dos cantidades distintas",
+        "text": "El 3 cuenta las veces que se ejecuta la instrucción. El 2 indica cuántas casillas recorre en cada ejecución. La casilla inicial es el lugar de partida y no cuenta como un paso."
+      },
+      {
+        "title": "Registrar dónde se detiene",
+        "text": "Después del primer avance escribe la llegada. Vuelve a contar desde allí para la siguiente ejecución. Esas llegadas ayudan a descubrir si se contó de más o de menos."
+      }
+    ],
+    "problem": "¿Cómo mostrarías que la ficha recorre seis espacios aunque termina en la casilla 7?",
+    "steps": [
+      "Parte de 1 y cuenta dos espacios hasta 3.",
+      "Repite desde 3 hasta 5 y desde 5 hasta 7.",
+      "Suma las distancias de los tres avances."
+    ],
+    "answer": "Las llegadas son 3, 5 y 7. Recorre 2 + 2 + 2 = 6 espacios desde la posición 1.",
+    "research": "Prueba en papel una ruta de dos avances de tres casillas desde 1. Compara con la del ejemplo. Describe qué cambia en las paradas y qué se conserva al final.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Dame una fila y un bloque Repetir con un avance fijo que quepa en ella. Pregunta por las paradas, la distancia y la posición final por separado. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué registro muestra el lugar después de cada avance del ejemplo?",
+      "options": [
+        "2, 4, 6.",
+        "3, 5, 7.",
+        "1, 3, 5."
+      ],
+      "correct": 1,
+      "explanation": "Al comenzar en 1 y avanzar dos espacios se llega primero a 3. Luego se suma 2 en cada paso."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿En qué casilla se detiene tras ejecutar el segundo avance de dos espacios desde la posición inicial 1? Escribe su número.",
+        "answers": [
+          "5"
+        ],
+        "hint": "Ubica primero la llegada a 3 y vuelve a sumar dos.",
+        "explanation": "El segundo avance parte de 3 y termina en 5."
+      },
+      {
+        "q": "¿Qué programa llega también a 7 desde 1 en solo dos avances?",
+        "options": [
+          "Repetir 2 veces Avanzar 3.",
+          "Repetir 2 veces Avanzar 2.",
+          "Repetir 3 veces Avanzar 1."
+        ],
+        "correct": 0,
+        "explanation": "Dos avances de tres espacios suman seis. Desde 1 se llega a 7.",
+        "type": "choice",
+        "hint": "Calcula la distancia total de cada propuesta."
+      }
+    ],
+    "diagram": {
+      "title": "Tres avances iguales",
+      "items": [
+        {
+          "label": "Partida",
+          "detail": "Casilla 1"
+        },
+        {
+          "label": "Repetición",
+          "detail": "Dos espacios tres veces"
+        },
+        {
+          "label": "Llegada",
+          "detail": "Casilla 7"
+        }
+      ]
+    },
+    "iconos": [
+      "🟢",
+      "🧩",
+      "🏁"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Scratch Wiki · Bloque repetir (en inglés)",
+        "url": "https://en.scratch-wiki.info/wiki/Repeat_()_(block)"
+      },
+      {
+        "name": "Scratch Wiki · Bloques de movimiento (en inglés)",
+        "url": "https://en.scratch-wiki.info/wiki/Motion_Blocks"
+      }
+    ]
+  },
+  {
+    "id": "g04trd16",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Programar con bloques de papel",
+    "title": "Esperar antes de cambiar la escena",
+    "fig": "tic4 16",
+    "intro": "Un cielo de papel muestra una luna y luego un sol. Al iniciar, muestra la luna, espera 2 segundos, reemplázala por el sol y espera 3 segundos. Usa marcas de tiempo para seguir el programa.",
+    "sections": [
+      {
+        "title": "El efecto de Esperar",
+        "text": "Durante una espera se conserva la imagen actual y se retrasa la instrucción siguiente. En esta simulación, cambiar de imagen es inmediato y sustituye la anterior."
+      },
+      {
+        "title": "Qué se ve durante el tiempo",
+        "text": "Entre los segundos 0 y 2 aparece la luna. Al cumplirse 2 segundos aparece el sol. La última espera termina en el segundo 5. No hay un bloque que oculte el sol al terminar."
+      }
+    ],
+    "problem": "¿Qué pasaría si las dos esperas se colocaran juntas después de mostrar el sol?",
+    "steps": [
+      "Imagina los bloques Mostrar luna y Mostrar sol uno detrás de otro.",
+      "Observa que entre ellos ya no queda una pausa.",
+      "Suma las dos esperas que ahora siguen al sol."
+    ],
+    "answer": "La luna se reemplazaría casi de inmediato. Los 5 segundos de espera transcurrirían con el sol visible.",
+    "research": "Haz dos tarjetas. Simula una versión con 3 segundos de luna y 2 de sol. Marca en qué segundo cambia el dibujo y compara los tiempos totales.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Propón dos programas de papel con las mismas imágenes y pausas en lugares diferentes. Pídeme indicar qué se ve en un segundo dado. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué imagen se observa en el segundo 4 del ejemplo inicial?",
+      "options": [
+        "La luna.",
+        "Una pantalla vacía.",
+        "El sol."
+      ],
+      "correct": 2,
+      "explanation": "El sol se muestra desde el segundo 2 y la segunda espera sigue en curso hasta el 5."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos segundos de espera suman las dos pausas del ejemplo original?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Suma 2 y 3.",
+        "explanation": "El programa contiene dos esperas consecutivas en el tiempo, una de 2 segundos y otra de 3."
+      },
+      {
+        "q": "¿Qué cambio deja visible la luna durante 3 segundos sin alterar el total de 5?",
+        "options": [
+          "Esperar 3 tras cada imagen.",
+          "Esperar 3 tras mostrar la luna y 2 tras mostrar el sol.",
+          "Esperar 5 después de mostrar el sol."
+        ],
+        "correct": 1,
+        "explanation": "Las esperas de 3 y 2 suman 5 y la primera ocurre antes de que se sustituya la luna.",
+        "type": "choice",
+        "hint": "Revisa cuánto dura cada escena además del total."
+      }
+    ],
+    "diagram": {
+      "title": "Una pausa para cada imagen",
+      "items": [
+        {
+          "label": "Luna",
+          "detail": "Se muestra al comenzar"
+        },
+        {
+          "label": "Espera",
+          "detail": "Dos segundos antes del cambio"
+        },
+        {
+          "label": "Sol",
+          "detail": "Tres segundos más de espera"
+        }
+      ]
+    },
+    "iconos": [
+      "🌙",
+      "⏳",
+      "☀️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Scratch Wiki · Bloque esperar (en inglés)",
+        "url": "https://en.scratch-wiki.info/wiki/Wait_()_Seconds_(block)"
+      },
+      {
+        "name": "ScratchJr · Explorar con bloques",
+        "url": "https://www.scratchjr.org/learn/blocks"
+      }
+    ]
+  },
+  {
+    "id": "g04trd17",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Programar con bloques de papel",
+    "title": "Avanzar según la dirección de la ficha",
+    "fig": "tic4 17",
+    "intro": "Traza tres columnas A, B y C de izquierda a derecha y tres filas 1, 2 y 3 desde arriba. Pon una flecha en A3 apuntando a la derecha. La punta indica hacia dónde avanza.",
+    "sections": [
+      {
+        "title": "Avance y giro",
+        "text": "Avanzar cambia de casilla siguiendo la punta. Girar cambia la dirección en el mismo lugar. En nuestro tablero, girar a la izquierda es dar un cuarto de vuelta hacia el lado izquierdo de la flecha."
+      },
+      {
+        "title": "Una ruta en dos tramos",
+        "text": "Desde A3, avanzar dos lleva a C3. Si la flecha mira a la derecha y gira un cuarto de vuelta a su izquierda, ahora apunta hacia arriba. Las filas disminuyen al subir."
+      }
+    ],
+    "problem": "¿Qué casillas recorre la flecha al avanzar 2, girar a su izquierda y avanzar 1?",
+    "steps": [
+      "Desde A3 cruza B3 y llega a C3.",
+      "Sin salir de C3, cambia la punta de la derecha hacia arriba.",
+      "Avanza una casilla hacia la fila 2 de la columna C."
+    ],
+    "answer": "La ruta pasa por B3 y C3 y termina en C2. El giro cambia la dirección en C3.",
+    "research": "Prepara una flecha de papel y ensaya desde A3 mirando hacia arriba. Avanza 2, gira a la derecha y avanza 1. Anota la llegada con una letra y un número.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Dibuja en palabras un tablero de tres filas y tres columnas. Propón una ruta válida con un giro de cuarto de vuelta y pídeme indicar casilla y dirección tras cada bloque. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué cambia exactamente durante el giro del ejemplo?",
+      "options": [
+        "La flecha se desplaza de C3 a B3.",
+        "La flecha apunta hacia arriba y permanece en C3.",
+        "La flecha queda en C2 antes del último avance."
+      ],
+      "correct": 1,
+      "explanation": "Un giro modifica la orientación. Hace falta otro avance para cambiar de casilla."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué casilla ocupa la flecha inmediatamente antes del giro en la ruta original? Escribe letra y número.",
+        "answers": [
+          "C3",
+          "C 3"
+        ],
+        "hint": "Cuenta dos avances a la derecha desde A3.",
+        "explanation": "El recorrido por la fila 3 pasa por B3 y llega a C3."
+      },
+      {
+        "q": "Desde C2 mirando arriba, ¿qué ocurre si avanzas una vez más?",
+        "options": [
+          "Llegas a B2.",
+          "Regresas a C3.",
+          "Llegas a C1."
+        ],
+        "correct": 2,
+        "explanation": "Subir una fila desde la 2 lleva a la 1 y conserva la columna C.",
+        "type": "choice",
+        "hint": "La fila 1 está arriba del tablero."
+      }
+    ],
+    "diagram": {
+      "title": "Un giro en el mismo lugar",
+      "items": [
+        {
+          "label": "Avance",
+          "detail": "De A3 a C3"
+        },
+        {
+          "label": "Giro",
+          "detail": "Apunta hacia arriba"
+        },
+        {
+          "label": "Llegada",
+          "detail": "Una casilla hasta C2"
+        }
+      ]
+    },
+    "iconos": [
+      "➡️",
+      "↩️",
+      "🧭"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Blockly Games · Laberinto",
+        "url": "https://blockly.games/maze?lang=es"
+      },
+      {
+        "name": "Scratch Wiki · Bloques de movimiento (en inglés)",
+        "url": "https://en.scratch-wiki.info/wiki/Motion_Blocks"
+      }
+    ]
+  },
+  {
+    "id": "g04trd18",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Probar y corregir las secuencias",
+    "title": "El cuadrado que quedó abierto",
+    "fig": "tic4 18",
+    "intro": "El tablero tiene columnas A, B y C y filas 1, 2 y 3 desde arriba. Una flecha en A3 mira a la derecha. Repite 3 veces la pareja Avanzar 2 y Girar a la izquierda un cuarto de vuelta. ¿Por qué no cierra el cuadrado?",
+    "sections": [
+      {
+        "title": "Comparar la meta con el resultado",
+        "text": "Depurar es buscar la causa de un resultado inesperado y corregirla. La meta es trazar cuatro lados y volver al inicio. Cada avance traza un lado y el giro prepara el siguiente."
+      },
+      {
+        "title": "Una vuelta más",
+        "text": "Las tres llegadas son C3, C1 y A1. Tras el último giro la flecha apunta hacia abajo. Falta recorrer el lado de A1 a A3. Cambiar solo la cantidad de repeticiones permite probar esa idea."
+      }
+    ],
+    "problem": "¿Cómo completarías el cuadrado conservando la longitud de los lados y el sentido de los giros?",
+    "steps": [
+      "Cuenta los lados ya trazados y los que faltan.",
+      "Cambia Repetir 3 por Repetir 4.",
+      "Desde A3 ejecuta todo de nuevo y comprueba que terminas allí mirando a la derecha."
+    ],
+    "answer": "Cuatro repeticiones completan los cuatro lados. La última hace avanzar de A1 a A3 y devuelve la orientación inicial.",
+    "research": "Dibuja en papel dos recorridos, uno con dos repeticiones y otro con cuatro. Registra la casilla y la dirección final en cada caso.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Presenta un intento de cuadrado en tres lados y pídeme detectar el bloque que se debe ajustar. Revisa por separado la posición y el sentido final de la flecha. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué cambio corrige el problema con una sola modificación?",
+      "options": [
+        "Pasar de tres a cuatro repeticiones.",
+        "Reducir cada avance a una casilla.",
+        "Quitar el giro de la pareja repetida."
+      ],
+      "correct": 0,
+      "explanation": "Se necesita un avance por cada lado. La longitud de los lados y los giros ya son adecuados."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿En qué casilla termina el programa original de tres repeticiones? Escribe letra y número.",
+        "answers": [
+          "A1",
+          "A 1"
+        ],
+        "hint": "Sigue el tercer lado desde C1 hacia la izquierda.",
+        "explanation": "Al avanzar dos desde C1 hacia la izquierda se llega a A1."
+      },
+      {
+        "q": "¿Cuántos espacios se recorren en total al cerrar el cuadrado?",
+        "options": [
+          "Seis espacios.",
+          "Cuatro espacios.",
+          "Ocho espacios."
+        ],
+        "correct": 2,
+        "explanation": "Cuatro lados de dos espacios suman ocho. Los giros se hacen en el lugar.",
+        "type": "choice",
+        "hint": "Cuenta únicamente la longitud de los avances."
+      }
+    ],
+    "diagram": {
+      "title": "Corregir una repetición",
+      "items": [
+        {
+          "label": "Meta",
+          "detail": "Cuatro lados iguales"
+        },
+        {
+          "label": "Intento",
+          "detail": "Tres lados dibujados"
+        },
+        {
+          "label": "Ajuste",
+          "detail": "Repetir cuatro veces"
+        }
+      ]
+    },
+    "iconos": [
+      "📐",
+      "🔁",
+      "🔲"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Scratch Wiki · Bloque repetir (en inglés)",
+        "url": "https://en.scratch-wiki.info/wiki/Repeat_()_(block)"
+      },
+      {
+        "name": "Scratch Wiki · Bloques de movimiento (en inglés)",
+        "url": "https://en.scratch-wiki.info/wiki/Motion_Blocks"
+      },
+      {
+        "name": "Blockly Games · Laberinto",
+        "url": "https://blockly.games/maze?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g04trd19",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Probar y corregir las secuencias",
+    "title": "Una decisión al encontrar una estrella",
+    "fig": "tic4 19",
+    "intro": "En una fila de cinco casillas, solo la 3 tiene una estrella. Una ficha pregunta «¿Hay estrella aquí?». Si la respuesta es sí, dice «Hallé». Si la respuesta es no, dice «Sigo». Practica con tarjetas.",
+    "sections": [
+      {
+        "title": "Una condición",
+        "text": "Como ampliación, usamos una pregunta cuya respuesta puede ser sí o no. Esa pregunta recibe el nombre de condición. «Aquí» identifica la casilla donde está la ficha al comprobarla."
+      },
+      {
+        "title": "Dos caminos posibles",
+        "text": "En cada prueba se elige solo la respuesta correspondiente. En este programa decir «Sigo» muestra una palabra. Para hacer que la ficha se desplace, se necesitaría además un bloque de avance."
+      }
+    ],
+    "problem": "¿Qué dice la ficha si primero haces una prueba en 2 y luego otra en 3?",
+    "steps": [
+      "En la casilla 2 comprueba si hay estrella.",
+      "Selecciona la respuesta que corresponde a una casilla vacía.",
+      "Coloca la ficha en 3 para otra prueba y vuelve a evaluar la pregunta."
+    ],
+    "answer": "En 2 dice «Sigo». En 3 dice «Hallé», porque ahora sí está sobre la estrella.",
+    "research": "Dibuja una fila nueva con estrellas en 1 y 4. Sin mover la ficha durante cada prueba, comprueba qué diría en las posiciones 1, 2 y 4.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Propón un tablero de cinco casillas con dos marcas. Dame varias posiciones y pídeme elegir la respuesta de un bloque «si ocurre, si no ocurre». Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "Si la ficha comienza en 4 y la única estrella está en 3, ¿qué hace?",
+      "options": [
+        "Dice «Hallé» por estar cerca de 3.",
+        "Dice «Sigo» y avanza automáticamente a 5.",
+        "Dice «Sigo» y permanece en 4."
+      ],
+      "correct": 2,
+      "explanation": "La condición se comprueba solo en 4 y las dos respuestas del ejemplo son mensajes."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué palabra dice la ficha cuando está en la misma casilla que la estrella?",
+        "answers": [
+          "Hallé",
+          "Halle"
+        ],
+        "hint": "Busca el mensaje previsto para una respuesta afirmativa.",
+        "explanation": "Al cumplirse la condición se ejecuta el mensaje «Hallé»."
+      },
+      {
+        "q": "¿Para qué conviene probar una casilla vacía y otra con estrella?",
+        "options": [
+          "Para comprobar los dos caminos de la decisión.",
+          "Para ejecutar los dos mensajes juntos en la misma prueba.",
+          "Para cambiar de sitio la estrella durante cada pregunta."
+        ],
+        "correct": 0,
+        "explanation": "Un caso con respuesta sí y otro con respuesta no permiten verificar ambas salidas.",
+        "type": "choice",
+        "hint": "Piensa en cuántas respuestas posibles tiene la pregunta."
+      }
+    ],
+    "diagram": {
+      "title": "Una condición sencilla",
+      "items": [
+        {
+          "label": "Pregunta",
+          "detail": "¿Hay estrella aquí?"
+        },
+        {
+          "label": "Sí",
+          "detail": "Dice Hallé"
+        },
+        {
+          "label": "No",
+          "detail": "Dice Sigo"
+        }
+      ]
+    },
+    "iconos": [
+      "⭐",
+      "💬",
+      "🧭"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Scratch Wiki · Bloque si/si no (en inglés)",
+        "url": "https://en.scratch-wiki.info/wiki/If_()_Then,_Else_(block)"
+      },
+      {
+        "name": "Blockly Games · Laberinto",
+        "url": "https://blockly.games/maze?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g04trd20",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Probar y corregir las secuencias",
+    "title": "La estrella se revisó demasiado pronto",
+    "fig": "tic4 20",
+    "intro": "Ampliación de la simulación con decisiones. Una ficha comienza en 1 y hay una estrella en 3. El programa revisa si hay estrella y después avanza 2. Termina en la estrella sin decir «Hallé».",
+    "sections": [
+      {
+        "title": "La pregunta ocurre en un momento",
+        "text": "La condición se comprueba cuando se llega a su bloque. Si se revisa en 1, el resultado es no. Moverse después no hace que una pregunta anterior vuelva a ejecutarse."
+      },
+      {
+        "title": "Reordenar para corregir",
+        "text": "Para comprobar el lugar de llegada, primero hay que avanzar. Después se hace la pregunta con el mensaje unido a ella. Mantén el número de pasos y la posición de la estrella para comparar."
+      }
+    ],
+    "problem": "¿Cómo corregirías el programa sin añadir más revisiones ni cambiar la meta?",
+    "steps": [
+      "Identifica dónde se hace la comprobación original.",
+      "Coloca Avanzar 2 después de Ir a 1 y antes de la pregunta.",
+      "Sigue el programa desde el inicio y comprueba la posición al preguntar."
+    ],
+    "answer": "La ficha va a 1, avanza 2 hasta 3 y allí comprueba la estrella. Ahora dice «Hallé».",
+    "research": "Usa tarjetas separadas para inicio, avance y comprobación. Cambia solo el orden de las últimas dos y anota el lugar donde se hace la pregunta en cada versión.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Crea una ruta que compruebe un símbolo demasiado pronto. Pídeme detectar en qué casilla pregunta y corregir el orden sin modificar la distancia. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Por qué falta el mensaje en el intento inicial?",
+      "options": [
+        "La única comprobación se hace antes de llegar a la estrella.",
+        "La ficha termina dos lugares después de la estrella.",
+        "Falta añadir una segunda estrella en la meta."
+      ],
+      "correct": 0,
+      "explanation": "La ficha llega a 3, pero ya había comprobado la condición en la casilla 1."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿En qué casilla se evalúa la condición tras la corrección? Escribe el número.",
+        "answers": [
+          "3"
+        ],
+        "hint": "Primero se avanza dos desde 1.",
+        "explanation": "La revisión ocurre al llegar a la casilla 3."
+      },
+      {
+        "q": "Si la estrella cambia a 4 y se conserva la versión corregida, ¿qué sucede?",
+        "options": [
+          "Llega a 4 porque la pregunta mueve la ficha.",
+          "Llega a 3 y no dice «Hallé».",
+          "Encuentra la estrella en cualquier casilla de la fila."
+        ],
+        "correct": 1,
+        "explanation": "La ficha sigue avanzando dos desde 1. Solo comprueba el lugar al que llega.",
+        "type": "choice",
+        "hint": "Mover la estrella no altera el bloque Avanzar."
+      }
+    ],
+    "diagram": {
+      "title": "El orden de la prueba",
+      "items": [
+        {
+          "label": "Partida",
+          "detail": "La ficha está en 1"
+        },
+        {
+          "label": "Meta",
+          "detail": "La estrella está en 3"
+        },
+        {
+          "label": "Revisión",
+          "detail": "Preguntar al llegar"
+        }
+      ]
+    },
+    "iconos": [
+      "🟢",
+      "⭐",
+      "🔍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Scratch Wiki · Bloque si/si no (en inglés)",
+        "url": "https://en.scratch-wiki.info/wiki/If_()_Then,_Else_(block)"
+      },
+      {
+        "name": "Scratch Wiki · Bloques de movimiento (en inglés)",
+        "url": "https://en.scratch-wiki.info/wiki/Motion_Blocks"
+      }
+    ]
+  },
+  {
+    "id": "g04trd21",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Probar y corregir las secuencias",
+    "title": "¿Qué queda dentro de Repetir?",
+    "fig": "tic4 21",
+    "intro": "Prepara cinco casillas vacías y empieza en la 1. La meta es pintar las casillas 2, 3 y 4. En la figura, Avanzar 1 y Pintar están juntos dentro de Repetir 3 veces.",
+    "sections": [
+      {
+        "title": "Dos acciones en cada vuelta",
+        "text": "El borde del bloque indica qué instrucciones se repiten. En la primera vuelta se avanza a 2 y se pinta esa casilla. La siguiente vuelta comienza donde terminó la anterior."
+      },
+      {
+        "title": "Una instrucción fuera",
+        "text": "Si Pintar se coloca después de terminar todas las repeticiones, la ficha hace tres avances y pinta una sola vez al final. En ambos programas llega a 4, aunque las marcas son diferentes."
+      }
+    ],
+    "problem": "Un programa termina en 4 y deja pintada únicamente esa casilla. ¿Cómo lo ajustas para obtener las tres marcas?",
+    "steps": [
+      "Confirma que los tres avances ya llevan a la posición correcta.",
+      "Incluye Pintar dentro del bloque repetido, justo después del avance.",
+      "Comprueba las marcas después de cada vuelta."
+    ],
+    "answer": "La pareja Avanzar 1 y Pintar se realiza tres veces. Aparecen las marcas de 2, 3 y 4.",
+    "research": "Usa tres tarjetas como marcas de pintura. Prueba primero Pintar y luego Avanzar 1 dentro de cada vuelta. Compara las casillas pintadas con las de la figura.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Plantea dos programas que llegan al mismo sitio y dejan marcas diferentes. Pídeme señalar qué instrucciones se repiten y cómo cambia el dibujo. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué ocurre si Pintar queda fuera y después del bloque repetido?",
+      "options": [
+        "Quedan marcadas las casillas 2, 3 y 4.",
+        "Solo queda marcada la casilla 4.",
+        "Solo queda marcada la casilla 1."
+      ],
+      "correct": 1,
+      "explanation": "Se hacen los tres avances antes de ejecutar una única vez Pintar."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas veces se ejecuta Pintar en el programa de la figura?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Está dentro de la pareja de instrucciones que se repite.",
+        "explanation": "Cada una de las tres vueltas termina con una marca."
+      },
+      {
+        "q": "¿Qué queda pintado si en cada vuelta se pinta primero y luego se avanza una casilla desde la posición actual?",
+        "options": [
+          "Las casillas 2, 3 y 4.",
+          "Las casillas 3, 4 y 5.",
+          "Las casillas 1, 2 y 3."
+        ],
+        "correct": 2,
+        "explanation": "La primera marca se hace en la salida, la 1. Tras la última marca se avanza de 3 a 4.",
+        "type": "choice",
+        "hint": "Ubica la primera marca antes de mover la ficha."
+      }
+    ],
+    "diagram": {
+      "title": "Dos bloques que trabajan juntos",
+      "items": [
+        {
+          "label": "Pareja",
+          "detail": "Avanzar y pintar"
+        },
+        {
+          "label": "Tres vueltas",
+          "detail": "Una marca por vuelta"
+        },
+        {
+          "label": "Resultado",
+          "detail": "Quedan pintadas 2, 3 y 4"
+        }
+      ]
+    },
+    "iconos": [
+      "🧩",
+      "🖌️",
+      "🟨"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Scratch Wiki · Bloque repetir (en inglés)",
+        "url": "https://en.scratch-wiki.info/wiki/Repeat_()_(block)"
+      },
+      {
+        "name": "Scratch Wiki · Bloques de movimiento (en inglés)",
+        "url": "https://en.scratch-wiki.info/wiki/Motion_Blocks"
+      }
+    ]
+  },
+  {
+    "id": "g04trd22",
+    "grade": 4,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Probar y corregir las secuencias",
+    "title": "Una meta, dos lugares de partida",
+    "fig": "tic4 22",
+    "intro": "En una fila de seis casillas, la meta queda siempre en 4. El mismo bloque Avanzar 2 se prueba desde la casilla 1 y después desde la 2. Predice si funciona en los dos casos.",
+    "sections": [
+      {
+        "title": "Una prueba por inicio",
+        "text": "Anota el inicio, lo que esperas y lo que sucede. Reinicia la ficha antes de la segunda prueba. Así puedes atribuir la diferencia a la posición de salida."
+      },
+      {
+        "title": "Distancia o destino",
+        "text": "Avanzar 2 recorre una distancia desde el lugar actual. En el tablero de papel también existe el bloque Ir a 4, que coloca directamente la ficha en el destino indicado. Sirve si solo interesa llegar a esa casilla."
+      }
+    ],
+    "problem": "¿Qué bloque escogerías para llegar a 4 desde las dos salidas si no se exige recorrer cada lugar intermedio?",
+    "steps": [
+      "En la prueba A suma 2 al inicio 1 y compara con 4.",
+      "En la prueba B vuelve a empezar en 2 y suma 2.",
+      "Ensaya Ir a 4 en cada salida y contrasta ambos resultados."
+    ],
+    "answer": "Avanzar 2 termina en 3 o en 4 según el comienzo. Ir a 4 termina en la meta en ambas pruebas.",
+    "research": "Añade una tercera salida en 3. Registra el resultado de Avanzar 2 y el de Ir a 4. Explica cuándo elegirías cada instrucción.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Prepara tres inicios distintos y una meta fija en una fila. Pídeme contrastar un bloque que avanza una distancia con otro que va a un destino y proponer una prueba nueva. Usa únicamente datos inventados y bloques en castellano. Simula en papel sin cuentas, internet ni archivos reales. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Por qué la prueba B por sí sola no descubre el problema?",
+      "options": [
+        "Desde 2, avanzar 2 termina en 3.",
+        "Desde 2, avanzar 2 sí alcanza la meta.",
+        "La meta cambia cada vez que se hace una prueba."
+      ],
+      "correct": 1,
+      "explanation": "La instrucción funciona en B. Hace falta probar otro comienzo para descubrir que la llegada depende del inicio."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿En qué casilla acaba la prueba A al avanzar dos desde 1? Escribe el número.",
+        "answers": [
+          "3"
+        ],
+        "hint": "Cuenta dos espacios hacia la derecha sin contar el inicio.",
+        "explanation": "Desde 1 pasa por 2 y llega a 3."
+      },
+      {
+        "q": "¿Cuándo sería más apropiado usar Avanzar 2?",
+        "options": [
+          "Cuando interesa recorrer dos espacios desde la posición actual.",
+          "Cuando se exige terminar siempre en 4 desde cualquier inicio.",
+          "Cuando se desea colocar la ficha en 4 sin usar su posición inicial."
+        ],
+        "correct": 0,
+        "explanation": "Avanzar 2 describe una distancia relativa. Ir a 4 fija un destino.",
+        "type": "choice",
+        "hint": "Distingue cuántos pasos dar de dónde terminar."
+      }
+    ],
+    "diagram": {
+      "title": "Comparación de pruebas",
+      "items": [
+        {
+          "label": "Meta",
+          "detail": "Llegar a 4"
+        },
+        {
+          "label": "Salida variable",
+          "detail": "Probar desde 1 y desde 2"
+        },
+        {
+          "label": "Registro",
+          "detail": "Comparar ambas llegadas"
+        }
+      ]
+    },
+    "iconos": [
+      "🏁",
+      "🧪",
+      "📋"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+      },
+      {
+        "name": "Scratch Wiki · Bloques de movimiento (en inglés)",
+        "url": "https://en.scratch-wiki.info/wiki/Motion_Blocks"
+      },
+      {
+        "name": "Blockly Games · Laberinto",
+        "url": "https://blockly.games/maze?lang=es"
+      }
+    ]
+  }
+]

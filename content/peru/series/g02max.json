@@ -1,0 +1,1653 @@
+[
+ {
+  "id": "g02max01",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Cálculo mental y comparación",
+  "title": "Los turnos hasta el vigésimo",
+  "intro": "Un número ordinal indica el lugar de alguien en una fila. Decimoquinto es el puesto 15 y vigésimo es el puesto 20.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "El primer puesto se cuenta desde el inicio de la fila. Si sabes el lugar que te toca, puedes contar cuántas personas van antes de ti."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "En la actuación escolar, Elsa es la decimosexta en participar. ¿Cuántas niñas y niños actúan antes que ella?"
+   }
+  ],
+  "problem": "En la actuación escolar, Elsa es la decimosexta en participar. ¿Cuántas niñas y niños actúan antes que ella?",
+  "steps": [
+   "Marca 16 lugares en una fila. Escribe E en el lugar 16.",
+   "Todos los turnos del 1 al 15 ocurren antes del de Elsa. Resta 16 − 1."
+  ],
+  "answer": "Antes que ella actúan 15 personas.",
+  "quiz": {
+   "q": "¿Qué tarjeta corresponde al vigésimo lugar?",
+   "options": [
+    "12.º",
+    "20.º",
+    "2.º"
+   ],
+   "correct": 1,
+   "explanation": "Vigésimo nombra al puesto 20. El puesto 12 es el duodécimo.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Luis pasa en el puesto 19. ¿Cuántas personas pasan antes?",
+    "answers": [
+     "18"
+    ],
+    "explanation": "Del 1 al 18 hay dieciocho turnos antes del suyo.",
+    "hint": "No cuentes el turno de Luis."
+   },
+   {
+    "q": "¿Quién pasa después de la persona decimotercera?",
+    "options": [
+     "La vigésima",
+     "La decimocuarta",
+     "La duodécima"
+    ],
+    "correct": 1,
+    "explanation": "Después del puesto 13 viene el 14. Al avanzar un lugar, sumas uno.",
+    "type": "choice"
+   }
+  ],
+  "research": "Haz veinte tarjetas de papel. Ordena las cinco últimas y di en voz alta el lugar de cada una.",
+  "diagram": {
+   "title": "Cálculo mental y comparación",
+   "items": [
+    {
+     "label": "Primero",
+     "detail": "Inicio de la fila"
+    },
+    {
+     "label": "Turno 15",
+     "detail": "Decimoquinto"
+    },
+    {
+     "label": "Turno 20",
+     "detail": "Vigésimo"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Los turnos hasta el vigésimo» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. En la actuación escolar, Elsa es la decimosexta en participar. ¿Cuántas niñas y niños actúan antes que ella? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre cálculo mental y comparación.",
+  "iconos": [
+   "🚶",
+   "🎟️",
+   "🏁"
+  ]
+ },
+ {
+  "id": "g02max02",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Cálculo mental y comparación",
+  "title": "El tablero del 1 al 100",
+  "intro": "En un tablero del cien hay diez números por fila. Al bajar una casilla por la misma columna, el número aumenta en diez.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "En cambio, al subir una casilla quitas diez. En la misma fila, el de la derecha es uno más si no sales del tablero."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "Empieza en 34, baja una casilla y luego avanza a la derecha una casilla. ¿Dónde terminas?"
+   }
+  ],
+  "problem": "Empieza en 34, baja una casilla y luego avanza a la derecha una casilla. ¿Dónde terminas?",
+  "steps": [
+   "Al bajar mantienes las unidades y aumentas una decena. Llegas al 44.",
+   "A la derecha del 44 está el 45. Comprueba restando 1 y luego 10 para volver al inicio."
+  ],
+  "answer": "El recorrido termina en 45.",
+  "quiz": {
+   "q": "¿Qué número está justo debajo del 57?",
+   "options": [
+    "67",
+    "47",
+    "58"
+   ],
+   "correct": 0,
+   "explanation": "Cada fila contiene diez casillas. Bajar una fila suma diez a 57.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Empiezas en 62 y subes dos filas. ¿A qué casilla llegas?",
+    "answers": [
+     "42"
+    ],
+    "explanation": "Primero 62 − 10 = 52. Después 52 − 10 = 42.",
+    "hint": "Subir una fila quita una decena."
+   },
+   {
+    "q": "Estás en 25. ¿Cómo llegas al 36 en dos movimientos?",
+    "options": [
+     "Bajo dos veces",
+     "Bajo y voy a la derecha",
+     "Subo y voy a la derecha"
+    ],
+    "correct": 1,
+    "explanation": "25 + 10 = 35. Una casilla a la derecha da 36.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja las filas del 21 al 50 en diez columnas. Elige un inicio y escribe instrucciones para llegar a 38.",
+  "diagram": {
+   "title": "Cálculo mental y comparación",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "Casilla 34"
+    },
+    {
+     "label": "Bajo una fila",
+     "detail": "34 + 10 = 44"
+    },
+    {
+     "label": "Voy a la derecha",
+     "detail": "44 + 1 = 45"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «El tablero del 1 al 100» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. Empieza en 34, baja una casilla y luego avanza a la derecha una casilla. ¿Dónde terminas? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre cálculo mental y comparación.",
+  "iconos": [
+   "🔢",
+   "⬇️",
+   "➡️"
+  ]
+ },
+ {
+  "id": "g02max03",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Cálculo mental y comparación",
+  "title": "El cero en las decenas completas",
+  "intro": "Los números como 20, 40 y 90 terminan en cero. Hay grupos completos de diez y ninguna unidad suelta.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "El cero ocupa la columna de unidades. Si quitas el cero de 60, las seis decenas pasan a leerse como seis unidades."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "Tienes seis bolsas con diez canicas en cada una. No hay canicas fuera. ¿Por qué anotas 60 y no 6?"
+   }
+  ],
+  "problem": "Tienes seis bolsas con diez canicas en cada una. No hay canicas fuera. ¿Por qué anotas 60 y no 6?",
+  "steps": [
+   "Cuenta de diez en diez hasta llegar a la sexta bolsa. Obtienes 10, 20, 30, 40, 50, 60.",
+   "En decenas anotas 6. En unidades, 0. El cero muestra que todas quedaron agrupadas."
+  ],
+  "answer": "Hay 60 canicas.",
+  "quiz": {
+   "q": "¿Qué representa el 8 en 80?",
+   "options": [
+    "Ocho decenas",
+    "Ocho unidades sueltas",
+    "Ocho centenas"
+   ],
+   "correct": 0,
+   "explanation": "El 8 ocupa el lugar de las decenas. El cero muestra que no hay unidades sueltas.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas decenas completas forman 90?",
+    "answers": [
+     "9"
+    ],
+    "explanation": "Nueve grupos de 10 hacen 90.",
+    "hint": "Lee la cifra de la izquierda."
+   },
+   {
+    "q": "¿Qué cantidad tiene solo grupos completos de diez?",
+    "options": [
+     "71",
+     "17",
+     "70"
+    ],
+    "correct": 2,
+    "explanation": "El 70 termina en cero. En 17 y 71 sobra al menos una unidad al agrupar de diez en diez.",
+    "type": "choice"
+   }
+  ],
+  "research": "Agrupa 30 objetos pequeños con una persona adulta. Añade uno y registra qué cifra cambió.",
+  "diagram": {
+   "title": "Cálculo mental y comparación",
+   "items": [
+    {
+     "label": "Paquetes",
+     "detail": "6 de diez"
+    },
+    {
+     "label": "Sueltas",
+     "detail": "0 unidades"
+    },
+    {
+     "label": "Registro",
+     "detail": "60 canicas"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «El cero en las decenas completas» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. Tienes seis bolsas con diez canicas en cada una. No hay canicas fuera. ¿Por qué anotas 60 y no 6? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre cálculo mental y comparación.",
+  "iconos": [
+   "📦",
+   "🟢",
+   "🔢"
+  ],
+  "fig": "base 60"
+ },
+ {
+  "id": "g02max04",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Cálculo mental y comparación",
+  "title": "La misma cantidad de distintas formas",
+  "intro": "Una decena también puede verse como diez unidades. Esto permite registrar un número de varias maneras sin cambiar el total.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "Si desatas un grupo de diez, tendrás una decena menos y diez unidades sueltas más. El cambio es útil para calcular."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "¿Son iguales 4 grupos de diez y 3 unidades que 3 grupos de diez y 13 unidades?"
+   }
+  ],
+  "problem": "¿Son iguales 4 grupos de diez y 3 unidades que 3 grupos de diez y 13 unidades?",
+  "steps": [
+   "La primera colección suma 40 + 3 = 43.",
+   "En la segunda hay 30 + 13. Descompón 13 en 10 y 3, y vuelve a reunir 30 + 10 + 3."
+  ],
+  "answer": "Ambas colecciones tienen 43.",
+  "quiz": {
+   "q": "¿Qué cantidad es igual a 5 decenas y 2 unidades?",
+   "options": [
+    "5 decenas y 12 unidades",
+    "4 decenas y 12 unidades",
+    "3 decenas y 12 unidades"
+   ],
+   "correct": 1,
+   "explanation": "Cambiar una decena deja cuatro grupos completos y agrega diez a las dos sueltas.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Representa 67 con 5 decenas completas. ¿Cuántas unidades sueltas faltan?",
+    "answers": [
+     "17"
+    ],
+    "explanation": "Cinco decenas son 50. Desde 50 hasta 67 hay 17 unidades.",
+    "hint": "Resta el valor de cinco decenas."
+   },
+   {
+    "q": "¿Se puede escribir 36 como 2 decenas y 16 unidades?",
+    "options": [
+     "Sí, porque 20 + 6 = 36",
+     "No, porque 2 + 16 = 18",
+     "Sí, porque 20 + 16 = 36"
+    ],
+    "correct": 2,
+    "explanation": "La palabra decena obliga a contar cada grupo como diez. Dos grupos suman 20 y las 16 unidades completan 36.",
+    "type": "choice"
+   }
+  ],
+  "research": "Representa 51 con dibujos de grupos y puntos de dos formas. Muestra dónde están las mismas diez unidades en cada dibujo.",
+  "diagram": {
+   "title": "Cálculo mental y comparación",
+   "items": [
+    {
+     "label": "Al inicio",
+     "detail": "4 decenas y 3"
+    },
+    {
+     "label": "Un canje",
+     "detail": "10 unidades"
+    },
+    {
+     "label": "Al final",
+     "detail": "3 decenas y 13"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «La misma cantidad de distintas formas» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. ¿Son iguales 4 grupos de diez y 3 unidades que 3 grupos de diez y 13 unidades? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre cálculo mental y comparación.",
+  "iconos": [
+   "📦",
+   "🔁",
+   "🧮"
+  ],
+  "fig": "base 43"
+ },
+ {
+  "id": "g02max05",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Cálculo mental y comparación",
+  "title": "Comparar cuánto más y cuánto menos",
+  "intro": "La diferencia indica cuánto separa dos cantidades. El mismo resultado responde cuánto más tiene una persona y cuánto menos tiene la otra.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "Alinea las colecciones desde el mismo inicio. La parte sin pareja muestra la diferencia."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "El aula A reunió 32 libros y el aula B reunió 25. ¿Cuántos libros más reunió A?"
+   }
+  ],
+  "problem": "El aula A reunió 32 libros y el aula B reunió 25. ¿Cuántos libros más reunió A?",
+  "steps": [
+   "Representa ambos totales en barras. Quita de 32 el tramo igual a los 25 de B.",
+   "Cuenta desde 25 hasta 30, son 5. De 30 a 32, otros 2. Junta 5 + 2."
+  ],
+  "answer": "A reunió 7 libros más. B reunió 7 menos que A.",
+  "quiz": {
+   "q": "Una clase tiene 28 estudiantes y otra 24. ¿Qué cálculo compara sus cantidades?",
+   "options": [
+    "28 − 4",
+    "28 + 24",
+    "28 − 24"
+   ],
+   "correct": 2,
+   "explanation": "Al quitar el tramo común quedan cuatro estudiantes de diferencia.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En el recreo hay 46 pelotas rojas y 38 azules. ¿Cuántas azules hay de menos?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "Desde 38 hasta 40 hay 2 y desde 40 hasta 46 hay 6. La diferencia es 8.",
+    "hint": "Busca cuánto falta para igualar las cantidades."
+   },
+   {
+    "q": "A tiene 18 y B tiene 11. ¿Qué oración es verdadera?",
+    "options": [
+     "B tiene 7 menos que A",
+     "B tiene 7 más que A",
+     "A tiene 29 más que B"
+    ],
+    "correct": 0,
+    "explanation": "18 − 11 = 7. Como B tiene menos, la diferencia describe lo que le falta para igualar a A.",
+    "type": "choice"
+   }
+  ],
+  "research": "Cuenta dos colecciones distintas. Escribe una frase con «más que» y otra con «menos que» sobre la misma diferencia.",
+  "diagram": {
+   "title": "Cálculo mental y comparación",
+   "items": [
+    {
+     "label": "Aula A",
+     "detail": "32 libros"
+    },
+    {
+     "label": "Aula B",
+     "detail": "25 libros"
+    },
+    {
+     "label": "Diferencia",
+     "detail": "7 libros"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Comparar cuánto más y cuánto menos» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. El aula A reunió 32 libros y el aula B reunió 25. ¿Cuántos libros más reunió A? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre cálculo mental y comparación.",
+  "iconos": [
+   "📗",
+   "📘",
+   "↔️"
+  ],
+  "fig": "segment 32 25"
+ },
+ {
+  "id": "g02max06",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Cálculo mental y comparación",
+  "title": "Sumar para resolver una resta",
+  "intro": "Podemos averiguar una diferencia sin quitar objetos de uno en uno. Se parte de la cantidad menor y se suman saltos hasta llegar a la mayor.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "Primero elige un número amigo, como una decena completa. Registra cada salto para no perderlo. La suma de los saltos es lo que faltaba."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "En una carrera de lectura se proponen 52 páginas. Ya leíste 38. ¿Cuántas te faltan?"
+   }
+  ],
+  "problem": "En una carrera de lectura se proponen 52 páginas. Ya leíste 38. ¿Cuántas te faltan?",
+  "steps": [
+   "Quieres resolver 52 − 38. Desde 38 suma 2 para llegar a 40. Ahora hay 12 pasos más hasta 52.",
+   "Suma tus saltos, 2 + 12 = 14. Comprueba que 38 + 14 = 52."
+  ],
+  "answer": "Te faltan 14 páginas.",
+  "quiz": {
+   "q": "Para calcular 63 − 48, ¿cuánto sumas primero a 48 para llegar a 50?",
+   "options": [
+    "2",
+    "3",
+    "12"
+   ],
+   "correct": 0,
+   "explanation": "Cuarenta y ocho y dos completan cinco decenas. Después sumarás 13 para llegar al 63.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Tienes 29 de las 45 figuras de un álbum. ¿Cuántas te faltan?",
+    "answers": [
+     "16"
+    ],
+    "explanation": "De 29 a 30 hay 1 y de 30 a 45 faltan 15. Los saltos suman 16.",
+    "hint": "Completa primero tres decenas."
+   },
+   {
+    "q": "¿Con qué suma compruebas 74 − 58 = 16?",
+    "options": [
+     "74 + 16 = 90",
+     "58 + 16 = 74",
+     "58 + 6 = 64"
+    ],
+    "correct": 1,
+    "explanation": "Empieza con 58 y añade la diferencia. Si llegas a 74, la resta está bien hecha.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja una recta desde 27 hasta 41. Marca un salto hasta 30 y otro hasta 41. Suma lo que avanzaste y comprueba con una resta.",
+  "diagram": {
+   "title": "Cálculo mental y comparación",
+   "items": [
+    {
+     "label": "Parto de 38",
+     "detail": "Busco llegar a 52"
+    },
+    {
+     "label": "Completo 40",
+     "detail": "Avanzo 2"
+    },
+    {
+     "label": "Alcanzo 52",
+     "detail": "Avanzo otros 12"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Sumar para resolver una resta» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. En una carrera de lectura se proponen 52 páginas. Ya leíste 38. ¿Cuántas te faltan? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre cálculo mental y comparación.",
+  "iconos": [
+   "🟢",
+   "⏩",
+   "🏁"
+  ]
+ },
+ {
+  "id": "g02max07",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Cálculo mental y comparación",
+  "title": "Sumar decenas con una suma conocida",
+  "intro": "Saber que 4 + 3 = 7 ayuda a resolver 40 + 30. Las mismas cifras ahora indican grupos de diez.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "Nombra siempre la unidad que cuentas. Siete decenas equivalen a setenta unidades."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "En un puesto hay 40 choclos amarillos y 30 blancos. ¿Cuántos choclos hay?"
+   }
+  ],
+  "problem": "En un puesto hay 40 choclos amarillos y 30 blancos. ¿Cuántos choclos hay?",
+  "steps": [
+   "Lee las cantidades como cuatro grupos de diez y tres grupos de diez.",
+   "Suma los grupos. 4 + 3 = 7. Convierte los siete grupos de diez en unidades."
+  ],
+  "answer": "Hay 70 choclos.",
+  "quiz": {
+   "q": "¿Qué suma ayuda a calcular 20 + 60?",
+   "options": [
+    "2 + 6",
+    "2 + 60",
+    "20 + 6"
+   ],
+   "correct": 0,
+   "explanation": "Las dos cantidades son decenas completas. Cuenta esas decenas con 2 + 6.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Calcula 50 + 40.",
+    "answers": [
+     "90"
+    ],
+    "explanation": "Cinco decenas más cuatro decenas son nueve decenas, es decir 90.",
+    "hint": "Suma primero 5 y 4."
+   },
+   {
+    "q": "¿Por qué 30 + 2 no da 50?",
+    "options": [
+     "Las unidades se borran",
+     "El 2 indica unidades",
+     "El 2 indica decenas"
+    ],
+    "correct": 1,
+    "explanation": "Agregas solo dos unidades a las tres decenas. El resultado es 32.",
+    "type": "choice"
+   }
+  ],
+  "research": "Crea otras tres parejas de sumas, una de unidades y otra de decenas. Explica qué representa cada cifra.",
+  "diagram": {
+   "title": "Cálculo mental y comparación",
+   "items": [
+    {
+     "label": "Cuatro decenas",
+     "detail": "40"
+    },
+    {
+     "label": "Tres decenas",
+     "detail": "30"
+    },
+    {
+     "label": "Juntas",
+     "detail": "70"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Sumar decenas con una suma conocida» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. En un puesto hay 40 choclos amarillos y 30 blancos. ¿Cuántos choclos hay? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre cálculo mental y comparación.",
+  "iconos": [
+   "📦",
+   "📦",
+   "🧮"
+  ],
+  "fig": "column 40 30 suma"
+ },
+ {
+  "id": "g02max08",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Cálculo mental y comparación",
+  "title": "Sumar cambiando el orden",
+  "intro": "Cuando juntamos las mismas cantidades, el total se conserva al cambiar el orden de los sumandos. Esta propiedad se llama conmutativa.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "Conviene empezar con la cantidad mayor si vas a seguir contando en voz alta. El orden se puede cambiar en la suma."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "Sofía tiene 3 estampas y su primo 27. Para hallar el total, ¿conviene empezar desde 3 o desde 27?"
+   }
+  ],
+  "problem": "Sofía tiene 3 estampas y su primo 27. Para hallar el total, ¿conviene empezar desde 3 o desde 27?",
+  "steps": [
+   "Prueba a comenzar con 27. Avanza tres lugares, 28, 29 y 30.",
+   "Al empezar con 3 y avanzar 27 llegarías al mismo 30, pero harías más pasos."
+  ],
+  "answer": "Conviene iniciar en 27 y añadir 3.",
+  "quiz": {
+   "q": "¿Qué suma tiene el mismo resultado que 8 + 43?",
+   "options": [
+    "43 + 8",
+    "43 − 8",
+    "48 + 8"
+   ],
+   "correct": 0,
+   "explanation": "Al cambiar de posición los dos sumandos, la cantidad reunida sigue siendo 51.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Cambia el orden de 6 + 54 y calcula el total.",
+    "answers": [
+     "60"
+    ],
+    "explanation": "54 más 6 completa seis decenas. Por eso 6 + 54 da 60.",
+    "hint": "Empieza a contar desde 54."
+   },
+   {
+    "q": "¿En cuál cálculo conviene usar 72 + 4 para contar menos pasos?",
+    "options": [
+     "7 + 24",
+     "4 + 72",
+     "72 − 4"
+    ],
+    "correct": 1,
+    "explanation": "La primera suma tiene los mismos dos sumandos. Desde 72 avanzas solo cuatro pasos.",
+    "type": "choice"
+   }
+  ],
+  "research": "Forma dos torres con fichas de colores distintos. Cuenta el total una vez empezando por cada torre y compara.",
+  "diagram": {
+   "title": "Cálculo mental y comparación",
+   "items": [
+    {
+     "label": "Primera suma",
+     "detail": "3 + 27"
+    },
+    {
+     "label": "Intercambio",
+     "detail": "27 + 3"
+    },
+    {
+     "label": "Mismo total",
+     "detail": "30"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Sumar cambiando el orden» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. Sofía tiene 3 estampas y su primo 27. Para hallar el total, ¿conviene empezar desde 3 o desde 27? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre cálculo mental y comparación.",
+  "iconos": [
+   "🟡",
+   "🔄",
+   "✅"
+  ]
+ },
+ {
+  "id": "g02max09",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "La semana y el reloj",
+  "title": "Fechas en el calendario mensual",
+  "intro": "Un calendario muestra el orden de los días dentro de un mes. Cada columna corresponde a un día de la semana.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "Desde una fecha, bajar una fila en la misma columna agrega siete días. Hay que mirar en qué día comienza ese mes."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "En un mes que empieza el lunes 1, el aula visita la biblioteca cada lunes. ¿Qué fecha tiene la tercera visita?"
+   }
+  ],
+  "problem": "En un mes que empieza el lunes 1, el aula visita la biblioteca cada lunes. ¿Qué fecha tiene la tercera visita?",
+  "steps": [
+   "La primera visita es el lunes 1. Una semana más tarde sumas siete y llegas al lunes 8.",
+   "Baja otra fila. Al sumar otros siete días a 8 llegas al 15."
+  ],
+  "answer": "La tercera visita será el lunes 15.",
+  "quiz": {
+   "q": "Si el viernes cae el día 5, ¿qué fecha corresponde al siguiente viernes?",
+   "options": [
+    "10",
+    "11",
+    "12"
+   ],
+   "correct": 2,
+   "explanation": "Entre dos viernes seguidos hay siete días. Cinco más siete es doce.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En el mismo mes, una reunión es el 13 y otra siete días después. ¿Qué fecha toca?",
+    "answers": [
+     "20"
+    ],
+    "explanation": "Una semana equivale a 7 días. El 13 más 7 es el día 20.",
+    "hint": "Avanza siete lugares desde el 13."
+   },
+   {
+    "q": "Si el mes comienza un lunes, ¿en qué día cae el 3?",
+    "options": [
+     "Martes",
+     "Miércoles",
+     "Jueves"
+    ],
+    "correct": 1,
+    "explanation": "El 1 es lunes, el 2 martes y el 3 miércoles. Contar el 1 evita avanzar un día de más.",
+    "type": "choice"
+   }
+  ],
+  "research": "Busca un calendario. Marca el primer miércoles y los miércoles que siguen. Compara las diferencias entre sus fechas.",
+  "diagram": {
+   "title": "La semana y el reloj",
+   "items": [
+    {
+     "label": "Día 1",
+     "detail": "Un lunes"
+    },
+    {
+     "label": "Día 8",
+     "detail": "Otro lunes"
+    },
+    {
+     "label": "Día 15",
+     "detail": "Siete días más"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Fechas en el calendario mensual» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. En un mes que empieza el lunes 1, el aula visita la biblioteca cada lunes. ¿Qué fecha tiene la tercera visita? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre la semana y el reloj.",
+  "iconos": [
+   "🗓️",
+   "📅",
+   "📅"
+  ],
+  "fig": "mes 0 30 15"
+ },
+ {
+  "id": "g02max10",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "La semana y el reloj",
+  "title": "El horario de la semana",
+  "intro": "En un horario puedes leer qué actividad toca un día y a una hora. Sigue la columna del día y la fila de la hora hasta su encuentro.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "Si dos actividades ocurren un jueves, la hora permite saber cuál va primero. Si coinciden en hora, revisa también en qué día son."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "Mila tiene Arte el martes a las 9, Lectura el jueves a las 9 y Juegos el jueves a las 10. ¿Qué hace justo después de Lectura según este horario?"
+   }
+  ],
+  "problem": "Mila tiene Arte el martes a las 9, Lectura el jueves a las 9 y Juegos el jueves a las 10. ¿Qué hace justo después de Lectura según este horario?",
+  "steps": [
+   "Localiza el jueves. Mira las dos actividades de ese día, Lectura a las 9 y Juegos a las 10.",
+   "Como las 10 de la mañana viene después de las 9, puedes ordenar las dos actividades."
+  ],
+  "answer": "Después de Lectura toca Juegos.",
+  "quiz": {
+   "q": "El lunes hay Música a las 8 y Ciencia a las 9. ¿Qué viene primero?",
+   "options": [
+    "Ciencia",
+    "Música",
+    "Las dos a la vez"
+   ],
+   "correct": 1,
+   "explanation": "La columna del lunes incluye ambas actividades. Las 8 vienen antes que las 9.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "Una clase es el miércoles y se repite al día siguiente. ¿Qué día se repite?",
+    "answers": [
+     "jueves"
+    ],
+    "explanation": "Después del miércoles viene el jueves.",
+    "hint": "Recorre la semana un día hacia adelante."
+   },
+   {
+    "q": "Sara tiene Arte el lunes a las 10 y el viernes a las 10. ¿Qué cambia?",
+    "options": [
+     "La hora",
+     "La actividad",
+     "El día"
+    ],
+    "correct": 2,
+    "explanation": "Se repiten Arte y las 10. Las columnas corresponden a dos días distintos.",
+    "type": "choice"
+   }
+  ],
+  "research": "Haz un horario de tres días para cuidar una planta. Anota un día, una hora y una tarea en cada casilla.",
+  "diagram": {
+   "title": "La semana y el reloj",
+   "items": [
+    {
+     "label": "Martes, 9",
+     "detail": "Arte"
+    },
+    {
+     "label": "Jueves, 9",
+     "detail": "Lectura"
+    },
+    {
+     "label": "Jueves, 10",
+     "detail": "Juegos"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «El horario de la semana» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. Mila tiene Arte el martes a las 9, Lectura el jueves a las 9 y Juegos el jueves a las 10. ¿Qué hace justo después de Lectura según este horario? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre la semana y el reloj.",
+  "iconos": [
+   "🎨",
+   "📚",
+   "🎲"
+  ]
+ },
+ {
+  "id": "g02max11",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "La semana y el reloj",
+  "title": "De una hora en punto a otra",
+  "intro": "Un reloj da una vuelta con la aguja larga en una hora. Cuando marca la hora en punto, la aguja larga señala el 12.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "Para medir una duración, cuenta los intervalos entre horas. Si partes de las 8 y llegas a las 9, pasó una hora."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "Un taller empieza a las 8 de la mañana y termina a las 10 de la mañana. ¿Cuánto dura?"
+   }
+  ],
+  "problem": "Un taller empieza a las 8 de la mañana y termina a las 10 de la mañana. ¿Cuánto dura?",
+  "steps": [
+   "De las 8 a las 9 transcurre la primera hora.",
+   "De las 9 a las 10 transcurre la segunda. Cuenta esos dos recorridos, sin incluir el inicio como una hora completa."
+  ],
+  "answer": "El taller dura dos horas.",
+  "quiz": {
+   "q": "La lectura empezó a las 9 y acabó a las 11 de la mañana. ¿Cuánto duró?",
+   "options": [
+    "2 horas",
+    "1 hora",
+    "3 horas"
+   ],
+   "correct": 0,
+   "explanation": "Primero de 9 a 10, luego de 10 a 11. Son dos intervalos.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Empiezas una tarea a las 3 de la tarde y dura una hora. ¿Qué número marca la aguja corta al terminar?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "Tras una hora completa la aguja corta avanza de 3 a 4.",
+    "hint": "Avanza una posición alrededor del reloj."
+   },
+   {
+    "q": "Si la aguja corta marca el 6 y la larga el 12, ¿qué hora es?",
+    "options": [
+     "12 y media",
+     "6 en punto",
+     "6 y media"
+    ],
+    "correct": 1,
+    "explanation": "La aguja corta indica las horas. Al apuntar al 12, la larga indica que han pasado cero minutos de esa hora.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja dos relojes que estén separados por tres horas. Comprueba el intervalo contando las horas transcurridas.",
+  "diagram": {
+   "title": "La semana y el reloj",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "8 en punto"
+    },
+    {
+     "label": "Primera hora",
+     "detail": "9 en punto"
+    },
+    {
+     "label": "Final",
+     "detail": "10 en punto"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «De una hora en punto a otra» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. Un taller empieza a las 8 de la mañana y termina a las 10 de la mañana. ¿Cuánto dura? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre la semana y el reloj.",
+  "iconos": [
+   "🕗",
+   "🕘",
+   "🕙"
+  ],
+  "fig": "reloj 10 0"
+ },
+ {
+  "id": "g02max12",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "La semana y el reloj",
+  "title": "La media hora en el reloj",
+  "intro": "Media hora dura treinta minutos. La aguja larga recorre la mitad del reloj y llega al 6 cuando han transcurrido esos minutos.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "En un reloj de agujas, a las cuatro y media la aguja corta ya está a mitad de camino entre el 4 y el 5."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "La lectura inicia a las 4 de la tarde y dura media hora. ¿Qué muestra el reloj al terminar?"
+   }
+  ],
+  "problem": "La lectura inicia a las 4 de la tarde y dura media hora. ¿Qué muestra el reloj al terminar?",
+  "steps": [
+   "La aguja larga parte del 12. Media vuelta después llega al 6.",
+   "La aguja corta se movió desde el 4 hacia el 5 y está entre ambos."
+  ],
+  "answer": "Son las 4 y media. Se escribe 4:30.",
+  "quiz": {
+   "q": "A las ocho y media, ¿qué número señala la aguja larga?",
+   "options": [
+    "8",
+    "12",
+    "6"
+   ],
+   "correct": 2,
+   "explanation": "Cada mitad de vuelta equivale a 30 minutos. El 6 está a media vuelta del 12.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos minutos duran dos medias horas?",
+    "answers": [
+     "60"
+    ],
+    "explanation": "Cada media hora dura 30 minutos. Suma 30 + 30 = 60.",
+    "hint": "Cada mitad dura treinta minutos."
+   },
+   {
+    "q": "Una actividad empieza a las 5:30 y dura media hora. ¿A qué hora termina?",
+    "options": [
+     "6:00",
+     "5:00",
+     "6:30"
+    ],
+    "correct": 0,
+    "explanation": "Desde la media hora hasta la siguiente hora en punto faltan otros 30 minutos.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja un reloj de papel con dos agujas de distinto tamaño. Representa las dos y las dos y media.",
+  "diagram": {
+   "title": "La semana y el reloj",
+   "items": [
+    {
+     "label": "4 en punto",
+     "detail": "Empieza el juego"
+    },
+    {
+     "label": "4 y media",
+     "detail": "30 minutos"
+    },
+    {
+     "label": "5 en punto",
+     "detail": "Dos medias horas"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «La media hora en el reloj» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. La lectura inicia a las 4 de la tarde y dura media hora. ¿Qué muestra el reloj al terminar? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre la semana y el reloj.",
+  "iconos": [
+   "🕓",
+   "🕟",
+   "🕔"
+  ],
+  "fig": "reloj 4 30",
+  "plus": true
+ },
+ {
+  "id": "g02max13",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "La semana y el reloj",
+  "title": "Cuánto falta para una fecha",
+  "intro": "Para saber cuántos días faltan para una fecha futura, cuenta los cambios de día. El punto de partida todavía no es un día transcurrido.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "Si la actividad se extiende durante varios días y se realiza tanto el primero como el último, debes contar ambas fechas."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "Hoy es martes 10 y la feria empieza el viernes 13. ¿Cuántos días faltan?"
+   }
+  ],
+  "problem": "Hoy es martes 10 y la feria empieza el viernes 13. ¿Cuántos días faltan?",
+  "steps": [
+   "Desde el 10 al 11 hay un cambio de día. Del 11 al 12 hay otro.",
+   "Del 12 al 13 ocurre el tercero. También se puede calcular 13 − 10."
+  ],
+  "answer": "Faltan tres días.",
+  "quiz": {
+   "q": "Hoy es 15. ¿Cuántos días faltan para el 20 de este mismo mes?",
+   "options": [
+    "5",
+    "6",
+    "4"
+   ],
+   "correct": 0,
+   "explanation": "Cuenta 16, 17, 18, 19 y 20. En total hay cinco cambios de día.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una feria abre los días 3, 4 y 5. ¿Cuántos días está abierta?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "Hay tres fechas de atención. Esta vez cuenta el día 3 porque la feria abre ese día.",
+    "hint": "Incluye el primer día abierto."
+   },
+   {
+    "q": "Si hoy es jueves, ¿qué día será dentro de dos días?",
+    "options": [
+     "Viernes",
+     "Sábado",
+     "Domingo"
+    ],
+    "correct": 1,
+    "explanation": "El viernes es el primer día que pasa. El sábado es el segundo.",
+    "type": "choice"
+   }
+  ],
+  "research": "Marca en un calendario una actividad cercana. Calcula los días que faltan y comprueba tu cuenta al día siguiente.",
+  "diagram": {
+   "title": "La semana y el reloj",
+   "items": [
+    {
+     "label": "Hoy",
+     "detail": "Día 10"
+    },
+    {
+     "label": "Paso uno",
+     "detail": "Día 11"
+    },
+    {
+     "label": "Feria",
+     "detail": "Día 13"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Cuánto falta para una fecha» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. Hoy es martes 10 y la feria empieza el viernes 13. ¿Cuántos días faltan? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre la semana y el reloj.",
+  "iconos": [
+   "📅",
+   "➡️",
+   "🎪"
+  ],
+  "fig": "mes 0 30 13"
+ },
+ {
+  "id": "g02max14",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Masa, capacidad y dinero",
+  "title": "Medir con una unidad de masa casera",
+  "intro": "Una balanza de dos platos ayuda a comparar masas. Si se equilibra, lo que hay en un plato tiene la misma masa que lo del otro.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "Podemos contar cuántos bloques iguales equilibran un objeto. Para comparar dos registros usamos bloques de la misma masa."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "Una libreta se equilibra con seis bloques y un estuche con nueve bloques del mismo tipo. ¿Cuál tiene mayor masa y por cuánto?"
+   }
+  ],
+  "problem": "Una libreta se equilibra con seis bloques y un estuche con nueve bloques del mismo tipo. ¿Cuál tiene mayor masa y por cuánto?",
+  "steps": [
+   "Las dos medidas usan la misma unidad, un bloque. Nueve bloques tienen más masa que seis.",
+   "Calcula la diferencia con 9 − 6 = 3."
+  ],
+  "answer": "El estuche tiene la masa de tres bloques más que la libreta.",
+  "quiz": {
+   "q": "¿Qué debemos mantener igual al medir con bloques?",
+   "options": [
+    "La masa de cada bloque",
+    "El color de cada objeto",
+    "La forma de los dos objetos"
+   ],
+   "correct": 0,
+   "explanation": "La unidad sirve para comparar solo si cada bloque representa la misma masa.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una bolsa equivale a 8 bloques y otra a 5. ¿Cuántos bloques de diferencia hay?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "La diferencia entre las medidas es 8 − 5 = 3.",
+    "hint": "Quita el valor menor del mayor."
+   },
+   {
+    "q": "Una piedra se equilibra con siete bloques. ¿Qué puedes decir?",
+    "options": [
+     "Tienen la misma masa",
+     "Son del mismo material",
+     "Tienen el mismo tamaño"
+    ],
+    "correct": 0,
+    "explanation": "Una balanza en equilibrio permite comparar masas. Por sí sola no indica tamaño ni composición.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja una balanza equilibrada con un juguete a un lado y cuatro bloques al otro. Dibuja después qué pasaría al retirar un bloque.",
+  "diagram": {
+   "title": "Masa, capacidad y dinero",
+   "items": [
+    {
+     "label": "Comparo",
+     "detail": "La balanza se equilibra"
+    },
+    {
+     "label": "Una libreta",
+     "detail": "6 bloques"
+    },
+    {
+     "label": "Un estuche",
+     "detail": "9 bloques"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Medir con una unidad de masa casera» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. Una libreta se equilibra con seis bloques y un estuche con nueve bloques del mismo tipo. ¿Cuál tiene mayor masa y por cuánto? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre masa, capacidad y dinero.",
+  "iconos": [
+   "⚖️",
+   "🟦",
+   "📒"
+  ]
+ },
+ {
+  "id": "g02max15",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Masa, capacidad y dinero",
+  "title": "Comparar capacidades con vasos",
+  "intro": "La capacidad indica cuánto puede contener un recipiente. Para comparar dos capacidades, cuenta cuántas veces cabe un mismo vaso lleno en cada recipiente.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "La altura del recipiente por sí sola puede engañar. Un recipiente bajo y ancho puede guardar más líquido que uno alto y delgado."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "Una jarra se llena con cinco vasos de agua y otra con tres vasos iguales. ¿Cuántos vasos más caben en la primera?"
+   }
+  ],
+  "problem": "Una jarra se llena con cinco vasos de agua y otra con tres vasos iguales. ¿Cuántos vasos más caben en la primera?",
+  "steps": [
+   "Revisa que el vaso sea el mismo y que se haya llenado hasta la misma marca.",
+   "Cinco vasos son dos más que tres. Resta 5 − 3."
+  ],
+  "answer": "En la primera caben dos vasos más.",
+  "quiz": {
+   "q": "¿Qué sirve para comparar dos botellas?",
+   "options": [
+    "Mirar solo la altura",
+    "Usar la misma taza llena",
+    "Usar tazas de tamaños distintos"
+   ],
+   "correct": 1,
+   "explanation": "Cada taza debe representar la misma cantidad de agua para que el conteo sea comparable.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En dos recipientes caben 4 y 6 vasos completos. ¿Cuántos vasos se necesitan entre los dos?",
+    "answers": [
+     "10"
+    ],
+    "explanation": "Cuatro para uno y seis para el otro. Suma 4 + 6 = 10.",
+    "hint": "Junta las dos cantidades."
+   },
+   {
+    "q": "¿En qué caso no puedes decidir qué jarra tiene mayor capacidad?",
+    "options": [
+     "Cada una se midió con un vaso distinto y desconocido",
+     "Las dos necesitan cuatro vasos de la misma medida",
+     "Una necesita cuatro vasos iguales y otra dos"
+    ],
+    "correct": 0,
+    "explanation": "Al cambiar de unidad sin conocer la equivalencia, el número de vasos ya no basta.",
+    "type": "choice"
+   }
+  ],
+  "research": "Con ayuda adulta y recipientes de plástico, estima cuántos vasitos de agua caben en una taza. Comprueba tu idea y reutiliza el agua.",
+  "diagram": {
+   "title": "Masa, capacidad y dinero",
+   "items": [
+    {
+     "label": "Unidad",
+     "detail": "Un vaso lleno"
+    },
+    {
+     "label": "Primera jarra",
+     "detail": "5 vasos"
+    },
+    {
+     "label": "Segunda jarra",
+     "detail": "3 vasos"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   }
+  ],
+  "prompt": "Enséñame «Comparar capacidades con vasos» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. Una jarra se llena con cinco vasos de agua y otra con tres vasos iguales. ¿Cuántos vasos más caben en la primera? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre masa, capacidad y dinero.",
+  "iconos": [
+   "🫗",
+   "🫙",
+   "🥛"
+  ],
+  "fig": "volume",
+  "plus": true
+ },
+ {
+  "id": "g02max16",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Masa, capacidad y dinero",
+  "title": "Monedas distintas para pagar lo mismo",
+  "intro": "Las monedas pueden tener diferente valor. Para hallar el dinero reunido se suman sus valores en soles.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "Con una moneda de cinco soles pagas lo mismo que con cinco monedas de un sol. El número de monedas cambia aunque el monto sea igual."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "Tito quiere pagar S/ 6 exactos con monedas de S/ 1, S/ 2 o S/ 5. ¿Qué dos opciones puede usar?"
+   }
+  ],
+  "problem": "Tito quiere pagar S/ 6 exactos con monedas de S/ 1, S/ 2 o S/ 5. ¿Qué dos opciones puede usar?",
+  "steps": [
+   "Una manera es tomar una moneda de 5 soles y una de 1 sol. 5 + 1 = 6.",
+   "Otra opción es juntar tres monedas de 2 soles. 2 + 2 + 2 = 6."
+  ],
+  "answer": "Ambas opciones completan S/ 6.",
+  "quiz": {
+   "q": "¿Qué combinación forma S/ 9?",
+   "options": [
+    "2 + 2 + 2",
+    "5 + 1 + 2",
+    "5 + 2 + 2"
+   ],
+   "correct": 2,
+   "explanation": "Suma 5 y 2, obtienes 7. Agrega otros 2 para llegar a 9.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Tienes una moneda de S/ 5, dos de S/ 2 y tres de S/ 1. ¿Cuántos soles tienes?",
+    "answers": [
+     "12"
+    ],
+    "explanation": "Una de cinco vale 5, dos de dos valen 4 y tres de uno valen 3. En total 5 + 4 + 3 = 12.",
+    "hint": "Agrupa las monedas del mismo valor."
+   },
+   {
+    "q": "¿Qué grupo tiene más valor?",
+    "options": [
+     "Cuatro monedas de S/ 2",
+     "Dos monedas de S/ 5",
+     "Seis monedas de S/ 1"
+    ],
+    "correct": 1,
+    "explanation": "Los montos son 10, 8 y 6 soles. La mayor cantidad de piezas no siempre da el mayor valor.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja monedas de práctica. Busca dos maneras de pagar S/ 8 con monedas de 1, 2 y 5 soles.",
+  "diagram": {
+   "title": "Masa, capacidad y dinero",
+   "items": [
+    {
+     "label": "Primera opción",
+     "detail": "5 + 1"
+    },
+    {
+     "label": "Segunda opción",
+     "detail": "2 + 2 + 2"
+    },
+    {
+     "label": "Mismo monto",
+     "detail": "6 soles"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   },
+   {
+    "name": "SBS · Educación financiera",
+    "url": "https://www.sbs.gob.pe/educacion-financiera/"
+   }
+  ],
+  "prompt": "Enséñame «Monedas distintas para pagar lo mismo» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. Tito quiere pagar S/ 6 exactos con monedas de S/ 1, S/ 2 o S/ 5. ¿Qué dos opciones puede usar? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre masa, capacidad y dinero.",
+  "iconos": [
+   "🪙",
+   "🪙",
+   "💰"
+  ]
+ },
+ {
+  "id": "g02max17",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Masa, capacidad y dinero",
+  "title": "¿Me alcanza el dinero?",
+  "intro": "Para decidir si puedes comprar varios artículos, calcula el precio total y compáralo con lo que tienes disponible.",
+  "sections": [
+   {
+    "title": "Para entenderlo",
+    "text": "Si el gasto supera el dinero disponible, la diferencia indica cuánto falta. Si es menor, la diferencia indica cuánto queda."
+   },
+   {
+    "title": "Piensa en este caso",
+    "text": "En la feria escolar hay un cuento a S/ 7 y una revista a S/ 6. Con S/ 10, ¿alcanza para ambos?"
+   }
+  ],
+  "problem": "En la feria escolar hay un cuento a S/ 7 y una revista a S/ 6. Con S/ 10, ¿alcanza para ambos?",
+  "steps": [
+   "La compra completa cuesta 7 + 6 = 13 soles. Tienes 10 soles.",
+   "Trece es mayor que diez. Para calcular lo que falta, resta 13 − 10."
+  ],
+  "answer": "Faltan S/ 3 para comprar los dos.",
+  "quiz": {
+   "q": "Con S/ 15, ¿qué compra puedes pagar completa?",
+   "options": [
+    "Un libro de S/ 8 y otro de S/ 10",
+    "Dos libros de S/ 9",
+    "Dos libros de S/ 7"
+   ],
+   "correct": 2,
+   "explanation": "Dos libros de S/ 7 cuestan S/ 14. Las otras opciones cuestan S/ 18 cada una.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una lista cuesta S/ 24 y tienes S/ 18. ¿Cuántos soles te faltan?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "Desde 18 hasta 20 faltan 2 y de 20 a 24 faltan 4. En total faltan 6.",
+    "hint": "Cuenta cuánto falta para llegar de 18 a 24."
+   },
+   {
+    "q": "Para una compra de S/ 11, ¿cuándo queda exactamente un sol?",
+    "options": [
+     "Al pagar con S/ 12",
+     "Al pagar con S/ 10",
+     "Al pagar con S/ 11"
+    ],
+    "correct": 0,
+    "explanation": "Doce menos once da un sol. Con once se paga justo y con diez falta un sol.",
+    "type": "choice"
+   }
+  ],
+  "research": "Inventa una tienda con tres productos de precios distintos. Dibuja una compra que puedas pagar con S/ 20 y otra para la que te falte dinero.",
+  "diagram": {
+   "title": "Masa, capacidad y dinero",
+   "items": [
+    {
+     "label": "Lista",
+     "detail": "S/ 7 y S/ 6"
+    },
+    {
+     "label": "Dinero",
+     "detail": "S/ 10"
+    },
+    {
+     "label": "Faltan",
+     "detail": "S/ 3"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Matemática, 2.º grado de primaria · pág. 239",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+   },
+   {
+    "name": "SBS · Educación financiera",
+    "url": "https://www.sbs.gob.pe/educacion-financiera/"
+   }
+  ],
+  "prompt": "Enséñame «¿Me alcanza el dinero?» para 2.º de primaria en Perú. Usa un ejemplo distinto a este caso. En la feria escolar hay un cuento a S/ 7 y una revista a S/ 6. Con S/ 10, ¿alcanza para ambos? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre masa, capacidad y dinero.",
+  "iconos": [
+   "📔",
+   "💰",
+   "🧮"
+  ]
+ }
+]

@@ -1,0 +1,42 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+source qa/android/env.sh
+JAR="$ANDROID_HOME/android-35/android.jar"
+BUILD="$PWD/out/build"
+DEST="${1:-dist/Kantu-Peru.apk}"
+export LC_ALL=C.UTF-8
+mkdir -p "$BUILD" .secrets "$(dirname "$DEST")"
+rm -rf -- "$BUILD/generated" "$BUILD/classes" "$BUILD/dex"
+mkdir -p "$BUILD"/{generated,classes,dex}
+aapt2 compile --dir android/res -o "$BUILD/res.zip"
+aapt2 link --manifest android/AndroidManifest.xml --min-sdk-version 26 --target-sdk-version 35 -I "$JAR" --java "$BUILD/generated" -o "$BUILD/base.apk" "$BUILD/res.zip"
+java -m jdk.compiler/com.sun.tools.javac.Main -g:none -encoding UTF-8 -source 8 -target 8 -bootclasspath "$ANDROID_HOME/android-15/core-lambda-stubs.jar:$JAR" -d "$BUILD/classes" $(find android/src "$BUILD/generated" -name '*.java')
+d8 --min-api 26 --release --lib "$JAR" --output "$BUILD/dex" $(find "$BUILD/classes" -name '*.class')
+python3 - "$BUILD" <<'PY'
+import zipfile,sys,os
+from pathlib import Path
+b=Path(sys.argv[1])
+mode=os.environ.get('KANTU_TEST','')
+assets=b.parent/'assets'
+assert (assets/'index.html').exists()
+stored={'.jpg','.png','.webp','.mp4','.pdf','.woff2'}
+with zipfile.ZipFile(b/'base.apk','a') as z:
+ for f in (b/'dex').glob('*.dex'):z.write(f,f.name,zipfile.ZIP_DEFLATED)
+ for f in sorted(assets.rglob('*')):
+  if not f.is_file() or f.name.startswith('.'):continue
+  if mode and f.suffix in {'.jpg','.png','.mp4','.pdf'} and f.stat().st_size>2500000 and f.name not in ['portadas.png','b564.pdf','v01.mp4']:continue
+  z.write(f,'assets/'+str(f.relative_to(assets)),zipfile.ZIP_STORED if f.suffix in stored else zipfile.ZIP_DEFLATED)
+PY
+zipalign -P 16 -f 4 "$BUILD/base.apk" "$BUILD/aligned.apk"
+umask 077
+if [ ! -f .secrets/kantu.p12 ]; then
+    python3 -c 'import secrets; print(secrets.token_urlsafe(32))' > .secrets/key.pass
+    keytool -genkeypair -keystore .secrets/kantu.p12 -storetype PKCS12 -alias kantu -dname 'CN=Kantu Peru, OU=Educacion independiente, C=PE' -keyalg RSA -keysize 3072 -validity 10000 -storepass:file .secrets/key.pass -noprompt
+fi
+apksigner sign --ks .secrets/kantu.p12 --ks-pass file:.secrets/key.pass --ks-key-alias kantu --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true --v4-signing-enabled false --out "$DEST" "$BUILD/aligned.apk"
+chmod 644 "$DEST"
+zipalign -c -P 16 4 "$DEST"
+apksigner verify --verbose --print-certs "$DEST" | head -14
+aapt dump badging "$DEST" | grep -E '^(package|sdkVersion|targetSdkVersion|application-label:|launchable-activity|uses-permission)'
+ls -lh "$DEST"

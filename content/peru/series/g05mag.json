@@ -1,0 +1,3632 @@
+[
+  {
+    "id": "g05mag01",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Cuadriláteros y sus medidas",
+    "title": "Cuatro lados iguales y esquinas distintas",
+    "fig": "geo5 1",
+    "intro": "Para un mosaico de Huancayo se comparan dos piezas. La pieza A es cuadrada. La B tiene cuatro lados iguales y esquinas inclinadas. Cada lado de ambas piezas mide 5 cm.",
+    "sections": [
+      {
+        "title": "Dos propiedades para clasificar",
+        "text": "Un rombo es un cuadrilátero de cuatro lados iguales. Si también tiene cuatro ángulos rectos, recibe el nombre de cuadrado. Por esa razón, un cuadrado cumple la condición para ser rombo."
+      },
+      {
+        "title": "Borde y forma",
+        "text": "El perímetro mide el contorno. Al cambiar la abertura de las esquinas sin cambiar los largos de los cuatro lados, el perímetro se conserva. Comprueba los ángulos con la esquina de un papel."
+      }
+    ],
+    "problem": "Julia dice que ambas piezas son cuadradas porque sus perímetros son iguales. ¿Qué parte de su razonamiento puedes comprobar y cuál debes corregir?",
+    "steps": [
+      "Suma cuatro veces 5 cm para cada pieza.",
+      "Identifica los cuatro ángulos rectos de A.",
+      "Observa que B tiene esquinas agudas y obtusas, aunque sus lados son iguales."
+    ],
+    "answer": "Ambas piezas tienen 20 cm de perímetro y son rombos. Solo A tiene los cuatro ángulos rectos necesarios para ser un cuadrado.",
+    "research": "Forma dos cuadriláteros con cuatro tiras iguales de cartulina. Mantén unidos los extremos y varía las aberturas. Registra qué propiedades se conservan.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame ejemplos de cuadriláteros con lados iguales y ángulos distintos. Pídeme justificar cuándo también son cuadrados. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué dato permite distinguir A de B en el mosaico?",
+      "options": [
+        "A tiene dos pares de lados opuestos paralelos.",
+        "A tiene cuatro ángulos rectos.",
+        "A tiene cuatro lados de 5 cm."
+      ],
+      "correct": 1,
+      "explanation": "Las dos figuras tienen lados iguales y opuestos paralelos. Solo A tiene cuatro ángulos rectos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si cada lado de otro rombo mide 7 cm, ¿cuál es su perímetro en centímetros?",
+        "answers": [
+          "28"
+        ],
+        "hint": "Suma cuatro lados iguales.",
+        "explanation": "Cuatro veces 7 cm dan 28 cm."
+      },
+      {
+        "q": "¿Qué afirmación se cumple para todo cuadrado?",
+        "options": [
+          "Su perímetro basta para reconocer todos sus ángulos.",
+          "Deja de ser rombo por tener ángulos rectos.",
+          "También es rombo porque tiene cuatro lados iguales."
+        ],
+        "correct": 2,
+        "explanation": "La condición de rombo es tener los cuatro lados iguales y el cuadrado la cumple.",
+        "type": "choice",
+        "hint": "Aplica la definición de rombo a un cuadrado."
+      }
+    ],
+    "diagram": {
+      "title": "Dos piezas del mosaico",
+      "items": [
+        {
+          "label": "Cuadrado",
+          "detail": "Cuatro ángulos rectos"
+        },
+        {
+          "label": "Rombo B",
+          "detail": "Esquinas inclinadas"
+        },
+        {
+          "label": "Perímetro",
+          "detail": "20 cm en cada pieza"
+        }
+      ]
+    },
+    "iconos": [
+      "◻️",
+      "🔷",
+      "📐"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Cuadriláteros",
+        "url": "https://phet.colorado.edu/es/simulations/quadrilateral"
+      },
+      {
+        "name": "GeoGebra · Geometría",
+        "url": "https://www.geogebra.org/geometry?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g05mag02",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Cuadriláteros y sus medidas",
+    "title": "El lado perpendicular a las dos bases",
+    "fig": "geo5 2",
+    "intro": "El costado de una maqueta de una rampa se representa con un trapecio. Las bases miden 4 cm y 7 cm. El lado izquierdo mide 4 cm y el inclinado mide 5 cm.",
+    "sections": [
+      {
+        "title": "Un solo par paralelo",
+        "text": "En este trapecio las bases son los dos lados paralelos. Pueden tener diferente longitud. Los lados restantes unen los extremos de esas bases y se ven en direcciones distintas."
+      },
+      {
+        "title": "Dos ángulos rectos",
+        "text": "El lado izquierdo forma ángulos de 90° con ambas bases. Es perpendicular a las dos y permite medir la separación entre ellas. El lado inclinado es más largo que esa separación."
+      }
+    ],
+    "problem": "¿Se necesitan 4 o 5 cm para marcar la distancia perpendicular entre las bases? ¿Cuánto mide todo el borde?",
+    "steps": [
+      "Localiza las dos esquinas señaladas con un pequeño cuadrado.",
+      "Lee el lado que conecta esas esquinas, de 4 cm.",
+      "Suma las cuatro longitudes del contorno, 4 + 7 + 4 + 5."
+    ],
+    "answer": "La distancia perpendicular es 4 cm. El perímetro del trapecio mide 20 cm.",
+    "research": "Traza dos segmentos paralelos y únelos a la izquierda con una perpendicular. Cambia la longitud de una base sin cambiar la distancia entre ambas. Compara el lado inclinado.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Presenta un trapecio rectángulo con bases de 5 y 8 cm, altura de 4 cm y lado inclinado de 5 cm. Pídeme reconocer paralelas, perpendiculares y perímetro. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué dos lados son paralelos en la maqueta?",
+      "options": [
+        "La base corta y el lado izquierdo de 4 cm.",
+        "Las bases de 4 cm y 7 cm.",
+        "Los lados de 4 cm y 5 cm que unen las bases."
+      ],
+      "correct": 1,
+      "explanation": "Las bases tienen la misma dirección. La base corta y el lado izquierdo forman un ángulo recto."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos ángulos rectos tiene el trapecio del esquema?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Observa ambos extremos del lado perpendicular.",
+        "explanation": "El lado izquierdo es perpendicular tanto a la base superior como a la inferior."
+      },
+      {
+        "q": "¿Por qué el lado inclinado de 5 cm no da la distancia perpendicular?",
+        "options": [
+          "Es más corto que la base de 7 cm.",
+          "Tiene una longitud diferente de la base de 4 cm.",
+          "Llega a las bases formando ángulos distintos de 90°."
+        ],
+        "correct": 2,
+        "explanation": "La distancia perpendicular sigue un segmento que forma ángulos rectos con las bases.",
+        "type": "choice",
+        "hint": "Revisa qué esquinas tienen la marca de ángulo recto."
+      }
+    ],
+    "diagram": {
+      "title": "Costado de la maqueta",
+      "items": [
+        {
+          "label": "Esquinas",
+          "detail": "Dos de 90°"
+        },
+        {
+          "label": "Bases",
+          "detail": "4 cm y 7 cm"
+        },
+        {
+          "label": "Altura",
+          "detail": "4 cm en perpendicular"
+        }
+      ]
+    },
+    "iconos": [
+      "📐",
+      "↔️",
+      "📏"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Cuadriláteros",
+        "url": "https://phet.colorado.edu/es/simulations/quadrilateral"
+      },
+      {
+        "name": "GeoGebra · Geometría",
+        "url": "https://www.geogebra.org/geometry?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g05mag03",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Cuadriláteros y sus medidas",
+    "title": "Una diagonal que aparece dos veces",
+    "fig": "geo5 3",
+    "intro": "En un taller de papel de Ayacucho, un rectángulo de 8 cm por 6 cm se divide por una diagonal que mide 10 cm. El grupo pondrá hilo alrededor de cada pieza por separado.",
+    "sections": [
+      {
+        "title": "Una diagonal interior",
+        "text": "Una diagonal une dos vértices no consecutivos. Antes de separar las piezas, el segmento de 10 cm queda dentro del rectángulo y no forma parte de su perímetro."
+      },
+      {
+        "title": "Dos bordes nuevos",
+        "text": "La división produce dos triángulos iguales. Cada uno tiene lados de 8 cm, 6 cm y 10 cm. Al rodearlos por separado se recorre una copia de la diagonal en cada pieza."
+      }
+    ],
+    "problem": "¿Cuánto hilo adicional se necesita para rodear ambas piezas en lugar del rectángulo entero, sin contar nudos?",
+    "steps": [
+      "Calcula el perímetro original, 8 + 6 + 8 + 6 = 28 cm.",
+      "Cada triángulo requiere 8 + 6 + 10 = 24 cm. Para los dos son 48 cm.",
+      "Compara los bordes, 48 menos 28 son 20 cm."
+    ],
+    "answer": "Se necesitan 20 cm adicionales. La medida coincide con dos diagonales de 10 cm.",
+    "research": "Dibuja el rectángulo en papel cuadriculado. Repasa con un color el borde anterior y con otro los dos bordes que resultan de separar las piezas. Explica qué se cuenta dos veces.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame un rectángulo de 3 cm por 4 cm cuya diagonal mide 5 cm. Pídeme comparar el contorno original con el de las dos piezas separadas. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué parte aparece en el borde de cada uno de los dos triángulos?",
+      "options": [
+        "La diagonal de 10 cm.",
+        "El contorno completo del rectángulo.",
+        "Los dos lados de 8 cm juntos."
+      ],
+      "correct": 0,
+      "explanation": "Cada triángulo conserva un lado de cada medida del rectángulo y gana la diagonal como tercer lado."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuál es el perímetro de uno de los triángulos en centímetros?",
+        "answers": [
+          "24"
+        ],
+        "hint": "Suma 8, 6 y 10.",
+        "explanation": "Los tres lados de la pieza suman 24 cm."
+      },
+      {
+        "q": "Si se vuelven a unir las piezas y se rodea solo el borde exterior, ¿cuánto hilo se usa?",
+        "options": [
+          "48 cm.",
+          "38 cm.",
+          "28 cm."
+        ],
+        "correct": 2,
+        "explanation": "La diagonal vuelve a quedar dentro. Solo se suman dos lados de 8 cm y dos de 6 cm.",
+        "type": "choice",
+        "hint": "Identifica qué segmentos se ven en el contorno exterior."
+      }
+    ],
+    "diagram": {
+      "title": "Un corte y dos piezas",
+      "items": [
+        {
+          "label": "Rectángulo",
+          "detail": "Borde de 28 cm"
+        },
+        {
+          "label": "Diagonal",
+          "detail": "10 cm en cada pieza"
+        },
+        {
+          "label": "Hilo",
+          "detail": "48 cm para ambas"
+        }
+      ]
+    },
+    "iconos": [
+      "🟦",
+      "📐",
+      "🧵"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Geometría",
+        "url": "https://www.geogebra.org/geometry?lang=es"
+      },
+      {
+        "name": "MINEDU · Construimos un tangram (kit de 2024, págs. 15 y 16)",
+        "url": "https://bibliotecaescolar.minedu.gob.pe/items/92fae058-b1e6-45c2-b57c-b67e1c8f9a73"
+      }
+    ]
+  },
+  {
+    "id": "g05mag04",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Ángulos que se pueden medir",
+    "title": "¿Desde cuál cero del transportador?",
+    "fig": "geo5 4",
+    "intro": "Un diseño de papel tiene un lado horizontal hacia la derecha y otro que sube inclinado. La abertura es menor que una esquina recta. Usa esa estimación para comprobar tu lectura del transportador.",
+    "sections": [
+      {
+        "title": "Centro y línea de partida",
+        "text": "Coloca el centro del transportador en el vértice del ángulo. Haz coincidir un lado con la línea de 0°. Si el instrumento tiene dos escalas, elige la que comienza en 0° sobre ese lado."
+      },
+      {
+        "title": "Comprobación con 90°",
+        "text": "En la escala que empieza a la derecha, el segundo lado señala 60°. Si se leyera desde la izquierda, se contarían 120° y se mediría otra abertura. El ángulo buscado es agudo, menor que 90°."
+      }
+    ],
+    "problem": "Dos estudiantes obtienen 60° y 120° para el ángulo sombreado. ¿Cómo decidir sin confiar solo en el número anotado?",
+    "steps": [
+      "Compara la zona sombreada con un ángulo recto.",
+      "Sigue la escala que comienza en el lado derecho.",
+      "Comprueba que el segundo lado señala una medida menor que 90°."
+    ],
+    "answer": "La lectura es 60°. La medida de 120° corresponde a la abertura que parte de la dirección opuesta.",
+    "research": "Dibuja un ángulo agudo con una regla y compara su abertura con una esquina de papel. Si cuentas con transportador, anota tu estimación y luego la medición.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Simula un transportador con marcas de 0° a 180°. Dame dos lecturas posibles y pídeme elegir según el lado inicial y una estimación. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Dónde debe quedar el centro del transportador?",
+      "options": [
+        "En el vértice común a los lados.",
+        "Sobre la marca 90° de la escala curva.",
+        "En el extremo más lejano del lado horizontal."
+      ],
+      "correct": 0,
+      "explanation": "La abertura se mide alrededor del vértice donde coinciden los dos lados."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos grados faltan para que la abertura de 60° llegue a ser recta?",
+        "answers": [
+          "30"
+        ],
+        "hint": "Compara con 90°.",
+        "explanation": "La diferencia entre 90° y 60° es 30°."
+      },
+      {
+        "q": "¿Qué ocurre si alargas los dos lados sin cambiar sus direcciones?",
+        "options": [
+          "La abertura aumenta según los centímetros añadidos.",
+          "La abertura sigue siendo 60°.",
+          "La medida pasa a ser 120°."
+        ],
+        "correct": 1,
+        "explanation": "El ángulo depende de las direcciones de los lados y no de cuánta línea se dibuje.",
+        "type": "choice",
+        "hint": "Imagina que prolongas las líneas sin girarlas."
+      }
+    ],
+    "diagram": {
+      "title": "Una lectura comprobada",
+      "items": [
+        {
+          "label": "Centro",
+          "detail": "Sobre el vértice"
+        },
+        {
+          "label": "Inicio",
+          "detail": "0° a la derecha"
+        },
+        {
+          "label": "Abertura",
+          "detail": "60° es menor que 90°"
+        }
+      ]
+    },
+    "iconos": [
+      "📐",
+      "🎯",
+      "📏"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Geometría",
+        "url": "https://www.geogebra.org/geometry?lang=es"
+      },
+      {
+        "name": "PhET · Cuadriláteros",
+        "url": "https://phet.colorado.edu/es/simulations/quadrilateral"
+      }
+    ]
+  },
+  {
+    "id": "g05mag05",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Ángulos que se pueden medir",
+    "title": "Dos marcas que no empiezan en cero",
+    "fig": "geo5 5",
+    "intro": "En un abanico de papel, un borde señala 30° y otro 110° sobre la misma escala. La abertura que interesa está entre los dos y no empieza en la línea horizontal.",
+    "sections": [
+      {
+        "title": "Una escala común",
+        "text": "Las dos lecturas indican direcciones medidas a partir de la misma referencia. Para encontrar el espacio angular entre ellas, quita de la lectura mayor la parte que queda antes del primer borde."
+      },
+      {
+        "title": "Revisar por tramos",
+        "text": "Desde 30° hasta 90° hay 60°. Desde 90° hasta 110° hay 20°. Esas dos partes juntas cubren la abertura del abanico sin repetir ninguna porción."
+      }
+    ],
+    "problem": "Pablo leyó 110° para el abanico completo. ¿Qué debe corregir en su cálculo?",
+    "steps": [
+      "Señala el comienzo de la parte sombreada en 30°.",
+      "Calcula 110° menos 30°.",
+      "Comprueba sumando los dos tramos de 60° y 20°."
+    ],
+    "answer": "El abanico abre 80°. Los primeros 30° medidos desde la horizontal quedan fuera del sector elegido.",
+    "research": "Traza dos pares de lados con marcas 20° y 70°, y 40° y 90°. Compara las aberturas mediante la diferencia de las lecturas.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame tres pares de marcas sobre la misma escala de un transportador. Pídeme estimar y calcular cada abertura por diferencia. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Por qué se resta 30° de 110°?",
+      "options": [
+        "Porque las dos lecturas se tomaron de escalas distintas.",
+        "Porque cada borde mide la mitad del ángulo.",
+        "Porque los primeros 30° quedan fuera de la abertura del abanico."
+      ],
+      "correct": 2,
+      "explanation": "Ambas marcas vienen de la misma escala. La resta deja solo la parte entre los dos bordes."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Qué abertura en grados hay entre las marcas 40° y 95° de una misma escala?",
+        "answers": [
+          "55"
+        ],
+        "hint": "Resta la marca inicial a la final.",
+        "explanation": "95° menos 40° son 55°."
+      },
+      {
+        "q": "¿Cuál otro par de marcas señala una abertura de 80°?",
+        "options": [
+          "30° y 120°.",
+          "20° y 100°.",
+          "10° y 80°."
+        ],
+        "correct": 1,
+        "explanation": "De 20° a 100° hay 80°. Las otras diferencias son 70° y 90°.",
+        "type": "choice",
+        "hint": "Calcula la diferencia de cada par."
+      }
+    ],
+    "diagram": {
+      "title": "Dos lecturas y una abertura",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "30°"
+        },
+        {
+          "label": "Término",
+          "detail": "110°"
+        },
+        {
+          "label": "Diferencia",
+          "detail": "80°"
+        }
+      ]
+    },
+    "iconos": [
+      "🧭",
+      "📏",
+      "📐"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Geometría",
+        "url": "https://www.geogebra.org/geometry?lang=es"
+      },
+      {
+        "name": "PhET · Cuadriláteros",
+        "url": "https://phet.colorado.edu/es/simulations/quadrilateral"
+      }
+    ]
+  },
+  {
+    "id": "g05mag06",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Ángulos que se pueden medir",
+    "title": "Completar una esquina con tres sectores",
+    "fig": "geo5 6",
+    "intro": "Una esquina recta de un diseño se arma con tres piezas que se juntan en el mismo vértice. Dos aberturas miden 45° y 30°. La tercera debe completar la esquina sin dejar huecos.",
+    "sections": [
+      {
+        "title": "Sumar aberturas",
+        "text": "Los ángulos vecinos se pueden sumar cuando comparten un lado y sus interiores no se superponen. Las dos primeras piezas juntas ocupan 75° de la esquina."
+      },
+      {
+        "title": "Construir la parte que falta",
+        "text": "Una esquina recta mide 90°. Para hallar el ángulo restante, calcula la diferencia entre la abertura completa y la que ya se cubrió. Después comprueba con una suma."
+      }
+    ],
+    "problem": "¿Serviría una tercera pieza de 20° para completar la esquina del diseño?",
+    "steps": [
+      "Suma 45° y 30° para hallar lo cubierto.",
+      "Resta a 90° los 75° ya usados.",
+      "Compara el resultado con la propuesta de 20°."
+    ],
+    "answer": "Se necesitan 15°. Con una pieza de 20° el total sería 95° y se pasaría de la esquina por 5°.",
+    "research": "Representa una esquina recta con un papel. Traza un primer sector de 50° y otro de 25° con ayuda de un transportador. Predice la parte restante y compruébala.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Presenta una esquina recta con dos sectores conocidos. Pídeme calcular el sector que falta y justificar si una pieza propuesta encaja. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué condición permite sumar las tres aberturas para obtener la esquina?",
+      "options": [
+        "Los tres sectores tienen el mismo color.",
+        "Los lados dibujados tienen igual longitud.",
+        "Ocupan la esquina sin huecos ni superposiciones."
+      ],
+      "correct": 2,
+      "explanation": "La suma representa el total cuando se cuenta cada parte de la abertura una sola vez."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos grados debe medir la pieza que falta entre los sectores de 45° y 30° y el total de 90°?",
+        "answers": [
+          "15"
+        ],
+        "hint": "Primero halla 45 + 30.",
+        "explanation": "Los sectores conocidos suman 75°. Quedan 15° para llegar a 90°."
+      },
+      {
+        "q": "¿Qué pareja deja también 15° libres en un ángulo recto?",
+        "options": [
+          "60° y 20°.",
+          "50° y 25°.",
+          "45° y 35°."
+        ],
+        "correct": 1,
+        "explanation": "La pareja de 50° y 25° ocupa 75°. Las otras ocupan 80°.",
+        "type": "choice",
+        "hint": "Busca dos cantidades que sumen 75°."
+      }
+    ],
+    "diagram": {
+      "title": "Tres sectores de una esquina",
+      "items": [
+        {
+          "label": "Primero",
+          "detail": "45°"
+        },
+        {
+          "label": "Segundo",
+          "detail": "30°"
+        },
+        {
+          "label": "Tercero",
+          "detail": "15° para completar 90°"
+        }
+      ]
+    },
+    "iconos": [
+      "🟦",
+      "🟩",
+      "🟨"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Geometría",
+        "url": "https://www.geogebra.org/geometry?lang=es"
+      },
+      {
+        "name": "MINEDU · Construimos un tangram (kit de 2024, págs. 15 y 16)",
+        "url": "https://bibliotecaescolar.minedu.gob.pe/items/92fae058-b1e6-45c2-b57c-b67e1c8f9a73"
+      }
+    ]
+  },
+  {
+    "id": "g05mag07",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Del prisma a su plantilla",
+    "title": "Un envase de dos extremos triangulares",
+    "fig": "geo5 7",
+    "intro": "Un envase de cartón tiene dos extremos triangulares iguales y paralelos, unidos por caras rectangulares. Represéntalo como un prisma triangular recto. Cuenta también lo que queda detrás.",
+    "sections": [
+      {
+        "title": "Caras y vértices",
+        "text": "Las bases son los dos triángulos. Cada base aporta tres vértices. Por cada lado de la base hay una cara lateral rectangular. En un prisma recto, las aristas que unen las bases son perpendiculares a ellas."
+      },
+      {
+        "title": "Aristas por grupos",
+        "text": "Una arista es el segmento donde se encuentran dos caras. Los dos triángulos aportan seis aristas. Hay otras tres que unen los vértices correspondientes de las bases."
+      }
+    ],
+    "problem": "¿Cuántas caras, vértices y aristas tendrá el modelo completo del envase?",
+    "steps": [
+      "Reúne dos bases y tres caras laterales.",
+      "Cuenta tres esquinas por cada una de las dos bases.",
+      "Suma seis aristas de los triángulos y tres de unión."
+    ],
+    "answer": "El prisma tiene 5 caras, 6 vértices y 9 aristas. Las líneas de guiones indican partes que en un envase opaco no veríamos de frente.",
+    "research": "Dibuja dos triángulos iguales ligeramente desplazados y une sus vértices correspondientes. Usa un color para las aristas de las bases y otro para las tres de unión.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Describe un envase con dos bases triangulares y caras rectangulares. Pídeme contar por separado las caras, las aristas y los vértices. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Por qué hay tres caras laterales?",
+      "options": [
+        "Cada vértice de las dos bases añade dos caras.",
+        "Cada base forma por sí sola una cara rectangular.",
+        "Cada lado de la base triangular corresponde a una cara lateral."
+      ],
+      "correct": 2,
+      "explanation": "Los tres lados del triángulo se unen con los tres correspondientes de la otra base."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas aristas tiene en total este prisma triangular recto?",
+        "answers": [
+          "9"
+        ],
+        "hint": "Cuenta tres grupos de tres.",
+        "explanation": "Las dos bases aportan seis aristas y se agregan tres de unión."
+      },
+      {
+        "q": "¿Qué grupo incluye únicamente caras del prisma descrito?",
+        "options": [
+          "Cinco triángulos.",
+          "Dos rectángulos y tres triángulos.",
+          "Dos triángulos y tres rectángulos."
+        ],
+        "correct": 2,
+        "explanation": "Hay dos bases triangulares y una cara rectangular por cada lado de la base.",
+        "type": "choice",
+        "hint": "Distingue las bases de la parte lateral."
+      }
+    ],
+    "diagram": {
+      "title": "El prisma triangular",
+      "items": [
+        {
+          "label": "Bases",
+          "detail": "Dos triángulos iguales"
+        },
+        {
+          "label": "Laterales",
+          "detail": "Tres rectángulos"
+        },
+        {
+          "label": "Aristas",
+          "detail": "Seis de base y tres de unión"
+        }
+      ]
+    },
+    "iconos": [
+      "🔺",
+      "📦",
+      "🔎"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Construcciones en 3D",
+        "url": "https://www.geogebra.org/3d?lang=es"
+      },
+      {
+        "name": "GeoGebra · Geometría",
+        "url": "https://www.geogebra.org/geometry?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g05mag08",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Del prisma a su plantilla",
+    "title": "Predecir las aristas de una caja pentagonal",
+    "fig": "geo5 8",
+    "intro": "Una caja cerrada tiene dos bases pentagonales iguales y paralelas y paredes rectangulares. En vez de contar todas las líneas del dibujo de una vez, usa los cinco lados de cada base.",
+    "sections": [
+      {
+        "title": "De una base a las caras",
+        "text": "A cada lado de un pentágono le corresponde una cara lateral. Se forman cinco paredes más las dos bases. Hay cinco vértices por base, diez en todo el cuerpo."
+      },
+      {
+        "title": "Un patrón de tres grupos",
+        "text": "Cinco aristas rodean la base superior, otras cinco rodean la inferior y cinco unen ambas. Esta forma de contar funciona también si se cambia el número de lados de las bases."
+      }
+    ],
+    "problem": "Luis cuenta diez aristas en las dos bases y piensa que ya terminó. ¿Qué grupo falta en su recuento?",
+    "steps": [
+      "Identifica las cinco aristas superiores y las cinco inferiores.",
+      "Señala una unión entre cada vértice de arriba y el correspondiente de abajo.",
+      "Agrega esas cinco uniones a las diez ya contadas."
+    ],
+    "answer": "La caja tiene 15 aristas. Las cinco de unión se suman a las diez de las bases.",
+    "research": "Haz una tabla para prismas de base triangular, cuadrangular y pentagonal. Compara cuántas caras laterales y cuántas aristas totales corresponden a cada base.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Pídeme construir una regla verbal para contar las aristas de un prisma recto a partir de los lados de una base. Comprueba la regla con dos casos. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué cambia al pasar de una base cuadrangular a una pentagonal en un prisma recto cerrado?",
+      "options": [
+        "Se agrega una cara lateral y se mantienen dos bases.",
+        "Se conservan cuatro caras laterales.",
+        "Se agrega una tercera base."
+      ],
+      "correct": 0,
+      "explanation": "El número de caras laterales sigue al número de lados de la base y pasa de cuatro a cinco."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas caras tiene en total la caja pentagonal cerrada?",
+        "answers": [
+          "7"
+        ],
+        "hint": "Suma las dos bases a las paredes laterales.",
+        "explanation": "Cinco rectángulos y dos pentágonos forman siete caras."
+      },
+      {
+        "q": "¿Cuántas aristas tendría un prisma recto con bases de seis lados?",
+        "options": [
+          "18 aristas.",
+          "8 aristas.",
+          "12 aristas."
+        ],
+        "correct": 0,
+        "explanation": "Hay seis aristas en cada base y seis de unión, en total dieciocho.",
+        "type": "choice",
+        "hint": "Usa los tres grupos de aristas."
+      }
+    ],
+    "diagram": {
+      "title": "Prisma de base pentagonal",
+      "items": [
+        {
+          "label": "Base",
+          "detail": "Cinco lados"
+        },
+        {
+          "label": "Caras",
+          "detail": "Dos bases y cinco paredes"
+        },
+        {
+          "label": "Aristas",
+          "detail": "Tres grupos de cinco"
+        }
+      ]
+    },
+    "iconos": [
+      "📐",
+      "📦",
+      "🧮"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Construcciones en 3D",
+        "url": "https://www.geogebra.org/3d?lang=es"
+      },
+      {
+        "name": "GeoGebra · Geometría",
+        "url": "https://www.geogebra.org/geometry?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g05mag09",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Plantillas que encajan",
+    "title": "Una banda que rodea dos triángulos",
+    "fig": "geo5 9",
+    "intro": "La plantilla de un estuche tiene tres rectángulos contiguos de altura 6 cm y anchos de 3, 4 y 5 cm. Dos triángulos iguales se unen a los bordes de 4 cm del rectángulo central.",
+    "sections": [
+      {
+        "title": "Del plano al objeto",
+        "text": "El desarrollo plano muestra las caras extendidas antes de doblarlas. Cada rectángulo se convierte en una pared y cada triángulo cierra un extremo. Las dos bases tienen lados de 3, 4 y 5 cm."
+      },
+      {
+        "title": "Medidas que deben coincidir",
+        "text": "Al cerrar la banda de rectángulos, sus tres anchos siguen el contorno de la base triangular. La altura de 6 cm indica la separación de las bases y no se suma a ese recorrido."
+      }
+    ],
+    "problem": "¿Cuál debe ser el largo total de la banda extendida, sin añadir pestañas para pegar?",
+    "steps": [
+      "Lee los anchos contiguos en la plantilla.",
+      "Suma 3 + 4 + 5 en centímetros.",
+      "Verifica que la suma coincide con el perímetro de una base."
+    ],
+    "answer": "La banda tiene 12 cm de largo y 6 cm de alto. Los dos bordes de 4 cm del rectángulo central se unen a los triángulos.",
+    "research": "Dibuja la plantilla a razón de un cuadro por centímetro. Marca con el mismo color los lados de 3 cm que coincidirían al armar el estuche. Repite con los de 5 cm.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame una banda lateral y dos bases para un prisma triangular. Hazme comprobar las uniones de igual medida antes de calcular el largo de la banda. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Cuál es el largo de la banda extendida?",
+      "options": [
+        "12 cm.",
+        "9 cm.",
+        "18 cm."
+      ],
+      "correct": 0,
+      "explanation": "Los anchos 3, 4 y 5 se suman para rodear la base. La altura de 6 cm va en otra dirección."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuánto mide en centímetros cada lado donde un triángulo está unido al rectángulo central?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Revisa el ancho del rectángulo entre los de 3 y 5.",
+        "explanation": "Las bases están unidas por sus lados de 4 cm."
+      },
+      {
+        "q": "¿Qué cambio impediría cerrar exactamente el estuche con las mismas bases?",
+        "options": [
+          "Cambiar el color del rectángulo de 3 cm.",
+          "Cambiar el ancho de 5 cm a 4 cm.",
+          "Aumentar a 7 cm la altura común de las tres paredes."
+        ],
+        "correct": 1,
+        "explanation": "Una pared de 4 cm no cubriría el lado de 5 cm de la base. Cambiar la altura común sí conserva los anchos.",
+        "type": "choice",
+        "hint": "Compara cada ancho con su lado correspondiente."
+      }
+    ],
+    "diagram": {
+      "title": "Medidas del estuche",
+      "items": [
+        {
+          "label": "Banda",
+          "detail": "12 cm de largo"
+        },
+        {
+          "label": "Bases",
+          "detail": "Triángulos de 3, 4 y 5 cm"
+        },
+        {
+          "label": "Altura",
+          "detail": "6 cm entre las bases"
+        }
+      ]
+    },
+    "iconos": [
+      "📏",
+      "🔺",
+      "📦"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Construcciones en 3D",
+        "url": "https://www.geogebra.org/3d?lang=es"
+      },
+      {
+        "name": "GeoGebra · Geometría",
+        "url": "https://www.geogebra.org/geometry?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g05mag10",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Plantillas que encajan",
+    "title": "Las dos tapas de una banda pentagonal",
+    "fig": "geo5 10",
+    "intro": "Una banda de cartulina tiene cinco rectángulos iguales de 2 cm de ancho y 4 cm de alto. Al doblarla por las uniones se busca construir un prisma recto de base pentagonal regular.",
+    "sections": [
+      {
+        "title": "Bordes libres",
+        "text": "Los cinco segmentos superiores, de 2 cm cada uno, formarán el borde de una abertura. Los inferiores formarán otra igual. El lado de 4 cm se convertirá en una arista que une las dos bases."
+      },
+      {
+        "title": "Escoger las bases",
+        "text": "Un pentágono regular tiene cinco lados iguales y cinco ángulos iguales. Para este modelo se necesitan dos pentágonos regulares de lado 2 cm, uno para cada extremo de la banda cerrada."
+      }
+    ],
+    "problem": "¿Servirían dos pentágonos regulares de lado 4 cm porque las paredes miden 4 cm de alto?",
+    "steps": [
+      "Sigue los cinco bordes de la parte superior.",
+      "Halla la longitud de la abertura, 5 × 2 = 10 cm.",
+      "Compara con la tapa propuesta, cuyo contorno sería 5 × 4 = 20 cm."
+    ],
+    "answer": "Las tapas propuestas son demasiado grandes. Cada base debe tener lados de 2 cm y un perímetro de 10 cm.",
+    "research": "Traza la banda con cinco secciones. Repasa con colores distintos los bordes que tocarán la tapa superior, la base inferior y la unión de cierre.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Inventa una banda para un prisma pentagonal regular. Pídeme decidir qué medidas corresponden al lado de la base y a la altura, y justificar la elección. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué dato de la banda determina cuántos lados necesita cada base?",
+      "options": [
+        "Cada rectángulo mide 2 cm de ancho.",
+        "Tiene cinco caras laterales.",
+        "Mide 4 cm de alto."
+      ],
+      "correct": 1,
+      "explanation": "Cada una de las cinco caras laterales aporta un segmento al borde de la base."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos centímetros mide el contorno de una sola abertura?",
+        "answers": [
+          "10"
+        ],
+        "hint": "Suma cinco segmentos de 2 cm.",
+        "explanation": "Cinco lados de 2 cm suman 10 cm."
+      },
+      {
+        "q": "¿Qué parte mide 4 cm en el prisma armado?",
+        "options": [
+          "Un lado del pentágono superior.",
+          "Una arista que une las bases.",
+          "El perímetro de una base."
+        ],
+        "correct": 1,
+        "explanation": "La altura común de los rectángulos queda entre los dos pentágonos.",
+        "type": "choice",
+        "hint": "Imagina la banda de pie y ubica la altura de sus paredes."
+      }
+    ],
+    "diagram": {
+      "title": "Dos bases para la banda",
+      "items": [
+        {
+          "label": "Paredes",
+          "detail": "Cinco rectángulos"
+        },
+        {
+          "label": "Tapa",
+          "detail": "Pentágono de lado 2 cm"
+        },
+        {
+          "label": "Cierre",
+          "detail": "Una tapa en cada extremo"
+        }
+      ]
+    },
+    "iconos": [
+      "📦",
+      "📐",
+      "🧩"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Construcciones en 3D",
+        "url": "https://www.geogebra.org/3d?lang=es"
+      },
+      {
+        "name": "PhET · Constructor de Áreas",
+        "url": "https://phet.colorado.edu/es/simulations/area-builder"
+      }
+    ]
+  },
+  {
+    "id": "g05mag11",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Plantillas que encajan",
+    "title": "Una bandeja con cinco caras",
+    "fig": "geo5 11",
+    "intro": "Una bandeja de cartón tiene fondo de 4 por 3 cuadros y paredes de 2 cuadros de alto. Se deja abierta por arriba. Cada celda de la plantilla representa una unidad de superficie.",
+    "sections": [
+      {
+        "title": "Contar por partes",
+        "text": "El fondo ocupa 4 × 3 = 12 celdas. Dos paredes largas miden 4 por 2 y dos cortas miden 3 por 2. La distancia que se levanta cada pared al doblar es la misma."
+      },
+      {
+        "title": "Caja abierta y caja cerrada",
+        "text": "Al armar la bandeja, las cinco partes forman el fondo y las cuatro paredes. Para obtener un prisma cerrado se necesitaría otra cara del mismo tamaño que el fondo. En el modelo no se cuentan pestañas."
+      }
+    ],
+    "problem": "¿Cuántas celdas de cartón requiere la bandeja abierta?",
+    "steps": [
+      "Cuenta las 12 celdas del fondo.",
+      "Reúne las dos paredes largas, 8 + 8, y las dos cortas, 6 + 6.",
+      "Suma 12 + 16 + 12."
+    ],
+    "answer": "Se necesitan 40 celdas de cartón sin tapa ni pestañas. Las paredes solas ocupan 28 celdas.",
+    "research": "Traza una bandeja de fondo 3 por 2 y altura 1. Colorea el fondo y cada par de paredes. Explica qué cara habría que agregar para cerrarla.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Propón una bandeja abierta con fondo rectangular sobre una cuadrícula. Ayúdame a separar el fondo de los dos pares de paredes antes de sumar unidades de superficie. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Por qué hay dos paredes de 3 por 2 cuadros?",
+      "options": [
+        "Cada lado del fondo mide 3 cuadros.",
+        "Cubren una segunda tapa de 3 por 2.",
+        "Se levantan sobre los dos lados de 3 cuadros del fondo."
+      ],
+      "correct": 2,
+      "explanation": "El fondo tiene dos lados de 3 y dos de 4. Cada pared conserva la medida del lado al que se une."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas celdas adicionales harían falta para una tapa igual al fondo?",
+        "answers": [
+          "12"
+        ],
+        "hint": "La tapa mide 4 por 3 cuadros.",
+        "explanation": "La tapa ocupa 12 celdas, como el fondo."
+      },
+      {
+        "q": "¿Cuánto cartón corresponde solo a las paredes?",
+        "options": [
+          "28 celdas.",
+          "40 celdas.",
+          "16 celdas."
+        ],
+        "correct": 0,
+        "explanation": "Las dos paredes largas suman 16 celdas y las dos cortas 12. El fondo se cuenta aparte.",
+        "type": "choice",
+        "hint": "Suma ambos pares sin incluir el rectángulo central."
+      }
+    ],
+    "diagram": {
+      "title": "Una bandeja abierta",
+      "items": [
+        {
+          "label": "Fondo",
+          "detail": "12 celdas"
+        },
+        {
+          "label": "Paredes",
+          "detail": "16 más 12 celdas"
+        },
+        {
+          "label": "Total",
+          "detail": "40 celdas sin tapa"
+        }
+      ]
+    },
+    "iconos": [
+      "🟨",
+      "🧱",
+      "📦"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Construcciones en 3D",
+        "url": "https://www.geogebra.org/3d?lang=es"
+      },
+      {
+        "name": "PhET · Constructor de Áreas",
+        "url": "https://phet.colorado.edu/es/simulations/area-builder"
+      }
+    ]
+  },
+  {
+    "id": "g05mag12",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Croquis y recorridos en el plano",
+    "title": "Dar una ruta por nombres de calles",
+    "fig": "geo5 12",
+    "intro": "En un croquis imaginario de una feria, las calles Sol, Luna, Mar y Paz van de arriba abajo. Las avenidas Flores, Pinos y Sauces atraviesan el dibujo de izquierda a derecha. Sigue la ruta de A a B.",
+    "sections": [
+      {
+        "title": "Dos nombres para un cruce",
+        "text": "Una intersección es el lugar donde se cruzan dos vías. A queda en Sol con Sauces y B en Paz con Flores. Decir solo «calle Paz» dejaría varias esquinas posibles."
+      },
+      {
+        "title": "Referencias para cambiar de vía",
+        "text": "Sigue una vía hasta encontrar el nombre de la siguiente. Indica en qué cruce cambias de vía y hacia qué avenida o calle continúas. Las calles intermedias sirven para comprobar el avance."
+      }
+    ],
+    "problem": "¿Cómo describirías la ruta dibujada sin usar expresiones como «por ahí»?",
+    "steps": [
+      "Desde Sol recorre Sauces, pasa Luna y llega a Mar.",
+      "Sigue Mar hacia Flores pasando Pinos.",
+      "Recorre Flores desde Mar hasta Paz."
+    ],
+    "answer": "El recorrido pasa por Sauces, Mar y Flores y termina en Paz con Flores. Hay dos cambios de vía.",
+    "research": "Inventa una ruta desde Luna con Pinos hasta Paz con Sauces. Pide que alguien la siga solo en el croquis y pregúntale en qué esquina cambió de vía.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame un croquis ficticio con cuatro calles y tres avenidas. Pídeme dar una ruta usando nombres de cruces sin usar direcciones reales. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿En qué cruce se deja por primera vez la avenida Sauces?",
+      "options": [
+        "Luna con Sauces.",
+        "Mar con Pinos.",
+        "Mar con Sauces."
+      ],
+      "correct": 2,
+      "explanation": "La ruta cruza Luna y recién cambia de vía al llegar a Mar."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas cuadras completas recorre la ruta A a B del dibujo?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Cuenta dos por Sauces, dos por Mar y una por Flores.",
+        "explanation": "Los tres tramos suman 2 + 2 + 1 = 5 cuadras."
+      },
+      {
+        "q": "¿Cuál sería la primera parte del regreso por la misma ruta?",
+        "options": [
+          "Seguir Paz desde Flores hasta Pinos.",
+          "Seguir Mar desde Flores hasta Sauces sin llegar primero a Mar.",
+          "Seguir Flores desde Paz hasta Mar."
+        ],
+        "correct": 2,
+        "explanation": "El primer tramo de vuelta deshace el último tramo de ida.",
+        "type": "choice",
+        "hint": "Ubica el punto B y sigue la última flecha en sentido contrario."
+      }
+    ],
+    "diagram": {
+      "title": "Tres vías para llegar",
+      "items": [
+        {
+          "label": "Sauces",
+          "detail": "De Sol a Mar"
+        },
+        {
+          "label": "Mar",
+          "detail": "De Sauces a Flores"
+        },
+        {
+          "label": "Flores",
+          "detail": "De Mar a Paz"
+        }
+      ]
+    },
+    "iconos": [
+      "🛣️",
+      "📍",
+      "🗺️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Instituto Geográfico Nacional · Perú",
+        "url": "https://www.gob.pe/ign"
+      },
+      {
+        "name": "GeoGebra · Geometría",
+        "url": "https://www.geogebra.org/geometry?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g05mag13",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Croquis y recorridos en el plano",
+    "title": "Un desvío en la ruta a la feria",
+    "fig": "geo5 13",
+    "intro": "En un croquis ficticio de Piura, cada cuadra representa 150 m aunque las calles se dibujen de distinto largo. Un tramo de la ruta recta entre A y B está cerrado. Sigue las flechas por las vías disponibles.",
+    "sections": [
+      {
+        "title": "Una cuadra entre dos cruces",
+        "text": "La distancia se obtiene contando tramos entre cruces vecinos. La ruta recta completa tendría cuatro cuadras. El paso cerrado impide recorrerla de frente."
+      },
+      {
+        "title": "Un desvío que se puede medir",
+        "text": "La ruta señalada avanza una cuadra a la derecha, sube una, recorre dos a la derecha, baja una y avanza otra hasta B. Cuenta los espacios recorridos y multiplica por el valor de cada uno."
+      }
+    ],
+    "problem": "¿Cuántos metros más exige el desvío que la ruta recta cuando está abierta?",
+    "steps": [
+      "Calcula la ruta recta, 4 × 150 = 600 m.",
+      "Cuenta las seis cuadras del desvío y calcula 6 × 150 = 900 m.",
+      "Resta 600 de 900."
+    ],
+    "answer": "El desvío aumenta el recorrido en 300 m. Las dos cuadras adicionales corresponden a subir y bajar en el croquis.",
+    "research": "Traza en el mismo croquis una ruta por la fila inferior que evite el cierre. Compara el número de cuadras y explica si cambia la distancia.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Diseña un croquis ficticio con un tramo cerrado y cuadras de 100 m. Pídeme proponer un desvío y calcular la distancia adicional. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué dato permite convertir cuadras en metros?",
+      "options": [
+        "El largo de la flecha en la pantalla.",
+        "El color de la calle cerrada.",
+        "Cada cuadra representa 150 m."
+      ],
+      "correct": 2,
+      "explanation": "La equivalencia indicada se aplica a cada tramo entre dos cruces consecutivos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos metros mide el recorrido completo de las flechas?",
+        "answers": [
+          "900"
+        ],
+        "hint": "Cuenta las seis cuadras, no las cinco flechas.",
+        "explanation": "Una flecha cubre dos cuadras y las otras cuatro cubren una cada una. Seis por 150 son 900 m."
+      },
+      {
+        "q": "¿Por qué contar solo flechas daría un resultado menor?",
+        "options": [
+          "Una flecha atraviesa un cruce intermedio y cubre dos cuadras.",
+          "Hay que sumar el tramo prohibido al recorrido.",
+          "Cada flecha representa dos cuadras."
+        ],
+        "correct": 0,
+        "explanation": "El tramo superior pasa por un cruce antes de llegar al siguiente cambio de dirección.",
+        "type": "choice",
+        "hint": "Revisa los cruces de la calle superior."
+      }
+    ],
+    "diagram": {
+      "title": "Desvío de la feria",
+      "items": [
+        {
+          "label": "Cierre",
+          "detail": "Impide el paso directo"
+        },
+        {
+          "label": "Desvío",
+          "detail": "Seis cuadras"
+        },
+        {
+          "label": "Diferencia",
+          "detail": "Dos cuadras más"
+        }
+      ]
+    },
+    "iconos": [
+      "🚧",
+      "↗️",
+      "📏"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Instituto Geográfico Nacional · Perú",
+        "url": "https://www.gob.pe/ign"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      }
+    ]
+  },
+  {
+    "id": "g05mag14",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Trayectos con coordenadas",
+    "title": "Una ruta con dos cambios de dirección",
+    "fig": "geo5 14",
+    "intro": "En el plano de una exposición escolar, A se ubica en (1, 1). Para llegar a D se avanzan cuatro unidades a la derecha, tres hacia arriba y dos a la derecha. Identifica los puntos intermedios B y C.",
+    "sections": [
+      {
+        "title": "Un número cambia en cada tramo",
+        "text": "La primera coordenada mide la posición horizontal y la segunda, la vertical. Si avanzas horizontalmente, se mantiene la segunda. Si subes o bajas, se conserva la primera."
+      },
+      {
+        "title": "Registrar cada parada",
+        "text": "Después del primer tramo, B está en (5, 1). Toma ese punto como inicio del siguiente tramo. Un registro evita volver al origen al leer una indicación nueva."
+      }
+    ],
+    "problem": "¿En qué punto se encuentra C y cuáles son las coordenadas de D?",
+    "steps": [
+      "Desde A suma 4 a la primera coordenada para llegar a B en (5, 1).",
+      "Sube 3 desde B y conserva el 5 para llegar a C.",
+      "Desde C avanza 2 hacia la derecha sin cambiar de altura."
+    ],
+    "answer": "C se encuentra en (5, 4) y D en (7, 4). El camino completo recorre nueve unidades de cuadrícula.",
+    "research": "Traza otra ruta de A a D en dos tramos, primero hacia arriba y luego a la derecha. Compara la distancia y los puntos de giro con la ruta inicial.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame una salida y tres movimientos por ejes en una cuadrícula de 8 por 5. Pídeme registrar la posición al final de cada tramo. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué coordenada permanece igual entre B y C?",
+      "options": [
+        "La primera, que vale 4.",
+        "La segunda, que vale 1.",
+        "La primera, que vale 5."
+      ],
+      "correct": 2,
+      "explanation": "De B a C el movimiento es vertical. Solo aumenta la segunda coordenada."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas unidades de cuadrícula se recorren en total de A a D siguiendo las flechas?",
+        "answers": [
+          "9"
+        ],
+        "hint": "Suma los tres tramos sin contar el punto inicial.",
+        "explanation": "Las distancias 4, 3 y 2 suman 9 unidades."
+      },
+      {
+        "q": "¿Qué otro camino llega desde A hasta D con dos tramos?",
+        "options": [
+          "Subir 3 y avanzar 6 a la derecha.",
+          "Avanzar 5 a la derecha y subir 3.",
+          "Subir 4 y avanzar 6 a la derecha."
+        ],
+        "correct": 0,
+        "explanation": "Desde (1, 1) se requieren seis unidades horizontales y tres verticales para llegar a (7, 4).",
+        "type": "choice",
+        "hint": "Compara por separado las dos coordenadas de la salida y la meta."
+      }
+    ],
+    "diagram": {
+      "title": "Dos cambios de dirección",
+      "items": [
+        {
+          "label": "A",
+          "detail": "Inicio en (1, 1)"
+        },
+        {
+          "label": "C",
+          "detail": "Segundo giro en (5, 4)"
+        },
+        {
+          "label": "D",
+          "detail": "Meta en (7, 4)"
+        }
+      ]
+    },
+    "iconos": [
+      "📍",
+      "⬆️",
+      "🏁"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Plano cartesiano",
+        "url": "https://www.geogebra.org/graphing?lang=es"
+      },
+      {
+        "name": "Instituto Geográfico Nacional · Perú",
+        "url": "https://www.gob.pe/ign"
+      }
+    ]
+  },
+  {
+    "id": "g05mag15",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Trayectos con coordenadas",
+    "title": "Reconstruir la salida desde la meta",
+    "fig": "geo5 15",
+    "intro": "Una ficha llegó a M, en (4, 4). El registro de ida dice «cuatro a la derecha, tres hacia arriba y dos a la izquierda». Encuentra el lugar de partida recorriendo las instrucciones al revés.",
+    "sections": [
+      {
+        "title": "Invertir el orden",
+        "text": "Al reconstruir una ruta, primero se deshace la última acción de la ida. Empezar por la primera puede llevar por puntos diferentes o hacer que salgas del plano."
+      },
+      {
+        "title": "Invertir el sentido",
+        "text": "Para deshacer el último avance de dos a la izquierda, vuelve dos a la derecha. Conserva la distancia de cada tramo y cambia su dirección. Las coordenadas permiten comprobar cada parada."
+      }
+    ],
+    "problem": "¿Desde qué par de coordenadas comenzó la ruta que termina en M?",
+    "steps": [
+      "Desde (4, 4) avanza dos a la derecha hasta (6, 4).",
+      "Baja tres hasta (6, 1).",
+      "Ve cuatro a la izquierda hasta (2, 1) y comprueba la ida."
+    ],
+    "answer": "La salida fue (2, 1). Al hacer la ida llegas a (6, 1), luego a (6, 4) y terminas en (4, 4).",
+    "research": "Dibuja un recorrido con tres tramos y marca solo su extremo final. Da a otra persona el registro de ida para que recupere la salida en el papel.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Presenta una meta y los movimientos de una ruta escolar ficticia. Pídeme deshacerlos en orden inverso y verificar la respuesta con la ida. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué punto se visita primero al reconstruir el recorrido desde M?",
+      "options": [
+        "El punto (2, 4).",
+        "El punto (6, 4).",
+        "El punto (4, 1)."
+      ],
+      "correct": 1,
+      "explanation": "Para invertir el último recorrido hacia la izquierda se avanza dos a la derecha desde (4, 4)."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuál es el valor de la primera coordenada de la salida original?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Reconstruye primero los puntos (6, 4) y (6, 1).",
+        "explanation": "Al deshacer el primer tramo de ida se resta 4 a 6 y se obtiene 2."
+      },
+      {
+        "q": "¿Qué registro devuelve a la salida por los mismos tramos?",
+        "options": [
+          "Dos a la izquierda, tres arriba y cuatro a la derecha.",
+          "Dos a la derecha, tres abajo y cuatro a la izquierda.",
+          "Cuatro a la izquierda, tres abajo y dos a la derecha."
+        ],
+        "correct": 1,
+        "explanation": "La primera ruta invierte tanto el orden como la dirección de los tres tramos de ida.",
+        "type": "choice",
+        "hint": "Empieza deshaciendo el tramo que terminó en la meta."
+      }
+    ],
+    "diagram": {
+      "title": "Una ruta en sentido inverso",
+      "items": [
+        {
+          "label": "Meta",
+          "detail": "Partir de (4, 4)"
+        },
+        {
+          "label": "Regreso",
+          "detail": "Deshacer el último paso"
+        },
+        {
+          "label": "Salida",
+          "detail": "Recuperar (2, 1)"
+        }
+      ]
+    },
+    "iconos": [
+      "🏁",
+      "↪️",
+      "📍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Plano cartesiano",
+        "url": "https://www.geogebra.org/graphing?lang=es"
+      },
+      {
+        "name": "Instituto Geográfico Nacional · Perú",
+        "url": "https://www.gob.pe/ign"
+      }
+    ]
+  },
+  {
+    "id": "g05mag16",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Reflejar y cambiar el tamaño",
+    "title": "Reflejar un vértice entre columnas",
+    "fig": "geo5 16",
+    "intro": "Un cuadrilátero de una cuadrícula tiene un vértice P en (3, 4). Se refleja respecto de la línea vertical que pasa por la marca horizontal 5. La línea queda dentro del dibujo, lejos del origen.",
+    "sections": [
+      {
+        "title": "Mantener la misma fila",
+        "text": "Para reflejar en una línea vertical, sigue la fila del vértice hasta encontrar el eje. La segunda coordenada se conserva. Cuenta espacios entre las líneas y no el número de marcas."
+      },
+      {
+        "title": "La distancia se repite",
+        "text": "De la columna 3 a la 5 hay dos espacios. Recorre otros dos desde el eje hacia el lado opuesto. El punto original y su imagen quedan separados por cuatro espacios."
+      }
+    ],
+    "problem": "¿Cuál es la posición de la imagen de P y cómo puedes comprobarla?",
+    "steps": [
+      "Conserva la segunda coordenada 4.",
+      "Halla la distancia horizontal al eje, 5 menos 3 es 2.",
+      "Avanza dos desde 5 hasta 7 y revisa que el eje quede a la mitad."
+    ],
+    "answer": "La imagen de P está en (7, 4). Las columnas 3 y 7 quedan a igual distancia de la columna 5.",
+    "research": "Refleja también los puntos (1, 1), (3, 1) y (1, 3). Une los cuatro nuevos vértices siguiendo el orden del contorno y compara las longitudes de los lados.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Plantea una reflexión en un eje vertical que pase por la columna 5. Dame dos vértices y pídeme comprobar las distancias a ambos lados. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Dónde se refleja el punto (1, 3) con ese mismo eje?",
+      "options": [
+        "En (6, 3).",
+        "En (1, 7).",
+        "En (9, 3)."
+      ],
+      "correct": 2,
+      "explanation": "El punto está cuatro espacios a la izquierda de 5. Cuatro a la derecha de 5 llevan a 9 y la fila 3 se conserva."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas unidades separan P de su imagen sobre la misma fila?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Cuenta los dos espacios de cada lado del eje.",
+        "explanation": "De la columna 3 a la 7 hay cuatro espacios."
+      },
+      {
+        "q": "¿Qué comprobación descarta (8, 4) como imagen de P?",
+        "options": [
+          "Su distancia al eje es 3 y la de P es 2.",
+          "El punto se encuentra a la derecha del eje.",
+          "La segunda coordenada sigue valiendo 4."
+        ],
+        "correct": 0,
+        "explanation": "La fila coincide y el lado es el correcto, pero falla la igualdad de distancias al eje.",
+        "type": "choice",
+        "hint": "Compara cuánto dista cada punto de la columna 5."
+      }
+    ],
+    "diagram": {
+      "title": "Un reflejo en la cuadrícula",
+      "items": [
+        {
+          "label": "Eje",
+          "detail": "Columna 5"
+        },
+        {
+          "label": "Distancia",
+          "detail": "Dos espacios por lado"
+        },
+        {
+          "label": "Imagen",
+          "detail": "P pasa a (7, 4)"
+        }
+      ]
+    },
+    "iconos": [
+      "🪞",
+      "↔️",
+      "📍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Plano cartesiano",
+        "url": "https://www.geogebra.org/graphing?lang=es"
+      },
+      {
+        "name": "GeoGebra · Geometría",
+        "url": "https://www.geogebra.org/geometry?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g05mag17",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Reflejar y cambiar el tamaño",
+    "title": "Un lado que coincide con el eje",
+    "fig": "geo5 17",
+    "intro": "En la cuadrícula, la línea horizontal de altura 3 es el eje de reflexión. Dos vértices del cuadrilátero están en (1, 3) y (4, 3). Un tercero está en (4, 5) y otro en (2, 4).",
+    "sections": [
+      {
+        "title": "Puntos que quedan en su lugar",
+        "text": "Un punto sobre el eje está a distancia cero de esa línea. Su reflejo coincide con él. Si los extremos de un lado están en el eje, el lado completo queda en el mismo lugar."
+      },
+      {
+        "title": "Cambiar de altura",
+        "text": "En esta reflexión se conserva la primera coordenada. Si un vértice se ubica dos filas por encima del eje, su imagen estará dos filas por debajo. El punto (4, 5) queda en (4, 1)."
+      }
+    ],
+    "problem": "¿Qué elementos comparten el cuadrilátero original y su imagen?",
+    "steps": [
+      "Busca los dos vértices que tienen 3 como segunda coordenada.",
+      "Observa el segmento horizontal que los une.",
+      "Refleja los otros dos vértices por debajo de la línea."
+    ],
+    "answer": "Ambas figuras comparten el lado de (1, 3) a (4, 3). Los demás vértices se reflejan en (4, 1) y (2, 2).",
+    "research": "Dibuja otro cuadrilátero que tenga exactamente un vértice sobre la línea horizontal 3. Refleja los demás y señala qué punto permanece en el mismo sitio.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame un cuadrilátero con un lado sobre un eje horizontal de altura 3. Hazme explicar por qué unos puntos se conservan y otros cambian de altura. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué vértice queda en el mismo lugar al reflejarlo?",
+      "options": [
+        "El punto (2, 4).",
+        "El punto (1, 3).",
+        "El punto (4, 5)."
+      ],
+      "correct": 1,
+      "explanation": "El punto (1, 3) pertenece al eje horizontal de altura 3. Los otros están encima."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas unidades mide el lado que comparten ambas figuras?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Compara las columnas 1 y 4.",
+        "explanation": "La longitud es 4 menos 1, igual a tres unidades."
+      },
+      {
+        "q": "¿Dónde aparece la imagen del vértice (2, 4)?",
+        "options": [
+          "En (2, 1).",
+          "En (4, 2).",
+          "En (2, 2)."
+        ],
+        "correct": 2,
+        "explanation": "El punto queda una unidad por encima de la fila 3. Su reflejo conserva la columna 2 y baja a la fila 2.",
+        "type": "choice",
+        "hint": "Cuenta la distancia desde la altura 4 hasta la 3."
+      }
+    ],
+    "diagram": {
+      "title": "Reflexión horizontal",
+      "items": [
+        {
+          "label": "Lado",
+          "detail": "Sobre la línea de altura 3"
+        },
+        {
+          "label": "Reflejo",
+          "detail": "La columna se conserva"
+        },
+        {
+          "label": "Imagen",
+          "detail": "La altura 5 pasa a 1"
+        }
+      ]
+    },
+    "iconos": [
+      "📏",
+      "🪞",
+      "⬇️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Plano cartesiano",
+        "url": "https://www.geogebra.org/graphing?lang=es"
+      },
+      {
+        "name": "GeoGebra · Geometría",
+        "url": "https://www.geogebra.org/geometry?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g05mag18",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Reflejar y cambiar el tamaño",
+    "title": "Duplicar lados y contar las celdas",
+    "fig": "geo5 18",
+    "intro": "Una tarjeta rectangular mide 3 unidades de largo y 2 de alto. En papel cuadriculado se amplía al doble desde la esquina (0, 0). Compara el cambio del contorno y de la superficie.",
+    "sections": [
+      {
+        "title": "Un mismo factor",
+        "text": "Ampliar al doble significa multiplicar por dos cada longitud. El nuevo rectángulo mide 6 por 4. El perímetro original es 3 + 2 + 3 + 2 = 10 unidades. El nuevo es 20 unidades."
+      },
+      {
+        "title": "Dos cambios a la vez",
+        "text": "Cada celda del modelo se convierte en un bloque de dos filas y dos columnas, de cuatro celdas. Hay el doble de celdas en cada fila y el doble de filas."
+      }
+    ],
+    "problem": "Una compañera piensa que el rectángulo ampliado cubre 12 celdas porque el original cubría 6. ¿Cómo lo compruebas?",
+    "steps": [
+      "Cuenta 3 × 2 = 6 celdas en el modelo.",
+      "Cuenta seis celdas en cada una de las cuatro filas nuevas.",
+      "Compara 6 × 4 = 24 con la cantidad inicial."
+    ],
+    "answer": "La ampliación contiene 24 celdas. El perímetro se duplica y la cantidad de celdas se cuadruplica.",
+    "research": "Amplía en papel un rectángulo de 2 por 4 al doble. Compara los perímetros y las cantidades de celdas antes y después con las del ejemplo.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Guíame para ampliar un rectángulo al doble. Pregunta por longitudes, contorno y superficie por separado. Pídeme explicar con un dibujo por qué las celdas se multiplican por cuatro. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Cuál es la esquina opuesta al origen tras la ampliación del modelo de 3 por 2?",
+      "options": [
+        "El punto (6, 4).",
+        "El punto (6, 2).",
+        "El punto (5, 4)."
+      ],
+      "correct": 0,
+      "explanation": "Se duplican los dos desplazamientos desde el origen, el horizontal de 3 y el vertical de 2."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas unidades mide el perímetro de la tarjeta ampliada de 6 por 4?",
+        "answers": [
+          "20"
+        ],
+        "hint": "Suma los cuatro lados y no las celdas interiores.",
+        "explanation": "6 + 4 + 6 + 4 son 20 unidades de borde."
+      },
+      {
+        "q": "¿Cuántas celdas nuevas representan una sola celda original?",
+        "options": [
+          "Cuatro, en dos filas de dos.",
+          "Dos, colocadas en una sola fila.",
+          "Seis, como en el rectángulo inicial."
+        ],
+        "correct": 0,
+        "explanation": "El ancho y el alto de cada celda se duplican. Dos por dos forman cuatro celdas.",
+        "type": "choice",
+        "hint": "Amplía un solo cuadradito antes de mirar la figura completa."
+      }
+    ],
+    "diagram": {
+      "title": "Una ampliación al doble",
+      "items": [
+        {
+          "label": "Medidas",
+          "detail": "De 3 por 2 a 6 por 4"
+        },
+        {
+          "label": "Contorno",
+          "detail": "De 10 a 20 unidades"
+        },
+        {
+          "label": "Área",
+          "detail": "De 6 a 24 celdas"
+        }
+      ]
+    },
+    "iconos": [
+      "📏",
+      "🟧",
+      "🟩"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Constructor de Áreas",
+        "url": "https://phet.colorado.edu/es/simulations/area-builder"
+      },
+      {
+        "name": "GeoGebra · Plano cartesiano",
+        "url": "https://www.geogebra.org/graphing?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g05mag19",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Construir y revisar una escala",
+    "title": "Reducir desde una esquina fija",
+    "fig": "geo5 19",
+    "intro": "Un afiche rectangular ocupa desde (1, 1) hasta la esquina opuesta (7, 5). Su base mide 6 unidades y su altura 4. Redúcelo a la mitad conservando la esquina inferior izquierda.",
+    "sections": [
+      {
+        "title": "Desde dónde contar",
+        "text": "La esquina fija no es el origen del plano. Primero mide los desplazamientos desde (1, 1) hasta la esquina opuesta. La distancia horizontal es 7 menos 1 y la vertical es 5 menos 1."
+      },
+      {
+        "title": "Reducir y volver a situar",
+        "text": "La mitad de 6 es 3 y la mitad de 4 es 2. Usa esas medidas a partir de la esquina que debe permanecer fija. Dividir las coordenadas finales sin considerar el inicio cambiaría el lugar de apoyo."
+      }
+    ],
+    "problem": "¿La esquina superior derecha de la copia debe quedar en (3, 2) o en (4, 3)?",
+    "steps": [
+      "Parte del punto fijo (1, 1).",
+      "Avanza 3 a la derecha hasta (4, 1).",
+      "Sube 2 desde allí y comprueba que las longitudes se redujeron a la mitad."
+    ],
+    "answer": "La esquina queda en (4, 3). Los números 3 y 2 indican las nuevas longitudes y no la posición final.",
+    "research": "Reduce a la mitad un rectángulo que vaya de (2, 2) a (8, 6). Mantén fija la esquina inferior izquierda y marca las cuatro esquinas de la copia.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame dos esquinas opuestas de un rectángulo con medidas pares y una esquina fija distinta del origen. Pídeme reducirlo a la mitad sin cambiar el punto fijo. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Cuál es el primer cálculo para reducir este afiche?",
+      "options": [
+        "Hallar las longitudes desde (1, 1).",
+        "Restar dos a todas las coordenadas.",
+        "Dividir todas las coordenadas sin revisar la esquina fija."
+      ],
+      "correct": 0,
+      "explanation": "Las distancias se miden desde la esquina que permanece en el mismo lugar."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas unidades mide la altura del afiche reducido?",
+        "answers": [
+          "2"
+        ],
+        "hint": "La altura original va de 1 a 5.",
+        "explanation": "La altura inicial es 4 y su mitad es 2."
+      },
+      {
+        "q": "¿Qué esquina inferior derecha corresponde a la copia reducida?",
+        "options": [
+          "La de (4, 1).",
+          "La de (3, 1).",
+          "La de (4, 3)."
+        ],
+        "correct": 0,
+        "explanation": "La base empieza en (1, 1), avanza tres unidades y conserva la altura 1.",
+        "type": "choice",
+        "hint": "Busca el extremo de la base antes de subir."
+      }
+    ],
+    "diagram": {
+      "title": "Una esquina que permanece",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "Siempre en (1, 1)"
+        },
+        {
+          "label": "Reducción",
+          "detail": "De 6 por 4 a 3 por 2"
+        },
+        {
+          "label": "Esquina opuesta",
+          "detail": "Llega a (4, 3)"
+        }
+      ]
+    },
+    "iconos": [
+      "📍",
+      "📐",
+      "🔎"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Plano cartesiano",
+        "url": "https://www.geogebra.org/graphing?lang=es"
+      },
+      {
+        "name": "GeoGebra · Geometría",
+        "url": "https://www.geogebra.org/geometry?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g05mag20",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Construir y revisar una escala",
+    "title": "¿Ampliación o dibujo estirado?",
+    "fig": "geo5 20",
+    "intro": "El diseño de una etiqueta mide 3 cuadros de ancho y 2 de alto. Una copia tiene 6 cuadros de ancho y 3 de alto. La persona que hizo la copia cree que la amplió al doble.",
+    "sections": [
+      {
+        "title": "Comprobar las dos direcciones",
+        "text": "El ancho pasó de 3 a 6. Para saber si se conserva la forma también hay que revisar el alto. Con el mismo cambio, dos cuadros de altura deberían convertirse en cuatro."
+      },
+      {
+        "title": "Una forma de corregir",
+        "text": "Si se conserva el ancho de seis cuadros y se quiere una copia al doble, añade una fila completa. Cada lado de la etiqueta tendrá el doble de la medida correspondiente en el original."
+      }
+    ],
+    "problem": "¿Por qué la propuesta de 6 por 3 no cumple el encargo y cuántas celdas faltan?",
+    "steps": [
+      "Duplica 3 y 2 por separado.",
+      "Compara el alto esperado de 4 con el alto actual de 3.",
+      "Cuenta las celdas de la fila que falta, de ancho 6."
+    ],
+    "answer": "Falta una fila de seis celdas. La etiqueta correcta mide 6 por 4 y mantiene las proporciones del modelo.",
+    "research": "Haz dos propuestas para ampliar un rectángulo de 4 por 3. Una debe conservar la forma y la otra cambiar una sola dimensión de manera distinta. Pide que las comparen.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Muéstrame tres copias de un mismo rectángulo usando medidas enteras. Pídeme verificar ambas dimensiones y corregir una copia deformada. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué comprobación permite descubrir el error?",
+      "options": [
+        "Comprobar que la copia tiene más celdas que el modelo.",
+        "Comparar también la altura de 3 con el doble de 2.",
+        "Confirmar solamente que 6 es el doble de 3."
+      ],
+      "correct": 1,
+      "explanation": "El ancho sí se duplicó. La altura tendría que pasar de 2 a 4."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas celdas cubre la propuesta inicial de 6 por 3 antes de corregirla?",
+        "answers": [
+          "18"
+        ],
+        "hint": "Cuenta tres filas de seis.",
+        "explanation": "Tres grupos de seis celdas cubren 18."
+      },
+      {
+        "q": "¿Qué otra copia conserva las proporciones del modelo de 3 por 2?",
+        "options": [
+          "Una de 9 por 6.",
+          "Una de 9 por 4.",
+          "Una de 6 por 5."
+        ],
+        "correct": 0,
+        "explanation": "Al triplicar ambas medidas se obtiene 9 por 6.",
+        "type": "choice",
+        "hint": "Busca un mismo número que multiplique tanto el ancho como el alto."
+      }
+    ],
+    "diagram": {
+      "title": "Comprobación de una copia",
+      "items": [
+        {
+          "label": "Modelo",
+          "detail": "Tres por dos"
+        },
+        {
+          "label": "Revisión",
+          "detail": "El alto solo llegó a 3"
+        },
+        {
+          "label": "Corrección",
+          "detail": "Seis por cuatro"
+        }
+      ]
+    },
+    "iconos": [
+      "🟨",
+      "📏",
+      "🟦"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Constructor de Áreas",
+        "url": "https://phet.colorado.edu/es/simulations/area-builder"
+      },
+      {
+        "name": "PhET · Medidas",
+        "url": "https://phet.colorado.edu/es/simulations/ratio-and-proportion"
+      }
+    ]
+  },
+  {
+    "id": "g05mag21",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Construir y revisar una escala",
+    "title": "La inclinación de un paralelogramo ampliado",
+    "fig": "geo5 21",
+    "intro": "Un diseño de una franja tiene vértices en (0, 0), (2, 0), (3, 2) y (1, 2). Sus lados opuestos son paralelos. Amplía al doble desde el origen sin cambiar la inclinación de los lados.",
+    "sections": [
+      {
+        "title": "Desplazamientos desde el origen",
+        "text": "Cada vértice se obtiene contando a la derecha y hacia arriba desde (0, 0). Para ampliar al doble desde este punto duplica ambos conteos. El origen permanece fijo."
+      },
+      {
+        "title": "Revisar un lado inclinado",
+        "text": "En el modelo, desde la esquina inferior izquierda hasta la superior izquierda se avanza 1 a la derecha y 2 hacia arriba. En la ampliación se avanza 2 a la derecha y 4 hacia arriba."
+      }
+    ],
+    "problem": "¿Qué cuatro vértices permiten trazar la copia sin perder la inclinación?",
+    "steps": [
+      "Conserva (0, 0) y cambia (2, 0) a (4, 0).",
+      "Duplica las dos coordenadas de (3, 2) para obtener (6, 4).",
+      "Transforma (1, 2) en (2, 4) y une los puntos en el orden inicial."
+    ],
+    "answer": "Los vértices son (0, 0), (4, 0), (6, 4) y (2, 4). Los lados inclinados conservan su dirección.",
+    "research": "Traza ambas figuras y compara el avance horizontal y vertical de los dos lados inclinados. Señala un error que aparecería si solo se duplicaran las alturas.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Propón un paralelogramo sencillo con una esquina en el origen. Pídeme duplicar sus coordenadas y revisar la inclinación usando los desplazamientos de un lado. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Cuál es la imagen de (1, 2) al ampliar al doble desde el origen?",
+      "options": [
+        "El punto (1, 4).",
+        "El punto (2, 4).",
+        "El punto (3, 4)."
+      ],
+      "correct": 1,
+      "explanation": "La distancia horizontal se duplica de 1 a 2 y la vertical de 2 a 4."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas unidades mide la base horizontal de la figura ampliada?",
+        "answers": [
+          "4"
+        ],
+        "hint": "La base original va de 0 a 2.",
+        "explanation": "La base de dos unidades se duplica hasta cuatro."
+      },
+      {
+        "q": "¿Qué movimiento sigue el lado derecho de la copia desde (4, 0) hasta (6, 4)?",
+        "options": [
+          "Uno a la derecha y dos hacia arriba.",
+          "Cuatro a la derecha y dos hacia arriba.",
+          "Dos a la derecha y cuatro hacia arriba."
+        ],
+        "correct": 2,
+        "explanation": "Se comparan 4 y 6 en horizontal y 0 y 4 en vertical. El movimiento coincide con el del lado opuesto.",
+        "type": "choice",
+        "hint": "Resta las coordenadas de partida a las de llegada."
+      }
+    ],
+    "diagram": {
+      "title": "Escala en dos direcciones",
+      "items": [
+        {
+          "label": "Modelo",
+          "detail": "Se inclina 1 a la derecha y 2 arriba"
+        },
+        {
+          "label": "Copia",
+          "detail": "Se inclina 2 a la derecha y 4 arriba"
+        },
+        {
+          "label": "Vértice",
+          "detail": "(3, 2) pasa a (6, 4)"
+        }
+      ]
+    },
+    "iconos": [
+      "📐",
+      "↗️",
+      "📍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "GeoGebra · Plano cartesiano",
+        "url": "https://www.geogebra.org/graphing?lang=es"
+      },
+      {
+        "name": "PhET · Cuadriláteros",
+        "url": "https://phet.colorado.edu/es/simulations/quadrilateral"
+      }
+    ]
+  },
+  {
+    "id": "g05mag22",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Medidas de longitud",
+    "title": "Un trayecto expresado en dos unidades",
+    "fig": "geo5 22",
+    "intro": "Una ruta imaginaria de un valle de Junín tiene dos tramos. De A a B hay 1 km y 250 m. De B a C hay 850 m. Calcula la distancia completa y exprésala en kilómetros y metros.",
+    "sections": [
+      {
+        "title": "Usar una unidad común",
+        "text": "Un kilómetro equivale a 1000 metros. Para sumar los tramos, expresa primero el kilómetro en metros y añade los 250 m del primer recorrido."
+      },
+      {
+        "title": "Volver a agrupar",
+        "text": "Al reunir los metros, busca cuántos grupos completos de 1000 se forman. Los metros que no completan otro grupo se indican después de los kilómetros."
+      }
+    ],
+    "problem": "¿Cuánto mide la ruta de A a C pasando por B?",
+    "steps": [
+      "Convierte el primer tramo en 1000 + 250 = 1250 m.",
+      "Agrega 850 m para obtener 2100 m.",
+      "Separa 2000 m, equivalentes a 2 km, y conserva los 100 m restantes."
+    ],
+    "answer": "El trayecto completo mide 2100 m, equivalentes a 2 km y 100 m.",
+    "research": "Dibuja una ruta ficticia de tres tramos de 700 m, 600 m y 1 km. Halla su longitud en metros y vuelve a escribirla en kilómetros y metros.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Genera dos tramos de un camino imaginario del Perú, uno en kilómetros y metros y otro en metros. Pídeme calcular y comprobar la suma en ambas formas. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Cuál es el primer tramo expresado solo en metros?",
+      "options": [
+        "1025 m.",
+        "1250 m.",
+        "2500 m."
+      ],
+      "correct": 1,
+      "explanation": "El kilómetro aporta 1000 m y se agregan 250 m."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos metros más tiene el primer tramo que el segundo?",
+        "answers": [
+          "400"
+        ],
+        "hint": "Resta 850 a la longitud de A a B en metros.",
+        "explanation": "1250 m menos 850 m dan 400 m."
+      },
+      {
+        "q": "¿Cuál es la longitud de ida y vuelta por la misma ruta completa?",
+        "options": [
+          "4 km y 200 m.",
+          "4 km y 100 m.",
+          "2 km y 200 m."
+        ],
+        "correct": 0,
+        "explanation": "El doble de 2100 m son 4200 m. Cuatro grupos de mil dejan 200 m.",
+        "type": "choice",
+        "hint": "Suma dos veces la distancia de A a C."
+      }
+    ],
+    "diagram": {
+      "title": "Una sola distancia",
+      "items": [
+        {
+          "label": "Tramo A a B",
+          "detail": "1250 m"
+        },
+        {
+          "label": "Tramo B a C",
+          "detail": "850 m"
+        },
+        {
+          "label": "Total",
+          "detail": "2 km y 100 m"
+        }
+      ]
+    },
+    "iconos": [
+      "🛤️",
+      "📏",
+      "🏁"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      },
+      {
+        "name": "Instituto Geográfico Nacional · Perú",
+        "url": "https://www.gob.pe/ign"
+      }
+    ]
+  },
+  {
+    "id": "g05mag23",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Medidas de longitud",
+    "title": "Ordenar cintas mediante una referencia",
+    "fig": "geo5 23",
+    "intro": "En un taller de Cajamarca hay tres cintas. A mide 135 cm, B mide 1 m y 40 cm y C mide 148 cm. El equipo conoce dos comparaciones y quiere justificar una tercera.",
+    "sections": [
+      {
+        "title": "Convertir para comparar",
+        "text": "Un metro equivale a 100 cm. La cinta B mide 140 cm. Con todas las medidas en centímetros se pueden ordenar las tres longitudes sin confundir el número de metros con el de centímetros."
+      },
+      {
+        "title": "Una relación que se transmite",
+        "text": "Si A es más corta que B y B es más corta que C, necesariamente A es más corta que C. Esta propiedad se llama transitividad. B sirve como referencia entre los extremos."
+      }
+    ],
+    "problem": "¿Cómo justificas el orden de las cintas y cuánto separa a la más corta de la más larga?",
+    "steps": [
+      "Expresa B como 100 + 40 = 140 cm.",
+      "Comprueba que 135 es menor que 140 y que 140 es menor que 148.",
+      "Calcula 148 menos 135 para comparar los extremos."
+    ],
+    "answer": "De menor a mayor, el orden es A, B y C. La diferencia entre C y A es 13 cm.",
+    "research": "Dibuja tres cintas reducidas sobre una cuadrícula. Inventa nuevas longitudes en metros y centímetros. Comprueba si dos comparaciones bastan para ordenar las tres.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame dos comparaciones de longitud que formen una cadena. Pídeme inferir una tercera y comprobarla con medidas equivalentes en centímetros. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué relación permite ubicar B entre A y C?",
+      "options": [
+        "135 cm es menor que 140 cm y 140 cm es menor que 148 cm.",
+        "B mide 40 cm y por eso es la primera.",
+        "140 cm es menor que 135 cm y mayor que 148 cm."
+      ],
+      "correct": 0,
+      "explanation": "Convertir el metro de B da 140 cm. Ese valor queda entre 135 y 148."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos centímetros más mide C que B?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Resta 140 a 148.",
+        "explanation": "La cinta C supera a la intermedia en 8 cm."
+      },
+      {
+        "q": "Si una cuarta cinta D es más larga que C, ¿qué puedes asegurar?",
+        "options": [
+          "D mide exactamente 149 cm.",
+          "D también es más larga que A y B.",
+          "D está entre B y C."
+        ],
+        "correct": 1,
+        "explanation": "Como C es la mayor de las tres originales, una cinta mayor que C supera a todas. No se conoce su medida exacta.",
+        "type": "choice",
+        "hint": "Usa el orden que ya comprobaste."
+      }
+    ],
+    "diagram": {
+      "title": "Una cadena de longitudes",
+      "items": [
+        {
+          "label": "Cinta A",
+          "detail": "135 cm"
+        },
+        {
+          "label": "Cinta B",
+          "detail": "140 cm"
+        },
+        {
+          "label": "Cinta C",
+          "detail": "148 cm"
+        }
+      ]
+    },
+    "iconos": [
+      "🎀",
+      "📏",
+      "🧵"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      },
+      {
+        "name": "GeoGebra · Geometría",
+        "url": "https://www.geogebra.org/geometry?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g05mag24",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Estimar y medir contornos",
+    "title": "¿Qué tan cerca estuvo la estimación?",
+    "fig": "geo5 24",
+    "intro": "En un plano escolar, un grupo estima que una ruta mide cuatro tramos de 200 m. El registro de medición indica 940 m. Usa la diferencia para evaluar la estimación sin recorrer calles reales.",
+    "sections": [
+      {
+        "title": "Una unidad de referencia",
+        "text": "Estimar es proponer una medida aproximada a partir de algo conocido. Un tramo de 200 m sirve para imaginar cuántas veces cabría en la ruta. Cuatro tramos representan 800 m."
+      },
+      {
+        "title": "Evaluar la diferencia",
+        "text": "Compara 800 m con el dato medido de 940 m. La estimación queda por debajo de la medición. Una estimación de cinco tramos llegaría a 1000 m y quedaría por encima."
+      }
+    ],
+    "problem": "¿Cuál de las estimaciones, cuatro o cinco tramos, queda más cerca de los 940 m medidos?",
+    "steps": [
+      "Halla cuánto falta desde 800 hasta 940, que son 140 m.",
+      "Calcula cuánto sobra desde 940 hasta 1000, que son 60 m.",
+      "Compara las dos diferencias sin importar si faltó o sobró distancia."
+    ],
+    "answer": "Cinco tramos de 200 m dan la estimación más cercana. Se pasa por 60 m, mientras que con cuatro tramos faltan 140 m.",
+    "research": "En un croquis inventado compara 600 m y 800 m como estimaciones de un camino de 710 m. Explica por qué una queda más cerca aunque sea mayor.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame una medida y dos estimaciones, una por debajo y otra por encima. Pídeme comparar ambas diferencias antes de elegir una. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Cómo se obtiene la estimación de cuatro tramos?",
+      "options": [
+        "Se multiplica 4 por 200 m.",
+        "Se divide la medida 200 m entre 4.",
+        "Se suman 4 m y 200 m."
+      ],
+      "correct": 0,
+      "explanation": "La referencia de 200 m se considera cuatro veces en la ruta."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos metros faltan a la estimación de 800 m para alcanzar 940 m?",
+        "answers": [
+          "140"
+        ],
+        "hint": "Calcula la diferencia entre ambos datos.",
+        "explanation": "940 menos 800 son 140 metros."
+      },
+      {
+        "q": "Otro grupo estima 900 m. ¿Cómo queda frente a la estimación de 1000 m?",
+        "options": [
+          "Queda más lejos, con una diferencia de 100 m.",
+          "Queda más cerca, con una diferencia de 40 m.",
+          "Queda igual de cerca, con una diferencia de 60 m."
+        ],
+        "correct": 1,
+        "explanation": "La medición de 940 m está a 40 m de 900 y a 60 m de 1000.",
+        "type": "choice",
+        "hint": "Calcula cuánto habría que añadir o retirar en cada caso."
+      }
+    ],
+    "diagram": {
+      "title": "Aproximar una ruta",
+      "items": [
+        {
+          "label": "Referencia",
+          "detail": "Un tramo de 200 m"
+        },
+        {
+          "label": "Medición",
+          "detail": "940 m"
+        },
+        {
+          "label": "Comparación",
+          "detail": "Importa la diferencia"
+        }
+      ]
+    },
+    "iconos": [
+      "👣",
+      "📏",
+      "🧭"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      },
+      {
+        "name": "Instituto Geográfico Nacional · Perú",
+        "url": "https://www.gob.pe/ign"
+      }
+    ]
+  },
+  {
+    "id": "g05mag25",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Estimar y medir contornos",
+    "title": "La cerca exterior de dos huertos",
+    "fig": "geo5 25",
+    "intro": "Dos huertos rectangulares de una escuela de Huánuco se unen por un lado de 3 m. El primero mide 5 m por 3 m y el segundo 4 m por 3 m. Se quiere cercar solo el borde exterior del conjunto.",
+    "sections": [
+      {
+        "title": "Un rectángulo mayor",
+        "text": "Los largos se suman porque los huertos están uno junto a otro. El nuevo largo mide 9 m y el ancho común sigue siendo 3 m. La línea que separaba los huertos queda dentro."
+      },
+      {
+        "title": "Una suma que cuenta de más",
+        "text": "Si calculas los perímetros por separado, obtienes 16 m y 14 m. La suma cuenta la unión de 3 m una vez por cada huerto. Para obtener el exterior hay que descontarla dos veces."
+      }
+    ],
+    "problem": "¿Cuántos metros de cerca se necesitan y cómo lo compruebas con los dos procedimientos?",
+    "steps": [
+      "Recorre el rectángulo completo, 9 + 3 + 9 + 3.",
+      "Suma los bordes individuales, 16 + 14 = 30 m.",
+      "Quita las dos apariciones de la unión, 30 menos 6."
+    ],
+    "answer": "El perímetro exterior es de 24 m. Ambos procedimientos dan el mismo resultado.",
+    "research": "Dibuja dos parcelas de 6 por 2 y 3 por 2 unidas por un lado de 2 unidades. Compara el borde exterior con la suma de los dos perímetros iniciales.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame dos parcelas rectangulares unidas por un lado completo de igual longitud. Pídeme hallar el borde exterior de dos maneras y justificar el descuento. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Por qué se descuentan 6 m de la suma de los perímetros?",
+      "options": [
+        "Se retiraron los dos lados cortos exteriores.",
+        "El nuevo ancho mide 6 m.",
+        "La unión de 3 m se contó en ambos huertos."
+      ],
+      "correct": 2,
+      "explanation": "La misma división forma parte de cada borde individual y queda dentro del conjunto."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si también se coloca una división interior de 3 m una sola vez, ¿cuántos metros de cerca se requieren en total?",
+        "answers": [
+          "27"
+        ],
+        "hint": "Añade una división al contorno exterior de 24 m.",
+        "explanation": "24 m exteriores y 3 m de división suman 27 m."
+      },
+      {
+        "q": "¿Cuáles son las dimensiones del rectángulo que reúne los dos huertos?",
+        "options": [
+          "5 m por 7 m.",
+          "9 m por 6 m.",
+          "9 m por 3 m."
+        ],
+        "correct": 2,
+        "explanation": "Se unen los lados de 3 m, por lo que el largo reúne 5 y 4 y el ancho queda en 3.",
+        "type": "choice",
+        "hint": "Sigue la línea horizontal completa del esquema."
+      }
+    ],
+    "diagram": {
+      "title": "Cerca de dos huertos",
+      "items": [
+        {
+          "label": "Huerto A",
+          "detail": "5 m por 3 m"
+        },
+        {
+          "label": "Huerto B",
+          "detail": "4 m por 3 m"
+        },
+        {
+          "label": "Exterior",
+          "detail": "24 m de cerca"
+        }
+      ]
+    },
+    "iconos": [
+      "🌱",
+      "🥕",
+      "🪴"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Constructor de Áreas",
+        "url": "https://phet.colorado.edu/es/simulations/area-builder"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      }
+    ]
+  },
+  {
+    "id": "g05mag26",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Estimar y medir contornos",
+    "title": "Tres vueltas de cinta alrededor del patio",
+    "fig": "geo5 26",
+    "intro": "En una maqueta de una escuela de Ica se representa un patio rectangular de 7 m por 4 m. El diseño de la feria requiere tres vueltas completas de cinta por el contorno del patio real. No se considera material para nudos.",
+    "sections": [
+      {
+        "title": "Una vuelta completa",
+        "text": "El perímetro suma el largo y el ancho dos veces cada uno. El plano representa un patio, pero la compra de cinta usa las medidas reales dadas en metros."
+      },
+      {
+        "title": "Varias vueltas",
+        "text": "Cada vuelta recorre exactamente el mismo borde. Primero calcula una vuelta completa y luego multiplica por el número de vueltas. Finalmente compara el resultado con la longitud del rollo."
+      }
+    ],
+    "problem": "¿Alcanza un rollo de 70 m para las tres vueltas? ¿Qué longitud quedaría?",
+    "steps": [
+      "Calcula 7 + 4 + 7 + 4 = 22 m.",
+      "Multiplica 3 × 22 para hallar la cinta requerida.",
+      "Compara los 66 m que se usarán con los 70 m disponibles."
+    ],
+    "answer": "El rollo alcanza para las tres vueltas y sobran 4 m.",
+    "research": "Traza el patio a escala de un cuadro por metro. Usa un color para cada vuelta en tres copias. Calcula cuánto faltaría para una cuarta vuelta con el mismo rollo.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame las dimensiones de un patio y la longitud de un rollo. Pídeme calcular cuántas vueltas completas se pueden hacer y qué longitud queda. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué medida corresponde a una sola vuelta del patio?",
+      "options": [
+        "28 m.",
+        "22 m.",
+        "11 m."
+      ],
+      "correct": 1,
+      "explanation": "Una vuelta incluye dos lados de 7 m y dos de 4 m. El producto 7 por 4 cuenta superficie."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos metros se usan en las tres vueltas juntas?",
+        "answers": [
+          "66"
+        ],
+        "hint": "Multiplica la longitud de una vuelta por tres.",
+        "explanation": "Tres vueltas de 22 m suman 66 m."
+      },
+      {
+        "q": "¿Cuánto faltaría para una cuarta vuelta completa usando los 4 m que sobraron?",
+        "options": [
+          "26 m.",
+          "18 m.",
+          "22 m."
+        ],
+        "correct": 1,
+        "explanation": "Una vuelta requiere 22 m y ya hay 4 m disponibles, por eso faltan 18.",
+        "type": "choice",
+        "hint": "Resta lo disponible a la medida de una vuelta."
+      }
+    ],
+    "diagram": {
+      "title": "Cinta para el patio",
+      "items": [
+        {
+          "label": "Patio",
+          "detail": "7 m por 4 m"
+        },
+        {
+          "label": "Vueltas",
+          "detail": "Tres veces el perímetro"
+        },
+        {
+          "label": "Rollo",
+          "detail": "Se usan 66 de 70 m"
+        }
+      ]
+    },
+    "iconos": [
+      "🏫",
+      "🧵",
+      "📏"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Constructor de Áreas",
+        "url": "https://phet.colorado.edu/es/simulations/area-builder"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      }
+    ]
+  },
+  {
+    "id": "g05mag27",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Medir superficies por composición",
+    "title": "Mover dos celdas y comparar el borde",
+    "fig": "geo5 27",
+    "intro": "Un mosaico ocupa cuatro filas con 2, 4, 4 y 2 celdas. Todas empiezan en la misma columna. Las dos celdas inferiores se trasladan al extremo derecho de la primera fila y completan un rectángulo.",
+    "sections": [
+      {
+        "title": "La superficie se conserva",
+        "text": "La nueva figura tiene tres filas de cuatro celdas. Si ninguna pieza se superpone y se usan todas sin dejar huecos interiores, se conserva la cantidad de superficie cubierta."
+      },
+      {
+        "title": "El contorno puede cambiar",
+        "text": "Para medir el perímetro cuenta solo lados de celda expuestos. En la primera figura hay 2 arriba, 2 abajo, 4 a la izquierda, 4 de tramos verticales a la derecha y 4 de escalones horizontales."
+      }
+    ],
+    "problem": "¿Tienen las dos figuras la misma superficie y el mismo perímetro?",
+    "steps": [
+      "Suma las filas iniciales, 2 + 4 + 4 + 2, y compara con 3 × 4.",
+      "Cuenta el borde inicial, 2 + 2 + 4 + 4 + 4 = 16 unidades.",
+      "Rodea el nuevo rectángulo, 4 + 3 + 4 + 3 = 14 unidades."
+    ],
+    "answer": "Ambos diseños cubren 12 celdas. El perímetro baja de 16 a 14 unidades al cambiar de lugar dos piezas.",
+    "research": "Forma otra figura con las mismas doce celdas, por ejemplo dos filas de seis. Compara los tres perímetros y justifica qué propiedad se conserva.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame dos figuras de doce celdas con formas distintas. Pídeme justificar el área contando celdas y el perímetro contando lados expuestos. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Cuál es la razón de que se conserve el área?",
+      "options": [
+        "Se reubican las mismas piezas sin superponerlas.",
+        "Las dos figuras tienen la misma altura.",
+        "El borde conserva exactamente su longitud."
+      ],
+      "correct": 0,
+      "explanation": "Cada celda aporta la misma unidad de superficie en su nueva posición."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿En cuántas unidades disminuyó el perímetro del mosaico al formar el rectángulo?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Compara el contorno de 16 unidades con el de 14.",
+        "explanation": "La diferencia entre 16 y 14 es 2."
+      },
+      {
+        "q": "¿Qué perímetro tiene un tercer diseño rectangular con dos filas de seis celdas?",
+        "options": [
+          "14 unidades.",
+          "12 unidades.",
+          "16 unidades."
+        ],
+        "correct": 2,
+        "explanation": "El borde suma 6 + 2 + 6 + 2 = 16. El área sigue siendo 12 celdas.",
+        "type": "choice",
+        "hint": "Distingue los lados exteriores de las doce celdas que cubren la figura."
+      }
+    ],
+    "diagram": {
+      "title": "Mismas piezas, otro borde",
+      "items": [
+        {
+          "label": "Traslado",
+          "detail": "Se mueven dos celdas"
+        },
+        {
+          "label": "Superficie",
+          "detail": "Doce celdas en ambos casos"
+        },
+        {
+          "label": "Contorno",
+          "detail": "De 16 a 14 unidades"
+        }
+      ]
+    },
+    "iconos": [
+      "🟨",
+      "🟦",
+      "📐"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Constructor de Áreas",
+        "url": "https://phet.colorado.edu/es/simulations/area-builder"
+      },
+      {
+        "name": "MINEDU · Construimos un tangram (kit de 2024, págs. 15 y 16)",
+        "url": "https://bibliotecaescolar.minedu.gob.pe/items/92fae058-b1e6-45c2-b57c-b67e1c8f9a73"
+      }
+    ]
+  },
+  {
+    "id": "g05mag28",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Medir superficies por composición",
+    "title": "Medias celdas en un trapecio",
+    "fig": "geo5 28",
+    "intro": "El dibujo de una pieza artesanal ocupa parte de una cuadrícula de seis columnas y dos filas. Los lados inclinados cruzan exactamente por las diagonales de cuatro celdas. Cada celda entera representa una unidad de área.",
+    "sections": [
+      {
+        "title": "Separar completas y parciales",
+        "text": "En la fila superior hay dos celdas completas y dos medias celdas. En la inferior aparecen cuatro completas y dos medias. Una diagonal de un cuadrado lo divide en dos partes iguales."
+      },
+      {
+        "title": "Reunir las mitades",
+        "text": "Dos medias celdas dan el área de una celda completa. Al contar por separado las partes completas y las mitades, se evita dar valor de una celda entera a cada parte pequeña."
+      }
+    ],
+    "problem": "¿Cuántas unidades de área cubre el trapecio dentro de la cuadrícula?",
+    "steps": [
+      "Suma las celdas completas de las dos filas, 2 + 4 = 6.",
+      "Agrupa las cuatro mitades en dos pares.",
+      "Agrega a las seis unidades completas las dos que forman las mitades."
+    ],
+    "answer": "El trapecio cubre 8 unidades de área. La fila de arriba aporta 3 y la inferior aporta 5.",
+    "research": "Copia la figura en papel cuadriculado. Marca cada mitad con una letra y forma parejas. Comprueba el área sumando primero por filas y luego por tipos de piezas.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Diseña un trapecio con lados sobre diagonales de celdas. Pídeme contar las partes enteras y las medias celdas y verificar por filas. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Cuántas celdas enteras equivalen a las cuatro mitades del dibujo?",
+      "options": [
+        "Cuatro celdas.",
+        "Dos celdas.",
+        "Una celda."
+      ],
+      "correct": 1,
+      "explanation": "Cada par de mitades equivale a una celda. Hay dos pares."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas unidades de área aporta solo la fila inferior?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Cuenta cuatro celdas completas y dos mitades.",
+        "explanation": "Las dos mitades suman una celda, que se añade a las cuatro completas."
+      },
+      {
+        "q": "¿Por qué se pueden contar las partes inclinadas como mitades exactas?",
+        "options": [
+          "Todo corte inclinado produce dos partes iguales.",
+          "El trapecio ocupa dos filas de la cuadrícula.",
+          "Los cortes van de una esquina a la opuesta en cada celda."
+        ],
+        "correct": 2,
+        "explanation": "La diagonal de cada cuadrado lo separa en dos triángulos iguales.",
+        "type": "choice",
+        "hint": "Revisa por qué puntos de cada celda pasa la línea inclinada."
+      }
+    ],
+    "diagram": {
+      "title": "Un área por parejas",
+      "items": [
+        {
+          "label": "Completas",
+          "detail": "Seis celdas"
+        },
+        {
+          "label": "Mitades",
+          "detail": "Cuatro mitades forman dos celdas"
+        },
+        {
+          "label": "Total",
+          "detail": "Ocho unidades de área"
+        }
+      ]
+    },
+    "iconos": [
+      "🟩",
+      "📐",
+      "🧩"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Constructor de Áreas",
+        "url": "https://phet.colorado.edu/es/simulations/area-builder"
+      },
+      {
+        "name": "MINEDU · Construimos un tangram (kit de 2024, págs. 15 y 16)",
+        "url": "https://bibliotecaescolar.minedu.gob.pe/items/92fae058-b1e6-45c2-b57c-b67e1c8f9a73"
+      }
+    ]
+  },
+  {
+    "id": "g05mag29",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Superficie con una abertura",
+    "title": "Un marco para la exposición",
+    "fig": "geo5 29",
+    "intro": "Un marco rectangular de una muestra en Tacna ocupa siete columnas y cinco filas de celdas. El hueco central mide cinco columnas por tres filas. Calcula cuántas piezas cuadradas cubren solamente el marco.",
+    "sections": [
+      {
+        "title": "Descontar el interior",
+        "text": "Primero imagina todo el rectángulo cubierto. Ese total incluye el hueco donde va la imagen. Al retirar las celdas del interior queda el área del marco."
+      },
+      {
+        "title": "Comprobar por franjas",
+        "text": "Las filas de arriba y abajo tienen siete celdas cada una. Entre esas filas quedan tres celdas a cada lado. Si contaras también las esquinas en las columnas, las incluirías dos veces."
+      }
+    ],
+    "problem": "Una estudiante contó 24 piezas al sumar dos filas de 7 y dos columnas de 5. ¿Qué ocurrió?",
+    "steps": [
+      "Calcula la superficie total, 7 × 5 = 35 celdas.",
+      "Retira el hueco de 5 × 3 = 15 celdas.",
+      "Calcula por franjas sin repetir esquinas, 7 + 7 + 3 + 3."
+    ],
+    "answer": "Se necesitan 20 piezas. Las 24 del primer conteo incluían dos veces cada una de las cuatro esquinas.",
+    "research": "Traza un marco de ocho columnas y seis filas con un borde de una celda. Halla su área por diferencia y por franjas. Señala las cuatro esquinas que debes contar una sola vez.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame un marco rectangular con una abertura. Pídeme comprobar el área por diferencia y por franjas sin contar dos veces las esquinas. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué expresión cuenta las celdas del marco sin repetir ninguna?",
+      "options": [
+        "7 + 7 + 5 + 5.",
+        "5 + 5 + 3 + 3.",
+        "7 + 7 + 3 + 3."
+      ],
+      "correct": 2,
+      "explanation": "Las dos filas de siete ya contienen las esquinas. En cada lado quedan tres celdas entre esas filas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas celdas ocupa el hueco central del marco?",
+        "answers": [
+          "15"
+        ],
+        "hint": "Cuenta cinco columnas y tres filas en blanco.",
+        "explanation": "5 × 3 = 15 celdas del interior."
+      },
+      {
+        "q": "¿Cuántas piezas quedarían disponibles si el equipo tuviera 25 y cubriera todo el marco?",
+        "options": [
+          "1 pieza.",
+          "10 piezas.",
+          "5 piezas."
+        ],
+        "correct": 2,
+        "explanation": "El marco requiere 20. De las 25 quedarían cinco disponibles.",
+        "type": "choice",
+        "hint": "Resta al material disponible el área del borde y no la del hueco."
+      }
+    ],
+    "diagram": {
+      "title": "Contar un marco",
+      "items": [
+        {
+          "label": "Exterior",
+          "detail": "35 celdas con el hueco"
+        },
+        {
+          "label": "Interior",
+          "detail": "15 celdas vacías"
+        },
+        {
+          "label": "Diferencia",
+          "detail": "20 piezas para el borde"
+        }
+      ]
+    },
+    "iconos": [
+      "🖼️",
+      "🟨",
+      "📐"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Constructor de Áreas",
+        "url": "https://phet.colorado.edu/es/simulations/area-builder"
+      },
+      {
+        "name": "GeoGebra · Geometría",
+        "url": "https://www.geogebra.org/geometry?lang=es"
+      }
+    ]
+  },
+  {
+    "id": "g05mag30",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Capacidad y litros decimales",
+    "title": "Cinco décimos o cinco centésimos de litro",
+    "fig": "geo5 30",
+    "intro": "Tres recipientes iguales con capacidad de 2 L contienen 1,05 L, 1,50 L y 1,25 L. La letra L representa litros. Ordena los contenidos observando el lugar que ocupa cada cifra después de la coma.",
+    "sections": [
+      {
+        "title": "Un litro y sus partes",
+        "text": "En 1,05 L hay un litro y cinco centésimos de litro. En 1,50 L hay un litro y cincuenta centésimos. La escritura 1,5 L expresa la misma cantidad que 1,50 L."
+      },
+      {
+        "title": "Comparar con las mismas partes",
+        "text": "Las tres medidas tienen un litro completo. Ahora compara 5, 50 y 25 centésimos. Al usar el mismo tamaño de parte, puedes ordenar sin confundir décimos y centésimos."
+      }
+    ],
+    "problem": "¿Cuál tiene más agua y en cuánto supera al de menor contenido?",
+    "steps": [
+      "Ordena las partes decimales de menor a mayor, 05, 25 y 50 centésimos.",
+      "Identifica los extremos, 1,05 L y 1,50 L.",
+      "Calcula 50 menos 5 centésimos, que son 45 centésimos de litro."
+    ],
+    "answer": "De menor a mayor hay 1,05 L, 1,25 L y 1,50 L. El recipiente con mayor contenido supera al de menor contenido en 0,45 L.",
+    "research": "Dibuja una barra de un litro dividida en diez partes. Representa medio litro y compara 0,5 L con 0,50 L. Explica por qué indican la misma cantidad.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Propón tres contenidos en litros con un decimal y dos decimales. Pídeme escribirlos en centésimos de litro y ordenarlos. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué escritura tiene el mismo valor que 1,5 L?",
+      "options": [
+        "1,50 L.",
+        "1,15 L.",
+        "1,05 L."
+      ],
+      "correct": 0,
+      "explanation": "Cinco décimos son cincuenta centésimos. Añadir un cero a la derecha de esos décimos conserva el valor."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos centésimos de litro hay por encima de un litro en 1,25 L?",
+        "answers": [
+          "25"
+        ],
+        "hint": "Mira las dos cifras decimales.",
+        "explanation": "El contenido es de un litro completo y veinticinco centésimos de litro."
+      },
+      {
+        "q": "¿Cuál es la diferencia entre 1,25 L y 1,05 L?",
+        "options": [
+          "0,30 L.",
+          "0,20 L.",
+          "0,02 L."
+        ],
+        "correct": 1,
+        "explanation": "Los litros enteros se compensan. La diferencia entre 25 y 5 es de 20 centésimos de litro.",
+        "type": "choice",
+        "hint": "Compara ambas partes decimales en centésimos."
+      }
+    ],
+    "diagram": {
+      "title": "Tres recipientes de 2 L",
+      "items": [
+        {
+          "label": "Menor",
+          "detail": "1,05 L"
+        },
+        {
+          "label": "Intermedio",
+          "detail": "1,25 L"
+        },
+        {
+          "label": "Mayor",
+          "detail": "1,50 L"
+        }
+      ]
+    },
+    "iconos": [
+      "🧴",
+      "💧",
+      "🧮"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      },
+      {
+        "name": "PhET · Fracciones: Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/fractions-equality"
+      }
+    ]
+  },
+  {
+    "id": "g05mag31",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Capacidad y litros decimales",
+    "title": "Dos retiros de la misma jarra",
+    "fig": "geo5 31",
+    "intro": "Una jarra del taller de tintes de papel contiene al inicio 3,50 L de agua. Se retiran 1,75 L y luego 0,50 L. El esquema representa la cantidad inicial y cada retiro por separado, tal como figuran en un registro ficticio.",
+    "sections": [
+      {
+        "title": "Cada retiro disminuye lo disponible",
+        "text": "Ordena las cifras por unidades, décimos y centésimos. Para facilitar la resta, piensa en 3,50 L como 350 centésimos de litro y en 1,75 L como 175 centésimos."
+      },
+      {
+        "title": "Comprobar al revés",
+        "text": "El agua retirada más la que queda debe sumar la cantidad inicial, si no hubo pérdidas ni otros cambios. Esta comprobación ayuda a detectar si se olvidó descontar uno de los retiros."
+      }
+    ],
+    "problem": "¿Cuánta agua queda al terminar las dos tareas?",
+    "steps": [
+      "Calcula el primer saldo, 350 menos 175 son 175 centésimos.",
+      "Resta los 50 centésimos del segundo retiro y quedan 125.",
+      "Comprueba sumando 125 + 175 + 50 = 350 centésimos."
+    ],
+    "answer": "Quedan 1,25 L. Los dos retiros juntos suman 2,25 L y al añadir lo que queda se recuperan los 3,50 L.",
+    "research": "Usa tarjetas de 0,25 L. Representa la cantidad inicial con catorce tarjetas y retira las necesarias para cada tarea. Compara el saldo con la resta.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame un registro de dos retiros de agua en cuartos de litro. Ayúdame a calcular el saldo en centésimos y a comprobarlo sumando los retiros. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué cantidad de agua se retiró en total?",
+      "options": [
+        "1,25 L.",
+        "3,00 L.",
+        "2,25 L."
+      ],
+      "correct": 2,
+      "explanation": "Para calcular lo usado se suman 1,75 L y 0,50 L. La cantidad inicial sirve para calcular el saldo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos centésimos de litro quedan después de ambos retiros?",
+        "answers": [
+          "125"
+        ],
+        "hint": "Resta 175 y 50 a los 350 iniciales.",
+        "explanation": "El resultado es 125 centésimos, equivalentes a 1,25 L."
+      },
+      {
+        "q": "¿Qué igualdad comprueba correctamente el resultado?",
+        "options": [
+          "1,75 L + 0,50 L = 3,50 L.",
+          "1,25 L + 1,75 L + 0,50 L = 3,50 L.",
+          "1,25 L + 1,75 L = 3,50 L."
+        ],
+        "correct": 1,
+        "explanation": "La verificación reúne el saldo final y las dos cantidades retiradas.",
+        "type": "choice",
+        "hint": "Para reconstruir el inicio, reincorpora ambos retiros al saldo."
+      }
+    ],
+    "diagram": {
+      "title": "Balance del agua",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "3,50 L"
+        },
+        {
+          "label": "Retiros",
+          "detail": "1,75 L y 0,50 L"
+        },
+        {
+          "label": "Saldo",
+          "detail": "1,25 L"
+        }
+      ]
+    },
+    "iconos": [
+      "💧",
+      "🫗",
+      "📋"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      },
+      {
+        "name": "PhET · Fracciones: Intro",
+        "url": "https://phet.colorado.edu/es/simulations/fractions-intro"
+      }
+    ]
+  },
+  {
+    "id": "g05mag32",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Capacidad y litros decimales",
+    "title": "Combinar medidas hasta una marca",
+    "fig": "geo5 32",
+    "intro": "Un recipiente de 3,5 L tiene una marca en 3 L. Hay tres porciones de agua, de 1,2 L, 1,2 L y 0,6 L. Representa la mezcla con tiras de papel para saber si alcanza la marca.",
+    "sections": [
+      {
+        "title": "Sumar décimos de litro",
+        "text": "Un litro contiene diez décimos. Una porción de 1,2 L equivale a doce décimos de litro. La porción de 0,6 L equivale a seis décimos. La meta de 3 L equivale a treinta décimos."
+      },
+      {
+        "title": "La marca y la capacidad",
+        "text": "La meta indica cuánto se quiere reunir. La capacidad señala cuánto cabe en total. La jarra puede alcanzar la marca de 3 L sin estar completamente llena."
+      }
+    ],
+    "problem": "Después de reunir las dos primeras porciones, ¿se necesita toda la tercera para alcanzar los 3 L?",
+    "steps": [
+      "Suma 12 + 12 para obtener 24 décimos, equivalentes a 2,4 L.",
+      "Compara los 24 décimos con los 30 de la meta.",
+      "Añade los seis décimos restantes y verifica el total."
+    ],
+    "answer": "Se necesita toda la tercera porción. Se reúnen 3 L y todavía quedan 0,5 L de espacio hasta la capacidad de 3,5 L.",
+    "research": "Traza una tira de 35 espacios de 0,1 L cada uno. Señala la meta en el espacio 30. Busca otra combinación de tres porciones diferentes que alcance exactamente esa marca.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Propón una meta menor que la capacidad de un recipiente. Dame tres cantidades en décimos de litro y pídeme revisar si alcanzan la meta y cuánto espacio queda. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Cuánto se ha reunido después de las dos porciones de 1,2 L?",
+      "options": [
+        "1,8 L.",
+        "2,4 L.",
+        "2,2 L."
+      ],
+      "correct": 1,
+      "explanation": "Cada una aporta doce décimos. Dos porciones aportan veinticuatro décimos de litro."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos décimos de litro se necesitan para pasar de 2,4 L a 3 L?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Expresa 3 L como 30 décimos.",
+        "explanation": "30 menos 24 son 6 décimos de litro."
+      },
+      {
+        "q": "¿Qué afirmación describe el resultado final?",
+        "options": [
+          "Se alcanza la marca y queda medio litro de espacio.",
+          "Falta medio litro para alcanzar la marca de 3 L.",
+          "La marca de 3 L es la capacidad máxima de 3,5 L."
+        ],
+        "correct": 0,
+        "explanation": "La mezcla alcanza 3 L y el recipiente admite 3,5 L. La diferencia corresponde al espacio libre.",
+        "type": "choice",
+        "hint": "Distingue el dato de la marca del dato de la capacidad."
+      }
+    ],
+    "diagram": {
+      "title": "Una meta de tres litros",
+      "items": [
+        {
+          "label": "Dos porciones",
+          "detail": "1,2 L cada una"
+        },
+        {
+          "label": "Aporte final",
+          "detail": "0,6 L"
+        },
+        {
+          "label": "Total",
+          "detail": "3 L de 3,5 L posibles"
+        }
+      ]
+    },
+    "iconos": [
+      "🧴",
+      "➕",
+      "🪣"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      },
+      {
+        "name": "PhET · Fracciones: Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/fractions-equality"
+      }
+    ]
+  },
+  {
+    "id": "g05mag33",
+    "grade": 5,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Capacidad y litros decimales",
+    "title": "El espacio libre en dos depósitos",
+    "fig": "geo5 33",
+    "intro": "Dos pequeños depósitos de una maqueta de riego tienen capacidad de 4 L cada uno. El depósito A contiene 3,25 L y el B contiene 3,50 L. Se quiere usar el espacio que queda libre sin sobrepasar la capacidad.",
+    "sections": [
+      {
+        "title": "Diferencia entre lo que cabe y lo que hay",
+        "text": "La capacidad se mantiene en 4 L aunque cambie el contenido. El espacio libre se halla restando el contenido a esa capacidad. Un recipiente con mayor cantidad de agua puede tener menos espacio disponible."
+      },
+      {
+        "title": "Decidir dónde cabe otra cantidad",
+        "text": "Para recibir 0,60 L de una sola vez, el espacio libre debe ser al menos 0,60 L. Compara con 60 centésimos y comprueba sumando la cantidad propuesta al contenido."
+      }
+    ],
+    "problem": "¿En cuál de los dos depósitos se pueden añadir 0,60 L sin repartirlos?",
+    "steps": [
+      "En A calcula 4,00 menos 3,25 y obtén 0,75 L libres.",
+      "En B calcula 4,00 menos 3,50 y obtén 0,50 L libres.",
+      "Compara 0,60 L con las dos diferencias. Solo 0,75 L alcanza."
+    ],
+    "answer": "Solo cabe en A. Tendría 3,85 L y quedarían 0,15 L disponibles. En B se excedería la capacidad en 0,10 L.",
+    "research": "En papel, reparte de dos maneras un litro entre los dos depósitos con los contenidos iniciales. Comprueba que ninguno supere los 4 L. Usa cantidades en cuartos de litro.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Inventa dos depósitos de la misma capacidad con contenidos distintos. Dame una porción que quepa solo en uno y pídeme justificar la elección mediante una resta y una suma. Usa medidas coherentes y datos ficticios. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Cuál es el espacio libre inicial de B?",
+      "options": [
+        "3,50 L.",
+        "0,75 L.",
+        "0,50 L."
+      ],
+      "correct": 2,
+      "explanation": "Al restar 3,50 L de 4 L quedan 0,50 L disponibles."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos centésimos de litro quedan libres en A después de añadirle 0,60 L?",
+        "answers": [
+          "15"
+        ],
+        "hint": "A tenía 75 centésimos disponibles antes de añadir el agua.",
+        "explanation": "75 menos 60 centésimos dejan 15 centésimos de litro."
+      },
+      {
+        "q": "¿Cuál reparto de 1 L cabe en los dos depósitos con sus contenidos iniciales?",
+        "options": [
+          "1 L en A y nada en B.",
+          "0,25 L en A y 0,75 L en B.",
+          "0,50 L en A y 0,50 L en B."
+        ],
+        "correct": 2,
+        "explanation": "A admite hasta 0,75 L y B hasta 0,50 L. Las dos mitades caben sin superar esos límites.",
+        "type": "choice",
+        "hint": "Compara cada porción con el espacio de su depósito y luego verifica la suma."
+      }
+    ],
+    "diagram": {
+      "title": "Antes de añadir agua",
+      "items": [
+        {
+          "label": "Capacidad",
+          "detail": "4 L en cada depósito"
+        },
+        {
+          "label": "A",
+          "detail": "0,75 L de espacio libre"
+        },
+        {
+          "label": "B",
+          "detail": "0,50 L de espacio libre"
+        }
+      ]
+    },
+    "iconos": [
+      "🪣",
+      "💦",
+      "📊"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Forma y localización en 5.º de primaria (PDF, págs. digitales 262 y 263, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=262"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      },
+      {
+        "name": "PhET · Fracciones: Intro",
+        "url": "https://phet.colorado.edu/es/simulations/fractions-intro"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2558 @@
+[
+ {
+  "id": "g03mag01",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "El borde y las partes de una figura",
+  "title": "Detectives de polígonos",
+  "intro": "Un polígono es una figura plana cerrada con lados rectos que no se cruzan. Un vértice es el punto donde se unen dos lados.",
+  "sections": [
+   {
+    "title": "Pruebo el cierre",
+    "text": "Sigue el borde con el dedo desde una esquina. Debes volver a ella sin dar saltos entre los extremos."
+   },
+   {
+    "title": "Reviso los lados",
+    "text": "Comprueba que cada tramo sea recto. Un tramo curvo no es un lado de polígono. Al terminar, cuenta los vértices una sola vez."
+   }
+  ],
+  "problem": "La figura A se cierra con cinco lados rectos. B tiene una abertura y C un arco. ¿Cuál es un polígono?",
+  "steps": [
+   "Descarta B porque hay un hueco entre sus extremos.",
+   "Descarta C porque una parte de su borde es curva.",
+   "Recorre los cinco lados de A y comprueba que no se cruzan."
+  ],
+  "answer": "A es un pentágono, un polígono de cinco lados y cinco vértices.",
+  "quiz": {
+   "q": "¿Qué contorno forma un polígono?",
+   "options": [
+    "Una cadena abierta de cinco segmentos.",
+    "Cinco segmentos unidos sin cruces en un borde cerrado.",
+    "Cuatro segmentos y un arco que cierran el borde."
+   ],
+   "correct": 1,
+   "explanation": "Un polígono tiene que cerrar su borde y usar solo tramos rectos sin cruces."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos vértices tiene un pentágono?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "Hay cinco uniones entre lados consecutivos al recorrer todo el borde.",
+    "hint": "No vuelvas a contar la esquina de inicio."
+   },
+   {
+    "q": "Un marco está cerrado y tiene una parte curva. ¿Qué habría que cambiar para hacerlo poligonal?",
+    "options": [
+     "Reemplazar la curva por tramos rectos sin cruces.",
+     "Girar el marco.",
+     "Pintar la curva de otro color."
+    ],
+    "correct": 0,
+    "explanation": "El obstáculo es la curva. Ni el color ni la posición la vuelven recta.",
+    "type": "choice",
+    "hint": "Revisa de qué está hecho cada tramo."
+   }
+  ],
+  "research": "Dibuja una figura abierta de cuatro tramos rectos y ciérrala con un quinto sin cruzar los demás. Marca cada vértice.",
+  "diagram": {
+   "title": "Tres contornos",
+   "items": [
+    {
+     "label": "A",
+     "detail": "Recto y cerrado."
+    },
+    {
+     "label": "B",
+     "detail": "Falta cerrar."
+    },
+    {
+     "label": "C",
+     "detail": "Tiene una curva."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Propón tres contornos diferentes y ayúdame a comprobar cierre, lados y cruces antes de clasificarlos. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🔷",
+   "📎",
+   "🌈"
+  ],
+  "fig": "geo3 01"
+ },
+ {
+  "id": "g03mag02",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "El borde y las partes de una figura",
+  "title": "Seis lados con dos diseños",
+  "intro": "Un hexágono tiene seis lados. Puede ser regular o irregular. Su nombre depende del número de lados, aunque cambien sus medidas.",
+  "sections": [
+   {
+    "title": "¿Es regular?",
+    "text": "Un polígono regular tiene todos los lados de la misma longitud y todas sus esquinas con igual abertura. Esas aberturas se llaman ángulos."
+   },
+   {
+    "title": "Busco una diferencia",
+    "text": "Basta encontrar dos lados de distinta longitud para saber que un polígono es irregular. También lo es cuando sus ángulos no son todos iguales."
+   }
+  ],
+  "problem": "En el esquema el primer hexágono tiene lados y ángulos iguales. El segundo tiene lados de distinta longitud. ¿Por qué ambos son hexágonos?",
+  "steps": [
+   "Cuenta los tramos rectos del primero.",
+   "Repite en el segundo. Marca las seis esquinas de cada uno.",
+   "Compara los lados sin cambiar el recuento."
+  ],
+  "answer": "Los dos tienen seis lados. El primero es regular y el segundo es irregular.",
+  "quiz": {
+   "q": "Un polígono de seis lados tiene un lado más largo que otro. ¿Cómo se clasifica?",
+   "options": [
+    "Hexágono irregular.",
+    "Hexágono regular.",
+    "Pentágono irregular."
+   ],
+   "correct": 0,
+   "explanation": "Los seis lados indican que es un hexágono. Dos longitudes distintas descartan la regularidad."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos vértices suman tres hexágonos separados?",
+    "answers": [
+     "18"
+    ],
+    "explanation": "Cada hexágono tiene 6 vértices. Sumamos 6 + 6 + 6 = 18.",
+    "hint": "Cuenta seis por cada pieza."
+   },
+   {
+    "q": "¿Qué se debe comprobar para llamar regular a un polígono?",
+    "options": [
+     "Todos sus lados son rectos.",
+     "Sus lados miden igual y sus ángulos también.",
+     "Tiene un número par de lados."
+    ],
+    "correct": 1,
+    "explanation": "La regularidad exige lados de igual longitud y ángulos de igual abertura.",
+    "type": "choice",
+    "hint": "Compara medidas y esquinas."
+   }
+  ],
+  "research": "Traza un hexágono con lados desiguales. Gira el papel y explica qué sigue igual al contar.",
+  "diagram": {
+   "title": "Dos hexágonos",
+   "items": [
+    {
+     "label": "Regular",
+     "detail": "Lados y ángulos iguales."
+    },
+    {
+     "label": "Irregular",
+     "detail": "Algún lado diferente."
+    },
+    {
+     "label": "Vértices",
+     "detail": "Seis en cada caso."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Dame descripciones de polígonos de seis lados. Pídeme distinguir qué dato identifica al hexágono y cuál informa si es regular. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🐝",
+   "✏️",
+   "🟡"
+  ],
+  "fig": "geo3 02"
+ },
+ {
+  "id": "g03mag03",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "El borde y las partes de una figura",
+  "title": "Una casa con cinco lados",
+  "intro": "Al juntar dos figuras por un lado completo, ese lado común puede quedar dentro de la nueva figura. Para contar los lados exteriores, sigue solo el contorno.",
+  "sections": [
+   {
+    "title": "Uno las piezas",
+    "text": "Apoya la base de un techo triangular sobre todo el borde superior de un rectángulo. Las dos piezas encajan sin huecos ni partes superpuestas."
+   },
+   {
+    "title": "Cambio de dirección",
+    "text": "En el contorno cuenta un lado nuevo cuando cambia la dirección. Si dos tramos siguen en la misma línea recta, forman un lado más largo."
+   }
+  ],
+  "problem": "Un techo triangular de base igual al ancho de una pared rectangular forma una casa como la del dibujo. ¿Tiene siete lados por fuera?",
+  "steps": [
+   "Cuenta los dos lados inclinados del techo.",
+   "Añade los dos costados verticales y la base de la pared.",
+   "Excluye los dos bordes que se tocan porque quedaron dentro."
+  ],
+  "answer": "Hay 2 + 3 = 5 lados exteriores. La silueta es un pentágono.",
+  "quiz": {
+   "q": "Un techo triangular comparte su base completa con el lado superior de un cuadrado. ¿Cuántos lados de ese cuadrado quedan expuestos?",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "correct": 1,
+   "explanation": "El borde superior queda dentro y se ven dos costados y la base."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Dos triángulos iguales se juntan por un lado entero y forman un rombo. ¿Cuántos lados tiene el borde del rombo?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "Cada triángulo conserva dos lados exteriores. Juntos aportan 2 + 2 = 4.",
+    "hint": "No cuentes la unión."
+   },
+   {
+    "q": "Dos cuadrados iguales se unen lado con lado y forman un rectángulo. ¿Cuántos lados largos tiene ese rectángulo?",
+    "options": [
+     "Seis.",
+     "Cuatro.",
+     "Dos."
+    ],
+    "correct": 2,
+    "explanation": "Los dos tramos superiores forman un lado largo y los dos inferiores forman otro.",
+    "type": "choice",
+    "hint": "Recorre la línea superior sin detenerte en la unión."
+   }
+  ],
+  "research": "Acomoda un triángulo y un rectángulo de papel con ayuda adulta. Pasa el dedo por la unión y después por el contorno.",
+  "diagram": {
+   "title": "La silueta de una casa",
+   "items": [
+    {
+     "label": "Techo",
+     "detail": "Dos bordes inclinados."
+    },
+    {
+     "label": "Pared",
+     "detail": "Tres lados expuestos."
+    },
+    {
+     "label": "Silueta",
+     "detail": "Cinco lados."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Construimos un tangram (kit de 2024, págs. 15 y 16)",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/items/92fae058-b1e6-45c2-b57c-b67e1c8f9a73"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Guíame para juntar figuras planas y explicar qué lados quedan dentro y qué tramos se unen en un lado mayor. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🔺",
+   "🟩",
+   "🏠"
+  ],
+  "fig": "geo3 03"
+ },
+ {
+  "id": "g03mag04",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "El borde y las partes de una figura",
+  "title": "Una L, dos maneras de dividirla",
+  "intro": "Descomponer una figura consiste en separarla en partes más sencillas. Una misma L de papel puede dividirse en dos rectángulos de varias maneras.",
+  "sections": [
+   {
+    "title": "Corte vertical",
+    "text": "En el dibujo izquierdo, el rectángulo alto tiene 4 filas de 2 casillas. A su derecha quedan 2 filas de 3 casillas."
+   },
+   {
+    "title": "Corte horizontal",
+    "text": "En el dibujo derecho, arriba quedan 2 filas de 2 casillas. Abajo hay 2 filas completas de 5 casillas. Al separar no se añade ni se pierde papel."
+   }
+  ],
+  "problem": "¿Dan el mismo total los dos cortes de la L?",
+  "steps": [
+   "Calcula el primer reparto. Hay 4 × 2 = 8 y 2 × 3 = 6.",
+   "Calcula el segundo reparto. Hay 2 × 2 = 4 y 2 × 5 = 10.",
+   "Compara las sumas de cada dibujo."
+  ],
+  "answer": "Sí. Tanto 8 + 6 como 4 + 10 dan 14 casillas.",
+  "quiz": {
+   "q": "Una L se separa en un rectángulo de 3 por 2 casillas y otro de 2 por 4. Sin cruces ni huecos, ¿cuántas casillas cubre?",
+   "options": [
+    "16",
+    "11",
+    "14"
+   ],
+   "correct": 2,
+   "explanation": "La primera parte tiene 6 y la otra 8. Juntas cubren 14 casillas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una L de 17 casillas se divide en dos partes. Una tiene 9. ¿Cuántas casillas tiene la otra?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "Restamos 17 − 9 = 8. Comprobamos con 9 + 8 = 17.",
+    "hint": "Busca el complemento de 9 para llegar a 17."
+   },
+   {
+    "q": "Al contar una figura por partes, ¿qué error aumenta el total?",
+    "options": [
+     "Olvidar una casilla.",
+     "Contar dos veces una fila.",
+     "Empezar por la parte pequeña."
+    ],
+    "correct": 1,
+    "explanation": "Una fila repetida añade casillas que ya se habían contado.",
+    "type": "choice",
+    "hint": "Piensa qué haría aparecer casillas de más."
+   }
+  ],
+  "research": "En una cuadrícula marca un rectángulo de 5 por 4 casillas. Deja sin pintar el bloque superior derecho de 3 por 2. Dibuja las dos divisiones posibles desde el rincón interior.",
+  "diagram": {
+   "title": "Separo en rectángulos",
+   "items": [
+    {
+     "label": "Primer corte",
+     "detail": "8 y 6 casillas."
+    },
+    {
+     "label": "Segundo corte",
+     "detail": "4 y 10 casillas."
+    },
+    {
+     "label": "Total",
+     "detail": "14 casillas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Construimos un tangram (kit de 2024, págs. 15 y 16)",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/items/92fae058-b1e6-45c2-b57c-b67e1c8f9a73"
+   },
+   {
+    "name": "PhET · Constructor de Áreas",
+    "url": "https://phet.colorado.edu/es/simulations/area-builder"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Crea una L con casillas pequeñas y guíame para contarla de dos maneras con rectángulos sin superponerlos. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "📐",
+   "🟨",
+   "🧩"
+  ],
+  "fig": "geo3 04"
+ },
+ {
+  "id": "g03mag05",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Cuerpos redondos y compuestos",
+  "title": "Bases circulares y superficies curvas",
+  "intro": "Algunos cuerpos tienen superficies curvas y también partes planas. Una base circular es una parte plana con forma de círculo.",
+  "sections": [
+   {
+    "title": "Miro desde varios lados",
+    "text": "Un cilindro como una lata cerrada tiene dos bases circulares iguales. Un cono tiene una sola base circular y se estrecha hasta una punta."
+   },
+   {
+    "title": "Comparo con una pelota",
+    "text": "Una esfera es curva por todas partes. Apoyarla sobre la mesa no crea en ella una cara plana. Girar un cuerpo tampoco cambia cuántas bases tiene."
+   }
+  ],
+  "problem": "Un cilindro, un cono y una esfera están separados. ¿Cuántas bases circulares reúnen?",
+  "steps": [
+   "En el cilindro identifica los dos extremos planos.",
+   "Añade la base del cono.",
+   "Comprueba que la esfera no tiene bases."
+  ],
+  "answer": "En total son 2 + 1 + 0 = 3 bases circulares.",
+  "quiz": {
+   "q": "¿Qué cuerpo tiene una base circular y una punta?",
+   "options": [
+    "Cilindro.",
+    "Esfera.",
+    "Cono."
+   ],
+   "correct": 2,
+   "explanation": "El cono pasa de la base circular a una punta. El cilindro tiene dos bases y la esfera ninguna."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas bases circulares tienen en total dos cilindros y tres conos separados?",
+    "answers": [
+     "7"
+    ],
+    "explanation": "Los cilindros aportan 2 + 2 = 4 y los conos 1 + 1 + 1 = 3. En total hay 7.",
+    "hint": "Suma las bases de cada cuerpo."
+   },
+   {
+    "q": "Un cilindro se coloca de costado. ¿Cuántas bases tiene ahora?",
+    "options": [
+     "Dos.",
+     "Ninguna.",
+     "Una."
+    ],
+    "correct": 0,
+    "explanation": "Las dos bases permanecen aunque ninguna esté apoyada en la mesa.",
+    "type": "choice",
+    "hint": "Distingue la forma de la posición."
+   }
+  ],
+  "research": "Busca con ayuda una pelota y un recipiente cilíndrico cerrado. En un dibujo marca solo sus superficies planas.",
+  "diagram": {
+   "title": "Tres cuerpos redondos",
+   "items": [
+    {
+     "label": "Cilindro",
+     "detail": "Dos bases."
+    },
+    {
+     "label": "Cono",
+     "detail": "Una base."
+    },
+    {
+     "label": "Esfera",
+     "detail": "Sin bases."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Construcciones en 3D",
+    "url": "https://www.geogebra.org/3d?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Guíame para comparar cilindros, conos y esferas mediante pistas sobre sus bases y superficies curvas. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🥫",
+   "🍦",
+   "⚽"
+  ],
+  "fig": "geo3 05"
+ },
+ {
+  "id": "g03mag06",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Cuerpos redondos y compuestos",
+  "title": "La cápsula de dos cuerpos",
+  "intro": "Un cuerpo compuesto se arma al unir cuerpos más sencillos. Al juntarlos algunas partes quedan ocultas. Imagina una nave de juguete hecha de un cilindro y un cono.",
+  "sections": [
+   {
+    "title": "Hago coincidir",
+    "text": "El círculo del cono debe tener el mismo tamaño que una base del cilindro. Al unirlos, los dos círculos se cubren por completo."
+   },
+   {
+    "title": "Cuento por fuera",
+    "text": "Mira el modelo desde arriba, de costado y desde abajo. Las partes en contacto quedan dentro. La decoración de la ventana es un dibujo sobre el cilindro."
+   }
+  ],
+  "problem": "¿Cuántas bases circulares planas quedan visibles por fuera si la base del cono cubre toda la base superior del cilindro?",
+  "steps": [
+   "Antes de unir hay dos bases del cilindro y una del cono.",
+   "La base del cono y la superior del cilindro quedan en contacto.",
+   "Busca qué base no tocó otra pieza."
+  ],
+  "answer": "Solo queda expuesta la base inferior del cilindro. Hay 3 − 2 = 1 base exterior.",
+  "quiz": {
+   "q": "¿Qué debe ocurrir para que una base circular cubra exactamente otra?",
+   "options": [
+    "Tienen colores iguales y tamaños distintos.",
+    "Una es mucho menor y queda al centro.",
+    "Tienen el mismo tamaño y coinciden."
+   ],
+   "correct": 2,
+   "explanation": "Los dos círculos tienen que coincidir en tamaño y posición para cubrirse sin dejar borde."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Dos cilindros iguales se unen por una base completa de cada uno. ¿Cuántas bases circulares quedan fuera?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "Había cuatro bases. Dos se tapan en la unión. Quedan 4 − 2 = 2.",
+    "hint": "Observa los dos extremos de la torre."
+   },
+   {
+    "q": "Dos conos iguales se unen base con base y coinciden por completo. ¿Qué queda visible de sus bases planas?",
+    "options": [
+     "Ninguna base plana.",
+     "Una base plana.",
+     "Dos bases planas."
+    ],
+    "correct": 0,
+    "explanation": "Las únicas bases de los conos se cubren una a la otra al juntarse.",
+    "type": "choice",
+    "hint": "Señala la unión interior."
+   }
+  ],
+  "research": "Dibuja una torre con dos cilindros iguales puestos uno sobre el otro. Señala los círculos que quedan ocultos y los que siguen expuestos.",
+  "diagram": {
+   "title": "Modelo de papel",
+   "items": [
+    {
+     "label": "Cono",
+     "detail": "La punta de arriba."
+    },
+    {
+     "label": "Cilindro",
+     "detail": "El cuerpo central."
+    },
+    {
+     "label": "Cápsula",
+     "detail": "Una base libre."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Construcciones en 3D",
+    "url": "https://www.geogebra.org/3d?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Describe construcciones de dos cuerpos cuyas bases coinciden exactamente. Ayúdame a diferenciar las bases iniciales de las que quedan afuera. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🍦",
+   "🥫",
+   "🚀"
+  ],
+  "fig": "geo3 06"
+ },
+ {
+  "id": "g03mag07",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Cuerpos redondos y compuestos",
+  "title": "Dos mitades de una esfera",
+  "intro": "Si imaginamos una esfera partida en dos mitades iguales por el centro, obtenemos dos semiesferas. Cada mitad tiene una superficie curva y una cara plana circular.",
+  "sections": [
+   {
+    "title": "De dónde sale el círculo",
+    "text": "El círculo plano aparece en la separación de las mitades. Antes de dividirla, la esfera completa no mostraba una parte plana."
+   },
+   {
+    "title": "Vuelvo a unir",
+    "text": "Si las dos caras circulares coinciden, vuelve a quedar fuera solo la superficie curva. Tapar esas caras cambia lo que se puede observar."
+   }
+  ],
+  "problem": "Una pelota maciza de plastilina se representa en dos mitades iguales separadas. ¿Cuántas caras circulares planas aparecen?",
+  "steps": [
+   "Piensa en el paso por el centro de la esfera.",
+   "Busca la cara plana de cada mitad.",
+   "Cuenta ambas caras mientras las piezas están separadas."
+  ],
+  "answer": "Cada semiesfera tiene una cara plana circular. Al separarlas se ven dos en total.",
+  "quiz": {
+   "q": "¿Qué superficie tiene una semiesfera maciza además de la parte curva?",
+   "options": [
+    "Dos caras triangulares.",
+    "Una cara plana cuadrada.",
+    "Una cara plana circular."
+   ],
+   "correct": 2,
+   "explanation": "El paso por el centro de una esfera deja una cara circular en cada mitad."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Tres esferas macizas se separan cada una en dos mitades iguales. ¿Cuántas semiesferas resultan?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "Dos mitades por cada esfera dan 2 + 2 + 2 = 6.",
+    "hint": "Cuenta dos por esfera."
+   },
+   {
+    "q": "Dos semiesferas iguales vuelven a formar la esfera completa. ¿Cuántas caras planas se ven desde fuera?",
+    "options": [
+     "Dos.",
+     "Una.",
+     "Ninguna."
+    ],
+    "correct": 2,
+    "explanation": "Las dos caras circulares quedan juntas dentro de la esfera.",
+    "type": "choice",
+    "hint": "Mira solo la superficie exterior."
+   }
+  ],
+  "research": "Modela con plastilina escolar dos mitades redondeadas con una base plana cada una. Júntalas e imagina qué parte ya no puedes ver.",
+  "diagram": {
+   "title": "Modelo de plastilina",
+   "items": [
+    {
+     "label": "Esfera",
+     "detail": "Toda curva."
+    },
+    {
+     "label": "Media esfera",
+     "detail": "Una parte plana."
+    },
+    {
+     "label": "Otra mitad",
+     "detail": "Encaja con la primera."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Construcciones en 3D",
+    "url": "https://www.geogebra.org/3d?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Describe semiesferas macizas separadas y unidas. Pídeme contar solo las caras circulares expuestas en cada caso. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🔵",
+   "🟣",
+   "🟢"
+  ],
+  "fig": "geo3 07"
+ },
+ {
+  "id": "g03mag08",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Reflejos en la cuadrícula",
+  "title": "Un triángulo frente al espejo",
+  "intro": "Un eje de simetría es una línea que permite doblar una figura para que sus dos partes coincidan. Una cuadrícula ayuda a dibujar el reflejo de una pieza.",
+  "sections": [
+   {
+    "title": "Marco las parejas",
+    "text": "Ante un eje vertical, cada punto y su reflejo quedan a la misma altura y a igual distancia del eje, uno a cada lado."
+   },
+   {
+    "title": "Uno en orden",
+    "text": "Cuenta espacios entre líneas. Marca la pareja de cada vértice y luego une las parejas en el mismo orden para completar la figura."
+   }
+  ],
+  "problem": "Los tres vértices de un triángulo están a 4, 1 y 2 casillas a la izquierda del eje vertical, de arriba abajo. ¿Dónde van sus reflejos?",
+  "steps": [
+   "En la fila del punto de arriba, cuenta 4 espacios hacia la derecha del eje.",
+   "En la segunda fila señalada cuenta 1 y en la última cuenta 2.",
+   "Une los tres puntos nuevos y compara con el dibujo original."
+  ],
+  "answer": "Los vértices quedan a 4, 1 y 2 casillas a la derecha, cada uno en su misma fila.",
+  "quiz": {
+   "q": "Un punto está 3 casillas a la derecha de un eje vertical. ¿Dónde va su reflejo?",
+   "options": [
+    "3 a la izquierda en la misma fila.",
+    "3 arriba en la misma columna.",
+    "1 a la izquierda en la misma fila."
+   ],
+   "correct": 0,
+   "explanation": "El reflejo conserva la fila y la distancia al eje, pero cambia de lado."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un punto está a 4 casillas de un eje vertical. ¿Cuántas casillas separan ese punto de su reflejo?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "Hay 4 casillas hasta el eje y otras 4 hasta la pareja. En total son 8.",
+    "hint": "Suma las dos distancias al eje."
+   },
+   {
+    "q": "Si un punto está sobre el propio eje, ¿dónde aparece su reflejo?",
+    "options": [
+     "Una casilla a la derecha.",
+     "Una casilla más arriba.",
+     "En el mismo punto."
+    ],
+    "correct": 2,
+    "explanation": "Su distancia al eje es cero, así que se queda en su sitio.",
+    "type": "choice",
+    "hint": "Piensa en lo que ocurre justo en el doblez."
+   }
+  ],
+  "research": "Traza un eje vertical y marca tres puntos a la izquierda. Dibuja sus parejas a la derecha. Dobla el papel y comprueba la coincidencia.",
+  "diagram": {
+   "title": "Eje vertical",
+   "items": [
+    {
+     "label": "Cuento",
+     "detail": "Desde el eje."
+    },
+    {
+     "label": "Reflejo",
+     "detail": "Cambio de lado."
+    },
+    {
+     "label": "Triángulo",
+     "detail": "Uno los vértices."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Guíame para reflejar un triángulo dado por tres distancias a un eje vertical. Recuérdame verificar las filas. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "📏",
+   "↔️",
+   "🔺"
+  ],
+  "fig": "geo3 08"
+ },
+ {
+  "id": "g03mag09",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Reflejos en la cuadrícula",
+  "title": "El reflejo sobre el agua",
+  "intro": "Imagina una franja de color reflejada en el agua quieta. En un dibujo con eje horizontal, arriba y abajo se intercambian, mientras cada punto conserva su columna.",
+  "sections": [
+   {
+    "title": "Localizo los bordes",
+    "text": "El borde más cercano de una pieza está una casilla por encima del eje. Su reflejo se sitúa una casilla por debajo."
+   },
+   {
+    "title": "Conservo la forma",
+    "text": "Si la pieza mide 6 casillas de ancho y 1 de alto, el reflejo tiene esas mismas medidas. Solo cambia su posición y orientación respecto del eje."
+   }
+  ],
+  "problem": "El rectángulo del esquema se extiende entre 1 y 2 casillas por encima del eje. ¿A qué distancia quedan sus bordes reflejados?",
+  "steps": [
+   "Señala los extremos de la línea que está a 1 casilla del eje.",
+   "Marca sus parejas 1 casilla por debajo, en las mismas columnas.",
+   "Haz lo mismo con los extremos de la línea que está a 2 casillas."
+  ],
+  "answer": "El reflejo ocupa la franja entre 1 y 2 casillas debajo del eje. Conserva sus 6 casillas de ancho.",
+  "quiz": {
+   "q": "Al reflejar un punto sobre un eje horizontal, ¿qué se mantiene?",
+   "options": [
+    "La fila en todos los casos.",
+    "La posición por encima del eje.",
+    "La columna."
+   ],
+   "correct": 2,
+   "explanation": "Cada punto pasa arriba o abajo en su propia columna, salvo si ya está en el eje."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un rectángulo mide 7 casillas de ancho. ¿Cuántas casillas de ancho tiene su reflejo en un eje horizontal?",
+    "answers": [
+     "7"
+    ],
+    "explanation": "El reflejo conserva el tamaño. Su ancho sigue siendo de 7 casillas.",
+    "hint": "Un espejo no estira el dibujo."
+   },
+   {
+    "q": "Dos puntos del mismo lado están a 2 y 5 casillas sobre el eje. ¿Cuál de sus reflejos queda más cerca del eje?",
+    "options": [
+     "El que está 5 casillas debajo.",
+     "El que está 2 casillas debajo.",
+     "Quedan igual de cerca."
+    ],
+    "correct": 1,
+    "explanation": "La distancia de cada punto al eje se conserva y 2 es menor que 5.",
+    "type": "choice",
+    "hint": "Compara los dos números."
+   }
+  ],
+  "research": "Dibuja un rectángulo de 4 por 2 casillas con un borde a una casilla sobre el eje. Completa el reflejo y revisa su tamaño.",
+  "diagram": {
+   "title": "Eje horizontal",
+   "items": [
+    {
+     "label": "Arriba",
+     "detail": "Rectángulo de 6 por 1."
+    },
+    {
+     "label": "Eje",
+     "detail": "Línea horizontal."
+    },
+    {
+     "label": "Abajo",
+     "detail": "Conserva su ancho."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Propón un rectángulo en una cuadrícula sobre un eje horizontal y pídeme explicar la posición de cada borde del reflejo. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟦",
+   "📏",
+   "🟩"
+  ],
+  "fig": "geo3 09"
+ },
+ {
+  "id": "g03mag10",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Reflejos en la cuadrícula",
+  "title": "¿Cuántos dobleces coinciden?",
+  "intro": "Una figura puede tener varios ejes de simetría. Para reconocer uno, imagina que doblas por la línea y comprueba que los bordes de las dos mitades coincidan por completo.",
+  "sections": [
+   {
+    "title": "Dos dobleces centrales",
+    "text": "En un rectángulo horizontal más largo que alto, un doblez central vertical y otro horizontal hacen coincidir los bordes opuestos."
+   },
+   {
+    "title": "Las diagonales del cuadrado",
+    "text": "Una diagonal une dos vértices opuestos. En un cuadrado, al doblar por cualquiera de las dos diagonales, también coinciden los lados. En un rectángulo alargado no ocurre así."
+   }
+  ],
+  "problem": "¿Cuántos ejes más tiene el cuadrado del esquema que el rectángulo alargado?",
+  "steps": [
+   "Cuenta los dos ejes del rectángulo alargado.",
+   "En el cuadrado cuenta dos centrales y dos diagonales.",
+   "Calcula la diferencia entre 4 y 2."
+  ],
+  "answer": "El cuadrado tiene dos ejes más. La igualdad de sus lados permite usar también las diagonales.",
+  "quiz": {
+   "q": "Un cuadrado y un rectángulo alargado tienen lados horizontales y verticales. ¿Qué línea solo es eje de simetría del cuadrado?",
+   "options": [
+    "Una diagonal.",
+    "La recta horizontal por el centro.",
+    "La recta vertical por el centro."
+   ],
+   "correct": 0,
+   "explanation": "En el cuadrado los lados que se superponen al doblar por la diagonal miden igual. En el alargado no."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos ejes de simetría tiene un cuadrado sin dibujos interiores?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "Tiene dos ejes por los puntos medios de lados opuestos y dos por los vértices opuestos.",
+    "hint": "Añade las diagonales a los dos dobleces centrales."
+   },
+   {
+    "q": "¿Qué prueba que un doblez es eje de simetría?",
+    "options": [
+     "Se forma una línea inclinada.",
+     "Solo se tocan dos esquinas.",
+     "Las dos partes coinciden por completo."
+    ],
+    "correct": 2,
+    "explanation": "Un eje debe hacer coincidir toda la figura con su reflejo.",
+    "type": "choice",
+    "hint": "Revisa todo el borde, además de las esquinas."
+   }
+  ],
+  "research": "Con dos papeles ya preparados, uno cuadrado y otro rectangular alargado, prueba los dobleces del esquema. Distingue cuáles hacen coincidir todo el borde.",
+  "diagram": {
+   "title": "Ejes de simetría",
+   "items": [
+    {
+     "label": "Rectángulo alargado",
+     "detail": "Dos ejes."
+    },
+    {
+     "label": "Cuadrado",
+     "detail": "Cuatro ejes."
+    },
+    {
+     "label": "Diagonal",
+     "detail": "Une esquinas opuestas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Guíame para comparar ejes de simetría de un cuadrado y de un rectángulo alargado mediante dobleces. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🚪",
+   "🟦",
+   "📐"
+  ],
+  "fig": "geo3 10"
+ },
+ {
+  "id": "g03mag11",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Croquis y recorridos",
+  "title": "Direcciones con letra y número",
+  "intro": "En este plano con cuadrícula, la letra identifica una columna y el número indica una fila. Las letras avanzan a la derecha desde A y las filas bajan desde 1.",
+  "sections": [
+   {
+    "title": "Busco una casilla",
+    "text": "Para encontrar E3, localiza la letra E al pie de la columna y el número 3 a la izquierda. La casilla está donde se encuentran."
+   },
+   {
+    "title": "Uso la leyenda",
+    "text": "La leyenda explica el significado de cada símbolo. El círculo señala la escuela, el cuadrado la plaza y la estrella la posta de salud."
+   }
+  ],
+  "problem": "Desde la escuela B3 avanzas tres casillas a la derecha hasta la plaza y dos arriba hasta la posta. ¿En qué casillas están?",
+  "steps": [
+   "Sigue la fila 3 contando C, D y E desde B.",
+   "En E3 localiza el cuadrado de la plaza.",
+   "Desde la plaza sigue la columna E por las filas 2 y 1."
+  ],
+  "answer": "La plaza está en E3 y la posta en E1. La letra no cambia al subir.",
+  "quiz": {
+   "q": "Las columnas van de A a G hacia la derecha. Desde C2 avanzas dos casillas a la derecha. ¿A dónde llegas?",
+   "options": [
+    "D2",
+    "C4",
+    "E2"
+   ],
+   "correct": 2,
+   "explanation": "Pasas por D2 y llegas a E2. La fila 2 no cambia."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En un plano con filas numeradas de arriba abajo desde el 1, partes de F4 y subes tres casillas. ¿Qué número de fila alcanzas?",
+    "answers": [
+     "1"
+    ],
+    "explanation": "Recorres las filas 3, 2 y 1. La columna F no cambia.",
+    "hint": "Al subir, los números de fila disminuyen."
+   },
+   {
+    "q": "¿Qué dos casillas están en la misma columna si las letras indican columnas?",
+    "options": [
+     "A3 y C1.",
+     "B2 y E2.",
+     "D1 y D4."
+    ],
+    "correct": 2,
+    "explanation": "D1 y D4 comparten la letra D, aunque cambie su fila.",
+    "type": "choice",
+    "hint": "Compara solo las letras."
+   }
+  ],
+  "research": "Dibuja cuatro filas numeradas desde arriba y cinco columnas de A a E. Marca la posta E1 y coloca otro lugar en su columna. Escribe su código.",
+  "diagram": {
+   "title": "Mapa de la localidad",
+   "items": [
+    {
+     "label": "Escuela",
+     "detail": "B3."
+    },
+    {
+     "label": "Plaza",
+     "detail": "E3."
+    },
+    {
+     "label": "Posta",
+     "detail": "E1."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Dame códigos de casillas en una cuadrícula con letras hacia la derecha y números de arriba abajo. Pregunta por cambios de columna o fila. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🏫",
+   "🌳",
+   "🏥"
+  ],
+  "fig": "geo3 11"
+ },
+ {
+  "id": "g03mag12",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Croquis y recorridos",
+  "title": "Dos pistas para ubicar el teatro",
+  "intro": "Una sola pista puede servir para varias casillas. Juntar una fila y una columna permite encontrar un lugar preciso sin recorrer todo el plano.",
+  "sections": [
+   {
+    "title": "Qué dato necesito",
+    "text": "Si un edificio está en la fila del mercado B2, comparte el número 2. Todavía podría ocupar distintas columnas."
+   },
+   {
+    "title": "Combino referencias",
+    "text": "Si además queda en la columna del parque F4, comparte la letra F. La fila y la columna se cruzan en una única casilla."
+   }
+  ],
+  "problem": "El teatro está en la fila del mercado B2 y en la columna del parque F4. ¿Dónde queda?",
+  "steps": [
+   "Conserva el 2 del mercado porque te piden su fila.",
+   "Conserva la F del parque porque te piden su columna.",
+   "Escribe primero la letra y después el número."
+  ],
+  "answer": "El teatro se ubica en F2, a la derecha del mercado y por encima del parque del esquema.",
+  "quiz": {
+   "q": "La letra marca la columna y el número la fila. ¿Qué casilla comparte columna con C4 y fila con E2?",
+   "options": [
+    "C4",
+    "C2",
+    "E4"
+   ],
+   "correct": 1,
+   "explanation": "Toma la C de C4 y el 2 de E2 para formar C2."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un jardín comparte fila con B3 y columna con F1. Si las filas se indican con números, ¿qué número de fila tiene el jardín?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "La pista de fila viene de B3, cuyo número es 3.",
+    "hint": "No uses el número del lugar que aporta la columna."
+   },
+   {
+    "q": "En una cuadrícula de cinco columnas, solo te dicen que una ficha está en la fila 2. ¿Qué dato falta para ubicarla con exactitud?",
+    "options": [
+     "Su columna.",
+     "El color del tablero.",
+     "El tamaño del papel."
+    ],
+    "correct": 0,
+    "explanation": "En esa fila hay cinco casillas posibles. Con la columna se elige una.",
+    "type": "choice",
+    "hint": "Necesitas una segunda referencia que cruce la fila."
+   }
+  ],
+  "research": "Marca una biblioteca en A1 y una playa en D3 en un plano inventado. Ubica un museo que comparta la columna de la biblioteca y la fila de la playa.",
+  "diagram": {
+   "title": "Cruzo referencias",
+   "items": [
+    {
+     "label": "Mercado",
+     "detail": "B2."
+    },
+    {
+     "label": "Parque",
+     "detail": "F4."
+    },
+    {
+     "label": "Teatro",
+     "detail": "F2."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Dame dos referencias fijas con letra para la columna y número para la fila. Pídeme combinar sus pistas para encontrar un tercer lugar. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🍎",
+   "🌿",
+   "🎭"
+  ],
+  "fig": "geo3 12"
+ },
+ {
+  "id": "g03mag13",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Croquis y recorridos",
+  "title": "Una parada en el museo",
+  "intro": "Un recorrido puede tener varias partes y lugares de paso. Lee las flechas de una en una y marca la llegada de cada parte antes de seguir.",
+  "sections": [
+   {
+    "title": "Cuento desplazamientos",
+    "text": "Cada paso va al centro de una casilla vecina, arriba, abajo, a la izquierda o a la derecha. La casilla inicial no cuenta como un paso."
+   },
+   {
+    "title": "Uso una referencia intermedia",
+    "text": "Las columnas avanzan de A a G hacia la derecha. Las filas van de 1 a 4 hacia abajo. En el museo revisa tu posición antes de avanzar hacia la biblioteca."
+   }
+  ],
+  "problem": "Desde A4 vas 3 a la derecha, 2 arriba hasta el museo y 2 a la derecha hasta la biblioteca. ¿Cuántos pasos haces y dónde terminas?",
+  "steps": [
+   "Desde A4 pasa por B4, C4 y D4.",
+   "Sube a D3 y D2, donde está el museo.",
+   "Avanza a E2 y F2. Suma 3 + 2 + 2."
+  ],
+  "answer": "La biblioteca está en F2. El recorrido completo mide 7 pasos de la cuadrícula.",
+  "quiz": {
+   "q": "Las filas se numeran hacia abajo y las letras avanzan a la derecha. Desde B4 vas 2 a la derecha y 1 arriba. ¿Dónde paras?",
+   "options": [
+    "D4",
+    "D3",
+    "C3"
+   ],
+   "correct": 1,
+   "explanation": "Dos pasos llevan a D4 y subir un paso lleva a D3."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una ruta avanza 4 casillas a la derecha, 3 arriba y 1 a la izquierda. ¿Cuántos pasos se dieron en total?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "Se cuentan todos los pasos, incluso el que vuelve a la izquierda. Hay 4 + 3 + 1 = 8.",
+    "hint": "Suma las longitudes de cada tramo."
+   },
+   {
+    "q": "De un museo a la biblioteca avanzas 2 casillas a la derecha en el plano. ¿Cómo vuelves por la misma ruta?",
+    "options": [
+     "2 arriba.",
+     "2 a la izquierda.",
+     "2 a la derecha."
+    ],
+    "correct": 1,
+    "explanation": "Para deshacer ese tramo debes avanzar igual cantidad en sentido contrario.",
+    "type": "choice",
+    "hint": "Mantén la fila en el regreso."
+   }
+  ],
+  "research": "Traza la ruta del ejemplo. Describe la vuelta de la biblioteca al museo y después al inicio. Usa puntos de referencia y flechas.",
+  "diagram": {
+   "title": "Del inicio a la biblioteca",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "A4."
+    },
+    {
+     "label": "Museo",
+     "detail": "D2."
+    },
+    {
+     "label": "Biblioteca",
+     "detail": "F2."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Dibuja con palabras una cuadrícula de siete columnas y cuatro filas numeradas hacia abajo. Propón una ruta con una parada y ayúdame a comprobarla. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🔴",
+   "🏛️",
+   "⭐"
+  ],
+  "fig": "geo3 13"
+ },
+ {
+  "id": "g03mag14",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Croquis y recorridos",
+  "title": "¿Cuánto añade pasar por la fuente?",
+  "intro": "Dos rutas con el mismo inicio y final pueden medir distinto. Podemos sumar los pasos de cada una y restar para conocer la diferencia.",
+  "sections": [
+   {
+    "title": "La ruta directa",
+    "text": "En el esquema, la escuela A4 y la cancha G4 están en la misma fila. El camino de puntos recorre seis espacios entre las dos."
+   },
+   {
+    "title": "La ruta con parada",
+    "text": "El otro camino sube tres, avanza seis a la derecha pasando por la fuente D1 y baja tres. Las flechas marcan el recorrido."
+   }
+  ],
+  "problem": "¿Cuántos pasos más damos al pasar por la fuente en vez de seguir el camino directo?",
+  "steps": [
+   "Cuenta 6 pasos en la línea directa.",
+   "Suma los tramos de la otra ruta. Hay 3 + 6 + 3 = 12.",
+   "Compara 12 con 6 restando."
+  ],
+  "answer": "Pasar por la fuente añade 12 − 6 = 6 pasos. Son los tres de subida y tres de bajada.",
+  "quiz": {
+   "q": "Una ruta directa mide 8 pasos. Otra sube 2, avanza 8 y baja 2. ¿Cuánto mide la segunda?",
+   "options": [
+    "10 pasos.",
+    "12 pasos.",
+    "8 pasos."
+   ],
+   "correct": 1,
+   "explanation": "Se recorren 2 + 8 + 2 = 12 pasos. Volver a la misma fila también requiere pasos."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una ruta de 15 pasos reemplaza a otra de 9. ¿Cuántos pasos más tiene la nueva ruta?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "La diferencia de las dos longitudes es 15 − 9 = 6 pasos.",
+    "hint": "Compara 15 con 9 mediante una resta."
+   },
+   {
+    "q": "Sin cambiar el avance horizontal, un camino sube 4 pasos y después baja esos 4. ¿Cuántos pasos añade?",
+    "options": [
+     "4",
+     "8",
+     "0"
+    ],
+    "correct": 1,
+    "explanation": "La subida y la bajada suman 4 + 4 = 8 pasos recorridos, aunque se vuelva a la misma fila.",
+    "type": "choice",
+    "hint": "Distingue la posición final del trayecto recorrido."
+   }
+  ],
+  "research": "Dibuja una ruta directa de cinco pasos horizontales. Haz otra que suba dos pasos, avance cinco y baje dos. Compara sus longitudes.",
+  "diagram": {
+   "title": "Dos caminos a la cancha",
+   "items": [
+    {
+     "label": "Escuela",
+     "detail": "A4."
+    },
+    {
+     "label": "Fuente",
+     "detail": "D1."
+    },
+    {
+     "label": "Cancha",
+     "detail": "G4."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Dame dos recorridos con el mismo inicio y final, uno con parada. Ayúdame a sumar los tramos y explicar la diferencia. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🏫",
+   "💧",
+   "🏟️"
+  ],
+  "fig": "geo3 14"
+ },
+ {
+  "id": "g03mag15",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Croquis y recorridos",
+  "title": "Metros entre puntos del croquis",
+  "intro": "A veces el croquis indica cuánto representa cada espacio. Si cada tramo entre dos puntos vecinos vale 10 metros, tres tramos seguidos representan 30 metros.",
+  "sections": [
+   {
+    "title": "Primero cuento",
+    "text": "En el dibujo se avanza del centro de una casilla al de la siguiente. De B4 a F4 hay cuatro espacios. Del jardín F4 al salón F1 hay otros tres."
+   },
+   {
+    "title": "Después calculo",
+    "text": "Junta el número de tramos. Si todos tienen igual longitud, puedes usar una suma repetida o una multiplicación."
+   }
+  ],
+  "problem": "Si cada tramo del esquema mide 10 metros, ¿cuánto se recorre desde el aula hasta el salón pasando por el jardín?",
+  "steps": [
+   "Cuenta 4 tramos desde el aula hasta el jardín.",
+   "Suma los 3 que van del jardín al salón. Son 7 tramos.",
+   "Multiplica los 7 tramos por los 10 metros de cada uno."
+  ],
+  "answer": "Se recorren 7 × 10 = 70 metros. Los primeros 40 metros y los últimos 30 completan la misma distancia.",
+  "quiz": {
+   "q": "Un plano tiene un recorrido de 6 tramos de 5 m cada uno. ¿Cuánto se recorre?",
+   "options": [
+    "11 m",
+    "6 m",
+    "30 m"
+   ],
+   "correct": 2,
+   "explanation": "Sumar seis veces 5 m equivale a calcular 6 × 5 = 30 m."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Cada tramo mide 10 m. Una ruta tiene 2 tramos hacia arriba y 5 a la derecha. ¿Cuántos metros mide?",
+    "answers": [
+     "70"
+    ],
+    "explanation": "Contamos 2 + 5 = 7 tramos. Luego 7 × 10 = 70 metros.",
+    "hint": "Suma los tramos antes de multiplicar."
+   },
+   {
+    "q": "Una ruta recta une cinco puntos seguidos, del primero al quinto. Si entre puntos vecinos hay 2 m, ¿qué distancia recorres?",
+    "options": [
+     "8 m",
+     "10 m",
+     "5 m"
+    ],
+    "correct": 0,
+    "explanation": "Cinco puntos seguidos tienen cuatro espacios. Cuatro tramos de 2 m suman 8 m.",
+    "type": "choice",
+    "hint": "Dibuja los puntos y cuenta los espacios, no las marcas."
+   }
+  ],
+  "research": "Dibuja un camino de 3 tramos a la derecha y 2 hacia arriba. Si cada tramo mide 5 metros, rotula las dos partes y el total.",
+  "diagram": {
+   "title": "Camino escolar",
+   "items": [
+    {
+     "label": "Aula",
+     "detail": "B4."
+    },
+    {
+     "label": "Jardín",
+     "detail": "F4."
+    },
+    {
+     "label": "Salón",
+     "detail": "F1."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Plantea un croquis escolar con tramos iguales de 5 o 10 metros. Ayúdame a distinguir el número de tramos de la medida real. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🏫",
+   "🌱",
+   "⭐"
+  ],
+  "fig": "geo3 15"
+ },
+ {
+  "id": "g03mag16",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Longitudes y contornos",
+  "title": "La regla que no empieza en cero",
+  "intro": "Una regla marca distancias. La longitud de una tira es la distancia entre sus extremos. Cuando el inicio no cae en el cero, resta las dos marcas.",
+  "sections": [
+   {
+    "title": "Miro los extremos",
+    "text": "Alinea una tira con la regla. Si comienza en 3 y termina en 11, las tres primeras unidades de la regla no forman parte de la tira."
+   },
+   {
+    "title": "Compruebo por espacios",
+    "text": "Cuenta los intervalos de un centímetro desde 3 hasta 11. El primer espacio va de 3 a 4. El último va de 10 a 11."
+   }
+  ],
+  "problem": "¿Cuánto mide la cinta del dibujo si empieza en la marca 3 cm y termina en 11 cm?",
+  "steps": [
+   "Identifica el número final, 11.",
+   "Descuenta las unidades anteriores al comienzo, 3.",
+   "Verifica que desde 3 puedas avanzar 8 espacios iguales hasta 11."
+  ],
+  "answer": "La cinta mide 11 − 3 = 8 cm. Si se colocara en el cero terminaría en 8 cm.",
+  "quiz": {
+   "q": "Un lápiz va de la marca 4 cm a la 13 cm. ¿Cuánto mide?",
+   "options": [
+    "9 cm",
+    "17 cm",
+    "13 cm"
+   ],
+   "correct": 0,
+   "explanation": "La parte anterior a la marca 4 no corresponde al lápiz. Su medida es 13 − 4 = 9 cm."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una tira mide 6 cm y empieza en la marca 5 cm. ¿En qué marca en centímetros termina?",
+    "answers": [
+     "11"
+    ],
+    "explanation": "Desde el 5 se avanza 6. El extremo final queda en la marca 11.",
+    "hint": "Conoces el inicio y la longitud, así que puedes sumarlos."
+   },
+   {
+    "q": "¿Qué mides entre las marcas 2 y 5 de una regla graduada en centímetros?",
+    "options": [
+     "Cuatro espacios de 1 cm.",
+     "Tres espacios de 1 cm.",
+     "Cinco espacios de 1 cm."
+    ],
+    "correct": 1,
+    "explanation": "Los espacios son de 2 a 3, de 3 a 4 y de 4 a 5.",
+    "type": "choice",
+    "hint": "Evita contar las dos marcas extremas como si fueran espacios."
+   }
+  ],
+  "research": "Coloca una tira de papel en una regla empezando en la marca 2 cm. Calcula su longitud y confirma el resultado alineándola después con el cero.",
+  "diagram": {
+   "title": "Una tira entre dos marcas",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "Marca de 3 cm."
+    },
+    {
+     "label": "Final",
+     "detail": "Marca de 11 cm."
+    },
+    {
+     "label": "Longitud",
+     "detail": "8 cm."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Propón medidas con una regla desplazada. Pídeme explicar cómo calculo la longitud y cómo verifico el resultado. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "📏",
+   "🎗️",
+   "↔️"
+  ],
+  "fig": "geo3 16"
+ },
+ {
+  "id": "g03mag17",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Longitudes y contornos",
+  "title": "Dos unidades para la misma cinta",
+  "intro": "Una sola longitud se puede medir repitiendo distintas unidades. Cuando usas una unidad más larga, hacen falta menos repeticiones para cubrir la misma cinta.",
+  "sections": [
+   {
+    "title": "Preparo las unidades",
+    "text": "Imagina cuatro tiras de 10 cm y dos de 20 cm. Pon cada grupo en fila sin solapar las puntas ni dejar huecos."
+   },
+   {
+    "title": "Comparo en centímetros",
+    "text": "No basta con comparar cuatro con dos. Multiplica la cantidad de unidades por la longitud de cada una y expresa ambos resultados en centímetros."
+   }
+  ],
+  "problem": "¿Cómo es posible que Lina mida cuatro tiras y Pablo solo dos para cubrir la misma cinta?",
+  "steps": [
+   "Calcula la fila de Lina con tiras de 10 cm. Hay 4 × 10 = 40 cm.",
+   "Calcula la de Pablo con tiras de 20 cm. Hay 2 × 20 = 40 cm.",
+   "Alinea las dos filas en el mismo punto de partida."
+  ],
+  "answer": "Ambas filas miden 40 cm. Una tira de Pablo reemplaza dos de Lina.",
+  "quiz": {
+   "q": "¿Qué fila equivale a seis tiras de 5 cm colocadas sin huecos ni superposición?",
+   "options": [
+    "Tres tiras de 10 cm.",
+    "Dos tiras de 10 cm.",
+    "Seis tiras de 6 cm."
+   ],
+   "correct": 0,
+   "explanation": "Seis veces 5 son 30 cm. Tres veces 10 también son 30 cm."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Si una cuerda mide 60 cm, ¿cuántos tramos de 20 cm caben justo en ella?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "Contando 20, 40 y 60 llegas al final en tres tramos.",
+    "hint": "Suma de 20 en 20 hasta 60."
+   },
+   {
+    "q": "Dos estudiantes midieron un tablero. Uno anotó 5 unidades y otro 10. ¿Qué dato falta para comparar sus resultados?",
+    "options": [
+     "Quién anotó primero.",
+     "Cuánto mide la unidad de cada uno.",
+     "Qué color tenía el tablero."
+    ],
+    "correct": 1,
+    "explanation": "Cinco unidades largas pueden cubrir lo mismo que diez cortas. Hace falta conocer sus tamaños.",
+    "type": "choice",
+    "hint": "Piensa en la longitud de las tiras."
+   }
+  ],
+  "research": "Dibuja una cinta de 12 cm. Señala encima tramos de 3 cm y debajo tramos de 6 cm. Explica los dos recuentos.",
+  "diagram": {
+   "title": "Una cinta de 40 cm",
+   "items": [
+    {
+     "label": "Tramo corto",
+     "detail": "10 cm."
+    },
+    {
+     "label": "Tramo largo",
+     "detail": "20 cm."
+    },
+    {
+     "label": "Cinta",
+     "detail": "La misma longitud."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Dame dos unidades diferentes para cubrir una misma longitud sin huecos. Pídeme comprobar la igualdad en centímetros. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "📏",
+   "📐",
+   "🎗️"
+  ],
+  "fig": "geo3 17"
+ },
+ {
+  "id": "g03mag18",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Longitudes y contornos",
+  "title": "Estimo con una referencia de un metro",
+  "intro": "Estimar una longitud es proponer una medida cercana sin medir todavía toda la distancia. Una referencia conocida ayuda a evitar respuestas poco razonables.",
+  "sections": [
+   {
+    "title": "Elijo una referencia",
+    "text": "Un metro equivale a 100 centímetros. Un adulto puede mostrarte una cinta de un metro para imaginar cuántas veces entraría en un espacio mayor."
+   },
+   {
+    "title": "Distingo dos resultados",
+    "text": "Antes de medir, usa «aproximadamente». Para comprobar, un adulto puede alinear una cinta métrica con la longitud que se desea medir."
+   }
+  ],
+  "problem": "Una mesa larga del taller parece medir lo mismo que tres cintas de un metro seguidas. ¿Qué estimación darías?",
+  "steps": [
+   "Imagina las tres cintas en línea sin superponerlas.",
+   "Suma 1 m + 1 m + 1 m.",
+   "Explica si ya mediste la mesa o solo la comparaste a la vista."
+  ],
+  "answer": "La mesa parece medir unos 3 m. Para conocer una medida más precisa hay que comprobarla.",
+  "quiz": {
+   "q": "Una pared parece tan larga como cuatro cintas de un metro. ¿Cuál es una estimación razonable?",
+   "options": [
+    "Unos 4 cm.",
+    "Unos 4 m.",
+    "Unos 40 m."
+   ],
+   "correct": 1,
+   "explanation": "Cada cinta representa 1 m y se estiman cuatro repeticiones."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un metro equivale a 100 cm. ¿Cuántos centímetros miden dos cintas de un metro puestas en línea sin huecos ni cruces?",
+    "answers": [
+     "200"
+    ],
+    "explanation": "Cada metro aporta 100 cm. La suma es 100 + 100 = 200 cm.",
+    "hint": "Suma dos veces la equivalencia de un metro."
+   },
+   {
+    "q": "Dices «la pizarra parece medir cerca de 2 m». ¿Cómo compruebas tu estimación?",
+    "options": [
+     "Repitiendo la misma suposición.",
+     "Con una cinta métrica y un adulto.",
+     "Midiendo solo su altura cuando buscabas el largo."
+    ],
+    "correct": 1,
+    "explanation": "Una medición de la misma longitud permite comparar la estimación con el resultado.",
+    "type": "choice",
+    "hint": "Usa un instrumento que mida longitud."
+   }
+  ],
+  "research": "Con un adulto, elige un objeto grande y seguro. Estima si mide más o menos de un metro. Después compara tu estimación con una medición.",
+  "diagram": {
+   "title": "Tres referencias en fila",
+   "items": [
+    {
+     "label": "Modelo",
+     "detail": "Un metro conocido."
+    },
+    {
+     "label": "Estimación",
+     "detail": "Cerca de tres modelos."
+    },
+    {
+     "label": "Comprobación",
+     "detail": "Uso la cinta métrica."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Guíame para estimar longitudes a partir de un metro conocido. Pregúntame cómo distinguir estimación y medición. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "📐",
+   "👀",
+   "📏"
+  ],
+  "fig": "geo3 18"
+ },
+ {
+  "id": "g03mag19",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Longitudes y contornos",
+  "title": "Un lado escondido en el banderín",
+  "intro": "El contorno completo de un triángulo reúne las longitudes de sus tres lados. Si conoces el total y dos lados, puedes averiguar cuánto mide el tercero.",
+  "sections": [
+   {
+    "title": "Busco lo conocido",
+    "text": "Un banderín se bordea con 18 cm de cinta sin sobrantes. Dos de sus lados miden 8 cm y 5 cm. Calcula primero cuánta cinta cubren juntos."
+   },
+   {
+    "title": "Verifico la medida",
+    "text": "Resta del total la longitud que ya localizaste. Para comprobar el resultado vuelve a sumar las tres medidas."
+   }
+  ],
+  "problem": "El banderín triangular del esquema tiene un contorno de 18 cm. ¿Cuánto mide el lado sin etiqueta si los otros miden 8 cm y 5 cm?",
+  "steps": [
+   "Suma 8 + 5 = 13 cm de borde conocido.",
+   "Resta del total 18 − 13 = 5 cm.",
+   "Comprueba que 8 + 5 + 5 = 18."
+  ],
+  "answer": "El lado que faltaba mide 5 cm. Coincide con el otro lado inclinado.",
+  "quiz": {
+   "q": "Un triángulo tiene 21 cm de contorno y dos lados de 8 y 6 cm. ¿Cuánto mide el tercero?",
+   "options": [
+    "14 cm",
+    "7 cm",
+    "13 cm"
+   ],
+   "correct": 1,
+   "explanation": "Los lados conocidos suman 8 + 6 = 14 cm. Faltan 21 − 14 = 7 cm."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un banderín triangular usa 20 cm de cinta en su borde. Dos lados miden 7 cm cada uno. ¿Cuántos centímetros mide el otro?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "Se conocen 7 + 7 = 14 cm. Restan 20 − 14 = 6 cm.",
+    "hint": "Cuenta los dos lados iguales antes de restar."
+   },
+   {
+    "q": "¿Qué comprueba que tres lados de 7, 7 y 4 cm completan 18 cm de borde?",
+    "options": [
+     "7 + 4 = 11",
+     "7 × 4 = 28",
+     "7 + 7 + 4 = 18"
+    ],
+    "correct": 2,
+    "explanation": "El contorno incluye cada uno de los tres lados, incluso los que miden igual.",
+    "type": "choice",
+    "hint": "Suma tres longitudes."
+   }
+  ],
+  "research": "En un dibujo de triángulo escribe 6 cm, 6 cm y 4 cm. Calcula el total, tapa una etiqueta y pide a alguien recuperar el dato.",
+  "diagram": {
+   "title": "Marco triangular",
+   "items": [
+    {
+     "label": "Contorno",
+     "detail": "18 cm."
+    },
+    {
+     "label": "Lados conocidos",
+     "detail": "8 y 5 cm."
+    },
+    {
+     "label": "Lado que falta",
+     "detail": "5 cm."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Inventa un triángulo posible con dos lados y un contorno conocidos. Ayúdame a recuperar la tercera medida y verificarla sumando. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🔺",
+   "📏",
+   "❓"
+  ],
+  "fig": "geo3 19"
+ },
+ {
+  "id": "g03mag20",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Longitudes y contornos",
+  "title": "Dos azulejos con borde compartido",
+  "intro": "Cuando dos azulejos se juntan por un lado completo, ese lado común deja de estar en el contorno. Al decorar solo el borde exterior, hay que evitar contar la unión.",
+  "sections": [
+   {
+    "title": "Sigo la orilla",
+    "text": "Dos cuadrados iguales puestos lado a lado forman un rectángulo. Arriba hay dos tramos, abajo otros dos y en los extremos uno a cada lado."
+   },
+   {
+    "title": "Compruebo con otra estrategia",
+    "text": "Cada pieza tenía cuatro bordes. De los ocho tramos iniciales, dos quedaron juntos por dentro. Hay seis tramos exteriores."
+   }
+  ],
+  "problem": "Los dos azulejos del dibujo miden 3 cm de lado cada uno. ¿Cuánta cinta se necesita para rodear juntos los azulejos sin solapar los extremos?",
+  "steps": [
+   "Identifica los seis tramos exteriores del tamaño de un lado de azulejo.",
+   "Calcula 6 × 3 = 18 cm.",
+   "Comprueba con dos lados de 6 cm y dos de 3 cm."
+  ],
+  "answer": "Se necesitan 18 cm de cinta. El lado compartido no se decora.",
+  "quiz": {
+   "q": "Dos cuadrados de 4 cm de lado se unen lado con lado. ¿Cuánto mide el contorno exterior?",
+   "options": [
+    "24 cm",
+    "32 cm",
+    "28 cm"
+   ],
+   "correct": 0,
+   "explanation": "Quedan seis tramos de 4 cm por fuera. El total es 6 × 4 = 24 cm."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Dos cuadrados de 5 cm de lado se unen por un lado completo. ¿Cuántos centímetros mide el borde exterior?",
+    "answers": [
+     "30"
+    ],
+    "explanation": "Cada cuadrado aporta tres tramos exteriores de 5 cm. Seis tramos miden 30 cm.",
+    "hint": "Cuenta tres tramos por pieza."
+   },
+   {
+    "q": "Une tres cuadrados iguales en una fila sin huecos. ¿Cuántos tramos del tamaño de un lado quedan por fuera?",
+    "options": [
+     "6",
+     "8",
+     "12"
+    ],
+    "correct": 1,
+    "explanation": "Hay tres tramos arriba, tres abajo y uno en cada extremo. En total 3 + 3 + 2 = 8.",
+    "type": "choice",
+    "hint": "Sigue todo el borde sin pasar por la unión."
+   }
+  ],
+  "research": "Coloca tres cuadrados iguales de papel en fila uniendo lados completos. Cuenta los tramos exteriores y explica por qué cambió el número.",
+  "diagram": {
+   "title": "Un borde por fuera",
+   "items": [
+    {
+     "label": "Pieza azul",
+     "detail": "Lado de 3 cm."
+    },
+    {
+     "label": "Pieza verde",
+     "detail": "Lado de 3 cm."
+    },
+    {
+     "label": "Borde exterior",
+     "detail": "6 tramos."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "PhET · Constructor de Áreas",
+    "url": "https://phet.colorado.edu/es/simulations/area-builder"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Pídeme calcular el borde exterior de dos o tres azulejos cuadrados en fila. Recuérdame contar las uniones interiores por separado. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟦",
+   "🟩",
+   "📏"
+  ],
+  "fig": "geo3 20"
+ },
+ {
+  "id": "g03mag21",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Superficie y capacidad",
+  "title": "¿Qué tapete cubre más piso?",
+  "intro": "La superficie de un tapete es la extensión que cubre. Para comparar dos tapetes podemos imaginar que están hechos de baldosas cuadradas del mismo tamaño, sin huecos ni superposiciones.",
+  "sections": [
+   {
+    "title": "Alineo los bordes",
+    "text": "Si tienen la misma altura, puedes imaginar uno encima del otro haciendo coincidir una esquina. Mira si queda una franja descubierta."
+   },
+   {
+    "title": "Reviso la unidad",
+    "text": "Para comparar recuentos, cada baldosa debe ser igual de grande. Si unas son mayores, el número de piezas no basta para decidir."
+   }
+  ],
+  "problem": "El tapete A cubre 3 filas de 4 baldosas y B cubre 3 filas de 5 iguales a las de A. ¿Cuál es más extenso y por cuánto?",
+  "steps": [
+   "Cuenta que A cubre 3 × 4 = 12 baldosas.",
+   "En B hay 3 × 5 = 15 baldosas.",
+   "Alinea sus esquinas. En B queda una columna adicional de 3."
+  ],
+  "answer": "B es más extenso. Cubre 15 − 12 = 3 baldosas más que A.",
+  "quiz": {
+   "q": "Una alfombra ocupa 2 filas de 6 baldosas y otra 3 filas de 5 baldosas iguales. ¿Cuál cubre más?",
+   "options": [
+    "La de 2 por 6.",
+    "Las dos cubren lo mismo.",
+    "La de 3 por 5."
+   ],
+   "correct": 2,
+   "explanation": "Dos filas de 6 ocupan 12 y tres de 5 ocupan 15. La segunda cubre más."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Dos mantas cubren respectivamente 16 y 11 casillas iguales. ¿Cuántas casillas más cubre la primera?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "Al quitar las 11 casillas comunes quedan 16 − 11 = 5.",
+    "hint": "Busca qué falta de 11 a 16."
+   },
+   {
+    "q": "Un diseño usa 8 baldosas grandes y otro 10 pequeñas. ¿Basta ese dato para saber cuál cubre más?",
+    "options": [
+     "No, hay que comparar con una unidad del mismo tamaño.",
+     "Sí, siempre gana el de baldosas grandes.",
+     "Sí, 10 piezas siempre cubren más."
+    ],
+    "correct": 0,
+    "explanation": "Importan tanto la cantidad como el tamaño de las piezas. Hay que usar una referencia común.",
+    "type": "choice",
+    "hint": "Imagina que las piezas pequeñas se hacen cada vez más pequeñas."
+   }
+  ],
+  "research": "Marca en cuadrícula dos diseños de 2 por 5 y 2 por 6 casillas. Señala en el mayor qué parte queda sin cubrir si pones encima el pequeño.",
+  "diagram": {
+   "title": "Dos tapetes",
+   "items": [
+    {
+     "label": "Tapete A",
+     "detail": "3 filas de 4."
+    },
+    {
+     "label": "Tapete B",
+     "detail": "3 filas de 5."
+    },
+    {
+     "label": "Diferencia",
+     "detail": "Una columna de 3."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "PhET · Constructor de Áreas",
+    "url": "https://phet.colorado.edu/es/simulations/area-builder"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Dame dos superficies rectangulares representadas por casillas iguales. Pídeme compararlas por superposición y por recuento. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟦",
+   "🟩",
+   "🔎"
+  ],
+  "fig": "geo3 21"
+ },
+ {
+  "id": "g03mag22",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Superficie y capacidad",
+  "title": "Reordeno un mosaico sin perder superficie",
+  "intro": "Cambiar la forma de un mosaico no cambia la superficie cubierta si usas todas las mismas piezas sin superponerlas. El contorno sí puede variar.",
+  "sections": [
+   {
+    "title": "Identifico las piezas",
+    "text": "El primer diseño tiene tres filas de cuatro cuadrados. En cada fila hay uno amarillo. Mueve esos tres al costado de la fila superior."
+   },
+   {
+    "title": "Recuento final",
+    "text": "Cuenta las filas del segundo diseño. La de arriba se alarga y las otras dos se acortan. Sigue habiendo nueve piezas verdes y tres amarillas."
+   }
+  ],
+  "problem": "¿El segundo diseño del dibujo cubre más porque la fila superior es más larga?",
+  "steps": [
+   "Cuenta 4 + 4 + 4 = 12 en el primer diseño.",
+   "En el segundo hay 6 + 3 + 3 = 12.",
+   "Comprueba que todas las piezas tienen igual tamaño y ninguna tapa otra."
+  ],
+  "answer": "La forma cambia, pero la superficie cubierta sigue siendo la de 12 cuadrados iguales.",
+  "quiz": {
+   "q": "Un mosaico de 10 cuadrados se reordena sin perder ni superponer piezas. ¿Qué se conserva?",
+   "options": [
+    "El dibujo exacto.",
+    "La longitud de cada fila.",
+    "La superficie cubierta."
+   ],
+   "correct": 2,
+   "explanation": "Los mismos diez cuadrados siguen cubriendo la misma extensión aunque cambie la forma."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una figura de tres filas de cinco cuadrados se reorganiza sin solaparlos. ¿Cuántos cuadrados cubre ahora?",
+    "answers": [
+     "15"
+    ],
+    "explanation": "Antes había 3 × 5 = 15 piezas. Se usan todas sin taparse, así que cubre 15 cuadrados.",
+    "hint": "Solo cambia la ubicación de las piezas."
+   },
+   {
+    "q": "Ocho tarjetas cuadradas iguales cubrían ocho casillas. Si una tapa exactamente a otra y las demás siguen separadas, ¿cuántas casillas se ven cubiertas?",
+    "options": [
+     "8",
+     "7",
+     "6"
+    ],
+    "correct": 1,
+    "explanation": "Dos tarjetas ocupan ahora una sola casilla. Las otras seis ocupan seis. Son 1 + 6 = 7.",
+    "type": "choice",
+    "hint": "Distingue la cantidad de tarjetas del espacio que cubren."
+   }
+  ],
+  "research": "Dibuja ocho cuadrados iguales en dos filas de cuatro. Reordénalos en otro diseño sin superponerlos. Explica qué conservaste.",
+  "diagram": {
+   "title": "Las piezas se mueven",
+   "items": [
+    {
+     "label": "Cambio",
+     "detail": "Muevo tres piezas."
+    },
+    {
+     "label": "Se quedan",
+     "detail": "Nueve piezas."
+    },
+    {
+     "label": "Total",
+     "detail": "Doce piezas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "PhET · Constructor de Áreas",
+    "url": "https://phet.colorado.edu/es/simulations/area-builder"
+   },
+   {
+    "name": "MINEDU · Construimos un tangram (kit de 2024, págs. 15 y 16)",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/items/92fae058-b1e6-45c2-b57c-b67e1c8f9a73"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Ayúdame a comparar dos mosaicos que ocupan las mismas piezas en posiciones diferentes. Pregunta qué pasa si una pieza tapa otra. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟨",
+   "🟩",
+   "🧩"
+  ],
+  "fig": "geo3 22"
+ },
+ {
+  "id": "g03mag23",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Superficie y capacidad",
+  "title": "El recipiente alto y el ancho",
+  "intro": "La capacidad indica cuánto puede contener un recipiente al llenarlo. La altura por sí sola no basta para saber en cuál cabe más.",
+  "sections": [
+   {
+    "title": "Elijo una unidad",
+    "text": "Para comparar dos recipientes usa el mismo vaso como unidad. Imagina que se llena siempre hasta la misma marca y que no se derrama nada."
+   },
+   {
+    "title": "Comparo resultados",
+    "text": "La capacidad mayor corresponde al recipiente que necesita más vasos iguales para llenarse. Una forma más ancha puede compensar una altura menor."
+   }
+  ],
+  "problem": "Una jarra alta se llena con 4 vasos de agua y una más ancha con 6 del mismo tamaño. ¿En cuál cabe más y cuánto más?",
+  "steps": [
+   "Confirma que el vaso se llenó igual en las dos pruebas.",
+   "Compara 6 con 4. La jarra ancha necesita más vasos.",
+   "Resta 6 − 4 = 2."
+  ],
+  "answer": "La jarra ancha tiene mayor capacidad. En ella caben dos vasos más que en la alta.",
+  "quiz": {
+   "q": "Un recipiente corto admite 7 vasos y uno alto 5 vasos de igual tamaño. ¿Cuál tiene mayor capacidad?",
+   "options": [
+    "Los dos por igual.",
+    "El corto.",
+    "El alto."
+   ],
+   "correct": 1,
+   "explanation": "En el corto caben siete vasos, dos más que en el alto. La altura no basta para comparar."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En dos baldes caben 9 y 6 vasos iguales, respectivamente. ¿Cuántos vasos más caben en el primero?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "La diferencia es 9 − 6 = 3 vasos.",
+    "hint": "Resta la cantidad menor de la mayor."
+   },
+   {
+    "q": "Se usó un vaso pequeño para la primera jarra y uno grande para la segunda. ¿Cómo mejorar la comparación?",
+    "options": [
+     "Contar solo el número de vasos sin mirar su tamaño.",
+     "Comparar solo la altura de las jarras.",
+     "Repetir con el mismo vaso lleno hasta la misma marca."
+    ],
+    "correct": 2,
+    "explanation": "Una unidad constante permite comparar el número de vasos que caben en cada jarra.",
+    "type": "choice",
+    "hint": "Piensa si cada vaso representa la misma cantidad de agua."
+   }
+  ],
+  "research": "Dibuja dos recipientes y representa con cuatro y siete fichas los vasos que caben en cada uno. Explica por qué debe usarse un mismo vaso.",
+  "diagram": {
+   "title": "Uso el mismo vaso",
+   "items": [
+    {
+     "label": "Unidad",
+     "detail": "Un vaso lleno."
+    },
+    {
+     "label": "Alto",
+     "detail": "Caben cuatro vasos."
+    },
+    {
+     "label": "Ancho",
+     "detail": "Caben seis vasos."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Dame dos jarras de formas distintas y sus capacidades en vasos iguales. Ayúdame a comparar sin elegir solo por la altura. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🥛",
+   "🫙",
+   "🥣"
+  ],
+  "fig": "geo3 23"
+ },
+ {
+  "id": "g03mag24",
+  "subject": "Matemática",
+  "grade": 3,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Superficie y capacidad",
+  "title": "Reparto agua sin perder ni añadir",
+  "intro": "Al pasar agua de una jarra a otras sin derramar ni añadir, se conserva la cantidad total. Las alturas pueden cambiar según el ancho del recipiente.",
+  "sections": [
+   {
+    "title": "Distingo cantidad y capacidad",
+    "text": "La capacidad expresa cuánto cabe cuando se llena un recipiente. La cantidad indica lo que contiene ahora. Una jarra grande puede tener muy poca agua."
+   },
+   {
+    "title": "Sigo cada parte",
+    "text": "Representa cada vaso de agua con una ficha. Si mueves parte de las fichas a otro grupo, aún puedes comprobar el total reuniéndolas."
+   }
+  ],
+  "problem": "Se reparten 5 vasos de agua entre dos jarras vacías. Si una recibe 2 vasos y no se pierde nada, ¿cuántos van a la otra?",
+  "steps": [
+   "Representa los cinco vasos con cinco fichas.",
+   "Separa dos para la primera jarra. Quedan tres.",
+   "Comprueba reuniendo los grupos. Hay 2 + 3 = 5."
+  ],
+  "answer": "La otra jarra recibe tres vasos. El total sigue siendo de cinco vasos de agua.",
+  "quiz": {
+   "q": "Se pasan 6 vasos de agua a un recipiente más ancho sin derramar ni añadir. ¿Cuánta agua hay ahora?",
+   "options": [
+    "6 vasos.",
+    "Más de 6 porque el recipiente es ancho.",
+    "Menos de 6 porque baja el nivel."
+   ],
+   "correct": 0,
+   "explanation": "La forma cambia la altura del agua, pero siguen siendo los mismos seis vasos."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Se reparten 10 vasos de agua sin pérdidas entre tres jarras vacías. A dos les tocan 3 y 4 vasos. ¿Cuántos vasos recibe la tercera?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "Las primeras reciben 3 + 4 = 7 vasos. Quedan 10 − 7 = 3 vasos.",
+    "hint": "Suma las dos partes conocidas y réstalas del total."
+   },
+   {
+    "q": "Una botella tiene capacidad para 8 vasos y contiene 3. ¿Qué significa el 8?",
+    "options": [
+     "La cantidad máxima de vasos de agua que caben.",
+     "La cantidad que tiene ahora.",
+     "La cantidad que falta para llenarla."
+    ],
+    "correct": 0,
+    "explanation": "La capacidad es el contenido máximo. Ahora hay tres vasos y faltan cinco para llenar.",
+    "type": "choice",
+    "hint": "Distingue entre lo que cabe y lo que hay."
+   }
+  ],
+  "research": "Con ocho fichas, representa dos repartos diferentes en tres recipientes dibujados. Comprueba que ninguna ficha se pierda y explica qué se conserva.",
+  "diagram": {
+   "title": "Un reparto en dos jarras",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "Cinco vasos de agua."
+    },
+    {
+     "label": "Primera jarra",
+     "detail": "Dos vasos."
+    },
+    {
+     "label": "Segunda jarra",
+     "detail": "Tres vasos."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 3.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 3.º de primaria en Perú. Plantea repartos de agua en recipientes vacíos sin pérdidas. Pídeme recuperar una parte desconocida y explicar la diferencia entre cantidad y capacidad. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "💧",
+   "🥛",
+   "🫗"
+  ],
+  "fig": "geo3 24"
+ }
+]

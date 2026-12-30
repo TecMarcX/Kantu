@@ -1,0 +1,40 @@
+[
+{"id":"v01","title":"Sumar al pasar por diez","zone":"C","grade":1,"subjects":["Matemática"],"keys":["cruzar el diez","amigos del diez","sumar","decena"],"intro":"¿Cuánto es 8 + 5? Usa una tabla de diez casillas para encontrar el total sin contar desde uno.","cover":2,"frames":[
+["El reto de la canasta","Hay ocho tunas y llegan cinco. Mira las azules primero. Cada ficha representa una tuna.","diez",8,0],
+["¿Cuánto falta para diez?","Cuenta solo los espacios libres. Hay dos. Si colocas dos de las cinco tunas, completas diez.","diez",8,2],
+["Separa cinco en dos partes","De las cinco que llegaron, dos llenaron la tabla. Quedan otras tres por agregar.","junta",2,3],
+["Haz una pausa en diez","Tenemos una decena completa y tres unidades sueltas. En total son trece tunas.","label","10 + 3 = 13"],
+["Comprueba el cálculo","Ocho más cinco es lo mismo que ocho más dos más tres. Hacer una decena ayuda a sumar.","label","8 + 5 = 10 + 3 = 13"],
+["Ahora te toca a ti","Prueba nueve más cuatro. ¿Cuántas fichas hacen falta para diez? Revisa la respuesta bajo el video.","diez",9,0]
+],"task":"Suma 9 + 4 haciendo primero una decena.","answer":"De las cuatro fichas usa una para completar 10. Quedan tres. Por eso 9 + 4 = 10 + 3 = 13."},
+{"id":"v02","title":"Restar con saltos hacia atrás","zone":"C","grade":1,"subjects":["Matemática"],"keys":["restar","recta","resta","anterior","quedan"],"intro":"Observa qué pasa cuando de siete fichas quitas tres. Después recorre los mismos pasos en la recta numérica.","frames":[
+["Salen tres fichas","Comenzamos con siete. Las tres fichas rojas se alejan. ¿Cuántas verdes se quedan?","resta",7,3],
+["Mueve el punto rojo","Señala el siete. Este es el punto de partida. Retrocede tres lugares. El siete no cuenta como salto.","recta",7,-3],
+["Cuenta las llegadas","Primero llegamos a seis. Luego a cinco. Con el tercer salto llegamos a cuatro.","cards","7","6","5","4"],
+["Invierte el camino","Comprueba la resta. Avanza tres lugares desde cuatro y verás que llegas otra vez al siete.","recta",4,3],
+["Comprueba tu idea","Si de siete salen tres, quedan cuatro. Si a cuatro vuelven tres, hay siete otra vez.","label","7 − 3 = 4"],
+["Tu turno","Dibuja los números del cero al diez. Empieza en nueve. Retrocede cuatro veces. ¿Dónde acabas?","label","9 − 4 = ?"]
+],"task":"Calcula 9 − 4 con una recta numérica.","answer":"Al retroceder desde 9 pisas las casillas 8, 7, 6 y 5. El cuarto salto termina en 5."},
+{"id":"v03","title":"Una pareja para cada ficha","zone":"C","grade":1,"subjects":["Matemática"],"keys":["parejas","cuánto más","comparar grupos","corresponden","repartimos","cada persona"],"intro":"Aprende a comparar dos grupos uniendo una ficha azul con una roja. Una ficha sin pareja cuenta una historia.","frames":[
+["Cada ficha se usa una vez","Hay cuatro azules y cinco rojas. Une cada azul con una roja sin repetir ninguna.","grupos",4,5],
+["Busca la que sobra","Queda libre la última ficha roja. Hay una roja más que azules. También falta una azul para empatar.","grupos",4,5],
+["La misma cantidad","Aquí cada azul encuentra compañera. Ninguna queda sola. Hay tantas azules como rojas.","grupos",5,5],
+["Cambiamos los grupos","Ahora hay siete azules y cuatro rojas. Al formar todas las parejas posibles, tres azules quedan solas.","grupos",7,4],
+["Una forma de escribirlo","La diferencia de siete y cuatro es tres. Cuenta las fichas azules que quedaron sin pareja.","label","7 − 4 = 3"],
+["Piensa en tu mesa","Tienes seis vasos y ocho personas. Si cada persona necesita un vaso, ¿cuántos faltan?","grupos",6,8]
+],"task":"Cada persona necesita un vaso. Hay seis vasos y ocho personas. ¿Qué falta?","answer":"Faltan dos vasos. Seis personas tienen uno y dos se quedan sin vaso. Para llegar a ocho debes agregar dos."},
+{"id":"v04","title":"Descubre la regla de un patrón","zone":"C","grade":1,"subjects":["Matemática"],"keys":["patrón","cenefa","patrones","repetir"],"intro":"Dos círculos y un cuadrado forman la parte que se repite. ¿Cuál será la siguiente figura?","frames":[
+["Mira de izquierda a derecha","Observa las dos primeras figuras. Son círculos azules. La tercera es un cuadrado rojo.","pattern",0],
+["Busca un grupo que se repite","Cada grupo tiene dos círculos y un cuadrado. Para completar el segundo falta el cuadrado rojo.","pattern",1],
+["Cambia las figuras por sonidos","Da dos palmas y toca la mesa una vez. Repite en el mismo orden. La regla se conserva.","cards","Palma","Palma","Mesa"],
+["Encuentra la misma regla","Aquí las dos primeras figuras son flores. Tras dos flores llega una hoja. ¿Qué sigue en la última casilla?","svg","c0103"],
+["Inventa una secuencia","Prueba con pasos y palmadas. Si la regla es paso, paso, palma, ¿qué harás en el movimiento seis?","cards","Paso","Paso","Palma"]
+],"task":"Repite dos veces el grupo paso, paso, palma. ¿Qué haces en la posición 6 y en la 7?","answer":"La sexta acción es una palma, al final del segundo grupo. La séptima es un paso que inicia el grupo siguiente."},
+{"id":"v05","title":"Votaciones y gráficos de barras","zone":"C","grade":1,"subjects":["Matemática"],"keys":["barras","empate","votos","tabla","encuesta","marcas"],"intro":"El aula de Cusco elige un juego. Cada voto es una casilla en la barra del juego elegido.","frames":[
+["Una persona, un voto","Cada persona elige un solo juego. Coloca una casilla en la fila de su opción. Cuenta cuatro para soga y dos para ronda.","bar",4,2],
+["Compara las barras","Las barras parten de la misma línea. La azul ocupa dos casillas más. La soga tiene dos votos de ventaja.","bar",4,2],
+["Cuenta a todos","Cuatro eligieron soga y dos eligieron ronda. Si cada uno votó una vez, votaron seis personas.","junta",4,2],
+["Llegan dos votos más","Dos personas nuevas eligen ronda. Las dos barras tienen ahora cuatro casillas. Hay empate.","bar",4,4],
+["Cuenta otra votación","En otra clase, cinco eligieron soga y siete eligieron ronda. ¿Qué opción tuvo más votos y por cuántos?","bar",5,7]
+],"task":"Con cinco votos para soga y siete para ronda, ¿qué juego tiene más votos? ¿Cuántas personas votaron?","answer":"Ronda tiene dos votos más. Votaron 5 + 7 = 12 personas, suponiendo que cada persona eligió una sola opción."}
+]

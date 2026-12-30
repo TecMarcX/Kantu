@@ -1,0 +1,64 @@
+.grant-link {margin:12px 0}
+.grant-box,.paper-help{border-radius:22px;padding:18px 20px;background:var(--soft);margin:13px 0}
+.grant-box .title{font-size:1.65rem;margin:10px 0}
+.grant-box p,.paper-help p{font-size:.95rem;line-height:1.55;margin:8px 0}
+.paper-help>b{display:flex;gap:8px;align-items:center}
+.paper-help .solid{margin-top:7px}
+[data-page=paper] #main{padding:0}
+[data-page=paper] .top button.plain{padding:10px 3px;font-size:.9rem}
+[data-page=paper] .top h1{font-size:1.07rem;letter-spacing:-.03em;white-space:nowrap}
+.pb-practice{height:calc(100vh - var(--bar) - env(safe-area-inset-top,0px));display:flex;flex-direction:column;padding:0 var(--pad) 10px;max-width:880px;margin:auto;min-height:435px}
+.pb-header,.pb-folio,.pb-answers,.pb-next{display:flex;align-items:center;justify-content:space-between;gap:7px}
+.pb-header{line-height:1.1;font-size:.93rem;color:var(--muted);min-height:42px}
+.pb-header b{color:var(--ink);font-weight:820}
+.pb-note{color:var(--bad);font-size:.84rem;font-weight:750;text-align:right}
+.pb-note.correct{color:var(--ok)}
+.pb-flag{color:var(--muted);font-weight:700;font-size:.88rem;gap:7px;padding:0 9px;min-height:40px;border-radius:26px}
+.pb-flag[aria-pressed=true]{color:var(--idea-ink);background:var(--idea)}
+.pb-track .track{margin:8px 0;height:5px}
+.pb-stage{position:relative;flex:1 1 auto;min-height:100px;border-radius:13px;border:1px solid var(--mid);background:var(--shade);overflow:hidden}
+.pb-page{position:absolute;inset:0;top:0;left:0;right:0;bottom:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.pb-page img{max-width:none;display:block;height:auto;user-select:none}
+.pb-page img[hidden]{display:none}
+#pb-error{padding:16px}
+.pb-folio{font-size:.87rem}
+.pb-folio .ib{min-width:40px;width:42px;min-height:44px;padding:3px}
+.pb-folio button.plain{padding:3px;font-size:.87rem}
+.pb-answers,.pb-next{gap:10px;max-width:650px;width:100%;margin:5px auto}
+.pb-answers button,.pb-next button{flex:1;min-height:48px}
+.pb-answer,.pb-cell{font-size:1.06rem;font-weight:790;border:1.5px solid var(--mid);background:var(--panel);border-radius:14px}
+.pb-answers .pb-answer:disabled{opacity:1}
+.pb-cell.selected,.pb-answer.selected{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}
+.pb-cell.good,.pb-chip.good,.pb-answer.good{background:var(--good-bg);color:var(--ok);border-color:var(--ok)}
+.pb-cell.bad,.pb-chip.bad,.pb-answer.bad{background:var(--bad-bg);color:var(--bad);border-color:var(--bad)}
+.pb-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin:12px 0 18px}
+.pb-cell{position:relative;display:flex;flex-direction:column;line-height:1.04;min-height:52px;font-size:.92rem;gap:3px;border-radius:10px;padding:5px 0}
+.pb-cell span{font-size:.78rem}
+.pb-cell .icon{position:absolute;top:2px;right:2px;fill:currentColor}
+.pb-cell.current{box-shadow:0 0 0 2px var(--ink)}
+.pb-chip{display:grid;place-items:center;min-width:40px;height:40px;border-radius:12px;background:var(--shade);font-weight:760;font-size:.99rem}
+@media(max-width:370px){
+ [data-page=paper] .top h1{font-size:.94rem}
+ [data-page=paper] .top button.plain,.pb-folio button.plain{font-size:.8rem}
+ .pb-folio{gap:1px}
+ .pb-folio .ib{width:39px;min-width:37px}
+ .pb-next button{padding:8px}
+ .pb-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+@media(max-height:540px) and (orientation:landscape){
+ .pb-practice{display:grid;grid-template-columns:minmax(0,1fr) 204px;grid-template-rows:49px 12px auto auto;column-gap:12px;min-height:252px}
+ .pb-stage{grid-column:1;grid-row:1/4}
+ .pb-header,.pb-track,.pb-next,.pb-answers{grid-column:2}
+ .pb-folio{grid-column:1;grid-row:4}
+ .pb-answers{display:grid;grid-template-columns:repeat(2,1fr);align-content:center}
+ .pb-next button{min-height:42px;font-size:.81rem;padding:5px 3px}
+ .pb-header{font-size:.82rem}
+}
+
+.pb-scroll{position:relative}
+.pb-pointer{position:absolute;left:8.9%;margin:-3px 0 0 -2px;width:5px;height:20px;border-radius:3px;background:#d15327;box-shadow:0 0 0 1px #fff6}
+.pb-explain .pb-why{font-size:1.32rem;line-height:1.28;margin:18px 0 10px}
+.pb-explain .pb-reason{font-size:1.09rem;line-height:1.58}
+.pb-explain .list-row{margin:10px 0}
+.no-flex-gap .pb-answers button+button,.no-flex-gap .pb-next button+button{margin-left:9px}
+.no-flex-gap .pb-flag svg,.no-flex-gap .paper-help b svg{margin-right:6px}

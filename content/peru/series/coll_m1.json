@@ -1,0 +1,866 @@
+[
+  {
+    "id": "k1m01",
+    "subject": "Matemática",
+    "grade": 1,
+    "competency": "Resuelve problemas de cantidad",
+    "unit": "Conteo y números",
+    "title": "Del sexto al décimo en la fila",
+    "intro": "En una fila para entrar al museo importa saber dónde empieza. Desde allí puedes decir qué lugar ocupa cada persona hasta el décimo.",
+    "sections": [
+      {
+        "title": "Después del quinto",
+        "text": "Levanta los cinco dedos de una mano. Sigue contando en la otra. Los lugares que vienen son sexto, séptimo, octavo, noveno y décimo."
+      },
+      {
+        "title": "Cantidad y lugar",
+        "text": "«Hay ocho personas» dice cuántas hay. «Nora va octava» dice su lugar. Para saber el lugar de Nora, cuenta desde el inicio e incluye a Nora al llegar hasta ella."
+      }
+    ],
+    "problem": "En la fila de una feria hay cinco estudiantes delante de Sol. Después de Sol están Luz y luego Ana. ¿En qué lugar está Ana?",
+    "steps": [
+      "Cuenta a los cinco que están delante de Sol. El último de esos cinco va quinto.",
+      "Señala a Sol. Ella ocupa el sexto lugar. Luz viene después, en el séptimo.",
+      "Avanza un lugar más. Al llegar a Ana dices «octavo»."
+    ],
+    "answer": "Ana va octava. Tiene siete estudiantes delante de ella.",
+    "research": "Dibuja diez vagones. Marca la locomotora fuera de la fila y cuenta desde el vagón más cercano a ella. Pinta el sexto, el octavo y el décimo con colores distintos.",
+    "prompt": "Guía a una familia con un estudiante de 1.º de primaria en el Perú. Propón una fila de hasta diez personajes inventados para visitar un museo peruano. Señala claramente quién va primero. Pregunta por los lugares entre sexto y décimo y diferencia lugar de cantidad. Haz una pregunta por vez y espera el intento antes de dar pistas.",
+    "quiz": {
+      "q": "En una fila de diez personas, ¿qué lugar viene inmediatamente después del octavo?",
+      "options": [
+        "Séptimo",
+        "Décimo",
+        "Noveno"
+      ],
+      "correct": 2,
+      "explanation": "Después del octavo va el noveno. El décimo viene un lugar más tarde."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si Mateo va décimo, ¿cuántos compañeros hay delante de él?",
+        "answers": [
+          "9"
+        ],
+        "hint": "Cuenta los lugares anteriores al décimo.",
+        "explanation": "Del primero al noveno hay nueve lugares. Mateo ocupa el décimo."
+      },
+      {
+        "type": "choice",
+        "hint": "Incluye a Rosa al terminar de contar.",
+        "q": "En la fila hay siete personas delante de Rosa. ¿Qué lugar ocupa Rosa?",
+        "options": [
+          "Séptimo",
+          "Octavo",
+          "Sexto"
+        ],
+        "correct": 1,
+        "explanation": "Los siete lugares ya están ocupados. Rosa está justo después, en el octavo."
+      }
+    ],
+    "diagram": {
+      "title": "Paso del quinto al décimo",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "1.º, 2.º, 3.º, 4.º y 5.º"
+        },
+        {
+          "label": "Sigo",
+          "detail": "6.º, 7.º y 8.º"
+        },
+        {
+          "label": "Termino",
+          "detail": "9.º y 10.º"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 23 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 239, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+      }
+    ]
+  },
+  {
+    "id": "k1m02",
+    "subject": "Matemática",
+    "grade": 1,
+    "competency": "Resuelve problemas de cantidad",
+    "unit": "Conteo y números",
+    "title": "Cuento colecciones de 21 a 50",
+    "intro": "Para contar muchas cosas sin repetir ninguna, podemos ordenar grupos de diez y dejar a un lado las que quedan sueltas.",
+    "sections": [
+      {
+        "title": "Separo grupos completos",
+        "text": "Dibuja diez granos de maíz y enciérralos. Cada grupo así vale una decena. Al señalar grupos completos di «diez, veinte, treinta, cuarenta, cincuenta». Detente donde se acaben los grupos."
+      },
+      {
+        "title": "Sigo de uno en uno",
+        "text": "Si ya contaste treinta y quedan dos granos sueltos, sigue «treinta y uno, treinta y dos». No vuelvas a contar los granos encerrados. Cada grupo encerrado vale diez y cada grano suelto vale uno."
+      }
+    ],
+    "problem": "En un dibujo del mercado hay cuatro cajas con diez choclos cada una y tres choclos sueltos. ¿Cuántos choclos hay?",
+    "steps": [
+      "Señala cada caja una vez. Cuenta diez, veinte, treinta y cuarenta.",
+      "Empieza en cuarenta y cuenta los sueltos. Di cuarenta y uno, cuarenta y dos, cuarenta y tres.",
+      "Comprueba que contaste las cuatro cajas y también los tres sueltos."
+    ],
+    "answer": "Hay 43 choclos. Son cuatro grupos de diez y tres unidades.",
+    "research": "Haz entre 21 y 50 marcas de lápiz en una hoja. Rodéalas de diez en diez. Pide a alguien que diga el total mirando tus grupos y comprueben juntos.",
+    "prompt": "Guía a una familia con un estudiante de 1.º de primaria en el Perú. Dibuja en texto hasta cinco cajas de diez frutas y algunas sueltas sin pasar de 50 frutas. Pide contar por grupos y luego por unidades. Trabaja el conteo con dibujos. Haz una pregunta por vez y espera el intento antes de dar pistas.",
+    "quiz": {
+      "q": "En un dibujo hay tres paquetes de diez lápices y seis lápices sueltos. ¿Cuántos hay?",
+      "options": [
+        "36",
+        "9",
+        "63"
+      ],
+      "correct": 0,
+      "explanation": "Tres paquetes completos se cuentan diez, veinte, treinta. Al seguir con los seis sueltos llegas a 36."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Hay cinco filas completas de diez dibujos y ninguno suelto. ¿Cuántos dibujos hay?",
+        "answers": [
+          "50"
+        ],
+        "hint": "Cuenta las filas diciendo diez, veinte…",
+        "explanation": "Las cinco filas se cuentan diez, veinte, treinta, cuarenta y cincuenta."
+      },
+      {
+        "type": "choice",
+        "hint": "Primero busca veinte.",
+        "q": "¿Qué dibujo muestra 24 objetos?",
+        "options": [
+          "Dos grupos de cuatro",
+          "Cuatro grupos de diez y dos sueltos",
+          "Dos grupos de diez y cuatro sueltos"
+        ],
+        "correct": 2,
+        "explanation": "Dos decenas forman veinte. Al contar cuatro objetos más llegas a 24."
+      }
+    ],
+    "diagram": {
+      "title": "Cuento sin repetir",
+      "items": [
+        {
+          "label": "Cuatro cajas",
+          "detail": "10, 20, 30, 40"
+        },
+        {
+          "label": "Tres sueltos",
+          "detail": "41, 42, 43"
+        },
+        {
+          "label": "Colección",
+          "detail": "43 choclos en total"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 23 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 239, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+      }
+    ]
+  },
+  {
+    "id": "k1m03",
+    "subject": "Matemática",
+    "grade": 1,
+    "competency": "Resuelve problemas de cantidad",
+    "unit": "Medida y tiempo",
+    "title": "Meses y duración de las actividades",
+    "intro": "Hay cosas que terminan en un rato y otras que duran días o meses. Elegir cómo contar el tiempo nos ayuda a planear.",
+    "sections": [
+      {
+        "title": "Un día o varios meses",
+        "text": "Para esperar el siguiente recreo pensamos en un rato. Para contar cuánto falta para la próxima semana usamos días. Un proyecto que acompaña buena parte del año se puede contar en meses."
+      },
+      {
+        "title": "Sigo los meses en orden",
+        "text": "El año tiene doce meses. En el calendario, mayo va antes de junio y julio va después de junio. Si una actividad ocupa meses completos, toca una vez el nombre de cada mes que usa."
+      }
+    ],
+    "problem": "El mural del Perú se arma durante junio completo y se muestra durante julio completo. ¿Cuántos meses dura el proyecto contando las dos partes?",
+    "steps": [
+      "Señala junio. Es el primer mes del proyecto.",
+      "Busca el mes que lo sigue. Es julio y también forma parte del proyecto.",
+      "Cuenta una vez cada mes señalado, incluso el primero."
+    ],
+    "answer": "El proyecto dura dos meses completos, junio y julio.",
+    "research": "En un calendario, encierra marzo, abril y mayo. Cuenta cuántos meses marcaste. Compara ese tiempo con el que tardas en guardar un cuaderno.",
+    "prompt": "Guía a una familia con un estudiante de 1.º de primaria en el Perú. Inventa dos actividades de una clase peruana. Una debe durar un rato y otra dos o tres meses completos. Pide elegir una forma de medir la duración y contar los meses en orden. Haz una pregunta por vez y espera el intento antes de dar pistas.",
+    "quiz": {
+      "q": "¿Qué actividad suele durar menos que un día?",
+      "options": [
+        "Esperar que pasen tres meses",
+        "Sacar un cuaderno de la mochila",
+        "Completar el año escolar"
+      ],
+      "correct": 1,
+      "explanation": "Sacar el cuaderno suele tomar un rato. Las otras actividades abarcan muchos días."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una exposición dura todo agosto, todo setiembre y todo octubre. ¿Cuántos meses completos dura?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Señala un mes por vez.",
+        "explanation": "Agosto es el primero, setiembre el segundo y octubre el tercero. Son tres meses."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca en el calendario el sexto y el séptimo mes.",
+        "q": "¿Qué mes viene justo después de junio?",
+        "options": [
+          "Julio",
+          "Agosto",
+          "Mayo"
+        ],
+        "correct": 0,
+        "explanation": "Mayo va antes de junio. Julio va después y agosto viene luego de julio."
+      }
+    ],
+    "diagram": {
+      "title": "Tiempo en el calendario",
+      "items": [
+        {
+          "label": "Junio",
+          "detail": "Primer mes del proyecto"
+        },
+        {
+          "label": "Julio",
+          "detail": "Segundo mes del proyecto"
+        },
+        {
+          "label": "Duración",
+          "detail": "2 meses completos"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 23 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 239, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=239"
+      }
+    ]
+  },
+  {
+    "id": "k1m04",
+    "subject": "Matemática",
+    "grade": 1,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Patrones y equivalencias",
+    "title": "Dos sumas que valen lo mismo",
+    "intro": "¿Puede haber una suma a cada lado del signo igual? Sí, cuando los dos lados muestran la misma cantidad.",
+    "sections": [
+      {
+        "title": "Miro cada lado",
+        "text": "Dibuja dos círculos y luego tres más. En otra fila dibuja uno y luego cuatro más. Aunque cambien los grupos, cada fila tiene cinco círculos."
+      },
+      {
+        "title": "Pruebo haciendo parejas",
+        "text": "Une con una línea un dibujo de arriba con uno de abajo. Si todos tienen pareja, las cantidades son iguales. Puedes escribir 2 + 3 = 1 + 4."
+      }
+    ],
+    "problem": "En una mesa hay 3 flores blancas y 4 rojas. En otra hay 5 flores blancas y 2 rojas. ¿Es verdad que 3 + 4 = 5 + 2?",
+    "steps": [
+      "Cuenta las flores de la primera mesa. Tres y cuatro hacen siete.",
+      "Cuenta las de la otra mesa. Cinco y dos también hacen siete.",
+      "Haz una pareja con cada flor de una mesa y una de la otra. No sobra ninguna."
+    ],
+    "answer": "La igualdad es verdadera. Ambas mesas tienen siete flores, aunque los colores se reparten de distinta manera.",
+    "research": "Dibuja seis hojas en cada una de dos filas. Colorea las hojas de dos maneras diferentes para escribir una igualdad con una suma a cada lado.",
+    "prompt": "Guía a una familia con un estudiante de 1.º de primaria en el Perú. Usa dos filas de hasta diez frutas, con dos grupos en cada fila. Pide comprobar si las sumas a ambos lados del signo igual valen lo mismo haciendo parejas. Alterna casos iguales y distintos. Haz una pregunta por vez y espera el intento antes de dar pistas.",
+    "quiz": {
+      "q": "¿Cuál pareja de sumas da el mismo total?",
+      "options": [
+        "2 + 4 y 4 + 3",
+        "2 + 4 y 2 + 3",
+        "2 + 4 y 3 + 3"
+      ],
+      "correct": 2,
+      "explanation": "Dos y cuatro hacen seis. Tres y tres también hacen seis. Las otras sumas de la derecha dan cinco y siete."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En 4 + 4 = 3 + 5, ¿cuánto vale cada lado?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Cuenta un lado por vez.",
+        "explanation": "Cuatro más cuatro da ocho. Tres más cinco vuelve a dar ocho."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara ambos totales antes de responder.",
+        "q": "¿Es correcta la igualdad 1 + 5 = 4 + 1?",
+        "options": [
+          "Sí, ambos lados dan cinco.",
+          "No, los totales son seis y cinco.",
+          "Sí, ambos lados dan seis."
+        ],
+        "correct": 1,
+        "explanation": "A la izquierda hay seis y a la derecha hay cinco. Una marca de la izquierda queda sin pareja."
+      }
+    ],
+    "diagram": {
+      "title": "Dos mesas, un total",
+      "items": [
+        {
+          "label": "Primera mesa",
+          "detail": "3 + 4 = 7 flores"
+        },
+        {
+          "label": "Segunda mesa",
+          "detail": "5 + 2 = 7 flores"
+        },
+        {
+          "label": "Igualdad",
+          "detail": "3 + 4 = 5 + 2"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 249, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=249"
+      }
+    ]
+  },
+  {
+    "id": "k1m05",
+    "subject": "Matemática",
+    "grade": 1,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Patrones y equivalencias",
+    "title": "Detecto y reparo un patrón",
+    "intro": "Un patrón puede tener una pieza fuera de lugar. Para repararlo conviene mirar lo que se repite antes y después de esa pieza.",
+    "sections": [
+      {
+        "title": "Encuentro la regla",
+        "text": "Si la regla es «grande, pequeño», cada pareja empieza con una figura grande y termina con una pequeña. Puedes usar el dedo para separar parejas sin moverlas."
+      },
+      {
+        "title": "Cambio solo la pieza que falla",
+        "text": "Compara cada pareja con el modelo. Si encuentras «grande, grande», revisa qué tamaño toca en el segundo lugar. Después del cambio vuelve a leer el patrón completo."
+      }
+    ],
+    "problem": "La regla para los dibujos de peces es «grande, pequeño». La fila dice «grande, pequeño, grande, grande, grande, pequeño». ¿Qué pez hay que cambiar?",
+    "steps": [
+      "Separa seis peces en tres parejas. La primera y la última cumplen la regla.",
+      "Mira la pareja del centro. Tiene dos peces grandes y el segundo debería ser pequeño.",
+      "Cuenta desde el primer pez. El que debes cambiar ocupa el cuarto lugar."
+    ],
+    "answer": "Cambia el cuarto pez por uno pequeño. Quedan tres parejas «grande, pequeño».",
+    "research": "Dibuja tres parejas de círculos con la misma regla de tamaño. Cambia uno y pide a alguien que descubra el error. Comprueben la reparación señalando cada pareja.",
+    "prompt": "Guía a una familia con un estudiante de 1.º de primaria en el Perú. Propón seis figuras de un solo tipo con un patrón de tamaños. Di la regla y cambia una pieza interior. Pide identificar el lugar del error, corregirlo y comprobar toda la fila. Haz una pregunta por vez y espera el intento antes de dar pistas.",
+    "quiz": {
+      "q": "La regla es «alto, bajo». En «alto, bajo, alto, alto, alto, bajo», ¿qué lugar rompe la regla?",
+      "options": [
+        "Cuarto",
+        "Quinto",
+        "Segundo"
+      ],
+      "correct": 0,
+      "explanation": "El cuarto lugar completa la segunda pareja. Allí se espera bajo y aparece alto."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "La regla es «largo, corto». La fila es «largo, corto, corto, corto». Escribe el número del lugar que debes corregir.",
+        "answers": [
+          "3"
+        ],
+        "hint": "Mira el inicio de la segunda pareja.",
+        "explanation": "El tercer lugar debe ser largo, pues inicia otra pareja. El cuarto ya es corto."
+      },
+      {
+        "type": "choice",
+        "hint": "Cada pareja empieza con grande.",
+        "q": "Después de reparar el patrón «grande, pequeño», ¿qué fila cumple la regla?",
+        "options": [
+          "Pequeño, grande, grande, pequeño",
+          "Grande, grande, pequeño, pequeño",
+          "Grande, pequeño, grande, pequeño"
+        ],
+        "correct": 2,
+        "explanation": "Solo «grande, pequeño, grande, pequeño» repite dos veces la pareja en el orden dado."
+      }
+    ],
+    "diagram": {
+      "title": "Reparo la segunda pareja",
+      "items": [
+        {
+          "label": "Primera",
+          "detail": "Grande y pequeño"
+        },
+        {
+          "label": "Segunda",
+          "detail": "Grande y grande. Cambio el cuarto pez."
+        },
+        {
+          "label": "Última",
+          "detail": "Grande y pequeño"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 249, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=249"
+      }
+    ]
+  },
+  {
+    "id": "k1m06",
+    "subject": "Matemática",
+    "grade": 1,
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Espacio y formas",
+    "title": "Dentro, fuera y en el borde",
+    "intro": "Dibuja una laguna con una línea cerrada. La línea separa los lugares que están dentro de la laguna de los que están fuera.",
+    "sections": [
+      {
+        "title": "La frontera del dibujo",
+        "text": "Si un punto está en la parte interior y no toca la línea, está dentro. Si el punto cae justo sobre la línea, está en el borde. Si está en la parte exterior sin tocarla, está fuera."
+      },
+      {
+        "title": "Compruebo con el dedo",
+        "text": "Recorre con tu dedo la línea que rodea la laguna. Fíjate en qué puntos toca la línea y qué puntos quedan a cada lado. Para este juego solo importa el punto que marca la posición."
+      }
+    ],
+    "problem": "Un plano usa un punto por animal. El punto del pez está en el agua, el de la rana cae justo sobre la línea de la orilla y el del zorro está lejos, en tierra. ¿Qué punto está en el borde?",
+    "steps": [
+      "Sigue la línea cerrada que representa la orilla.",
+      "Ubica al pez dentro y al zorro fuera. Sus puntos no tocan la línea.",
+      "Busca el punto que sí está sobre la orilla."
+    ],
+    "answer": "El punto de la rana está en el borde. El del pez está dentro y el del zorro está fuera.",
+    "research": "Traza un círculo grande en una hoja. Marca dos puntos dentro, uno en el borde y tres fuera. Cuenta por separado los tres grupos y pide a alguien comprobarlos.",
+    "prompt": "Guía a una familia con un estudiante de 1.º de primaria en el Perú. Propón un mapa sencillo de una laguna del Perú con una línea cerrada y tres puntos. Pide ubicar cada uno como dentro, fuera o en el borde. Usa posiciones claras que se puedan dibujar. Haz una pregunta por vez y espera el intento antes de dar pistas.",
+    "quiz": {
+      "q": "Un punto se dibuja justo sobre la línea que rodea el patio. ¿Dónde está?",
+      "options": [
+        "Dentro y lejos del borde",
+        "Fuera y lejos del borde",
+        "En el borde"
+      ],
+      "correct": 2,
+      "explanation": "En este juego, el borde es la línea misma. El punto está sobre ella."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Completa con dentro, fuera o borde. Un punto en el centro de un círculo está ___.",
+        "answers": [
+          "dentro"
+        ],
+        "hint": "El centro queda rodeado por la línea.",
+        "explanation": "El centro es interior y no toca la línea que rodea el círculo."
+      },
+      {
+        "type": "choice",
+        "hint": "Imagina el recorrido desde el exterior.",
+        "q": "Si un punto está fuera y lo mueves hasta el centro sin saltar, ¿qué tienes que cruzar?",
+        "options": [
+          "La línea del borde",
+          "Otro punto del mismo color",
+          "Una esquina del círculo"
+        ],
+        "correct": 0,
+        "explanation": "La línea cerrada separa la parte exterior de la interior. Para llegar al centro desde fuera debes cruzarla."
+      }
+    ],
+    "diagram": {
+      "title": "Mapa de la laguna",
+      "items": [
+        {
+          "label": "Dentro",
+          "detail": "Punto del pez en el agua"
+        },
+        {
+          "label": "En el borde",
+          "detail": "Punto de la rana en la orilla"
+        },
+        {
+          "label": "Fuera",
+          "detail": "Punto del zorro en tierra"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 259, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=259"
+      }
+    ]
+  },
+  {
+    "id": "k1m07",
+    "subject": "Matemática",
+    "grade": 1,
+    "competency": "Resuelve problemas de forma, movimiento y localización",
+    "unit": "Espacio y formas",
+    "title": "Delante o detrás, ¿desde dónde miro?",
+    "intro": "Para describir el lugar de una persona en una fila necesitamos saber hacia dónde mira y con quién la comparamos.",
+    "sections": [
+      {
+        "title": "Uso una referencia",
+        "text": "En una fila donde todos miran al mismo lado, quien está más cerca de la puerta de entrada va delante. Quien está más lejos queda detrás. En este ejemplo todos miran hacia esa puerta."
+      },
+      {
+        "title": "Cambio de referencia",
+        "text": "Una misma persona puede estar delante de alguien y detrás de otra persona al mismo tiempo. Para entender la frase, identifica a quién usamos como referencia."
+      }
+    ],
+    "problem": "En la fila para entrar a una exposición todos miran hacia la puerta. Desde la puerta se ven en este orden Ana, Teo y Luz. ¿Teo va delante o detrás de Luz? ¿Y de Ana?",
+    "steps": [
+      "Dibuja la puerta y, desde ella, las tarjetas de Ana, Teo y Luz.",
+      "Compara a Teo con Luz. Teo está más cerca de la puerta.",
+      "Ahora compara a Teo con Ana. Ana está más cerca de la puerta."
+    ],
+    "answer": "Teo va delante de Luz y detrás de Ana. Nadie cambió de lugar. Cambió la persona con la que comparamos.",
+    "research": "Usa tres lápices de colores como personajes de una fila frente al dibujo de una puerta. Elige el del centro y describe su lugar usando los otros dos.",
+    "prompt": "Guía a una familia con un estudiante de 1.º de primaria en el Perú. Crea una fila de tres personajes que miren hacia una puerta. Da el orden desde el inicio. Pide ubicar al del medio primero respecto al último y luego respecto al primero. Haz una pregunta por vez y espera el intento antes de dar pistas.",
+    "quiz": {
+      "q": "Desde la entrada están, en orden, Leo, Sara y Ciro. Todos miran a la entrada. ¿Quién va justo detrás de Sara?",
+      "options": [
+        "Ciro",
+        "Sara",
+        "Leo"
+      ],
+      "correct": 0,
+      "explanation": "Ciro ocupa el lugar siguiente después de Sara. Leo está delante de Sara."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Todos miran al puesto de la feria. Desde el puesto están Eva, Luis y Sol. ¿Quién va justo delante de Sol?",
+        "answers": [
+          "Luis"
+        ],
+        "hint": "Busca el nombre que aparece justo antes de Sol.",
+        "explanation": "Luis está entre Eva y Sol. Es la persona que va inmediatamente delante de Sol."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa en la persona del medio.",
+        "q": "¿Puede alguien ir delante de una persona y detrás de otra en la misma fila?",
+        "options": [
+          "No, tendría que salir de la fila.",
+          "Sí, si hay una persona antes y otra después.",
+          "No, tendría que estar en dos filas."
+        ],
+        "correct": 1,
+        "explanation": "La persona del medio está detrás de la primera y delante de la tercera."
+      }
+    ],
+    "diagram": {
+      "title": "Fila hacia la puerta",
+      "items": [
+        {
+          "label": "Ana",
+          "detail": "Va delante de Teo"
+        },
+        {
+          "label": "Teo",
+          "detail": "Detrás de Ana y delante de Luz"
+        },
+        {
+          "label": "Luz",
+          "detail": "Va detrás de Teo"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 259, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=259"
+      }
+    ]
+  },
+  {
+    "id": "k1m08",
+    "subject": "Matemática",
+    "grade": 1,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Datos y azar",
+    "title": "Siempre, a veces y nunca",
+    "intro": "Un registro de varios días permite saber si algo ocurrió todas las veces, algunas veces o ninguna. Hoy hablamos solo de los días que miramos.",
+    "sections": [
+      {
+        "title": "Tres palabras para comparar",
+        "text": "Si algo ocurrió todos los días observados, decimos «siempre». Si ocurrió en algunos de esos días y en otros no, decimos «a veces». Si no ocurrió ningún día, decimos «nunca»."
+      },
+      {
+        "title": "Primero miro el registro completo",
+        "text": "No elijas la palabra al mirar solo el primer día. Recorre toda la fila hasta el último día. Una conclusión sobre esta semana puede ser distinta la próxima semana."
+      }
+    ],
+    "problem": "En un aula de Cusco registran tres días. Leyeron cuentos los tres días. Jugaron a adivinar el lunes y el miércoles, pero no el martes. Ningún día usaron títeres. ¿Qué palabra corresponde a cada actividad?",
+    "steps": [
+      "Los cuentos aparecen los tres días. Para esos tres días corresponde «siempre».",
+      "Las adivinanzas aparecen dos días y faltan uno. Corresponde «a veces».",
+      "Los títeres no aparecen ningún día. Corresponde «nunca»."
+    ],
+    "answer": "En los tres días observados siempre leyeron cuentos, a veces jugaron a adivinar y nunca usaron títeres.",
+    "research": "Elige una actividad sencilla, como dibujar. Durante tres días marca una vez por día si la hiciste o no. Elige una de las tres palabras y di a qué días te refieres.",
+    "prompt": "Guía a una familia con un estudiante de 1.º de primaria en el Perú. Da un registro imaginario de tres días de actividad en una escuela peruana. Pide usar siempre, a veces y nunca. Ayuda a distinguir esos tres días de una predicción para mañana. Haz una pregunta por vez y espera el intento antes de dar pistas.",
+    "quiz": {
+      "q": "En tres recreos, Ana leyó el primero, no leyó el segundo y leyó el tercero. En esos recreos leyó…",
+      "options": [
+        "Siempre",
+        "A veces",
+        "Nunca"
+      ],
+      "correct": 1,
+      "explanation": "Leyó en dos recreos y en uno no. Eso corresponde a «a veces» dentro de los tres observados."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "En cuatro días observados no se usó el tambor ni una sola vez. Completa con siempre, a veces o nunca. En esos días ___ se usó el tambor.",
+        "answers": [
+          "nunca"
+        ],
+        "hint": "Cuenta cuántas veces apareció.",
+        "explanation": "Hubo cero días con tambor. Para esos cuatro días corresponde «nunca»."
+      },
+      {
+        "type": "choice",
+        "hint": "El registro solo muestra tres días.",
+        "q": "Si el lunes, martes y miércoles hubo lectura, ¿qué sabes con seguridad?",
+        "options": [
+          "Siempre hubo lectura en esos tres días.",
+          "Nunca habrá lectura después.",
+          "Habrá lectura todos los días del año."
+        ],
+        "correct": 0,
+        "explanation": "Los tres datos coinciden. Para afirmar algo sobre el resto del año necesitaríamos más información."
+      }
+    ],
+    "diagram": {
+      "title": "Tres días observados",
+      "items": [
+        {
+          "label": "Siempre",
+          "detail": "Cuentos en los tres días"
+        },
+        {
+          "label": "A veces",
+          "detail": "Adivinanzas en dos días"
+        },
+        {
+          "label": "Nunca",
+          "detail": "Títeres en cero días"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ]
+  },
+  {
+    "id": "k1m09",
+    "subject": "Matemática",
+    "grade": 1,
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Datos y azar",
+    "title": "Preparo una encuesta y reconozco un empate",
+    "intro": "Para tomar una decisión en clase, primero hacemos una pregunta clara. Después contamos las respuestas sin repetir ni dejar fuera a nadie.",
+    "sections": [
+      {
+        "title": "Una pregunta para elegir",
+        "text": "«¿Qué juego prefieres hoy, soga o ronda?» permite escoger una sola opción. Cada persona tiene un turno. Una pregunta como «¿te gusta jugar?» no indica cuál de los dos juegos prefiere."
+      },
+      {
+        "title": "Reviso antes de decidir",
+        "text": "Pon una marca por cada respuesta. Revisa que haya tantas marcas como personas que respondieron. Si dos juegos reciben el mismo número de votos, hay empate. En ese caso hace falta otro acuerdo."
+      }
+    ],
+    "problem": "Cuatro estudiantes eligieron un juego. Sus respuestas fueron soga, ronda, ronda y soga. ¿Ganó un juego? ¿Cómo podrían decidir qué hacer?",
+    "steps": [
+      "Haz una marca en la fila «soga» por cada respuesta soga. Quedan dos marcas.",
+      "Haz lo mismo con «ronda». Hay dos. Cuenta las cuatro marcas para verificar las respuestas.",
+      "Compara las dos filas. Tienen la misma cantidad. Propón un turno para cada juego si el grupo está de acuerdo."
+    ],
+    "answer": "Hubo empate con dos votos por juego. Ninguno recibió más votos. Una solución es jugar por turnos.",
+    "research": "Invita a cuatro personas de confianza o usa cuatro personajes de papel. Pregunta si prefieren un cuento o una adivinanza. Cuenta las respuestas sin escribir nombres y di si hubo una opción ganadora o empate.",
+    "prompt": "Guía a una familia con un estudiante de 1.º de primaria en el Perú. Prepara una elección ficticia entre dos juegos en un aula del Perú. Muestra las respuestas en orden mezclado. Pide comprobar una marca por participante y explicar qué harían si hay empate, sin inventar un ganador. Haz una pregunta por vez y espera el intento antes de dar pistas.",
+    "quiz": {
+      "q": "¿Qué pregunta permite decidir entre leer un cuento y escuchar una adivinanza?",
+      "options": [
+        "¿Cuántos libros hay en el aula?",
+        "¿Qué eliges hoy, cuento o adivinanza?",
+        "¿Te gusta la escuela?"
+      ],
+      "correct": 1,
+      "explanation": "La pregunta «¿Qué eliges hoy, cuento o adivinanza?» ofrece las dos opciones que queremos comparar. Las demás preguntan por otras cosas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Participaron seis personas y cada una eligió una opción. ¿Cuántas marcas debe haber en total al juntar las dos filas?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Haz una marca por cada persona.",
+        "explanation": "Seis personas con una respuesta cada una producen seis marcas."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara el número de votos de cada juego.",
+        "q": "El equipo registró tres votos para soga y tres para ronda. ¿Qué conclusión se puede defender?",
+        "options": [
+          "Soga recibió un voto más.",
+          "Ronda recibió un voto más.",
+          "Hubo empate."
+        ],
+        "correct": 2,
+        "explanation": "Tres y tres son cantidades iguales. Ningún juego recibió más votos que el otro."
+      }
+    ],
+    "diagram": {
+      "title": "Cuatro respuestas",
+      "items": [
+        {
+          "label": "Soga",
+          "detail": "2 votos"
+        },
+        {
+          "label": "Ronda",
+          "detail": "2 votos"
+        },
+        {
+          "label": "Decisión",
+          "detail": "Hay empate. Acordamos turnos."
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ]
+  }
+]

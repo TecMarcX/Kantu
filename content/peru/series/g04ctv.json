@@ -1,0 +1,2887 @@
+[
+  {
+    "id": "g04ctv01",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Una planta funciona como un conjunto",
+    "title": "Dos recorridos en una planta de papa",
+    "intro": "Un dibujo muestra raíces, hojas y papas bajo tierra. ¿Cómo consigue una papa acumular reservas si allí abajo apenas llega luz?",
+    "sections": [
+      {
+        "title": "Del suelo a la hoja",
+        "text": "Las raíces absorben agua y sales minerales. Unos conductos recorren el tallo y llevan estas sustancias hacia las hojas. Usa flechas azules para seguir ese trayecto."
+      },
+      {
+        "title": "De la hoja al tubérculo",
+        "text": "Con luz, agua y dióxido de carbono del aire, la planta fabrica azúcares en las partes verdes. Otros conductos llevan azúcares a los tubérculos, que son tallos engrosados. Allí se guarda parte de la reserva como almidón."
+      }
+    ],
+    "problem": "En una maqueta de una chacra de Huancavelica falta la conexión entre hojas y tubérculos. ¿Qué flecha agregarías y qué representa?",
+    "steps": [
+      "Señala las hojas que reciben luz.",
+      "Dibuja desde ellas una flecha de otro color hacia los tubérculos.",
+      "Pon en la flecha «azúcares» y en la papa «reserva de almidón»."
+    ],
+    "answer": "«Las hojas producen azúcares. Parte viaja hasta las papas y se almacena como almidón».",
+    "research": "Dibuja la planta completa. Recorre con un dedo la ruta del agua y con otro la del azúcar. Explica en qué órgano se encuentran las dos rutas.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Muéstrame un modelo verbal de una planta de papa con una flecha invertida. Pídeme corregir el recorrido y justificarlo. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué conexión explica la reserva de una papa bajo tierra?",
+      "options": [
+        "Las raíces absorben almidón del suelo.",
+        "El tubérculo atrapa la luz que baja por el tallo.",
+        "Las hojas envían azúcares al tubérculo."
+      ],
+      "correct": 2,
+      "explanation": "La planta transporta los azúcares producidos en las hojas hacia los órganos que guardan reservas."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué sustancia de reserva forma la papa a partir de azúcares? Responde con una palabra.",
+        "answers": [
+          "almidón",
+          "el almidón"
+        ],
+        "hint": "Busca la etiqueta colocada dentro del tubérculo.",
+        "explanation": "El tubérculo almacena una parte de los azúcares transformada en almidón."
+      },
+      {
+        "q": "¿Qué flecha azul corresponde al modelo?",
+        "options": [
+          "Hoja hacia raíz con luz.",
+          "Raíz hacia hoja con agua y sales.",
+          "Suelo hacia hoja con almidón."
+        ],
+        "correct": 1,
+        "explanation": "La raíz incorpora agua y sales que llegan a la hoja por conductos del tallo.",
+        "type": "choice",
+        "hint": "El azul representa sustancias que entran desde el suelo."
+      }
+    ],
+    "diagram": {
+      "title": "Dos rutas conectadas",
+      "items": [
+        {
+          "label": "Raíz",
+          "detail": "Absorbe agua y sales"
+        },
+        {
+          "label": "Hoja",
+          "detail": "Produce azúcares con luz"
+        },
+        {
+          "label": "Papa",
+          "detail": "Acumula almidón"
+        }
+      ]
+    },
+    "iconos": [
+      "💧",
+      "🍃",
+      "🥔"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 290, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=290"
+      },
+      {
+        "name": "MIDAGRI · La papa nativa peruana (2026)",
+        "url": "https://www.gob.pe/institucion/midagri/noticias/1456811-peru-y-fao-promueven-la-papa-nativa-en-mercados-internacionales"
+      },
+      {
+        "name": "Centro Internacional de la Papa · La papa",
+        "url": "https://cipotato.org/es/potato/"
+      },
+      {
+        "name": "Universidade de Vigo · Tejidos conductores vegetales",
+        "url": "https://mmegias.webs.uvigo.es/1-vegetal/guiada_v_conductores.php"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv02",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Una planta funciona como un conjunto",
+    "title": "Lo que una planta sigue haciendo de noche",
+    "intro": "En el valle del Mantaro se oculta el sol tras un campo de maíz. Una hoja queda a oscuras. ¿Puede seguir usando energía durante la noche?",
+    "sections": [
+      {
+        "title": "Dos procesos distintos",
+        "text": "La fotosíntesis utiliza la energía de la luz para producir azúcares. En la respiración, las partes vivas de la planta aprovechan la energía de los azúcares con ayuda del oxígeno. Este proceso ocurre de día y de noche."
+      },
+      {
+        "title": "Un modelo de dos relojes",
+        "text": "Imagina un reloj de día con dos tarjetas, fotosíntesis en la hoja iluminada y respiración. En el reloj de noche oscura queda la respiración. Las reservas permiten usar energía aunque falte la luz."
+      }
+    ],
+    "problem": "Eva pone «respiración» solo bajo la Luna y «fotosíntesis» solo bajo el Sol. ¿Qué tarjeta falta en el caso del maíz?",
+    "steps": [
+      "Identifica el proceso que necesita luz.",
+      "Recuerda que las partes vivas usan energía también durante el día.",
+      "Añade una tarjeta de respiración al lado del Sol."
+    ],
+    "answer": "El maíz respira tanto de día como de noche. La hoja hace fotosíntesis cuando recibe luz suficiente.",
+    "research": "Dibuja dos escenas del mismo maizal. Usa un símbolo para fabricar azúcar y otro para aprovechar su energía. Explica por qué un símbolo se repite.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Compara en un dibujo imaginario una hoja de maíz iluminada y otra en plena oscuridad. Pregúntame por la respiración en ambas. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué ocurre en una hoja sana de maíz con luz suficiente durante el día?",
+      "options": [
+        "Solo respiración hasta el anochecer.",
+        "Fotosíntesis y respiración.",
+        "Solo fotosíntesis hasta el anochecer."
+      ],
+      "correct": 1,
+      "explanation": "La luz permite la fotosíntesis y la hoja sigue usando energía al respirar."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué proceso continúa de noche y de día para aprovechar la energía del azúcar?",
+        "answers": [
+          "respiración",
+          "la respiración",
+          "respiración celular"
+        ],
+        "hint": "Es la tarjeta que aparece en ambos relojes.",
+        "explanation": "La respiración celular permite aprovechar energía de los azúcares a lo largo del día y la noche."
+      },
+      {
+        "q": "¿Qué explica que el maíz use energía en la oscuridad?",
+        "options": [
+          "La raíz recibe luz directa toda la noche.",
+          "El suelo reemplaza la luz en la fotosíntesis.",
+          "Puede aprovechar azúcares que ya había producido."
+        ],
+        "correct": 2,
+        "explanation": "Las reservas producidas con anterioridad permiten que la planta siga respirando.",
+        "type": "choice",
+        "hint": "Piensa qué se guarda de un momento para otro."
+      }
+    ],
+    "diagram": {
+      "title": "Un día completo",
+      "items": [
+        {
+          "label": "Con luz",
+          "detail": "Se fabrican azúcares"
+        },
+        {
+          "label": "Todo el día",
+          "detail": "El maíz respira"
+        },
+        {
+          "label": "En oscuridad",
+          "detail": "Usa sus reservas"
+        }
+      ]
+    },
+    "iconos": [
+      "☀️",
+      "🌽",
+      "🌙"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 290, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=290"
+      },
+      {
+        "name": "MINAM · Diversidad del maíz peruano (2026)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1386863-dia-nacional-del-maiz-peru-preserva-52-razas-nativas-y-su-diversidad-genetica"
+      },
+      {
+        "name": "Universidade de Vigo · La hoja",
+        "url": "https://mmegias.webs.uvigo.es/2-organos-v/guiada_o_v_hoja.php"
+      },
+      {
+        "name": "Lámina de referencia · Cómo obtiene alimento una planta (CC BY-SA 3.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Photosynthesis-es.png"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv03",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Una planta funciona como un conjunto",
+    "title": "El agua que entra y sale por una hoja",
+    "intro": "Una hoja de maíz recibe agua desde las raíces y también pierde parte hacia el aire. Sigue ambos movimientos en un modelo con flechas.",
+    "sections": [
+      {
+        "title": "Una salida diminuta",
+        "text": "En la superficie de las hojas hay aberturas llamadas estomas. Cuando están abiertas permiten el intercambio de gases. Por ellas también sale agua en forma de vapor. Esa pérdida de agua se llama transpiración."
+      },
+      {
+        "title": "El abastecimiento importa",
+        "text": "Si la planta pierde agua más rápido de lo que las raíces pueden reponerla, las hojas pueden perder firmeza. Cerrar parte de los estomas limita la salida de vapor, aunque también dificulta la entrada de dióxido de carbono."
+      }
+    ],
+    "problem": "En un dibujo entran cuatro fichas de agua a una hoja y salen seis en el mismo tiempo. ¿Qué representan las dos fichas de diferencia?",
+    "steps": [
+      "Cuenta las cuatro fichas nuevas que llegan por los conductos.",
+      "Compara con las seis fichas de vapor que salen.",
+      "Calcula 6 menos 4. Las dos que faltan proceden del agua que ya estaba en la planta."
+    ],
+    "answer": "En ese intervalo la planta pierde dos fichas de su reserva de agua. El modelo simplifica el proceso y cada ficha representa la misma cantidad.",
+    "research": "Repite el dibujo con cinco fichas que entran y cinco que salen. Explica cómo cambia el balance. Usa solo marcas de lápiz.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Dame dos balances imaginarios de entrada y salida de agua de una hoja. Pídeme comparar sus reservas y explicar el papel de los estomas. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué representa una flecha desde un estoma hacia el aire durante la transpiración?",
+      "options": [
+        "Vapor de agua que sale.",
+        "Agua líquida que sube desde la raíz.",
+        "Azúcares que llegan al tallo."
+      ],
+      "correct": 0,
+      "explanation": "La transpiración es la pérdida de agua como vapor, en especial a través de estomas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si entran tres fichas y salen cinco en igual tiempo, ¿cuántas fichas de reserva se pierden? Escribe una cifra.",
+        "answers": [
+          "2"
+        ],
+        "hint": "Compara las cinco salidas con las tres entradas.",
+        "explanation": "Cinco menos tres da dos fichas de pérdida."
+      },
+      {
+        "q": "¿Qué efecto puede tener que se cierren muchos estomas?",
+        "options": [
+          "Aumentan por igual las dos entradas de agua.",
+          "Se abren más caminos para el vapor.",
+          "Disminuye la salida de vapor y entra menos dióxido de carbono."
+        ],
+        "correct": 2,
+        "explanation": "Las mismas aberturas participan en la salida de vapor y en la entrada de gases del aire.",
+        "type": "choice",
+        "hint": "Imagina las aberturas más estrechas."
+      }
+    ],
+    "diagram": {
+      "title": "Un balance de agua",
+      "items": [
+        {
+          "label": "Entrada",
+          "detail": "La raíz repone agua"
+        },
+        {
+          "label": "Hoja",
+          "detail": "Los estomas regulan el paso"
+        },
+        {
+          "label": "Salida",
+          "detail": "El vapor llega al aire"
+        }
+      ]
+    },
+    "iconos": [
+      "🌱",
+      "💧",
+      "🌬️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 290, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=290"
+      },
+      {
+        "name": "MINAM · Diversidad del maíz peruano (2026)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1386863-dia-nacional-del-maiz-peru-preserva-52-razas-nativas-y-su-diversidad-genetica"
+      },
+      {
+        "name": "Universidade de Vigo · La hoja",
+        "url": "https://mmegias.webs.uvigo.es/2-organos-v/guiada_o_v_hoja.php"
+      },
+      {
+        "name": "Universidade de Vigo · Tejidos conductores vegetales",
+        "url": "https://mmegias.webs.uvigo.es/1-vegetal/guiada_v_conductores.php"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv04",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Una planta funciona como un conjunto",
+    "title": "La reserva de una semilla y las primeras hojas",
+    "intro": "En tres dibujos de un frejol aparecen una semilla, una pequeña raíz y una planta con hojas verdes. ¿De dónde sale la energía del primer crecimiento?",
+    "sections": [
+      {
+        "title": "Una planta en miniatura",
+        "text": "Dentro de la semilla hay un embrión, la planta en sus primeros momentos de desarrollo. En el frejol, dos partes llamadas cotiledones contienen reservas que el embrión utiliza mientras crece."
+      },
+      {
+        "title": "Un cambio gradual",
+        "text": "Antes de que haya hojas verdes abiertas, las reservas cumplen un papel decisivo. Después, las hojas iluminadas producen azúcares mediante fotosíntesis. Las reservas iniciales van disminuyendo."
+      }
+    ],
+    "problem": "Una historieta muestra una raíz que asoma y, al lado, la frase «Ya tengo hojas grandes que fabrican todo mi alimento». ¿Qué corregirías?",
+    "steps": [
+      "Revisa si se ven hojas verdes desplegadas.",
+      "Busca en la semilla las dos partes que contienen reservas.",
+      "Explica de dónde procede la energía en ese momento del dibujo."
+    ],
+    "answer": "«Por ahora aprovecho las reservas de los cotiledones. Cuando mis hojas reciban suficiente luz, podrán producir azúcares».",
+    "research": "Ordena tres dibujos del frejol por sus cambios. Marca con puntos las reservas al principio y explica por qué pondrías menos puntos al final.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Describe tres viñetas de una semilla de frejol en etapas distintas. Pídeme identificar cuándo importan más las reservas y por qué. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué sostiene el crecimiento de la primera raíz antes de haber hojas abiertas?",
+      "options": [
+        "Los azúcares que se absorben directamente del suelo.",
+        "La luz recibida por hojas aún sin desplegar.",
+        "Las reservas de la semilla."
+      ],
+      "correct": 2,
+      "explanation": "El embrión puede aprovechar las reservas guardadas en la semilla desde antes de tener hojas desplegadas."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llaman las dos partes del frejol que almacenan reservas? Escribe el nombre en plural.",
+        "answers": [
+          "cotiledones",
+          "los cotiledones"
+        ],
+        "hint": "La palabra empieza por «coti».",
+        "explanation": "Los cotiledones del frejol aportan reservas durante el desarrollo inicial."
+      },
+      {
+        "q": "Una hoja nueva se abre y recibe luz suficiente. ¿Qué aporta ahora?",
+        "options": [
+          "Puede fabricar azúcares por fotosíntesis.",
+          "Sustituye a la raíz en la absorción de sales del suelo.",
+          "Se convierte en el único órgano que respira."
+        ],
+        "correct": 0,
+        "explanation": "Al desplegarse, la superficie verde iluminada participa en la producción de azúcares.",
+        "type": "choice",
+        "hint": "Piensa en la función de las hojas verdes."
+      }
+    ],
+    "diagram": {
+      "title": "Tres viñetas del frejol",
+      "items": [
+        {
+          "label": "Semilla",
+          "detail": "Hay reservas"
+        },
+        {
+          "label": "Raíz inicial",
+          "detail": "El embrión usa reservas"
+        },
+        {
+          "label": "Hojas verdes",
+          "detail": "Producen azúcares con luz"
+        }
+      ]
+    },
+    "iconos": [
+      "🫘",
+      "🌱",
+      "🌿"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 290, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=290"
+      },
+      {
+        "name": "Universidade de Vigo · La semilla",
+        "url": "https://mmegias.webs.uvigo.es/2-organos-v/guiada_o_v_semilla.php"
+      },
+      {
+        "name": "Wikimedia Commons · La germinación",
+        "url": "https://commons.wikimedia.org/wiki/File:Germination-es.svg"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv05",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Una planta funciona como un conjunto",
+    "title": "Dos cambios dentro de una flor",
+    "intro": "En una planta de tomate hay flores y frutos de distintos tamaños. Para unir sus etapas, distingue el viaje del polen de la formación de semillas.",
+    "sections": [
+      {
+        "title": "De la visita a la fecundación",
+        "text": "El polen puede llegar a la parte receptora de una flor compatible. Ese traslado se llama polinización. Después, una célula reproductora procedente del polen puede unirse a otra dentro de un óvulo. Esta unión se llama fecundación."
+      },
+      {
+        "title": "Dos orígenes diferentes",
+        "text": "En el modelo de una flor de tomate fecundada, cada óvulo fecundado puede convertirse en semilla. La parte de la flor que los contiene, llamada ovario, se desarrolla hasta formar el fruto."
+      }
+    ],
+    "problem": "Un compañero une el ovario con una sola semilla y los óvulos con la pulpa del tomate. ¿Cómo corriges las dos flechas?",
+    "steps": [
+      "Localiza dentro del ovario los pequeños óvulos.",
+      "Conecta los óvulos fecundados con las semillas del fruto.",
+      "Une el ovario con el fruto que contiene las semillas."
+    ],
+    "answer": "En el tomate, el ovario da origen al fruto y los óvulos fecundados pueden formar las semillas.",
+    "research": "Dibuja un óvalo con varios puntos dentro y luego un tomate visto por dentro. Conecta las partes equivalentes usando dos colores.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Presenta un modelo de flor de tomate y fruto. Hazme distinguir polinización, fecundación y origen de las semillas. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "Una abeja acaba de dejar polen en la parte receptora de una flor. ¿Qué se observó directamente?",
+      "options": [
+        "La polinización.",
+        "La formación completa del tomate.",
+        "La aparición de una planta nueva."
+      ],
+      "correct": 0,
+      "explanation": "La llegada del polen es polinización. Aún faltan otros cambios para que se formen las semillas."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué parte de la flor de tomate da origen al fruto?",
+        "answers": [
+          "ovario",
+          "el ovario"
+        ],
+        "hint": "Contiene los óvulos.",
+        "explanation": "En el modelo del tomate el ovario se desarrolla y forma el fruto."
+      },
+      {
+        "q": "¿Qué cambio explica varias semillas dentro de un tomate?",
+        "options": [
+          "Cada pétalo se volvió una semilla.",
+          "Varios óvulos fecundados se desarrollaron en su interior.",
+          "Cada grano de polen se volvió por sí solo una semilla."
+        ],
+        "correct": 1,
+        "explanation": "El ovario puede contener varios óvulos y cada uno fecundado puede dar una semilla.",
+        "type": "choice",
+        "hint": "Busca las estructuras pequeñas situadas dentro del ovario."
+      }
+    ],
+    "diagram": {
+      "title": "De la flor al fruto",
+      "items": [
+        {
+          "label": "Flor",
+          "detail": "El ovario contiene óvulos"
+        },
+        {
+          "label": "Visita",
+          "detail": "Puede trasladar polen"
+        },
+        {
+          "label": "Tomate",
+          "detail": "Contiene semillas"
+        }
+      ]
+    },
+    "iconos": [
+      "🌼",
+      "🐝",
+      "🍅"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 290, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=290"
+      },
+      {
+        "name": "Universidade de Vigo · La flor",
+        "url": "https://mmegias.webs.uvigo.es/2-organos-v/guiada_o_v_flor.php"
+      },
+      {
+        "name": "MINAM · Abejas y otros polinizadores (2026)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1481736-minam-promueve-proteccion-de-abejas-y-otros-polinizadores-para-conservar-la-biodiversidad-ecosistemas-y-fortalecer-la-seguridad-alimentaria"
+      },
+      {
+        "name": "Universidade de Vigo · El fruto",
+        "url": "https://mmegias.webs.uvigo.es/2-organos-v/guiada_o_v_fruto.php"
+      },
+      {
+        "name": "Universidade de Vigo · La semilla",
+        "url": "https://mmegias.webs.uvigo.es/2-organos-v/guiada_o_v_semilla.php"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv06",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Especies, reproducción y ciclos de vida",
+    "title": "Maíces diferentes de una misma especie",
+    "intro": "Una mazorca peruana tiene granos morados y otra, amarillos. ¿Basta esa diferencia de color para afirmar que pertenecen a especies distintas?",
+    "sections": [
+      {
+        "title": "Variedad y especie",
+        "text": "Una especie puede incluir individuos de aspecto diferente. Muchas variedades de maíz cultivado pertenecen a la misma especie. Su diversidad incluye el color, la forma y el tamaño del grano."
+      },
+      {
+        "title": "Compatibilidad reproductiva",
+        "text": "En muchas especies, la reproducción sexual necesita células reproductoras compatibles. El viento puede llevar polen entre plantas de maíz. Si hay fecundación, se pueden formar granos con semillas que darán otra generación."
+      }
+    ],
+    "problem": "Dos plantas de maíz de colores diferentes pertenecen a la misma especie. ¿Por qué puede formarse una semilla al llegar polen de una a la otra?",
+    "steps": [
+      "Separa el color visible de la capacidad reproductiva.",
+      "Representa el traslado del polen con una flecha desde una planta hacia la otra.",
+      "Explica que el polen compatible permite la fecundación, aunque los colores sean distintos."
+    ],
+    "answer": "El color puede variar dentro de la especie. La compatibilidad de las células reproductoras permite que se formen nuevas semillas.",
+    "research": "En un dibujo de dos mazorcas imagina granos de colores distintos. Escribe una diferencia visible y una conclusión sobre la especie que el color por sí solo no permite obtener.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Compara variedades peruanas de maíz en un modelo de polinización por viento. Pídeme distinguir diversidad de color y compatibilidad reproductiva. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué evidencia apoya más que dos variedades de maíz pertenecen a una misma especie?",
+      "options": [
+        "Sus mazorcas tienen la misma longitud.",
+        "Pueden originar plantas que a su vez producen descendencia.",
+        "Se venden en el mismo puesto del mercado."
+      ],
+      "correct": 1,
+      "explanation": "La capacidad de originar descendencia que también se reproduce da información más directa sobre la compatibilidad."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué puede transportar el viento de una planta de maíz a otra durante la polinización?",
+        "answers": [
+          "polen",
+          "el polen",
+          "granos de polen"
+        ],
+        "hint": "Es el material que llega a la parte receptora de las flores.",
+        "explanation": "En el maíz, el viento facilita el transporte de polen."
+      },
+      {
+        "q": "¿Qué dice un modelo correcto sobre el traslado de polen?",
+        "options": [
+          "Cualquier polen forma semillas en cualquier flor.",
+          "Cada llegada de polen asegura un grano maduro.",
+          "Puede dar paso a la fecundación si existe compatibilidad."
+        ],
+        "correct": 2,
+        "explanation": "Transportar polen es un paso del proceso. Para formar semillas intervienen la compatibilidad y otros factores.",
+        "type": "choice",
+        "hint": "Distingue la llegada del polen de la formación de semillas."
+      }
+    ],
+    "diagram": {
+      "title": "La diversidad del maíz",
+      "items": [
+        {
+          "label": "Mazorca",
+          "detail": "Hay distintos colores"
+        },
+        {
+          "label": "Viento",
+          "detail": "Puede transportar polen"
+        },
+        {
+          "label": "Nueva generación",
+          "detail": "La semilla lleva un embrión"
+        }
+      ]
+    },
+    "iconos": [
+      "🌽",
+      "🌬️",
+      "🌱"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 290, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=290"
+      },
+      {
+        "name": "MINAM · Diversidad del maíz peruano (2026)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1386863-dia-nacional-del-maiz-peru-preserva-52-razas-nativas-y-su-diversidad-genetica"
+      },
+      {
+        "name": "Universidade de Vigo · La flor",
+        "url": "https://mmegias.webs.uvigo.es/2-organos-v/guiada_o_v_flor.php"
+      },
+      {
+        "name": "MINAM · Abejas y otros polinizadores (2026)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1481736-minam-promueve-proteccion-de-abejas-y-otros-polinizadores-para-conservar-la-biodiversidad-ecosistemas-y-fortalecer-la-seguridad-alimentaria"
+      },
+      {
+        "name": "CONABIO · ¿Qué son las especies?",
+        "url": "https://www.biodiversidad.gob.mx/especies/queson"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv07",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Especies, reproducción y ciclos de vida",
+    "title": "Ispi y carachi, parecidos pero de especies distintas",
+    "intro": "En las páginas 11 y 12 del cuaderno del IMARPE hay dos peces del Titicaca. Ambos tienen aletas y escamas. ¿Cómo sabemos que las fichas presentan especies diferentes?",
+    "sections": [
+      {
+        "title": "Comparo la forma",
+        "text": "En el dibujo, el ispi tiene un cuerpo más alargado en relación con su altura. El carachi amarillo aparece más alto respecto de su longitud. Compara proporciones dentro de cada silueta, pues los dibujos pueden tener escalas distintas."
+      },
+      {
+        "title": "Consulto la identificación",
+        "text": "El IMARPE identifica al ispi como Orestias ispi y al carachi amarillo como Orestias luteus. El primer nombre compartido señala un grupo cercano. Los dos nombres completos distinguen especies. Compartir un lago no asegura compatibilidad reproductiva."
+      }
+    ],
+    "problem": "«Viven en el mismo lago y se parecen. Seguro que son de la misma especie». ¿Cómo responderías usando las dos fichas?",
+    "steps": [
+      "Reconoce una semejanza que sí se observa, las aletas.",
+      "Compara el contorno de los cuerpos.",
+      "Lee o escucha los dos nombres científicos completos y comprueba que difieren."
+    ],
+    "answer": "Las fichas identifican dos especies cercanas. Sus nombres completos son distintos y sus siluetas presentan diferencias.",
+    "research": "Representa ambas siluetas con la misma longitud en papel. Compara su altura relativa y explica qué dato adicional consultaste para identificar las especies.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Descríbeme los rótulos Orestias ispi y Orestias luteus. Pregúntame qué puedo concluir del nombre compartido y qué revela el nombre completo. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué dato de las fichas permite confirmar la identificación de dos especies?",
+      "options": [
+        "El mismo número de dibujos por página.",
+        "Los nombres científicos completos diferentes.",
+        "La presencia de aletas en los dos."
+      ],
+      "correct": 1,
+      "explanation": "Los rótulos del IMARPE distinguen Orestias ispi y Orestias luteus, dos especies del mismo género."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué palabra inicia los dos nombres científicos presentados?",
+        "answers": [
+          "Orestias"
+        ],
+        "hint": "Lee la primera palabra de cada rótulo.",
+        "explanation": "Orestias identifica el género que comparten."
+      },
+      {
+        "q": "¿Por qué conviene comparar la altura de cada dibujo con su propia longitud?",
+        "options": [
+          "Las ilustraciones podrían tener escalas diferentes.",
+          "El pez dibujado más grande siempre es el adulto.",
+          "Todos los peces del lago miden lo mismo."
+        ],
+        "correct": 0,
+        "explanation": "Las proporciones describen la forma aun si una ilustración se amplió más que la otra.",
+        "type": "choice",
+        "hint": "Piensa qué ocurre al ampliar una foto sin deformarla."
+      }
+    ],
+    "diagram": {
+      "title": "Dos fichas del Titicaca",
+      "items": [
+        {
+          "label": "Ispi",
+          "detail": "Cuerpo más alargado"
+        },
+        {
+          "label": "Carachi",
+          "detail": "Cuerpo de mayor altura relativa"
+        },
+        {
+          "label": "Rótulos",
+          "detail": "Dos especies del género Orestias"
+        }
+      ]
+    },
+    "iconos": [
+      "🐟",
+      "🔍",
+      "📖"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 290, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=290"
+      },
+      {
+        "name": "IMARPE · Los recursos pesqueros del Perú, cuaderno ilustrado (PDF, 4 MB)",
+        "url": "https://www.imarpe.gob.pe/wp-content/uploads/2025/04/Coloreo-recursos-pesqueros-del-Peru.pdf"
+      },
+      {
+        "name": "CONABIO · ¿Qué son las especies?",
+        "url": "https://www.biodiversidad.gob.mx/especies/queson"
+      },
+      {
+        "name": "SERFOR · Ranas altoandinas y ecosistemas acuáticos (2026)",
+        "url": "https://www.gob.pe/institucion/serfor/noticias/1373800-serfor-lidera-esfuerzos-para-proteger-a-las-ranas-altoandinas-guardianas-de-nuestros-ecosistemas-hidricos"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv08",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Especies, reproducción y ciclos de vida",
+    "title": "Un renacuajo y un pez del Titicaca",
+    "intro": "Un renacuajo y un ispi pueden nadar moviendo la cola. ¿Por qué es más útil conocer su historia de desarrollo que fijarse solo en una silueta?",
+    "sections": [
+      {
+        "title": "Una especie cambia al crecer",
+        "text": "El renacuajo es una etapa juvenil de una rana. Durante la metamorfosis aparecen patas y la cola se va reabsorbiendo. Aunque la forma cambie, sigue siendo el mismo individuo de la misma especie."
+      },
+      {
+        "title": "Un parecido que puede confundir",
+        "text": "El ispi es un pez del Titicaca. Conserva aletas al llegar a adulto. En la rana gigante del Titicaca también la etapa adulta vive en el agua. El lugar donde vive cada animal resulta insuficiente para distinguirlos."
+      }
+    ],
+    "problem": "En un álbum hay una rana adulta, un renacuajo de esa rana y un ispi. ¿Qué dos imágenes unirías para modelar el desarrollo de un individuo?",
+    "steps": [
+      "Compara el parecido entre los dos nadadores con cola.",
+      "Busca el cambio de aparición de patas y reducción de la cola.",
+      "Dibuja una flecha del renacuajo a la rana adulta."
+    ],
+    "answer": "La rana y su renacuajo son etapas de un mismo individuo. El ispi pertenece a otra especie y mantiene sus aletas.",
+    "research": "Haz dos líneas de desarrollo en papel. Dibuja la rana joven y adulta en una, y un pez joven y adulto en otra. Incluye una semejanza entre las dos líneas.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Usa una rana acuática del Titicaca y un ispi para mostrar por qué un parecido temporal puede confundir. Pídeme interpretar dos líneas de vida. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué argumento relaciona mejor al renacuajo con la rana adulta?",
+      "options": [
+        "Los dos tienen cola durante toda la vida.",
+        "Los dos se reconocen solamente por el lugar donde nadan.",
+        "Son etapas conectadas por la metamorfosis."
+      ],
+      "correct": 2,
+      "explanation": "La secuencia de desarrollo conecta formas que a primera vista parecen distintas."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llama el proceso de cambio corporal que transforma al renacuajo en rana?",
+        "answers": [
+          "metamorfosis",
+          "la metamorfosis"
+        ],
+        "hint": "Incluye la aparición de patas y la reducción de la cola.",
+        "explanation": "La metamorfosis transforma el cuerpo de un individuo durante su desarrollo."
+      },
+      {
+        "q": "Si dos animales nadan en el mismo lago, ¿qué puedes afirmar con esa pista?",
+        "options": [
+          "Pertenecen necesariamente a una sola especie.",
+          "Comparten un ambiente acuático.",
+          "Sus crías tendrán la misma forma adulta."
+        ],
+        "correct": 1,
+        "explanation": "El lugar es una pista sobre el hábitat. Para conocer la especie hacen falta otros datos.",
+        "type": "choice",
+        "hint": "Piensa qué comparten un ispi y una rana acuática."
+      }
+    ],
+    "diagram": {
+      "title": "Sigo el desarrollo",
+      "items": [
+        {
+          "label": "Rana",
+          "detail": "Pasa por la etapa de renacuajo"
+        },
+        {
+          "label": "Ispi",
+          "detail": "Crece como pez con aletas"
+        },
+        {
+          "label": "Cambio",
+          "detail": "La forma varía con la edad"
+        }
+      ]
+    },
+    "iconos": [
+      "🐸",
+      "🐟",
+      "🔄"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 290, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=290"
+      },
+      {
+        "name": "SERFOR · La rana gigante del Titicaca (2025)",
+        "url": "https://www.gob.pe/institucion/serfor/noticias/1143389-serfor-promueve-proteccion-de-la-rana-gigante-del-titicaca-en-el-ii-seminario-sobre-anfibios-acuaticos"
+      },
+      {
+        "name": "SERFOR · Ranas altoandinas y ecosistemas acuáticos (2026)",
+        "url": "https://www.gob.pe/institucion/serfor/noticias/1373800-serfor-lidera-esfuerzos-para-proteger-a-las-ranas-altoandinas-guardianas-de-nuestros-ecosistemas-hidricos"
+      },
+      {
+        "name": "CONABIO · ¿Qué son las especies?",
+        "url": "https://www.biodiversidad.gob.mx/especies/queson"
+      },
+      {
+        "name": "IMARPE · Los recursos pesqueros del Perú, cuaderno ilustrado (PDF, 4 MB)",
+        "url": "https://www.imarpe.gob.pe/wp-content/uploads/2025/04/Coloreo-recursos-pesqueros-del-Peru.pdf"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv09",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Especies, reproducción y ciclos de vida",
+    "title": "Dos tipos de flecha en el ciclo de la anchoveta",
+    "intro": "En un círculo aparecen un huevo, una larva, una anchoveta juvenil y una adulta. ¿Quiere decir que la adulta se encoge y vuelve a ser huevo?",
+    "sections": [
+      {
+        "title": "Crecimiento de un individuo",
+        "text": "En el huevo fecundado se desarrolla un embrión. Al salir aparece una larva que crece y cambia. Sigue una etapa juvenil y, más adelante, la anchoveta adulta puede participar en la reproducción."
+      },
+      {
+        "title": "Comienzo de otra generación",
+        "text": "En la reproducción sexual de la anchoveta se unen células reproductoras compatibles de la hembra y del macho. La flecha que vuelve a los huevos fecundados representa el origen de nuevos individuos de esa especie."
+      }
+    ],
+    "problem": "¿Cómo usarías dos tipos de línea para evitar que el dibujo parezca un pez que rejuvenece?",
+    "steps": [
+      "Traza líneas continuas del huevo a la larva, al juvenil y al adulto.",
+      "Cambia a una línea de puntos al representar la reproducción de los adultos.",
+      "Coloca junto a los nuevos huevos el rótulo «otra generación»."
+    ],
+    "answer": "La línea continua representa desarrollo. La punteada señala reproducción y comienzo de otros individuos.",
+    "research": "En el cuaderno del IMARPE observa la anchoveta de la página 3. Usa su silueta para la etapa adulta de un ciclo de cuatro escenas. Inventa una leyenda para las líneas.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Describe un ciclo de anchoveta con una flecha de reproducción sin etiqueta. Pídeme distinguir crecimiento individual y cambio de generación. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué representa la flecha de los adultos a los nuevos huevos fecundados?",
+      "options": [
+        "El inicio de otros individuos.",
+        "El regreso de la misma anchoveta a su tamaño inicial.",
+        "El paso directo de un juvenil a larva."
+      ],
+      "correct": 0,
+      "explanation": "Al reproducirse, los adultos dan origen a otra generación."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué etapa sigue al huevo en el ciclo simplificado de la anchoveta?",
+        "answers": [
+          "larva",
+          "la larva",
+          "etapa larvaria"
+        ],
+        "hint": "Va antes de la etapa juvenil.",
+        "explanation": "Del huevo sale la larva, que continúa su desarrollo."
+      },
+      {
+        "q": "¿Qué pareja de etapas puede corresponder a un mismo individuo en ese orden?",
+        "options": [
+          "Adulto y nuevo huevo fecundado.",
+          "Larva y juvenil.",
+          "Juvenil y su huevo de origen, en ese orden."
+        ],
+        "correct": 1,
+        "explanation": "La larva crece hasta la etapa juvenil. La reproducción da paso a individuos diferentes.",
+        "type": "choice",
+        "hint": "Sigue una línea de desarrollo hacia adelante."
+      }
+    ],
+    "diagram": {
+      "title": "Una generación y la siguiente",
+      "items": [
+        {
+          "label": "Huevo",
+          "detail": "Se desarrolla un embrión"
+        },
+        {
+          "label": "Pez",
+          "detail": "La larva crece hasta la adultez"
+        },
+        {
+          "label": "Reproducción",
+          "detail": "Comienza otra generación"
+        }
+      ]
+    },
+    "iconos": [
+      "🥚",
+      "🐟",
+      "🔁"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 290, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=290"
+      },
+      {
+        "name": "IMARPE · Los recursos pesqueros del Perú, cuaderno ilustrado (PDF, 4 MB)",
+        "url": "https://www.imarpe.gob.pe/wp-content/uploads/2025/04/Coloreo-recursos-pesqueros-del-Peru.pdf"
+      },
+      {
+        "name": "IMARPE · El ciclo de la anchoveta (2026)",
+        "url": "https://www.gob.pe/institucion/imarpe/noticias/1485605-imarpe-e-ifop-participan-en-taller-de-modelo-conceptual-del-ciclo-biologico-pesquero-del-stock-de-anchoveta-sur-peru-norte-chile"
+      },
+      {
+        "name": "CONABIO · ¿Qué son las especies?",
+        "url": "https://www.biodiversidad.gob.mx/especies/queson"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv10",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Especies, reproducción y ciclos de vida",
+    "title": "Una taricaya y una vicuña antes del nacimiento",
+    "intro": "En Loreto y en la puna, dos animales crecen en condiciones muy distintas antes de nacer. Compara dónde se desarrolla cada cría y de dónde obtiene alimento.",
+    "sections": [
+      {
+        "title": "Un huevo en la arena",
+        "text": "La taricaya es una tortuga ovípara. Deposita huevos en nidos de arena. Dentro de cada huevo fecundado, el embrión aprovecha las reservas de la yema mientras se desarrolla."
+      },
+      {
+        "title": "Una cría dentro de la madre",
+        "text": "La vicuña es un mamífero vivíparo. Su cría se desarrolla dentro del útero materno y recibe nutrientes mediante la placenta. Después de nacer se alimenta de leche materna."
+      }
+    ],
+    "problem": "¿Qué dibujarías para explicar cómo se alimentan las dos crías antes de nacer?",
+    "steps": [
+      "Divide el papel en dos escenas, huevo y útero.",
+      "Traza una flecha de la yema al embrión de taricaya.",
+      "Dibuja la conexión de la placenta con la cría de vicuña e indica que la leche viene después."
+    ],
+    "answer": "La taricaya aprovecha las reservas del huevo. La cría de vicuña recibe nutrientes de la madre a través de la placenta.",
+    "research": "Compara las dos escenas con un cuadro de lugar de desarrollo y fuente de alimento. Utiliza solo dibujos y mantén siempre distancia de animales y nidos.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Guíame para comparar una taricaya y una vicuña antes del nacimiento. Pídeme distinguir la reserva del huevo de la nutrición por placenta. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué comparten los dos ejemplos?",
+      "options": [
+        "Las dos crías crecen en huevos puestos en arena.",
+        "El embrión necesita nutrientes antes de nacer.",
+        "Las dos reciben leche antes de nacer."
+      ],
+      "correct": 1,
+      "explanation": "Aunque cambie la fuente de nutrientes, ambos embriones los necesitan para desarrollarse."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué parte del huevo aporta reservas al embrión de taricaya?",
+        "answers": [
+          "yema",
+          "la yema"
+        ],
+        "hint": "Está dentro del huevo y contiene nutrientes.",
+        "explanation": "La yema proporciona reservas durante el desarrollo."
+      },
+      {
+        "q": "¿Qué cambio corrige un dibujo de la vicuña que muestra leche llegando al útero?",
+        "options": [
+          "Mostrar la placenta antes de nacer y la leche después.",
+          "Dibujar una yema dentro del útero de la madre.",
+          "Colocar la leche dentro de un huevo de arena."
+        ],
+        "correct": 0,
+        "explanation": "La placenta permite el intercambio durante la gestación y la leche alimenta a la cría nacida.",
+        "type": "choice",
+        "hint": "Separa los dos momentos de la vida de un mamífero."
+      }
+    ],
+    "diagram": {
+      "title": "Dos formas de desarrollo",
+      "items": [
+        {
+          "label": "Taricaya",
+          "detail": "Deja huevos en arena"
+        },
+        {
+          "label": "Huevo",
+          "detail": "El embrión utiliza la yema"
+        },
+        {
+          "label": "Vicuña",
+          "detail": "La placenta aporta nutrientes"
+        }
+      ]
+    },
+    "iconos": [
+      "🐢",
+      "🥚",
+      "🦙"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 290, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=290"
+      },
+      {
+        "name": "Sernanp · Taricayas en la Sierra del Divisor (2025)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1292839-loreto-areas-naturales-protegidas-logran-autosostenibilidad-en-repoblamiento-de-taricayas-tras-10-anos-en-sierra-del-divisor"
+      },
+      {
+        "name": "Sernanp · Vicuñas en áreas protegidas (2026)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1430811-poblacion-de-vicunas-en-areas-naturales-protegidas-crece-41-2-y-se-fortalece-su-conservacion"
+      },
+      {
+        "name": "Animal Diversity Web · Vicuña (inglés)",
+        "url": "https://animaldiversity.org/accounts/Vicugna_vicugna/"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv11",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Modelos de la vida en el agua",
+    "title": "Del agua a los músculos de una merluza",
+    "intro": "Una merluza mueve la cola bajo el mar. ¿Cómo puede llegar el oxígeno del agua hasta los músculos que hacen ese movimiento?",
+    "sections": [
+      {
+        "title": "Intercambio en las branquias",
+        "text": "El agua que entra por la boca pasa sobre las branquias. En ellas el oxígeno disuelto en el agua puede pasar a la sangre. Al mismo tiempo, parte del dióxido de carbono sigue el recorrido contrario."
+      },
+      {
+        "title": "Transporte en el cuerpo",
+        "text": "El corazón impulsa la sangre por los vasos. La sangre que recogió oxígeno en las branquias llega a los músculos y otros órganos. Estos aprovechan el oxígeno al obtener energía de los nutrientes."
+      }
+    ],
+    "problem": "Un esquema conecta el agua de mar directamente con el interior del músculo. ¿Qué dos pasos faltan?",
+    "steps": [
+      "Localiza en el dibujo la cabeza de la merluza. Las branquias están protegidas detrás de la boca.",
+      "Marca el paso del oxígeno del agua a la sangre en las branquias.",
+      "Sigue con una flecha el transporte por la sangre hasta los músculos."
+    ],
+    "answer": "El oxígeno pasa por las branquias a la sangre, que lo lleva a los músculos. El agua de mar sigue su camino hacia el exterior.",
+    "research": "Compara la cabeza de la merluza y la anchoveta en las páginas 5 y 3 del IMARPE. Dibuja un recuadro ampliado para representar el intercambio que ocurre dentro.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Hazme seguir una partícula imaginaria de oxígeno disuelto hasta un músculo de una merluza. Detente en cada cambio de lugar. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿En qué punto del modelo pasa oxígeno del agua a la sangre?",
+      "options": [
+        "En la aleta de la cola.",
+        "En el interior del corazón.",
+        "En las branquias."
+      ],
+      "correct": 2,
+      "explanation": "La superficie de las branquias permite intercambiar gases entre agua y sangre."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué líquido lleva el oxígeno desde las branquias hasta los músculos?",
+        "answers": [
+          "sangre",
+          "la sangre"
+        ],
+        "hint": "Circula por los vasos del pez.",
+        "explanation": "La sangre distribuye el oxígeno recogido en las branquias."
+      },
+      {
+        "q": "¿Qué pasaría si el corazón no lograra impulsar suficiente sangre?",
+        "options": [
+          "Aumentaría siempre el oxígeno del mar.",
+          "A los músculos podría llegar menos oxígeno.",
+          "La cola tomaría todo el oxígeno por las escamas."
+        ],
+        "correct": 1,
+        "explanation": "La circulación conecta la zona de intercambio con los órganos que usan oxígeno.",
+        "type": "choice",
+        "hint": "Identifica qué transporta la sangre."
+      }
+    ],
+    "diagram": {
+      "title": "Dos sistemas colaboran",
+      "items": [
+        {
+          "label": "Agua",
+          "detail": "Contiene oxígeno disuelto"
+        },
+        {
+          "label": "Branquias",
+          "detail": "El oxígeno pasa a la sangre"
+        },
+        {
+          "label": "Circulación",
+          "detail": "Lo lleva a los músculos"
+        }
+      ]
+    },
+    "iconos": [
+      "🌊",
+      "🐟",
+      "🩸"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 290, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=290"
+      },
+      {
+        "name": "IMARPE · Los recursos pesqueros del Perú, cuaderno ilustrado (PDF, 4 MB)",
+        "url": "https://www.imarpe.gob.pe/wp-content/uploads/2025/04/Coloreo-recursos-pesqueros-del-Peru.pdf"
+      },
+      {
+        "name": "Universidade de Vigo · Sistema respiratorio animal",
+        "url": "https://mmegias.webs.uvigo.es/2-organos-a/guiada_o_a_10respiratorio.php"
+      },
+      {
+        "name": "Universidade de Vigo · Sistema cardiovascular animal",
+        "url": "https://mmegias.webs.uvigo.es/2-organos-a/guiada_o_a_05cardiovascular.php"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv12",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Modelos de la vida en el agua",
+    "title": "Por qué el paiche sube a la superficie",
+    "intro": "El paiche es un pez amazónico que necesita subir a tomar aire. Al asomarse, agita el agua en la superficie. ¿Qué función cumple ese viaje?",
+    "sections": [
+      {
+        "title": "Un órgano especial",
+        "text": "Además de branquias, el paiche posee una vejiga natatoria modificada que le permite obtener oxígeno del aire. El pez toma aire por la boca en la superficie y lo dirige a ese órgano."
+      },
+      {
+        "title": "Una ventaja y una necesidad",
+        "text": "En aguas con poco oxígeno disuelto, aprovechar el aire resulta ventajoso. Para lograrlo el paiche necesita acceso a la superficie. Esto une una estructura interna con una conducta que podemos explicar desde fuera."
+      }
+    ],
+    "problem": "En una maqueta del paiche solo hay una flecha que llega de las branquias. ¿Qué recorrido importante falta?",
+    "steps": [
+      "Dibuja la línea que separa agua y aire.",
+      "Incluye al paiche al asomar la boca y traza una flecha de aire hacia el interior.",
+      "Señala la vejiga natatoria modificada y explica su función respiratoria."
+    ],
+    "answer": "Hay que mostrar la entrada de aire por la boca hasta el órgano que ayuda al paiche a obtener oxígeno.",
+    "research": "En las páginas 13 y 14 del cuaderno del IMARPE compara las siluetas de gamitana y paiche. Explica qué dato sobre la respiración del paiche requiere otra fuente además del dibujo.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Describe un paiche que sube a tomar aire en un río amazónico. Pídeme unir su comportamiento, su órgano respiratorio y el oxígeno disponible. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué ventaja tiene el paiche en agua con poco oxígeno disuelto?",
+      "options": [
+        "Puede aprovechar oxígeno del aire de la superficie.",
+        "Obtiene todo el oxígeno de sus escamas.",
+        "Deja de necesitar oxígeno al aumentar de tamaño."
+      ],
+      "correct": 0,
+      "explanation": "El paiche puede captar oxígeno del aire con una vejiga natatoria modificada."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué gas aprovecha el paiche al tomar aire en la superficie?",
+        "answers": [
+          "oxígeno",
+          "el oxígeno"
+        ],
+        "hint": "Es el mismo gas que muchos peces obtienen del agua.",
+        "explanation": "El aire ofrece al paiche una fuente de oxígeno."
+      },
+      {
+        "q": "¿Qué dato aporta directamente la ilustración externa del paiche?",
+        "options": [
+          "El recorrido interno del aire.",
+          "La cantidad de oxígeno de un río.",
+          "La ubicación de la aleta del lomo."
+        ],
+        "correct": 2,
+        "explanation": "La ilustración enseña rasgos externos. Los órganos internos y las condiciones del agua requieren otras evidencias.",
+        "type": "choice",
+        "hint": "Piensa qué se puede ver en una silueta de perfil."
+      }
+    ],
+    "diagram": {
+      "title": "Un pez que necesita aire",
+      "items": [
+        {
+          "label": "Paiche",
+          "detail": "Sube hasta la superficie"
+        },
+        {
+          "label": "Aire",
+          "detail": "Entra por la boca"
+        },
+        {
+          "label": "Ambiente",
+          "detail": "Puede haber poco oxígeno disuelto"
+        }
+      ]
+    },
+    "iconos": [
+      "🐟",
+      "💨",
+      "🌊"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 290, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=290"
+      },
+      {
+        "name": "IMARPE · Los recursos pesqueros del Perú, cuaderno ilustrado (PDF, 4 MB)",
+        "url": "https://www.imarpe.gob.pe/wp-content/uploads/2025/04/Coloreo-recursos-pesqueros-del-Peru.pdf"
+      },
+      {
+        "name": "Smithsonian · Cómo respira el paiche (inglés)",
+        "url": "https://nationalzoo.si.edu/animals/arapaima"
+      },
+      {
+        "name": "Sernanp · Reserva Nacional Pacaya Samiria",
+        "url": "https://visitaareasnaturales.sernanp.gob.pe/anps/reserva-nacional-pacaya-samiria/"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv13",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Modelos de la vida en el agua",
+    "title": "La cola impulsa y otras aletas ayudan a girar",
+    "intro": "Observa el bonito y el pejerrey marino en las páginas 6 y 10 del cuaderno del IMARPE. Sus contornos cambian, pero ambos combinan varias partes para nadar.",
+    "sections": [
+      {
+        "title": "Impulso hacia delante",
+        "text": "Los músculos contraen y curvan el cuerpo de un lado al otro. El movimiento de la cola y su aleta empuja agua hacia atrás y a los lados. Parte de esa acción impulsa al pez hacia delante."
+      },
+      {
+        "title": "Estabilidad y dirección",
+        "text": "Las aletas pares de los lados pueden ayudar a frenar y a cambiar de dirección. Otras, como la del lomo, contribuyen a la estabilidad. Un pez coordina sus movimientos según el recorrido."
+      }
+    ],
+    "problem": "Un dibujo de un pez al girar muestra solo una flecha recta hacia delante. ¿Qué añadirías para explicar la maniobra?",
+    "steps": [
+      "Localiza la cola que interviene en el impulso.",
+      "Señala las aletas laterales que participan en el control del movimiento.",
+      "Añade una trayectoria curva y representa la flexión del cuerpo."
+    ],
+    "answer": "Mostraría la curva del cuerpo y el uso de las aletas laterales para orientar el giro mientras la cola participa en el impulso.",
+    "research": "Dibuja dos siluetas de perfil y otra desde arriba. Explica qué vista permite mostrar mejor un giro a la izquierda. Nunca pruebes con peces vivos.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Guíame para interpretar dibujos de un bonito peruano nadando en línea recta y al girar. Pídeme indicar qué partes se coordinan. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué relación explica el avance de estos peces?",
+      "options": [
+        "El pez depende siempre de que la corriente lo arrastre.",
+        "Las aletas laterales son la única fuente del impulso.",
+        "El cuerpo y la cola empujan agua y el pez avanza."
+      ],
+      "correct": 2,
+      "explanation": "La contracción de los músculos mueve el cuerpo y la cola contra el agua."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué parte situada al final del cuerpo contribuye al impulso al moverse de lado a lado?",
+        "answers": [
+          "cola",
+          "la cola",
+          "aleta caudal",
+          "la aleta caudal"
+        ],
+        "hint": "Busca el extremo opuesto a la cabeza.",
+        "explanation": "La cola termina en la aleta caudal y participa en el avance."
+      },
+      {
+        "q": "¿Qué vista representa mejor un cambio de dirección hacia un costado?",
+        "options": [
+          "Una vista desde arriba con el recorrido curvo.",
+          "Una vista ampliada de las escamas.",
+          "Un dibujo exclusivo del borde de la boca."
+        ],
+        "correct": 0,
+        "explanation": "La vista superior permite comparar la dirección inicial con la final en el mismo plano.",
+        "type": "choice",
+        "hint": "Busca una vista que muestre las dos direcciones."
+      }
+    ],
+    "diagram": {
+      "title": "Nadar y girar",
+      "items": [
+        {
+          "label": "Pez",
+          "detail": "Los músculos curvan el cuerpo"
+        },
+        {
+          "label": "Cola",
+          "detail": "Se mueve de lado a lado"
+        },
+        {
+          "label": "Aletas",
+          "detail": "Ayudan a orientar el recorrido"
+        }
+      ]
+    },
+    "iconos": [
+      "🐟",
+      "↔️",
+      "🧭"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 291, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=291"
+      },
+      {
+        "name": "IMARPE · Los recursos pesqueros del Perú, cuaderno ilustrado (PDF, 4 MB)",
+        "url": "https://www.imarpe.gob.pe/wp-content/uploads/2025/04/Coloreo-recursos-pesqueros-del-Peru.pdf"
+      },
+      {
+        "name": "Universidade de Vigo · Aparato locomotor animal",
+        "url": "https://mmegias.webs.uvigo.es/2-organos-a/guiada_o_a_12locomotor.php"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv14",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Modelos de la vida en el agua",
+    "title": "La pota se desplaza con un chorro de agua",
+    "intro": "La pota, un calamar grande presente en el mar peruano, puede desplazarse expulsando agua. Un modelo con flechas permite explicar hacia dónde se mueve.",
+    "sections": [
+      {
+        "title": "Una cavidad y una salida",
+        "text": "El manto es una parte muscular que rodea una cavidad donde entra agua. Al contraerse puede hacer salir un chorro por un conducto llamado sifón. La pota también utiliza sus aletas para desplazarse."
+      },
+      {
+        "title": "Dos sentidos opuestos",
+        "text": "Cuando el agua sale con fuerza en un sentido, el cuerpo recibe un impulso en el opuesto. Marca con azul la salida del agua y con otro color el impulso de la pota."
+      }
+    ],
+    "problem": "Una flecha azul apunta hacia la izquierda porque el chorro sale por ese lado. ¿Hacia dónde dibujas el impulso de la pota?",
+    "steps": [
+      "Identifica que la flecha azul describe el agua.",
+      "Busca el sentido opuesto a la izquierda.",
+      "Dibuja a la derecha la flecha del impulso y añade una leyenda."
+    ],
+    "answer": "La pota recibe un impulso hacia la derecha cuando expulsa el chorro hacia la izquierda.",
+    "research": "Observa la página 4 del cuaderno del IMARPE. Sobre una copia dibujada por ti marca dos sentidos de salida imaginarios y en cada caso representa el impulso opuesto.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Dame dos modelos de una pota y su chorro de agua. Invierte uno de los pares de flechas y pídeme explicar cuál relación es correcta. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué ocurre para que salga el chorro en este modelo?",
+      "options": [
+        "Se contraen los músculos del manto.",
+        "Se alargan las dos extremidades más largas.",
+        "Las aletas permanecen inmóviles."
+      ],
+      "correct": 0,
+      "explanation": "La contracción del manto impulsa el agua contenida en la cavidad hacia la salida."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llama el conducto por el que se expulsa el chorro?",
+        "answers": [
+          "sifón",
+          "el sifón"
+        ],
+        "hint": "Su nombre empieza con «si».",
+        "explanation": "El sifón dirige el chorro de agua."
+      },
+      {
+        "q": "Si el chorro se dirige hacia abajo, ¿qué impulso recibe la pota por ese chorro?",
+        "options": [
+          "Hacia abajo.",
+          "Solo hacia la izquierda.",
+          "Hacia arriba."
+        ],
+        "correct": 2,
+        "explanation": "Las flechas del agua expulsada y del impulso tienen sentidos opuestos.",
+        "type": "choice",
+        "hint": "Busca el sentido contrario al chorro."
+      }
+    ],
+    "diagram": {
+      "title": "Un movimiento por impulso",
+      "items": [
+        {
+          "label": "Manto",
+          "detail": "Sus músculos se contraen"
+        },
+        {
+          "label": "Agua",
+          "detail": "Sale por el sifón"
+        },
+        {
+          "label": "Impulso",
+          "detail": "Apunta al lado opuesto"
+        }
+      ]
+    },
+    "iconos": [
+      "🦑",
+      "💧",
+      "➡️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 291, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=291"
+      },
+      {
+        "name": "IMARPE · Los recursos pesqueros del Perú, cuaderno ilustrado (PDF, 4 MB)",
+        "url": "https://www.imarpe.gob.pe/wp-content/uploads/2025/04/Coloreo-recursos-pesqueros-del-Peru.pdf"
+      },
+      {
+        "name": "Animal Diversity Web · Pota (inglés)",
+        "url": "https://animaldiversity.org/accounts/Dosidicus_gigas/"
+      },
+      {
+        "name": "Smithsonian · Características de los cefalópodos (inglés)",
+        "url": "https://ocean.si.edu/ocean-life/invertebrates/cephalopods"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv15",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Modelos de la vida en el agua",
+    "title": "La concha de abanico filtra su alimento",
+    "intro": "La concha de abanico vive dentro de dos piezas duras que protegen su cuerpo blando. ¿Cómo consigue partículas de alimento transportadas por el agua?",
+    "sections": [
+      {
+        "title": "Agua en movimiento",
+        "text": "Cuando las dos valvas están separadas, puede circular agua por el interior. Las branquias intervienen en la respiración y también ayudan a retener partículas alimenticias pequeñas, como algas microscópicas."
+      },
+      {
+        "title": "Un modelo de filtro",
+        "text": "Representa el agua con flechas y el alimento con puntos. Algunos puntos quedan retenidos y son conducidos hacia la boca. El agua continúa su recorrido. Una red de papel representa la retención, pero carece de las funciones de un órgano vivo."
+      }
+    ],
+    "problem": "En el dibujo entran ocho partículas de alimento y salen tres. Si cada punto representa una partícula y las demás se retuvieron, ¿cuántas quedaron en el filtro?",
+    "steps": [
+      "Cuenta ocho puntos de entrada y tres de salida.",
+      "Resta 8 menos 3 para hallar los puntos retenidos.",
+      "Indica que se modela la captura de partículas, una parte de la alimentación."
+    ],
+    "answer": "El modelo representa cinco partículas retenidas. La cantidad real depende de las condiciones del agua y del animal.",
+    "research": "Mira las valvas en la página 9 del cuaderno del IMARPE. Dibuja al lado una vista esquemática de lo que no se observa desde fuera, con flechas de agua y puntos de alimento.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Describe un modelo sencillo de alimentación por filtración de una concha de abanico. Pídeme seguir el agua y las partículas por separado. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué pueden transportar las corrientes para aportar alimento a este molusco?",
+      "options": [
+        "Solo burbujas de aire.",
+        "Pequeñas partículas comestibles.",
+        "Únicamente agua sin partículas."
+      ],
+      "correct": 1,
+      "explanation": "El animal retiene partículas que viajan suspendidas en el agua."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En otro modelo entran nueve puntos de alimento y salen cuatro. ¿Cuántos se retienen? Escribe una cifra.",
+        "answers": [
+          "5"
+        ],
+        "hint": "Quita del total los puntos que siguen con el agua.",
+        "explanation": "Nueve menos cuatro representa cinco partículas retenidas."
+      },
+      {
+        "q": "¿Qué función de las branquias queda fuera del modelo de un filtro de papel?",
+        "options": [
+          "El intercambio de gases de la respiración.",
+          "La retención de partículas.",
+          "El paso de agua por aberturas."
+        ],
+        "correct": 0,
+        "explanation": "El papel permite representar la separación de partículas. Una branquia viva también interviene en la respiración.",
+        "type": "choice",
+        "hint": "Piensa en las dos funciones mencionadas."
+      }
+    ],
+    "diagram": {
+      "title": "De la corriente a la boca",
+      "items": [
+        {
+          "label": "Valvas",
+          "detail": "Protegen el cuerpo blando"
+        },
+        {
+          "label": "Corriente",
+          "detail": "Transporta el alimento"
+        },
+        {
+          "label": "Partículas",
+          "detail": "Las branquias ayudan a retenerlas"
+        }
+      ]
+    },
+    "iconos": [
+      "🐚",
+      "🌊",
+      "🔬"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 291, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=291"
+      },
+      {
+        "name": "IMARPE · Los recursos pesqueros del Perú, cuaderno ilustrado (PDF, 4 MB)",
+        "url": "https://www.imarpe.gob.pe/wp-content/uploads/2025/04/Coloreo-recursos-pesqueros-del-Peru.pdf"
+      },
+      {
+        "name": "NOAA · Alimentación de una especie de concha del Atlántico (inglés)",
+        "url": "https://www.fisheries.noaa.gov/species/atlantic-sea-scallop"
+      },
+      {
+        "name": "NOAA · Redes de alimentación acuáticas (inglés)",
+        "url": "https://www.noaa.gov/education/resource-collections/marine-life/aquatic-food-webs"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv16",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Estructuras y comportamientos del hábitat",
+    "title": "Aracanto, un alga que se sujeta a las rocas",
+    "intro": "La página 8 del cuaderno del IMARPE representa un aracanto. Su base parece un conjunto de raíces y sus franjas se extienden hacia la luz. ¿Qué funciones cumplen en el mar?",
+    "sections": [
+      {
+        "title": "Anclaje frente al movimiento",
+        "text": "En costas rocosas, el agua empuja el cuerpo del alga. La base de fijación ayuda a conservar el anclaje a la roca. El alga puede tomar sustancias disueltas en el agua por la superficie de su cuerpo."
+      },
+      {
+        "title": "Un productor que ofrece espacio",
+        "text": "Las partes expuestas a la luz realizan fotosíntesis. Varias algas grandes juntas forman ambientes donde otros organismos encuentran alimento o refugio. Comparar su base con el ancla de una embarcación ayuda a explicar solo una función."
+      }
+    ],
+    "problem": "¿Qué le falta a un modelo que dibuja el aracanto flotando libremente sobre un fondo rocoso?",
+    "steps": [
+      "Localiza en la ficha los extremos de la base.",
+      "Dibuja esa base unida a una roca y una flecha de corriente.",
+      "Deja las franjas del alga extendidas en el agua, donde pueden recibir luz."
+    ],
+    "answer": "El modelo debe mostrar cómo se fija el alga al fondo y cómo sus franjas quedan en el agua iluminada.",
+    "research": "Copia el contorno del aracanto de la ficha. Dibuja una posible zona de refugio para un crustáceo pequeño y explica qué parte le daría cobertura.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Ayúdame a comparar la base de fijación de un aracanto con el ancla de una embarcación. Pregúntame qué explica la comparación y qué deja fuera. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué ventaja ofrece al aracanto su base de fijación?",
+      "options": [
+        "Desplazarse nadando detrás de presas.",
+        "Absorber toda la luz desde la roca.",
+        "Seguir sujeto cuando el agua se mueve."
+      ],
+      "correct": 2,
+      "explanation": "La base conserva la unión con el fondo rocoso cuando las corrientes empujan el resto del alga."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Sobre qué superficie se fija el aracanto del modelo? Responde con una palabra.",
+        "answers": [
+          "roca",
+          "una roca",
+          "la roca",
+          "rocas"
+        ],
+        "hint": "Es la superficie dura del fondo representado.",
+        "explanation": "El dibujo muestra el alga anclada a una roca."
+      },
+      {
+        "q": "¿Por qué el modelo de un ancla es incompleto?",
+        "options": [
+          "Un ancla representa todas las tareas de un alga.",
+          "Solo representa el anclaje y deja fuera la fotosíntesis.",
+          "Las algas y las anclas fabrican azúcar con la luz."
+        ],
+        "correct": 1,
+        "explanation": "La comparación aclara la fijación. La producción de alimento requiere representar también luz y partes vivas.",
+        "type": "choice",
+        "hint": "Recuerda las dos funciones del ejemplo."
+      }
+    ],
+    "diagram": {
+      "title": "Un bosque bajo el agua",
+      "items": [
+        {
+          "label": "Roca",
+          "detail": "Superficie de fijación"
+        },
+        {
+          "label": "Aracanto",
+          "detail": "Produce alimento con luz"
+        },
+        {
+          "label": "Refugio",
+          "detail": "Espacio entre las franjas"
+        }
+      ]
+    },
+    "iconos": [
+      "🪨",
+      "🌿",
+      "🦀"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 291, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=291"
+      },
+      {
+        "name": "IMARPE · Los recursos pesqueros del Perú, cuaderno ilustrado (PDF, 4 MB)",
+        "url": "https://www.imarpe.gob.pe/wp-content/uploads/2025/04/Coloreo-recursos-pesqueros-del-Peru.pdf"
+      },
+      {
+        "name": "CONABIO · Bosques de macroalgas",
+        "url": "https://www.biodiversidad.gob.mx/ecosistemas/bosqueMacroalgas"
+      },
+      {
+        "name": "CONABIO · ¿Qué es un ecosistema?",
+        "url": "https://www.biodiversidad.gob.mx/ecosistemas/quees"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv17",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Estructuras y comportamientos del hábitat",
+    "title": "El perico del mar y el perico de plumas",
+    "intro": "En distintos contextos se usa la palabra «perico» para un pez y para un ave. ¿Qué pistas te ayudan a decidir de cuál habla una ficha, incluso sin conocer el color?",
+    "sections": [
+      {
+        "title": "Una palabra, dos animales",
+        "text": "El perico de la ficha del IMARPE es Coryphaena hippurus, un pez de mar. Presenta una aleta larga sobre el lomo y una cola dividida en dos puntas. En un ave llamada perico encontrarás plumas, alas y pico."
+      },
+      {
+        "title": "Relaciono la forma y el medio",
+        "text": "El pez se impulsa en el agua con el cuerpo y la cola. El ave puede mover sus alas emplumadas para volar. El color verde puede aparecer en ambos, por lo que conviene elegir rasgos que permitan distinguirlos."
+      }
+    ],
+    "problem": "Una tarjeta sin imagen dice «Perico de color verde con una aleta que recorre gran parte del lomo». ¿Qué animal describe y qué pista manda?",
+    "steps": [
+      "Descarta el color como única pista porque ambos pueden tenerlo.",
+      "Identifica la aleta larga del lomo en la descripción.",
+      "Comprueba su forma con la ilustración de la página 7 del cuaderno."
+    ],
+    "answer": "Describe al pez marino. La aleta larga sobre el lomo permite distinguirlo del ave con el mismo nombre común.",
+    "research": "Dibuja dos tarjetas con la palabra «perico». Incluye en cada una un rasgo y una función que identifiquen al animal. Intercámbialas con alguien.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Alterna pistas de un pez perico del mar peruano y un ave llamada perico. Pídeme escoger dos rasgos que los diferencien mejor que el color. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué conjunto de pistas señala al perico de la ficha del IMARPE?",
+      "options": [
+        "Alas, pico curvo y plumas.",
+        "Aleta dorsal larga y cola dividida en dos puntas.",
+        "Color verde y capacidad de moverse."
+      ],
+      "correct": 1,
+      "explanation": "La aleta dorsal y la forma de la cola concuerdan con la ilustración del pez marino."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llama la aleta que recorre el lomo del pez? Completa «aleta ___».",
+        "answers": [
+          "dorsal",
+          "aleta dorsal"
+        ],
+        "hint": "El lomo es la región del dorso.",
+        "explanation": "La aleta situada en el dorso se llama dorsal."
+      },
+      {
+        "q": "¿Por qué dos fichas científicas pueden usar nombres completos distintos aunque ambas digan «perico»?",
+        "options": [
+          "El nombre común siempre identifica una sola especie.",
+          "Todo animal verde recibe el mismo nombre científico.",
+          "Un nombre común puede aplicarse a especies distintas."
+        ],
+        "correct": 2,
+        "explanation": "El nombre común depende del uso en cada lugar. El nombre científico ayuda a precisar la especie.",
+        "type": "choice",
+        "hint": "Compara el pez del ejemplo con el ave."
+      }
+    ],
+    "diagram": {
+      "title": "Un nombre común",
+      "items": [
+        {
+          "label": "Pez",
+          "detail": "Aleta dorsal larga"
+        },
+        {
+          "label": "Ave",
+          "detail": "Pico y plumas"
+        },
+        {
+          "label": "Ficha",
+          "detail": "El nombre científico precisa"
+        }
+      ]
+    },
+    "iconos": [
+      "🐟",
+      "🦜",
+      "📘"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 291, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=291"
+      },
+      {
+        "name": "IMARPE · Los recursos pesqueros del Perú, cuaderno ilustrado (PDF, 4 MB)",
+        "url": "https://www.imarpe.gob.pe/wp-content/uploads/2025/04/Coloreo-recursos-pesqueros-del-Peru.pdf"
+      },
+      {
+        "name": "Animal Diversity Web · Perico (inglés)",
+        "url": "https://animaldiversity.org/accounts/Coryphaena_hippurus/"
+      },
+      {
+        "name": "Wikimedia Commons · Partes externas de un ave",
+        "url": "https://commons.wikimedia.org/wiki/File:Birdmorphology-es.svg"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv18",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Estructuras y comportamientos del hábitat",
+    "title": "Un cactus conserva agua de varias formas",
+    "intro": "En una zona seca de la costa peruana hay cactus con tallos carnosos y espinas. Construye un modelo que conecte cada estructura con una dificultad del ambiente.",
+    "sections": [
+      {
+        "title": "Una reserva protegida",
+        "text": "Un tallo grueso puede almacenar agua. Una cubierta cerosa en la superficie ayuda a reducir la pérdida. El tallo verde también realiza fotosíntesis y participa en la producción de azúcares."
+      },
+      {
+        "title": "Hojas transformadas",
+        "text": "En muchos cactus las espinas son hojas modificadas. Exponen menos superficie que hojas grandes y también ayudan a proteger el tallo. Estos rasgos se heredan a lo largo de generaciones."
+      }
+    ],
+    "problem": "Una maqueta muestra un depósito de agua dentro del cactus. ¿Qué agregarías para explicar por qué la reserva puede durar?",
+    "steps": [
+      "Diferencia almacenar agua de disminuir su salida.",
+      "Marca la cubierta cerosa en el borde del tallo.",
+      "Representa las espinas y explica su reducida superficie en comparación con hojas anchas."
+    ],
+    "answer": "El tallo almacena agua. La cubierta cerosa y las hojas reducidas a espinas ayudan a limitar la pérdida.",
+    "research": "Dibuja un corte imaginario del tallo y una vista exterior. Indica cuál de los dos dibujos sirve mejor para representar la reserva. Observa solo imágenes.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Compara dos diseños dibujados de un cactus. Hazme justificar qué rasgo guarda agua, cuál reduce la pérdida y qué parte realiza fotosíntesis. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué estructura representa mejor un depósito de agua en el cactus descrito?",
+      "options": [
+        "El tallo carnoso.",
+        "La punta de una espina.",
+        "La delgada cubierta cerosa."
+      ],
+      "correct": 0,
+      "explanation": "El tallo grueso contiene tejidos que pueden almacenar agua. La cubierta ayuda a conservarla."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué estructuras sustituyen a las hojas anchas en muchos cactus?",
+        "answers": [
+          "espinas",
+          "las espinas"
+        ],
+        "hint": "Son hojas modificadas con poca superficie.",
+        "explanation": "En muchos cactus las hojas se han reducido a espinas."
+      },
+      {
+        "q": "¿Qué explicación describe una adaptación heredada?",
+        "options": [
+          "Una tarde de sol permite a cualquier planta decidir formar espinas.",
+          "Todos los cactus pierden sus reservas al terminar el día.",
+          "Muchas generaciones de cactus han presentado rasgos que ayudan a conservar agua."
+        ],
+        "correct": 2,
+        "explanation": "Una adaptación se relaciona con características heredables de una población a lo largo de generaciones.",
+        "type": "choice",
+        "hint": "Distingue una característica heredada de un cambio de una tarde."
+      }
+    ],
+    "diagram": {
+      "title": "Vida con poca agua",
+      "items": [
+        {
+          "label": "Tallo",
+          "detail": "Almacena una reserva"
+        },
+        {
+          "label": "Sol",
+          "detail": "El tallo verde capta luz"
+        },
+        {
+          "label": "Cubierta",
+          "detail": "Ayuda a limitar la pérdida"
+        }
+      ]
+    },
+    "iconos": [
+      "🌵",
+      "☀️",
+      "💧"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 291, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=291"
+      },
+      {
+        "name": "NPS · Adaptaciones de los cactus (inglés)",
+        "url": "https://www.nps.gov/orpi/learn/nature/cacti.htm"
+      },
+      {
+        "name": "SERNANP · Reserva Nacional de Lachay",
+        "url": "https://visitaareasnaturales.sernanp.gob.pe/anps/reserva-nacional-de-lachay/"
+      },
+      {
+        "name": "Universidade de Vigo · La hoja",
+        "url": "https://mmegias.webs.uvigo.es/2-organos-v/guiada_o_v_hoja.php"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv19",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Estructuras y comportamientos del hábitat",
+    "title": "Las anchovetas coordinan sus movimientos",
+    "intro": "Imagina que miras desde arriba varias anchovetas que avanzan juntas. Cuando cambian de dirección conservan una distancia pequeña entre ellas. Ese grupo coordinado se llama cardumen.",
+    "sections": [
+      {
+        "title": "Una conducta de grupo",
+        "text": "Dibuja cada pez como una flecha que indica hacia dónde nada. En un cardumen, los peces ajustan el movimiento en relación con sus vecinos. Una fotografía aislada muestra posiciones, aunque para ver la coordinación necesitas comparar momentos."
+      },
+      {
+        "title": "Una posible ventaja",
+        "text": "Moverse en grupo puede dificultar que un depredador siga a un solo pez. También puede hacer visible el conjunto a las aves que buscan alimento. La ventaja depende de la situación."
+      }
+    ],
+    "problem": "Tres dibujos muestran ocho peces separados, ocho peces juntos orientados en todas direcciones y ocho peces que giran juntos entre dos momentos. ¿Cuál aporta más evidencia de coordinación?",
+    "steps": [
+      "Comprueba que el número de peces se mantiene.",
+      "Busca qué dibujo muestra posiciones en más de un momento.",
+      "Revisa si cambia el rumbo de los vecinos de manera parecida."
+    ],
+    "answer": "La secuencia del giro conjunto muestra cómo cambian las direcciones y se conserva la agrupación.",
+    "research": "Usa la página 3 del IMARPE como referencia. Dibuja seis anchovetas en dos instantes de un giro. Explica qué representan la dirección y la distancia entre las flechas.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Descríbeme dos grupos de peces vistos desde arriba y en dos momentos. Pídeme identificar evidencia de movimiento coordinado y comentar una limitación del modelo. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué rasgo caracteriza mejor un cardumen?",
+      "options": [
+        "Los peces tienen siempre el mismo tamaño exacto.",
+        "Los peces permanecen en el mismo sitio todo el día.",
+        "Los peces ajustan sus movimientos a los del grupo."
+      ],
+      "correct": 2,
+      "explanation": "La coordinación se refiere a cómo se desplazan en relación con sus vecinos."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llama el grupo de peces que nada de forma coordinada?",
+        "answers": [
+          "cardumen",
+          "un cardumen",
+          "el cardumen"
+        ],
+        "hint": "La palabra empieza por «car».",
+        "explanation": "Un cardumen reúne peces que se desplazan coordinadamente."
+      },
+      {
+        "q": "¿Por qué una foto de peces juntos resulta insuficiente para describir un giro?",
+        "options": [
+          "Un giro requiere comparar direcciones en distintos momentos.",
+          "El color del agua determina el sentido del giro.",
+          "Solo hace falta conocer el tamaño del grupo."
+        ],
+        "correct": 0,
+        "explanation": "Una posición fija muestra dónde están los peces en un instante. El cambio se reconoce al comparar instantes.",
+        "type": "choice",
+        "hint": "Piensa qué representa una sola imagen."
+      }
+    ],
+    "diagram": {
+      "title": "Movimiento en conjunto",
+      "items": [
+        {
+          "label": "Cardumen",
+          "detail": "Peces agrupados"
+        },
+        {
+          "label": "Giro",
+          "detail": "Los rumbos cambian juntos"
+        },
+        {
+          "label": "Evidencia",
+          "detail": "Se comparan dos momentos"
+        }
+      ]
+    },
+    "iconos": [
+      "🐟",
+      "↪️",
+      "👀"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 291, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=291"
+      },
+      {
+        "name": "IMARPE · Los recursos pesqueros del Perú, cuaderno ilustrado (PDF, 4 MB)",
+        "url": "https://www.imarpe.gob.pe/wp-content/uploads/2025/04/Coloreo-recursos-pesqueros-del-Peru.pdf"
+      },
+      {
+        "name": "IMARPE · El ciclo de la anchoveta (2026)",
+        "url": "https://www.gob.pe/institucion/imarpe/noticias/1485605-imarpe-e-ifop-participan-en-taller-de-modelo-conceptual-del-ciclo-biologico-pesquero-del-stock-de-anchoveta-sur-peru-norte-chile"
+      },
+      {
+        "name": "Sernanp · Recuperación de las aves guaneras (2026)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1414353-sernanp-impulsa-acciones-para-la-recuperacion-y-el-repoblamiento-de-las-aves-guaneras"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv20",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Estructuras y comportamientos del hábitat",
+    "title": "Un aviso de alarma entre vicuñas",
+    "intro": "En la puna, una vicuña detecta una posible amenaza. Un llamado de alarma puede alertar a otras del grupo aunque algunas tengan la cabeza baja mientras comen.",
+    "sections": [
+      {
+        "title": "Una señal que viaja",
+        "text": "La llamada produce sonido que viaja por el aire. Otras vicuñas pueden oírlo, levantar la cabeza y alejarse juntas. El modelo une al animal que emite la señal y a los que la reciben."
+      },
+      {
+        "title": "Comportamiento y protección",
+        "text": "El aviso permite reaccionar antes de que cada integrante vea por sí mismo la amenaza. Un movimiento colectivo después del sonido es una pista. Habría que observar más situaciones para descartar otras causas."
+      }
+    ],
+    "problem": "En una historieta, una vicuña da la alarma y todo el grupo se aleja. ¿Qué escena intermedia haría más clara la explicación?",
+    "steps": [
+      "Identifica quién emite el llamado.",
+      "Representa las ondas de sonido que llegan a las demás.",
+      "Muestra cómo las vicuñas atentas levantan la cabeza antes de cambiar de lugar."
+    ],
+    "answer": "Añadiría la llegada del sonido al grupo y una reacción de atención antes del desplazamiento.",
+    "research": "Dibuja tres viñetas con flechas de sonido y de movimiento en colores distintos. Trabaja con imágenes, sin imitar alarmas cerca de animales.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Dame una escena imaginaria de vicuñas en la puna. Pídeme ordenar emisión, recepción y respuesta, y reconocer qué dato faltaría para demostrar una causa. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Cómo puede ayudar la alarma a una vicuña que observa el pasto?",
+      "options": [
+        "Puede oír a otra antes de ver la posible amenaza.",
+        "El sonido indica qué tipo de pasto debe comer.",
+        "La alarma asegura que toda amenaza se aleje."
+      ],
+      "correct": 0,
+      "explanation": "El oído permite recibir información de un miembro atento a otro lugar."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué viaja por el aire desde la vicuña que llama hasta las que escuchan?",
+        "answers": [
+          "sonido",
+          "el sonido",
+          "ondas sonoras",
+          "el sonido de la alarma"
+        ],
+        "hint": "Es lo que perciben los oídos.",
+        "explanation": "El llamado produce ondas sonoras que se propagan por el aire."
+      },
+      {
+        "q": "¿Qué afirmación distingue mejor la observación de una explicación?",
+        "options": [
+          "Todas las carreras de vicuñas se deben a la misma alarma.",
+          "El grupo se alejó tras la llamada. Es posible que respondiera a ella.",
+          "Una sola carrera permite saber siempre qué vio cada animal."
+        ],
+        "correct": 1,
+        "explanation": "La secuencia apoya una explicación posible sin asegurar que sea la única causa.",
+        "type": "choice",
+        "hint": "Busca una afirmación que deje lugar a otras explicaciones."
+      }
+    ],
+    "diagram": {
+      "title": "Un aviso en la puna",
+      "items": [
+        {
+          "label": "Emisor",
+          "detail": "Una vicuña llama"
+        },
+        {
+          "label": "Señal",
+          "detail": "El sonido llega al grupo"
+        },
+        {
+          "label": "Respuesta",
+          "detail": "El grupo puede alejarse"
+        }
+      ]
+    },
+    "iconos": [
+      "🦙",
+      "🔊",
+      "⛰️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 291, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=291"
+      },
+      {
+        "name": "Animal Diversity Web · Vicuña (inglés)",
+        "url": "https://animaldiversity.org/accounts/Vicugna_vicugna/"
+      },
+      {
+        "name": "Sernanp · Vicuñas en áreas protegidas (2026)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1430811-poblacion-de-vicunas-en-areas-naturales-protegidas-crece-41-2-y-se-fortalece-su-conservacion"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv21",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Funciones y conexiones en los ecosistemas",
+    "title": "La luz que sostiene una red bajo el mar",
+    "intro": "En el mar hay productores tan pequeños que una concha de abanico puede capturarlos al filtrar el agua. ¿Qué relación hay entre la luz del sol y la alimentación de un molusco?",
+    "sections": [
+      {
+        "title": "Productores microscópicos",
+        "text": "Muchas algas diminutas flotan en las capas iluminadas del agua y forman parte del fitoplancton. Usan energía de la luz para producir azúcares mediante la fotosíntesis. Son productores aunque casi no los veamos."
+      },
+      {
+        "title": "Energía en el alimento",
+        "text": "La concha de abanico consume parte de ese fitoplancton. Recibe energía a través del alimento. Usa una flecha amarilla para la luz y una verde para el alimento que pasa del productor al consumidor."
+      }
+    ],
+    "problem": "Una niña dibuja una sola flecha del Sol a la concha de abanico y dice que la concha hace fotosíntesis. ¿Cómo ajustarías el modelo?",
+    "steps": [
+      "Coloca fitoplancton donde llega la luz.",
+      "Traza la flecha amarilla del Sol a las algas microscópicas.",
+      "Dibuja otra flecha desde las algas hasta el molusco que las consume."
+    ],
+    "answer": "La energía de la luz permite a las algas producir alimento. La concha de abanico obtiene energía al consumirlas.",
+    "research": "Revisa la página 9 del cuaderno del IMARPE y agrega a tu propio dibujo una vista ampliada del agua con fitoplancton. Explica por qué lo dibujaste ampliado.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Ayúdame a reconstruir una red sencilla con Sol, algas microscópicas y concha de abanico. Pídeme distinguir la energía de la luz del alimento. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Por qué las algas microscópicas son productoras en este modelo?",
+      "options": [
+        "Son más pequeñas que el molusco.",
+        "Fabrican azúcares al captar energía luminosa.",
+        "Quedan suspendidas en el agua."
+      ],
+      "correct": 1,
+      "explanation": "La función depende de cómo obtienen alimento. El tamaño y la posición por sí solos no definen a un productor."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llama el conjunto del plancton al que pertenecen las algas que hacen fotosíntesis?",
+        "answers": [
+          "fitoplancton",
+          "el fitoplancton"
+        ],
+        "hint": "La palabra empieza por «fito».",
+        "explanation": "El fitoplancton incluye organismos fotosintéticos que se desplazan con el agua."
+      },
+      {
+        "q": "¿Qué representa la flecha verde desde el fitoplancton hacia la concha?",
+        "options": [
+          "El retorno de la luz desde el molusco.",
+          "La dirección de una corriente marina.",
+          "El paso de alimento al consumidor."
+        ],
+        "correct": 2,
+        "explanation": "La leyenda asigna a la flecha verde la transferencia de alimento.",
+        "type": "choice",
+        "hint": "Recuerda qué representa cada color en el modelo."
+      }
+    ],
+    "diagram": {
+      "title": "Dos formas de recibir energía",
+      "items": [
+        {
+          "label": "Sol",
+          "detail": "Aporta luz"
+        },
+        {
+          "label": "Fitoplancton",
+          "detail": "Fabrica alimento"
+        },
+        {
+          "label": "Concha",
+          "detail": "Consume partículas"
+        }
+      ]
+    },
+    "iconos": [
+      "☀️",
+      "🔬",
+      "🐚"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 291, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=291"
+      },
+      {
+        "name": "IMARPE · Los recursos pesqueros del Perú, cuaderno ilustrado (PDF, 4 MB)",
+        "url": "https://www.imarpe.gob.pe/wp-content/uploads/2025/04/Coloreo-recursos-pesqueros-del-Peru.pdf"
+      },
+      {
+        "name": "NOAA · Redes de alimentación acuáticas (inglés)",
+        "url": "https://www.noaa.gov/education/resource-collections/marine-life/aquatic-food-webs"
+      },
+      {
+        "name": "NOAA · Alimentación de una especie de concha del Atlántico (inglés)",
+        "url": "https://www.fisheries.noaa.gov/species/atlantic-sea-scallop"
+      },
+      {
+        "name": "CONABIO · Procesos ecológicos",
+        "url": "https://www.biodiversidad.gob.mx/ecosistemas/procesose"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv22",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Funciones y conexiones en los ecosistemas",
+    "title": "Un consumidor ocupa dos lugares en la red",
+    "intro": "En un modelo de bosque seco de Lambayeque, un ave come frutos y también orugas que se alimentan de hojas. ¿En qué lugar de la red colocarías al ave?",
+    "sections": [
+      {
+        "title": "Dos caminos posibles",
+        "text": "Dibuja el árbol una sola vez. Traza una flecha del fruto hacia el ave y otra desde la hoja hacia la oruga. Añade la flecha que lleva de la oruga al ave. Todas indican el paso del alimento hacia quien lo come."
+      },
+      {
+        "title": "La función depende de la ruta",
+        "text": "Cuando come un fruto, el ave consume directamente a un productor. Al comer una oruga herbívora, consume a otro consumidor. Un mismo animal puede ocupar lugares distintos en una red de alimentación."
+      }
+    ],
+    "problem": "En una pirámide de tarjetas solo hay espacio para el ave como consumidora de orugas. ¿Qué relación queda oculta y cómo la mostrarías?",
+    "steps": [
+      "Sigue la ruta árbol, oruga y ave.",
+      "Recuerda que el ave también obtiene frutos directamente del árbol.",
+      "Añade una conexión corta entre árbol y ave, sin dibujar otra especie."
+    ],
+    "answer": "Quedaba oculta la alimentación con frutos. La nueva flecha muestra al mismo animal en otra ruta.",
+    "research": "Crea un dibujo con una sola tarjeta por ser vivo. Sigue cada ruta con un dedo y cuenta cuántas veces pasa el alimento de un ser vivo a otro.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Dame una red imaginaria de bosque seco con un ave que consume frutos e insectos. Pregúntame cómo cambia su papel según la ruta. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿En qué caso el ave se alimenta de un consumidor?",
+      "options": [
+        "Al tomar un fruto directamente del árbol.",
+        "Al comer una oruga que come hojas.",
+        "Al descansar sobre una rama."
+      ],
+      "correct": 1,
+      "explanation": "La oruga obtiene alimento de las hojas y es consumidora. El fruto forma parte del productor."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos pasos de alimento hay desde el árbol hasta el ave pasando por la oruga? Escribe una cifra.",
+        "answers": [
+          "2"
+        ],
+        "hint": "Cuenta las flechas, no los organismos.",
+        "explanation": "Una flecha va del árbol a la oruga y otra de la oruga al ave."
+      },
+      {
+        "q": "¿Qué cambio mantiene las dos rutas en el mismo dibujo?",
+        "options": [
+          "Usar una sola ave con dos flechas de alimento que llegan a ella.",
+          "Separar el ave en dos especies diferentes.",
+          "Quitar la flecha del árbol hacia la oruga."
+        ],
+        "correct": 0,
+        "explanation": "Las dos flechas representan alimentos distintos que llegan a un mismo consumidor.",
+        "type": "choice",
+        "hint": "Cada tarjeta representa un ser vivo del modelo."
+      }
+    ],
+    "diagram": {
+      "title": "Dos menús para un ave",
+      "items": [
+        {
+          "label": "Árbol",
+          "detail": "Produce hojas y frutos"
+        },
+        {
+          "label": "Oruga",
+          "detail": "Consume hojas"
+        },
+        {
+          "label": "Ave",
+          "detail": "Come frutos u orugas"
+        }
+      ]
+    },
+    "iconos": [
+      "🌳",
+      "🐛",
+      "🐦"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 291, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=291"
+      },
+      {
+        "name": "Lámina de referencia · Una red de alimentación (CC BY-SA 4.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Red_alimenticia_simple_Espa%C3%B1ol.jpg"
+      },
+      {
+        "name": "Lámina de referencia · Red alimentaria de un ecosistema (CC BY-SA 4.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Food_Web-ES.svg"
+      },
+      {
+        "name": "CONABIO · Procesos ecológicos",
+        "url": "https://www.biodiversidad.gob.mx/ecosistemas/procesose"
+      },
+      {
+        "name": "Sernanp · Santuario Histórico Bosque de Pómac",
+        "url": "https://visitaareasnaturales.sernanp.gob.pe/anps/santuario-historico-bosque-de-pomac/"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv23",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Funciones y conexiones en los ecosistemas",
+    "title": "Cóndor y descomponedores cumplen funciones distintas",
+    "intro": "En los Andes, un cóndor puede aprovechar los restos de un animal muerto. Otros organismos transforman los restos en sustancias más sencillas. ¿Cumplen exactamente la misma función?",
+    "sections": [
+      {
+        "title": "El papel de un carroñero",
+        "text": "Un carroñero consume partes de animales muertos. El cóndor andino participa así en la eliminación de restos y obtiene nutrientes. Dentro de la red es un consumidor."
+      },
+      {
+        "title": "El papel de los descomponedores",
+        "text": "Muchos hongos y bacterias descomponen restos y desechos. Al hacerlo liberan sustancias minerales que pueden volver a estar disponibles para las plantas. Los restos de los propios consumidores también entran en esta red."
+      }
+    ],
+    "problem": "Una ficha coloca al cóndor junto a los hongos bajo la etiqueta «descomponedores». ¿Qué cambio harías para explicar los dos papeles?",
+    "steps": [
+      "Identifica al animal que come restos de otros animales.",
+      "Ponle la etiqueta «consumidor carroñero».",
+      "Reserva «descomponedores» para organismos que transforman restos y liberan sustancias más sencillas."
+    ],
+    "answer": "El cóndor consume carroña. Muchos hongos y bacterias participan en la descomposición y el retorno de nutrientes al ambiente.",
+    "research": "Une tarjetas dibujadas de restos, cóndor, descomponedores y suelo. Explica qué representa cada conexión. Trabaja solo con dibujos, sin acercarte a restos ni animales.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Crea un modelo andino con un cóndor y descomponedores. Pídeme corregir una etiqueta mal ubicada y explicar el retorno de nutrientes al suelo. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué conducta fundamenta que el cóndor sea un carroñero?",
+      "options": [
+        "Extiende las alas para planear.",
+        "Vive en paisajes de los Andes.",
+        "Consume restos de animales muertos."
+      ],
+      "correct": 2,
+      "explanation": "La clasificación se basa en el alimento que consume. El vuelo y el lugar describen otros aspectos."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llama el consumidor que se alimenta de animales muertos? Responde en singular.",
+        "answers": [
+          "carroñero",
+          "un carroñero",
+          "consumidor carroñero"
+        ],
+        "hint": "La palabra se relaciona con «carroña».",
+        "explanation": "Carroñero designa a quien obtiene alimento de restos de animales muertos."
+      },
+      {
+        "q": "¿Qué flecha representa mejor el retorno de nutrientes minerales disponibles para las raíces?",
+        "options": [
+          "Vuelo del cóndor hacia las nubes.",
+          "Descomposición de restos hacia el suelo.",
+          "Luz solar hacia una roca."
+        ],
+        "correct": 1,
+        "explanation": "La descomposición libera sustancias que pueden incorporarse al suelo y ser aprovechadas de nuevo.",
+        "type": "choice",
+        "hint": "Piensa qué proceso transforma los restos."
+      }
+    ],
+    "diagram": {
+      "title": "Distintos trabajos en la red",
+      "items": [
+        {
+          "label": "Cóndor",
+          "detail": "Consumidor carroñero"
+        },
+        {
+          "label": "Restos",
+          "detail": "Actúan descomponedores"
+        },
+        {
+          "label": "Plantas",
+          "detail": "Pueden tomar minerales del suelo"
+        }
+      ]
+    },
+    "iconos": [
+      "🦅",
+      "🍂",
+      "🌱"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 291, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=291"
+      },
+      {
+        "name": "SERFOR · Protección del cóndor andino en Arequipa (2026)",
+        "url": "https://www.gob.pe/institucion/serfor/noticias/1447195-arequipa-serfor-exhorta-a-proteger-al-condor-andino-ante-posible-desplazamiento-ocasionado-por-incendios-forestales"
+      },
+      {
+        "name": "SERFOR · El regreso de la cóndor Chaska (2026)",
+        "url": "https://www.gob.pe/institucion/serfor/noticias/1382937-serfor-libero-al-condor-andino-chaska-tras-exitoso-proceso-de-rehabilitacion-en-arequipa"
+      },
+      {
+        "name": "Lámina de referencia · Una red de alimentación (CC BY-SA 4.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Red_alimenticia_simple_Espa%C3%B1ol.jpg"
+      },
+      {
+        "name": "CONABIO · Procesos ecológicos",
+        "url": "https://www.biodiversidad.gob.mx/ecosistemas/procesose"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv24",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Funciones y conexiones en los ecosistemas",
+    "title": "Si disminuye la anchoveta, ¿qué cambia?",
+    "intro": "En una red simplificada del mar peruano, anchovetas y otros peces pequeños alimentan a pingüinos de Humboldt y a otras aves marinas. ¿Qué permite prever una disminución de anchovetas?",
+    "sections": [
+      {
+        "title": "Una conexión directa",
+        "text": "Una flecha desde la anchoveta al pingüino indica una fuente de alimento. Si hay menos anchovetas disponibles, podría costar más conseguirlas. La misma dificultad puede afectar a otras aves que dependen de esa presa."
+      },
+      {
+        "title": "Una ruta alternativa",
+        "text": "En la red también aparece otro pez pequeño que el pingüino puede consumir. Para prever lo que ocurrirá hay que conocer cuántos hay y si están al alcance de las aves. Un esquema de flechas por sí solo no aporta esas cantidades."
+      }
+    ],
+    "problem": "Alguien afirma que si disminuye la anchoveta desaparecerán todos los pingüinos. ¿Cómo harías una predicción mejor sustentada?",
+    "steps": [
+      "Identifica la fuente de alimento que disminuye.",
+      "Busca en el modelo la segunda flecha que llega al pingüino.",
+      "Explica qué podría cambiar y qué información haría falta para saber más."
+    ],
+    "answer": "«Podrían tener más dificultad para conseguir anchovetas. Para saber cuánto les afectaría, revisaría la cantidad y ubicación de otros peces que comen».",
+    "research": "En papel representa cuatro tarjetas, dos peces y dos aves marinas. Marca con un trazo más fino las conexiones de la anchoveta. Describe un posible efecto y una pregunta pendiente.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Construye una red de alimento del mar peruano con una presa compartida y otra alternativa. Pídeme formular una predicción prudente si disminuye la presa compartida. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué relación muestra una flecha de la anchoveta al pingüino?",
+      "options": [
+        "El pingüino puede alimentarse de anchoveta.",
+        "La anchoveta se alimenta del pingüino.",
+        "Ambos tienen que nadar en la misma dirección."
+      ],
+      "correct": 0,
+      "explanation": "En este esquema las flechas van desde el alimento hacia quien lo consume."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué pez del ejemplo disminuye en cantidad?",
+        "answers": [
+          "anchoveta",
+          "la anchoveta",
+          "anchovetas",
+          "las anchovetas"
+        ],
+        "hint": "Es el de la página 3 del cuaderno del IMARPE.",
+        "explanation": "La situación propone una disminución de la anchoveta, una presa compartida."
+      },
+      {
+        "q": "¿Qué dato permitiría mejorar la predicción sobre el pingüino?",
+        "options": [
+          "El número de colores del plumaje del pingüino.",
+          "La disponibilidad de otros peces que puede capturar.",
+          "La longitud de una aleta de anchoveta."
+        ],
+        "correct": 1,
+        "explanation": "La existencia de una ruta alternativa ayuda si realmente hay alimento disponible y accesible.",
+        "type": "choice",
+        "hint": "Busca información sobre una segunda fuente de alimento."
+      }
+    ],
+    "diagram": {
+      "title": "Una red que cambia",
+      "items": [
+        {
+          "label": "Anchoveta",
+          "detail": "Hay menos presas disponibles"
+        },
+        {
+          "label": "Pingüino",
+          "detail": "Podría buscar otros peces"
+        },
+        {
+          "label": "Mar",
+          "detail": "Falta saber cuántos hay"
+        }
+      ]
+    },
+    "iconos": [
+      "🐟",
+      "🐧",
+      "🌊"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 291, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=291"
+      },
+      {
+        "name": "IMARPE · Los recursos pesqueros del Perú, cuaderno ilustrado (PDF, 4 MB)",
+        "url": "https://www.imarpe.gob.pe/wp-content/uploads/2025/04/Coloreo-recursos-pesqueros-del-Peru.pdf"
+      },
+      {
+        "name": "IMARPE · El ciclo de la anchoveta (2026)",
+        "url": "https://www.gob.pe/institucion/imarpe/noticias/1485605-imarpe-e-ifop-participan-en-taller-de-modelo-conceptual-del-ciclo-biologico-pesquero-del-stock-de-anchoveta-sur-peru-norte-chile"
+      },
+      {
+        "name": "Sernanp · Recuperación de las aves guaneras (2026)",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1414353-sernanp-impulsa-acciones-para-la-recuperacion-y-el-repoblamiento-de-las-aves-guaneras"
+      },
+      {
+        "name": "Lámina de referencia · Red alimentaria de un ecosistema (CC BY-SA 4.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Food_Web-ES.svg"
+      },
+      {
+        "name": "NOAA · Redes de alimentación acuáticas (inglés)",
+        "url": "https://www.noaa.gov/education/resource-collections/marine-life/aquatic-food-webs"
+      }
+    ]
+  },
+  {
+    "id": "g04ctv25",
+    "grade": 4,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Funciones y conexiones en los ecosistemas",
+    "title": "Un fruto conecta al bosque con otro lugar",
+    "intro": "Algunos murciélagos comen frutos y transportan semillas. Imagina una zona de árboles y un claro cercano. ¿Cómo podrían conectarse aunque las plantas adultas permanezcan en su sitio?",
+    "sections": [
+      {
+        "title": "Dos procesos en una relación",
+        "text": "El murciélago frugívoro obtiene alimento de la pulpa. Algunas semillas pueden quedar en otro lugar cuando el animal transporta la fruta o después de pasar por su sistema digestivo. Este traslado se llama dispersión."
+      },
+      {
+        "title": "Llegar es solo un paso",
+        "text": "Una semilla dispersada puede encontrar condiciones adecuadas o quedar en un lugar poco favorable. El agua disponible y las condiciones del suelo influyen en que llegue a crecer una planta. En el modelo conviene dibujar más de un final."
+      }
+    ],
+    "problem": "Un esquema afirma «Cada fruto comido produce un árbol nuevo». ¿Qué dos cambios lo harían más preciso?",
+    "steps": [
+      "Muestra la pulpa como alimento del murciélago y separa el viaje de la semilla.",
+      "Dibuja dos posibles destinos para una semilla dispersada.",
+      "Marca como posibilidad que llegue a crecer una planta si las condiciones son favorables."
+    ],
+    "answer": "El murciélago puede dispersar semillas. Algunas encuentran condiciones para crecer y otras no llegan a formar plantas.",
+    "research": "Traza un mapa de dos árboles imaginarios y un claro. Usa un color para el alimento y otro para el viaje de semillas. Usa solo dibujos y evita acercarte a murciélagos o sus refugios.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Modela la relación entre un murciélago frugívoro y un árbol. Pídeme distinguir alimento, dispersión y condiciones necesarias para una nueva planta. Usa dibujos o descripciones, sin manipular seres vivos. Haz una pregunta por vez y espera mi intento antes de dar una pista.",
+    "quiz": {
+      "q": "¿Qué obtiene directamente el murciélago frugívoro de esta relación?",
+      "options": [
+        "Polen que obtiene de las hojas del árbol.",
+        "Alimento de la pulpa del fruto.",
+        "Las semillas que lleva le sirven de refugio."
+      ],
+      "correct": 1,
+      "explanation": "El murciélago consume frutos y puede trasladar semillas durante esa actividad."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llama el traslado de semillas a otros lugares?",
+        "answers": [
+          "dispersión",
+          "dispersión de semillas",
+          "la dispersión",
+          "la dispersión de semillas"
+        ],
+        "hint": "La palabra describe que las semillas se reparten entre lugares.",
+        "explanation": "La dispersión es el traslado de semillas y puede ocurrir antes del desarrollo de otra planta."
+      },
+      {
+        "q": "¿Por qué conviene mostrar dos finales para una semilla transportada?",
+        "options": [
+          "Las condiciones del lugar pueden favorecer o impedir que crezca.",
+          "Las semillas se convierten siempre en árboles adultos.",
+          "Cada semilla debe regresar al mismo árbol."
+        ],
+        "correct": 0,
+        "explanation": "El traslado puede acercar una semilla a un nuevo hábitat. Que se desarrolle depende de otras condiciones.",
+        "type": "choice",
+        "hint": "Recuerda qué necesita una semilla además de llegar al suelo."
+      }
+    ],
+    "diagram": {
+      "title": "Un viaje con dos resultados posibles",
+      "items": [
+        {
+          "label": "Fruto",
+          "detail": "Su pulpa alimenta"
+        },
+        {
+          "label": "Murciélago",
+          "detail": "Puede dispersar semillas"
+        },
+        {
+          "label": "Bosque",
+          "detail": "Algunas llegan a crecer"
+        }
+      ]
+    },
+    "iconos": [
+      "🍈",
+      "🦇",
+      "🌳"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 291, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=291"
+      },
+      {
+        "name": "SERFOR · Murciélagos y dispersión de semillas (2024)",
+        "url": "https://www.gob.pe/institucion/serfor/noticias/951310-arequipa-serfor-promueve-la-coexistencia-con-los-murcielagos"
+      },
+      {
+        "name": "SERFOR · Hallazgo de un murciélago en un colegio (2026)",
+        "url": "https://www.gob.pe/institucion/serfor/noticias/1425776-cajamarca-serfor-rescata-murcielago-hallado-en-colegio-gracias-al-reporte-oportuno-de-ciudadanos"
+      },
+      {
+        "name": "CONABIO · Procesos ecológicos",
+        "url": "https://www.biodiversidad.gob.mx/ecosistemas/procesose"
+      },
+      {
+        "name": "Lámina de referencia · Red alimentaria de un ecosistema (CC BY-SA 4.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Food_Web-ES.svg"
+      }
+    ]
+  }
+]

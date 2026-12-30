@@ -1,0 +1,2763 @@
+[
+ {
+  "id": "g05coe01",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Un periódico que se puede comprobar",
+  "title": "Del dato local a la noticia sin exageraciones",
+  "intro": "El alcance de una noticia indica a quiénes, qué lugares y qué periodo cubre la información. Cambiar «en nueve regiones» por «en cada región» multiplica el dato sin respaldo.",
+  "sections": [
+   {
+    "title": "La libreta del equipo",
+    "text": "El Ministerio del Ambiente informó en octubre de 2026 sobre 100 iniciativas de producción y transformación de cacao en nueve regiones. La nota menciona a más de 3400 familias beneficiadas. El borrador decía «Cada región tiene cien proyectos»."
+   },
+   {
+    "title": "Una entrada revisada",
+    "text": "«Cien iniciativas relacionadas con el cacao reúnen esfuerzos en nueve regiones del Perú. Según el Ministerio del Ambiente, más de 3400 familias se benefician de este trabajo vinculado al cuidado de los bosques»."
+   }
+  ],
+  "problem": "¿Podemos añadir «En todas las regiones participa la misma cantidad de familias»?",
+  "steps": [
+   "Identificamos que la cifra disponible reúne a las nueve regiones.",
+   "Buscamos un reparto por región en los apuntes. No aparece.",
+   "Revisamos si el texto conserva el sentido de «más de»."
+  ],
+  "answer": "Dejamos la cifra conjunta y retiramos la frase sobre un reparto igual. Para agregarla haría falta una cifra de cada región.",
+  "quiz": {
+   "q": "La fuente solo indica «Se entregaron 90 libros entre tres escuelas». ¿Qué redacción es fiel?",
+   "options": [
+    "Tres escuelas recibieron 90 libros en total.",
+    "Se entregaron exactamente 30 libros por escuela.",
+    "Cada escuela recibió 90 libros."
+   ],
+   "correct": 0,
+   "explanation": "El total no permite afirmar cómo se repartieron los libros."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "El registro dice «más de 80 familias». ¿Qué palabra de «exactamente 80 familias» conviene retirar para recuperar luego la expresión original?",
+    "answers": [
+     "exactamente"
+    ],
+    "explanation": "«Exactamente» fija una cifra que el registro presenta como límite superado.",
+    "hint": "Busca el término que vuelve exacto el dato."
+   },
+   {
+    "q": "Un informe describe cuatro barrios y el borrador afirma que describe toda la ciudad, de doce barrios. ¿Qué revisión corresponde?",
+    "options": [
+     "Quitar el lugar y presentar las cifras como nacionales.",
+     "Indicar que los datos corresponden a cuatro barrios.",
+     "Multiplicar las cifras por tres y darlas como observadas."
+    ],
+    "correct": 1,
+    "explanation": "La aclaración territorial conserva el alcance real del informe.",
+    "type": "choice",
+    "hint": "Comprueba qué lugares fueron observados."
+   }
+  ],
+  "research": "Inventa un dato conjunto para tres salones y redacta una noticia de dos oraciones. Revísala para que nadie entienda que el total corresponde a cada salón.",
+  "diagram": {
+   "title": "El alcance de la noticia",
+   "items": [
+    {
+     "label": "Lugar",
+     "detail": "Nueve regiones."
+    },
+    {
+     "label": "Iniciativas",
+     "detail": "Cien en conjunto."
+    },
+    {
+     "label": "Familias",
+     "detail": "Más de 3400."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "MINAM · Cacao y conservación de bosques en nueve regiones (2026)",
+    "url": "https://www.gob.pe/institucion/minam/noticias/1455382-minam-promueve-100-iniciativas-de-cacao-sostenible-vinculadas-a-la-conservacion-de-bosques-en-nueve-regiones"
+   },
+   {
+    "name": "MINEDU · Biblioteca Escolar Digital",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Dame las cifras de una actividad imaginaria y un borrador que confunda el total con el dato por sede. Pídeme reescribir la entrada. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "📌",
+   "🌱",
+   "👥"
+  ],
+  "icono": "🌱"
+ },
+ {
+  "id": "g05coe02",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Un periódico que se puede comprobar",
+  "title": "Del apunte de entrevista a la cita publicada",
+  "intro": "Una cita directa reproduce palabras exactas atribuidas a quien las dijo. Una paráfrasis expresa la idea con palabras de quien redacta. En ambos casos el lector necesita saber de quién procede la información.",
+  "sections": [
+   {
+    "title": "Una entrevista inventada",
+    "text": "La encuadernadora dijo «Dejo el libro bajo una tabla para que se seque parejo». En la libreta también anotamos que aprendió de su tía, pero no conservamos sus palabras exactas sobre ese aprendizaje."
+   },
+   {
+    "title": "Perfil revisado",
+    "text": "«La encuadernadora aprendió el oficio con su tía. Al explicar la última etapa, precisó “Dejo el libro bajo una tabla para que se seque parejo”». La primera oración resume y la segunda conserva su voz."
+   }
+  ],
+  "problem": "¿Es fiel publicar «Mi tía me enseñó todo lo que sé» como palabras de la artesana?",
+  "steps": [
+   "Comparamos la supuesta cita con la libreta.",
+   "Vemos que solo consta la idea de que aprendió con su tía.",
+   "Quitamos la afirmación «todo lo que sé», que añade una idea sin respaldo."
+  ],
+  "answer": "Podemos escribir «La artesana explicó que aprendió de su tía», como resumen atribuido. Reservamos la cita directa para el registro exacto.",
+  "quiz": {
+   "q": "En la libreta solo consta «aprendió con su padre», sin palabras exactas. ¿Cómo lo redactas?",
+   "options": [
+    "«Mi padre fue el mejor maestro», dijo.",
+    "«Mi papá me enseñó de niña», aseguró.",
+    "La tejedora contó que aprendió con su padre."
+   ],
+   "correct": 2,
+   "explanation": "El resumen atribuye la idea sin inventar edad, valoración ni palabras exactas."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "Una versión usa palabras propias para resumir una declaración. ¿Es cita directa o paráfrasis?",
+    "answers": [
+     "paráfrasis",
+     "una paráfrasis"
+    ],
+    "explanation": "La paráfrasis conserva la idea y cambia la redacción.",
+    "hint": "Recuerda cuál recurso admite reformular."
+   },
+   {
+    "q": "La grabación ficticia dice «Hoy termino dos piezas». ¿Qué mantiene intacta la cita directa?",
+    "options": [
+     "«Hoy acabaré varias piezas».",
+     "«Cada día termino dos piezas».",
+     "«Hoy termino dos piezas»."
+    ],
+    "correct": 2,
+    "explanation": "La redacción con «Hoy termino» conserva las palabras y el momento exactos.",
+    "type": "choice",
+    "hint": "Compara palabra por palabra con el registro."
+   }
+  ],
+  "research": "Inventa un diálogo de dos líneas. Conserva una línea literal y resume la otra. Marca con dos colores dónde termina tu explicación y dónde se oye al personaje.",
+  "diagram": {
+   "title": "La voz de la entrevistada",
+   "items": [
+    {
+     "label": "Registro",
+     "detail": "Palabras exactas."
+    },
+    {
+     "label": "Apuntes",
+     "detail": "Ideas resumidas."
+    },
+    {
+     "label": "Redacción",
+     "detail": "Distingo las voces."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "Casa de la Literatura Peruana",
+    "url": "https://www.casadelaliteratura.gob.pe/"
+   },
+   {
+    "name": "MINEDU · Biblioteca Escolar Digital",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Dame una frase textual ficticia y una nota resumida. Invítame a formar un perfil sin atribuir palabras inventadas. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "🎙️",
+   "📓",
+   "✏️"
+  ],
+  "icono": "📓"
+ },
+ {
+  "id": "g05coe03",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Un periódico que se puede comprobar",
+  "title": "Una imagen recreada necesita una aclaración",
+  "intro": "Una recreación representa cómo imaginamos una situación a partir de datos. Un rótulo claro evita que el público confunda la imagen con el registro directo de un suceso.",
+  "sections": [
+   {
+    "title": "El borrador del suplemento",
+    "text": "El SERNANP informó en 2026 que guardaparques y especialistas recorrieron un sector del Bosque de Protección Alto Mayo para estudiar al mono choro de cola amarilla. La clase imaginó la escena y la dibujó. El borrador decía «El instante de la visita»."
+   },
+   {
+    "title": "Rótulo revisado",
+    "text": "«Recreación del recorrido en Alto Mayo. Dibujo del equipo de quinto a partir de la noticia del SERNANP del 28 de setiembre de 2026». Así se distinguen los datos publicados y las decisiones del dibujante."
+   }
+  ],
+  "problem": "El grupo incluyó dos monos sobre una rama. ¿Sirve el dibujo para asegurar que se vieron dos en ese árbol?",
+  "steps": [
+   "Distinguimos la noticia del dibujo creado después.",
+   "Revisamos si la fuente confirma esa rama y esa cantidad.",
+   "Indicamos que el dibujo interpreta la escena y retiramos el supuesto recuento."
+  ],
+  "answer": "El rótulo debe presentar la imagen como recreación. Haría falta un registro de observación para afirmar cuántos animales se vieron allí.",
+  "quiz": {
+   "q": "Una ilustración escolar imagina cómo fue una antigua feria. ¿Qué rótulo evita una confusión?",
+   "options": [
+    "Foto de la feria durante su inauguración.",
+    "Registro exacto de quienes asistieron.",
+    "Recreación de la feria a partir de relatos."
+   ],
+   "correct": 2,
+   "explanation": "El rótulo reconoce el dibujo como interpretación y nombra su punto de partida."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "Un dibujo inventado después de leer una noticia, ¿es una fotografía o una recreación del hecho?",
+    "answers": [
+     "recreación",
+     "una recreación"
+    ],
+    "explanation": "Se construye después a partir de otra fuente, con decisiones del dibujante.",
+    "hint": "Fíjate en cómo se produjo la imagen."
+   },
+   {
+    "q": "Una escena del afiche fue generada con ayuda de una inteligencia artificial. ¿Cómo informar su origen?",
+    "options": [
+     "Atribuir la toma a un fotógrafo presente.",
+     "Usarla como prueba de que la escena ocurrió.",
+     "Indicar que es una ilustración generada con esa herramienta."
+    ],
+    "correct": 2,
+    "explanation": "Informar el origen evita presentar una imagen inventada como registro de un suceso.",
+    "type": "choice",
+    "hint": "Distingue creación de observación."
+   }
+  ],
+  "research": "Dibuja un suceso imaginado a partir de un aviso de clase. Escribe un rótulo que separe el dato del aviso y los detalles añadidos por ti.",
+  "diagram": {
+   "title": "Origen de la escena",
+   "items": [
+    {
+     "label": "Fuente",
+     "detail": "Una noticia real."
+    },
+    {
+     "label": "Recreación",
+     "detail": "Dibujo del aula."
+    },
+    {
+     "label": "Rótulo",
+     "detail": "Explico cómo se hizo."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "SERNANP · Observación del mono choro de cola amarilla (2026)",
+    "url": "https://www.gob.pe/institucion/sernanp/noticias/1449988-monitoreo-del-mono-choro-de-cola-amarilla-fortalece-su-conservacion-en-el-bosque-de-proteccion-alto-mayo"
+   },
+   {
+    "name": "Indecopi · Transparencia en publicidad digital (2026)",
+    "url": "https://www.gob.pe/institucion/indecopi/noticias/1437577-el-indecopi-y-agencias-de-latinoamerica-intercambian-experiencias-para-fortalecer-la-fiscalizacion-de-la-publicidad-de-influencers"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Dame una noticia ficticia y la descripción de una recreación. Pide un rótulo que aclare cuál información procede de cada una. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "📖",
+   "🎨",
+   "🏷️"
+  ],
+  "icono": "🎨"
+ },
+ {
+  "id": "g05coe04",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Un periódico que se puede comprobar",
+  "title": "Una corrección pública que permite comparar",
+  "intro": "Una fe de erratas es una nota breve que identifica y corrige errores de una publicación. Ayuda también a las personas que conservaron una versión anterior en papel.",
+  "sections": [
+   {
+    "title": "Un error en el periódico escolar",
+    "text": "En la página 3 del número 6 se informó que el taller reunió 32 maquetas. La ficha de recepción registra 23. El primer aviso decía «Ya corregimos la cifra», sin indicar qué cifra ni dónde."
+   },
+   {
+    "title": "Versión para el siguiente número",
+    "text": "«Fe de erratas. En la página 3 del número 6, en la nota sobre el taller, publicamos 32 maquetas. La cantidad correcta es 23, según la ficha de recepción. Ofrecemos disculpas por la confusión»."
+   }
+  ],
+  "problem": "¿Qué falta en «El taller reunió 23 maquetas» para que sirva como corrección de una edición anterior?",
+  "steps": [
+   "Ubicamos la página y el número donde apareció el error.",
+   "Comparamos la cifra antigua con el registro revisado.",
+   "Indicamos ambos valores y la fuente de comprobación."
+  ],
+  "answer": "«En el número 6, página 3, donde se informó de 32 maquetas, debe leerse 23, de acuerdo con la ficha de recepción».",
+  "quiz": {
+   "q": "Un boletín imprimió 61 visitantes y el registro confirma 16. ¿Qué aviso permite corregir la copia anterior?",
+   "options": [
+    "La visita fue un éxito y revisamos el dato.",
+    "En la página 2, donde dice 61 visitantes, debe decir 16.",
+    "Ahora sabemos cuántas personas llegaron."
+   ],
+   "correct": 1,
+   "explanation": "La ubicación y los dos valores permiten hacer la corrección en papel."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "«Donde dice 54 libros, debe decir 45». ¿Cuántos libros indica la corrección?",
+    "answers": [
+     "45"
+    ],
+    "explanation": "El dato que sigue a «debe decir» es el que reemplaza al anterior.",
+    "hint": "Diferencia lo que se imprimió de lo que queda corregido."
+   },
+   {
+    "q": "Dos versiones dan cifras distintas para la asistencia. ¿Qué haces antes de redactar la fe de erratas?",
+    "options": [
+     "Usar el promedio de las dos versiones.",
+     "Escoger la versión que se publicó al final.",
+     "Comprobar ambas con el registro del evento."
+    ],
+    "correct": 2,
+    "explanation": "Resolver la diferencia requiere una fuente que registre la asistencia.",
+    "type": "choice",
+    "hint": "La recencia de una versión no prueba por sí sola su exactitud."
+   }
+  ],
+  "research": "Inventa dos cifras fáciles de intercambiar. Escribe la nota equivocada y una corrección que otra persona pueda localizar sin preguntarte nada.",
+  "diagram": {
+   "title": "Nota de corrección",
+   "items": [
+    {
+     "label": "Dónde",
+     "detail": "Número y sección."
+    },
+    {
+     "label": "Cambio",
+     "detail": "Dato inicial y dato correcto."
+    },
+    {
+     "label": "Respaldo",
+     "detail": "Registro consultado."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "MINEDU · Biblioteca Escolar Digital",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/"
+   },
+   {
+    "name": "Biblioteca Nacional del Perú · Colecciones digitales",
+    "url": "https://bibliotecadigital.bnp.gob.pe/"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Crea un error de copia en un periódico ficticio. Pregunta cómo localizarlo y explicar la corrección sin culpar a alguien. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "📰",
+   "🔎",
+   "📋"
+  ],
+  "icono": "🔎"
+ },
+ {
+  "id": "g05coe05",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Un periódico que se puede comprobar",
+  "title": "De una promesa ambiental a una afirmación verificable",
+  "intro": "Un anuncio intenta convencer. Cuando afirma que un producto beneficia al ambiente, conviene precisar qué parte se evaluó y con qué evidencia. En 2026, Indecopi destacó la importancia de sustentar estas afirmaciones.",
+  "sections": [
+   {
+    "title": "Un anuncio ficticio",
+    "text": "El club fabricó portadas con cajas de cartón usadas. Del papel interior y la goma solo se sabe que fueron comprados. El borrador promete «¡El cuaderno que salva todos los bosques!»."
+   },
+   {
+    "title": "Revisión de la promesa",
+    "text": "«Dale otra vida al cartón. Las tapas de nuestros cuadernos se hicieron con cajas que recuperó el taller». El aviso conserva la invitación y explica qué material fue reaprovechado."
+   }
+  ],
+  "problem": "¿Podemos añadir «Todo el cuaderno está hecho con materiales recuperados»?",
+  "steps": [
+   "Hacemos una lista de las partes del cuaderno.",
+   "Marcamos en cuáles consta el origen recuperado del material.",
+   "Limitamos la afirmación a las tapas y conservamos la invitación."
+  ],
+  "answer": "Solo podemos afirmar que el cartón de las tapas fue recuperado. Para extenderlo al resto habría que conocer el origen de cada componente.",
+  "quiz": {
+   "q": "Solo se sabe que el asa de una bolsa fue hecha con retazos. ¿Qué anuncio respeta esa evidencia?",
+   "options": [
+    "El asa aprovecha retazos de tela.",
+    "Toda la bolsa proviene de retazos.",
+    "Su fabricación no causa impacto alguno."
+   ],
+   "correct": 0,
+   "explanation": "El dato comprobado se refiere al asa. Las otras promesas abarcan más de lo que sabemos."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "«Todas las cajas son reutilizadas». Si solo se revisó una caja, ¿qué palabra extiende la afirmación al conjunto completo?",
+    "answers": [
+     "todas"
+    ],
+    "explanation": "«Todas» incluye también las cajas que quedaron sin revisar.",
+    "hint": "Busca la palabra inicial que indica el alcance."
+   },
+   {
+    "q": "Una institución proporcionó materiales para un aviso ficticio que promueve su taller. ¿Qué ayuda al lector a reconocer esa colaboración?",
+    "options": [
+     "Indicar qué institución aportó los materiales.",
+     "Omitir el aporte y destacar solo el premio.",
+     "Presentar el aviso como una opinión espontánea."
+    ],
+    "correct": 0,
+    "explanation": "Informar quién colaboró permite comprender qué relación existe con el taller anunciado.",
+    "type": "choice",
+    "hint": "Piensa qué información ayudaría a valorar la independencia del aviso."
+   }
+  ],
+  "research": "Escribe en papel un anuncio imaginario sobre macetas hechas con envases usados. Subraya la promesa y anota qué evidencia permitiría comprobarla.",
+  "diagram": {
+   "title": "Revisión de un anuncio",
+   "items": [
+    {
+     "label": "Propósito",
+     "detail": "Invitar a elegir."
+    },
+    {
+     "label": "Evidencia",
+     "detail": "Cartón recuperado."
+    },
+    {
+     "label": "Límite",
+     "detail": "Describo solo lo probado."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "Indecopi · Supervisión de mensajes publicitarios ambientales (2026)",
+    "url": "https://www.gob.pe/institucion/indecopi/noticias/1402440-dia-mundial-del-medio-ambiente-indecopi-pone-bajo-la-lupa-presunta-publicidad-ambiental-enganosa-en-productos-de-consumo-masivo"
+   },
+   {
+    "name": "Indecopi · Transparencia en publicidad digital (2026)",
+    "url": "https://www.gob.pe/institucion/indecopi/noticias/1437577-el-indecopi-y-agencias-de-latinoamerica-intercambian-experiencias-para-fortalecer-la-fiscalizacion-de-la-publicidad-de-influencers"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Presenta un anuncio ficticio que exagere un beneficio ambiental. Pídeme conservar el atractivo y corregir la afirmación. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "📣",
+   "📦",
+   "✏️"
+  ],
+  "icono": "📦"
+ },
+ {
+  "id": "g05coe06",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Investigo y dejo mis fuentes",
+  "title": "Una ficha que separa el dato de la pregunta",
+  "intro": "En una ficha de investigación podemos separar la información localizada, las preguntas pendientes y el lugar donde volver a consultar el texto. Esta separación evita convertir una duda en un resultado.",
+  "sections": [
+   {
+    "title": "Lo que sí está documentado",
+    "text": "En marzo de 2026, el SERFOR informó que escolares de Aymaraes participaron en una actividad de pintura relacionada con la protección de un oso andino. Un primer apunte decía «Después de pintar, todos aprendieron a protegerlo»."
+   },
+   {
+    "title": "La ficha revisada",
+    "text": "«Fuente consultada. SERFOR, nota del 16 de marzo de 2026 sobre escolares de Aymaraes. Dato. La pintura se usó para promover el cuidado del oso. Pregunta pendiente. ¿Cómo se podría saber qué aprendieron los participantes?»."
+   }
+  ],
+  "problem": "¿Dónde registramos la idea «Tal vez ahora reconozcan mejor al oso»?",
+  "steps": [
+   "Buscamos una prueba de reconocimiento antes y después de la actividad.",
+   "Como nuestros apuntes carecen de esa comparación, tratamos la idea como una posibilidad.",
+   "La convertimos en una pregunta que se pueda investigar."
+  ],
+  "answer": "«¿Reconocen mejor al oso después del taller?» va entre las preguntas pendientes. El propósito de enseñar y el aprendizaje logrado requieren evidencias distintas.",
+  "quiz": {
+   "q": "Un comunicado informa que se realizó una campaña de lectura. ¿Qué conviene dejar como pregunta pendiente si faltan resultados?",
+   "options": [
+    "¿La actividad trató sobre lectura?",
+    "¿Se realizó una campaña?",
+    "¿Aumentó la cantidad de lecturas?"
+   ],
+   "correct": 2,
+   "explanation": "El comunicado confirma la actividad y el tema. Para saber si hubo aumento se necesitan datos comparables."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "«Quizá mejoró la asistencia». ¿Qué palabra avisa que se trata de una posibilidad?",
+    "answers": [
+     "quizá"
+    ],
+    "explanation": "La palabra «quizá» señala que la idea todavía necesita comprobarse.",
+    "hint": "Busca la expresión que muestra duda."
+   },
+   {
+    "q": "¿Qué apunte permite volver con mayor facilidad a una noticia sobre el huerto?",
+    "options": [
+     "Una noticia muy bonita que leí hace poco.",
+     "Boletín del aula, 8 de junio, «Semillas en el patio».",
+     "La historia de las plantas que comentamos."
+    ],
+    "correct": 1,
+    "explanation": "Publicación, fecha y título distinguen el documento entre otros del mismo tema.",
+    "type": "choice",
+    "hint": "Imagina que debes encontrarlo varias semanas después."
+   }
+  ],
+  "research": "Prepara una ficha sobre una lectura en clase. Escribe un hecho, una pregunta que aún tengas y la referencia que permitirá volver al texto.",
+  "diagram": {
+   "title": "Apuntes de investigación",
+   "items": [
+    {
+     "label": "Fuente",
+     "detail": "SERFOR, marzo de 2026."
+    },
+    {
+     "label": "Dato",
+     "detail": "Escolares dibujan un oso."
+    },
+    {
+     "label": "Pregunta",
+     "detail": "¿Qué aprendieron?"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "SERFOR · Escolares de Aymaraes pintan al oso andino (2026)",
+    "url": "https://www.gob.pe/institucion/serfor/noticias/1366686-escolares-de-aymaraes-pintan-a-oso-andino-para-proteger-a-ejemplar-que-recorre-la-provincia"
+   },
+   {
+    "name": "MINEDU · Biblioteca Escolar Digital",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Dame una nota breve sobre un taller y una conclusión que todavía no se haya demostrado. Ayúdame a completar una ficha de investigación. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "📖",
+   "🖍️",
+   "❔"
+  ],
+  "icono": "🖍️"
+ },
+ {
+  "id": "g05coe07",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Investigo y dejo mis fuentes",
+  "title": "Una bibliografía escolar que permite localizar el libro",
+  "intro": "La bibliografía reúne las obras consultadas. En esta versión escolar anotamos quién publica, el año de la edición y el título completo. En un recurso digital añadimos dónde encontrarlo.",
+  "sections": [
+   {
+    "title": "Compruebo los créditos",
+    "text": "El borrador dice «Libro de climas de internet, 2026». En la página digital 4 del libro del SENAMHI se lee que la primera edición salió en agosto de 2021. Haberlo consultado años después no cambia esa fecha."
+   },
+   {
+    "title": "Registro revisado",
+    "text": "«SENAMHI. 2021. Climas del Perú. Mapa de Clasificación Climática Nacional. Portal del SENAMHI». En esta ficha el enlace del libro aparece entre las fuentes. En papel se puede indicar la colección del aula."
+   }
+  ],
+  "problem": "El equipo consultó la obra en 2026. ¿Cuál de esos años corresponde a la edición y cómo lo justificamos?",
+  "steps": [
+   "Buscamos la página de créditos junto al inicio del documento.",
+   "Identificamos «Primera edición» y el año que acompaña esa expresión.",
+   "Distinguimos la fecha de edición de la fecha en que lo abrimos."
+  ],
+  "answer": "Corresponde 2021. Si el docente pide cuándo se consultó, añadimos ese dato por separado.",
+  "quiz": {
+   "q": "Un folleto indica «Segunda edición, 2022». La clase lo consultó en 2026. ¿Qué año identifica esa edición?",
+   "options": [
+    "2026",
+    "El año en que se creó la biblioteca",
+    "2022"
+   ],
+   "correct": 2,
+   "explanation": "La fecha de consulta indica cuándo leímos el folleto. La edición está rotulada con 2022."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En unos créditos ficticios se lee «Primera edición, 2019. Segunda edición, 2024». ¿Qué año corresponde a la segunda edición?",
+    "answers": [
+     "2024"
+    ],
+    "explanation": "Cada edición conserva su fecha. La segunda está vinculada con 2024.",
+    "hint": "Localiza la edición que pide el enunciado."
+   },
+   {
+    "q": "La obra consultada carece de fecha visible y el docente pide registrar esa ausencia. ¿Qué escribes?",
+    "options": [
+     "Sin fecha visible en el ejemplar consultado.",
+     "La fecha del libro que estaba a su lado.",
+     "El año en que aprendimos el tema."
+    ],
+    "correct": 0,
+    "explanation": "Declarar el dato ausente evita atribuir a la obra una fecha sin comprobar.",
+    "type": "choice",
+    "hint": "Distingue un dato editorial de una suposición."
+   }
+  ],
+  "research": "Elige dos obras del aula. Registra entidad o autor, año y título con el mismo orden en ambas. Si falta un dato, indica que no se encontró.",
+  "diagram": {
+   "title": "Datos de una obra",
+   "items": [
+    {
+     "label": "Entidad",
+     "detail": "SENAMHI."
+    },
+    {
+     "label": "Edición",
+     "detail": "Agosto de 2021."
+    },
+    {
+     "label": "Título",
+     "detail": "Climas del Perú."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "SENAMHI · Climas del Perú (2021, créditos y prefacio, página digital 4)",
+    "url": "https://www.senamhi.gob.pe/load/file/01404SENA-4.pdf#page=4"
+   },
+   {
+    "name": "Biblioteca Nacional del Perú · Colecciones digitales",
+    "url": "https://bibliotecadigital.bnp.gob.pe/"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Dame los créditos ficticios de dos obras, con fechas de consulta y de edición. Pídeme formar una bibliografía breve y coherente. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "🏛️",
+   "📅",
+   "📘"
+  ],
+  "icono": "📅"
+ },
+ {
+  "id": "g05coe08",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Investigo y dejo mis fuentes",
+  "title": "Dos fuentes que cumplen tareas distintas",
+  "intro": "Dos fuentes se complementan cuando cada una aporta una pieza necesaria. Antes de redactar, escribe al lado de cada nota qué parte de tu pregunta ayuda a responder.",
+  "sections": [
+   {
+    "title": "Dos notas del MINAM",
+    "text": "La nota del 27 de noviembre de 2026 explica la función de polinizadores como abejas y mariposas en la reproducción de las plantas. La del 20 de mayo describe una actividad con escolares y familias en Miraflores."
+   },
+   {
+    "title": "Párrafo integrado",
+    "text": "«Las abejas y las mariposas ayudan a que muchas plantas se reproduzcan, explica el MINAM en su nota de noviembre de 2026. Una forma de conocer ese trabajo fue la actividad educativa en Miraflores, reseñada por el mismo ministerio en mayo»."
+   }
+  ],
+  "problem": "¿Cómo mejoramos «Dos notas dicen que los insectos son importantes»?",
+  "steps": [
+   "Asignamos a la primera idea la pregunta «¿Qué función cumplen?».",
+   "Reservamos para la otra la pregunta «¿Dónde se difundió esa idea?».",
+   "Conservamos las dos fechas para que el lector identifique cada noticia."
+  ],
+  "answer": "El párrafo revisado explica una función y aporta un ejemplo educativo local. Las fechas distinguen las notas del mismo organismo.",
+  "quiz": {
+   "q": "Una ficha explica cómo germina una semilla y una bitácora indica cuándo brotó la del aula. ¿Cómo se complementan?",
+   "options": [
+    "Una explica el proceso y otra registra un caso.",
+    "Las dos explican todos los procesos de una planta.",
+    "Ambas indican el día del brote del aula."
+   ],
+   "correct": 0,
+   "explanation": "La ficha aporta la explicación general y la bitácora aporta una observación concreta."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "Una guía describe una planta y un registro anota las fechas en que floreció. ¿Cuál consultas para conocer el día de floración, guía o registro?",
+    "answers": [
+     "registro",
+     "el registro"
+    ],
+    "explanation": "Las fechas pertenecen al registro de observaciones.",
+    "hint": "Ubica la fuente que contiene datos de tiempo."
+   },
+   {
+    "q": "Usaste dos noticias de la misma entidad publicadas en meses distintos. ¿Qué permite distinguirlas en tu escrito?",
+    "options": [
+     "Llamarlas «una página» y «otra página».",
+     "Mencionar la fecha o el título de cada una.",
+     "Nombrar únicamente la entidad al final."
+    ],
+    "correct": 1,
+    "explanation": "Una fecha o un título específico ayuda a relacionar cada afirmación con su fuente.",
+    "type": "choice",
+    "hint": "Busca el dato que cambia entre publicaciones."
+   }
+  ],
+  "research": "Usa ambas notas para escribir dos oraciones en el orden contrario. Empieza por la actividad en el parque y termina con la función de los insectos.",
+  "diagram": {
+   "title": "Junto explicación y ejemplo",
+   "items": [
+    {
+     "label": "Idea",
+     "detail": "Función de polinizadores."
+    },
+    {
+     "label": "Ejemplo",
+     "detail": "Actividad en Miraflores."
+    },
+    {
+     "label": "Revisión",
+     "detail": "Indico cada procedencia."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "MINAM · Día Mundial de las Abejas en Miraflores (2026)",
+    "url": "https://www.gob.pe/institucion/minam/noticias/1394788-dia-mundial-de-las-abejas-minam-concientiza-a-la-ciudadania-sobre-la-importancia-de-los-polinizadores"
+   },
+   {
+    "name": "MINAM · Protección de abejas y otros polinizadores (2026)",
+    "url": "https://www.gob.pe/institucion/minam/noticias/1481736-minam-promueve-proteccion-de-abejas-y-otros-polinizadores-para-conservar-la-biodiversidad-ecosistemas-y-fortalecer-la-seguridad-alimentaria"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Inventa una fuente que explique un proceso y otra que narre un ejemplo. Pide un párrafo que atribuya cada aporte sin mezclarlos. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "🦋",
+   "🌳",
+   "📑"
+  ],
+  "icono": "🌳"
+ },
+ {
+  "id": "g05coe09",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Investigo y dejo mis fuentes",
+  "title": "Un resumen que conserva la comparación",
+  "intro": "Resumir una comparación exige conservar qué se compara, en qué periodo y cómo cambió. Es posible quitar detalles secundarios sin perder esa relación.",
+  "sections": [
+   {
+    "title": "Una noticia con varias cifras",
+    "text": "En una nota de octubre de 2026, el Ministerio de Desarrollo Agrario y Riego informó que los mercados de destino de las hojuelas de papa nativa peruana pasaron de cinco a catorce entre 2020 y 2025. La fecha de la noticia es posterior al periodo comparado."
+   },
+   {
+    "title": "Un borrador y su mejora",
+    "text": "«Se vendió más papa en 2026» cambia la medida y el año. Una versión precisa diría «Según el ministerio, las hojuelas de papa nativa peruana llegaron a 14 mercados en 2025, frente a 5 en 2020»."
+   }
+  ],
+  "problem": "¿Es lo mismo escribir «aumentaron en catorce» que «aumentaron hasta catorce»?",
+  "steps": [
+   "Identificamos la cantidad inicial, cinco mercados.",
+   "Comparamos el valor final con el inicial. La diferencia es nueve.",
+   "Probamos ambas expresiones con esos datos."
+  ],
+  "answer": "Llegaron a catorce y aumentaron en nueve. La expresión «en catorce» exageraría el cambio.",
+  "quiz": {
+   "q": "El club pasó de 12 a 20 integrantes. ¿Qué oración expresa el cambio exacto?",
+   "options": [
+    "El club quedó con ocho integrantes.",
+    "El club sumó ocho integrantes.",
+    "El club sumó veinte integrantes."
+   ],
+   "correct": 1,
+   "explanation": "El aumento es 20 − 12 = 8. El 20 representa el total final."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un informe publicado en 2026 compara visitas de 2022 y 2024. ¿En qué año termina el periodo comparado?",
+    "answers": [
+     "2024"
+    ],
+    "explanation": "La comparación termina en 2024 aunque el informe se difundiera dos años después.",
+    "hint": "Distingue la fecha del documento de las fechas de los datos."
+   },
+   {
+    "q": "Un cuadro cuenta talleres ofrecidos, de tres a seis. ¿Qué resumen conserva lo medido?",
+    "options": [
+     "Se duplicó la cantidad de talleres ofrecidos.",
+     "Se duplicaron los asistentes a los talleres.",
+     "Se duplicó la duración de cada taller."
+    ],
+    "correct": 0,
+    "explanation": "El paso de tres a seis duplica los talleres. El cuadro no indica asistentes ni duración.",
+    "type": "choice",
+    "hint": "Mira qué sustantivo acompaña a los números."
+   }
+  ],
+  "research": "Redacta un resumen de una línea con el valor inicial y el final. Prepara una segunda versión con el aumento calculado y comprueba que ambas coincidan.",
+  "diagram": {
+   "title": "De cinco a catorce",
+   "items": [
+    {
+     "label": "Periodo",
+     "detail": "De 2020 a 2025."
+    },
+    {
+     "label": "Dato",
+     "detail": "Mercados de destino."
+    },
+    {
+     "label": "Cambio",
+     "detail": "De 5 a 14 mercados."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "MIDAGRI · La papa nativa en mercados internacionales (2026)",
+    "url": "https://www.gob.pe/institucion/midagri/noticias/1456811-peru-y-fao-promueven-la-papa-nativa-en-mercados-internacionales"
+   },
+   {
+    "name": "MINEDU · Biblioteca Escolar Digital",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Dame un informe ficticio con dos años y una fecha posterior de publicación. Pide un resumen que diferencie valor final y aumento. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "🗓️",
+   "📦",
+   "🌎"
+  ],
+  "icono": "📦"
+ },
+ {
+  "id": "g05coe10",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Investigo y dejo mis fuentes",
+  "title": "Un término científico para lectores nuevos",
+  "intro": "Cuando una palabra especializada es importante, conviene conservarla y explicar qué significa en esa situación. El lector puede aprenderla mientras sigue leyendo el artículo.",
+  "sections": [
+   {
+    "title": "Una explicación circular",
+    "text": "«En Alto Mayo hicieron un monitoreo para monitorear al mono choro de cola amarilla». El verbo repite la palabra difícil. El lector aún no sabe qué hicieron los especialistas ni para qué."
+   },
+   {
+    "title": "Versión de divulgación",
+    "text": "«En el Bosque de Protección Alto Mayo, guardaparques y especialistas realizaron un monitoreo del mono choro de cola amarilla. Observaron y registraron información para conocer mejor la presencia de este animal en la zona, según el SERNANP»."
+   }
+  ],
+  "problem": "¿Conviene sustituir «monitoreo» por «paseo» para hacer más fácil la nota?",
+  "steps": [
+   "Identificamos la tarea, observar y registrar información.",
+   "Comparamos con «paseo», que puede hacerse por diversión sin registrar datos.",
+   "Conservamos el término y explicamos su propósito en la oración siguiente."
+  ],
+  "answer": "«Paseo» pierde el sentido de estudio. El término explicado ayuda a entender tanto la tarea como la intención del recorrido.",
+  "quiz": {
+   "q": "¿Qué versión explica «clasificar» a quien todavía desconoce el término?",
+   "options": [
+    "Clasificar las hojas es hacer una clasificación.",
+    "Clasificar las hojas es agruparlas según rasgos como la forma.",
+    "Las hojas se clasifican con mucho cuidado."
+   ],
+   "correct": 1,
+   "explanation": "La explicación sobre agrupar indica una acción y da un criterio que el lector puede imaginar."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "«Agrupar insectos según rasgos comunes es clasificarlos». ¿Qué palabra del ejemplo nombra la acción de reunir en grupos?",
+    "answers": [
+     "agrupar"
+    ],
+    "explanation": "«Agrupar» expresa de forma sencilla qué se hace al clasificar.",
+    "hint": "Busca el primer verbo de la oración."
+   },
+   {
+    "q": "«Germinar es realizar la germinación». ¿Cómo hacer más útil la definición?",
+    "options": [
+     "Cambiar «realizar» por «hacer» y dejar el resto igual.",
+     "Explicar que la semilla empieza a desarrollarse y puede asomar una raíz.",
+     "Repetir «germinación» una vez más al final."
+    ],
+    "correct": 1,
+    "explanation": "Una acción observable aclara el concepto en lugar de repetir el término.",
+    "type": "choice",
+    "hint": "Piensa qué podría ver una persona al observar la semilla."
+   }
+  ],
+  "research": "Explica para un lector menor qué significa «registro de observación». Escribe una oración que use el término y otra con un ejemplo concreto.",
+  "diagram": {
+   "title": "Explico una palabra en contexto",
+   "items": [
+    {
+     "label": "Lugar",
+     "detail": "Bosque de Alto Mayo."
+    },
+    {
+     "label": "Término",
+     "detail": "Monitoreo."
+    },
+    {
+     "label": "Acciones",
+     "detail": "Observar y registrar."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "SERNANP · Observación del mono choro de cola amarilla (2026)",
+    "url": "https://www.gob.pe/institucion/sernanp/noticias/1449988-monitoreo-del-mono-choro-de-cola-amarilla-fortalece-su-conservacion-en-el-bosque-de-proteccion-alto-mayo"
+   },
+   {
+    "name": "MINEDU · Biblioteca Escolar Digital",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Dame un término de ciencias y su sentido en palabras sencillas. Pide un párrafo que lo conserve y explique mediante una acción. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "🌳",
+   "🔎",
+   "📓"
+  ],
+  "icono": "🔎"
+ },
+ {
+  "id": "g05coe11",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Escritura para tomar decisiones",
+  "title": "Una carta de lectores que amplía una noticia",
+  "intro": "Una carta de lectores responde a un texto publicado y aporta un dato, una experiencia o una pregunta para quienes siguen el tema. Sirve para conversar con la comunidad que lee el medio.",
+  "sections": [
+   {
+    "title": "Un primer intento",
+    "text": "«El rincón lector me encanta. Hagan otra nota». El comentario expresa entusiasmo, pero quien reciba la carta no sabrá qué aspecto merece investigarse ni cómo se relaciona con el artículo."
+   },
+   {
+    "title": "Carta revisada",
+    "text": "«Señora editora del periódico escolar, leí la nota sobre los préstamos del recreo. En nuestro turno, la fila empieza cuando termina el taller de arte y quedan pocos minutos. ¿Podrían investigar si también se prestan libros al inicio de la tarde? Equipo de quinto»."
+   }
+  ],
+  "problem": "¿Qué mejora consigue la observación sobre el taller de arte?",
+  "steps": [
+   "Señala qué experiencia del equipo se relaciona con la nota.",
+   "Explica por qué les interesa conocer otros horarios.",
+   "Prepara una pregunta concreta para una próxima publicación."
+  ],
+  "answer": "El horario del taller da una razón para la consulta. La carta abre un tema que el periódico puede investigar.",
+  "quiz": {
+   "q": "¿Qué inicio sitúa mejor una carta que responde a una publicación?",
+   "options": [
+    "Espero conocer el colegio algún día.",
+    "Leí su nota del lunes sobre el recreo compartido.",
+    "Hay muchas cosas que me interesan."
+   ],
+   "correct": 1,
+   "explanation": "La publicación queda identificada por el asunto y el momento en que apareció."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "«Señora editora, leí su nota sobre el patio». ¿Qué palabra identifica el cargo de la destinataria?",
+    "answers": [
+     "editora"
+    ],
+    "explanation": "La palabra «editora» señala a quién se dirige la carta.",
+    "hint": "Busca la ocupación mencionada en el saludo."
+   },
+   {
+    "q": "Una carta comenta que la nota sobre el biohuerto solo describe la siembra. ¿Qué pregunta amplía el tema?",
+    "options": [
+     "¿Qué cambios observaron después de un mes?",
+     "¿Cuál es el título de la nota que ya leímos?",
+     "¿Qué día se publicará el torneo de ajedrez?"
+    ],
+    "correct": 0,
+    "explanation": "La pregunta sobre cambios sigue el proceso que la publicación dejó al inicio.",
+    "type": "choice",
+    "hint": "Busca un momento posterior de la misma experiencia."
+   }
+  ],
+  "research": "Inventa un artículo sobre una cancha compartida. Escribe una carta que identifique la nota y proponga una pregunta que haya quedado abierta. Trabaja sin enviarla.",
+  "diagram": {
+   "title": "Converso con el periódico",
+   "items": [
+    {
+     "label": "Artículo",
+     "detail": "Identifico la nota."
+    },
+    {
+     "label": "Aporte",
+     "detail": "Agrego otra mirada."
+    },
+    {
+     "label": "Cierre",
+     "detail": "Planteo una pregunta."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "MINEDU · Participación democrática en las escuelas (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1405171-minedu-juramenta-a-49-lideres-estudiantiles-de-lima-metropolitana-para-fortalecer-la-participacion-democratica-en-las-escuelas"
+   },
+   {
+    "name": "MINEDU · Recursos de la Biblioteca Escolar Digital (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1422581-biblioteca-escolar-digital-del-minedu-ofrece-recursos-educativos-a-5-millones-de-estudiantes"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Crea una noticia escolar ficticia de dos oraciones y ayúdame a convertir una impresión en una carta de lectores. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "📰",
+   "💭",
+   "✉️"
+  ],
+  "icono": "💭"
+ },
+ {
+  "id": "g05coe12",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Escritura para tomar decisiones",
+  "title": "Una columna de opinión que escucha una objeción",
+  "intro": "En una columna de opinión defendemos una propuesta con razones. Una objeción señala una dificultad. Responderla con respeto permite mejorar la propuesta original.",
+  "sections": [
+   {
+    "title": "Un borrador que cierra la discusión",
+    "text": "«Debemos leer en el patio. Quien se oponga está mal». El escrito no explica el beneficio y deja sin atender a quienes necesitan silencio para leer."
+   },
+   {
+    "title": "Columna revisada",
+    "text": "«Propongo abrir un rincón de lectura en el patio para quienes prefieren leer al aire libre. Es cierto que los juegos producen ruido. Podemos ensayar una semana en la zona tranquila y preguntar después si fue posible concentrarse»."
+   }
+  ],
+  "problem": "¿Cómo revisamos la columna si el rincón elegido queda junto a la cancha?",
+  "steps": [
+   "Aceptamos que la ubicación puede mantener el ruido.",
+   "Precisamos una alternativa y el momento de probarla.",
+   "Conservamos una manera de saber si funcionó."
+  ],
+  "answer": "«Probemos el espacio junto al jardín, lejos de la cancha. Al final de la semana recojamos opiniones sobre la concentración».",
+  "quiz": {
+   "q": "La propuesta es prestar juegos de mesa. Alguien teme que se pierdan fichas. ¿Qué responde a esa dificultad?",
+   "options": [
+    "Expliquemos que jugar resulta entretenido.",
+    "Contemos las piezas al entregar y devolver cada juego.",
+    "Compremos más tableros del mismo color."
+   ],
+   "correct": 1,
+   "explanation": "Contar al inicio y al cierre permite detectar piezas faltantes y organizar su cuidado."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "En una discusión, una dificultad que se plantea contra una propuesta, ¿es objeción o conclusión?",
+    "answers": [
+     "objeción",
+     "una objeción"
+    ],
+    "explanation": "La objeción presenta un problema que la propuesta debe considerar.",
+    "hint": "Busca la palabra que nombra un reparo."
+   },
+   {
+    "q": "¿Qué frase reconoce una preocupación sin descalificar a quien la expresa?",
+    "options": [
+     "Entiendo que falte espacio. Probemos primero con una mesa.",
+     "Solo alguien distraído pensaría eso.",
+     "La mayoría ya eligió y sobra escuchar razones."
+    ],
+    "correct": 0,
+    "explanation": "Reconocer la limitación y reducir la prueba responde al problema de espacio.",
+    "type": "choice",
+    "hint": "Busca respeto y una acción relacionada con la dificultad."
+   }
+  ],
+  "research": "Elige una propuesta para mejorar un recreo ficticio. Escribe una razón, una dificultad legítima y una respuesta que se pueda probar.",
+  "diagram": {
+   "title": "Una propuesta discutida",
+   "items": [
+    {
+     "label": "Idea",
+     "detail": "Leer en el patio."
+    },
+    {
+     "label": "Dificultad",
+     "detail": "Hay mucho ruido."
+    },
+    {
+     "label": "Respuesta",
+     "detail": "Probar una zona tranquila."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "MINEDU · Participación democrática en las escuelas (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1405171-minedu-juramenta-a-49-lideres-estudiantiles-de-lima-metropolitana-para-fortalecer-la-participacion-democratica-en-las-escuelas"
+   },
+   {
+    "name": "MINEDU · Propuestas de brigadistas escolares (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1465724-estudiantes-al-frente-cerca-de-mil-escolares-proponen-acciones-de-prevencion-frente-al-fenomeno-el-nino"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Expón una objeción razonable a mi propuesta escolar. Espera mi respuesta y ayúdame a convertirla en una mejora concreta. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "💡",
+   "💬",
+   "🌳"
+  ],
+  "icono": "💬"
+ },
+ {
+  "id": "g05coe13",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Escritura para tomar decisiones",
+  "title": "Una propuesta con recursos y límites reales",
+  "intro": "Una propuesta es viable cuando puede realizarse con los recursos y el tiempo disponibles. Al escribirla, conviene unir el pedido, el cálculo y la utilidad que tendrá.",
+  "sections": [
+   {
+    "title": "Un fondo imaginario",
+    "text": "El club de lectura dispone de S/ 20 para ordenar cuatro colecciones. Cada carpeta cuesta S/ 4. El borrador pide seis carpetas «por si acaso». Esa cantidad requiere S/ 24 y aún no se explica el uso de las dos adicionales."
+   },
+   {
+    "title": "Propuesta ajustada",
+    "text": "«Solicitamos cuatro carpetas, una para cada colección. A cuatro soles por unidad, gastaremos S/ 16 del fondo de S/ 20. Las identificaremos por tema para encontrar los relatos sin mezclar las series»."
+   }
+  ],
+  "problem": "¿Por qué conviene añadir cuánto quedará del fondo?",
+  "steps": [
+   "Comprobamos qué compra propone el texto.",
+   "Calculamos 20 − 16 = 4 soles disponibles.",
+   "Explicamos cómo el saldo permite revisar el límite del proyecto."
+  ],
+  "answer": "«Quedarán S/ 4 sin usar». La frase permite comprobar que el gasto cabe en el fondo y que cubre las cuatro colecciones.",
+  "quiz": {
+   "q": "Con un fondo de S/ 18 se requieren tres cajas. ¿Qué propuesta cubre la necesidad sin exceder el fondo?",
+   "options": [
+    "Tres cajas de S/ 5 para separar tres grupos de cuentos.",
+    "Dos cajas de S/ 8 para tres grupos que exigen caja propia.",
+    "Cuatro cajas de S/ 5 para tener una de reserva."
+   ],
+   "correct": 0,
+   "explanation": "Tres cajas cuestan 15 soles y cubren los tres grupos. Las otras propuestas superan el límite o dejan un grupo sin caja."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "El fondo es de 25 soles. Se compran tres carpetas ficticias de 6 soles cada una. ¿Cuántos soles quedarían?",
+    "answers": [
+     "7"
+    ],
+    "explanation": "El gasto es 3 × 6 = 18 y el saldo es 25 − 18 = 7 soles.",
+    "hint": "Resta del fondo el costo de las tres carpetas juntas."
+   },
+   {
+    "q": "El texto ya dice «Seis sobres cuestan S/ 12». ¿Qué frase añade la utilidad del gasto?",
+    "options": [
+     "Cada sobre guardará una colección distinta de tarjetas.",
+     "Los sobres cuestan doce soles en total.",
+     "El precio conjunto es de S/ 12."
+    ],
+    "correct": 0,
+    "explanation": "La finalidad de organizar colecciones explica por qué conviene la compra.",
+    "type": "choice",
+    "hint": "Evita repetir el monto con otras palabras."
+   }
+  ],
+  "research": "Imagina un fondo de S/ 30. Redacta dos propuestas para organizar dibujos y elige una con un criterio de costo y otro de utilidad. Evita compras reales.",
+  "diagram": {
+   "title": "La prueba de viabilidad",
+   "items": [
+    {
+     "label": "Recursos",
+     "detail": "Hasta veinte soles."
+    },
+    {
+     "label": "Costo",
+     "detail": "Cuatro carpetas de S/ 4."
+    },
+    {
+     "label": "Resultado",
+     "detail": "Ordenar cuatro colecciones."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "Indecopi · Creatividad estudiantil en Ilo (2026)",
+    "url": "https://www.gob.pe/institucion/indecopi/noticias/1441510-el-indecopi-promueve-la-creatividad-y-la-innovacion-entre-estudiantes-de-ilo-en-moquegua"
+   },
+   {
+    "name": "MINEDU · Participación democrática en las escuelas (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1405171-minedu-juramenta-a-49-lideres-estudiantiles-de-lima-metropolitana-para-fortalecer-la-participacion-democratica-en-las-escuelas"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Dame una lista breve de precios inventados y un límite de gasto. Guíame a defender una compra ficticia con cantidad, utilidad y costo. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "💰",
+   "🧾",
+   "📚"
+  ],
+  "icono": "🧾"
+ },
+ {
+  "id": "g05coe14",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Escritura para tomar decisiones",
+  "title": "El acuerdo que también prevé una excepción",
+  "intro": "Al redactar normas para compartir un recurso hay que explicar qué sucede normalmente y cómo se atenderán casos especiales. Una excepción bien acotada conserva el propósito de la norma.",
+  "sections": [
+   {
+    "title": "Un acuerdo incompleto",
+    "text": "«Cada equipo tendrá quince minutos y nadie podrá recibir apoyo». El objetivo era que todos accedieran a los juegos. Impedir apoyos dejaría fuera a algunas personas."
+   },
+   {
+    "title": "Versión revisada",
+    "text": "«Cada equipo recibe un juego durante quince minutos. Si necesita adaptar los materiales o recibir una explicación accesible, puede solicitar apoyo docente antes de iniciar el turno. El conteo empieza cuando el juego está preparado»."
+   }
+  ],
+  "problem": "Un equipo emplea cinco minutos en preparar tarjetas de mayor tamaño. ¿Cómo aclaramos cuándo empieza su turno de juego?",
+  "steps": [
+   "Separamos preparación y tiempo efectivo de juego.",
+   "Identificamos una señal observable de que todo está listo.",
+   "Incluimos la misma señal para iniciar cada turno."
+  ],
+  "answer": "«Cuando el equipo confirme que las tarjetas están listas, comenzarán los quince minutos de juego». La preparación queda fuera del conteo.",
+  "quiz": {
+   "q": "Un taller quiere dar diez minutos efectivos de dibujo a cada equipo. ¿Qué redacción lo aclara?",
+   "options": [
+    "Cada equipo tendrá un rato para dibujar.",
+    "Los diez minutos incluyen cualquier espera por materiales.",
+    "Los diez minutos comienzan cuando los materiales están listos."
+   ],
+   "correct": 2,
+   "explanation": "El inicio queda unido a una condición que permite usar realmente el tiempo."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "«El turno comienza al recibir el tablero». ¿Qué objeto señala aquí el comienzo del turno?",
+    "answers": [
+     "tablero",
+     "el tablero"
+    ],
+    "explanation": "La recepción del tablero indica que el equipo ya puede comenzar.",
+    "hint": "Busca el objeto que debe entregarse."
+   },
+   {
+    "q": "Una norma permite pedir apoyo. ¿Qué frase facilita solicitarlo con privacidad?",
+    "options": [
+     "El equipo votará si merece recibir apoyo.",
+     "Quien necesite ayuda explicará su situación en el mural.",
+     "Se puede conversar en privado con la docente antes de iniciar."
+    ],
+    "correct": 2,
+    "explanation": "Una conversación privada permite acordar el apoyo sin difundir información personal.",
+    "type": "choice",
+    "hint": "Considera quién necesita conocer la solicitud."
+   }
+  ],
+  "research": "Escribe un acuerdo para compartir un material de lectura. Añade una forma de pedir apoyo sin obligar a explicar circunstancias privadas al grupo.",
+  "diagram": {
+   "title": "Una norma aplicable",
+   "items": [
+    {
+     "label": "Uso",
+     "detail": "Un juego por equipo."
+    },
+    {
+     "label": "Plazo",
+     "detail": "Quince minutos."
+    },
+    {
+     "label": "Apoyo",
+     "detail": "Acordar una adaptación."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "MINEDU · Participación democrática en las escuelas (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1405171-minedu-juramenta-a-49-lideres-estudiantiles-de-lima-metropolitana-para-fortalecer-la-participacion-democratica-en-las-escuelas"
+   },
+   {
+    "name": "MINEDU · Estudiantes de Huancavelica e inclusión educativa (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1422170-estudiantes-del-coar-huancavelica-desarrollan-proyecto-que-fortalece-la-educacion-inclusiva-en-su-comunidad"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Inventa una norma escolar que excluya por accidente. Pide revisar el comienzo del turno y la manera de ofrecer una adaptación. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "🎲",
+   "⏱️",
+   "🤝"
+  ],
+  "icono": "⏱️"
+ },
+ {
+  "id": "g05coe15",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Escritura para tomar decisiones",
+  "title": "Preguntas frecuentes que resuelven dudas concretas",
+  "intro": "Una página de preguntas frecuentes agrupa las dudas que aparecen una y otra vez. Cada pregunta debe tratar un asunto y su respuesta debe empezar por la información que se busca.",
+  "sections": [
+   {
+    "title": "Una página poco útil",
+    "text": "La biblioteca ficticia de quinto escribe «¿Cómo funciona todo? Atendemos con mucho gusto y ofrecemos varios servicios». Quien quiere saber si puede llevarse un diccionario sigue sin respuesta."
+   },
+   {
+    "title": "Preguntas revisadas",
+    "text": "«¿Por cuánto tiempo se prestan los cuentos? Por siete días. ¿Puedo llevarme un diccionario? Los diccionarios se consultan únicamente en la sala. ¿Dónde devuelvo un cuento? En la mesa de préstamos»."
+   }
+  ],
+  "problem": "¿Cómo transformamos «¿Cuánto dura y dónde se devuelve?» en preguntas fáciles de encontrar?",
+  "steps": [
+   "Distinguimos dos asuntos, el plazo y el lugar.",
+   "Nombramos el objeto del préstamo en ambas preguntas.",
+   "Ponemos junto a cada pregunta solo su respuesta."
+  ],
+  "answer": "«¿Cuánto dura el préstamo de un cuento? Siete días. ¿Dónde se devuelve el cuento? En la mesa de préstamos».",
+  "quiz": {
+   "q": "¿Qué respuesta atiende directamente «¿Dónde se inscriben los equipos?»?",
+   "options": [
+    "Desde el lunes por la mañana.",
+    "Hasta el viernes al mediodía.",
+    "En la mesa de la entrada."
+   ],
+   "correct": 2,
+   "explanation": "La palabra «dónde» pide un lugar. Las demás opciones dan información de tiempo."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una entrada pregunta por el plazo de entrega y el lugar de devolución. Si cada pregunta trata solo un asunto, ¿cuántas preguntas se necesitan?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "El plazo y el lugar son asuntos distintos. Cada uno necesita su propia pregunta.",
+    "hint": "Cuenta los tipos de dato solicitados."
+   },
+   {
+    "q": "Los relatos se prestan y las enciclopedias se consultan en sala. ¿Qué redacción evita generalizar?",
+    "options": [
+     "Los relatos salen en préstamo. Las enciclopedias se leen en sala.",
+     "Toda la colección debe permanecer en sala.",
+     "Todas las obras salen en préstamo."
+    ],
+    "correct": 0,
+    "explanation": "La redacción que distingue ambos tipos de obra conserva la excepción.",
+    "type": "choice",
+    "hint": "Revisa si la respuesta incluye las dos condiciones."
+   }
+  ],
+  "research": "Crea tres preguntas frecuentes de una exposición ficticia. Intercambia la hoja con alguien que solo quiera conocer el horario. Comprueba si encuentra el dato sin leer todo.",
+  "diagram": {
+   "title": "Consulta rápida",
+   "items": [
+    {
+     "label": "Duda",
+     "detail": "Plazo de préstamo."
+    },
+    {
+     "label": "Respuesta",
+     "detail": "Siete días."
+    },
+    {
+     "label": "Excepción",
+     "detail": "Obras de consulta en sala."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "MINEDU · Recursos de la Biblioteca Escolar Digital (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1422581-biblioteca-escolar-digital-del-minedu-ofrece-recursos-educativos-a-5-millones-de-estudiantes"
+   },
+   {
+    "name": "MINEDU · Biblioteca Escolar Digital",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Inventa un reglamento corto de biblioteca. Ayúdame a convertirlo en tres preguntas y respuestas independientes. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "❓",
+   "📅",
+   "🗂️"
+  ],
+  "icono": "📅"
+ },
+ {
+  "id": "g05coe16",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Taller de creación literaria",
+  "title": "La crónica de un día a través de un objeto",
+  "intro": "Una crónica reconstruye hechos en el tiempo y les da una mirada particular. Seguir un objeto que aparece en distintos momentos puede unir las escenas sin convertir el texto en una lista de horarios.",
+  "sections": [
+   {
+    "title": "Un caso para practicar",
+    "text": "En una feria escolar imaginaria de Puno se anotaron tres observaciones. A las ocho la banca estaba vacía. Al mediodía había lectores. Al cierre quedó un señalador. «Fue una feria muy divertida» borra todos esos cambios."
+   },
+   {
+    "title": "Crónica de la banca",
+    "text": "«A las ocho, la banca de la entrada estaba vacía. Al mediodía apenas quedaba sitio entre los lectores y sus libros abiertos. Cuando cerró la feria, volví a pasar. Sobre la madera había quedado un señalador». En una crónica real comprobaríamos cada detalle."
+   }
+  ],
+  "problem": "¿Qué detalle final permite recuperar el inicio sin repetir «la banca estaba vacía»?",
+  "steps": [
+   "Elegimos el lugar común de las tres observaciones.",
+   "Comprobamos cuál es el único objeto que permanece al cierre.",
+   "Mostramos lo que cambió en ese lugar a lo largo del día."
+  ],
+  "answer": "El señalador sobre la banca deja una huella de los lectores que pasaron por allí.",
+  "quiz": {
+   "q": "Una crónica sigue un árbol durante una feria. ¿Qué cierre retoma ese hilo?",
+   "options": [
+    "Las ferias son una actividad interesante.",
+    "El próximo año habrá otras asignaturas.",
+    "Al terminar, retiraron del árbol la última cinta."
+   ],
+   "correct": 2,
+   "explanation": "La cinta retirada muestra el final a través del mismo árbol que organiza el relato."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "Una crónica vuelve a una mesa antes, durante y después de una muestra. ¿Qué objeto enlaza los tres momentos?",
+    "answers": [
+     "mesa",
+     "la mesa"
+    ],
+    "explanation": "El regreso al mismo objeto permite reconocer cambios en el tiempo.",
+    "hint": "Busca el objeto que se observa varias veces."
+   },
+   {
+    "q": "En una crónica de hechos reales faltan datos de la tarde. ¿Cómo revisar ese tramo?",
+    "options": [
+     "Inventar un diálogo y presentarlo como escuchado.",
+     "Consultar otros registros o dejar claro qué parte se observó.",
+     "Completar las cifras con cantidades imaginadas."
+    ],
+    "correct": 1,
+    "explanation": "Las escenas que se presentan como ocurridas requieren observaciones o registros que las respalden.",
+    "type": "choice",
+    "hint": "Distingue la crónica real del relato de ficción."
+   }
+  ],
+  "research": "Observa un objeto del aula en tres momentos sin registrar información de personas. Escribe una crónica breve con detalles que hayas comprobado.",
+  "diagram": {
+   "title": "Un hilo para la crónica",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "Una banca vacía."
+    },
+    {
+     "label": "Encuentro",
+     "detail": "Se llena de lectores."
+    },
+    {
+     "label": "Cierre",
+     "detail": "Queda un señalador."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "Casa de la Literatura Peruana",
+    "url": "https://www.casadelaliteratura.gob.pe/"
+   },
+   {
+    "name": "Biblioteca Nacional del Perú · Colecciones digitales",
+    "url": "https://bibliotecadigital.bnp.gob.pe/"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Ofrece tres observaciones ficticias de una mesa durante una feria. Pídeme convertirlas en una crónica unida por la mesa. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "🌅",
+   "📚",
+   "🌇"
+  ],
+  "icono": "📚"
+ },
+ {
+  "id": "g05coe17",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Taller de creación literaria",
+  "title": "Una acotación convierte una idea en acción",
+  "intro": "En un guion teatral, el parlamento es lo que dice el personaje. Una acotación da indicaciones de movimiento, tono o entrada. Puede mostrar una duda mediante un gesto representable.",
+  "sections": [
+   {
+    "title": "Antes del ensayo",
+    "text": "El borrador dice «Vera siente que quizá no sea el momento». Quien interpreta a Vera necesita una acción que el público pueda ver. El equipo decide usar una carta y un gesto interrumpido."
+   },
+   {
+    "title": "Escena revisada",
+    "text": "«Vera (extiende la carta y la recoge antes de entregarla). Mañana se la doy. Leo (se detiene junto a la puerta). ¿Quieres que espere?». Las indicaciones entre paréntesis ayudan a interpretar las palabras."
+   }
+  ],
+  "problem": "¿Cómo adaptar «Leo comprende que algo anda mal» para que pueda actuarse sin explicarlo al público?",
+  "steps": [
+   "Elegimos una señal visible que Leo pueda notar.",
+   "Escribimos una acción breve que responda a esa señal.",
+   "Leemos solo los parlamentos y representamos las acotaciones."
+  ],
+  "answer": "«Leo (mira la carta doblada y vuelve sobre sus pasos). Puedo quedarme un rato». El movimiento hace visible el cambio de decisión.",
+  "quiz": {
+   "q": "¿Qué acotación ofrece una acción visible para mostrar indecisión?",
+   "options": [
+    "Considera muchas alternativas futuras.",
+    "Tiene sentimientos difíciles de explicar.",
+    "Da un paso adelante y vuelve al mismo sitio."
+   ],
+   "correct": 2,
+   "explanation": "El avance interrumpido puede representarse ante el público sin narrar pensamientos."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "En una obra teatral, ¿cómo se llama la indicación de gesto entre paréntesis, acotación o parlamento?",
+    "answers": [
+     "acotación",
+     "una acotación"
+    ],
+    "explanation": "La acotación orienta la puesta en escena. El parlamento contiene las palabras del personaje.",
+    "hint": "Busca el término que indica cómo actuar."
+   },
+   {
+    "q": "En «Rita (baja la voz). Encontré la llave», ¿qué se pronuncia ante el público según este guion?",
+    "options": [
+     "Rita baja la voz.",
+     "Encontré la llave.",
+     "Baja la voz."
+    ],
+    "correct": 1,
+    "explanation": "La indicación guía la forma de hablar. El público escucha lo que Rita dice sobre la llave.",
+    "type": "choice",
+    "hint": "Separa el nombre, la indicación y las palabras del personaje."
+   }
+  ],
+  "research": "Escribe una escena con dos personajes y dos acotaciones. Prueba con figuras de papel si se entiende la acción sin leer las indicaciones en voz alta.",
+  "diagram": {
+   "title": "Escritura para el escenario",
+   "items": [
+    {
+     "label": "Personaje",
+     "detail": "Vera."
+    },
+    {
+     "label": "Acotación",
+     "detail": "Dobla la carta."
+    },
+    {
+     "label": "Parlamento",
+     "detail": "«Mañana se la doy»."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "Casa de la Literatura Peruana",
+    "url": "https://www.casadelaliteratura.gob.pe/"
+   },
+   {
+    "name": "MINEDU · Biblioteca Escolar Digital",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Dame una emoción y una escena teatral breve. Pídeme convertir la emoción en una acotación que se pueda representar. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "🎭",
+   "📜",
+   "💬"
+  ],
+  "icono": "📜"
+ },
+ {
+  "id": "g05coe18",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Taller de creación literaria",
+  "title": "El lector sabe algo que el personaje ignora",
+  "intro": "Podemos crear expectativa al dejar que el lector conozca un detalle mientras el personaje todavía lo ignora. El interés está en descubrir cuándo advertirá el problema.",
+  "sections": [
+   {
+    "title": "Borrador sin espera",
+    "text": "«Mateo perdió la llave, lo notó y la encontró». Las tres acciones ocurren de golpe. Para introducir una espera, mostramos primero la caída y dejamos que Mateo continúe su recorrido."
+   },
+   {
+    "title": "Relato revisado",
+    "text": "«La llave resbaló del bolsillo y quedó sobre el asiento del bus. Mateo bajó, cruzó la plaza y saludó al portero del colegio. Frente al armario de los instrumentos, metió la mano en el bolsillo». La llave queda a la vista del lector desde el comienzo."
+   }
+  ],
+  "problem": "¿Qué se pierde si insertamos «Mateo vio caer la llave y la recogió» justo después de la primera oración?",
+  "steps": [
+   "El lector ya sabe dónde está la llave.",
+   "Si Mateo la recupera de inmediato, también sabe que la tiene.",
+   "Dejamos la reacción para el instante en que intenta abrir el armario."
+  ],
+  "answer": "La espera depende de que Mateo todavía ignore la caída. Recuperarla al principio elimina esa dificultad.",
+  "quiz": {
+   "q": "El lector vio que la invitación cayó bajo la mesa y Ana todavía lo ignora. ¿Qué oración mantiene esa diferencia?",
+   "options": [
+    "Ana revisó por segunda vez su mochila.",
+    "Ana recogió la invitación del suelo.",
+    "Ana miró bajo la mesa y leyó la tarjeta."
+   ],
+   "correct": 0,
+   "explanation": "Revisar la mochila prolonga la búsqueda sin revelar a Ana la ubicación que conoce el lector."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "«La pelota se detuvo detrás del banco. Joel, que no lo vio, buscó en el patio». ¿Quién sabe primero dónde quedó, Joel o el lector?",
+    "answers": [
+     "lector",
+     "el lector"
+    ],
+    "explanation": "La primera frase informa a quien lee. Joel continúa buscando en otro lugar.",
+    "hint": "Observa a quién llega la primera información."
+   },
+   {
+    "q": "Si quieres que personaje y lector descubran juntos el contenido de un sobre, ¿qué conviene hacer?",
+    "options": [
+     "Mostrar el mensaje al lector dos páginas antes.",
+     "Explicar el contenido en el título.",
+     "Revelar el mensaje cuando el personaje abra el sobre."
+    ],
+    "correct": 2,
+    "explanation": "La revelación simultánea requiere reservar la información hasta la apertura.",
+    "type": "choice",
+    "hint": "Elige el momento en que los dos pueden enterarse."
+   }
+  ],
+  "research": "Cuenta cómo una tarjeta queda en un libro sin que su dueño lo note. Intercala dos acciones antes de que el personaje la busque. Pregunta cuándo empieza la inquietud.",
+  "diagram": {
+   "title": "Dos niveles de información",
+   "items": [
+    {
+     "label": "Pista",
+     "detail": "Cae la llave."
+    },
+    {
+     "label": "Personaje",
+     "detail": "Camina hacia la puerta."
+    },
+    {
+     "label": "Lector",
+     "detail": "Anticipa la dificultad."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "Casa de la Literatura Peruana",
+    "url": "https://www.casadelaliteratura.gob.pe/"
+   },
+   {
+    "name": "MINEDU · Biblioteca Escolar Digital",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Inventa una diferencia entre lo que sabe un lector y lo que sabe un personaje. Pide dos acciones para sostener la espera. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "🔑",
+   "🚪",
+   "📖"
+  ],
+  "icono": "🚪"
+ },
+ {
+  "id": "g05coe19",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Taller de creación literaria",
+  "title": "Un paisaje que actúa sin hablar",
+  "intro": "Una personificación atribuye a algo no humano una acción, intención o sentimiento propio de las personas. En una descripción literaria puede dar carácter a todo el paisaje.",
+  "sections": [
+   {
+    "title": "Una mirada desde la ventana",
+    "text": "El borrador «Había neblina. Se veían pocos techos» comunica el estado del lugar. La autora quiere mostrarlo como un juego de escondidas y elige acciones que sugieren intención."
+   },
+   {
+    "title": "Un mismo juego",
+    "text": "«La neblina escondió los techos de Chachapoyas. Me dejó ver una esquina roja y, cuando fui a señalarla, volvió a taparla. Parecía esperar que yo contara hasta diez». La escena es imaginaria."
+   }
+  ],
+  "problem": "¿Qué cambiaría si la autora quisiera transmitir un gesto de cuidado en lugar de un juego?",
+  "steps": [
+   "Conservamos el pueblo y la neblina.",
+   "Cambiamos la acción de esconder por otra asociada al cuidado.",
+   "Revisamos que las imágenes siguientes mantengan el mismo ánimo."
+  ],
+  "answer": "«La neblina arropó los techos y se quedó de guardia hasta que amaneció». Las dos acciones presentan a la neblina como cuidadora.",
+  "quiz": {
+   "q": "¿Qué frase presenta al río como un anfitrión?",
+   "options": [
+    "El río dio la bienvenida a los viajeros.",
+    "El río tenía dos curvas anchas.",
+    "El río medía varios metros de ancho."
+   ],
+   "correct": 0,
+   "explanation": "Dar la bienvenida es un gesto humano de acogida atribuido al río."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "«El cerro vigiló el sueño de las casas». ¿Qué elemento del paisaje actúa como guardián?",
+    "answers": [
+     "cerro",
+     "el cerro"
+    ],
+    "explanation": "Vigilar es la acción atribuida al cerro.",
+    "hint": "Busca quién realiza la acción de vigilar."
+   },
+   {
+    "q": "La brisa parece traviesa en el inicio. ¿Qué frase conserva esa intención?",
+    "options": [
+     "La brisa fue medida al mediodía.",
+     "Su velocidad quedó anotada en el registro.",
+     "Me despeinó justo cuando terminaba de peinarme."
+    ],
+    "correct": 2,
+    "explanation": "La acción inoportuna refuerza el juego de la brisa traviesa.",
+    "type": "choice",
+    "hint": "Elige el gesto que parezca una pequeña broma."
+   }
+  ],
+  "research": "Escribe dos versiones de un paisaje con viento. En una imagina que lo ordena todo y en otra que juega con las hojas. Compara los verbos elegidos.",
+  "diagram": {
+   "title": "La escena cambia de ánimo",
+   "items": [
+    {
+     "label": "Elemento",
+     "detail": "Neblina."
+    },
+    {
+     "label": "Acción humana",
+     "detail": "Esconde los techos."
+    },
+    {
+     "label": "Efecto",
+     "detail": "El pueblo parece jugar."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "Casa de la Literatura Peruana",
+    "url": "https://www.casadelaliteratura.gob.pe/"
+   },
+   {
+    "name": "MINEDU · Biblioteca Escolar Digital",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Dame un paisaje peruano imaginario. Pídeme darle dos intenciones humanas diferentes sin hacer que hable. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "🌫️",
+   "🤲",
+   "🏘️"
+  ],
+  "icono": "🤲"
+ },
+ {
+  "id": "g05coe20",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Taller de creación literaria",
+  "title": "La pausa en un poema de verso libre",
+  "intro": "En el verso libre podemos decidir dónde termina cada línea sin mantener siempre la misma medida o rima. Un corte de verso puede sugerir una pausa o destacar una palabra.",
+  "sections": [
+   {
+    "title": "Dos lecturas de una escena",
+    "text": "El borrador en una sola línea dice «La gota cae sobre una hoja diminuta». La autora quiere prolongar el instante de la caída. En el modelo, cada barra representa un cambio de línea."
+   },
+   {
+    "title": "Poema revisado",
+    "text": "«Desde el alero / la gota cae / y cae / hasta la pequeña palma / de una hoja». La repetición alarga el recorrido. La última línea revela qué sostiene la gota."
+   }
+  ],
+  "problem": "¿Qué ocurre si dejamos «de una hoja» en una línea independiente?",
+  "steps": [
+   "Leemos hasta «la pequeña palma» e imaginamos qué podría ser.",
+   "Hacemos una pausa breve antes del último verso.",
+   "Leemos la frase completa y comparamos la imagen con la que habíamos anticipado."
+  ],
+  "answer": "El corte permite imaginar una mano antes de descubrir la hoja. Ese efecto puede guiar la decisión de mantener el último verso separado.",
+  "quiz": {
+   "q": "El poema quiere destacar la última palabra «silencio» con un verso propio. Si la barra marca un salto de línea, ¿qué versión lo consigue?",
+   "options": [
+    "La / plaza guarda silencio",
+    "La plaza / guarda silencio",
+    "La plaza guarda / silencio"
+   ],
+   "correct": 2,
+   "explanation": "La palabra queda aislada cuando el salto se coloca justo antes de ella."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En «Cae / una semilla / sobre la arena», cada barra abre una línea nueva. ¿Cuántos versos hay?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "Las dos barras separan tres grupos de palabras y, por tanto, tres versos.",
+    "hint": "Cuenta también el grupo que va antes de la primera barra."
+   },
+   {
+    "q": "¿Qué prueba ayuda a elegir entre dos divisiones de un mismo poema en versos?",
+    "options": [
+     "Contar solo las letras del título.",
+     "Leer ambas versiones y comparar dónde sentimos la pausa.",
+     "Cambiar el tema antes de comparar."
+    ],
+    "correct": 1,
+    "explanation": "Conservar las palabras y variar los cortes permite escuchar el efecto de cada distribución.",
+    "type": "choice",
+    "hint": "Modifica un solo aspecto para apreciar su efecto."
+   }
+  ],
+  "research": "Escribe un poema breve sobre una semilla que cae. Cambia dos cortes de verso sin alterar las palabras. Lee ambas versiones y justifica cuál transmite mejor la espera.",
+  "diagram": {
+   "title": "Una espera en la página",
+   "items": [
+    {
+     "label": "Escena",
+     "detail": "Cae una gota."
+    },
+    {
+     "label": "Pausa",
+     "detail": "Se interrumpe el verso."
+    },
+    {
+     "label": "Revelación",
+     "detail": "Una hoja la recibe."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "Casa de la Literatura Peruana",
+    "url": "https://www.casadelaliteratura.gob.pe/"
+   },
+   {
+    "name": "MINEDU · Biblioteca Escolar Digital",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Propón una imagen cotidiana, sin citar canciones ni poemas. Pídeme distribuir mis propias palabras en versos y ensayar dos pausas. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "🌧️",
+   "⏸️",
+   "🌱"
+  ],
+  "icono": "⏸️"
+ },
+ {
+  "id": "g05coe21",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Editar para distintos formatos",
+  "title": "Un guion para escuchar sin mirar la página",
+  "intro": "Una audioguía es un texto preparado para escucharse mientras se recorre una muestra. Algunas indicaciones escritas dependen de flechas o colores. Al adaptarlas, conviene nombrar los objetos y dar referencias comprensibles al oído.",
+  "sections": [
+   {
+    "title": "Un guion que depende del cartel",
+    "text": "«Mira aquí. Esta es la más alta». En la hoja una flecha señala la pieza central de una muestra imaginaria. Quien escucha el audio sin ver la hoja desconoce de qué objeto se habla."
+   },
+   {
+    "title": "Guion revisado",
+    "text": "«En la primera mesa hay tres vasijas de arcilla. La del centro es la más alta. Tiene el cuello largo y dos asas curvas». La voz presenta el grupo, ubica la pieza y destaca sus rasgos."
+   }
+  ],
+  "problem": "¿Cómo corregimos «La de la flecha roja tiene dos asas» para una visita sin cartel?",
+  "steps": [
+   "Identificamos qué vasija recibe la flecha en el original.",
+   "Buscamos una referencia independiente del color y la flecha.",
+   "Leemos la frase a alguien que no tenga el cartel."
+  ],
+  "answer": "«La vasija central de la primera mesa tiene dos asas». La orientación se entiende al oír el nombre y la ubicación.",
+  "quiz": {
+   "q": "¿Qué frase se entiende sin ver las marcas de una lámina?",
+   "options": [
+    "La cesta del centro tiene un asa redonda.",
+    "Esta de aquí es la más pequeña.",
+    "La señalada en verde tiene un asa."
+   ],
+   "correct": 0,
+   "explanation": "El nombre y la ubicación permiten situar la cesta sin seguir una indicación visual del papel."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "«El tejido está entre dos canastas». ¿Qué objeto ocupa la posición central?",
+    "answers": [
+     "tejido",
+     "el tejido"
+    ],
+    "explanation": "La palabra «entre» ubica el tejido en medio de las dos canastas.",
+    "hint": "Identifica qué pieza se está ubicando."
+   },
+   {
+    "q": "¿Cómo compruebas si un guion se entiende sin la página original?",
+    "options": [
+     "Leerlo a alguien sin mostrar la hoja y pedirle ubicar la pieza.",
+     "Enseñar el cartel antes de leer cada frase.",
+     "Añadir una segunda flecha de color al dibujo."
+    ],
+    "correct": 0,
+    "explanation": "La prueba debe reproducir el uso previsto, que es escuchar sin depender del cartel.",
+    "type": "choice",
+    "hint": "Retira la ayuda que el oyente no tendrá."
+   }
+  ],
+  "research": "Dibuja una mesa imaginaria con tres piezas. Redacta un guion para describir una de ellas. Léelo sin mostrar el dibujo y comprueba si se reconoce la pieza.",
+  "diagram": {
+   "title": "De la página al oído",
+   "items": [
+    {
+     "label": "Audio",
+     "detail": "Sin ayuda de la flecha."
+    },
+    {
+     "label": "Objeto",
+     "detail": "Vasija central."
+    },
+    {
+     "label": "Guion",
+     "detail": "Describo su ubicación."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "MINEDU · Recursos y materiales accesibles para estudiantes (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1412983-el-minedu-atiende-a-estudiantes-con-sordoceguera-y-les-ofrece-apoyo-especializado-para-su-aprendizaje"
+   },
+   {
+    "name": "MINEDU · Estudiantes de Huancavelica e inclusión educativa (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1422170-estudiantes-del-coar-huancavelica-desarrollan-proyecto-que-fortalece-la-educacion-inclusiva-en-su-comunidad"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Describe una muestra inventada y un borrador que dependa de flechas. Invítame a escribir una guía que pueda entenderse de oído. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "🎧",
+   "🏺",
+   "📝"
+  ],
+  "icono": "🏺"
+ },
+ {
+  "id": "g05coe22",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Editar para distintos formatos",
+  "title": "Una encuesta que deja elegir de verdad",
+  "intro": "Una pregunta neutral permite opinar sin dar a entender qué respuesta sería la preferida de quien escribe. También debe permitir contestar por separado cuando se quieren conocer opiniones sobre dos asuntos.",
+  "sections": [
+   {
+    "title": "Dos problemas en una frase",
+    "text": "«¿Te encantaron los excelentes cuentos y juegos del festival?». El elogio orienta la respuesta. Además, alguien puede disfrutar los cuentos y sentirse incómodo con los juegos."
+   },
+   {
+    "title": "Encuesta revisada",
+    "text": "«¿Qué te parecieron los cuentos? ¿Qué te parecieron los juegos?». Cada pregunta ofrece las mismas alternativas, «Me gustaron», «Me parecieron regulares», «No me gustaron» y «No participé»."
+   }
+  ],
+  "problem": "¿Qué opción elige en la segunda pregunta una persona que escuchó cuentos y se retiró antes de los juegos?",
+  "steps": [
+   "Comprobamos que hay una pregunta independiente para los juegos.",
+   "Distinguimos una valoración negativa de la falta de experiencia.",
+   "Revisamos si las opciones permiten registrar esa diferencia."
+  ],
+  "answer": "Puede marcar «No participé». Así evitamos tomar la ausencia como una opinión desfavorable.",
+  "quiz": {
+   "q": "¿Qué pregunta permite opinar sin adelantar un elogio?",
+   "options": [
+    "¿Qué te pareció la lectura del viernes?",
+    "¿Cuánto disfrutaste de la maravillosa lectura?",
+    "¿Verdad que la lectura fue estupenda?"
+   ],
+   "correct": 0,
+   "explanation": "La pregunta sobre qué pareció la lectura deja abierta la valoración de quien responde."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "«¿Te gustó la magnífica exposición?». ¿Qué palabra introduce un elogio antes de la respuesta?",
+    "answers": [
+     "magnífica"
+    ],
+    "explanation": "«Magnífica» presenta la actividad como excelente antes de recoger la opinión.",
+    "hint": "Busca la palabra que valora la exposición."
+   },
+   {
+    "q": "¿Por qué separar una pregunta sobre el horario y la comodidad de las sillas?",
+    "options": [
+     "Las dos preguntas siempre tendrán igual respuesta.",
+     "El horario determina necesariamente la comodidad.",
+     "Una persona puede aprobar el horario y cuestionar las sillas."
+    ],
+    "correct": 2,
+    "explanation": "Separar las opiniones permite identificar qué aspecto se debe mejorar.",
+    "type": "choice",
+    "hint": "Imagina dos opiniones distintas sobre los dos aspectos."
+   }
+  ],
+  "research": "Escribe dos preguntas neutrales para evaluar una feria ficticia, sin pedir nombres. Prueba si alguien que asistió a una sola actividad encuentra qué responder.",
+  "diagram": {
+   "title": "Preguntas neutrales",
+   "items": [
+    {
+     "label": "Borrador",
+     "detail": "Sugiere una respuesta."
+    },
+    {
+     "label": "Cambio",
+     "detail": "Evito elogios previos."
+    },
+    {
+     "label": "Prueba",
+     "detail": "Incluyo alternativas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "MINEDU · Participación democrática en las escuelas (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1405171-minedu-juramenta-a-49-lideres-estudiantiles-de-lima-metropolitana-para-fortalecer-la-participacion-democratica-en-las-escuelas"
+   },
+   {
+    "name": "MINEDU · Propuestas de brigadistas escolares (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1465724-estudiantes-al-frente-cerca-de-mil-escolares-proponen-acciones-de-prevencion-frente-al-fenomeno-el-nino"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Dame una pregunta de encuesta que elogie una actividad y mezcle dos asuntos. Pídeme corregir ambos problemas. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "📝",
+   "⚖️",
+   "🗳️"
+  ],
+  "icono": "⚖️"
+ },
+ {
+  "id": "g05coe23",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Editar para distintos formatos",
+  "title": "La descripción que reemplaza un gráfico",
+  "intro": "Un texto alternativo comunica la información importante de una imagen cuando el lector no puede verla. En un gráfico sencillo debe decir qué se contó y qué comparación importa.",
+  "sections": [
+   {
+    "title": "Borrador del catálogo",
+    "text": "«Gráfico bonito con barras azules». El gráfico del ejemplo muestra 18 cuentos y 12 poemas recibidos por el taller de escritura. El borrador habla del aspecto, sin comunicar el resultado."
+   },
+   {
+    "title": "Alternativa revisada",
+    "text": "«El taller recibió 18 cuentos y 12 poemas. Llegaron seis cuentos más que poemas». Quien accede al texto puede reconstruir ambas cantidades y su diferencia."
+   }
+  ],
+  "problem": "¿Podemos terminar con «A todos les gustan más los cuentos»?",
+  "steps": [
+   "Reconocemos que las barras cuentan obras entregadas.",
+   "Buscamos una pregunta sobre gustos. El registro solo enumera textos recibidos.",
+   "Conservamos la comparación que se puede calcular a partir de las barras."
+  ],
+  "answer": "La conclusión válida es que se recibieron seis cuentos más. No conocemos el gusto de cada participante.",
+  "quiz": {
+   "q": "El gráfico registra nueve préstamos el lunes y doce el martes. ¿Qué descripción comunica el resultado?",
+   "options": [
+    "La barra del martes tiene un color fuerte.",
+    "El martes hubo doce préstamos, tres más que el lunes.",
+    "Todo el colegio prefiere leer los martes."
+   ],
+   "correct": 1,
+   "explanation": "La descripción con cifras informa del cambio sin atribuir preferencias que el gráfico no registra."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un gráfico muestra 16 crónicas y 11 cuentos. Para completar «Hubo ___ crónicas más que cuentos», ¿qué número va en el espacio?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "La diferencia se calcula con 16 − 11 = 5.",
+    "hint": "Resta la cantidad menor de la mayor."
+   },
+   {
+    "q": "El texto alternativo de un gráfico solo dice «dos barras». ¿Qué falta para entender sus datos?",
+    "options": [
+     "El tipo de letra del título.",
+     "Una opinión sobre los colores.",
+     "Las categorías y las cantidades correspondientes."
+    ],
+    "correct": 2,
+    "explanation": "Sin categorías ni valores no sabemos qué se comparó ni en qué cantidad.",
+    "type": "choice",
+    "hint": "Piensa qué se necesitaría para volver a dibujarlo."
+   }
+  ],
+  "research": "Dibuja dos barras que representen 14 dibujos y nueve fotografías. Escribe un texto alternativo. Pide a otro equipo reconstruir los datos leyendo solo tus palabras.",
+  "diagram": {
+   "title": "Un resultado en palabras",
+   "items": [
+    {
+     "label": "Gráfico",
+     "detail": "Dos barras."
+    },
+    {
+     "label": "Datos",
+     "detail": "18 cuentos y 12 poemas."
+    },
+    {
+     "label": "Lectura",
+     "detail": "Seis cuentos más."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "MINEDU · Recursos y materiales accesibles para estudiantes (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1412983-el-minedu-atiende-a-estudiantes-con-sordoceguera-y-les-ofrece-apoyo-especializado-para-su-aprendizaje"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Inventa dos cantidades de una muestra escolar. Pídeme redactar una descripción breve que conserve el dato y evite inferir gustos. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "📊",
+   "🔢",
+   "📝"
+  ],
+  "icono": "🔢"
+ },
+ {
+  "id": "g05coe24",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Editar para distintos formatos",
+  "title": "Créditos que distinguen creación y revisión",
+  "intro": "Los créditos indican cómo contribuyó cada participante a la obra. La bibliografía cumple otra función, identificar los materiales consultados. Podemos reconocer el trabajo del aula con nombres colectivos acordados.",
+  "sections": [
+   {
+    "title": "Un cierre incompleto",
+    "text": "La antología ficticia termina con «Hecha por el equipo de dibujo». Sin embargo, otro grupo escribió los relatos y un tercero revisó que el orden de las páginas coincidiera con el índice."
+   },
+   {
+    "title": "Créditos revisados",
+    "text": "«Relatos del equipo de escritura. Ilustraciones del taller de dibujo. Revisión del índice y las páginas a cargo del equipo lector. Edición de quinto grado». Las obras consultadas se registran aparte."
+   }
+  ],
+  "problem": "¿Dónde registramos el libro de referencia que ayudó a revisar la descripción del clima?",
+  "steps": [
+   "Diferenciamos una tarea del equipo y una obra que consultó.",
+   "Reservamos los créditos para las tareas realizadas en la antología.",
+   "Anotamos el libro con sus datos de publicación en la bibliografía."
+  ],
+  "answer": "El libro irá en la bibliografía. El grupo que comprobó los datos puede figurar en los créditos como equipo de revisión.",
+  "quiz": {
+   "q": "El equipo Río hizo los dibujos y el equipo Sol escribió las historias. ¿Qué crédito da cuenta de ambas tareas?",
+   "options": [
+    "Relatos del equipo Sol e ilustraciones del equipo Río.",
+    "Colaboración general sin indicación de tareas.",
+    "Historias e ilustraciones del equipo Río."
+   ],
+   "correct": 0,
+   "explanation": "El reparto de los créditos identifica las dos contribuciones sin atribuir ambas a un solo grupo."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "Para señalar qué equipo ilustró el libro, ¿consultas los créditos o la bibliografía?",
+    "answers": [
+     "créditos",
+     "los créditos"
+    ],
+    "explanation": "Los créditos describen las funciones de quienes hicieron la obra.",
+    "hint": "Distingue el trabajo de las personas y las obras de consulta."
+   },
+   {
+    "q": "Un equipo solo comprobó las fechas de un reportaje. ¿Qué crédito refleja mejor su aporte?",
+    "options": [
+     "Verificación de fechas.",
+     "Fotografía de portada.",
+     "Autoría de todo el reportaje."
+    ],
+    "correct": 0,
+    "explanation": "El crédito debe nombrar la tarea realmente realizada.",
+    "type": "choice",
+    "hint": "Compara la acción descrita con cada función."
+   }
+  ],
+  "research": "Inventa tres equipos para preparar un boletín. Escribe sus créditos y una referencia bibliográfica ficticia en líneas separadas. Revisa que cada aporte quede claro.",
+  "diagram": {
+   "title": "Una obra colectiva",
+   "items": [
+    {
+     "label": "Texto",
+     "detail": "Equipo de relatos."
+    },
+    {
+     "label": "Arte",
+     "detail": "Equipo de dibujo."
+    },
+    {
+     "label": "Revisión",
+     "detail": "Equipo lector."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "Indecopi · Reconocimiento a cuentos escolares de Madre de Dios (2026)",
+    "url": "https://www.gob.pe/institucion/indecopi/noticias/1465673-estudiantes-de-comunidad-nativa-de-madre-de-dios-reciben-reconocimiento-por-sus-creaciones"
+   },
+   {
+    "name": "Indecopi · Creatividad estudiantil en Ilo (2026)",
+    "url": "https://www.gob.pe/institucion/indecopi/noticias/1441510-el-indecopi-promueve-la-creatividad-y-la-innovacion-entre-estudiantes-de-ilo-en-moquegua"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Describe un proyecto colectivo con tareas distintas y una obra consultada. Pide separar créditos de bibliografía usando nombres de equipo. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "✍️",
+   "🎨",
+   "🔎"
+  ],
+  "icono": "🎨"
+ },
+ {
+  "id": "g05coe25",
+  "subject": "Comunicación",
+  "grade": 5,
+  "competency": "Escribe diversos tipos de textos en su lengua materna",
+  "unit": "Editar para distintos formatos",
+  "title": "Una contraportada que promete lo que contiene el libro",
+  "intro": "La contraportada puede presentar una obra e invitar a leerla. Conviene comparar esa invitación con el índice antes de publicar para evitar promesas que el contenido no cumple.",
+  "sections": [
+   {
+    "title": "El índice como prueba",
+    "text": "El libro imaginario reúne tres crónicas, «A pie al amanecer», «La canoa de las frutas» y «La última curva del camino». Todas narran viajes al mercado. El borrador promete «Todas las rutas del Perú y sus mejores recetas»."
+   },
+   {
+    "title": "Texto de contraportada",
+    "text": "«¿Cómo llega la fruta al mercado antes de que empiece el día? Tres crónicas siguen distintos caminos hasta los puestos de venta. Abre el libro y acompaña a quienes hacen el viaje». La pregunta se vincula con el recorrido que sí ofrece la obra."
+   }
+  ],
+  "problem": "¿Cómo conservar una invitación atractiva después de quitar la promesa de recetas?",
+  "steps": [
+   "Revisamos qué comparten los tres títulos y sus textos.",
+   "Sustituimos la lista de supuestos contenidos por una pregunta sobre el viaje.",
+   "Comprobamos que el libro ofrece al lector algo relacionado con la pregunta."
+  ],
+  "answer": "Una posible apertura es «¿Qué caminos recorre la fruta antes de llegar a un puesto?». Despierta interés sin anunciar un recetario.",
+  "quiz": {
+   "q": "Un libro contiene dos relatos sobre trenes. ¿Qué contraportada presenta su contenido con precisión?",
+   "options": [
+    "Dos relatos te invitan a viajar por los rieles.",
+    "Una guía completa para reparar trenes.",
+    "Todos los horarios ferroviarios del país."
+   ],
+   "correct": 0,
+   "explanation": "El número, el género y el tema coinciden con el contenido conocido."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un volumen reúne cuatro entrevistas y una crónica. ¿Cuántos textos puede anunciar en total la contraportada?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "Los cuatro textos de entrevista y la crónica forman cinco textos.",
+    "hint": "Cuenta los dos tipos de texto."
+   },
+   {
+    "q": "El índice contiene poemas sobre tres ríos. La contraportada promete mapas de todo el Perú. ¿Cómo corregir la promesa?",
+    "options": [
+     "Conservar el ofrecimiento de mapas y agrandar el título.",
+     "Invitar a descubrir tres ríos mediante poemas.",
+     "Anunciar mapas de los tres ríos aunque no existan."
+    ],
+    "correct": 1,
+    "explanation": "El nuevo texto debe conservar el género y el alcance de las obras que contiene el libro.",
+    "type": "choice",
+    "hint": "Revisa qué se encontrará al pasar las páginas."
+   }
+  ],
+  "research": "Inventa tres títulos de un libro sobre una plaza y una breve descripción de cada texto. Redacta la contraportada y señala qué parte del índice respalda cada promesa.",
+  "diagram": {
+   "title": "Edición de la contraportada",
+   "items": [
+    {
+     "label": "Contenido",
+     "detail": "Tres crónicas."
+    },
+    {
+     "label": "Hilo común",
+     "detail": "Los caminos al mercado."
+    },
+    {
+     "label": "Invitación",
+     "detail": "Una pregunta al lector."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 9 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=79"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Escritura en 5.º de primaria (PDF, página digital 179)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=179"
+   },
+   {
+    "name": "MINEDU · Biblioteca Escolar Digital",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/"
+   },
+   {
+    "name": "Casa de la Literatura Peruana",
+    "url": "https://www.casadelaliteratura.gob.pe/"
+   }
+  ],
+  "prompt": "Acompáñame a escribir para 5.º de primaria del Perú. Dame un índice ficticio con resúmenes de tres textos y una contraportada exagerada. Pídeme revisar las promesas y conservar el interés. Trabaja con casos inventados, en español y sin datos personales. Espera mis propuestas. Da una pista por vez y ayúdame a comprobar qué mejora para el lector. Deja la redacción final en mis manos.",
+  "iconos": [
+   "📚",
+   "🧭",
+   "📖"
+  ],
+  "icono": "🧭"
+ }
+]

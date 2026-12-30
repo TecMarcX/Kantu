@@ -1,0 +1,2217 @@
+[
+ {
+  "id": "g02mag01",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Figuras y construcciones",
+  "title": "¿Se cierra el triángulo?",
+  "intro": "Tres tiras rectas pueden formar un triángulo si se juntan por las puntas y cierran una figura con tres esquinas.",
+  "sections": [
+   {
+    "title": "Sigo el borde",
+    "text": "Empiezo en una esquina, llamada vértice. Recorro cada lado una sola vez hasta volver al inicio. Si queda un hueco, falta cerrar la figura."
+   },
+   {
+    "title": "Cambio la posición",
+    "text": "Una punta puede mirar arriba, abajo o a un lado. Comprueba que siguen siendo tres lados rectos y tres vértices."
+   }
+  ],
+  "problem": "Eva hizo una V con dos tiras. ¿Dónde pondrá una tercera tira para cerrar un triángulo?",
+  "steps": [
+   "Encuentra las dos puntas libres de la V.",
+   "Coloca una tira que una esas puntas sin sobresalir.",
+   "Recorre los tres lados y vuelve al punto de partida."
+  ],
+  "answer": "La tercera tira une las puntas abiertas. Se formaron tres esquinas.",
+  "quiz": {
+   "q": "Una bandera de papel tiene tres lados rectos unidos y descansa sobre una punta. ¿Qué forma tiene?",
+   "options": [
+    "Cuadrado",
+    "Triángulo",
+    "Círculo"
+   ],
+   "correct": 1,
+   "explanation": "Está cerrada y tiene tres lados rectos, aunque apunte hacia abajo."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos vértices hay en dos triángulos separados en total?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "Cada uno tiene 3 vértices. Como no se tocan, sumamos 3 + 3 = 6.",
+    "hint": "Cuenta primero los de una sola pieza."
+   },
+   {
+    "q": "¿Cuál de estos bordes impide que una figura sea un triángulo?",
+    "options": [
+     "Un lado muy corto",
+     "Una punta hacia abajo",
+     "Un tramo curvo"
+    ],
+    "correct": 2,
+    "explanation": "Los tres lados deben ser rectos. El tamaño y la dirección pueden variar.",
+    "type": "choice",
+    "hint": "Comprueba si se puede formar con tiras rectas."
+   }
+  ],
+  "research": "Arma un triángulo con tres tiras iguales. Gira el papel que las sostiene y explica qué se mantuvo.",
+  "diagram": {
+   "title": "Compruebo la figura",
+   "items": [
+    {
+     "label": "Triángulo",
+     "detail": "Tres lados rectos."
+    },
+    {
+     "label": "Cuadrado",
+     "detail": "Cuatro lados rectos."
+    },
+    {
+     "label": "Círculo",
+     "detail": "Borde curvo."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Propón tres marcos de tiras, uno abierto. Ayúdame a explicar cuál forma un triángulo. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🔺",
+   "🟦",
+   "🟢"
+  ],
+  "fig": "shapes"
+ },
+ {
+  "id": "g02mag02",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Figuras y construcciones",
+  "title": "Un cuadrado también es un rectángulo",
+  "intro": "Los rectángulos tienen cuatro lados rectos y cuatro esquinas como las de una hoja de cuaderno. Algunos tienen todos sus lados iguales.",
+  "sections": [
+   {
+    "title": "Pruebo cada esquina",
+    "text": "Acerca una esquina de papel a cada esquina del marco. Si los dos bordes coinciden con los del papel en las cuatro esquinas, es un rectángulo."
+   },
+   {
+    "title": "Comparo los lados",
+    "text": "Si además los cuatro lados miden lo mismo, el marco es un cuadrado. Un rectángulo con dos lados más largos que los otros dos no es cuadrado."
+   }
+  ],
+  "problem": "Dos marcos tienen cuatro esquinas como las del papel. Uno mide 3 fichas por 3 y el otro 3 por 5. ¿Cuál es cuadrado?",
+  "steps": [
+   "Confirma que ambos marcos tienen las cuatro esquinas rectas.",
+   "En el primero los cuatro lados miden 3 fichas.",
+   "En el segundo dos lados miden 5 y dos miden 3."
+  ],
+  "answer": "Solo el primero es cuadrado. Ambos son rectángulos.",
+  "quiz": {
+   "q": "¿Qué marco rectangular es cuadrado?",
+   "options": [
+    "5 por 3",
+    "5 por 5",
+    "3 por 4"
+   ],
+   "correct": 1,
+   "explanation": "En el de 5 por 5 todos los lados miden 5 unidades."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En un cuadrado, un lado mide 6 fichas. ¿Cuántas fichas mide el lado de al lado?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "Los cuatro lados de un cuadrado tienen la misma longitud.",
+    "hint": "Piensa si cambia la longitud al doblar la esquina."
+   },
+   {
+    "q": "Un marco tiene cuatro esquinas rectas y mide 2 por 7 casillas. ¿Qué puedes afirmar?",
+    "options": [
+     "Tiene solo dos esquinas rectas",
+     "Es rectangular y no cuadrado",
+     "Tiene los cuatro lados iguales"
+    ],
+    "correct": 1,
+    "explanation": "Las cuatro esquinas rectas indican un rectángulo. Como 2 y 7 difieren, no es cuadrado.",
+    "type": "choice",
+    "hint": "Compara las dos medidas."
+   }
+  ],
+  "research": "En papel cuadriculado dibuja un rectángulo de 4 por 2 casillas y otro de 4 por 4. Marca el que tiene cuatro lados iguales.",
+  "diagram": {
+   "title": "Comparo marcos",
+   "items": [
+    {
+     "label": "Esquinas",
+     "detail": "Como las de una hoja."
+    },
+    {
+     "label": "Cuadrado",
+     "detail": "Cuatro lados iguales."
+    },
+    {
+     "label": "Otro rectángulo",
+     "detail": "Dos lados más largos."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Dame pistas sobre las esquinas y las longitudes de marcos rectangulares. Pregunta en qué casos también son cuadrados. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "📐",
+   "🟨",
+   "🚪"
+  ]
+ },
+ {
+  "id": "g02mag03",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Figuras y construcciones",
+  "title": "El borde de medio círculo",
+  "intro": "La mitad de un círculo se llama semicírculo. Su borde combina un tramo recto y un tramo curvo.",
+  "sections": [
+   {
+    "title": "Doblo un disco de papel",
+    "text": "Junta una mitad con la otra hasta que coincidan los bordes. El doblez pasa por el centro y se ve recto."
+   },
+   {
+    "title": "Recorro la mitad",
+    "text": "Sigue el borde del papel doblado. Desde un extremo recorre la curva. Vuelve por el doblez para cerrar la figura."
+   }
+  ],
+  "problem": "La ventana de un bote parece medio círculo. Una cinta sigue la parte curva. ¿Qué parte falta para completar el marco?",
+  "steps": [
+   "Dibuja medio círculo apoyado sobre su parte recta.",
+   "Marca con azul todo el arco de arriba.",
+   "Une los extremos de la curva con una línea recta."
+  ],
+  "answer": "Falta el tramo recto de abajo, que une los dos extremos de la curva.",
+  "quiz": {
+   "q": "¿Qué parte del semicírculo es recta?",
+   "options": [
+    "Todo el borde",
+    "Todo el arco",
+    "El doblez por el centro"
+   ],
+   "correct": 2,
+   "explanation": "El doblez une los extremos del arco y forma el único tramo recto."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En tres semicírculos separados, ¿cuántos tramos rectos hay en total?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "Cada semicírculo aporta un tramo recto. Son 1 + 1 + 1 = 3.",
+    "hint": "Busca un doblez en cada pieza."
+   },
+   {
+    "q": "¿Qué obtienes al desplegar completamente un disco de papel doblado por la mitad?",
+    "options": [
+     "Un círculo",
+     "Dos discos separados",
+     "Un triángulo"
+    ],
+    "correct": 0,
+    "explanation": "El doblez marcó dos mitades, pero el papel sigue siendo una pieza circular.",
+    "type": "choice",
+    "hint": "Imagina el papel antes de doblarlo."
+   }
+  ],
+  "research": "Usa un disco de papel ya preparado. Dóblalo por el centro y pinta de colores distintos los dos tipos de borde.",
+  "diagram": {
+   "title": "De una tapa a un abanico",
+   "items": [
+    {
+     "label": "Círculo",
+     "detail": "Borde curvo."
+    },
+    {
+     "label": "Mitad",
+     "detail": "Doblez por el centro."
+    },
+    {
+     "label": "Abanico",
+     "detail": "Parte curva y recta."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Compara un círculo entero y otro doblado por la mitad. Pídeme recorrer sus bordes con el dedo. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🔵",
+   "🌓",
+   "🪭"
+  ]
+ },
+ {
+  "id": "g02mag04",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Figuras y construcciones",
+  "title": "Las uniones de un mosaico",
+  "intro": "Un mosaico se forma al juntar piezas sin dejar huecos ni poner una sobre otra. Puedes reconocer otra figura mirando solo el borde de afuera.",
+  "sections": [
+   {
+    "title": "Una unión por dentro",
+    "text": "Junta dos cuadrados iguales por un lado completo. El lado que comparten queda en el interior. No forma parte del contorno."
+   },
+   {
+    "title": "Esquinas del nuevo marco",
+    "text": "Pasa el dedo por fuera. Cada vez que cambias de dirección hay una esquina. En una línea que sigue recta no hay esquina nueva."
+   }
+  ],
+  "problem": "Dos cuadrados de papel se unen por un lado entero. ¿Cuántas esquinas tiene el marco exterior?",
+  "steps": [
+   "Imagina los cuadrados juntos, uno al lado del otro.",
+   "Sigue el borde de arriba sin detenerte en la unión.",
+   "Cuenta los dos cambios de dirección de arriba y los dos de abajo."
+  ],
+  "answer": "El marco es un rectángulo con cuatro esquinas. La unión queda dentro.",
+  "quiz": {
+   "q": "Alineas tres cuadrados iguales, lado con lado. ¿Qué forma tiene todo el mosaico?",
+   "options": [
+    "Un triángulo",
+    "Un cuadrado",
+    "Un rectángulo alargado"
+   ],
+   "correct": 2,
+   "explanation": "La fila mide tres lados de largo y uno de ancho. Tiene cuatro esquinas rectas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En una fila de cuatro cuadrados iguales unidos lado con lado, ¿cuántas uniones completas hay entre vecinos?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "Hay una unión entre el primero y el segundo, otra entre el segundo y el tercero, y otra entre el tercero y el cuarto.",
+    "hint": "Cuenta los espacios donde una pieza toca a la siguiente."
+   },
+   {
+    "q": "¿Qué parte recorres al bordear la figura completa?",
+    "options": [
+     "Solo el contorno exterior",
+     "Cada pieza por separado",
+     "Cada unión interior"
+    ],
+    "correct": 0,
+    "explanation": "Al rodear todo el mosaico las uniones quedan por dentro.",
+    "type": "choice",
+    "hint": "Imagina una cinta que rodea todo el mosaico."
+   }
+  ],
+  "research": "Junta tres cuadrados en fila. Luego coloca la tercera pieza justo arriba de la segunda, lado con lado, para formar una L. Compara las esquinas exteriores.",
+  "diagram": {
+   "title": "Un marco de dos piezas",
+   "items": [
+    {
+     "label": "Pieza roja",
+     "detail": "Un cuadrado."
+    },
+    {
+     "label": "Pieza azul",
+     "detail": "Otro igual."
+    },
+    {
+     "label": "Marco",
+     "detail": "Solo el borde de fuera."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "PhET · Constructor de Áreas",
+    "url": "https://phet.colorado.edu/es/simulations/area-builder"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Guíame para formar una fila y una L con tres cuadrados. Ayúdame a distinguir lados interiores y contorno. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟥",
+   "🟦",
+   "🖼️"
+  ]
+ },
+ {
+  "id": "g02mag05",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Figuras y construcciones",
+  "title": "El tangram y sus parejas de piezas",
+  "intro": "El tangram clásico tiene siete piezas que se pueden combinar de muchas maneras. Entre ellas hay parejas de triángulos iguales.",
+  "sections": [
+   {
+    "title": "Compruebo la igualdad",
+    "text": "Pongo una pieza sobre otra. Puedo girarla o voltearla. Si sus bordes coinciden por completo, tienen la misma forma y tamaño."
+   },
+   {
+    "title": "Uno los lados largos",
+    "text": "En dos triángulos que salen de doblar un cuadrado de esquina a esquina, los lados más largos son iguales. Cada uno corresponde a la diagonal, que une dos esquinas opuestas. Júntalos para reconstruir el cuadrado."
+   }
+  ],
+  "problem": "En un tangram hay dos triángulos pequeños iguales. ¿Cómo formar un cuadrado con ellos?",
+  "steps": [
+   "Localiza el lado más largo de cada pieza.",
+   "Junta esos lados y deja las dos piezas a lados distintos de la unión.",
+   "Comprueba que el contorno tenga cuatro lados iguales y cuatro esquinas rectas."
+  ],
+  "answer": "Los lados largos quedan dentro y forman la diagonal del cuadrado.",
+  "quiz": {
+   "q": "¿Qué prueba muestra que dos piezas coinciden en forma y tamaño?",
+   "options": [
+    "Tienen el mismo color",
+    "Ambas tienen tres puntas",
+    "Sus bordes se cubren por completo"
+   ],
+   "correct": 2,
+   "explanation": "Dos triángulos pueden ser de tamaños distintos. Solo al cubrirse por completo comprobamos que tienen la misma forma y tamaño."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En un tangram de siete piezas usas los dos triángulos pequeños. ¿Cuántas piezas quedan libres?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "Al separar dos de las siete, quedan 7 − 2 = 5 piezas.",
+    "hint": "Quita una pareja de las siete piezas."
+   },
+   {
+    "q": "¿Qué parte del cuadrado une dos esquinas opuestas de forma recta?",
+    "options": [
+     "La diagonal",
+     "Una sola esquina",
+     "Un lado exterior"
+    ],
+    "correct": 0,
+    "explanation": "La diagonal atraviesa el cuadrado de una esquina a la opuesta.",
+    "type": "choice",
+    "hint": "Recuerda la línea donde se encuentran los dos triángulos."
+   }
+  ],
+  "research": "Con ayuda adulta busca la actividad «Construimos un tangram» del MINEDU. Identifica dos piezas iguales y prueba a formar un cuadrado con ellas.",
+  "diagram": {
+   "title": "De un cuadrado a dos piezas",
+   "items": [
+    {
+     "label": "Cuadrado",
+     "detail": "Una diagonal."
+    },
+    {
+     "label": "Primera pieza",
+     "detail": "Tres lados."
+    },
+    {
+     "label": "Segunda pieza",
+     "detail": "La misma forma."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Construimos un tangram (kit de 2024, págs. 15 y 16)",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/items/92fae058-b1e6-45c2-b57c-b67e1c8f9a73"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Guíame para reconocer parejas iguales en un tangram de papel y unir dos triángulos pequeños por su lado largo. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟦",
+   "🔺",
+   "🔻"
+  ],
+  "fig": "split"
+ },
+ {
+  "id": "g02mag06",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Objetos en el espacio",
+  "title": "Las huellas de las caras",
+  "intro": "Un cuerpo ocupa espacio. Cuando apoyas una cara plana sobre papel y dibujas su borde, obtienes una figura plana.",
+  "sections": [
+   {
+    "title": "Elijo la cara",
+    "text": "Una caja de zapatos puede dejar huellas de distintos tamaños. Antes de dibujar, elige si apoyarás la tapa, un extremo o un costado."
+   },
+   {
+    "title": "Leo la huella",
+    "text": "Mira el dibujo. El borde circular de una base deja un círculo. Los cuatro lados de la cara de un cubo dejan un cuadrado."
+   }
+  ],
+  "problem": "En una hoja hay un círculo y un cuadrado. Se usaron un dado cúbico y una lata cilíndrica, una vez cada uno. ¿De dónde salió cada huella?",
+  "steps": [
+   "Observa una cara del dado. Sus cuatro lados son iguales y sus esquinas rectas.",
+   "Mira la base de la lata. Su borde es una curva cerrada.",
+   "Relaciona cada borde con el dibujo que coincide."
+  ],
+  "answer": "El dado dejó el cuadrado y la base de la lata dejó el círculo.",
+  "quiz": {
+   "q": "¿Qué figura dibujas al seguir el borde de la base plana de un vaso cilíndrico?",
+   "options": [
+    "Cuadrado",
+    "Triángulo",
+    "Círculo"
+   ],
+   "correct": 2,
+   "explanation": "La base de ese vaso es circular. Su borde no tiene esquinas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Al trazar el contorno de una cara de un cubo, ¿cuántas esquinas tiene el dibujo?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "La huella es cuadrada y tiene cuatro esquinas.",
+    "hint": "Piensa en la forma de una cara de dado."
+   },
+   {
+    "q": "Dos cajas distintas tienen tapas de igual forma y tamaño. ¿Cómo serán las huellas al apoyar ambas tapas?",
+    "options": [
+     "Siempre de distinto ancho",
+     "Iguales",
+     "Siempre de distinto largo"
+    ],
+    "correct": 1,
+    "explanation": "Solo importa la cara apoyada. Aunque cambie la altura de las cajas, las tapas coinciden.",
+    "type": "choice",
+    "hint": "Compara exactamente las partes que tocan el papel."
+   }
+  ],
+  "research": "Con ayuda, apoya una caja de cartón sobre dos caras distintas. Dibuja los contornos y compara sus largos.",
+  "diagram": {
+   "title": "Del objeto al dibujo",
+   "items": [
+    {
+     "label": "Dado",
+     "detail": "Cara cuadrada."
+    },
+    {
+     "label": "Caja alargada",
+     "detail": "Una cara rectangular."
+    },
+    {
+     "label": "Lata",
+     "detail": "Base circular."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Construcciones en 3D",
+    "url": "https://www.geogebra.org/3d?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Describe objetos y huellas. Pídeme elegir qué cara pudo originar cada huella y aceptar más de una posibilidad si corresponde. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🎲",
+   "📦",
+   "🥫"
+  ]
+ },
+ {
+  "id": "g02mag07",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Objetos en el espacio",
+  "title": "Las esquinas ocultas de una caja",
+  "intro": "Una caja rectangular cerrada tiene caras planas y puntas llamadas vértices. Al mirarla de frente, algunas puntas quedan escondidas.",
+  "sections": [
+   {
+    "title": "Separo por grupos",
+    "text": "Recorre las cuatro esquinas de la tapa y luego las cuatro de la base. Así cuentas las de adelante y las de atrás."
+   },
+   {
+    "title": "Distingo caras y puntas",
+    "text": "Una cara es toda una parte plana. Una punta es el lugar donde se juntan varias caras. Usa una marca distinta para contar cada tipo."
+   }
+  ],
+  "problem": "Nina quiere pegar una estrella en cada punta de una caja rectangular. Ya marcó la tapa. ¿Cuántas estrellas faltan?",
+  "steps": [
+   "Cuenta las cuatro puntas de la tapa.",
+   "Gira la caja de cartón para localizar las de la base.",
+   "Cuenta esas cuatro puntas que aún no tienen estrella."
+  ],
+  "answer": "Faltan cuatro estrellas. En total serán 4 + 4 = 8.",
+  "quiz": {
+   "q": "Una caja rectangular cerrada tiene tapa, base y cuatro costados. ¿Cuántas caras son en total?",
+   "options": [
+    "4",
+    "6",
+    "8"
+   ],
+   "correct": 1,
+   "explanation": "La tapa y la base suman dos. Con los cuatro costados se obtienen 6 caras."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos vértices de una caja rectangular quedan sin marcar si ya marcaste tres de los ocho?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "Había 8 puntas distintas. Si 3 tienen marca, faltan 8 − 3 = 5.",
+    "hint": "Dibuja dos grupos de cuatro y marca tres puntos."
+   },
+   {
+    "q": "Al voltear la caja cerrada, ¿qué cambia?",
+    "options": [
+     "La cantidad total de caras",
+     "Las puntas que ves",
+     "La cantidad total de puntas"
+    ],
+    "correct": 1,
+    "explanation": "Las partes ocultas pueden quedar a la vista. Todas las puntas y caras siguen en la caja.",
+    "type": "choice",
+    "hint": "Imagina que giras la caja sin desarmarla."
+   }
+  ],
+  "research": "En una caja cerrada de cartón señala una cara con la palma y un vértice con la punta de un dedo. Haz un dibujo de las puntas escondidas.",
+  "diagram": {
+   "title": "Cuento sin repetir",
+   "items": [
+    {
+     "label": "Arriba",
+     "detail": "Cuatro vértices."
+    },
+    {
+     "label": "Abajo",
+     "detail": "Otros cuatro."
+    },
+    {
+     "label": "Total",
+     "detail": "Ocho vértices."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Construcciones en 3D",
+    "url": "https://www.geogebra.org/3d?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Ayúdame a contar las puntas escondidas y las caras de una caja rectangular cerrada. Dime cómo evitar contar dos veces lo mismo. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "📦",
+   "🔄",
+   "🔍"
+  ]
+ },
+ {
+  "id": "g02mag08",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Objetos en el espacio",
+  "title": "Construyo con cubos por pisos",
+  "intro": "En una construcción, cada fila horizontal de cubos a la misma altura puede formar un piso. Cuenta también los cubos que sostienen a otros.",
+  "sections": [
+   {
+    "title": "Dibujo el piso de abajo",
+    "text": "Representa cada cubo con un cuadrado en la fila inferior. Si encima hay otro cubo, dibuja su cuadrado justo arriba del que lo sostiene."
+   },
+   {
+    "title": "Compruebo el modelo",
+    "text": "Cuenta un piso a la vez. Después revisa de otra manera. Cuenta cada columna de abajo hacia arriba y suma sus cubos."
+   }
+  ],
+  "problem": "Hay tres cubos en fila. Sobre el primero y sobre el segundo hay un cubo más. ¿Cuántos se usaron?",
+  "steps": [
+   "En el piso de abajo cuenta tres cubos.",
+   "En el de arriba cuenta dos. Suma 3 + 2.",
+   "Comprueba por columnas. Las alturas son 2, 2 y 1."
+  ],
+  "answer": "Hay cinco cubos. Tanto 3 + 2 como 2 + 2 + 1 dan 5.",
+  "quiz": {
+   "q": "Un modelo tiene cuatro cubos abajo y tres arriba. ¿Cuántos cubos tiene?",
+   "options": [
+    "7",
+    "4",
+    "8"
+   ],
+   "correct": 0,
+   "explanation": "Se cuentan ambos pisos. Hay 4 + 3 = 7 cubos."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Tres columnas tienen alturas de 1, 2 y 3 cubos. ¿Cuántos cubos hay en total?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "La primera tiene 1, la segunda 2 y la tercera 3. Juntas tienen 1 + 2 + 3 = 6.",
+    "hint": "Cuenta cada columna desde la base."
+   },
+   {
+    "q": "Un modelo tiene dos cubos abajo y uno encima del primero. Si miras desde arriba, solo ves dos tapas. ¿Qué explica esto?",
+    "options": [
+     "Un cubo tapa a otro",
+     "Falta un cubo abajo",
+     "El de arriba cuenta dos veces"
+    ],
+    "correct": 0,
+    "explanation": "La tapa del cubo inferior queda debajo del de arriba. Aun así hay tres cubos.",
+    "type": "choice",
+    "hint": "Piensa qué cubo sostiene al de arriba."
+   }
+  ],
+  "research": "Usa seis bloques iguales o cuadrados dibujados. Haz una base de cuatro y coloca dos arriba. Prueba otra posición para el piso superior.",
+  "diagram": {
+   "title": "Una pequeña escalera",
+   "items": [
+    {
+     "label": "Piso inferior",
+     "detail": "Tres cubos en fila."
+    },
+    {
+     "label": "Piso superior",
+     "detail": "Dos cubos juntos."
+    },
+    {
+     "label": "En total",
+     "detail": "Cinco cubos."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Construcciones en 3D",
+    "url": "https://www.geogebra.org/3d?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Describe construcciones bajas de cubos sin huecos. Pídeme contarlos por pisos y comprobar por columnas. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟩",
+   "🟨",
+   "🪜"
+  ]
+ },
+ {
+  "id": "g02mag09",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Ubicación y recorridos",
+  "title": "Cambio mi punto de referencia",
+  "intro": "Un lugar puede quedar a la derecha de uno y a la izquierda de otro. El lugar desde donde lo comparas es tu punto de referencia.",
+  "sections": [
+   {
+    "title": "Fijo la mirada",
+    "text": "Mantén el plano en la misma posición. Lee los lugares de izquierda a derecha y rodea el que usarás como referencia."
+   },
+   {
+    "title": "Cambio la pregunta",
+    "text": "Para saber dónde está el árbol respecto de la escuela, empieza en la escuela. Si ahora lo comparas con la biblioteca, empieza en la biblioteca."
+   }
+  ],
+  "problem": "En una fila del plano ves, de izquierda a derecha, escuela, árbol y biblioteca. ¿Dónde está el árbol respecto de cada edificio?",
+  "steps": [
+   "Desde la escuela mueve el dedo hacia el árbol. Vas a la derecha.",
+   "Ahora parte de la biblioteca y ve al árbol. Vas a la izquierda.",
+   "Comprueba que el árbol está entre ambos edificios."
+  ],
+  "answer": "El árbol queda a la derecha de la escuela y a la izquierda de la biblioteca.",
+  "quiz": {
+   "q": "En el plano, de izquierda a derecha, están la plaza, el cine y la posta. ¿Dónde queda el cine respecto de la posta?",
+   "options": [
+    "Debajo",
+    "A la derecha",
+    "A la izquierda"
+   ],
+   "correct": 2,
+   "explanation": "Partes de la posta y retrocedes un lugar a la izquierda para llegar al cine."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "De izquierda a derecha se ven un río, un puente y un cerro. ¿Qué hay entre el río y el cerro?",
+    "answers": [
+     "puente",
+     "un puente",
+     "el puente"
+    ],
+    "explanation": "El puente ocupa la posición central, con el río a un lado y el cerro al otro.",
+    "hint": "Lee cuál aparece en el segundo lugar."
+   },
+   {
+    "q": "En una fila, la cancha queda a la derecha del jardín. ¿Dónde queda el jardín respecto de la cancha?",
+    "options": [
+     "A la izquierda",
+     "Encima",
+     "A la derecha"
+    ],
+    "correct": 0,
+    "explanation": "Al intercambiar la referencia se invierte la dirección. Desde la cancha miras a la izquierda.",
+    "type": "choice",
+    "hint": "Coloca dos tarjetas en el orden indicado."
+   }
+  ],
+  "research": "Dibuja tres puestos de una feria imaginaria en fila. Pregunta a otra persona por el del centro usando dos referencias distintas.",
+  "diagram": {
+   "title": "Tres lugares en una fila",
+   "items": [
+    {
+     "label": "Escuela",
+     "detail": "A la izquierda."
+    },
+    {
+     "label": "Árbol",
+     "detail": "Entre los edificios."
+    },
+    {
+     "label": "Biblioteca",
+     "detail": "A la derecha."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Inventa una feria con cuatro puestos ordenados de izquierda a derecha. Alterna el punto de referencia al preguntarme por un puesto. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🏫",
+   "🌳",
+   "📚"
+  ]
+ },
+ {
+  "id": "g02mag10",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Ubicación y recorridos",
+  "title": "Flechas para esquivar una casilla",
+  "intro": "En un tablero cada flecha indica un movimiento a una casilla vecina. Si una casilla está bloqueada, ninguna flecha puede llevarte a ella.",
+  "sections": [
+   {
+    "title": "Marco los lugares",
+    "text": "Dibuja dos filas de tres casillas. Empieza abajo a la izquierda. Pon una cruz en el centro de la fila de abajo. La meta está abajo a la derecha."
+   },
+   {
+    "title": "Ensayo sin saltos",
+    "text": "Mueve la ficha una casilla cada vez. Para rodear la cruz debes usar la fila libre. Asegúrate de acabar en la fila correcta."
+   }
+  ],
+  "problem": "¿Cómo llegas a la meta si una cruz impide avanzar por la fila inferior?",
+  "steps": [
+   "Sube una casilla a la fila libre.",
+   "Avanza dos casillas a la derecha, una por cada flecha.",
+   "Baja una casilla para llegar a la meta."
+  ],
+  "answer": "La ruta ↑ → → ↓ tiene cuatro movimientos. No pasa por la cruz.",
+  "quiz": {
+   "q": "Una casilla bloqueada está justo a tu derecha y puedes subir. ¿Qué ruta te lleva al otro lado sin pisarla, si arriba está libre?",
+   "options": [
+    "→ →",
+    "→ ↑ → ↓",
+    "↑ → → ↓"
+   ],
+   "correct": 2,
+   "explanation": "La primera ruta sube antes de avanzar. Las otras pisan la casilla bloqueada desde el primer paso."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos movimientos indica la ruta ↑ → → → ↓ si cada flecha vale un paso?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "Una flecha de subida, tres a la derecha y una de bajada dan 1 + 3 + 1 = 5.",
+    "hint": "Cuenta también la subida y la bajada."
+   },
+   {
+    "q": "La ficha hizo ↑ → →. La meta queda justo una casilla debajo de la ficha. ¿Cómo completas el camino?",
+    "options": [
+     "→",
+     "↑",
+     "↓"
+    ],
+    "correct": 2,
+    "explanation": "Una flecha hacia abajo mueve la ficha a la casilla inferior.",
+    "type": "choice",
+    "hint": "Busca la flecha que desciende."
+   }
+  ],
+  "research": "Dibuja la misma cuadrícula. Mueve la cruz a la casilla superior del centro y busca la ruta más corta entre el inicio y la meta originales.",
+  "diagram": {
+   "title": "Rodeo un charco",
+   "items": [
+    {
+     "label": "Subo",
+     "detail": "Un paso."
+    },
+    {
+     "label": "Cruzo",
+     "detail": "Dos a la derecha."
+    },
+    {
+     "label": "Bajo",
+     "detail": "Un paso."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Propón un tablero de dos filas y cuatro columnas con una casilla bloqueada. Muéstrame el tablero con palabras y pídeme probar mis flechas paso a paso. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "⬆️",
+   "➡️",
+   "⬇️"
+  ]
+ },
+ {
+  "id": "g02mag11",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Ubicación y recorridos",
+  "title": "El camino de vuelta",
+  "intro": "Para regresar por el mismo camino, comienza por el último movimiento de la ida y avanza en la dirección contraria.",
+  "sections": [
+   {
+    "title": "Leo desde el final",
+    "text": "Señala la última flecha de ida. Para volver cambia arriba por abajo o derecha por izquierda. Haz lo mismo con la penúltima y continúa."
+   },
+   {
+    "title": "Compruebo las paradas",
+    "text": "No basta con llegar al inicio. Si piden volver por la misma ruta, hay que pasar por cada casilla visitada en orden contrario."
+   }
+  ],
+  "problem": "Del huerto al aula el camino es → → ↑. ¿Cómo vuelves al huerto por las mismas casillas?",
+  "steps": [
+   "En el aula mira la última flecha de ida. Es ↑, así que baja.",
+   "Deshaz las dos flechas → con dos movimientos a la izquierda.",
+   "Señala las casillas que pasaste y comprueba que vuelves al huerto."
+  ],
+  "answer": "La vuelta exacta es ↓ ← ←.",
+  "quiz": {
+   "q": "La ida fue ↑ →. ¿Cuál es el regreso exacto por las mismas casillas?",
+   "options": [
+    "→ ↑",
+    "↓ ←",
+    "← ↓"
+   ],
+   "correct": 2,
+   "explanation": "Primero se deshace el avance a la derecha con una flecha hacia la izquierda. Al final se baja."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Si la ida tuvo seis movimientos, ¿cuántos movimientos requiere volver por las mismas casillas?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "Cada movimiento de ida necesita uno de regreso. Solo cambian el orden y la dirección.",
+    "hint": "Empareja cada paso de ida con su vuelta."
+   },
+   {
+    "q": "La ida terminó con ↓ ↓. ¿Cómo empieza la vuelta por el mismo camino?",
+    "options": [
+     "↑ ↑",
+     "↓ ↓",
+     "← ←"
+    ],
+    "correct": 0,
+    "explanation": "Para deshacer dos bajadas hay que subir dos veces.",
+    "type": "choice",
+    "hint": "Busca los dos movimientos contrarios."
+   }
+  ],
+  "research": "Inventa una ruta con cuatro flechas en papel cuadriculado. Dale la vuelta con otra tinta y comprueba si las líneas coinciden.",
+  "diagram": {
+   "title": "Vuelvo sobre mis pasos",
+   "items": [
+    {
+     "label": "Ida",
+     "detail": "Derecha y arriba."
+    },
+    {
+     "label": "Regreso",
+     "detail": "Primero bajo."
+    },
+    {
+     "label": "Llegada",
+     "detail": "Después voy a la izquierda."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Dame una ruta de hasta cinco flechas. Pídeme regresar sobre las mismas casillas y detectar si alguna se saltó. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🏁",
+   "⬇️",
+   "⬅️"
+  ]
+ },
+ {
+  "id": "g02mag12",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Ubicación y recorridos",
+  "title": "Dos rutas hacia la misma meta",
+  "intro": "En un tablero con casillas iguales puedes comparar dos caminos contando los movimientos. Usa la misma salida y la misma meta.",
+  "sections": [
+   {
+    "title": "Cuento los avances",
+    "text": "Desliza la ficha a una casilla vecina por cada flecha. La casilla inicial es el lugar de partida y todavía no cuenta como paso."
+   },
+   {
+    "title": "Reviso la llegada",
+    "text": "Comprueba con dos fichas que ambas rutas terminen en el mismo lugar. Si cada paso mide igual, menos pasos significan un camino más corto."
+   }
+  ],
+  "problem": "Para ir de casa al parque, una ruta es → → → y otra ↑ → → → ↓. Están libres. ¿Cuántos pasos ahorra la primera?",
+  "steps": [
+   "Cuenta los tres avances a la derecha de cada una.",
+   "En la segunda, subir y bajar termina en la fila inicial.",
+   "Compara 5 pasos con 3 pasos. Resta 5 − 3."
+  ],
+  "answer": "La ruta directa ahorra dos pasos. Ambas llegan a la misma casilla.",
+  "quiz": {
+   "q": "¿Qué rutas terminan en la misma casilla si parten juntas en un tablero libre?",
+   "options": [
+    "→ ↑ y ↑ →",
+    "→ ↑ y → ↓",
+    "↑ ↑ y → →"
+   ],
+   "correct": 0,
+   "explanation": "En la primera pareja ambas fichas avanzan una vez a la derecha y una vez hacia arriba."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una ruta ocupa 8 pasos y otra 5 pasos iguales hasta la misma meta. ¿Cuántos pasos se ahorran con la corta?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "La diferencia es 8 − 5 = 3 pasos.",
+    "hint": "Cuenta desde 5 hasta 8."
+   },
+   {
+    "q": "Un camino recorre seis casillas en fila, desde la primera hasta la sexta. ¿Cuántos movimientos hay?",
+    "options": [
+     "5",
+     "7",
+     "6"
+    ],
+    "correct": 0,
+    "explanation": "Se sale de la primera casilla. Los pasos llevan a la segunda, tercera, cuarta, quinta y sexta.",
+    "type": "choice",
+    "hint": "Cuenta los cambios de casilla."
+   }
+  ],
+  "research": "Traza dos rutas diferentes de cuatro pasos que terminen en la misma casilla. Prueba cambiando el orden de dos flechas.",
+  "diagram": {
+   "title": "Comparo caminos",
+   "items": [
+    {
+     "label": "Salida",
+     "detail": "Misma casilla."
+    },
+    {
+     "label": "Ruta corta",
+     "detail": "Tres pasos."
+    },
+    {
+     "label": "Otra ruta",
+     "detail": "Cinco pasos."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Propón dos rutas a la misma meta sin diagonales. Guíame para comprobar el final y comparar la cantidad de pasos. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🏠",
+   "🛤️",
+   "👣"
+  ]
+ },
+ {
+  "id": "g02mag13",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Figuras en movimiento",
+  "title": "Deslizo una pieza sin girarla",
+  "intro": "Al deslizar una pieza en una cuadrícula cambia su lugar. La forma, el tamaño y la dirección de sus puntas se mantienen.",
+  "sections": [
+   {
+    "title": "Sigo una punta",
+    "text": "Marca una esquina con un punto. Al mover la pieza dos casillas a la derecha, ese punto avanza dos casillas a la derecha."
+   },
+   {
+    "title": "Compruebo otra esquina",
+    "text": "Todas las partes se mueven igual. Si una esquina se queda quieta mientras otra gira a su alrededor, el movimiento ya no es solo un deslizamiento."
+   }
+  ],
+  "problem": "Un triángulo de papel apunta arriba. Se desliza tres casillas a la derecha. ¿Hacia dónde apunta al final?",
+  "steps": [
+   "Marca la punta superior con un punto.",
+   "Desliza el papel tres casillas sin darle vuelta.",
+   "Comprueba que la marca sigue encima de las otras esquinas."
+  ],
+  "answer": "El triángulo sigue apuntando arriba. Ahora está tres casillas más a la derecha.",
+  "quiz": {
+   "q": "Deslizas un pez que mira a la izquierda cuatro casillas hacia arriba. ¿Hacia dónde mira después?",
+   "options": [
+    "A la izquierda",
+    "A la derecha",
+    "Hacia arriba"
+   ],
+   "correct": 0,
+   "explanation": "El pez cambia de lugar, pero conserva la dirección de la cabeza."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una esquina de una tarjeta se deslizó cinco casillas a la derecha sin girar. ¿Cuántas casillas a la derecha avanzó la esquina opuesta?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "Al deslizar la tarjeta completa, sus dos esquinas se mueven igual.",
+    "hint": "Imagina que las dos esquinas están pintadas sobre el mismo papel."
+   },
+   {
+    "q": "¿Qué dibujo muestra que además de deslizarse una flecha giró?",
+    "options": [
+     "Ahora está más cerca del borde",
+     "Antes apunta arriba y ahora abajo",
+     "Ahora ocupa otra casilla"
+    ],
+    "correct": 1,
+    "explanation": "Cambiar la dirección de la punta requiere otro movimiento además de deslizarla.",
+    "type": "choice",
+    "hint": "Observa hacia dónde mira la punta."
+   }
+  ],
+  "research": "Dibuja una figura con forma de L. Cópiala dos casillas más abajo moviendo todos sus puntos la misma distancia.",
+  "diagram": {
+   "title": "Una flecha que se mueve",
+   "items": [
+    {
+     "label": "Antes",
+     "detail": "La punta mira arriba."
+    },
+    {
+     "label": "Deslizo",
+     "detail": "Tres casillas."
+    },
+    {
+     "label": "Después",
+     "detail": "Sigue mirando arriba."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Dame un dibujo pequeño en cuadrícula. Ayúdame a moverlo sin girar y a comprobar dos de sus esquinas. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🔺",
+   "➡️",
+   "🔺"
+  ]
+ },
+ {
+  "id": "g02mag14",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Figuras en movimiento",
+  "title": "Un cuarto de vuelta con una flecha",
+  "intro": "Ampliación. Gira una flecha de papel sin mover su centro. Una vuelta completa la deja mirando hacia donde empezó. Cuatro giros iguales de un cuarto forman una vuelta.",
+  "sections": [
+   {
+    "title": "Giro a la derecha",
+    "text": "Si empieza hacia arriba, en cada cuarto de vuelta hacia la derecha apunta primero a la derecha, luego abajo, después a la izquierda y al final arriba."
+   },
+   {
+    "title": "Media vuelta",
+    "text": "Dos cuartos de vuelta en el mismo sentido forman media vuelta. La punta acaba mirando en la dirección opuesta."
+   }
+  ],
+  "problem": "Una flecha apunta a la derecha. ¿Cómo queda después de dos cuartos de vuelta hacia la derecha?",
+  "steps": [
+   "Coloca una flecha así →.",
+   "Haz un primer giro de un cuarto. Apunta hacia abajo ↓.",
+   "Haz otro igual. Ahora apunta a la izquierda ←."
+  ],
+  "answer": "Queda hacia la izquierda, en la dirección opuesta a la de partida.",
+  "quiz": {
+   "q": "Una flecha apunta abajo. ¿Hacia dónde apunta tras media vuelta?",
+   "options": [
+    "A la derecha",
+    "Abajo",
+    "Arriba"
+   ],
+   "correct": 2,
+   "explanation": "Media vuelta cambia la punta hacia la dirección opuesta. Lo contrario de abajo es arriba."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos cuartos de vuelta en el mismo sentido hacen una vuelta completa?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "La flecha pasa por las cuatro direcciones hasta volver al inicio.",
+    "hint": "Empieza arriba y cuenta cada cambio de dirección."
+   },
+   {
+    "q": "Empieza apuntando arriba y gira un cuarto hacia la derecha. ¿Cómo queda?",
+    "options": [
+     "←",
+     "→",
+     "↓"
+    ],
+    "correct": 1,
+    "explanation": "El primer cuarto hacia la derecha va de arriba a la derecha.",
+    "type": "choice",
+    "hint": "Traza la primera parte del giro con el dedo."
+   }
+  ],
+  "research": "Marca cuatro direcciones en una hoja. Gira una flecha de papel desde el centro y señala hacia dónde mira después de cada cuarto de vuelta.",
+  "diagram": {
+   "title": "Dos giros a la derecha",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "Apunta arriba."
+    },
+    {
+     "label": "Primer giro",
+     "detail": "Apunta a la derecha."
+    },
+    {
+     "label": "Segundo giro",
+     "detail": "Apunta abajo."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Guíame en giros de una flecha de papel. Indica el sentido y parte de una de las cuatro direcciones del dibujo. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "⬆️",
+   "➡️",
+   "⬇️"
+  ]
+ },
+ {
+  "id": "g02mag15",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Figuras en movimiento",
+  "title": "Simetría al doblar papel",
+  "intro": "Ampliación. Una figura tiene simetría respecto de una línea si al doblar por ella las dos partes coinciden exactamente. Esa línea se llama eje de simetría.",
+  "sections": [
+   {
+    "title": "Hago la prueba",
+    "text": "Junta el borde izquierdo y el derecho de un cuadrado de papel. Aplana y abre. La marca del doblez es uno de sus ejes de simetría."
+   },
+   {
+    "title": "Reviso las marcas",
+    "text": "Si hay dibujos en el papel, comprueba también su posición. Dos puntos que se juntan al doblar están a igual distancia del eje, uno frente al otro."
+   }
+  ],
+  "problem": "Una mariposa de papel tiene alas iguales. Hay una mancha a dos cuadritos a la izquierda del eje vertical. ¿Dónde va su pareja?",
+  "steps": [
+   "Busca la fila de la mancha y sigue hasta el eje.",
+   "Cuenta dos cuadritos hacia la derecha desde el eje, sin cambiar de fila.",
+   "Dobla para comprobar que las dos marcas se tocan."
+  ],
+  "answer": "La pareja queda dos cuadritos a la derecha del eje y a la misma altura.",
+  "quiz": {
+   "q": "¿Qué muestra que un doblez es un eje de simetría de la figura?",
+   "options": [
+    "Las dos partes coinciden al doblar",
+    "El doblez es muy largo",
+    "Las partes tienen igual color"
+   ],
+   "correct": 0,
+   "explanation": "Para ser eje, todos los bordes correspondientes deben juntarse al doblar."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un punto está a tres cuadritos a la derecha del eje vertical. ¿A cuántos cuadritos a la izquierda va su pareja?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "Al doblar se encuentran si las distancias son iguales y están en la misma fila.",
+    "hint": "Imagina el papel doblado por la línea vertical."
+   },
+   {
+    "q": "Dos marcas deben coincidir al doblar por una línea vertical. Además de igual distancia a la línea, ¿qué necesitan?",
+    "options": [
+     "Estar en la misma fila a lados opuestos",
+     "Estar en filas distintas",
+     "Estar las dos en el mismo lado"
+    ],
+    "correct": 0,
+    "explanation": "El doblez vertical conserva la altura y lleva un lado sobre el otro.",
+    "type": "choice",
+    "hint": "Recorre una línea horizontal desde la primera marca."
+   }
+  ],
+  "research": "Dobla un rectángulo de papel de dos maneras para que coincidan sus bordes. Abre y señala cada eje de simetría.",
+  "diagram": {
+   "title": "Pruebo el doblez",
+   "items": [
+    {
+     "label": "Una figura",
+     "detail": "Dos alas de papel."
+    },
+    {
+     "label": "Doblo",
+     "detail": "Por el centro."
+    },
+    {
+     "label": "Compruebo",
+     "detail": "Coinciden los bordes."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Ayúdame a probar dobleces en figuras de papel. Pídeme predecir cuáles coincidirán y comprobarlo sin recortar. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🦋",
+   "📄",
+   "🪞"
+  ]
+ },
+ {
+  "id": "g02mag16",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "La longitud en el aula",
+  "title": "Mido el largo y el ancho",
+  "intro": "Para describir una tapa rectangular alargada necesitamos dos medidas. Llamaremos largo al lado más largo y ancho al más corto.",
+  "sections": [
+   {
+    "title": "Misma unidad",
+    "text": "Usa fichas cuadradas iguales. Colócalas junto a un lado, de punta a punta, sin huecos y sin montarlas. Cuenta sus anchos."
+   },
+   {
+    "title": "Cambio de dirección",
+    "text": "Vuelve a empezar en una esquina y mide el lado vecino. Aunque gires la tapa, cada lado conservará su longitud."
+   }
+  ],
+  "problem": "En el lado largo de una tapa caben siete fichas y en el vecino cuatro. ¿Qué medidas anota Juan?",
+  "steps": [
+   "Anota 7 para el lado más largo.",
+   "En el lado vecino cuenta 4 fichas del mismo tamaño.",
+   "Escribe junto a cada número qué lado mediste y con qué unidad."
+  ],
+  "answer": "La tapa mide 7 fichas de largo y 4 fichas de ancho.",
+  "quiz": {
+   "q": "Un tablero alargado mide 9 fichas en una dirección y 6 en la otra. ¿Cuál es su ancho?",
+   "options": [
+    "9 fichas",
+    "15 fichas",
+    "6 fichas"
+   ],
+   "correct": 2,
+   "explanation": "En este tablero el ancho corresponde al lado más corto. Entre 9 y 6, el menor es 6."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una tarjeta mide 8 cuadraditos de largo y 3 de ancho. La giras sobre la mesa. ¿Cuántos cuadraditos mide ahora su largo?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "El lado largo cambió de dirección, pero conserva los 8 cuadraditos.",
+    "hint": "Girar el objeto no lo estira."
+   },
+   {
+    "q": "¿Qué dos lados debes medir para saber el largo y el ancho de una mesa rectangular?",
+    "options": [
+     "Solo los dos más cortos",
+     "Dos lados vecinos",
+     "Solo los dos más largos"
+    ],
+    "correct": 1,
+    "explanation": "En una mesa rectangular alargada los lados vecinos permiten conocer ambas medidas.",
+    "type": "choice",
+    "hint": "Busca dos lados que se encuentren en una esquina."
+   }
+  ],
+  "research": "Mide el largo y el ancho de una hoja con la misma tarjeta. Si queda un resto, márcalo en vez de contarlo como tarjeta completa.",
+  "diagram": {
+   "title": "La tapa de una caja",
+   "items": [
+    {
+     "label": "Tapa",
+     "detail": "Dos medidas."
+    },
+    {
+     "label": "Largo",
+     "detail": "Siete fichas."
+    },
+    {
+     "label": "Ancho",
+     "detail": "Cuatro fichas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "PhET · Constructor de Áreas",
+    "url": "https://phet.colorado.edu/es/simulations/area-builder"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Dame dos medidas de una tapa alargada en fichas iguales. Ayúdame a distinguir largo y ancho aunque gire la tapa. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "📦",
+   "↔️",
+   "↕️"
+  ],
+  "fig": "bars 7 4 Largo Ancho"
+ },
+ {
+  "id": "g02mag17",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "La longitud en el aula",
+  "title": "¿Cuántas veces cabe la cinta?",
+  "intro": "Para saber cuántas veces una cinta tiene el largo de otra, repite la más corta a lo largo de la más larga. No dejes huecos ni montes las puntas.",
+  "sections": [
+   {
+    "title": "Uso una sola tira",
+    "text": "Alinea los inicios. Marca el final de la tira corta y muévela hasta que empiece justo en tu marca. Cuenta cada colocación completa."
+   },
+   {
+    "title": "Compruebo con fichas",
+    "text": "Si la corta mide 4 fichas y cabe dos veces, las dos posiciones ocupan 4 + 4 fichas. La larga mide el doble que la corta."
+   }
+  ],
+  "problem": "Una cinta azul mide 8 fichas y una roja mide 4. ¿Cuántas veces cabe el largo de la roja en la azul?",
+  "steps": [
+   "La primera colocación cubre las primeras cuatro fichas.",
+   "La segunda empieza al terminar la cuarta y cubre las cuatro restantes.",
+   "Comprueba que 4 + 4 = 8 y no sobra nada."
+  ],
+  "answer": "La roja cabe dos veces. La azul tiene el doble de su longitud.",
+  "quiz": {
+   "q": "Una tira de 3 fichas se coloca tres veces seguidas sin huecos. ¿Qué longitud cubre?",
+   "options": [
+    "12 fichas",
+    "9 fichas",
+    "6 fichas"
+   ],
+   "correct": 1,
+   "explanation": "Cada colocación aporta 3. Tres colocaciones cubren 3 + 3 + 3 = 9."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas veces cabe una tira de 2 fichas en otra que mide 8 fichas?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "Al colocar la tira alcanzamos 2, 4, 6 y 8 fichas. Son cuatro colocaciones.",
+    "hint": "Cuenta de dos en dos hasta ocho."
+   },
+   {
+    "q": "Una cinta corta mide 5 fichas. ¿Cuál tiene el doble de su largo?",
+    "options": [
+     "La de 10 fichas",
+     "La de 15 fichas",
+     "La de 7 fichas"
+    ],
+    "correct": 0,
+    "explanation": "El doble se forma con dos largos iguales. Sumamos 5 + 5 = 10.",
+    "type": "choice",
+    "hint": "Coloca dos copias de la corta seguidas."
+   }
+  ],
+  "research": "Dobla una tira de papel en dos partes iguales. Usa la tira doblada para medir otra igual que dejaste extendida.",
+  "diagram": {
+   "title": "Una cinta sirve de unidad",
+   "items": [
+    {
+     "label": "Azul",
+     "detail": "Ocho fichas."
+    },
+    {
+     "label": "Roja",
+     "detail": "Cuatro fichas."
+    },
+    {
+     "label": "Comparo",
+     "detail": "La roja cabe dos veces."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "PhET · Constructor de Áreas",
+    "url": "https://phet.colorado.edu/es/simulations/area-builder"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Propón dos tiras cuyos largos se comparen por repeticiones exactas. Pídeme comprobar con una suma de partes iguales. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟦",
+   "🟥",
+   "✌️"
+  ],
+  "fig": "bars 8 4 Azul Roja"
+ },
+ {
+  "id": "g02mag18",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "La longitud en el aula",
+  "title": "Un cordón cambia de forma",
+  "intro": "Enrollar o curvar un cordón sin estirarlo ni recortarlo cambia su forma. La longitud de todo el cordón se conserva.",
+  "sections": [
+   {
+    "title": "Dos medidas distintas",
+    "text": "Al doblar el cordón, sus extremos pueden acercarse. La distancia recta entre las puntas puede ser menor que el camino que sigue el cordón."
+   },
+   {
+    "title": "Pruebo mi idea",
+    "text": "Mide el cordón extendido. Enróllalo sobre la mesa y vuelve a extenderlo, sin jalar. Usa la misma unidad para comprobar si su longitud cambió."
+   }
+  ],
+  "problem": "Un cordón mide seis fichas. Al formar una U, las puntas quedan a dos fichas de distancia. ¿Qué mide seis fichas todavía?",
+  "steps": [
+   "Recuerda la medida del cordón completo antes de doblarlo.",
+   "Sigue con un dedo toda la curva de la U, desde una punta hasta la otra.",
+   "Extiende el cordón y coloca al lado las seis fichas iguales."
+  ],
+  "answer": "El cordón sigue midiendo seis fichas. Las dos fichas solo indican la distancia recta entre sus puntas en la U.",
+  "quiz": {
+   "q": "Una cinta de nueve fichas se enrolla sin cortarla ni estirarla. ¿Cuánto medirá al extenderla?",
+   "options": [
+    "18 fichas",
+    "3 fichas",
+    "9 fichas"
+   ],
+   "correct": 2,
+   "explanation": "El cambio de forma no quitó ni añadió cinta. Al extenderla conserva las nueve fichas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un hilo de 7 fichas se dobla en zigzag sin estirarlo. ¿Cuántas fichas de longitud tiene el hilo completo?",
+    "answers": [
+     "7"
+    ],
+    "explanation": "La forma cambia, pero cada parte del hilo sigue allí. El largo total es 7 fichas.",
+    "hint": "Piensa qué pasará al alisarlo."
+   },
+   {
+    "q": "Al formar una U con una tira extendida, ¿qué puede disminuir?",
+    "options": [
+     "La longitud total de la tira",
+     "La distancia recta entre sus puntas",
+     "La cantidad de papel de la tira"
+    ],
+    "correct": 1,
+    "explanation": "Las puntas pueden acercarse al doblar la tira, aunque el papel y el largo total se conserven.",
+    "type": "choice",
+    "hint": "Compara el espacio entre los extremos."
+   }
+  ],
+  "research": "Con una tira corta de papel forma una curva sobre la mesa. Predice su medida al alisarla y comprueba.",
+  "diagram": {
+   "title": "Compruebo la longitud",
+   "items": [
+    {
+     "label": "Extendido",
+     "detail": "Seis fichas."
+    },
+    {
+     "label": "Enrollado",
+     "detail": "Mismo cordón."
+    },
+    {
+     "label": "Extendido otra vez",
+     "detail": "Seis fichas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Muéstrame con palabras una cinta recta, curvada y enrollada. Pregúntame qué se conserva y qué puede cambiar. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "➖",
+   "🌀",
+   "↔️"
+  ]
+ },
+ {
+  "id": "g02mag19",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "La longitud en el aula",
+  "title": "Recupero el largo de varias partes",
+  "intro": "Si una tira se separa en trozos y no se pierde nada, la suma de sus largos sigue siendo la longitud de la tira entera.",
+  "sections": [
+   {
+    "title": "Junto las partes",
+    "text": "Coloca los trozos en fila, extremo con extremo, sin dejar espacio ni poner un trozo encima de otro. Usa una misma unidad para medir."
+   },
+   {
+    "title": "Busco lo que falta",
+    "text": "Si conoces el largo de la tira entera y solo uno de dos trozos, piensa cuánto falta para completar el total."
+   }
+  ],
+  "problem": "De una tira quedaron dos trozos de 3 y 5 fichas. No se perdió papel. ¿Cuántas fichas medía la tira completa?",
+  "steps": [
+   "Dibuja una línea de tres casillas.",
+   "Desde su extremo agrega cinco casillas sin dejar huecos.",
+   "Suma los dos tramos. Comprueba que 3 + 5 = 8."
+  ],
+  "answer": "Antes de separarse, la tira medía ocho fichas de largo.",
+  "quiz": {
+   "q": "Una cinta se dividió en trozos de 4, 2 y 3 fichas, sin pérdida. ¿Cuánto medía entera?",
+   "options": [
+    "7 fichas",
+    "9 fichas",
+    "6 fichas"
+   ],
+   "correct": 1,
+   "explanation": "Juntamos los tres tramos. Primero 4 + 2 = 6 y luego 6 + 3 = 9."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una tira de 12 fichas se separó en dos trozos sin pérdida. Uno mide 7 fichas. ¿Cuántas fichas mide el otro?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "Buscamos cuánto falta desde 7 hasta 12. Son 5 fichas, pues 7 + 5 = 12.",
+    "hint": "Dibuja doce casillas y marca siete."
+   },
+   {
+    "q": "Al juntar dos partes de una cinta se deja un hueco de una ficha y se mide de extremo a extremo. ¿Qué pasa con el resultado?",
+    "options": [
+     "Se añade una ficha de más",
+     "Se cuenta una ficha de menos",
+     "Sale el largo exacto de la cinta"
+    ],
+    "correct": 0,
+    "explanation": "El hueco ocupa una ficha y no es parte de la cinta. Por eso la medida resulta mayor.",
+    "type": "choice",
+    "hint": "Observa qué más se midió aparte de los trozos."
+   }
+  ],
+  "research": "Dobla una tira sobre papel cuadriculado para marcar dos tramos. Sin romperla, mide cada tramo y comprueba la suma con la tira completa.",
+  "diagram": {
+   "title": "Una tira separada",
+   "items": [
+    {
+     "label": "Primer trozo",
+     "detail": "Tres fichas."
+    },
+    {
+     "label": "Segundo trozo",
+     "detail": "Cinco fichas."
+    },
+    {
+     "label": "Juntos",
+     "detail": "Ocho fichas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Dame el largo de una cinta y el de uno de sus dos trozos. Ayúdame a reconstruir el largo restante con un dibujo. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟠",
+   "🟢",
+   "📏"
+  ]
+ },
+ {
+  "id": "g02mag20",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "La longitud en el aula",
+  "title": "¿Por qué cambió el número de pasos?",
+  "intro": "Para medir un camino, puedes usar pasos iguales. Si cambia el largo de cada paso, cambia la cantidad necesaria para cubrir la misma distancia.",
+  "sections": [
+   {
+    "title": "Huellas de papel",
+    "text": "Una huella larga puede medir tanto como dos cortas juntas. En ese caso, por cada huella larga necesitarás dos cortas."
+   },
+   {
+    "title": "Comparo con cuidado",
+    "text": "Dos números solos no bastan si las unidades son distintas. Para comparar dos caminos usa huellas del mismo tamaño en ambos."
+   }
+  ],
+  "problem": "En el mismo camino caben cuatro huellas largas seguidas. Cada una mide como dos cortas. ¿Cuántas cortas se necesitan?",
+  "steps": [
+   "Dibuja cuatro espacios para las huellas largas.",
+   "Dentro de cada espacio marca dos partes iguales.",
+   "Cuenta por parejas. Hay 2 + 2 + 2 + 2 = 8 partes."
+  ],
+  "answer": "Caben ocho huellas cortas. El camino mantiene su largo.",
+  "quiz": {
+   "q": "Dos personas recorren el mismo tramo con pasos regulares. Una da más pasos. ¿Cómo son sus pasos si ambas llegan justo al final?",
+   "options": [
+    "Del mismo largo",
+    "Más cortos",
+    "Más largos"
+   ],
+   "correct": 1,
+   "explanation": "Para cubrir el mismo recorrido con más pasos, cada paso debe ser más corto."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una mesa mide 3 tiras largas. Cada una mide como 2 tiras cortas. ¿Cuántas tiras cortas juntas miden lo mismo que la mesa?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "Cambiamos cada tira larga por dos cortas. Son 2 + 2 + 2 = 6.",
+    "hint": "Dibuja tres parejas."
+   },
+   {
+    "q": "¿Cómo comparas el largo de dos caminos dibujados?",
+    "options": [
+     "Uso la misma ficha en ambos",
+     "Cambio de ficha a mitad de cada camino",
+     "Cuento con fichas de distinto tamaño"
+    ],
+    "correct": 0,
+    "explanation": "Repetir una misma unidad permite comparar directamente los números obtenidos.",
+    "type": "choice",
+    "hint": "Busca una unidad que no cambie."
+   }
+  ],
+  "research": "Dibuja una fila de diez casillas. Mídela primero con una ficha de una casilla y después con una tira de dos casillas.",
+  "diagram": {
+   "title": "Mido el mismo camino",
+   "items": [
+    {
+     "label": "Paso largo",
+     "detail": "Cuatro pasos."
+    },
+    {
+     "label": "Paso corto",
+     "detail": "Ocho pasos."
+    },
+    {
+     "label": "Recorrido",
+     "detail": "Mismo inicio y final."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Simula medir el mismo tramo del aula con dos tamaños de pasos de papel. Pídeme explicar por qué cambia el conteo. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "👟",
+   "👣",
+   "🛤️"
+  ]
+ },
+ {
+  "id": "g02mag21",
+  "subject": "Matemática",
+  "grade": 2,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "La longitud en el aula",
+  "title": "Comparo dos espacios con una tira",
+  "intro": "Cuando dos objetos no se pueden poner juntos, una tira de papel permite trasladar la longitud de uno para compararla con la del otro.",
+  "sections": [
+   {
+    "title": "Conservo la marca",
+    "text": "Apoya un extremo de la tira al inicio del primer objeto. Marca en el papel dónde termina el objeto. El tramo hasta la marca representa su longitud."
+   },
+   {
+    "title": "Comparo desde cero",
+    "text": "Lleva ese tramo al segundo objeto y alinea los inicios. Si el segundo sobrepasa la marca, es más largo. Si no llega, es más corto."
+   }
+  ],
+  "problem": "Una tira marca el espacio libre de una repisa. Alineada con una caja, la caja sobresale dos fichas de la marca. ¿Cabe la caja en ese sentido?",
+  "steps": [
+   "Recuerda que la marca indica el final del espacio libre.",
+   "Compara la caja con el tramo desde el inicio hasta la marca.",
+   "Observa que la caja se extiende dos fichas más allá."
+  ],
+  "answer": "En ese sentido la caja no cabe. Faltan dos fichas de espacio.",
+  "quiz": {
+   "q": "La marca de una tira representa el largo de un libro. Al alinear los inicios, otro libro termina antes de la marca. ¿Qué concluyes?",
+   "options": [
+    "El segundo es más corto",
+    "Son iguales",
+    "El segundo es más largo"
+   ],
+   "correct": 0,
+   "explanation": "El segundo termina antes de completar la longitud marcada del primero."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "El espacio para un cartel mide 9 fichas de ancho y el cartel mide 11 fichas de ancho. ¿Cuántas fichas de ancho sobresale el cartel?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "Al alinear los inicios, el cartel supera la marca por 11 − 9 = 2 fichas.",
+    "hint": "Compara el 11 con la marca en el 9."
+   },
+   {
+    "q": "¿Qué error impide comparar con la marca de una tira?",
+    "options": [
+     "Mantener la marca sin moverla",
+     "Empezar en puntos distintos",
+     "Usar la misma tira sin estirar"
+    ],
+    "correct": 1,
+    "explanation": "Si los inicios no coinciden, el final de un objeto puede parecer más lejano por la posición inicial.",
+    "type": "choice",
+    "hint": "Revisa desde dónde colocaste cada objeto."
+   }
+  ],
+  "research": "Usa una tira de papel para comparar los anchos de dos libros que estén sobre mesas distintas. Después júntalos para verificar.",
+  "diagram": {
+   "title": "Una medida que viaja",
+   "items": [
+    {
+     "label": "Repisa",
+     "detail": "Marco su largo."
+    },
+    {
+     "label": "Tira",
+     "detail": "Llevo la marca."
+    },
+    {
+     "label": "Caja",
+     "detail": "Comparo desde el inicio."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 2.º de primaria (PDF, págs. 258 y 259, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=258"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 2.º de primaria en Perú. Inventa dos objetos alejados que deban compararse. Guíame para trasladar la medida con papel y explicar qué significa la marca. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "📚",
+   "📄",
+   "📦"
+  ]
+ }
+]

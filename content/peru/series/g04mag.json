@@ -1,0 +1,2794 @@
+[
+ {
+  "id": "g04mag01",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Líneas, ángulos y polígonos",
+  "title": "Calles paralelas y cruces rectos",
+  "intro": "Dos rectas en un mismo plano son paralelas si mantienen la separación y nunca se cruzan. Son perpendiculares si se cruzan formando ángulos rectos.",
+  "sections": [
+   {
+    "title": "En el croquis",
+    "text": "Imagina cada calle como una línea recta. A y B se dibujan en horizontal y a distinta altura. La calle C es vertical."
+   },
+   {
+    "title": "La prueba de la esquina",
+    "text": "La esquina de una hoja rectangular sirve de modelo de ángulo recto. Si sus dos bordes coinciden con las líneas que se cruzan, el cruce es perpendicular."
+   }
+  ],
+  "problem": "¿Qué relación tiene C con A y con B?",
+  "steps": [
+   "Comprueba que A y B son paralelas.",
+   "Compara el cruce de A y C con la esquina de la hoja.",
+   "Repite la comparación en el cruce de B y C."
+  ],
+  "answer": "C es perpendicular a ambas calles. Cada cruce tiene cuatro ángulos rectos.",
+  "quiz": {
+   "q": "Dos rectas de un plano conservan siempre la misma separación. ¿Cómo se llaman?",
+   "options": [
+    "Perpendiculares.",
+    "Curvas.",
+    "Paralelas."
+   ],
+   "correct": 2,
+   "explanation": "Las rectas paralelas mantienen la separación aunque las prolonguemos."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos ángulos rectos forman dos rectas perpendiculares al cruzarse?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "Alrededor del cruce hay cuatro esquinas rectas.",
+    "hint": "Dibuja un signo más."
+   },
+   {
+    "q": "Dos calles rectas se cruzan de manera inclinada sin ángulos rectos. ¿Qué afirmación es correcta?",
+    "options": [
+     "Son perpendiculares.",
+     "Se cortan sin ser perpendiculares.",
+     "Son paralelas."
+    ],
+    "correct": 1,
+    "explanation": "Se cruzan, así que no son paralelas. Falta el ángulo recto para ser perpendiculares.",
+    "type": "choice",
+    "hint": "Compara una esquina del cruce con una hoja rectangular."
+   }
+  ],
+  "research": "Traza dos caminos paralelos en un plano inventado de Huancayo. Añade un tercero perpendicular a ambos y marca los ángulos rectos.",
+  "diagram": {
+   "title": "Tres calles",
+   "items": [
+    {
+     "label": "A y B",
+     "detail": "Van en la misma dirección."
+    },
+    {
+     "label": "C",
+     "detail": "Corta las dos calles."
+    },
+    {
+     "label": "Cruce",
+     "detail": "Forma esquinas rectas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Ayúdame a distinguir rectas paralelas y perpendiculares usando la esquina de una tarjeta. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟦",
+   "✏️",
+   "📐"
+  ],
+  "fig": "geo4 01"
+ },
+ {
+  "id": "g04mag02",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Líneas, ángulos y polígonos",
+  "title": "Ángulos con una esquina de referencia",
+  "intro": "Un ángulo es la abertura entre dos trazos rectos que parten de un punto llamado vértice. Para comparar ángulos importa su abertura, aunque los trazos tengan largos distintos.",
+  "sections": [
+   {
+    "title": "Alinea antes de mirar",
+    "text": "Haz coincidir el vértice con la esquina de una tarjeta rectangular. Alinea un borde con uno de los trazos y observa dónde queda el otro."
+   },
+   {
+    "title": "Tres posibilidades",
+    "text": "Un ángulo agudo abre menos que el recto. El recto coincide con la esquina. El obtuso abre más que el recto y menos que una línea completamente abierta."
+   }
+  ],
+  "problem": "Un abanico abre más que la esquina de una hoja y menos que media vuelta. ¿Qué ángulo muestra?",
+  "steps": [
+   "Usa la esquina como referencia.",
+   "Comprueba que el abanico la supera.",
+   "Verifica que no alcanza media vuelta."
+  ],
+  "answer": "La abertura es obtusa. La medida depende del giro entre los extremos del abanico.",
+  "quiz": {
+   "q": "Un ángulo es menor que uno recto. ¿Cómo se llama?",
+   "options": [
+    "Obtuso.",
+    "Agudo.",
+    "Recto."
+   ],
+   "correct": 1,
+   "explanation": "El agudo abre menos que la esquina de una hoja rectangular."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos ángulos rectos consecutivos hacen media vuelta?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "Un giro recto es un cuarto de vuelta. Dos cuartos forman media vuelta.",
+    "hint": "Piensa qué parte del giro completo cubren dos cuartos."
+   },
+   {
+    "q": "Se prolongan los dos lados de un ángulo sin moverlos de dirección. ¿Qué ocurre con la abertura?",
+    "options": [
+     "Se duplica.",
+     "Se mantiene.",
+     "Se reduce a la mitad."
+    ],
+    "correct": 1,
+    "explanation": "Aumentar los trazos mantiene la dirección de cada uno y no cambia el ángulo.",
+    "type": "choice",
+    "hint": "Separa la longitud del trazo y el giro."
+   }
+  ],
+  "research": "Traza tres aberturas con dos tiras de papel y un extremo común. Ordénalas y usa una esquina para comprobarlas.",
+  "diagram": {
+   "title": "Tres aberturas",
+   "items": [
+    {
+     "label": "Agudo",
+     "detail": "Menor que uno recto."
+    },
+    {
+     "label": "Recto",
+     "detail": "Como la esquina del libro."
+    },
+    {
+     "label": "Obtuso",
+     "detail": "Mayor que el recto."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Propón tres ángulos sin números y pídeme compararlos con uno recto. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "📐",
+   "📄",
+   "📖"
+  ],
+  "fig": "geo4 02"
+ },
+ {
+  "id": "g04mag03",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Líneas, ángulos y polígonos",
+  "title": "Cuatro vértices, distintas esquinas",
+  "intro": "Un cuadrilátero tiene cuatro lados y cuatro vértices. Sus cuatro esquinas pueden tener distintas aberturas.",
+  "sections": [
+   {
+    "title": "Dos carteles",
+    "text": "Un cartel rectangular tiene cuatro ángulos rectos. Otro tiene dos lados horizontales, uno vertical y el último inclinado. Es el trapecio del dibujo."
+   },
+   {
+    "title": "Marco solo las coincidencias",
+    "text": "En cada figura compara las esquinas interiores con una tarjeta rectangular. En el trapecio dibujado, el lado inclinado forma ángulos distintos del recto."
+   }
+  ],
+  "problem": "¿Cuántos vértices y cuántos ángulos rectos hay entre los dos carteles separados?",
+  "steps": [
+   "Cuenta cuatro vértices en cada uno.",
+   "Marca los cuatro ángulos rectos del rectángulo.",
+   "Suma los dos del trapecio."
+  ],
+  "answer": "Hay 8 vértices y 6 ángulos rectos. Tener cuatro vértices no obliga a tener cuatro esquinas rectas.",
+  "quiz": {
+   "q": "¿Qué comparten todos los cuadriláteros?",
+   "options": [
+    "Cuatro lados iguales.",
+    "Cuatro ángulos rectos.",
+    "Cuatro vértices."
+   ],
+   "correct": 2,
+   "explanation": "El nombre indica cuatro lados y por tanto cuatro vértices. Las longitudes y aberturas pueden cambiar."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Tres carteles separados tienen dos esquinas rectas cada uno. ¿Cuántos ángulos rectos suman?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "Tres grupos de dos dan seis.",
+    "hint": "Suma dos por cada cartel."
+   },
+   {
+    "q": "Un cuadrilátero tiene un ángulo agudo. ¿Puede ser un rectángulo?",
+    "options": [
+     "Sí, porque tiene cuatro lados.",
+     "Sí, si se gira el papel.",
+     "No, porque el rectángulo tiene cuatro ángulos rectos."
+    ],
+    "correct": 2,
+    "explanation": "Un ángulo agudo impide cumplir la condición de cuatro ángulos rectos. Girar conserva la abertura.",
+    "type": "choice",
+    "hint": "Revisa todas las esquinas exigidas."
+   }
+  ],
+  "research": "Dibuja otro cuadrilátero con dos ángulos rectos y explica dónde colocaste el lado inclinado.",
+  "diagram": {
+   "title": "Comparo cuadriláteros",
+   "items": [
+    {
+     "label": "Rectángulo",
+     "detail": "Cuatro ángulos rectos."
+    },
+    {
+     "label": "Trapecio dibujado",
+     "detail": "Dos ángulos rectos."
+    },
+    {
+     "label": "Comparación",
+     "detail": "Cuatro lados en ambos."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Ayúdame a distinguir el número de vértices del número de ángulos rectos en un cuadrilátero. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🔲",
+   "📐",
+   "🔎"
+  ],
+  "fig": "geo4 03"
+ },
+ {
+  "id": "g04mag04",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Líneas, ángulos y polígonos",
+  "title": "Un pentágono dividido desde un vértice",
+  "intro": "Una diagonal une dos vértices que no son vecinos en un polígono. En las figuras de esta actividad, todas las diagonales quedan dentro del contorno.",
+  "sections": [
+   {
+    "title": "Una esquina como punto de partida",
+    "text": "En el pentágono del dibujo el vértice superior tiene dos vecinos. Los segmentos hacia ellos ya son lados. Quedan dos vértices que podemos unir con el de arriba."
+   },
+   {
+    "title": "Contar sin repetir",
+    "text": "Cada diagonal nueva desde esa esquina divide una parte en dos. Los bordes internos separan piezas, pero no aumentan el número de lados exteriores."
+   }
+  ],
+  "problem": "¿Cuántos triángulos forman las diagonales desde la esquina superior?",
+  "steps": [
+   "Empieza con una sola región.",
+   "Traza la primera diagonal y cuenta dos partes.",
+   "Añade la segunda diagonal desde la misma esquina."
+  ],
+  "answer": "Hay 3 triángulos. El contorno exterior sigue teniendo 5 lados.",
+  "quiz": {
+   "q": "¿Qué segmento es una diagonal de un cuadrado?",
+   "options": [
+    "El que une dos puntos medios.",
+    "El que sigue un lado.",
+    "El que une dos esquinas opuestas."
+   ],
+   "correct": 2,
+   "explanation": "Los vértices opuestos no son vecinos y el segmento que los une es una diagonal."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Desde un vértice de un hexágono regular, ¿cuántas diagonales puedes trazar?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "De los seis vértices se excluyen el punto de partida y sus dos vecinos. Quedan tres.",
+    "hint": "Resta tres al total de vértices."
+   },
+   {
+    "q": "Al dibujar una diagonal en un rectángulo, ¿qué cambia?",
+    "options": [
+     "Aparecen dos partes triangulares.",
+     "El contorno pasa a tener cinco lados.",
+     "Se crean dos vértices exteriores nuevos."
+    ],
+    "correct": 0,
+    "explanation": "La diagonal une esquinas que ya existían y divide el interior.",
+    "type": "choice",
+    "hint": "Sigue el borde exterior con el dedo."
+   }
+  ],
+  "research": "Dibuja un hexágono regular. Traza las diagonales desde una sola esquina y cuenta las partes triangulares.",
+  "diagram": {
+   "title": "Divisiones interiores",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "Elijo una esquina."
+    },
+    {
+     "label": "Diagonales",
+     "detail": "Uno vértices no vecinos."
+    },
+    {
+     "label": "Partes",
+     "detail": "Tres triángulos."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   },
+   {
+    "name": "MINEDU · Construimos un tangram (kit de 2024, págs. 15 y 16)",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/items/92fae058-b1e6-45c2-b57c-b67e1c8f9a73"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Guíame para unir vértices no vecinos de un polígono sin entrantes. Distingue partes y borde. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟡",
+   "✏️",
+   "🔺"
+  ],
+  "fig": "geo4 04"
+ },
+ {
+  "id": "g04mag05",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Cuerpos y plantillas",
+  "title": "Dos bases y cuatro caras laterales",
+  "intro": "Un prisma de base cuadrangular tiene dos bases iguales y paralelas de cuatro lados. En los prismas rectos del dibujo hay un rectángulo lateral por cada lado de la base.",
+  "sections": [
+   {
+    "title": "Un caso especial",
+    "text": "Un cubo es un prisma con seis caras cuadradas iguales. Podemos elegir dos caras opuestas como bases."
+   },
+   {
+    "title": "Otra caja",
+    "text": "Una caja rectangular con largo, ancho y altura distintos también tiene dos bases y cuatro caras laterales. Sus caras opuestas son iguales por parejas."
+   }
+  ],
+  "problem": "¿Cuántas caras tienen en total el cubo y la caja separados?",
+  "steps": [
+   "Cuenta dos bases en cada cuerpo.",
+   "Añade cuatro caras laterales a cada uno.",
+   "Suma las caras de los dos cuerpos."
+  ],
+  "answer": "Cada cuerpo tiene 6 caras. Entre ambos hay 12, incluidas las que quedan ocultas en el dibujo.",
+  "quiz": {
+   "q": "¿Qué condición distingue al cubo de una caja rectangular de tres medidas distintas?",
+   "options": [
+    "Tiene seis caras.",
+    "Tiene dos bases.",
+    "Sus seis caras son cuadrados iguales."
+   ],
+   "correct": 2,
+   "explanation": "Las dos cajas tienen seis caras y dos bases. Solo el cubo del ejemplo tiene todas las caras cuadradas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas caras laterales tiene un prisma recto de base cuadrangular?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "Cada uno de los cuatro lados de la base corresponde a una cara lateral.",
+    "hint": "Deja aparte las dos bases."
+   },
+   {
+    "q": "En un cubo elijo como base la cara superior. ¿Cuál será la otra base?",
+    "options": [
+     "Una cara que comparte un borde con ella.",
+     "La cara opuesta de abajo.",
+     "Cualquier cara lateral."
+    ],
+    "correct": 1,
+    "explanation": "Las dos bases deben ser iguales y paralelas. Las caras vecinas se tocan en una arista.",
+    "type": "choice",
+    "hint": "Busca la cara que queda enfrente."
+   }
+  ],
+  "research": "Con una caja vacía cerrada, señala dos bases opuestas y recorre las caras que las unen. Explica si todas son cuadradas.",
+  "diagram": {
+   "title": "Dos cajas cerradas",
+   "items": [
+    {
+     "label": "Cubo",
+     "detail": "Seis cuadrados."
+    },
+    {
+     "label": "Otra caja",
+     "detail": "Tres pares de caras."
+    },
+    {
+     "label": "Bases",
+     "detail": "Dos caras opuestas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Construcciones en 3D",
+    "url": "https://www.geogebra.org/3d?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Compárame un cubo y una caja de medidas diferentes. Pídeme justificar el número de caras laterales. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🎲",
+   "📦",
+   "🔲"
+  ],
+  "fig": "geo4 05"
+ },
+ {
+  "id": "g04mag06",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Cuerpos y plantillas",
+  "title": "El armazón de una caja",
+  "intro": "En un prisma, una arista es el borde común de dos caras. Los vértices son las esquinas donde se juntan las aristas. Imagina una caja hecha con tiras y puntos de unión.",
+  "sections": [
+   {
+    "title": "Los dos marcos",
+    "text": "Cada base rectangular tiene cuatro aristas y cuatro vértices. Hay un marco arriba y otro abajo. Las líneas discontinuas del dibujo muestran bordes ocultos."
+   },
+   {
+    "title": "Lo que une los marcos",
+    "text": "Cuatro aristas laterales conectan las esquinas superiores con las inferiores. Sus extremos coinciden con los vértices que ya contamos."
+   }
+  ],
+  "problem": "¿Cuántas tiras y cuántos puntos de unión necesita el modelo de una caja cerrada?",
+  "steps": [
+   "Cuenta 4 + 4 tiras para los marcos.",
+   "Suma las 4 tiras que unen ambos marcos.",
+   "Cuenta 4 esquinas arriba y 4 abajo."
+  ],
+  "answer": "Se necesitan 12 tiras y 8 puntos de unión. Las aristas que unen los marcos no añaden vértices.",
+  "quiz": {
+   "q": "Un modelo de caja ya tiene sus dos marcos rectangulares. ¿Cuántas aristas faltan para unirlos?",
+   "options": [
+    "12.",
+    "4.",
+    "8."
+   ],
+   "correct": 1,
+   "explanation": "Falta un segmento entre cada par de esquinas correspondientes. Hay cuatro pares."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos vértices suman tres cubos separados?",
+    "answers": [
+     "24"
+    ],
+    "explanation": "Cada cubo tiene ocho vértices. Tres veces ocho son veinticuatro.",
+    "hint": "Cuenta cuatro vértices arriba y cuatro abajo por cubo."
+   },
+   {
+    "q": "Al contar cuatro bordes en cada una de las seis caras de un cubo salen 24. ¿Por qué hay solo 12 aristas?",
+    "options": [
+     "La mitad de las caras no tiene bordes.",
+     "Cada arista se contó en dos caras.",
+     "Hay que quitar todas las caras ocultas."
+    ],
+    "correct": 1,
+    "explanation": "Dos caras comparten cada arista. Dividir 24 entre 2 elimina la repetición.",
+    "type": "choice",
+    "hint": "Piensa cuántas caras se tocan en un borde."
+   }
+  ],
+  "research": "En una hoja dibuja dos marcos y une sus esquinas correspondientes. Marca de otro color las aristas que quedarían atrás.",
+  "diagram": {
+   "title": "Cuento aun lo oculto",
+   "items": [
+    {
+     "label": "Vértices",
+     "detail": "Puntos de unión."
+    },
+    {
+     "label": "Aristas",
+     "detail": "Bordes rectos."
+    },
+    {
+     "label": "Modelo",
+     "detail": "Dos marcos unidos."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Construcciones en 3D",
+    "url": "https://www.geogebra.org/3d?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Pregúntame por las tiras y puntos de unión de un modelo de prisma rectangular. Pide incluir las partes ocultas. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟡",
+   "📏",
+   "📦"
+  ],
+  "fig": "geo4 06"
+ },
+ {
+  "id": "g04mag07",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Cuerpos y plantillas",
+  "title": "¿Se cierra el cubo?",
+  "intro": "Una plantilla o desarrollo plano es un conjunto de caras unidas que puede doblarse para formar un cuerpo. Tener seis cuadrados iguales es necesario para un cubo, pero importa cómo están unidos.",
+  "sections": [
+   {
+    "title": "Plantilla A",
+    "text": "Una fila de cuatro cuadrados forma el cinturón del cubo. Sobre el segundo cuadrado hay uno extra y debajo otro. Al doblarlos cierran las dos aberturas."
+   },
+   {
+    "title": "Plantilla B",
+    "text": "Dos filas de tres forman un rectángulo. En una esquina interior se juntan cuatro cuadrados. Al intentar levantar los cuatro alrededor de ese punto, las caras no encajan. En una esquina del cubo se juntan solo tres."
+   }
+  ],
+  "problem": "¿Cuál de las dos plantillas permite cerrar el cubo sin que se cubran dos caras?",
+  "steps": [
+   "Busca la banda de cuatro en A.",
+   "Imagina las dos tapas cerrándose en lados opuestos.",
+   "En B localiza la unión que reúne cuatro cuadrados."
+  ],
+  "answer": "A funciona. B también tiene seis cuadrados, pero su distribución impide el cierre.",
+  "quiz": {
+   "q": "Una plantilla de cubo ya tiene cuatro caras en una banda lateral. ¿Qué necesita además?",
+   "options": [
+    "Dos cuadrados que cierren lados opuestos.",
+    "Tres cuadrados de distinto tamaño.",
+    "Un solo cuadrado para toda la caja."
+   ],
+   "correct": 0,
+   "explanation": "Las cuatro caras rodean el cuerpo. Quedan dos aberturas cuadradas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas caras cuadradas coinciden en cada vértice de un cubo?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "En cada esquina se encuentran tres caras. En la esquina superior se reúnen la tapa y dos laterales.",
+    "hint": "Observa una sola esquina de una caja."
+   },
+   {
+    "q": "¿Cualquier grupo de seis cuadrados iguales unidos por lados forma un cubo al doblarlo?",
+    "options": [
+     "No, también hay que comprobar la distribución.",
+     "Sí, basta con contar seis.",
+     "Sí, si tienen colores diferentes."
+    ],
+    "correct": 0,
+    "explanation": "Algunas distribuciones hacen que las caras se superpongan o que el cuerpo no cierre.",
+    "type": "choice",
+    "hint": "Ensaya con dos filas completas de tres."
+   }
+  ],
+  "research": "Dibuja la plantilla A en papel cuadriculado. Con apoyo adulto para recortar, dóblala sin pegar y comprueba dónde quedan las tapas.",
+  "diagram": {
+   "title": "Dos plantillas de seis cuadrados",
+   "items": [
+    {
+     "label": "Banda",
+     "detail": "Cuatro caras alrededor."
+    },
+    {
+     "label": "Tapas",
+     "detail": "Arriba y abajo."
+    },
+    {
+     "label": "Cierre",
+     "detail": "Sin caras superpuestas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Construcciones en 3D",
+    "url": "https://www.geogebra.org/3d?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Propón dos distribuciones de seis cuadrados. Guíame para comprobar dónde se encontrarán las caras. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟦",
+   "🔲",
+   "🎲"
+  ],
+  "fig": "geo4 07"
+ },
+ {
+  "id": "g04mag08",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Cuerpos y plantillas",
+  "title": "La plantilla de una caja rectangular",
+  "intro": "Para hacer la plantilla de un prisma rectangular hay que conocer largo, ancho y altura. Las caras opuestas son iguales y los bordes que se unen deben medir lo mismo.",
+  "sections": [
+   {
+    "title": "El cinturón de la caja",
+    "text": "Una caja de 4 cm de largo, 2 cm de ancho y 3 cm de altura necesita cuatro caras laterales de altura 3 cm. Sus anchos se alternan, 4, 2, 4 y 2 cm."
+   },
+   {
+    "title": "Las dos bases",
+    "text": "Un rectángulo de 4 por 2 cm sirve de fondo. Otro igual sirve de tapa. Usa sus lados de 4 cm para unirlos a una cara larga de la banda."
+   }
+  ],
+  "problem": "¿Qué piezas se necesitan para la caja cerrada sin contar pestañas de pegado?",
+  "steps": [
+   "Dibuja los dos rectángulos de 4 por 3.",
+   "Alterna con otros dos de 2 por 3.",
+   "Añade dos de 4 por 2 para cerrar."
+  ],
+  "answer": "Son seis piezas, dos de cada medida. La banda mide 12 cm de largo antes de doblar.",
+  "quiz": {
+   "q": "Una caja mide 6 cm de largo, 2 de ancho y 4 de alto. ¿Qué tamaño tiene una base horizontal?",
+   "options": [
+    "6 por 2 cm.",
+    "2 por 4 cm.",
+    "6 por 4 cm."
+   ],
+   "correct": 0,
+   "explanation": "La base horizontal combina largo y ancho. La altura corresponde a las caras laterales."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una banda tiene rectángulos de anchos 5, 3, 5 y 3 cm. ¿Cuántos centímetros mide en total sin pestañas?",
+    "answers": [
+     "16"
+    ],
+    "explanation": "Sumar 5 + 3 + 5 + 3 da 16 centímetros.",
+    "hint": "Agrupa los dos anchos que se repiten."
+   },
+   {
+    "q": "Una caja mide 7 por 4 por 2 cm. Ya hay dos caras de 7 por 4 y dos de 7 por 2. ¿Cuáles faltan?",
+    "options": [
+     "Dos de 7 por 7.",
+     "Una de 4 por 2.",
+     "Dos de 4 por 2."
+    ],
+    "correct": 2,
+    "explanation": "Las caras opuestas forman pares. Falta el par que combina 4 y 2 cm.",
+    "type": "choice",
+    "hint": "Busca las dos medidas que aún no se han usado juntas."
+   }
+  ],
+  "research": "Traza en cuadrícula una caja de 5 por 2 por 3 unidades. Colorea igual cada par de caras opuestas.",
+  "diagram": {
+   "title": "Tres pares de rectángulos",
+   "items": [
+    {
+     "label": "Bases",
+     "detail": "Dos de 4 por 2."
+    },
+    {
+     "label": "Laterales largos",
+     "detail": "Dos de 4 por 3."
+    },
+    {
+     "label": "Extremos",
+     "detail": "Dos de 2 por 3."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Construcciones en 3D",
+    "url": "https://www.geogebra.org/3d?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Dame dimensiones distintas de una caja rectangular. Pídeme deducir el tamaño de sus seis caras. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "📦",
+   "🟦",
+   "🟨"
+  ],
+  "fig": "geo4 08"
+ },
+ {
+  "id": "g04mag09",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Posiciones, giros y recorridos",
+  "title": "Dos puntos con números cambiados",
+  "intro": "En el plano del ejemplo, una posición se representa con dos números en un orden fijo. Se parte del origen (0, 0), donde se encuentran los ejes.",
+  "sections": [
+   {
+    "title": "Primero horizontal",
+    "text": "Para llegar a A = (3, 2), avanza tres espacios a la derecha y luego dos hacia arriba. Marca el cruce de las líneas."
+   },
+   {
+    "title": "El orden importa",
+    "text": "B = (2, 3) usa los mismos números, pero cambia el recorrido. Avanza dos espacios hacia la derecha y tres hacia arriba."
+   }
+  ],
+  "problem": "¿Cuál de los puntos está más a la derecha y cuál está más arriba?",
+  "steps": [
+   "Compara los primeros números, 3 y 2.",
+   "Compara los segundos, 2 y 3.",
+   "Señala ambos cruces en el plano."
+  ],
+  "answer": "A está un espacio más a la derecha que B. B está un espacio más arriba que A.",
+  "quiz": {
+   "q": "Desde el origen avanzas 5 espacios a la derecha y 2 arriba. ¿Qué punto marcas?",
+   "options": [
+    "(2, 5).",
+    "(5, 7).",
+    "(5, 2)."
+   ],
+   "correct": 2,
+   "explanation": "El primer número indica movimiento horizontal y el segundo indica movimiento vertical."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En el punto (6, 4), ¿cuántos espacios hacia arriba se cuentan desde el nivel del origen?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "El segundo número representa la altura en la cuadrícula.",
+    "hint": "Mira la coordenada escrita después de la coma."
+   },
+   {
+    "q": "¿Cuál está más arriba en el mismo plano, P = (7, 2) o Q = (3, 5)?",
+    "options": [
+     "P.",
+     "Están a la misma altura.",
+     "Q."
+    ],
+    "correct": 2,
+    "explanation": "Las alturas son 2 y 5. Q tiene la segunda coordenada mayor.",
+    "type": "choice",
+    "hint": "Para la altura usa el segundo número."
+   }
+  ],
+  "research": "Dibuja dos ejes y marca (4, 1) y (1, 4). Explica cómo evitarías confundirlos.",
+  "diagram": {
+   "title": "Pares ordenados",
+   "items": [
+    {
+     "label": "Origen",
+     "detail": "Intersección (0, 0)."
+    },
+    {
+     "label": "Primero",
+     "detail": "Recorrido horizontal."
+    },
+    {
+     "label": "Segundo",
+     "detail": "Recorrido vertical."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Dame pares de coordenadas positivas con el orden invertido y pídeme comparar su posición. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "📍",
+   "➡️",
+   "⬆️"
+  ],
+  "fig": "geo4 09"
+ },
+ {
+  "id": "g04mag10",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Posiciones, giros y recorridos",
+  "title": "Desde un punto distinto del origen",
+  "intro": "Un recorrido puede empezar lejos del origen. La posición final depende del punto de partida y de cuánto cambiamos cada coordenada.",
+  "sections": [
+   {
+    "title": "Dos cambios distintos",
+    "text": "Una ficha parte de A = (2, 1). Al avanzar cuatro lugares a la derecha llega a (6, 1). La altura se conserva en esa etapa."
+   },
+   {
+    "title": "La segunda parte",
+    "text": "Al subir dos espacios mantiene el 6 del primer número. Para la nueva altura suma 1 + 2."
+   }
+  ],
+  "problem": "¿Cuáles son las coordenadas de B después de avanzar cuatro a la derecha y dos arriba desde A?",
+  "steps": [
+   "Empieza en (2, 1).",
+   "Suma 2 + 4 para la posición horizontal.",
+   "Suma 1 + 2 para la altura."
+  ],
+  "answer": "B queda en (6, 3). La pareja (4, 2) indica cuánto cambió la posición.",
+  "quiz": {
+   "q": "Desde (3, 2) avanzas 2 espacios a la derecha y 1 arriba. ¿Dónde llegas?",
+   "options": [
+    "(2, 1).",
+    "(5, 3).",
+    "(4, 4)."
+   ],
+   "correct": 1,
+   "explanation": "Las nuevas coordenadas son 3 + 2 y 2 + 1."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Desde (2, 4) llegas a (7, 4) sin retroceder. ¿Cuántos espacios avanzaste a la derecha?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "La posición horizontal cambió de 2 a 7. La diferencia es 5.",
+    "hint": "Resta la posición inicial de la final."
+   },
+   {
+    "q": "Una ficha va de (5, 1) a (5, 4) en línea recta. ¿Qué hizo?",
+    "options": [
+     "Bajó 3 espacios.",
+     "Subió 3 espacios.",
+     "Avanzó 3 a la derecha."
+    ],
+    "correct": 1,
+    "explanation": "La primera coordenada sigue en 5. La segunda aumentó de 1 a 4.",
+    "type": "choice",
+    "hint": "Identifica qué número se conserva."
+   }
+  ],
+  "research": "Marca el camino de regreso de B a A y comprueba qué dos cantidades debes restar.",
+  "diagram": {
+   "title": "El viaje de A a B",
+   "items": [
+    {
+     "label": "Salida",
+     "detail": "Punto (2, 1)."
+    },
+    {
+     "label": "Avance",
+     "detail": "Cuatro espacios."
+    },
+    {
+     "label": "Subida",
+     "detail": "Dos espacios."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Dame un punto inicial distinto del origen y dos desplazamientos. Pregunta qué representa cada número. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "📍",
+   "➡️",
+   "⬆️"
+  ],
+  "fig": "geo4 10"
+ },
+ {
+  "id": "g04mag11",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Posiciones, giros y recorridos",
+  "title": "Traslado un triángulo completo",
+  "intro": "Trasladar una figura significa mover todos sus puntos la misma distancia y en la misma dirección. Se conservan el tamaño, la forma y la orientación.",
+  "sections": [
+   {
+    "title": "Tres posiciones iniciales",
+    "text": "El triángulo azul tiene vértices en (1, 1), (3, 1) y (1, 3). Para trasladarlo cuatro a la derecha y uno arriba, suma 4 al primer número y 1 al segundo."
+   },
+   {
+    "title": "Compruebo un lado",
+    "text": "La base original mide dos espacios. La nueva debe seguir midiendo dos y permanecer horizontal. Si un vértice queda atrás, el resultado puede deformarse."
+   }
+  ],
+  "problem": "¿Cuáles son los vértices del triángulo trasladado?",
+  "steps": [
+   "Mueve (1, 1) hasta (5, 2).",
+   "Mueve (3, 1) hasta (7, 2).",
+   "Mueve (1, 3) hasta (5, 4)."
+  ],
+  "answer": "Los puntos son (5, 2), (7, 2) y (5, 4). La base horizontal sigue midiendo dos espacios.",
+  "quiz": {
+   "q": "Un vértice está en (2, 1). Traslado la figura 3 a la derecha y 2 arriba. ¿Adónde va ese vértice?",
+   "options": [
+    "(5, 3).",
+    "(3, 2).",
+    "(4, 4)."
+   ],
+   "correct": 0,
+   "explanation": "Se suman 3 al primer número y 2 al segundo."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un lado mide 6 espacios. Traslado toda la figura 4 a la derecha. ¿Cuántos espacios mide ese lado al final?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "La traslación cambia la ubicación y conserva las longitudes.",
+    "hint": "Piensa si el deslizamiento estira la figura."
+   },
+   {
+    "q": "Tres esquinas de una figura avanzan dos lugares y la cuarta solo uno. ¿Se trasladó correctamente?",
+    "options": [
+     "Sí, si se conserva el color.",
+     "No, todos los puntos deben moverse por igual.",
+     "Sí, basta mover tres esquinas."
+    ],
+    "correct": 1,
+    "explanation": "En una traslación todas las esquinas deben seguir el mismo desplazamiento.",
+    "type": "choice",
+    "hint": "Compara los cuatro recorridos."
+   }
+  ],
+  "research": "Dibuja un cuadrilátero en papel cuadriculado y traslada cada esquina dos lugares a la derecha. Comprueba un lado.",
+  "diagram": {
+   "title": "Los vértices viajan juntos",
+   "items": [
+    {
+     "label": "Original",
+     "detail": "Tres vértices."
+    },
+    {
+     "label": "Horizontal",
+     "detail": "Cuatro lugares."
+    },
+    {
+     "label": "Vertical",
+     "detail": "Un lugar."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Guíame para trasladar los vértices de un triángulo y detectar un punto colocado un lugar más allá. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🔺",
+   "➡️",
+   "⬆️"
+  ],
+  "fig": "geo4 11"
+ },
+ {
+  "id": "g04mag12",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Posiciones, giros y recorridos",
+  "title": "Un diseño al otro lado del eje",
+  "intro": "Una figura y su reflejo pueden formar un diseño simétrico. Cada punto y su correspondiente quedan a la misma distancia del eje, a lados opuestos.",
+  "sections": [
+   {
+    "title": "Eje vertical",
+    "text": "En la cuadrícula, el vértice azul más alejado está cuatro espacios a la izquierda del eje. Sigue su fila sin cambiar de altura hasta el eje."
+   },
+   {
+    "title": "Continúa la fila",
+    "text": "Avanza otros cuatro espacios a la derecha para encontrar el punto correspondiente. Repite con los otros vértices y luego únelos."
+   }
+  ],
+  "problem": "¿Qué separación hay entre ese vértice y su reflejo?",
+  "steps": [
+   "Cuenta cuatro espacios hasta el eje.",
+   "Cuenta cuatro al otro lado.",
+   "Suma las dos distancias."
+  ],
+  "answer": "Están separados por 8 espacios. El eje queda a mitad de camino.",
+  "quiz": {
+   "q": "Un punto está dos espacios a la izquierda de un eje vertical. ¿Dónde queda su reflejo?",
+   "options": [
+    "Dos a la derecha en la misma fila.",
+    "Dos arriba en la misma columna.",
+    "Cuatro a la derecha del eje."
+   ],
+   "correct": 0,
+   "explanation": "Se conservan distancia al eje y altura. Cambia el lado."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un punto está a 5 espacios del eje. ¿Cuántos espacios lo separan de su reflejo en dirección perpendicular al eje?",
+    "answers": [
+     "10"
+    ],
+    "explanation": "Son cinco de ida al eje y otros cinco al reflejo.",
+    "hint": "Duplica la distancia hasta el eje."
+   },
+   {
+    "q": "¿Qué ocurre al reflejar un punto que está justo sobre el eje?",
+    "options": [
+     "Avanza un espacio.",
+     "Se queda en el mismo lugar.",
+     "Desaparece."
+    ],
+    "correct": 1,
+    "explanation": "Su distancia al eje es cero. La posición reflejada coincide con la original.",
+    "type": "choice",
+    "hint": "Cuenta los espacios que lo separan del eje."
+   }
+  ],
+  "research": "Diseña una figura con un vértice sobre el eje. Dibuja su reflejo y explica por qué ese punto se queda en el mismo lugar.",
+  "diagram": {
+   "title": "Construcción simétrica",
+   "items": [
+    {
+     "label": "Original",
+     "detail": "A la izquierda."
+    },
+    {
+     "label": "Distancia",
+     "detail": "Cuento desde el eje."
+    },
+    {
+     "label": "Imagen",
+     "detail": "A la misma altura."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Hazme construir un diseño simétrico en una cuadrícula usando un eje vertical y comprobando alturas. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟦",
+   "📏",
+   "🟢"
+  ],
+  "fig": "geo4 12"
+ },
+ {
+  "id": "g04mag13",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Posiciones, giros y recorridos",
+  "title": "Dos giros con una brújula de papel",
+  "intro": "Una vuelta completa se puede dividir en cuatro cuartos. Cada cuarto corresponde a un ángulo recto. Dos cuartos en el mismo sentido forman media vuelta.",
+  "sections": [
+   {
+    "title": "Un orden para las direcciones",
+    "text": "Dibuja norte arriba, este a la derecha, sur abajo y oeste a la izquierda. Al girar en el sentido de las agujas del reloj seguimos ese orden y regresamos al norte."
+   },
+   {
+    "title": "Gira sobre un punto",
+    "text": "Mantén fija la base de una flecha de papel. Mueve solo su orientación. Comprueba la dirección después de cada giro antes de iniciar otro."
+   }
+  ],
+  "problem": "Una flecha apunta al norte. Gira dos cuartos a la derecha. ¿Dónde termina?",
+  "steps": [
+   "Parte del norte.",
+   "Gira un cuarto hacia el este.",
+   "Desde el este gira otro cuarto a la derecha."
+  ],
+  "answer": "Termina hacia el sur. Ha realizado media vuelta y mira en sentido opuesto al inicial.",
+  "quiz": {
+   "q": "Una flecha mira al este. Gira media vuelta. ¿Hacia dónde apunta?",
+   "options": [
+    "Sur.",
+    "Oeste.",
+    "Norte."
+   ],
+   "correct": 1,
+   "explanation": "La media vuelta conduce a la dirección opuesta. El oeste está frente al este."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos cuartos en un mismo sentido completan una vuelta?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "Cada giro recorre una de cuatro partes iguales.",
+    "hint": "Cuenta los cambios de norte a este, sur, oeste y de nuevo norte."
+   },
+   {
+    "q": "Una flecha mira al norte. Gira un cuarto a la izquierda y luego otro a la derecha. ¿Dónde termina?",
+    "options": [
+     "Sur.",
+     "Norte.",
+     "Oeste."
+    ],
+    "correct": 1,
+    "explanation": "Primero apunta al oeste y el segundo giro deshace el primero.",
+    "type": "choice",
+    "hint": "Observa que cambió el sentido del giro."
+   }
+  ],
+  "research": "Ensaya dos cuartos hacia la izquierda partiendo del norte. Compara el punto intermedio y la dirección final.",
+  "diagram": {
+   "title": "La flecha gira",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "Norte."
+    },
+    {
+     "label": "Primer cuarto",
+     "detail": "Este."
+    },
+    {
+     "label": "Segundo cuarto",
+     "detail": "Sur."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Propón giros consecutivos con una flecha de papel y pide explicar cada cambio. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "⬆️",
+   "➡️",
+   "⬇️"
+  ],
+  "fig": "geo4 13"
+ },
+ {
+  "id": "g04mag14",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Posiciones, giros y recorridos",
+  "title": "Dos esquinas en el croquis",
+  "intro": "En un croquis, derecha e izquierda dependen de hacia dónde mira quien avanza. Los puntos cardinales se mantienen fijos. En el dibujo el norte está arriba.",
+  "sections": [
+   {
+    "title": "La primera esquina",
+    "text": "Desde el colegio A una ficha avanza tres tramos al norte. Al girar un cuarto de vuelta a su derecha queda orientada al este y avanza cuatro tramos."
+   },
+   {
+    "title": "La segunda esquina",
+    "text": "La ficha está mirando al este. Su derecha apunta ahora hacia abajo en el croquis. Al girar un cuarto a la derecha y avanzar dos tramos llega a la biblioteca B."
+   }
+  ],
+  "problem": "¿En qué dirección queda la biblioteca respecto al colegio?",
+  "steps": [
+   "Compara los tres tramos al norte con los dos al sur.",
+   "Resta 3 − 2 y conserva un tramo al norte.",
+   "Cuenta los cuatro tramos al este."
+  ],
+  "answer": "B está cuatro tramos al este y uno al norte de A. El camino marcado recorre nueve tramos.",
+  "quiz": {
+   "q": "Una ficha mira al este y gira un cuarto a su derecha. ¿Qué dirección sigue?",
+   "options": [
+    "Oeste.",
+    "Sur.",
+    "Norte."
+   ],
+   "correct": 1,
+   "explanation": "En el orden de giro a la derecha, después del este viene el sur."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una ruta tiene 4 tramos al norte, 2 al este y 3 al sur. ¿Cuántos tramos recorre en total?",
+    "answers": [
+     "9"
+    ],
+    "explanation": "Se suman todos los tramos caminados, incluso los que cambian de dirección. 4 + 2 + 3 = 9.",
+    "hint": "Cuenta cada tramo recorrido."
+   },
+   {
+    "q": "Caminas en el plano cinco tramos al norte y luego tres al sur. ¿Dónde terminas respecto de la salida?",
+    "options": [
+     "Dos al sur.",
+     "Ocho al norte.",
+     "Dos al norte."
+    ],
+    "correct": 2,
+    "explanation": "Los tres al sur deshacen tres de los cinco al norte. Quedan dos al norte.",
+    "type": "choice",
+    "hint": "Esta vez interesa la posición final."
+   }
+  ],
+  "research": "Mueve una flecha de papel sobre el croquis. En cada esquina dibuja adónde apunta la derecha de la ficha.",
+  "diagram": {
+   "title": "Ruta del colegio a la biblioteca",
+   "items": [
+    {
+     "label": "Primero",
+     "detail": "Tres al norte."
+    },
+    {
+     "label": "Después",
+     "detail": "Cuatro al este."
+    },
+    {
+     "label": "Al final",
+     "detail": "Dos al sur."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Inventa una ruta en un croquis con dos giros. Pregunta hacia dónde está orientada la ficha en cada etapa. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "⬆️",
+   "➡️",
+   "⬇️"
+  ],
+  "fig": "geo4 14"
+ },
+ {
+  "id": "g04mag15",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Posiciones, giros y recorridos",
+  "title": "Cada tramo del plano vale 25 metros",
+  "intro": "La escala de un plano relaciona sus medidas con las distancias reales. En este croquis cada tramo entre cruces vecinos en horizontal o vertical representa 25 metros.",
+  "sections": [
+   {
+    "title": "Cuenta los espacios",
+    "text": "Una ruta de A a B sigue tres tramos hacia el este y cuatro al norte. Cuenta los espacios entre cruces. El punto de partida no añade un tramo."
+   },
+   {
+    "title": "Dos formas de calcular",
+    "text": "Puedes sumar los tramos y luego multiplicar por 25. También puedes convertir cada parte en metros antes de sumar."
+   }
+  ],
+  "problem": "¿Cuánto se recorre siguiendo la ruta marcada?",
+  "steps": [
+   "Convierte los tres tramos al este en 3 × 25 = 75 m.",
+   "Calcula 4 × 25 = 100 m hacia el norte.",
+   "Suma las distancias de ambas partes."
+  ],
+  "answer": "El recorrido mide 175 m. También se obtiene con 7 × 25 = 175.",
+  "quiz": {
+   "q": "Un recorrido tiene tres tramos de 20 m y dos más de 20 m. ¿Cuánto mide?",
+   "options": [
+    "40 m.",
+    "60 m.",
+    "100 m."
+   ],
+   "correct": 2,
+   "explanation": "Hay cinco tramos en total. Cada uno vale veinte metros y 5 × 20 = 100."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Cada tramo vale 25 m. ¿Cuántos metros representan seis tramos?",
+    "answers": [
+     "150"
+    ],
+    "explanation": "Seis grupos de 25 son 150 metros.",
+    "hint": "Calcula primero cuatro tramos y agrega dos."
+   },
+   {
+    "q": "Un trayecto recto une cinco cruces seguidos, del primero al quinto. Cada espacio vale 10 m. ¿Qué distancia representa?",
+    "options": [
+     "60 m.",
+     "50 m.",
+     "40 m."
+    ],
+    "correct": 2,
+    "explanation": "Entre cinco cruces consecutivos hay cuatro espacios. 4 × 10 = 40.",
+    "type": "choice",
+    "hint": "Cuenta los intervalos y no los puntos."
+   }
+  ],
+  "research": "En el mismo croquis inventa una ruta de ocho tramos. Calcula la distancia y comprueba si son doscientos metros.",
+  "diagram": {
+   "title": "Escala de un croquis",
+   "items": [
+    {
+     "label": "Clave",
+     "detail": "25 m por tramo."
+    },
+    {
+     "label": "Primer recorrido",
+     "detail": "Tres tramos."
+    },
+    {
+     "label": "Segundo recorrido",
+     "detail": "Cuatro tramos."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Dame un croquis con tramos iguales y una clave en metros. Pide resolver con dos métodos. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "📏",
+   "🏫",
+   "🌳"
+  ],
+  "fig": "geo4 15"
+ },
+ {
+  "id": "g04mag16",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Longitud y perímetro",
+  "title": "Un metro y sus cien centímetros",
+  "intro": "Un metro equivale a cien centímetros. Si una medida mezcla ambas unidades, convierte los metros a centímetros y suma los centímetros restantes.",
+  "sections": [
+   {
+    "title": "Una cinta para cada cartel",
+    "text": "La cinta azul mide 2 m y 25 cm. Los dos metros son 200 cm. Al añadir 25 cm obtenemos 225 cm."
+   },
+   {
+    "title": "Atención al resto",
+    "text": "La verde mide 2 m y 8 cm. Se suman 8 cm a los 200 cm iniciales. El resultado es 208 cm. Escribir 280 cm añadiría ochenta en lugar de ocho."
+   }
+  ],
+  "problem": "¿Cuántos centímetros más tiene la cinta azul que la verde?",
+  "steps": [
+   "Convierte la azul en 225 cm.",
+   "Expresa la verde como 208 cm.",
+   "Resta 225 − 208."
+  ],
+  "answer": "La azul tiene 17 cm más. Como los metros coinciden, también basta con calcular 25 − 8.",
+  "quiz": {
+   "q": "¿Cómo se expresan 4 m y 6 cm en centímetros?",
+   "options": [
+    "460 cm.",
+    "46 cm.",
+    "406 cm."
+   ],
+   "correct": 2,
+   "explanation": "Cuatro metros son cuatrocientos centímetros. Sumamos seis y obtenemos 406."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una cinta mide 3 m y 18 cm. ¿Cuántos centímetros mide en total?",
+    "answers": [
+     "318"
+    ],
+    "explanation": "Tres metros son 300 cm. Se añaden 18 cm.",
+    "hint": "Multiplica primero los metros por cien."
+   },
+   {
+    "q": "¿Qué medida equivale a 245 cm?",
+    "options": [
+     "2 m y 45 cm.",
+     "2 m y 5 cm.",
+     "24 m y 5 cm."
+    ],
+    "correct": 0,
+    "explanation": "Separamos dos grupos de cien y quedan 45 centímetros.",
+    "type": "choice",
+    "hint": "Extrae los metros completos."
+   }
+  ],
+  "research": "Dibuja una cinta de 306 cm como metros completos y centímetros sobrantes. Comprueba la conversión inversa.",
+  "diagram": {
+   "title": "Dos cintas de colores",
+   "items": [
+    {
+     "label": "Azul",
+     "detail": "2 m y 25 cm."
+    },
+    {
+     "label": "Verde",
+     "detail": "2 m y 8 cm."
+    },
+    {
+     "label": "Comparo",
+     "detail": "Todo en centímetros."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Propón conversiones con menos de diez centímetros sobrantes. Ayúdame a distinguir 305 de 350 cm. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟦",
+   "🟩",
+   "📏"
+  ],
+  "fig": "geo4 16"
+ },
+ {
+  "id": "g04mag17",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Longitud y perímetro",
+  "title": "Palmos para estimar, cinta para comprobar",
+  "intro": "Estimar es dar una medida cercana usando una referencia. Un palmo es la distancia entre los extremos del pulgar y el meñique al abrir la mano. Su longitud varía de una persona a otra.",
+  "sections": [
+   {
+    "title": "Una mesa de trabajo",
+    "text": "En este ejemplo, el palmo de una persona adulta mide cerca de 20 cm. El borde de una mesa ocupa unos cinco de esos palmos seguidos, sin espacios."
+   },
+   {
+    "title": "Comparo con una medición",
+    "text": "Una cinta métrica marca 97 cm desde un extremo hasta el otro. Esa lectura sirve para revisar cuánto se acercó la estimación."
+   }
+  ],
+  "problem": "¿Qué longitud se estimó y por cuántos centímetros superó la medida de la cinta?",
+  "steps": [
+   "Multiplica 5 × 20 para estimar.",
+   "Compara los 100 cm estimados con los 97 cm medidos.",
+   "Calcula 100 − 97."
+  ],
+  "answer": "Se estimó cerca de un metro. La estimación superó la medición por 3 cm.",
+  "quiz": {
+   "q": "Siete tiras de unos 10 cm cubren un borde. ¿Cuál es la estimación?",
+   "options": [
+    "700 cm.",
+    "17 cm.",
+    "70 cm."
+   ],
+   "correct": 2,
+   "explanation": "Siete grupos de aproximadamente diez centímetros dan unos setenta centímetros."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una estimación fue de 80 cm y la cinta marcó 86 cm. ¿De cuántos centímetros es la diferencia?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "La medida supera la estimación en 86 − 80 = 6 cm.",
+    "hint": "Resta la menor cantidad de la mayor."
+   },
+   {
+    "q": "¿Por qué dos personas pueden contar palmos distintos para la misma mesa?",
+    "options": [
+     "La mesa cambia de longitud al contar.",
+     "Sus palmos pueden tener longitudes diferentes.",
+     "Todos los palmos miden siempre 20 cm."
+    ],
+    "correct": 1,
+    "explanation": "Un palmo depende de la mano. Usar centímetros permite comparar mediciones con una misma unidad.",
+    "type": "choice",
+    "hint": "Distingue el objeto del instrumento."
+   }
+  ],
+  "research": "Con apoyo adulto, estima con una tira de 10 cm el lado de un cuaderno. Mide luego con una regla y compara.",
+  "diagram": {
+   "title": "Una referencia aproximada",
+   "items": [
+    {
+     "label": "Palmo",
+     "detail": "Cerca de 20 cm."
+    },
+    {
+     "label": "Estimación",
+     "detail": "Cinco palmos."
+    },
+    {
+     "label": "Verifico",
+     "detail": "Uso cinta métrica."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Dame una referencia aproximada y una medición distinta. Pregunta si estimé por encima o por debajo y por cuánto. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🖐️",
+   "📏",
+   "✅"
+  ],
+  "fig": "geo4 17"
+ },
+ {
+  "id": "g04mag18",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Longitud y perímetro",
+  "title": "La cerca que deja un portón",
+  "intro": "El perímetro es la longitud del contorno completo. Cuando una parte del borde se destina a una puerta, la cantidad de cerca que se compra puede ser menor que el perímetro.",
+  "sections": [
+   {
+    "title": "La vuelta completa",
+    "text": "Un huerto rectangular mide 8 m de largo y 5 m de ancho. Dos lados de cada medida suman 8 + 5 + 8 + 5 = 26 m."
+   },
+   {
+    "title": "Una entrada sin malla",
+    "text": "En un lado largo se deja un portón de 2 m. La abertura pertenece al borde del terreno, pero no lleva malla."
+   }
+  ],
+  "problem": "¿Cuántos metros de malla se necesitan sin contar sobrantes?",
+  "steps": [
+   "Calcula los dos largos, 16 m.",
+   "Suma los dos anchos, 10 m, para completar 26 m.",
+   "Descuenta una vez los 2 m del portón."
+  ],
+  "answer": "Se necesitan 24 m de malla. El perímetro del terreno sigue siendo 26 m.",
+  "quiz": {
+   "q": "Un jardín de 6 m por 4 m tiene un portón de 2 m. ¿Cuánta malla cubre el resto del borde?",
+   "options": [
+    "22 m.",
+    "20 m.",
+    "18 m."
+   ],
+   "correct": 2,
+   "explanation": "El contorno mide 2 × (6 + 4) = 20 m. Se descuentan dos metros del portón."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un terreno de 10 m por 7 m deja una entrada de 3 m. ¿Cuántos metros de cerca necesita sin contar la entrada?",
+    "answers": [
+     "31"
+    ],
+    "explanation": "El perímetro es 20 + 14 = 34 m. Restar tres deja 31 m.",
+    "hint": "Cuenta cuatro lados y descuenta una entrada."
+   },
+   {
+    "q": "Una puerta de 1 m se amplía a 2 m sin cambiar el terreno. ¿Qué pasa con la malla necesaria?",
+    "options": [
+     "Se necesitan 2 m más.",
+     "Se necesita 1 m menos.",
+     "El perímetro baja 2 m."
+    ],
+    "correct": 1,
+    "explanation": "La entrada crece un metro. El terreno conserva su perímetro y la malla cubre un metro menos.",
+    "type": "choice",
+    "hint": "Compara ambas aberturas."
+   }
+  ],
+  "research": "Imagina un huerto de 9 m por 6 m con una entrada de 3 m. Dibuja el borde y distingue portón de malla.",
+  "diagram": {
+   "title": "El huerto de la escuela",
+   "items": [
+    {
+     "label": "Largo",
+     "detail": "Dos lados de 8 m."
+    },
+    {
+     "label": "Ancho",
+     "detail": "Dos lados de 5 m."
+    },
+    {
+     "label": "Portón",
+     "detail": "Abertura de 2 m."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   },
+   {
+    "name": "PhET · Constructor de Áreas",
+    "url": "https://phet.colorado.edu/es/simulations/area-builder"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Plantea un cerco rectangular con una puerta. Pide distinguir la longitud total del material necesario. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🌿",
+   "📏",
+   "🚪"
+  ],
+  "fig": "geo4 18"
+ },
+ {
+  "id": "g04mag19",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Longitud y perímetro",
+  "title": "Recupero el ancho a partir del perímetro",
+  "intro": "En un rectángulo los lados opuestos miden igual. Para hallar el ancho a partir del perímetro, identifica qué longitudes ya están incluidas.",
+  "sections": [
+   {
+    "title": "Lo conocido aparece dos veces",
+    "text": "Un patio tiene 26 m de perímetro y 8 m de largo. Dos lados de 8 m ocupan 16 m de ese contorno."
+   },
+   {
+    "title": "El resto se reparte",
+    "text": "Al quitar los dos largos quedan los dos anchos juntos. Son iguales y cada uno mide la mitad de lo que queda."
+   }
+  ],
+  "problem": "¿Cuánto mide el ancho del patio?",
+  "steps": [
+   "Suma 8 + 8 = 16 m.",
+   "Resta 26 − 16 = 10 m.",
+   "Divide 10 entre los dos anchos."
+  ],
+  "answer": "Cada ancho mide 5 m. Comprueba que 8 + 5 + 8 + 5 = 26.",
+  "quiz": {
+   "q": "Un rectángulo tiene 30 cm de perímetro y 9 cm de largo. ¿Cuánto mide de ancho?",
+   "options": [
+    "21 cm.",
+    "12 cm.",
+    "6 cm."
+   ],
+   "correct": 2,
+   "explanation": "Dos largos miden 18 cm. Quedan 12 cm para dos anchos de 6 cm cada uno."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "El perímetro de un rectángulo es 40 m. Tiene 12 m de largo. ¿Cuántos metros mide de ancho?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "De 40 quitamos 24 y quedan 16 para dos anchos iguales. La mitad es 8.",
+    "hint": "Resta dos largos y divide el resto entre dos."
+   },
+   {
+    "q": "El perímetro es 34 cm y cada largo mide 10 cm. ¿Qué representa 34 − 20?",
+    "options": [
+     "Los dos anchos juntos.",
+     "Un solo ancho.",
+     "La superficie del rectángulo."
+    ],
+    "correct": 0,
+    "explanation": "Ya se quitaron ambos largos. Quedan las otras dos partes del contorno.",
+    "type": "choice",
+    "hint": "Piensa cuántos lados faltan por contar."
+   }
+  ],
+  "research": "Inventa otro patio rectangular de perímetro 26 m con diferente largo y comprueba el ancho.",
+  "diagram": {
+   "title": "Un marco rectangular",
+   "items": [
+    {
+     "label": "Contorno",
+     "detail": "26 m en total."
+    },
+    {
+     "label": "Dos largos",
+     "detail": "8 m cada uno."
+    },
+    {
+     "label": "Dos anchos",
+     "detail": "Reparto el resto."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   },
+   {
+    "name": "PhET · Constructor de Áreas",
+    "url": "https://phet.colorado.edu/es/simulations/area-builder"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Dame un perímetro par y un largo conocido. Pídeme hallar el ancho y comprobar los cuatro lados. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "📐",
+   "📏",
+   "🔎"
+  ],
+  "fig": "geo4 19"
+ },
+ {
+  "id": "g04mag20",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Longitud y perímetro",
+  "title": "El borde de un patio escalonado",
+  "intro": "Un polígono con un escalón también tiene perímetro. Sigue todo el borde, incluidos los tramos que entran en la figura.",
+  "sections": [
+   {
+    "title": "Una vuelta sin saltos",
+    "text": "Desde la esquina superior izquierda recorre 4 m a la derecha, 2 abajo, 3 a la derecha y 2 abajo. Regresa 7 m a la izquierda y 4 arriba."
+   },
+   {
+    "title": "Verifico el cierre",
+    "text": "Los dos tramos hacia la derecha suman 7 m, igual que el regreso horizontal. Las dos bajadas suman 4 m, igual que la subida."
+   }
+  ],
+  "problem": "¿Cuántos metros rodean el patio escalonado?",
+  "steps": [
+   "Suma los tramos horizontales, 4 + 3 + 7 = 14.",
+   "Suma los verticales, 2 + 2 + 4 = 8.",
+   "Junta ambos grupos."
+  ],
+  "answer": "La vuelta mide 22 m. También puedes sumar los seis tramos en orden.",
+  "quiz": {
+   "q": "Un borde cerrado mide por tramos 5, 2, 3, 4, 8 y 6 m. ¿Cuál es el perímetro?",
+   "options": [
+    "28 m.",
+    "14 m.",
+    "22 m."
+   ],
+   "correct": 0,
+   "explanation": "Se suman los seis lados. Los horizontales miden juntos 16 m y los verticales 12 m."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un recorrido cerrado avanza 3 m y luego 5 m a la derecha en dos tramos. Hay un solo tramo de regreso a la izquierda. ¿Cuántos metros mide ese regreso?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "Para volver a la posición horizontal de inicio debe compensar los 3 + 5 m.",
+    "hint": "Suma todos los avances hacia la derecha."
+   },
+   {
+    "q": "Un tramo del borde se mete hacia dentro y luego vuelve a salir. ¿Qué se cuenta al medir el perímetro?",
+    "options": [
+     "Solo la línea recta entre sus extremos.",
+     "Solo los lados más largos.",
+     "Todos los tramos del borde real."
+    ],
+    "correct": 2,
+    "explanation": "El perímetro sigue el contorno real, incluidos sus entrantes.",
+    "type": "choice",
+    "hint": "Imagina una hormiga que camina sobre el borde."
+   }
+  ],
+  "research": "Traza el recorrido en cuadrícula usando un cuadro por metro. Revisa que vuelvas al inicio sin cruzar el interior.",
+  "diagram": {
+   "title": "Seis tramos rectos",
+   "items": [
+    {
+     "label": "Horizontales",
+     "detail": "4, 3 y 7 m."
+    },
+    {
+     "label": "Verticales",
+     "detail": "2, 2 y 4 m."
+    },
+    {
+     "label": "Vuelta",
+     "detail": "Seis tramos."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   },
+   {
+    "name": "PhET · Constructor de Áreas",
+    "url": "https://phet.colorado.edu/es/simulations/area-builder"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Crea un contorno escalonado con seis tramos. Pídeme comprobar el cierre y sumar el perímetro. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "➡️",
+   "⬇️",
+   "📏"
+  ],
+  "fig": "geo4 20"
+ },
+ {
+  "id": "g04mag21",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Superficie y unidades de medida",
+  "title": "Misma cerca, distinta superficie",
+  "intro": "El perímetro mide el borde. El área mide la superficie cubierta. Dos figuras pueden tener la misma longitud de borde y cubrir cantidades distintas.",
+  "sections": [
+   {
+    "title": "La misma unidad",
+    "text": "Cada lado de un cuadradito mide una unidad. Los lados exteriores se cuentan en unidades de longitud y los cuadrados interiores en unidades cuadradas."
+   },
+   {
+    "title": "Los dos cercos",
+    "text": "En A sumamos 6 + 2 + 6 + 2 = 16. En B sumamos 5 + 3 + 5 + 3 = 16. Ahora comparamos lo que cabe dentro."
+   }
+  ],
+  "problem": "¿Qué rectángulo cubre más y cuánto más?",
+  "steps": [
+   "Cuenta dos filas de seis en A, en total 12.",
+   "En B cuenta tres filas de cinco, en total 15.",
+   "Resta 15 − 12."
+  ],
+  "answer": "B cubre 3 unidades cuadradas más que A, aunque ambos bordes miden 16 unidades.",
+  "quiz": {
+   "q": "¿Qué rectángulo cubre más si ambos tienen perímetro 20 unidades?",
+   "options": [
+    "El de 8 por 2.",
+    "Cubren igual.",
+    "El de 6 por 4."
+   ],
+   "correct": 2,
+   "explanation": "El de 6 por 4 cubre 24 cuadrados y el de 8 por 2 cubre 16. Igual perímetro permite áreas distintas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un rectángulo de 5 por 3 y otro de 7 por 1 tienen perímetro 16 unidades. ¿En cuántas unidades cuadradas supera el primero al segundo?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "Las áreas son 15 y 7. La diferencia es 8.",
+    "hint": "Multiplica las dimensiones de cada rectángulo y resta."
+   },
+   {
+    "q": "¿Qué se mide al contar cuadrados iguales que cubren una mesa sin huecos ni cruces?",
+    "options": [
+     "El perímetro.",
+     "La capacidad.",
+     "El área."
+    ],
+    "correct": 2,
+    "explanation": "Los cuadrados cubren la superficie. El perímetro se mide siguiendo el borde.",
+    "type": "choice",
+    "hint": "Piensa si estás midiendo dentro o alrededor."
+   }
+  ],
+  "research": "Dibuja un cuadrado de lado 4. Compáralo con A y B y ordena los tres por área.",
+  "diagram": {
+   "title": "Comparo dos rectángulos",
+   "items": [
+    {
+     "label": "A",
+     "detail": "6 por 2."
+    },
+    {
+     "label": "B",
+     "detail": "5 por 3."
+    },
+    {
+     "label": "Perímetro",
+     "detail": "16 unidades cada uno."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "PhET · Constructor de Áreas",
+    "url": "https://phet.colorado.edu/es/simulations/area-builder"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Guíame para encontrar dos rectángulos con igual perímetro y superficies diferentes usando unidades iguales. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟦",
+   "🟩",
+   "📏"
+  ],
+  "fig": "geo4 21"
+ },
+ {
+  "id": "g04mag22",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Superficie y unidades de medida",
+  "title": "Una superficie con dos unidades patrón",
+  "intro": "Una unidad patrón es una pieza que repetimos para medir. Si el patrón es más pequeño, pueden necesitarse más piezas aunque la superficie permanezca igual.",
+  "sections": [
+   {
+    "title": "Un mismo tapiz",
+    "text": "Un rectángulo contiene dos filas de tres cuadrados iguales. Una diagonal divide cada cuadrado en dos triángulos iguales."
+   },
+   {
+    "title": "La misma cobertura",
+    "text": "Podemos medir el tapiz con cuadrados enteros o con esos triángulos. Debemos indicar qué pieza cuenta como una unidad."
+   }
+  ],
+  "problem": "¿Cuántos triángulos de medio cuadrado cubren el tapiz?",
+  "steps": [
+   "Cuenta 2 × 3 = 6 cuadrados.",
+   "Cada uno aporta dos triángulos.",
+   "Multiplica 6 × 2."
+  ],
+  "answer": "El tapiz mide 6 cuadrados o 12 triángulos de medio cuadrado. La superficie se conserva.",
+  "quiz": {
+   "q": "Una figura cubre 10 cuadrados. ¿Cuántos medios cuadrados de esa misma unidad la cubren?",
+   "options": [
+    "10.",
+    "5.",
+    "20."
+   ],
+   "correct": 2,
+   "explanation": "Cada cuadrado equivale a dos mitades. Diez pares son veinte medios cuadrados."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un tapiz contiene 18 triángulos de medio cuadrado cada uno. ¿A cuántos cuadrados completos equivalen?",
+    "answers": [
+     "9"
+    ],
+    "explanation": "Agrupa los 18 triángulos en pares. Hay nueve pares.",
+    "hint": "Dos triángulos forman una unidad completa."
+   },
+   {
+    "q": "Dos equipos miden el mismo piso con unidades distintas y obtienen 8 y 16. ¿Qué conviene revisar primero?",
+    "options": [
+     "El tamaño de cada unidad patrón.",
+     "El color del piso.",
+     "La dirección de las ventanas."
+    ],
+    "correct": 0,
+    "explanation": "Si una unidad tiene la mitad de área pueden necesitarse el doble de piezas para el mismo piso.",
+    "type": "choice",
+    "hint": "Piensa en cuadrados y medios cuadrados."
+   }
+  ],
+  "research": "Marca diagonales en ocho cuadrados de papel. Cuenta cuántos triángulos aparecen y explica por qué el área no cambió.",
+  "diagram": {
+   "title": "Cambiar de unidad",
+   "items": [
+    {
+     "label": "Unidad A",
+     "detail": "Un cuadrado."
+    },
+    {
+     "label": "Unidad B",
+     "detail": "Medio cuadrado."
+    },
+    {
+     "label": "Equivalencia",
+     "detail": "Dos triángulos por cuadrado."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "PhET · Constructor de Áreas",
+    "url": "https://phet.colorado.edu/es/simulations/area-builder"
+   },
+   {
+    "name": "MINEDU · Construimos un tangram (kit de 2024, págs. 15 y 16)",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/items/92fae058-b1e6-45c2-b57c-b67e1c8f9a73"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Propón una superficie medida con cuadrados y medios cuadrados. Pregunta qué cantidad cambia y qué se conserva. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🔲",
+   "🔺",
+   "🧩"
+  ],
+  "fig": "geo4 22"
+ },
+ {
+  "id": "g04mag23",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Superficie y unidades de medida",
+  "title": "Dos zonas de un mismo jardín",
+  "intro": "Una figura compuesta puede medirse por partes. Conviene separar zonas conocidas que, juntas, cubran todo el espacio sin superposición.",
+  "sections": [
+   {
+    "title": "El jardín del aula",
+    "text": "En el plano, la zona de hierbas tiene cuatro columnas y tres filas. La zona de flores forma un cuadrado de dos por dos. Las baldosas de referencia son iguales."
+   },
+   {
+    "title": "La frontera compartida",
+    "text": "Las dos zonas se tocan en un borde. Ese borde no ocupa una fila de baldosas. Como ninguna baldosa pertenece a las dos zonas, se suman ambas superficies."
+   }
+  ],
+  "problem": "¿Cuántas baldosas iguales representa la superficie del jardín?",
+  "steps": [
+   "Calcula 4 × 3 = 12 para las hierbas.",
+   "Calcula 2 × 2 = 4 para las flores.",
+   "Suma las dos cantidades."
+  ],
+  "answer": "La superficie equivale a 16 baldosas. Las dos zonas usan la misma unidad.",
+  "quiz": {
+   "q": "Dos zonas unidas sin superposición miden 3 por 4 y 2 por 3 unidades. ¿Qué área tienen juntas?",
+   "options": [
+    "12 unidades cuadradas.",
+    "24 unidades cuadradas.",
+    "18 unidades cuadradas."
+   ],
+   "correct": 2,
+   "explanation": "Las zonas cubren 12 y 6 cuadrados. En total cubren 18."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una zona tiene cinco filas de tres baldosas y otra dos filas de cuatro. No se superponen. ¿Cuántas baldosas hay entre ambas?",
+    "answers": [
+     "23"
+    ],
+    "explanation": "En una hay 15 y en otra 8. La suma es 23.",
+    "hint": "Calcula las dos cantidades por separado."
+   },
+   {
+    "q": "Dos dibujos comparten exactamente un cuadrado de sus superficies. Si sumo las áreas de ambos, ¿qué debo corregir para medir la unión?",
+    "options": [
+     "Dejar dos veces el cuadrado compartido.",
+     "Sumar otro cuadrado.",
+     "Restar una vez el cuadrado compartido."
+    ],
+    "correct": 2,
+    "explanation": "El cuadrado común ya se contó en las dos áreas. Hay que conservarlo una sola vez.",
+    "type": "choice",
+    "hint": "Busca la pieza repetida."
+   }
+  ],
+  "research": "Dibuja las mismas dos zonas unidas por otro borde. Comprueba si cambia la cantidad de baldosas que las forman.",
+  "diagram": {
+   "title": "Sumar sin repetir",
+   "items": [
+    {
+     "label": "Hierbas",
+     "detail": "4 por 3."
+    },
+    {
+     "label": "Flores",
+     "detail": "2 por 2."
+    },
+    {
+     "label": "Jardín",
+     "detail": "Una sola superficie."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "GeoGebra · Geometría",
+    "url": "https://www.geogebra.org/geometry?lang=es"
+   },
+   {
+    "name": "PhET · Constructor de Áreas",
+    "url": "https://phet.colorado.edu/es/simulations/area-builder"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Crea una figura con dos zonas rectangulares sin superposición. Pídeme justificar por qué puedo sumar las áreas. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟦",
+   "🟩",
+   "🌱"
+  ],
+  "fig": "geo4 23"
+ },
+ {
+  "id": "g04mag24",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Capacidad en litros y fracciones",
+  "title": "Medios y cuartos de litro",
+  "intro": "La capacidad indica cuánto cabe en un recipiente lleno. Para medirla podemos usar el litro, cuyo símbolo es L, y fracciones de litro.",
+  "sections": [
+   {
+    "title": "Partes iguales",
+    "text": "Una barra representa un litro. Si la dividimos en cuatro partes iguales, cada una vale un cuarto de litro. Dos partes juntas representan medio litro."
+   },
+   {
+    "title": "La misma cantidad",
+    "text": "Un recipiente de un litro se puede llenar con dos medidas de medio litro o con cuatro medidas de un cuarto. En cada caso usamos medidas completas y no derramamos."
+   }
+  ],
+  "problem": "¿Cuántas medidas de un cuarto equivalen a una de medio litro?",
+  "steps": [
+   "Marca cuatro partes iguales en la barra de un litro.",
+   "Señala la mitad de la barra.",
+   "Cuenta las partes que quedaron señaladas."
+  ],
+  "answer": "Dos medidas de un cuarto equivalen a medio litro.",
+  "quiz": {
+   "q": "¿Qué conjunto llena exactamente un litro?",
+   "options": [
+    "Dos cuartos de litro.",
+    "Dos medios litros.",
+    "Tres cuartos de litro."
+   ],
+   "correct": 1,
+   "explanation": "Dos mitades forman un entero. Dos cuartos equivalen solo a una mitad."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas medidas de un cuarto de litro llenan dos litros completos?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "Un litro requiere cuatro cuartos y dos litros necesitan ocho.",
+    "hint": "Usa cuatro partes por cada litro."
+   },
+   {
+    "q": "Una jarra de un litro contiene medio litro. ¿Cuántos vasos de un cuarto de litro faltan para llenarla?",
+    "options": [
+     "Uno.",
+     "Cuatro.",
+     "Dos."
+    ],
+    "correct": 2,
+    "explanation": "Falta medio litro y cada medio contiene dos cuartos.",
+    "type": "choice",
+    "hint": "Cuenta las partes sin llenar de la barra."
+   }
+  ],
+  "research": "Representa dos litros con dos tiras iguales. Marca medios en una y cuartos en la otra. Explica cómo se corresponden sus divisiones.",
+  "diagram": {
+   "title": "Un litro en partes",
+   "items": [
+    {
+     "label": "Un cuarto",
+     "detail": "1/4 L."
+    },
+    {
+     "label": "Dos cuartos",
+     "detail": "1/2 L."
+    },
+    {
+     "label": "Cuatro cuartos",
+     "detail": "1 L."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "PhET · Fracciones: Intro",
+    "url": "https://phet.colorado.edu/es/simulations/fractions-intro"
+   },
+   {
+    "name": "PhET · Fracciones: Igualdades",
+    "url": "https://phet.colorado.edu/es/simulations/fractions-equality"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Propón equivalencias de un litro con medios y cuartos usando tiras de papel. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🥛",
+   "🫗",
+   "🧃"
+  ],
+  "fig": "geo4 24"
+ },
+ {
+  "id": "g04mag25",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Capacidad en litros y fracciones",
+  "title": "Dos tamaños de recipiente",
+  "intro": "Cuando usamos recipientes de dos capacidades, podemos expresar todas las cantidades en cuartos de litro. Así comparamos unidades del mismo tamaño.",
+  "sections": [
+   {
+    "title": "Un pedido para la feria",
+    "text": "Hay dos litros de refresco. Se llenan dos jarras de medio litro cada una. El resto se reparte en vasos de un cuarto de litro."
+   },
+   {
+    "title": "El código del dibujo",
+    "text": "Cada bloque pequeño representa un cuarto de litro. Un par de bloques verdes forma una jarra. Cada bloque azul representa un vaso."
+   }
+  ],
+  "problem": "¿Cuántos vasos completos se pueden llenar después de las dos jarras?",
+  "steps": [
+   "Convierte dos litros en ocho cuartos.",
+   "Las dos jarras usan cuatro cuartos en total.",
+   "Resta 8 − 4 = 4 cuartos."
+  ],
+  "answer": "Se llenan cuatro vasos de un cuarto de litro. Las jarras y los vasos juntos contienen dos litros.",
+  "quiz": {
+   "q": "¿Cuántos vasos de un cuarto de litro equivalen a tres jarras de medio litro?",
+   "options": [
+    "3.",
+    "12.",
+    "6."
+   ],
+   "correct": 2,
+   "explanation": "Cada jarra equivale a dos vasos. Tres jarras equivalen a seis."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Hay 3 litros. Se llenan dos jarras de medio litro. ¿Cuántos vasos de un cuarto de litro se llenan con el resto?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "Las dos jarras usan un litro. Quedan dos litros, que contienen ocho cuartos.",
+    "hint": "Calcula primero cuánto usan juntas las dos jarras."
+   },
+   {
+    "q": "¿Qué combinación suma exactamente un litro?",
+    "options": [
+     "Dos jarras de medio litro y un cuarto adicional.",
+     "Una jarra de medio litro y dos vasos de un cuarto.",
+     "Una jarra de medio litro y un solo cuarto."
+    ],
+    "correct": 1,
+    "explanation": "Medio litro equivale a dos cuartos. Dos más completan cuatro cuartos.",
+    "type": "choice",
+    "hint": "Usa cuatro cuartos como meta."
+   }
+  ],
+  "research": "Usa ocho fichas de papel como cuartos de litro. Prueba llenar una sola jarra de medio litro y cuenta los vasos restantes.",
+  "diagram": {
+   "title": "Reparto de dos litros",
+   "items": [
+    {
+     "label": "Jarra",
+     "detail": "Medio litro."
+    },
+    {
+     "label": "Vaso",
+     "detail": "Un cuarto de litro."
+    },
+    {
+     "label": "Comparo",
+     "detail": "Una jarra vale dos vasos."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "PhET · Fracciones: Intro",
+    "url": "https://phet.colorado.edu/es/simulations/fractions-intro"
+   },
+   {
+    "name": "PhET · Fracciones: Igualdades",
+    "url": "https://phet.colorado.edu/es/simulations/fractions-equality"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Crea un reparto con jarras de medio litro y vasos de cuarto. Pide convertir toda la cantidad en cuartos antes de repartir. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🟩",
+   "🟦",
+   "🧮"
+  ],
+  "fig": "geo4 25"
+ },
+ {
+  "id": "g04mag26",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de forma, movimiento y localización",
+  "unit": "Capacidad en litros y fracciones",
+  "title": "¿Alcanza para nueve vasos?",
+  "intro": "Para decidir si una cantidad alcanza, compara lo disponible con lo pedido en la misma unidad. Un sobrante puede llenar otro recipiente o ser insuficiente para ello.",
+  "sections": [
+   {
+    "title": "Reservas para el taller",
+    "text": "Una clase tiene dos litros y medio de agua para un modelo de reparto. Se quieren llenar nueve vasos de un cuarto de litro cada uno."
+   },
+   {
+    "title": "Comparo en cuartos",
+    "text": "Cada litro contiene cuatro cuartos. Medio litro adicional aporta dos más. En el dibujo se marca un cuarto por vaso."
+   }
+  ],
+  "problem": "¿Alcanza para los nueve vasos y cuánto queda?",
+  "steps": [
+   "Convierte dos litros y medio en 4 + 4 + 2 = 10 cuartos.",
+   "Separa nueve cuartos para los nueve vasos.",
+   "Calcula 10 − 9 = 1."
+  ],
+  "answer": "Sí. Queda un cuarto de litro, suficiente para otro vaso igual. Diez vasos completarían los dos litros y medio.",
+  "quiz": {
+   "q": "Hay un litro y medio para cinco vasos de un cuarto. ¿Cuánto sobra tras llenarlos?",
+   "options": [
+    "Medio litro.",
+    "Un cuarto de litro.",
+    "Nada."
+   ],
+   "correct": 1,
+   "explanation": "Un litro y medio equivale a seis cuartos. Al usar cinco queda uno."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Con tres litros y medio, ¿cuántos vasos completos de un cuarto de litro se pueden llenar?",
+    "answers": [
+     "14"
+    ],
+    "explanation": "Tres litros contienen doce cuartos. Medio litro agrega dos. En total hay catorce.",
+    "hint": "Suma cuatro por litro y dos por el medio."
+   },
+   {
+    "q": "Se necesitan once vasos de un cuarto de litro. Solo hay dos litros y medio. ¿Qué falta?",
+    "options": [
+     "Medio litro.",
+     "Un litro.",
+     "Un cuarto de litro."
+    ],
+    "correct": 2,
+    "explanation": "Hay diez cuartos y se necesitan once. Falta exactamente un cuarto.",
+    "type": "choice",
+    "hint": "Compara el número de cuartos disponibles con el de vasos."
+   }
+  ],
+  "research": "Representa en papel tres litros y medio con una ficha por cuarto. Decide si alcanzan para quince vasos de un cuarto y explica por qué.",
+  "diagram": {
+   "title": "Calcular y comprobar el sobrante",
+   "items": [
+    {
+     "label": "Disponible",
+     "detail": "Dos litros y medio."
+    },
+    {
+     "label": "Pedido",
+     "detail": "Nueve cuartos."
+    },
+    {
+     "label": "Sobrante",
+     "detail": "Una parte de la barra."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 26 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=146"
+   },
+   {
+    "name": "MINEDU · Forma y localización en 4.º de primaria (PDF, págs. 260 y 261, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=260"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "PhET · Fracciones: Intro",
+    "url": "https://phet.colorado.edu/es/simulations/fractions-intro"
+   },
+   {
+    "name": "PhET · Fracciones: Igualdades",
+    "url": "https://phet.colorado.edu/es/simulations/fractions-equality"
+   }
+  ],
+  "prompt": "Ayúdame con Matemática de 4.º de primaria en Perú. Dame un caso con litros enteros y medio litro adicional. Pídeme comparar lo disponible con el pedido y explicar el sobrante o faltante. Usa objetos seguros o un dibujo. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Pídeme que compruebe mi solución.",
+  "iconos": [
+   "🫗",
+   "🥛",
+   "🔎"
+  ],
+  "fig": "geo4 26"
+ }
+]

@@ -1,0 +1,4034 @@
+[
+ {
+  "id": "g04maq01",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "El valor de las cuatro cifras",
+  "title": "Diez centenas forman un millar",
+  "intro": "Una unidad de millar agrupa 1 000 unidades. Si haces paquetes de diez, reúnes 100 paquetes. Si los haces de cien, reúnes 10 paquetes.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Toma diez tarjetas de cien. Júntalas en un sobre de mil y deja sueltas las que sobren. Describe cada cambio sin perder la cuenta de los objetos."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Mil se escribe con un uno y tres ceros. El primer cero reserva el sitio de las centenas, el siguiente el de las decenas y el último el de las unidades."
+   }
+  ],
+  "problem": "Una imprenta de Tacna organiza 13 paquetes de 100 afiches. ¿Cuántos afiches tiene?",
+  "steps": [
+   "Con 10 paquetes de 100 afiches completas el primer millar.",
+   "Quedan tres paquetes de cien. Suma 1 000 + 300."
+  ],
+  "answer": "Hay 1 300 afiches.",
+  "quiz": {
+   "q": "¿Cuántas centenas equivalen a dos millares?",
+   "options": [
+    "200",
+    "2",
+    "20"
+   ],
+   "correct": 2,
+   "explanation": "Cada millar vale diez centenas. Dos veces diez centenas son veinte centenas.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "El municipio recibe 32 cajas de 100 cuadernos. ¿Cuántos cuadernos recibe?",
+    "answers": [
+     "3200"
+    ],
+    "explanation": "Agrupa 30 cajas en tres millares. Dos cajas más suman 200 cuadernos y obtienes 3 200.",
+    "hint": "Toma diez tarjetas de cien. Júntalas en un sobre de mil y deja sueltas las que sobren. Describe cada cambio sin perder la cuenta de los objetos."
+   },
+   {
+    "q": "¿Qué cambio conserva la cantidad de 1 000 hojas?",
+    "options": [
+     "100 grupos de 10",
+     "1 000 grupos de 10",
+     "10 grupos de 10"
+    ],
+    "correct": 0,
+    "explanation": "Cien grupos de diez hojas reúnen mil. Las otras dos formas darían cien y diez mil.",
+    "type": "choice"
+   }
+  ],
+  "research": "Haz tarjetas de 100 y forma dos millares y cuatro centenas. Explica cuántas tarjetas necesitarías si cada una pasara a valer 10.",
+  "diagram": {
+   "title": "Diez centenas forman un millar",
+   "items": [
+    {
+     "label": "Un sobre",
+     "detail": "10 paquetes de cien"
+    },
+    {
+     "label": "Tres paquetes",
+     "detail": "300 afiches"
+    },
+    {
+     "label": "Total",
+     "detail": "1 millar y 3 centenas"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Diez centenas forman un millar» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Una imprenta de Tacna organiza 13 paquetes de 100 afiches. ¿Cuántos afiches tiene? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre el valor de las cuatro cifras.",
+  "fig": "digits 1300"
+ },
+ {
+  "id": "g04maq02",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "El valor de las cuatro cifras",
+  "title": "Leer miles cuando una posición está vacía",
+  "intro": "En un número de cuatro cifras primero se nombra la cantidad de miles y después el grupo de tres cifras de la derecha.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Escribe cada parte en su sitio. Al escuchar «mil» sin otra cantidad delante coloca un uno en los millares. Usa el cero cuando una posición quede vacía."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "En «cinco mil ocho» hay cinco millares y ocho unidades. Se escribe 5 008, con dos ceros entre el cinco y el ocho."
+   }
+  ],
+  "problem": "En una caja del archivo de Puno dice «tres mil cuarenta y dos». ¿Qué número hay que buscar en el catálogo?",
+  "steps": [
+   "Escribe el 3 en los millares. La parte que queda es cuarenta y dos.",
+   "No se nombran centenas. Coloca 0 en esa posición, 4 en las decenas y 2 en las unidades."
+  ],
+  "answer": "Busca el número 3 042.",
+  "quiz": {
+   "q": "¿Cómo se lee 6 015?",
+   "options": [
+    "Seis mil ciento cinco",
+    "Seiscientos quince",
+    "Seis mil quince"
+   ],
+   "correct": 2,
+   "explanation": "El seis está en los millares. A la derecha quedan cero centenas y quince unidades.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Escribe en cifras «mil doscientos nueve».",
+    "answers": [
+     "1209"
+    ],
+    "explanation": "Hay un millar, dos centenas, cero decenas y nueve unidades.",
+    "hint": "Escribe cada parte en su sitio. Al escuchar «mil» sin otra cantidad delante coloca un uno en los millares. Usa el cero cuando una posición quede vacía."
+   },
+   {
+    "q": "¿Qué número corresponde a «ocho mil setenta»?",
+    "options": [
+     "8 007",
+     "8 700",
+     "8 070"
+    ],
+    "correct": 2,
+    "explanation": "Setenta son siete decenas, de modo que el siete se ubica justo antes de la última cifra.",
+    "type": "choice"
+   }
+  ],
+  "research": "Inventa tres nombres de números que tengan dos ceros. Escribe uno con los ceros juntos y otro con los ceros separados.",
+  "diagram": {
+   "title": "Leer miles cuando una posición está vacía",
+   "items": [
+    {
+     "label": "Tres mil",
+     "detail": "3 grupos de mil"
+    },
+    {
+     "label": "Cero centenas",
+     "detail": "Se guarda el lugar"
+    },
+    {
+     "label": "Cuarenta y dos",
+     "detail": "4 decenas y 2 unidades"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Leer miles cuando una posición está vacía» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. En una caja del archivo de Puno dice «tres mil cuarenta y dos». ¿Qué número hay que buscar en el catálogo? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre el valor de las cuatro cifras.",
+  "fig": "digits 3042"
+ },
+ {
+  "id": "g04maq03",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "El valor de las cuatro cifras",
+  "title": "Una cifra que cambia de valor",
+  "intro": "El valor posicional indica cuánto representa una cifra según el lugar que ocupa. Cada paso hacia la izquierda multiplica ese valor por diez.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Empieza a leer las posiciones desde la derecha. Señala unidades, decenas, centenas y millares. Multiplica cada cifra por el valor de su columna."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Dos cifras iguales pueden representar cantidades distintas. Fíjate en cuánto aporta cada una al número completo."
+   }
+  ],
+  "problem": "En el número 4 248 aparece dos veces el 4. ¿Cuánto más vale el primero que el segundo?",
+  "steps": [
+   "El cuatro de la izquierda representa 4 millares, es decir 4 000. El otro ocupa las decenas y representa 40.",
+   "Para saber cuánto más vale el primero, resta 4 000 − 40."
+  ],
+  "answer": "El primero vale 3 960 unidades más.",
+  "quiz": {
+   "q": "¿Qué valor tiene el 7 en 5 731?",
+   "options": [
+    "7 000",
+    "700",
+    "70"
+   ],
+   "correct": 1,
+   "explanation": "El siete ocupa la tercera posición contando desde la derecha, que corresponde a las centenas.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En 8 803, ¿cuántas unidades representa el segundo 8 contando desde la izquierda?",
+    "answers": [
+     "800"
+    ],
+    "explanation": "El primer ocho representa millares y el segundo representa ocho centenas.",
+    "hint": "Empieza a leer las posiciones desde la derecha. Señala unidades, decenas, centenas y millares. Multiplica cada cifra por el valor de su columna."
+   },
+   {
+    "q": "En una tabla el 5 pasa de decenas a centenas. ¿Cómo cambia su valor?",
+    "options": [
+     "Se divide entre 10",
+     "Se multiplica por 10",
+     "Se suma 10"
+    ],
+    "correct": 1,
+    "explanation": "Se pasa de 50 a 500. Cada decena se ha convertido en una centena.",
+    "type": "choice"
+   }
+  ],
+  "research": "Coloca dos cifras iguales en distintas columnas. Escribe sus valores y explica cuál cambiaría más el número si la sustituyeras por cero.",
+  "diagram": {
+   "title": "Una cifra que cambia de valor",
+   "items": [
+    {
+     "label": "Primer 4",
+     "detail": "Vale 4 000"
+    },
+    {
+     "label": "Segundo 4",
+     "detail": "Vale 40"
+    },
+    {
+     "label": "Diferencia",
+     "detail": "Se restan los dos valores"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Una cifra que cambia de valor» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. En el número 4 248 aparece dos veces el 4. ¿Cuánto más vale el primero que el segundo? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre el valor de las cuatro cifras.",
+  "fig": "digits 4248"
+ },
+ {
+  "id": "g04maq04",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "El valor de las cuatro cifras",
+  "title": "Descomponer de más de una manera",
+  "intro": "Descomponer un número es mostrar las cantidades que lo forman. Puedes usar la suma de sus valores posicionales o cambiar un millar por diez centenas.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Elige una columna. Si conviertes una unidad de esa columna en diez de la siguiente, vuelve a sumar para comprobar que conservas el total."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "La cifra de las centenas y el número de centenas completas son dos datos distintos. En 1 250 la cifra es 2 y caben 12 centenas completas."
+   }
+  ],
+  "problem": "En una librería hay 2 635 etiquetas. Se guardan solo en fajos de cien y quedan algunas sueltas. ¿Cuántos fajos se llenan y cuántas etiquetas sobran?",
+  "steps": [
+   "Separa 2 000 + 600 + 30 + 5. Cambia los dos millares por veinte centenas.",
+   "Reúne 20 + 6 = 26 centenas y cuenta las 35 etiquetas que no llegan a cien."
+  ],
+  "answer": "Se llenan 26 fajos y quedan 35 etiquetas.",
+  "quiz": {
+   "q": "¿Cuál es otra forma de representar 3 480?",
+   "options": [
+    "3 centenas y 48 decenas",
+    "34 decenas y 8 unidades",
+    "34 centenas y 8 decenas"
+   ],
+   "correct": 2,
+   "explanation": "Treinta y cuatro centenas equivalen a 3 400. Ocho decenas añaden 80.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas decenas completas se pueden formar con 4 506 unidades?",
+    "answers": [
+     "450"
+    ],
+    "explanation": "Separa 4 500 en grupos de diez. Salen 450 grupos y sobran 6 unidades.",
+    "hint": "Elige una columna. Si conviertes una unidad de esa columna en diez de la siguiente, vuelve a sumar para comprobar que conservas el total."
+   },
+   {
+    "q": "¿Qué descomposición conserva 7 016?",
+    "options": [
+     "700 + 10 + 6",
+     "6 000 + 1 000 + 16",
+     "7 000 + 100 + 6"
+    ],
+    "correct": 1,
+    "explanation": "Seis millares más uno forman siete millares y el resto es dieciséis.",
+    "type": "choice"
+   }
+  ],
+  "research": "Descompón 3 216 en tarjetas de 1 000, 100, 10 y 1. Prueba dos formas que usen distinta cantidad de tarjetas.",
+  "diagram": {
+   "title": "Descomponer de más de una manera",
+   "items": [
+    {
+     "label": "Dos millares",
+     "detail": "20 centenas"
+    },
+    {
+     "label": "Seis centenas",
+     "detail": "6 fajos más"
+    },
+    {
+     "label": "Tres decenas y cinco",
+     "detail": "35 sin agrupar"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Descomponer de más de una manera» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. En una librería hay 2 635 etiquetas. Se guardan solo en fajos de cien y quedan algunas sueltas. ¿Cuántos fajos se llenan y cuántas etiquetas sobran? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre el valor de las cuatro cifras.",
+  "fig": "digits 2635"
+ },
+ {
+  "id": "g04maq05",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "El valor de las cuatro cifras",
+  "title": "Ordenar registros de cuatro cifras",
+  "intro": "Al comparar números con igual cantidad de cifras decide la primera posición en que difieren, comenzando por la izquierda.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Si coinciden los millares, compara las centenas. Sigue hacia las decenas y las unidades solo si los valores anteriores son iguales."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "El símbolo < tiene la punta hacia la cantidad menor. Prueba a leer el resultado de izquierda a derecha para revisar el orden."
+   }
+  ],
+  "problem": "Tres bibliotecas registraron 4 719, 4 791 y 4 197 visitas. ¿Cómo se ordenan de menos a más?",
+  "steps": [
+   "Los tres números tienen cuatro millares. El que tiene una centena es el más pequeño.",
+   "En los otros empatan las centenas. Compara una decena con nueve decenas."
+  ],
+  "answer": "El orden es 4 197 < 4 719 < 4 791.",
+  "quiz": {
+   "q": "¿Qué número es mayor que 6 590?",
+   "options": [
+    "6 509",
+    "6 059",
+    "6 609"
+   ],
+   "correct": 2,
+   "explanation": "El primer número tiene seis centenas. El de referencia tiene cinco y ambos tienen seis millares.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Escribe el número que queda al medio si ordenas 8 016, 8 061 y 8 006 de menor a mayor.",
+    "answers": [
+     "8016"
+    ],
+    "explanation": "Los millares y las centenas coinciden. Las decenas son cero, una y seis en orden creciente.",
+    "hint": "Si coinciden los millares, compara las centenas. Sigue hacia las decenas y las unidades solo si los valores anteriores son iguales."
+   },
+   {
+    "q": "¿Qué comparación es correcta?",
+    "options": [
+     "7 601 < 7 600",
+     "5 009 < 5 090",
+     "4 210 > 4 301"
+    ],
+    "correct": 1,
+    "explanation": "En la primera pareja se comparan cero y nueve decenas. En la segunda deciden las centenas y en la tercera las unidades.",
+    "type": "choice"
+   }
+  ],
+  "research": "Forma el mayor y el menor número de cuatro cifras con 0, 2, 4 y 8 sin repetir. Explica por qué el cero no puede ir primero.",
+  "diagram": {
+   "title": "Ordenar registros de cuatro cifras",
+   "items": [
+    {
+     "label": "Primer lugar",
+     "detail": "Una centena"
+    },
+    {
+     "label": "Segundo lugar",
+     "detail": "7 centenas y 1 decena"
+    },
+    {
+     "label": "Tercer lugar",
+     "detail": "7 centenas y 9 decenas"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Ordenar registros de cuatro cifras» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Tres bibliotecas registraron 4 719, 4 791 y 4 197 visitas. ¿Cómo se ordenan de menos a más? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre el valor de las cuatro cifras.",
+  "fig": "order 4719 4791 4197"
+ },
+ {
+  "id": "g04maq06",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "El valor de las cuatro cifras",
+  "title": "Saltos al siguiente millar",
+  "intro": "Contar de uno en uno permite ver cómo se encadenan los cambios de base diez al pasar de un número terminado en nueves al siguiente.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Cuando diez unidades forman una decena, comprueba si con ella se juntan diez decenas. Repite el cambio tantas veces como haga falta."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Para hallar el número anterior a un millar exacto, quita una unidad. Puedes comprobarlo volviéndola a sumar."
+   }
+  ],
+  "problem": "En una exposición de Cajamarca acaba de entrar la visita 2 999. ¿Qué número tendrá la siguiente entrada?",
+  "steps": [
+   "Suma uno a las nueve unidades. Cambia las diez por una decena, las diez decenas por una centena y las diez centenas por un millar.",
+   "Los dos millares del inicio se juntan con el nuevo millar. No quedan centenas, decenas ni unidades sueltas."
+  ],
+  "answer": "La entrada tendrá el número 3 000.",
+  "quiz": {
+   "q": "¿Qué número aparece justo antes de 5 000?",
+   "options": [
+    "4 990",
+    "4 999",
+    "5 001"
+   ],
+   "correct": 1,
+   "explanation": "Al sumar una unidad a 4 999 cambian las cuatro posiciones y se llega a 5 000.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Qué número aparece tres lugares después de 6 998 en el conteo de uno en uno?",
+    "answers": [
+     "7001"
+    ],
+    "explanation": "Los tres saltos llevan a 6 999, 7 000 y 7 001.",
+    "hint": "Cuando diez unidades forman una decena, comprueba si con ella se juntan diez decenas. Repite el cambio tantas veces como haga falta."
+   },
+   {
+    "q": "Al pasar de 3 899 a 3 900, ¿qué posición mantiene su cifra?",
+    "options": [
+     "Las unidades",
+     "Las centenas",
+     "Los millares"
+    ],
+    "correct": 2,
+    "explanation": "Los tres millares permanecen. Las centenas aumentan y tanto decenas como unidades pasan a cero.",
+    "type": "choice"
+   }
+  ],
+  "research": "Construye una tira de siete casillas con 8 000 al centro. Llénala y marca con otro color las cifras que cambian en cada paso.",
+  "diagram": {
+   "title": "Saltos al siguiente millar",
+   "items": [
+    {
+     "label": "9 y 1",
+     "detail": "Se forma una decena"
+    },
+    {
+     "label": "Cambios sucesivos",
+     "detail": "Decenas y centenas"
+    },
+    {
+     "label": "Nuevo millar",
+     "detail": "Se llega a 3 000"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Saltos al siguiente millar» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. En una exposición de Cajamarca acaba de entrar la visita 2 999. ¿Qué número tendrá la siguiente entrada? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre el valor de las cuatro cifras.",
+  "fig": "calc 2999 1 suma"
+ },
+ {
+  "id": "g04maq07",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "El valor de las cuatro cifras",
+  "title": "Lo que falta para llegar a mil",
+  "intro": "Completar un millar consiste en añadir exactamente la cantidad necesaria para alcanzar ese millar. Sirve para calcular mentalmente diferencias.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Avanza primero a una decena exacta, luego a una centena exacta y por último al millar. Suma los tamaños de los saltos."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Si ya estás en una decena o centena exacta, puedes saltarte ese tramo. El punto de llegada debe coincidir con la meta indicada."
+   }
+  ],
+  "problem": "En una campaña de reciclaje se reunieron 3 678 tapas. La meta es 4 000. ¿Cuántas faltan?",
+  "steps": [
+   "De 3 678 a 3 680 faltan 2 y de 3 680 a 3 700 faltan 20.",
+   "Desde 3 700 hasta 4 000 faltan 300. Junta 2 + 20 + 300."
+  ],
+  "answer": "Faltan 322 tapas.",
+  "quiz": {
+   "q": "¿Qué suma completa 7 000 a partir de 6 825?",
+   "options": [
+    "75 + 200",
+    "75 + 100",
+    "25 + 100"
+   ],
+   "correct": 1,
+   "explanation": "Se necesitan 75 para llegar a 6 900 y otras 100 para completar 7 000.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Qué cantidad falta para que 2 453 llegue a 3 000?",
+    "answers": [
+     "547"
+    ],
+    "explanation": "Avanza 47 hasta 2 500 y luego 500 hasta 3 000. Los dos saltos suman 547.",
+    "hint": "Avanza primero a una decena exacta, luego a una centena exacta y por último al millar. Suma los tamaños de los saltos."
+   },
+   {
+    "q": "Luz dice que a 8 970 le faltan 130 para llegar a 9 000. ¿Dónde se equivocó?",
+    "options": [
+     "Agregó una centena de más",
+     "Debió agregar otra centena",
+     "Le faltó sumar diez"
+    ],
+    "correct": 0,
+    "explanation": "Desde 8 970 bastan tres decenas. Con 130 llegaría a 9 100.",
+    "type": "choice"
+   }
+  ],
+  "research": "Elige un número entre 1 000 y 2 000 y dibuja tres saltos para completar 2 000. Repite con dos saltos y compara.",
+  "diagram": {
+   "title": "Lo que falta para llegar a mil",
+   "items": [
+    {
+     "label": "Hasta 3 680",
+     "detail": "Dos tapas"
+    },
+    {
+     "label": "Hasta 3 700",
+     "detail": "Veinte más"
+    },
+    {
+     "label": "Hasta 4 000",
+     "detail": "Trescientas más"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Lo que falta para llegar a mil» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. En una campaña de reciclaje se reunieron 3 678 tapas. La meta es 4 000. ¿Cuántas faltan? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre el valor de las cuatro cifras.",
+  "fig": "bandas proceso 3_678_+_2_=_3_680 3_680_+_20_=_3_700 3_700_+_300_=_4_000"
+ },
+ {
+  "id": "g04maq08",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "El valor de las cuatro cifras",
+  "title": "Redondear a decenas para estimar",
+  "intro": "Redondear a la decena más cercana reemplaza un número por el múltiplo de diez que queda a menor distancia. Puedes usarlo para estimar un total.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Localiza las dos decenas vecinas. Si las unidades son de 1 a 4 elige la menor. Para 5 a 9 elige la mayor con la regla escolar de redondeo."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Un número que acaba en cero ya es una decena exacta. Si está justo en medio, conviene indicar la regla que estás usando."
+   }
+  ],
+  "problem": "Una feria recibió 1 476 visitas en una semana. ¿Cuántas fueron aproximadamente si redondeas a decenas?",
+  "steps": [
+   "Entre 1 470 y 1 480 ubica el número 1 476. Hay una distancia de seis hacia abajo y de cuatro hacia arriba.",
+   "La segunda distancia es menor. Elige la decena más cercana."
+  ],
+  "answer": "Fueron unas 1 480 visitas.",
+  "quiz": {
+   "q": "¿Cómo queda 3 895 al redondear a decenas con la regla escolar?",
+   "options": [
+    "3 900",
+    "3 890",
+    "4 000"
+   ],
+   "correct": 0,
+   "explanation": "El número está justo al medio entre 3 890 y 3 900. Se elige la decena superior.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Redondea 6 143 a la decena más cercana.",
+    "answers": [
+     "6140"
+    ],
+    "explanation": "Hay tres unidades hasta 6 140 y siete hasta 6 150. Gana la distancia menor.",
+    "hint": "Localiza las dos decenas vecinas. Si las unidades son de 1 a 4 elige la menor. Para 5 a 9 elige la mayor con la regla escolar de redondeo."
+   },
+   {
+    "q": "Hay 1 122 lápices y 2 087 colores. Al redondear cada cantidad a decenas y sumar, ¿qué estimas?",
+    "options": [
+     "3 220",
+     "3 210",
+     "3 200"
+    ],
+    "correct": 1,
+    "explanation": "Se aproximan a 1 120 y 2 090. La suma estimada es 3 210.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja una recta desde 2 440 hasta 2 450. Marca las unidades que redondearías a 2 450 y explica qué haces en el centro.",
+  "diagram": {
+   "title": "Redondear a decenas para estimar",
+   "items": [
+    {
+     "label": "Vecino inferior",
+     "detail": "1 470"
+    },
+    {
+     "label": "Distancia menor",
+     "detail": "4 unidades"
+    },
+    {
+     "label": "Vecino superior",
+     "detail": "1 480"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Redondear a decenas para estimar» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Una feria recibió 1 476 visitas en una semana. ¿Cuántas fueron aproximadamente si redondeas a decenas? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre el valor de las cuatro cifras.",
+  "fig": "nearest 1476 10"
+ },
+ {
+  "id": "g04maq09",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Sumar, comparar e igualar",
+  "title": "Sumar cuando cambian tres columnas",
+  "intro": "Al reunir cantidades grandes, suma unidades con unidades, decenas con decenas y así hasta los millares. Un grupo de diez pasa como uno a la siguiente columna.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Empieza por la derecha. Escribe las unidades sueltas y marca el canje encima de la columna de la izquierda. Incluye cada canje una sola vez."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Estima antes de calcular. Si sumas algo más de 2 800 a algo más de 1 100, el resultado debe superar 3 900."
+   }
+  ],
+  "problem": "Dos turnos de una campaña reunieron 2 867 y 1 158 libros. ¿Cuántos libros reunieron en total?",
+  "steps": [
+   "Suma 7 + 8 = 15 unidades. Escribe 5 y pasa una decena. Luego suma 6 + 5 + 1 = 12 decenas.",
+   "Escribe 2 decenas. Suma 8 + 1 + 1 = 10 centenas, cambia por un millar y reúne 2 + 1 + 1 = 4 millares."
+  ],
+  "answer": "Se reunieron 4 025 libros.",
+  "quiz": {
+   "q": "Al sumar 1 475 y 2 659, ¿cuánto suman las decenas contando el canje de las unidades?",
+   "options": [
+    "12 decenas",
+    "14 decenas",
+    "13 decenas"
+   ],
+   "correct": 2,
+   "explanation": "Cinco y nueve forman catorce unidades. Pasa una decena y suma 7 + 5 + 1 = 13.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Se venden 3 684 entradas el sábado y 2 597 el domingo. ¿Cuántas se venden en total?",
+    "answers": [
+     "6281"
+    ],
+    "explanation": "Suma 3 684 + 2 500 = 6 184 y añade las 97 que faltan. Resultan 6 281.",
+    "hint": "Empieza por la derecha. Escribe las unidades sueltas y marca el canje encima de la columna de la izquierda. Incluye cada canje una sola vez."
+   },
+   {
+    "q": "¿Qué resultado puede verificarse al restar 1 998 del total 5 204?",
+    "options": [
+     "3 106",
+     "3 204",
+     "3 206"
+    ],
+    "correct": 2,
+    "explanation": "Resta 2 000 para obtener 3 204 y devuelve dos porque solo correspondía quitar 1 998.",
+    "type": "choice"
+   }
+  ],
+  "research": "Escribe una suma de dos números de cuatro cifras que termine en 000. Marca cuántos cambios de columna hiciste.",
+  "diagram": {
+   "title": "Sumar cuando cambian tres columnas",
+   "items": [
+    {
+     "label": "15 unidades",
+     "detail": "Quedan 5"
+    },
+    {
+     "label": "12 decenas",
+     "detail": "Quedan 2"
+    },
+    {
+     "label": "10 centenas",
+     "detail": "Pasa un millar"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Sumar cuando cambian tres columnas» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Dos turnos de una campaña reunieron 2 867 y 1 158 libros. ¿Cuántos libros reunieron en total? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre sumar, comparar e igualar.",
+  "fig": "calc 2867 1158 suma"
+ },
+ {
+  "id": "g04maq10",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Sumar, comparar e igualar",
+  "title": "Restar a través de varios ceros",
+  "intro": "Si no hay unidades suficientes para quitar, busca a la izquierda una posición con fichas y realiza cambios hasta la columna necesaria.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Cambia un millar por diez centenas. Para llegar a unidades cambia una de esas centenas por diez decenas y una de las decenas por diez unidades."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Escribe cuánto quedó en cada posición después de los cambios. Puedes recuperar el número inicial sumando los valores de esas posiciones."
+   }
+  ],
+  "problem": "Una escuela tenía 5 002 hojas de colores y usó 1 786. ¿Cuántas quedan?",
+  "steps": [
+   "Transforma 5 002 en 4 millares, 9 centenas, 9 decenas y 12 unidades. Las cantidades todavía suman 5 002.",
+   "Resta por columnas. Quedan 6 unidades, 1 decena, 2 centenas y 3 millares."
+  ],
+  "answer": "Quedan 3 216 hojas.",
+  "quiz": {
+   "q": "¿Qué forma de 4 000 permite retirar 7 unidades de inmediato?",
+   "options": [
+    "3 millares, 10 centenas y 10 unidades",
+    "3 millares, 9 centenas, 9 decenas y 10 unidades",
+    "4 millares, 9 decenas y 10 unidades"
+   ],
+   "correct": 1,
+   "explanation": "Al sumar 3 000 + 900 + 90 + 10 se recupera exactamente 4 000.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "De 6 003 boletos se entregan 2 475. ¿Cuántos quedan?",
+    "answers": [
+     "3528"
+    ],
+    "explanation": "Resta 2 400 y quedan 3 603. Quita otros 75 para llegar a 3 528.",
+    "hint": "Cambia un millar por diez centenas. Para llegar a unidades cambia una de esas centenas por diez decenas y una de las decenas por diez unidades."
+   },
+   {
+    "q": "¿Qué operación confirma que 7 000 − 2 364 = 4 636?",
+    "options": [
+     "4 636 + 2 364",
+     "4 636 − 2 364",
+     "7 000 + 2 364"
+    ],
+    "correct": 0,
+    "explanation": "Vuelve a reunir lo que quedó con lo que salió. El resultado debe ser 7 000.",
+    "type": "choice"
+   }
+  ],
+  "research": "Usa el tablero de canjes de Kantu para representar 3 000. Explica cómo dejarías 10 unidades sin cambiar el valor total.",
+  "diagram": {
+   "title": "Restar a través de varios ceros",
+   "items": [
+    {
+     "label": "Primer cambio",
+     "detail": "4 millares y 10 centenas"
+    },
+    {
+     "label": "Siguientes cambios",
+     "detail": "9 centenas y 9 decenas"
+    },
+    {
+     "label": "Última columna",
+     "detail": "12 unidades disponibles"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Restar a través de varios ceros» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Una escuela tenía 5 002 hojas de colores y usó 1 786. ¿Cuántas quedan? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre sumar, comparar e igualar.",
+  "fig": "calc 5002 1786 resta"
+ },
+ {
+  "id": "g04maq11",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Sumar, comparar e igualar",
+  "title": "Sumar con una compensación",
+  "intro": "La compensación consiste en convertir un sumando en un número cómodo y ajustar otro para que el total permanezca igual.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Observa cuánto le falta al primer sumando para alcanzar un número redondo. Pasa exactamente esa cantidad desde el segundo al primero y suma."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Si solo redondeas y olvidas ajustar, alteras el total. Revisa qué parte salió de un sumando y entró al otro."
+   }
+  ],
+  "problem": "Dos talleres prepararon 1 998 y 657 tarjetas. ¿Cómo calcular el total mentalmente?",
+  "steps": [
+   "A 1 998 le faltan 2 para llegar a 2 000. Toma 2 de las 657 tarjetas del segundo grupo.",
+   "Ahora los grupos tienen 2 000 y 655 tarjetas. Súmalos."
+  ],
+  "answer": "El total sigue siendo 2 655 tarjetas.",
+  "quiz": {
+   "q": "¿Qué suma equivale a 3 996 + 805?",
+   "options": [
+    "3 990 + 805",
+    "4 000 + 809",
+    "4 000 + 801"
+   ],
+   "correct": 2,
+   "explanation": "Al primer sumando le faltan cuatro y el segundo debe ceder esas cuatro unidades.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Calcula 2 987 + 614 pasando una parte de 614 al primer sumando.",
+    "answers": [
+     "3601"
+    ],
+    "explanation": "Pasa 13 para completar 3 000. Quedan 601 que se agregan al millar completo.",
+    "hint": "Observa cuánto le falta al primer sumando para alcanzar un número redondo. Pasa exactamente esa cantidad desde el segundo al primero y suma."
+   },
+   {
+    "q": "Si conviertes 4 899 + 236 en 4 900 + 236, ¿qué sucede con el total?",
+    "options": [
+     "Disminuye en 1",
+     "Permanece igual",
+     "Aumenta en 1"
+    ],
+    "correct": 2,
+    "explanation": "El primer sumando recibió una unidad que no salió del segundo. Para compensar se usaría 235.",
+    "type": "choice"
+   }
+  ],
+  "research": "Usa dos tarjetas para representar una suma. Corrige mentalmente una de ellas para que termine en dos ceros y ajusta la otra.",
+  "diagram": {
+   "title": "Sumar con una compensación",
+   "items": [
+    {
+     "label": "Primer taller",
+     "detail": "Recibe dos tarjetas"
+    },
+    {
+     "label": "Segundo taller",
+     "detail": "Cede dos tarjetas"
+    },
+    {
+     "label": "Ambos",
+     "detail": "Se conserva 2 655"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Sumar con una compensación» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Dos talleres prepararon 1 998 y 657 tarjetas. ¿Cómo calcular el total mentalmente? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre sumar, comparar e igualar.",
+  "fig": "twoSums 1998 657 2000 655"
+ },
+ {
+  "id": "g04maq12",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Sumar, comparar e igualar",
+  "title": "Comparar dos cantidades e igualar desde fuera",
+  "intro": "Para igualar una colección pequeña con una mayor puedes agregarle desde una reserva la diferencia entre ambas. La colección mayor conserva lo que tiene.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Identifica el valor más alto y resta el valor más bajo. Suma la diferencia al menor para comprobar que llega a la meta."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Pregunta de dónde vienen los objetos. Si pasan de una colección a otra, las dos cantidades cambian y se necesita otra estrategia."
+   }
+  ],
+  "problem": "La biblioteca A tiene 3 250 libros y la biblioteca B tiene 2 865. Llegan libros nuevos solo para B. ¿Cuántos necesita B para alcanzar a A?",
+  "steps": [
+   "Desde 2 865 faltan 135 para completar 3 000. Desde allí faltan 250 para llegar a 3 250.",
+   "Junta 135 + 250 = 385 y comprueba que 2 865 + 385 = 3 250."
+  ],
+  "answer": "Se necesitan 385 libros nuevos.",
+  "quiz": {
+   "q": "Hay 1 405 y 1 920 fichas en dos salones. ¿Qué cálculo indica cuántas fichas nuevas dar al primero para igualarlos?",
+   "options": [
+    "1 920 − 1 405",
+    "1 920 − 405",
+    "1 920 + 1 405"
+   ],
+   "correct": 0,
+   "explanation": "La cantidad necesaria es la distancia entre las dos colecciones completas.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una caja tiene 4 208 botones y la otra 3 690. ¿Cuántos deben añadirse desde una bolsa a la de menor cantidad para igualarlas?",
+    "answers": [
+     "518"
+    ],
+    "explanation": "Con 310 llegas a 4 000. Añade otros 208 y obtienes una diferencia de 518 botones.",
+    "hint": "Identifica el valor más alto y resta el valor más bajo. Suma la diferencia al menor para comprobar que llega a la meta."
+   },
+   {
+    "q": "Si 2 100 supera al segundo total en 370, ¿cuál es el segundo total?",
+    "options": [
+     "1 830",
+     "1 730",
+     "2 470"
+    ],
+    "correct": 1,
+    "explanation": "Conoces la cantidad mayor y la distancia. Quita 370 a 2 100 y verifica sumando.",
+    "type": "choice"
+   }
+  ],
+  "research": "Inventa un problema con dos bibliotecas y una donación de libros. Describe cuál de las dos aumenta y cuál queda igual.",
+  "diagram": {
+   "title": "Comparar dos cantidades e igualar desde fuera",
+   "items": [
+    {
+     "label": "Meta",
+     "detail": "3 250"
+    },
+    {
+     "label": "Cantidad menor",
+     "detail": "2 865"
+    },
+    {
+     "label": "Libros nuevos",
+     "detail": "385"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Comparar dos cantidades e igualar desde fuera» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. La biblioteca A tiene 3 250 libros y la biblioteca B tiene 2 865. Llegan libros nuevos solo para B. ¿Cuántos necesita B para alcanzar a A? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre sumar, comparar e igualar.",
+  "fig": "calc 3250 2865 resta"
+ },
+ {
+  "id": "g04maq13",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Sumar, comparar e igualar",
+  "title": "Equilibrar pasando objetos de un grupo a otro",
+  "intro": "Si un objeto pasa del grupo mayor al menor, la diferencia entre ambos baja en dos. El total se conserva porque todo lo que sale de un grupo entra al otro.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Calcula la diferencia inicial. Para repartir por igual, pasa la mitad de esa diferencia del mayor al menor. Verifica los dos nuevos totales."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Si la diferencia es impar y los objetos deben quedar enteros, no se pueden formar dos grupos iguales sin dejar algo aparte."
+   }
+  ],
+  "problem": "Dos almacenes de semillas tienen 1 460 y 1 220 sobres. ¿Cuántos sobres deben pasar del primero al segundo para que terminen iguales?",
+  "steps": [
+   "Calcula la diferencia. De 1 220 a 1 460 hay 240 sobres. La mitad de 240 es 120.",
+   "Al retirar 120 del primero quedan 1 340. Al sumar 120 al segundo también hay 1 340."
+  ],
+  "answer": "Deben pasar 120 sobres.",
+  "quiz": {
+   "q": "Dos grupos tienen 150 y 90 tarjetas. ¿Qué sucede al pasar 10 del primero al segundo?",
+   "options": [
+    "La diferencia sigue en 60",
+    "La diferencia queda en 40",
+    "La diferencia queda en 50"
+   ],
+   "correct": 1,
+   "explanation": "Quedan 140 y 100. Cada tarjeta trasladada reduce en dos la diferencia inicial de 60.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Dos cajas tienen 860 y 740 piezas. ¿Cuántas piezas deben trasladarse de la mayor a la menor para igualarlas?",
+    "answers": [
+     "60"
+    ],
+    "explanation": "La diferencia es 120. La mitad es 60 y ambas cajas quedan con 800 piezas.",
+    "hint": "Calcula la diferencia inicial. Para repartir por igual, pasa la mitad de esa diferencia del mayor al menor. Verifica los dos nuevos totales."
+   },
+   {
+    "q": "¿En qué par es imposible igualar pasando solo objetos enteros y usando todos?",
+    "options": [
+     "35 y 25",
+     "42 y 30",
+     "31 y 24"
+    ],
+    "correct": 2,
+    "explanation": "El primer par suma 55. Al agrupar de dos en dos queda una unidad suelta.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja dos grupos de tapitas con una diferencia de ocho. Haz una tabla para registrar cómo cambia la diferencia con cada traslado.",
+  "diagram": {
+   "title": "Equilibrar pasando objetos de un grupo a otro",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "240 de diferencia"
+    },
+    {
+     "label": "Traslado",
+     "detail": "La mitad de 240"
+    },
+    {
+     "label": "Llegada",
+     "detail": "1 340 en cada lugar"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Equilibrar pasando objetos de un grupo a otro» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Dos almacenes de semillas tienen 1 460 y 1 220 sobres. ¿Cuántos sobres deben pasar del primero al segundo para que terminen iguales? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre sumar, comparar e igualar.",
+  "fig": "twoSums 1460 1220 1340 1340"
+ },
+ {
+  "id": "g04maq14",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Sumar, comparar e igualar",
+  "title": "Buscar la cantidad del comienzo",
+  "intro": "A veces conoces el final de una historia y los cambios que ocurrieron, pero necesitas averiguar el comienzo. Para deshacer los cambios recorre la historia al revés.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Empieza con el resultado. Deshaz una entrega sumando lo que salió. Deshaz una llegada restando lo que entró. Comprueba siguiendo el orden original."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Distingue la cantidad final de la cantidad que cambió. Una flecha por cada hecho te ayuda a recordar qué ocurrió primero."
+   }
+  ],
+  "problem": "Una tienda recibe 430 cuadernos y luego vende 285. Al cerrar le quedan 1 975. ¿Cuántos tenía antes de recibir el pedido?",
+  "steps": [
+   "Devuelve los 285 vendidos. Justo antes de vender había 1 975 + 285 = 2 260.",
+   "Retira el pedido de 430 que acababa de llegar. Calcula 2 260 − 430 = 1 830."
+  ],
+  "answer": "La tienda comenzó con 1 830 cuadernos.",
+  "quiz": {
+   "q": "Un taller gastó 135 hojas y luego recibió 90. Si acabó con 600, ¿qué operación deshace primero el último hecho?",
+   "options": [
+    "600 − 135",
+    "600 + 90",
+    "600 − 90"
+   ],
+   "correct": 2,
+   "explanation": "Lo último fue recibir hojas. Retira esas 90 del total final para volver al momento anterior.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Tras prestar 320 libros y recuperar 145, quedaron 1 250. ¿Cuántos había al inicio?",
+    "answers": [
+     "1425"
+    ],
+    "explanation": "Quita los 145 que regresaron. A 1 105 súmale los 320 prestados para recuperar 1 425.",
+    "hint": "Empieza con el resultado. Deshaz una entrega sumando lo que salió. Deshaz una llegada restando lo que entró. Comprueba siguiendo el orden original."
+   },
+   {
+    "q": "Una colección aumentó en 200 y disminuyó en 500. ¿Cómo queda respecto del inicio?",
+    "options": [
+     "Con 300 más",
+     "Con 700 menos",
+     "Con 300 menos"
+    ],
+    "correct": 2,
+    "explanation": "De los 500 que salieron, 200 compensan la entrada y los otros 300 salen de la cantidad inicial.",
+    "type": "choice"
+   }
+  ],
+  "research": "Inventa dos cambios y escribe solo el resultado final. Intercambia el reto con alguien y verifiquen cada respuesta en el orden original.",
+  "diagram": {
+   "title": "Buscar la cantidad del comienzo",
+   "items": [
+    {
+     "label": "Final",
+     "detail": "1 975"
+    },
+    {
+     "label": "Antes de la venta",
+     "detail": "2 260"
+    },
+    {
+     "label": "Antes del pedido",
+     "detail": "1 830"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Buscar la cantidad del comienzo» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Una tienda recibe 430 cuadernos y luego vende 285. Al cerrar le quedan 1 975. ¿Cuántos tenía antes de recibir el pedido? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre sumar, comparar e igualar.",
+  "fig": "bandas proceso 1_975_+_285_=_2_260 2_260_−_430_=_1_830 1_830_+_430_−_285_=_1_975"
+ },
+ {
+  "id": "g04maq15",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Sumar, comparar e igualar",
+  "title": "Elegir los datos de una compra",
+  "intro": "Un problema puede mencionar precios, cantidades de personas y horarios. La pregunta permite elegir los datos que se necesitan y el orden de las operaciones.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Anota el precio de cada grupo de productos. Suma los gastos, compáralos con el presupuesto y calcula el dinero disponible."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Si el precio ya corresponde al grupo entero, multiplicarlo otra vez por la cantidad de personas cuenta dos veces el mismo gasto."
+   }
+  ],
+  "problem": "Para una feria de 80 familias se reservan S/ 2 500. Los materiales cuestan S/ 1 280 en total y el transporte S/ 645 en total. ¿Cuánto queda?",
+  "steps": [
+   "Las 80 familias describen la feria. Los dos gastos ya corresponden a toda la actividad. Suma 1 280 + 645 = 1 925.",
+   "Compara el gasto con el dinero reservado. Calcula 2 500 − 1 925 = 575."
+  ],
+  "answer": "Quedan S/ 575.",
+  "quiz": {
+   "q": "Para 30 estudiantes se compran libros por S/ 450 en total. ¿Qué dato adicional sirve para hallar cuánto dinero queda?",
+   "options": [
+    "La fecha de compra",
+    "El peso de los libros",
+    "El presupuesto inicial"
+   ],
+   "correct": 2,
+   "explanation": "Al presupuesto inicial se le quita el gasto. La fecha y el peso no indican cuánto dinero había.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una actividad tiene S/ 3 000 y gasta S/ 845 y S/ 1 388. ¿Cuántos soles quedan?",
+    "answers": [
+     "767"
+    ],
+    "explanation": "Los gastos suman 2 233. De esa cantidad a 3 000 faltan 767 soles.",
+    "hint": "Anota el precio de cada grupo de productos. Suma los gastos, compáralos con el presupuesto y calcula el dinero disponible."
+   },
+   {
+    "q": "Un grupo tiene S/ 900 y planea dos compras por S/ 520 y S/ 415. ¿Qué conclusión es correcta?",
+    "options": [
+     "Faltan 35 soles",
+     "Faltan 65 soles",
+     "Sobran 35 soles"
+    ],
+    "correct": 0,
+    "explanation": "Se necesitan 935 soles. El costo supera en 35 soles lo que se tiene.",
+    "type": "choice"
+   }
+  ],
+  "research": "Arma un presupuesto imaginario de una actividad escolar con dos gastos. Añade un dato que no haga falta para hallar el saldo.",
+  "diagram": {
+   "title": "Elegir los datos de una compra",
+   "items": [
+    {
+     "label": "Dos gastos",
+     "detail": "Ya son importes totales"
+    },
+    {
+     "label": "Disponible",
+     "detail": "2 500 soles"
+    },
+    {
+     "label": "Saldo",
+     "detail": "575 soles"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Elegir los datos de una compra» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Para una feria de 80 familias se reservan S/ 2 500. Los materiales cuestan S/ 1 280 en total y el transporte S/ 645 en total. ¿Cuánto queda? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre sumar, comparar e igualar.",
+  "fig": "bandas proceso 1_280_+_645_=_1_925 2_500_−_1_925_=_575 1_925_+_575_=_2_500"
+ },
+ {
+  "id": "g04maq16",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Multiplicar, agrupar y repartir",
+  "title": "Cambiar el orden de los factores",
+  "intro": "La propiedad conmutativa de la multiplicación permite cambiar el orden de dos factores sin cambiar el producto. Una cuadrícula que gira lo muestra con claridad.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Dibuja filas iguales. Cuenta las filas y las columnas, gira el papel un cuarto de vuelta y vuelve a contarlas. Los mismos puntos ocupan posiciones distintas."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "El total se conserva, aunque la descripción cambie. Siete cajas con cuatro piezas y cuatro cajas con siete piezas necesitan distinto número de cajas."
+   }
+  ],
+  "problem": "Un mural tiene 6 filas de 9 recuadros. Al girarlo, ¿cuántos recuadros tiene y en cuántas filas se ven?",
+  "steps": [
+   "Antes del giro hay 6 × 9 = 54 recuadros.",
+   "Las nueve columnas pasan a ser filas. Ahora se ven 9 × 6 = 54 recuadros."
+  ],
+  "answer": "Hay 54 recuadros distribuidos en 9 filas de 6.",
+  "quiz": {
+   "q": "Si sabes que 7 × 13 = 91, ¿qué otro cálculo da 91 por conmutatividad?",
+   "options": [
+    "7 + 13",
+    "13 − 7",
+    "13 × 7"
+   ],
+   "correct": 2,
+   "explanation": "El cambio se aplica al orden de los factores y conserva la multiplicación.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Hay 12 filas de 8 baldosas. ¿Cuántas baldosas hay si observas el piso desde el lado que muestra 8 filas?",
+    "answers": [
+     "96"
+    ],
+    "explanation": "Se ven ocho filas de doce. Puedes hacer 8 × 10 + 8 × 2 = 80 + 16.",
+    "hint": "Dibuja filas iguales. Cuenta las filas y las columnas, gira el papel un cuarto de vuelta y vuelve a contarlas. Los mismos puntos ocupan posiciones distintas."
+   },
+   {
+    "q": "¿Qué afirmación es cierta sobre 3 paquetes de 10 y 10 paquetes de 3?",
+    "options": [
+     "Usan igual número de paquetes",
+     "Cada paquete tiene igual cantidad",
+     "Reúnen la misma cantidad de objetos"
+    ],
+    "correct": 2,
+    "explanation": "En ambos casos hay treinta objetos, distribuidos en paquetes de tamaños distintos.",
+    "type": "choice"
+   }
+  ],
+  "research": "En una cuadrícula dibuja un arreglo rectangular de 36 puntos. Marca las dos multiplicaciones que se leen al girarlo.",
+  "diagram": {
+   "title": "Cambiar el orden de los factores",
+   "items": [
+    {
+     "label": "Antes",
+     "detail": "6 filas de 9"
+    },
+    {
+     "label": "Giro",
+     "detail": "Las columnas son filas"
+    },
+    {
+     "label": "Después",
+     "detail": "9 filas de 6"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Cambiar el orden de los factores» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Un mural tiene 6 filas de 9 recuadros. Al girarlo, ¿cuántos recuadros tiene y en cuántas filas se ven? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre multiplicar, agrupar y repartir.",
+  "fig": "array 6 9"
+ },
+ {
+  "id": "g04maq17",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Multiplicar, agrupar y repartir",
+  "title": "Agrupar tres factores de dos formas",
+  "intro": "La propiedad asociativa permite elegir qué dos factores multiplicar primero en un producto de tres factores. Agrupar de manera conveniente facilita el cálculo.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Busca una pareja que produzca una decena o una centena. Enciérrala entre paréntesis y multiplica el resultado por el factor restante."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Los paréntesis cambian qué se calcula primero. Los tres factores deben aparecer una sola vez y conservar el mismo orden al mostrar la propiedad asociativa."
+   }
+  ],
+  "problem": "Hay 7 cajas, cada caja contiene 4 bolsas y cada bolsa tiene 25 cuentas. ¿Cuántas cuentas hay?",
+  "steps": [
+   "Primero averigua cuántas cuentas entran en una caja. Cuatro bolsas de 25 hacen 100.",
+   "Multiplica 7 por 100. Puedes verificar con 28 bolsas en total por 25 cuentas cada una."
+  ],
+  "answer": "Hay 700 cuentas.",
+  "quiz": {
+   "q": "Para hallar 9 × 2 × 5 con facilidad, ¿qué agrupación forma primero una decena?",
+   "options": [
+    "9 × (2 + 5)",
+    "9 × (2 × 5)",
+    "(9 × 2) × 5"
+   ],
+   "correct": 1,
+   "explanation": "Dos por cinco da diez y facilita hacer 9 por diez.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En 8 salones hay 5 equipos de 6 participantes por salón. ¿Cuántos participantes hay?",
+    "answers": [
+     "240"
+    ],
+    "explanation": "Agrupa cinco por seis para obtener 30 participantes por salón. Ocho veces 30 suman 240.",
+    "hint": "Busca una pareja que produzca una decena o una centena. Enciérrala entre paréntesis y multiplica el resultado por el factor restante."
+   },
+   {
+    "q": "¿Qué igualdad muestra únicamente un cambio de agrupación?",
+    "options": [
+     "6 × 4 × 3 = 4 × 6 × 3",
+     "6 × (4 + 3) = 6 × 4 + 3",
+     "(6 × 4) × 3 = 6 × (4 × 3)"
+    ],
+    "correct": 2,
+    "explanation": "En la primera igualdad se conserva el orden 6, 4, 3 y se cambian solo los paréntesis.",
+    "type": "choice"
+   }
+  ],
+  "research": "Elige tres factores entre 2, 4, 5, 10 y 25. Haz dos agrupaciones y anota cuál te resultó más rápida.",
+  "diagram": {
+   "title": "Agrupar tres factores de dos formas",
+   "items": [
+    {
+     "label": "En una bolsa",
+     "detail": "25 cuentas"
+    },
+    {
+     "label": "En una caja",
+     "detail": "4 grupos de 25"
+    },
+    {
+     "label": "En siete cajas",
+     "detail": "7 centenas"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Agrupar tres factores de dos formas» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Hay 7 cajas, cada caja contiene 4 bolsas y cada bolsa tiene 25 cuentas. ¿Cuántas cuentas hay? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre multiplicar, agrupar y repartir.",
+  "fig": "bandas proceso 7_×_(4_×_25) 7_×_100_=_700 (7_×_4)_×_25_=_700"
+ },
+ {
+  "id": "g04maq18",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Multiplicar, agrupar y repartir",
+  "title": "Distribuir una multiplicación en dos partes",
+  "intro": "La propiedad distributiva permite multiplicar una suma por un número multiplicando cada sumando por ese número y reuniendo los resultados.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Separa la cantidad en decenas y unidades. Multiplica las decenas completas, luego las unidades y al final suma los dos productos parciales."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Al separar 34 en 30 y 4, la parte de las decenas sigue valiendo treinta. Mantén ese valor durante el cálculo."
+   }
+  ],
+  "problem": "En Piura, 8 canastas contienen 34 mangos cada una. ¿Cuántos mangos hay en las canastas?",
+  "steps": [
+   "Imagina que cada canasta tiene un grupo de 30 y otro de 4. En los grupos grandes hay 8 × 30 = 240 mangos.",
+   "En los grupos pequeños hay 8 × 4 = 32. Suma 240 + 32."
+  ],
+  "answer": "Hay 272 mangos.",
+  "quiz": {
+   "q": "¿Cómo se descompone 6 × 47?",
+   "options": [
+    "6 × 40 + 7",
+    "6 × 40 + 6 × 7",
+    "6 × 4 + 6 × 7"
+   ],
+   "correct": 1,
+   "explanation": "En cada grupo hay cuarenta y siete. Ambas partes se repiten seis veces.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una sala tiene 7 filas de 56 sillas. ¿Cuántas sillas son?",
+    "answers": [
+     "392"
+    ],
+    "explanation": "Siete grupos de 50 dan 350 y siete grupos de 6 dan 42. Al juntarlos obtienes 392.",
+    "hint": "Separa la cantidad en decenas y unidades. Multiplica las decenas completas, luego las unidades y al final suma los dos productos parciales."
+   },
+   {
+    "q": "Para calcular 9 × 29 como 9 × 30, ¿qué ajuste debes hacer después?",
+    "options": [
+     "Restar 1",
+     "Restar 9",
+     "Sumar 9"
+    ],
+    "correct": 1,
+    "explanation": "Se cuenta una unidad de más en cada uno de los nueve grupos. Retira las nueve unidades.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja una matriz de 5 filas de 14 casillas. Colorea por separado las diez primeras columnas y las cuatro últimas y calcula por partes.",
+  "diagram": {
+   "title": "Distribuir una multiplicación en dos partes",
+   "items": [
+    {
+     "label": "Por canasta",
+     "detail": "30 y 4"
+    },
+    {
+     "label": "Grupos grandes",
+     "detail": "240 mangos"
+    },
+    {
+     "label": "Grupos pequeños",
+     "detail": "32 mangos"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Distribuir una multiplicación en dos partes» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. En Piura, 8 canastas contienen 34 mangos cada una. ¿Cuántos mangos hay en las canastas? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre multiplicar, agrupar y repartir.",
+  "fig": "bandas proceso 8_×_(30_+_4) 8_×_30_+_8_×_4 240_+_32_=_272"
+ },
+ {
+  "id": "g04maq19",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Multiplicar, agrupar y repartir",
+  "title": "Doblar y hallar mitades para multiplicar",
+  "intro": "En un producto puedes duplicar un factor y tomar la mitad exacta del otro. Cada grupo se hace el doble de grande y queda la mitad de grupos.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Elige un factor par para dividir por dos. Duplica el otro al mismo tiempo. Repite el cambio si todavía hay una pareja de números más cómoda."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "En números naturales se necesita que el factor al que tomas la mitad sea par. Verifica el resultado con una multiplicación distinta."
+   }
+  ],
+  "problem": "Hay 16 sobres de 25 adhesivos cada uno. ¿Cuántos adhesivos hay si se juntan los sobres de dos en dos varias veces?",
+  "steps": [
+   "Reúne los sobres por parejas. Ahora tienes 8 grupos de 50.",
+   "Junta de nuevo por parejas para obtener 4 grupos de 100. Cada cambio mantiene la cantidad de adhesivos."
+  ],
+  "answer": "Hay 400 adhesivos.",
+  "quiz": {
+   "q": "¿Qué producto es equivalente a 18 × 15 al tomar la mitad del primer factor y duplicar el segundo?",
+   "options": [
+    "9 × 15",
+    "9 × 30",
+    "36 × 30"
+   ],
+   "correct": 1,
+   "explanation": "Dieciocho se reduce a nueve y quince se duplica a treinta. El producto sigue siendo 270.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Calcula 12 × 25 mediante dos cambios seguidos.",
+    "answers": [
+     "300"
+    ],
+    "explanation": "Doce por veinticinco se transforma en seis por cincuenta y luego en tres por cien.",
+    "hint": "Elige un factor par para dividir por dos. Duplica el otro al mismo tiempo. Repite el cambio si todavía hay una pareja de números más cómoda."
+   },
+   {
+    "q": "¿Cuál es una razón para elegir 24 × 5 en lugar de 12 × 10 si solo dispones de paquetes de cinco?",
+    "options": [
+     "Aumenta los objetos al doble",
+     "Se necesita la mitad de objetos",
+     "Permite contar los paquetes sin abrirlos"
+    ],
+    "correct": 2,
+    "explanation": "Son dos formas de organizar 120 objetos. En la primera, cada grupo coincide con el contenido de un paquete.",
+    "type": "choice"
+   }
+  ],
+  "research": "Haz 8 montones iguales de fichas y reúne parejas. Anota las dos multiplicaciones y explica qué cantidades cambian.",
+  "diagram": {
+   "title": "Doblar y hallar mitades para multiplicar",
+   "items": [
+    {
+     "label": "Primer grupo",
+     "detail": "16 sobres"
+    },
+    {
+     "label": "Primer cambio",
+     "detail": "8 pares de sobres"
+    },
+    {
+     "label": "Segundo cambio",
+     "detail": "4 grupos de cien"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Doblar y hallar mitades para multiplicar» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Hay 16 sobres de 25 adhesivos cada uno. ¿Cuántos adhesivos hay si se juntan los sobres de dos en dos varias veces? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre multiplicar, agrupar y repartir.",
+  "fig": "bandas proceso 16_×_25 8_×_50 4_×_100_=_400"
+ },
+ {
+  "id": "g04maq20",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Multiplicar, agrupar y repartir",
+  "title": "Un producto con tres cifras y un dígito",
+  "intro": "Para multiplicar una cantidad de tres cifras por un dígito puedes avanzar desde las unidades y convertir cada grupo de diez a la columna siguiente.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Multiplica cada cifra por el mismo factor. Agrega lo recibido de la columna anterior al producto que acabas de calcular. Escribe lo que queda y pasa los grupos completos."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Estimar ayuda a detectar la pérdida de una posición. Con 5 veces algo mayor que 300 el resultado debe superar 1 500."
+   }
+  ],
+  "problem": "Cada uno de 5 equipos arma 326 paquetes para una biblioteca. ¿Cuántos paquetes preparan?",
+  "steps": [
+   "Cinco veces 6 da 30 unidades. Pasa 3 decenas. Cinco veces 2 decenas más 3 decenas son 13 decenas.",
+   "Pasa una centena y deja 3 decenas. Cinco veces 3 centenas más una son 16 centenas. Junta 1 600 + 30."
+  ],
+  "answer": "Los equipos preparan 1 630 paquetes.",
+  "quiz": {
+   "q": "En 4 × 218, ¿cuántas decenas pasan desde las unidades?",
+   "options": [
+    "4",
+    "2",
+    "3"
+   ],
+   "correct": 2,
+   "explanation": "Cuatro por ocho son 32 unidades. Se escriben dos y se trasladan tres decenas.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un bus escolar recorre 143 km por jornada durante 6 jornadas. ¿Cuántos kilómetros recorre?",
+    "answers": [
+     "858"
+    ],
+    "explanation": "Seis veces 100 son 600, seis veces 40 son 240 y seis veces 3 son 18. Suman 858.",
+    "hint": "Multiplica cada cifra por el mismo factor. Agrega lo recibido de la columna anterior al producto que acabas de calcular. Escribe lo que queda y pasa los grupos completos."
+   },
+   {
+    "q": "Una alumna obtiene 248 como resultado de 8 × 281. ¿Qué estimación muestra el error?",
+    "options": [
+     "8 × 200 ya supera 1 500",
+     "8 × 10 da 80",
+     "8 × 1 da 8"
+    ],
+    "correct": 0,
+    "explanation": "El producto buscado es mayor que 8 × 200 = 1 600. Por tanto 248 es demasiado pequeño.",
+    "type": "choice"
+   }
+  ],
+  "research": "Calcula 7 × 246 por columnas y por descomposición. Encierra las cantidades que pasan de una columna a otra.",
+  "diagram": {
+   "title": "Un producto con tres cifras y un dígito",
+   "items": [
+    {
+     "label": "Unidades",
+     "detail": "30 forman 3 decenas"
+    },
+    {
+     "label": "Decenas",
+     "detail": "13 forman 1 centena y 3 decenas"
+    },
+    {
+     "label": "Centenas",
+     "detail": "16 centenas al final"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Un producto con tres cifras y un dígito» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Cada uno de 5 equipos arma 326 paquetes para una biblioteca. ¿Cuántos paquetes preparan? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre multiplicar, agrupar y repartir.",
+  "fig": "bandas proceso 5_×_6_=_30 5_×_20_=_100 1_500_+_100_+_30_=_1_630"
+ },
+ {
+  "id": "g04maq21",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Multiplicar, agrupar y repartir",
+  "title": "Multiplicar por un número de dos cifras",
+  "intro": "Al multiplicar por un factor de dos cifras aparecen dos productos parciales, uno por las unidades y otro por las decenas.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Escribe el factor de dos cifras como suma. Para hacer veinte veces una cantidad calcula dos veces esa cantidad y después multiplícala por diez."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "El segundo producto lleva el valor completo de las decenas. Anota al costado por cuánto estás multiplicando para no perder un cero."
+   }
+  ],
+  "problem": "Para una feria del libro se arman 23 mesas con 36 libros por mesa. ¿Cuántos libros se exponen?",
+  "steps": [
+   "Separa las 23 mesas en 20 y 3. En 20 mesas hay 36 × 20 = 720 libros.",
+   "Las otras 3 mesas tienen 36 × 3 = 108. Suma 720 + 108."
+  ],
+  "answer": "Se exponen 828 libros.",
+  "quiz": {
+   "q": "En 45 × 32, ¿qué producto representa la parte del 3?",
+   "options": [
+    "45 × 300",
+    "45 × 3",
+    "45 × 30"
+   ],
+   "correct": 2,
+   "explanation": "El tres ocupa el lugar de las decenas, por eso representa treinta.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Cada una de 24 cajas guarda 18 tazas. ¿Cuántas tazas hay?",
+    "answers": [
+     "432"
+    ],
+    "explanation": "Veinte cajas contienen 360 tazas y cuatro cajas contienen 72. Suma 360 + 72.",
+    "hint": "Escribe el factor de dos cifras como suma. Para hacer veinte veces una cantidad calcula dos veces esa cantidad y después multiplícala por diez."
+   },
+   {
+    "q": "¿Qué pareja de productos parciales resuelve 62 × 15?",
+    "options": [
+     "62 y 310",
+     "620 y 5",
+     "620 y 310"
+    ],
+    "correct": 2,
+    "explanation": "Descompón quince en diez y cinco para obtener 62 × 10 y 62 × 5.",
+    "type": "choice"
+   }
+  ],
+  "research": "Inventa una compra de 12 grupos iguales. Compara multiplicar por doce con sumar los valores de diez y de dos grupos.",
+  "diagram": {
+   "title": "Multiplicar por un número de dos cifras",
+   "items": [
+    {
+     "label": "Primeras 20 mesas",
+     "detail": "720 libros"
+    },
+    {
+     "label": "Últimas 3 mesas",
+     "detail": "108 libros"
+    },
+    {
+     "label": "Todas",
+     "detail": "23 mesas"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Multiplicar por un número de dos cifras» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Para una feria del libro se arman 23 mesas con 36 libros por mesa. ¿Cuántos libros se exponen? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre multiplicar, agrupar y repartir.",
+  "fig": "bandas proceso 36_×_20_=_720 36_×_3_=_108 720_+_108_=_828"
+ },
+ {
+  "id": "g04maq22",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Multiplicar, agrupar y repartir",
+  "title": "Repartir con centenas y decenas",
+  "intro": "Una división exacta reparte una cantidad entre varios grupos iguales sin que sobre nada. Dividir por partes permite trabajar con cifras grandes.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Busca dos partes del total que se repartan exactamente entre el número de grupos. Divide ambas y suma lo que recibe cada grupo."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Cada grupo recibe una parte de cada reparto. Multiplica lo que recibió uno por la cantidad de grupos para comprobar el total."
+   }
+  ],
+  "problem": "En una campaña se distribuyen 864 libros en partes iguales entre 6 bibliotecas. ¿Cuántos recibe cada una?",
+  "steps": [
+   "Reparte primero 600. Cada biblioteca recibe 100. Quedan 264 libros.",
+   "De los 264, reparte primero 240 y después 24. Cada biblioteca recibe otros 40 y otros 4."
+  ],
+  "answer": "Cada una recibe 144 libros.",
+  "quiz": {
+   "q": "¿Qué separación facilita dividir 735 entre 7 usando dos repartos exactos?",
+   "options": [
+    "720 y 15",
+    "700 y 35",
+    "730 y 5"
+   ],
+   "correct": 1,
+   "explanation": "Cada uno de los siete grupos puede recibir cien de la primera parte y cinco de la segunda.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Reparte 936 cuadernos en partes iguales entre 9 aulas. ¿Cuántos recibe cada aula?",
+    "answers": [
+     "104"
+    ],
+    "explanation": "A cada aula le corresponden 100 de los 900 y 4 de los 36. Se conserva el cero de las decenas.",
+    "hint": "Busca dos partes del total que se repartan exactamente entre el número de grupos. Divide ambas y suma lo que recibe cada grupo."
+   },
+   {
+    "q": "¿Qué multiplicación comprueba que 1 248 ÷ 4 = 312?",
+    "options": [
+     "312 × 4",
+     "1 248 × 4",
+     "312 × 1 248"
+    ],
+    "correct": 0,
+    "explanation": "Reúne los cuatro grupos de 312 y se recupera 1 248.",
+    "type": "choice"
+   }
+  ],
+  "research": "Elige una cantidad de tres cifras que se reparta exactamente entre cuatro. Descompón el total de dos formas y comprueba ambos resultados.",
+  "diagram": {
+   "title": "Repartir con centenas y decenas",
+   "items": [
+    {
+     "label": "Primer reparto",
+     "detail": "100 libros"
+    },
+    {
+     "label": "Segundo reparto",
+     "detail": "40 libros"
+    },
+    {
+     "label": "Último reparto",
+     "detail": "4 libros"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Repartir con centenas y decenas» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. En una campaña se distribuyen 864 libros en partes iguales entre 6 bibliotecas. ¿Cuántos recibe cada una? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre multiplicar, agrupar y repartir.",
+  "fig": "bandas proceso 600_÷_6_=_100 240_÷_6_=_40 24_÷_6_=_4"
+ },
+ {
+  "id": "g04maq23",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Multiplicar, agrupar y repartir",
+  "title": "¿Cuántos grupos caben?",
+  "intro": "Cuando conoces el tamaño de cada grupo, una división permite averiguar cuántos grupos puedes formar. Puedes probar con múltiplos grandes y ajustar.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Pregunta cuánto ocupan diez grupos, veinte o cien. Aparta los grupos que ya puedas formar y repite con el resto."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "La unidad del resultado depende de la pregunta. Si divides libros entre libros por caja, la respuesta cuenta cajas."
+   }
+  ],
+  "problem": "Se van a guardar 432 cuadernos en cajas de 12. ¿Cuántas cajas completas se llenan?",
+  "steps": [
+   "Treinta cajas guardan 30 × 12 = 360 cuadernos. Restan 432 − 360 = 72.",
+   "Con los 72 restantes se completan 6 cajas más. Reúne 30 + 6."
+  ],
+  "answer": "Se llenan 36 cajas.",
+  "quiz": {
+   "q": "Con 275 panes en bolsas de 25, ¿qué representa 275 ÷ 25?",
+   "options": [
+    "El número de bolsas",
+    "Los panes por bolsa",
+    "La cantidad de panes de dos bolsas"
+   ],
+   "correct": 0,
+   "explanation": "El tamaño de cada bolsa se conoce. Se averigua cuántas bolsas de ese tamaño se necesitan.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Se arman equipos de 15 participantes con 345 personas. ¿Cuántos equipos completos resultan?",
+    "answers": [
+     "23"
+    ],
+    "explanation": "Veinte equipos reúnen a 300 personas y otras 45 forman tres equipos. Salen 23.",
+    "hint": "Pregunta cuánto ocupan diez grupos, veinte o cien. Aparta los grupos que ya puedas formar y repite con el resto."
+   },
+   {
+    "q": "Si 20 paquetes de 16 tarjetas agotan la colección, ¿cuántas tarjetas había?",
+    "options": [
+     "36",
+     "160",
+     "320"
+    ],
+    "correct": 2,
+    "explanation": "Hay 16 por cada uno de los 20 paquetes. Diez reúnen 160 y dos veces diez reúnen 320.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja veinte elementos. Compara repartirlos entre cuatro niños con formar bolsas de cuatro. Nombra la unidad de ambas respuestas.",
+  "diagram": {
+   "title": "¿Cuántos grupos caben?",
+   "items": [
+    {
+     "label": "Caja",
+     "detail": "12 cuadernos"
+    },
+    {
+     "label": "Primer tanteo",
+     "detail": "30 cajas"
+    },
+    {
+     "label": "Faltaba llenar",
+     "detail": "6 cajas más"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «¿Cuántos grupos caben?» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Se van a guardar 432 cuadernos en cajas de 12. ¿Cuántas cajas completas se llenan? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre multiplicar, agrupar y repartir.",
+  "fig": "bandas proceso 30_×_12_=_360 432_−_360_=_72 72_÷_12_=_6"
+ },
+ {
+  "id": "g04maq24",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Multiplicar, agrupar y repartir",
+  "title": "Combinar una opción de cada grupo",
+  "intro": "Una combinación puede incluir un elemento de cada colección. Si cada opción del primer grupo admite todas las del segundo, el producto cuenta los pares distintos.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Usa una tabla. Escribe las opciones de un grupo en filas y las del otro en columnas. Cada cruce corresponde a una sola combinación."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Si alguna pareja está prohibida, descuéntala después de contar las parejas posibles. Comprueba que no repetiste ni olvidaste una."
+   }
+  ],
+  "problem": "En una feria de Arequipa se elige un tipo de pan entre 4 y un relleno entre 3. Si cualquier par es posible, ¿cuántos sánguches diferentes se pueden pedir?",
+  "steps": [
+   "En la fila del primer pan hay tres rellenos posibles. Cada uno de los otros panes también admite tres.",
+   "Se forman cuatro filas de tres pares. Multiplica 4 × 3."
+  ],
+  "answer": "Hay 12 combinaciones de pan y relleno.",
+  "quiz": {
+   "q": "Tienes 5 colores de tapa y 4 tipos de etiqueta, todos compatibles. ¿Qué cálculo cuenta los diseños?",
+   "options": [
+    "5 − 4",
+    "5 + 4",
+    "5 × 4"
+   ],
+   "correct": 2,
+   "explanation": "Cada tapa da lugar a cuatro diseños. Los cinco grupos de cuatro suman veinte.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Para una ruta hay 3 horarios de salida y 6 horarios de regreso, todos compatibles. ¿Cuántas parejas de horarios se pueden elegir?",
+    "answers": [
+     "18"
+    ],
+    "explanation": "Cada una de las tres salidas se une con seis regresos, así que hay 3 × 6 = 18 pares.",
+    "hint": "Usa una tabla. Escribe las opciones de un grupo en filas y las del otro en columnas. Cada cruce corresponde a una sola combinación."
+   },
+   {
+    "q": "Hay 3 polos y 4 pantalones. Una combinación se descarta. ¿Cuántas quedan?",
+    "options": [
+     "11",
+     "6",
+     "12"
+    ],
+    "correct": 0,
+    "explanation": "Los 12 pares iniciales incluyen el único descartado. Retíralo una vez para obtener 11.",
+    "type": "choice"
+   }
+  ],
+  "research": "Crea una tabla con cuatro tipos de fruta y tres recipientes. Tacha dos pares e inventa una pregunta sobre los que quedan.",
+  "diagram": {
+   "title": "Combinar una opción de cada grupo",
+   "items": [
+    {
+     "label": "Filas",
+     "detail": "Cuatro tipos de pan"
+    },
+    {
+     "label": "Columnas",
+     "detail": "Tres rellenos"
+    },
+    {
+     "label": "Cruces",
+     "detail": "Doce opciones"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Combinar una opción de cada grupo» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. En una feria de Arequipa se elige un tipo de pan entre 4 y un relleno entre 3. Si cualquier par es posible, ¿cuántos sánguches diferentes se pueden pedir? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre multiplicar, agrupar y repartir.",
+  "fig": "array 4 3"
+ },
+ {
+  "id": "g04maq25",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Fracciones en dibujos y colecciones",
+  "title": "Una fracción de una colección",
+  "intro": "Para hallar una fracción de una colección, toma el conjunto completo como unidad. Reparte los objetos en tantos grupos iguales como indique el denominador y elige los grupos del numerador.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Cuenta el total, forma grupos del mismo tamaño y señala los que necesitas. Divide para hallar el tamaño de un grupo y multiplica para reunir varios."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Tres cuartos de una colección pueden ser más de tres objetos. El tres indica grupos, y cada grupo puede incluir varios elementos."
+   }
+  ],
+  "problem": "De 20 semillas de maíz, tres cuartos son moradas. ¿Cuántas semillas son moradas?",
+  "steps": [
+   "Organiza las veinte semillas en cuatro grupos de cinco. Un cuarto de la colección vale 5 semillas.",
+   "Toma tres de esos grupos. Cuenta 5 + 5 + 5 = 15."
+  ],
+  "answer": "Son moradas 15 semillas.",
+  "quiz": {
+   "q": "Para hallar 2/3 de 18 fichas, ¿qué haces primero?",
+   "options": [
+    "Formar dos grupos de nueve",
+    "Formar tres grupos de seis",
+    "Retirar dos fichas"
+   ],
+   "correct": 1,
+   "explanation": "El denominador indica tres grupos iguales. Cada uno reúne seis fichas.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un quinto de 35 hojas es azul. ¿Cuántas hojas son azules?",
+    "answers": [
+     "7"
+    ],
+    "explanation": "Reparte 35 entre 5 y se forman cinco partes de siete hojas. Toma una de ellas.",
+    "hint": "Cuenta el total, forma grupos del mismo tamaño y señala los que necesitas. Divide para hallar el tamaño de un grupo y multiplica para reunir varios."
+   },
+   {
+    "q": "Hay 24 cuentas. Si 5/6 son verdes, ¿cuántas quedan de otro color?",
+    "options": [
+     "4",
+     "20",
+     "6"
+    ],
+    "correct": 0,
+    "explanation": "Queda un sexto de la colección. Al repartir las 24 cuentas en seis grupos, cada grupo tiene cuatro.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja 16 círculos y marca tres cuartos. Explica con un dibujo cómo se vería un cuarto de los mismos 16.",
+  "diagram": {
+   "title": "Una fracción de una colección",
+   "items": [
+    {
+     "label": "Todo",
+     "detail": "20 semillas"
+    },
+    {
+     "label": "Un cuarto",
+     "detail": "5 semillas"
+    },
+    {
+     "label": "Tres cuartos",
+     "detail": "15 semillas"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Una fracción de una colección» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. De 20 semillas de maíz, tres cuartos son moradas. ¿Cuántas semillas son moradas? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre fracciones en dibujos y colecciones.",
+  "fig": "bandas grupos 3 4 20"
+ },
+ {
+  "id": "g04maq26",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Fracciones en dibujos y colecciones",
+  "title": "Reconstruir el entero a partir de una parte",
+  "intro": "En un problema inverso conoces el valor de una o varias partes iguales y necesitas recuperar el entero. Encuentra primero cuánto vale una sola parte.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Si te dan dos tercios, divide la cantidad conocida entre dos para hallar un tercio. Después reúne tres tercios para completar el entero."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Comprueba que al sacar de tu total la fracción indicada vuelvas al dato de partida. Cuando conoces menos de un entero, el total será mayor que la parte."
+   }
+  ],
+  "problem": "En un estuche, dos tercios de los lápices son 12 lápices de color. ¿Cuántos lápices hay en el estuche?",
+  "steps": [
+   "Los dos grupos marcados suman 12. Reparte esos 12 en dos partes iguales para obtener 6 por grupo.",
+   "El estuche completo contiene tres grupos de seis. Calcula 3 × 6 = 18."
+  ],
+  "answer": "El estuche tiene 18 lápices.",
+  "quiz": {
+   "q": "Si un cuarto de un lote son 9 cuadernos, ¿qué cuenta recupera el lote?",
+   "options": [
+    "9 ÷ 4",
+    "9 + 4",
+    "9 × 4"
+   ],
+   "correct": 2,
+   "explanation": "El lote reúne cuatro partes iguales de nueve cuadernos.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Tres quintos de una colección son 21 tarjetas. ¿Cuántas hay en total?",
+    "answers": [
+     "35"
+    ],
+    "explanation": "Tres partes suman 21 y cada parte vale 7. Las cinco partes reúnen 35.",
+    "hint": "Si te dan dos tercios, divide la cantidad conocida entre dos para hallar un tercio. Después reúne tres tercios para completar el entero."
+   },
+   {
+    "q": "Cuatro sextos de una caja son 16 tizas. ¿Qué cantidad corresponde a un sexto?",
+    "options": [
+     "4 tizas",
+     "6 tizas",
+     "8 tizas"
+    ],
+    "correct": 0,
+    "explanation": "Los 16 elementos forman cuatro partes iguales. Divide 16 entre 4 para hallar una.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja una bolsa en la que cinco botones representen un tercio del total. Añade lo que falta y escribe una comprobación.",
+  "diagram": {
+   "title": "Reconstruir el entero a partir de una parte",
+   "items": [
+    {
+     "label": "Parte conocida",
+     "detail": "Dos tercios son 12"
+    },
+    {
+     "label": "Una parte",
+     "detail": "Un tercio son 6"
+    },
+    {
+     "label": "Entero",
+     "detail": "Tres tercios son 18"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Reconstruir el entero a partir de una parte» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. En un estuche, dos tercios de los lápices son 12 lápices de color. ¿Cuántos lápices hay en el estuche? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre fracciones en dibujos y colecciones.",
+  "fig": "bandas grupos 2 3 18"
+ },
+ {
+  "id": "g04maq27",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Fracciones en dibujos y colecciones",
+  "title": "Más divisiones, porciones más pequeñas",
+  "intro": "Si dos tiras tienen la misma longitud, al partir una en más trozos iguales sus trozos serán más pequeños. Para comparar fracciones de numerador uno examina el tamaño de las partes.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Alinea dos tiras iguales por el extremo izquierdo. Marca una sola parte en cada tira y observa hasta dónde llega."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Revisa el tamaño del entero. La mitad de una tira corta puede medir menos que un cuarto de una tira muy larga."
+   }
+  ],
+  "problem": "Dos cintas idénticas se cortan, una en cuatro partes iguales y otra en ocho. ¿Qué porción mide más, un cuarto o un octavo?",
+  "steps": [
+   "Coloca un cuarto sobre la cinta dividida en ocho partes. Cubre exactamente dos octavos.",
+   "Compara esos dos trozos con un solo octavo. Dos octavos miden el doble de uno."
+  ],
+  "answer": "Un cuarto es mayor que un octavo.",
+  "quiz": {
+   "q": "Para la misma barra, ¿cuál de estas partes es la más larga?",
+   "options": [
+    "1/5",
+    "1/3",
+    "1/6"
+   ],
+   "correct": 1,
+   "explanation": "Dividir en tres produce las partes más grandes de las tres opciones.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿En cuántos sextos iguales se puede dividir un tercio de la misma tira?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "Tres partes se vuelven seis al dividir cada una en dos. Un tercio cubre dos sextos.",
+    "hint": "Alinea dos tiras iguales por el extremo izquierdo. Marca una sola parte en cada tira y observa hasta dónde llega."
+   },
+   {
+    "q": "¿Qué necesitas comprobar antes de comparar por el dibujo 1/2 de una torta y 1/4 de otra?",
+    "options": [
+     "Que tengan el mismo sabor",
+     "Que ambas estén divididas en cuatro",
+     "Que las tortas sean de igual tamaño"
+    ],
+    "correct": 2,
+    "explanation": "La fracción describe una parte de su entero. Si cambias el entero, el tamaño de la porción puede variar.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dobla dos tiras iguales en dos y en cuatro. Alinea una parte de cada tira por la izquierda y describe la diferencia.",
+  "diagram": {
+   "title": "Más divisiones, porciones más pequeñas",
+   "items": [
+    {
+     "label": "Mismo largo",
+     "detail": "Dos cintas iguales"
+    },
+    {
+     "label": "Cuatro partes iguales",
+     "detail": "Cada parte vale 1/4"
+    },
+    {
+     "label": "Ocho partes",
+     "detail": "Cada parte vale 1/8"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Más divisiones, porciones más pequeñas» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Dos cintas idénticas se cortan, una en cuatro partes iguales y otra en ocho. ¿Qué porción mide más, un cuarto o un octavo? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre fracciones en dibujos y colecciones.",
+  "fig": "bandas pares 1 4 1 8"
+ },
+ {
+  "id": "g04maq28",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Fracciones en dibujos y colecciones",
+  "title": "Amplificar sin cambiar lo que se toma",
+  "intro": "Al amplificar una fracción divides cada parte en un mismo número de partes más pequeñas. Aumentan el numerador y el denominador por el mismo factor y se conserva la porción.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Elige en cuántos pedacitos se dividirá cada parte. Multiplica tanto las partes tomadas como el total de partes por ese número."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "En una fracción equivalente queda cubierta la misma zona. Si solo cambias el denominador, el tamaño de la zona marcada cambia."
+   }
+  ],
+  "problem": "Se pintaron dos de tres secciones iguales de una pared. Cada sección se divide en dos franjas. ¿Qué fracción se ve pintada ahora?",
+  "steps": [
+   "Las tres secciones se vuelven 3 × 2 = 6 franjas iguales.",
+   "Las dos secciones pintadas se convierten en 2 × 2 = 4 franjas pintadas. El área pintada se mantiene."
+  ],
+  "answer": "Quedan pintados 4/6 de la pared y 2/3 = 4/6.",
+  "quiz": {
+   "q": "¿Qué fracción equivale a 3/4 al partir cada cuarto en dos?",
+   "options": [
+    "3/8",
+    "5/6",
+    "6/8"
+   ],
+   "correct": 2,
+   "explanation": "El doble de tres es seis y el doble de cuatro es ocho. Se cubre la misma cantidad.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Completa el numerador de la igualdad 2/5 = □/10.",
+    "answers": [
+     "4"
+    ],
+    "explanation": "El denominador se duplicó. Duplica también el numerador dos para obtener cuatro.",
+    "hint": "Elige en cuántos pedacitos se dividirá cada parte. Multiplica tanto las partes tomadas como el total de partes por ese número."
+   },
+   {
+    "q": "Mía escribe 1/2 = 2/3 al sumar uno arriba y abajo. ¿Qué muestra el dibujo correcto?",
+    "options": [
+     "Dos tercios cubren menos de la mitad",
+     "Dos tercios cubren más de la mitad",
+     "Ambas zonas coinciden"
+    ],
+    "correct": 1,
+    "explanation": "En sextos, la mitad cubre tres partes y dos tercios cubren cuatro. Sumar uno cambió el valor.",
+    "type": "choice"
+   }
+  ],
+  "research": "Traza una tira dividida en quintos y marca tres. Parte cada quinto por la mitad. Escribe las dos fracciones de la misma zona.",
+  "diagram": {
+   "title": "Amplificar sin cambiar lo que se toma",
+   "items": [
+    {
+     "label": "Al inicio",
+     "detail": "Dos tercios"
+    },
+    {
+     "label": "Al dividir",
+     "detail": "Cada tercio se parte en dos"
+    },
+    {
+     "label": "Al final",
+     "detail": "Cuatro sextos"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Amplificar sin cambiar lo que se toma» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Se pintaron dos de tres secciones iguales de una pared. Cada sección se divide en dos franjas. ¿Qué fracción se ve pintada ahora? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre fracciones en dibujos y colecciones.",
+  "fig": "bandas pares 2 3 4 6"
+ },
+ {
+  "id": "g04maq29",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Fracciones en dibujos y colecciones",
+  "title": "Simplificar agrupando partes",
+  "intro": "Simplificar una fracción es expresar la misma cantidad usando grupos más grandes y menos numerosos. El numerador y el denominador se dividen entre el mismo número.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Busca un tamaño de grupo que sirva tanto para las partes marcadas como para el total. Cuenta después los grupos en vez de las piezas sueltas."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Si quedan piezas fuera de los grupos elegidos, la división no es exacta. Prueba otro tamaño que sirva para ambos números."
+   }
+  ],
+  "problem": "Una tira tiene 8 partes iguales y 6 aparecen azules. ¿Cómo expresar la parte azul contando parejas?",
+  "steps": [
+   "Junta las ocho partes de dos en dos. Se forman cuatro parejas en toda la tira.",
+   "En las seis partes azules hay tres parejas. De las cuatro parejas quedan tres marcadas."
+  ],
+  "answer": "Seis octavos equivalen a tres cuartos.",
+  "quiz": {
+   "q": "¿Cómo queda 4/10 al agrupar partes de dos en dos?",
+   "options": [
+    "4/5",
+    "2/10",
+    "2/5"
+   ],
+   "correct": 2,
+   "explanation": "Cuatro entre dos da dos y diez entre dos da cinco. Ambos números se dividen por dos.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Agrupa por parejas y completa 2/6 = 1/□.",
+    "answers": [
+     "3"
+    ],
+    "explanation": "En total se forman tres parejas y se marca una. La fracción resultante es un tercio.",
+    "hint": "Busca un tamaño de grupo que sirva tanto para las partes marcadas como para el total. Cuenta después los grupos en vez de las piezas sueltas."
+   },
+   {
+    "q": "¿Qué fracción ocupa media tira?",
+    "options": [
+     "4/6",
+     "3/8",
+     "5/10"
+    ],
+    "correct": 2,
+    "explanation": "Al formar dos grupos de cinco décimos se obtiene el entero. Uno de esos grupos cubre la mitad.",
+    "type": "choice"
+   }
+  ],
+  "research": "Recorta una tira de diez casillas iguales y pinta ocho. Rodea parejas, escribe la nueva fracción y explica qué sigue igual.",
+  "diagram": {
+   "title": "Simplificar agrupando partes",
+   "items": [
+    {
+     "label": "Ocho partes",
+     "detail": "Cuatro parejas"
+    },
+    {
+     "label": "Seis azules",
+     "detail": "Tres parejas"
+    },
+    {
+     "label": "Porción azul",
+     "detail": "3 de 4 parejas"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Simplificar agrupando partes» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Una tira tiene 8 partes iguales y 6 aparecen azules. ¿Cómo expresar la parte azul contando parejas? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre fracciones en dibujos y colecciones.",
+  "fig": "bandas pares 6 8 3 4"
+ },
+ {
+  "id": "g04maq30",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Fracciones en dibujos y colecciones",
+  "title": "Comparar con la mitad como referencia",
+  "intro": "La mitad es un punto de referencia útil. Si una fracción de un entero queda por debajo de un medio y otra lo supera, la segunda es mayor.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "En cada tira marca primero dónde queda la mitad. Mira si la parte coloreada se detiene antes de esa marca o la sobrepasa."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Si las dos quedan en el mismo lado de la mitad, necesitarás otra comparación más precisa. Puedes buscar fracciones con el mismo denominador."
+   }
+  ],
+  "problem": "¿Qué ocupa más de una misma superficie, 3/8 o 3/5?",
+  "steps": [
+   "En octavos, la mitad es 4/8. Por eso tres octavos quedan por debajo.",
+   "En quintos puedes convertir 3/5 en 6/10. La mitad son 5/10, por lo que 3/5 supera la mitad."
+  ],
+  "answer": "Tres quintos ocupan más que tres octavos.",
+  "quiz": {
+   "q": "¿Qué fracción está por debajo de un medio?",
+   "options": [
+    "4/6",
+    "2/6",
+    "3/6"
+   ],
+   "correct": 1,
+   "explanation": "La mitad de seis partes son tres. Tomar dos deja la marca por debajo de la mitad.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una tira está dividida en diez partes iguales. ¿Cuántas se necesitan como mínimo para cubrir más de la mitad?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "Cinco partes son exactamente la mitad. Seis es el primer número entero que la supera.",
+    "hint": "En cada tira marca primero dónde queda la mitad. Mira si la parte coloreada se detiene antes de esa marca o la sobrepasa."
+   },
+   {
+    "q": "¿En qué pareja basta ubicar la mitad para saber qué fracción es mayor?",
+    "options": [
+     "3/4 y 5/6",
+     "1/4 y 1/3",
+     "1/3 y 5/8"
+    ],
+    "correct": 2,
+    "explanation": "Un tercio queda por debajo y cinco octavos por encima. En cada una de las otras parejas ambas fracciones quedan al mismo lado.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja la mitad de una tira sin marcar fracciones aún. Busca dos fracciones distintas menores y dos mayores que esa marca.",
+  "diagram": {
+   "title": "Comparar con la mitad como referencia",
+   "items": [
+    {
+     "label": "Menos de la mitad",
+     "detail": "3 de 8"
+    },
+    {
+     "label": "La referencia",
+     "detail": "Un medio"
+    },
+    {
+     "label": "Más de la mitad",
+     "detail": "3 de 5"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Comparar con la mitad como referencia» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. ¿Qué ocupa más de una misma superficie, 3/8 o 3/5? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre fracciones en dibujos y colecciones.",
+  "fig": "bandas pares 3 8 3 5"
+ },
+ {
+  "id": "g04maq31",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Fracciones en dibujos y colecciones",
+  "title": "Comparar usando partes del mismo tamaño",
+  "intro": "Cuando dos fracciones se expresan con el mismo denominador, se comparan contando las partes tomadas. Para llegar a ese punto puedes escribir una fracción equivalente.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Busca si uno de los denominadores se puede transformar en el otro por multiplicación. Cambia el numerador por el mismo factor y compara."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Que una fracción tenga un numerador mayor no garantiza que sea la porción más grande. Antes mira cuánto mide cada parte."
+   }
+  ],
+  "problem": "En dos parcelas iguales se sembraron 2/3 y 5/6 del terreno. ¿Qué parcela tiene más superficie sembrada y por cuánto?",
+  "steps": [
+   "Parte cada tercio en dos sextos. Los dos tercios se escriben como cuatro sextos.",
+   "Cinco sextos es una parte más que cuatro sextos. Cada una de esas partes mide un sexto del terreno."
+  ],
+  "answer": "La segunda parcela tiene sembrado 1/6 de parcela más.",
+  "quiz": {
+   "q": "Compara 3/4 con 5/8 del mismo entero. ¿Qué se cumple?",
+   "options": [
+    "3/4 es mayor",
+    "5/8 es mayor",
+    "Son iguales"
+   ],
+   "correct": 0,
+   "explanation": "Convierte 3/4 en 6/8. Seis partes del mismo tamaño superan a cinco.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos décimos de diferencia hay entre 4/5 y 7/10?",
+    "answers": [
+     "1"
+    ],
+    "explanation": "Cuatro quintos son ocho décimos. Ocho décimos menos siete décimos dejan un décimo.",
+    "hint": "Busca si uno de los denominadores se puede transformar en el otro por multiplicación. Cambia el numerador por el mismo factor y compara."
+   },
+   {
+    "q": "¿Qué pareja representa partes iguales?",
+    "options": [
+     "1/2 y 3/8",
+     "1/3 y 2/6",
+     "2/5 y 5/10"
+    ],
+    "correct": 1,
+    "explanation": "Al partir cada tercio en dos, uno de los tres se expresa como dos de los seis.",
+    "type": "choice"
+   }
+  ],
+  "research": "Representa tres cuartos y siete octavos con dos tiras iguales. Escribe la distancia entre los extremos coloreados en octavos.",
+  "diagram": {
+   "title": "Comparar usando partes del mismo tamaño",
+   "items": [
+    {
+     "label": "Primera parcela",
+     "detail": "4 de 6 partes"
+    },
+    {
+     "label": "Segunda parcela",
+     "detail": "5 de 6 partes"
+    },
+    {
+     "label": "Diferencia",
+     "detail": "Una parte de seis"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Comparar usando partes del mismo tamaño» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. En dos parcelas iguales se sembraron 2/3 y 5/6 del terreno. ¿Qué parcela tiene más superficie sembrada y por cuánto? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre fracciones en dibujos y colecciones.",
+  "fig": "bandas pares 2 3 5 6"
+ },
+ {
+  "id": "g04maq32",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Fracciones en dibujos y colecciones",
+  "title": "Sumar partes con el mismo denominador",
+  "intro": "Al sumar fracciones de igual denominador se cuentan juntas las partes de un mismo tamaño. El denominador se conserva y se suman los numeradores.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Dibuja una banda con el número de partes indicado abajo. Colorea la primera cantidad. A continuación, sin superponer las marcas, pinta la segunda."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Comprueba que conoces la unidad y que no estás contando dos veces la misma parte. Si completas todas las partes obtienes un entero."
+   }
+  ],
+  "problem": "Del recorrido al mirador, un grupo camina 2/8 antes de descansar y 3/8 después. ¿Qué parte del recorrido completó?",
+  "steps": [
+   "Divide el recorrido en ocho tramos de igual longitud. Marca dos tramos y luego otros tres.",
+   "Cuenta los tramos recorridos. Son cinco de los ocho que forman la ruta completa."
+  ],
+  "answer": "El grupo avanzó 5/8 del recorrido.",
+  "quiz": {
+   "q": "¿Qué suma llena exactamente un entero?",
+   "options": [
+    "2/5 + 2/5",
+    "1/5 + 3/5",
+    "2/5 + 3/5"
+   ],
+   "correct": 2,
+   "explanation": "Dos partes y tres partes completan las cinco que forman el entero.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Se usan 3/10 de una tela y luego otros 4/10. ¿Cuántos décimos se usaron en total?",
+    "answers": [
+     "7"
+    ],
+    "explanation": "Son partes del mismo tamaño. Se juntan tres y cuatro para obtener siete décimos.",
+    "hint": "Dibuja una banda con el número de partes indicado abajo. Colorea la primera cantidad. A continuación, sin superponer las marcas, pinta la segunda."
+   },
+   {
+    "q": "Leo escribe 1/6 + 2/6 = 3/12. ¿Qué corrección necesita?",
+    "options": [
+     "Cambiar 12 por 3",
+     "Cambiar 3 por 2",
+     "Mantener 6 como denominador"
+    ],
+    "correct": 2,
+    "explanation": "Se han contado tres sextos. Las partes siguen siendo sextos aunque se hayan juntado dos grupos.",
+    "type": "choice"
+   }
+  ],
+  "research": "Divide una tira en cinco secciones y elige dos colores. Muestra de dos maneras cómo obtener cuatro quintos pintando con ambos.",
+  "diagram": {
+   "title": "Sumar partes con el mismo denominador",
+   "items": [
+    {
+     "label": "Primer avance",
+     "detail": "2 octavos"
+    },
+    {
+     "label": "Segundo avance",
+     "detail": "3 octavos"
+    },
+    {
+     "label": "Total",
+     "detail": "5 octavos"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Sumar partes con el mismo denominador» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Del recorrido al mirador, un grupo camina 2/8 antes de descansar y 3/8 después. ¿Qué parte del recorrido completó? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre fracciones en dibujos y colecciones.",
+  "fig": "bandas junta 2 3 8"
+ },
+ {
+  "id": "g04maq33",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Fracciones en dibujos y colecciones",
+  "title": "Restar fracciones y completar un entero",
+  "intro": "Cuando se retiran varias partes del mismo tamaño, se restan los numeradores y se conserva el denominador. Si se parte de un entero, todas sus partes están disponibles.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Representa el entero en las unidades que pide el problema. Para trabajar en quintos, por ejemplo, empieza con 5/5. Tacha las partes usadas y cuenta las que quedan."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "El numerador de la respuesta y el de lo retirado deben sumar el numerador de partida. Esta comprobación ayuda a ver si se retiró de más."
+   }
+  ],
+  "problem": "De un rollo de cinta quedaban 7/8. Se usaron 3/8 del rollo original. ¿Qué parte del rollo queda?",
+  "steps": [
+   "Dibuja ocho secciones y pinta siete para representar la cantidad inicial.",
+   "Tacha tres de las siete marcadas. Quedan cuatro de las ocho partes. Agrupa esas ocho partes en dos grupos de cuatro."
+  ],
+  "answer": "Quedan 4/8 del rollo, es decir, la mitad.",
+  "quiz": {
+   "q": "¿Qué parte falta para completar un entero si tienes 4/6?",
+   "options": [
+    "1/6",
+    "2/4",
+    "2/6"
+   ],
+   "correct": 2,
+   "explanation": "Un entero tiene seis sextos. Desde cuatro hasta seis faltan dos sextos.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En un mural quedaban 9/10 sin pintar y hoy se pintaron 4/10 del mural. ¿Cuántos décimos quedan sin pintar?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "Quita cuatro partes de las nueve disponibles. Quedan cinco de las diez partes iguales.",
+    "hint": "Representa el entero en las unidades que pide el problema. Para trabajar en quintos, por ejemplo, empieza con 5/5. Tacha las partes usadas y cuenta las que quedan."
+   },
+   {
+    "q": "¿Qué operación resuelve un entero menos 2/5?",
+    "options": [
+     "5/5 − 2/5",
+     "5/2 − 2/5",
+     "1/5 − 2/5"
+    ],
+    "correct": 0,
+    "explanation": "Primero expresa el entero como cinco quintos. Al retirar dos quedan tres quintos.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja un entero dividido en sextos. Inventa dos restas distintas que dejen un tercio del entero y demuéstralo en el dibujo.",
+  "diagram": {
+   "title": "Restar fracciones y completar un entero",
+   "items": [
+    {
+     "label": "Al inicio",
+     "detail": "7 octavos"
+    },
+    {
+     "label": "Se retiran",
+     "detail": "3 octavos"
+    },
+    {
+     "label": "Quedan",
+     "detail": "4 octavos"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Restar fracciones y completar un entero» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. De un rollo de cinta quedaban 7/8. Se usaron 3/8 del rollo original. ¿Qué parte del rollo queda? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre fracciones en dibujos y colecciones.",
+  "fig": "bandas quita 7 3 8"
+ },
+ {
+  "id": "g04maq34",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Fracciones en dibujos y colecciones",
+  "title": "Sumar usando una fracción equivalente",
+  "intro": "Al reunir partes de tamaño diferente, primero conviértelas a partes del mismo tamaño. Si las cantidades se miden en medios y cuartos, escribe cada medio como dos cuartos.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Dibuja el entero con la partición más fina que necesitas. Reemplaza cada fracción por su expresión con ese denominador y cuenta las partes reunidas."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "El denominador común sirve para nombrar el tamaño de cada parte. Verifica si el resultado está por debajo de un entero, si lo completa o si lo supera."
+   }
+  ],
+  "problem": "En un huerto, la mitad del área tiene hortalizas y otro cuarto tiene flores. ¿Qué parte está ocupada por esos dos cultivos?",
+  "steps": [
+   "Divide la parcela en cuatro zonas iguales. La mitad ocupa dos de las cuatro zonas.",
+   "Agrega la zona de flores. Suma 2/4 + 1/4 = 3/4."
+  ],
+  "answer": "Tres cuartos del área están ocupados por esos cultivos.",
+  "quiz": {
+   "q": "Antes de sumar 1/3 + 1/6, ¿cuántos sextos representan 1/3?",
+   "options": [
+    "3/6",
+    "2/6",
+    "1/6"
+   ],
+   "correct": 1,
+   "explanation": "Los tercios se dividen en dos. Por eso cada tercio contiene dos sextos.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En una hoja, 2/5 se usan para una ilustración y otros 3/10 para un mensaje. ¿Cuántos décimos ocupan en total?",
+    "answers": [
+     "7"
+    ],
+    "explanation": "Dos quintos equivalen a cuatro décimos. Añadir tres décimos da siete décimos.",
+    "hint": "Dibuja el entero con la partición más fina que necesitas. Reemplaza cada fracción por su expresión con ese denominador y cuenta las partes reunidas."
+   },
+   {
+    "q": "¿Qué pareja de fracciones completa una tira?",
+    "options": [
+     "1/4 y 4/8",
+     "1/2 y 4/8",
+     "1/2 y 2/8"
+    ],
+    "correct": 1,
+    "explanation": "Cuatro octavos equivalen a un medio. Dos medios ocupan la tira completa.",
+    "type": "choice"
+   }
+  ],
+  "research": "Marca un tercio y un sexto en una tira. Comprueba con un doblez que juntos ocupan la mitad de la tira.",
+  "diagram": {
+   "title": "Sumar usando una fracción equivalente",
+   "items": [
+    {
+     "label": "Medio huerto",
+     "detail": "Dos cuartos"
+    },
+    {
+     "label": "Flores",
+     "detail": "Otro cuarto"
+    },
+    {
+     "label": "En conjunto",
+     "detail": "Tres cuartos"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Sumar usando una fracción equivalente» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. En un huerto, la mitad del área tiene hortalizas y otro cuarto tiene flores. ¿Qué parte está ocupada por esos dos cultivos? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre fracciones en dibujos y colecciones.",
+  "fig": "bandas junta 2 1 4"
+ },
+ {
+  "id": "g04maq35",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Fracciones en dibujos y colecciones",
+  "title": "Restar con denominadores diferentes",
+  "intro": "Para saber cuánto queda después de retirar una porción, convierte ambas cantidades a una misma unidad fraccionaria. Así podrás restar partes equivalentes.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Elige un denominador que permita representar ambas fracciones. Dibuja las partes que hay al inicio, marca las que se retiran y cuenta lo disponible."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Lee «del total» con atención. Si la cantidad usada es una fracción del entero original, las dos medidas tienen el mismo punto de referencia."
+   }
+  ],
+  "problem": "En una botella queda 3/4 de su capacidad. Se sirve una cantidad equivalente a 1/8 de la capacidad total. ¿Qué fracción queda?",
+  "steps": [
+   "Cada cuarto equivale a dos octavos. Convierte 3/4 en 6/8.",
+   "Retira un octavo de los seis disponibles. Quedan 5/8. Comprueba que 5/8 + 1/8 = 6/8."
+  ],
+  "answer": "Quedan cinco octavos de la capacidad.",
+  "quiz": {
+   "q": "¿Qué resta en sextos representa 5/6 − 1/3?",
+   "options": [
+    "5/6 − 1/6",
+    "5/6 − 2/6",
+    "5/6 − 3/6"
+   ],
+   "correct": 1,
+   "explanation": "Para pasar de tercios a sextos duplica el numerador y el denominador. Un tercio son dos sextos.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una ciclista planea recorrer 4/5 de una ruta. Ya hizo 3/10 de la ruta completa. ¿Cuántos décimos faltan para su meta?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "Cuatro quintos equivalen a ocho décimos. Retira los tres que ya hizo y faltan cinco.",
+    "hint": "Elige un denominador que permita representar ambas fracciones. Dibuja las partes que hay al inicio, marca las que se retiran y cuenta lo disponible."
+   },
+   {
+    "q": "¿Qué cantidad queda al restar 1/2 a 7/8?",
+    "options": [
+     "3/8",
+     "2/8",
+     "6/8"
+    ],
+    "correct": 0,
+    "explanation": "Un medio equivale a cuatro octavos y al retirar cuatro de siete quedan tres octavos.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja dos bandas que muestren por qué 5/6 − 1/2 y 4/6 − 1/3 dejan la misma cantidad.",
+  "diagram": {
+   "title": "Restar con denominadores diferentes",
+   "items": [
+    {
+     "label": "Contenido inicial",
+     "detail": "6 octavos"
+    },
+    {
+     "label": "Se sirve",
+     "detail": "1 octavo"
+    },
+    {
+     "label": "Contenido final",
+     "detail": "5 octavos"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Restar con denominadores diferentes» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. En una botella queda 3/4 de su capacidad. Se sirve una cantidad equivalente a 1/8 de la capacidad total. ¿Qué fracción queda? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre fracciones en dibujos y colecciones.",
+  "fig": "bandas quita 6 1 8"
+ },
+ {
+  "id": "g04maq36",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Medir masa y organizar el tiempo",
+  "title": "Kilogramos y gramos en una etiqueta",
+  "intro": "La masa se puede expresar en kilogramos o gramos. Un kilogramo equivale a 1 000 gramos. La abreviatura de kilogramo es kg y la de gramo es g.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Cuenta los kilogramos completos y cámbialos por grupos de 1 000 gramos. Agrega luego los gramos sueltos. Para volver, busca grupos de mil."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Trescientos gramos son menos que un kilogramo. Comparar solo los números sin mirar sus unidades puede llevar a un error."
+   }
+  ],
+  "problem": "Un paquete de quinua indica 2 kg y 75 g. ¿Cuántos gramos de quinua contiene?",
+  "steps": [
+   "Convierte los dos kilogramos en dos grupos de mil. Son 2 000 g.",
+   "Agrega 75 gramos. En la columna de centenas no hay gramos adicionales."
+  ],
+  "answer": "El paquete contiene 2 075 g de quinua.",
+  "quiz": {
+   "q": "¿Qué masa conviene expresar en gramos para que el número sea pequeño y entero?",
+   "options": [
+    "Una caja que marca 9 kg",
+    "Una mochila que marca 4 kg",
+    "Un lápiz que marca 8 g"
+   ],
+   "correct": 2,
+   "explanation": "El lápiz se puede expresar con ocho gramos. Las otras masas pasarían a miles de gramos.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una bolsa contiene 3 kg y 40 g. Escribe su masa solo en gramos.",
+    "answers": [
+     "3040"
+    ],
+    "explanation": "Los tres kilogramos aportan 3 000 g y se suman 40 g.",
+    "hint": "Cuenta los kilogramos completos y cámbialos por grupos de 1 000 gramos. Agrega luego los gramos sueltos. Para volver, busca grupos de mil."
+   },
+   {
+    "q": "¿A qué corresponde 4 509 g?",
+    "options": [
+     "45 kg y 9 g",
+     "4 kg y 59 g",
+     "4 kg y 509 g"
+    ],
+    "correct": 2,
+    "explanation": "En 4 509 hay cuatro grupos de mil y quedan quinientos nueve gramos.",
+    "type": "choice"
+   }
+  ],
+  "research": "Escribe una etiqueta para 1 060 g. Luego prepara otra etiqueta con la misma cantidad usando kilogramos y gramos.",
+  "diagram": {
+   "title": "Kilogramos y gramos en una etiqueta",
+   "items": [
+    {
+     "label": "Dos kilogramos",
+     "detail": "Dos grupos de mil"
+    },
+    {
+     "label": "Gramos sueltos",
+     "detail": "75"
+    },
+    {
+     "label": "Resultado",
+     "detail": "2 075 g"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Kilogramos y gramos en una etiqueta» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Un paquete de quinua indica 2 kg y 75 g. ¿Cuántos gramos de quinua contiene? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre medir masa y organizar el tiempo.",
+  "fig": "bandas proceso 1_kg_=_1_000_g 2_kg_=_2_000_g 2_000_g_+_75_g_=_2_075_g"
+ },
+ {
+  "id": "g04maq37",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Medir masa y organizar el tiempo",
+  "title": "Pesas de medio y cuarto de kilo",
+  "intro": "Un medio kilogramo equivale a 500 g y un cuarto de kilogramo a 250 g. Con estas referencias puedes estimar masas y equilibrar una balanza.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Divide 1 000 g en dos cantidades iguales para hallar la mitad. Vuelve a dividir una de esas mitades en dos para hallar un cuarto."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Dos cuartos y un medio pesan lo mismo. Si formas combinaciones con pesas distintas, convierte todo a gramos antes de comparar."
+   }
+  ],
+  "problem": "Una balanza se equilibra con una pesa de medio kilo y otra de un cuarto de kilo. ¿Qué masa marca en gramos?",
+  "steps": [
+   "Cambia medio kilo por 500 g y un cuarto de kilo por 250 g.",
+   "Suma 500 + 250 = 750. Como cuatro cuartos pesan 1 000 g, también puedes quitar un cuarto."
+  ],
+  "answer": "La masa es de 750 g.",
+  "quiz": {
+   "q": "¿Qué combinación pesa un kilogramo?",
+   "options": [
+    "Dos pesas de 250 g y una de 500 g",
+    "Tres pesas de 250 g",
+    "Una de 250 g y una de 500 g"
+   ],
+   "correct": 0,
+   "explanation": "Dos pesas pequeñas suman 500 g. Junto con los otros 500 g se completa un kilo.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos gramos pesan cinco paquetes de un cuarto de kilogramo cada uno?",
+    "answers": [
+     "1250"
+    ],
+    "explanation": "Cuatro paquetes completan 1 000 g y el quinto aporta 250 g. En total son 1 250 g.",
+    "hint": "Divide 1 000 g en dos cantidades iguales para hallar la mitad. Vuelve a dividir una de esas mitades en dos para hallar un cuarto."
+   },
+   {
+    "q": "Un vendedor tiene 650 g de fruta. ¿Cuánto falta para llegar a tres cuartos de kilogramo?",
+    "options": [
+     "350 g",
+     "150 g",
+     "100 g"
+    ],
+    "correct": 2,
+    "explanation": "Tres cuartos pesan 750 g. La diferencia entre 750 y 650 es de 100 g.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja una balanza y tres pesas distintas. Representa 1 kg y 500 g de dos formas con pesas de 250 g, 500 g o 1 kg.",
+  "diagram": {
+   "title": "Pesas de medio y cuarto de kilo",
+   "items": [
+    {
+     "label": "Un kilo",
+     "detail": "1 000 gramos"
+    },
+    {
+     "label": "Medio kilo",
+     "detail": "Dos cuartos"
+    },
+    {
+     "label": "Tres cuartos",
+     "detail": "750 gramos"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Pesas de medio y cuarto de kilo» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Una balanza se equilibra con una pesa de medio kilo y otra de un cuarto de kilo. ¿Qué masa marca en gramos? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre medir masa y organizar el tiempo.",
+  "fig": "bandas junta 2 1 4"
+ },
+ {
+  "id": "g04maq38",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Medir masa y organizar el tiempo",
+  "title": "Descontar el envase y comparar masas",
+  "intro": "Una balanza mide todo lo que colocas encima. La masa del envase vacío se llama tara y la del contenido solo se llama masa neta.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Pasa las medidas a gramos, resta la masa del envase vacío y compara el resultado con la masa total para comprobar que es menor."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Si la balanza ya se puso en cero con el envase encima, la lectura del contenido es neta. Restar el envase otra vez quitaría masa de más."
+   }
+  ],
+  "problem": "Un frasco con miel marca 1 kg y 180 g. El mismo frasco vacío pesa 230 g. ¿Cuántos gramos de miel contiene?",
+  "steps": [
+   "Convierte 1 kg y 180 g en 1 180 g. La lectura incluye el frasco y la miel.",
+   "Retira la tara de 230 g. Calcula 1 180 − 230 = 950."
+  ],
+  "answer": "El frasco contiene 950 g de miel.",
+  "quiz": {
+   "q": "Una bandeja con panes pesa 1 700 g y la bandeja vacía pesa 300 g. ¿Qué operación halla la masa de los panes?",
+   "options": [
+    "1 700 − 300",
+    "1 700 + 300",
+    "1 700 ÷ 300"
+   ],
+   "correct": 0,
+   "explanation": "La lectura ya incluye la bandeja, de modo que se descuenta una vez.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una caja llena marca 2 kg y 50 g y vacía pesa 180 g. ¿Cuántos gramos pesa el contenido?",
+    "answers": [
+     "1870"
+    ],
+    "explanation": "Expresa la masa total como 2 050 g. Quita 180 g y obtienes 1 870 g.",
+    "hint": "Pasa las medidas a gramos, resta la masa del envase vacío y compara el resultado con la masa total para comprobar que es menor."
+   },
+   {
+    "q": "Una balanza se puso en cero con el plato vacío encima. Al añadir queso marca 485 g. ¿Cuánto queso hay?",
+    "options": [
+     "Menos de 485 g",
+     "485 g",
+     "Más de 485 g"
+    ],
+    "correct": 1,
+    "explanation": "El peso del plato ya se descontó cuando se ajustó a cero. La lectura corresponde al queso.",
+    "type": "choice"
+   }
+  ],
+  "research": "Inventa dos etiquetas de productos que usen envases distintos y tengan la misma masa neta. Indica la masa de cada envase por separado.",
+  "diagram": {
+   "title": "Descontar el envase y comparar masas",
+   "items": [
+    {
+     "label": "Lectura total",
+     "detail": "1 180 gramos"
+    },
+    {
+     "label": "Frasco vacío",
+     "detail": "230 gramos"
+    },
+    {
+     "label": "Miel sola",
+     "detail": "950 gramos"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Descontar el envase y comparar masas» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Un frasco con miel marca 1 kg y 180 g. El mismo frasco vacío pesa 230 g. ¿Cuántos gramos de miel contiene? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre medir masa y organizar el tiempo.",
+  "fig": "calc 1180 230 resta"
+ },
+ {
+  "id": "g04maq39",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Medir masa y organizar el tiempo",
+  "title": "Cuartos de hora en el reloj",
+  "intro": "Una hora tiene 60 minutos. La mitad de una hora dura 30 minutos y cada cuarto de hora dura 15. En un reloj de agujas la más larga señala los minutos.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Desde el número 12 cuenta de cinco en cinco. La aguja larga en el 3 indica quince minutos, en el 6 media hora y en el 9 cuarenta y cinco minutos."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Las tres y cuarto se escriben 3:15. Usa los dos puntos para separar las horas de los minutos y dos cifras para la parte de minutos."
+   }
+  ],
+  "problem": "Una videollamada escolar empieza a las 9 en punto y termina tres cuartos de hora después. ¿Qué hora es al terminar?",
+  "steps": [
+   "Calcula 15 + 15 + 15 = 45 minutos. La aguja larga recorre tres cuartos de vuelta desde el 12.",
+   "Con la aguja larga en el 9 y la corta cerca del 10, han pasado 45 minutos desde las nueve."
+  ],
+  "answer": "La actividad termina a las 9:45.",
+  "quiz": {
+   "q": "¿En qué número está la aguja larga a las 6:30?",
+   "options": [
+    "En el 3",
+    "En el 6",
+    "En el 9"
+   ],
+   "correct": 1,
+   "explanation": "Se necesitan seis saltos de cinco minutos para llegar a treinta. Se avanza del 12 al 6.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos minutos dura una hora y un cuarto?",
+    "answers": [
+     "75"
+    ],
+    "explanation": "Reúne los 60 minutos de una hora y los 15 minutos de un cuarto de hora.",
+    "hint": "Desde el número 12 cuenta de cinco en cinco. La aguja larga en el 3 indica quince minutos, en el 6 media hora y en el 9 cuarenta y cinco minutos."
+   },
+   {
+    "q": "¿Qué hora es un cuarto para las ocho?",
+    "options": [
+     "7:45",
+     "7:15",
+     "8:15"
+    ],
+    "correct": 0,
+    "explanation": "Faltan quince minutos para las ocho. Desde las siete ya pasaron cuarenta y cinco minutos.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja un reloj y mueve dos manecillas de papel. Representa las cuatro y cuarto, las cuatro y media y un cuarto para las cinco.",
+  "diagram": {
+   "title": "Cuartos de hora en el reloj",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "Las nueve"
+    },
+    {
+     "label": "Cada cuarto",
+     "detail": "15 minutos"
+    },
+    {
+     "label": "Al terminar",
+     "detail": "Nueve y cuarenta y cinco"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Cuartos de hora en el reloj» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Una videollamada escolar empieza a las 9 en punto y termina tres cuartos de hora después. ¿Qué hora es al terminar? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre medir masa y organizar el tiempo.",
+  "fig": "bandas hora 9 0 45"
+ },
+ {
+  "id": "g04maq40",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Medir masa y organizar el tiempo",
+  "title": "Duración de una actividad que cruza la hora",
+  "intro": "Para calcular cuánto dura una actividad cuenta desde el inicio hasta el final. Puedes avanzar por tramos que terminan en horas completas.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Calcula los minutos que faltan para la siguiente hora. Agrega las horas enteras y los minutos restantes. Convierte cada hora a 60 minutos si te solicitan el total en minutos."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Un reloj cambia de hora al completar sesenta minutos. Desde las 8:45 hasta las 9:00 pasan quince minutos aunque cambien las dos cifras de la hora."
+   }
+  ],
+  "problem": "Una visita al museo empieza a las 10:45 y termina a las 12:15 del mismo día. ¿Cuánto dura?",
+  "steps": [
+   "Desde las 10:45 a las 11:00 pasan 15 minutos. De las 11:00 a las 12:00 pasa una hora.",
+   "De las 12:00 a las 12:15 pasan otros 15 minutos. Suma 15 + 60 + 15."
+  ],
+  "answer": "La visita dura 90 minutos, una hora y media.",
+  "quiz": {
+   "q": "Un taller empieza a las 8:30 y dura 45 minutos. ¿Cuándo termina?",
+   "options": [
+    "9:15",
+    "8:75",
+    "9:45"
+   ],
+   "correct": 0,
+   "explanation": "Usa treinta minutos para llegar a las nueve. Faltan quince para completar cuarenta y cinco.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos minutos transcurren de las 14:15 a las 16:00 del mismo día?",
+    "answers": [
+     "105"
+    ],
+    "explanation": "Pasan 45 minutos hasta las 15:00 y luego una hora. En minutos son 45 + 60 = 105.",
+    "hint": "Calcula los minutos que faltan para la siguiente hora. Agrega las horas enteras y los minutos restantes. Convierte cada hora a 60 minutos si te solicitan el total en minutos."
+   },
+   {
+    "q": "Un ensayo acaba a las 17:00 y duró una hora y cuarto. ¿A qué hora comenzó?",
+    "options": [
+     "16:15",
+     "15:45",
+     "16:45"
+    ],
+    "correct": 1,
+    "explanation": "Retrocede una hora hasta las 16:00 y luego quince minutos hasta las 15:45.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja el horario de una actividad inventada que dure 75 minutos. Prueba dos horas diferentes para empezar y señala el final.",
+  "diagram": {
+   "title": "Duración de una actividad que cruza la hora",
+   "items": [
+    {
+     "label": "Hasta las once",
+     "detail": "15 minutos"
+    },
+    {
+     "label": "Hasta las doce",
+     "detail": "60 minutos más"
+    },
+    {
+     "label": "Último tramo",
+     "detail": "15 minutos más"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Duración de una actividad que cruza la hora» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Una visita al museo empieza a las 10:45 y termina a las 12:15 del mismo día. ¿Cuánto dura? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre medir masa y organizar el tiempo.",
+  "fig": "bandas hora 10 45 90"
+ },
+ {
+  "id": "g04maq41",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Medir masa y organizar el tiempo",
+  "title": "Años, meses y aniversarios",
+  "intro": "Un año tiene doce meses. Para medir años completos entre dos fechas, cuenta cuántos aniversarios han pasado desde la fecha inicial.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Primero resta los años. Si el mes y el día de la segunda fecha todavía están antes del aniversario de ese año, quita uno al resultado."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Los meses tienen distinto número de días. Para contar meses de una actividad que empieza un día 1, avanza hacia el día 1 de cada mes siguiente."
+   }
+  ],
+  "problem": "Una biblioteca abrió el 10 de mayo de 2019. ¿Cuántos años completos llevaba abierta el 4 de mayo de 2025?",
+  "steps": [
+   "La diferencia entre 2025 y 2019 es 6. El sexto aniversario llegará el 10 de mayo de 2025.",
+   "El 4 de mayo todavía no había llegado ese día. Resta un año al cálculo inicial."
+  ],
+  "answer": "La biblioteca había completado 5 años.",
+  "quiz": {
+   "q": "¿Cuántos meses hay en dos años y medio?",
+   "options": [
+    "24",
+    "30",
+    "26"
+   ],
+   "correct": 1,
+   "explanation": "Dos años suman 24 meses y medio año añade seis. Se llega a 30 meses.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una sala abrió el 18 de julio de 2016. ¿Cuántos años completos tenía al 20 de julio de 2025?",
+    "answers": [
+     "9"
+    ],
+    "explanation": "El aniversario del 18 de julio ya había ocurrido. Resta 2025 − 2016 para obtener nueve años.",
+    "hint": "Primero resta los años. Si el mes y el día de la segunda fecha todavía están antes del aniversario de ese año, quita uno al resultado."
+   },
+   {
+    "q": "Del 1 de noviembre al 1 de febrero siguiente, ¿cuántos meses transcurren?",
+    "options": [
+     "2",
+     "3",
+     "4"
+    ],
+    "correct": 1,
+    "explanation": "Cuenta cada llegada al día primero de diciembre, enero y febrero. Hay tres intervalos completos.",
+    "type": "choice"
+   }
+  ],
+  "research": "Inventa una fecha de inauguración para un club escolar. Calcula cuándo cumple 18 meses y cuándo cumple tres años.",
+  "diagram": {
+   "title": "Años, meses y aniversarios",
+   "items": [
+    {
+     "label": "Apertura",
+     "detail": "10 de mayo de 2019"
+    },
+    {
+     "label": "Quinto año",
+     "detail": "Mayo de 2024"
+    },
+    {
+     "label": "Sexto año",
+     "detail": "Aún faltan seis días"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Años, meses y aniversarios» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Una biblioteca abrió el 10 de mayo de 2019. ¿Cuántos años completos llevaba abierta el 4 de mayo de 2025? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre medir masa y organizar el tiempo.",
+  "fig": "bandas proceso 2019_+_5_=_2024 10_de_mayo_de_2024_·_5_años 10_de_mayo_de_2025_·_6_años"
+ },
+ {
+  "id": "g04maq42",
+  "subject": "Matemática",
+  "grade": 4,
+  "competency": "Resuelve problemas de cantidad",
+  "unit": "Medir masa y organizar el tiempo",
+  "title": "Elegir unidades y revisar una estimación",
+  "intro": "Estimar es proponer una cantidad razonable antes de medir o de calcular con precisión. Usa referencias conocidas para la masa y la duración.",
+  "sections": [
+   {
+    "title": "Cómo lo resuelvo",
+    "text": "Para cada dato identifica qué se mide. Compara masas con masas y tiempos con tiempos. Usa unidades comunes y revisa si la respuesta es posible en la situación."
+   },
+   {
+    "title": "Fíjate bien",
+    "text": "Una misma actividad puede tener varias medidas. La duración del viaje y la masa del equipaje pueden calcularse por separado aunque aparezcan en el mismo texto."
+   }
+  ],
+  "problem": "Una feria abre a las 8:30. Antes de las 9:15 se colocan 6 bolsas de medio kilo en una mesa. ¿Qué masa se colocó y cuánto dura el intervalo indicado?",
+  "steps": [
+   "Dos bolsas de medio kilo reúnen un kilogramo. Las seis forman tres parejas y juntas pesan 3 kg.",
+   "Desde las 8:30 hasta las nueve pasan 30 minutos. Hasta las 9:15 se agregan otros 15."
+  ],
+  "answer": "En el intervalo de 45 minutos se colocaron 3 kg.",
+  "quiz": {
+   "q": "Una caja pequeña contiene cuatro paquetes de 245 g. ¿Cerca de qué masa está el contenido?",
+   "options": [
+    "1 kg",
+    "4 kg",
+    "100 g"
+   ],
+   "correct": 0,
+   "explanation": "Cada paquete está cerca de 250 g y cuatro de esa masa completan un kilogramo.",
+   "type": "choice"
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un reparto tiene 20 minutos de preparación y 35 minutos de recorrido. Si lleva 2 kg de fruta, ¿cuántos minutos dura todo?",
+    "answers": [
+     "55"
+    ],
+    "explanation": "Las dos duraciones se suman y dan 55 minutos. La masa de la fruta se mide aparte.",
+    "hint": "Para cada dato identifica qué se mide. Compara masas con masas y tiempos con tiempos. Usa unidades comunes y revisa si la respuesta es posible en la situación."
+   },
+   {
+    "q": "Se pesan ocho bolsas de medio kilo. La balanza de un grupo indica 400 g. ¿Qué referencia ayuda a detectar un posible error?",
+    "options": [
+     "El grupo tiene ocho integrantes",
+     "Una hora contiene 60 minutos",
+     "Una sola bolsa ya pesa 500 g"
+    ],
+    "correct": 2,
+    "explanation": "El total de ocho bolsas tendría que superar la masa de una sola. Revisa la lectura y la unidad anotada.",
+    "type": "choice"
+   }
+  ],
+  "research": "Elige una actividad de aula. Inventa una estimación de duración en minutos y otra de masa en gramos para un material. Explica la referencia usada en cada caso.",
+  "diagram": {
+   "title": "Elegir unidades y revisar una estimación",
+   "items": [
+    {
+     "label": "Bolsas",
+     "detail": "Medio kilo cada una"
+    },
+    {
+     "label": "Masa total",
+     "detail": "Tres kilos"
+    },
+    {
+     "label": "Intervalo",
+     "detail": "Tres cuartos de hora"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 23",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=135"
+   },
+   {
+    "name": "MINEDU · Desempeños de Matemática, 4.º de primaria",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=241"
+   },
+   {
+    "name": "PhET en español · Práctica de aritmética",
+    "url": "https://phet.colorado.edu/es/simulations/arithmetic"
+   }
+  ],
+  "prompt": "Enséñame «Elegir unidades y revisar una estimación» para 4.º de primaria en Perú. Usa un ejemplo distinto a este caso. Una feria abre a las 8:30. Antes de las 9:15 se colocan 6 bolsas de medio kilo en una mesa. ¿Qué masa se colocó y cuánto dura el intervalo indicado? Haz una pregunta por vez y espera mi intento. Si me equivoco, da una pista antes de explicar con un dibujo o una tabla. Termina con un reto sobre medir masa y organizar el tiempo.",
+  "fig": "bandas proceso 6_×_500_g_=_3_000_g 3_000_g_=_3_kg 30_min_+_15_min_=_45_min"
+ }
+]

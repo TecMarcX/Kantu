@@ -1,0 +1,3403 @@
+[
+  {
+    "id": "g05ctt01",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "La materia por dentro",
+    "title": "Doce puntos para imaginar tres estados",
+    "fig": "tec5 1",
+    "intro": "Una sustancia puede presentarse como sólido, líquido o gas. Sus partículas son tan pequeñas que una ilustración debe agrandarlas muchísimo para representarlas. Observa qué cambia entre los tres dibujos.",
+    "sections": [
+      {
+        "title": "Qué representa un punto",
+        "text": "La materia ocupa espacio y tiene masa. Está formada por partículas diminutas. En este modelo, doce puntos representan siempre la misma cantidad de una sustancia. Sus colores y tamaños se han elegido para que puedas distinguirlos."
+      },
+      {
+        "title": "Cómo se mueven",
+        "text": "En un sólido las partículas vibran alrededor de posiciones estables. En un líquido están próximas y pueden cambiar de vecinas. En un gas se desplazan por todo el espacio disponible y suelen estar mucho más separadas."
+      }
+    ],
+    "problem": "El dibujo del gas ocupa toda la caja. ¿Eso indica que aparecieron más partículas al cambiar de estado?",
+    "steps": [
+      "Cuenta los puntos de cada dibujo.",
+      "Compara el espacio que los separa y el que ocupa cada conjunto.",
+      "Distingue la cantidad representada de la distribución dentro de la caja."
+    ],
+    "answer": "En los tres estados hay doce puntos. En el gas se reparten por la caja y dejan más espacio entre ellos.",
+    "research": "Dibuja tres recuadros con ocho puntos en cada uno. Representa las posiciones propias de los tres estados y explica por qué el dibujo no muestra el movimiento completo.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame tres descripciones de partículas sin decir el estado. Pídeme identificarlo usando la cercanía, la libertad de movimiento y la forma que toma la sustancia. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué diferencia al líquido del sólido en este modelo?",
+      "options": [
+        "Sus partículas dejan de moverse.",
+        "Sus partículas pueden cambiar de vecinas y fluir.",
+        "Tiene partículas que carecen de masa."
+      ],
+      "correct": 1,
+      "explanation": "Las partículas próximas del líquido se desplazan unas respecto de otras. En el sólido vibran en posiciones más estables."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos puntos representan la sustancia en el recuadro del gas?",
+        "answers": [
+          "12"
+        ],
+        "hint": "Cuenta también los que están lejos del fondo.",
+        "explanation": "Se conservan los doce puntos aunque ocupen regiones diferentes."
+      },
+      {
+        "q": "¿Qué característica de la ilustración se eligió para facilitar la lectura?",
+        "options": [
+          "La mayor separación habitual en el gas.",
+          "La existencia de partículas en los tres estados.",
+          "El color azul de los puntos."
+        ],
+        "correct": 2,
+        "explanation": "El color sirve para distinguir los símbolos y no indica el aspecto real de las partículas.",
+        "type": "choice",
+        "hint": "Diferencia un recurso del dibujo de una idea científica."
+      }
+    ],
+    "diagram": {
+      "title": "Tres modelos",
+      "items": [
+        {
+          "label": "Sólido",
+          "detail": "Vibran en posiciones estables"
+        },
+        {
+          "label": "Líquido",
+          "detail": "Cambian de vecinas"
+        },
+        {
+          "label": "Gas",
+          "detail": "Ocupan el espacio disponible"
+        }
+      ]
+    },
+    "iconos": [
+      "🧊",
+      "💧",
+      "💨"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Introducción a los estados de la materia",
+        "url": "https://phet.colorado.edu/es/simulations/states-of-matter-basics"
+      },
+      {
+        "name": "PhET · Estados de la materia",
+        "url": "https://phet.colorado.edu/es/simulations/states-of-matter"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt02",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "La materia por dentro",
+    "title": "Aire en un espacio más pequeño",
+    "fig": "tec5 2",
+    "intro": "Un modelo muestra el mismo aire encerrado en dos espacios de tamaños diferentes. La segunda caja es más angosta y conserva la misma altura. Sigue el cambio en el dibujo, sin manipular recipientes a presión.",
+    "sections": [
+      {
+        "title": "Lo que se puede comprimir",
+        "text": "Comprimir es reducir el espacio ocupado por una cantidad de materia. Entre las partículas de un gas hay mucho espacio disponible. Por eso pueden acercarse cuando disminuye el volumen."
+      },
+      {
+        "title": "Qué permanece",
+        "text": "En este ejemplo no entra ni sale aire. Los puntos conservan su tamaño y su número. Al reducir el volumen, aumenta la cantidad de partículas por cada porción igual de espacio."
+      }
+    ],
+    "problem": "Un estudiante propone hacer más pequeños los puntos de la segunda caja. ¿Qué representación explica mejor la compresión?",
+    "steps": [
+      "Conserva el mismo número de puntos.",
+      "Mantén el tamaño de cada punto del modelo.",
+      "Distribuye esos puntos en el espacio menor evitando que se superpongan."
+    ],
+    "answer": "Los puntos deben quedar más próximos en promedio. Lo que disminuye es el espacio disponible entre ellos.",
+    "research": "En una hoja marca dos rectángulos, uno del doble de ancho que el otro. Dibuja diez puntos iguales en cada uno y compara la separación entre ellos. Trabaja solo en papel.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Simula dos recuadros de distinto volumen con la misma cantidad de gas. Pídeme corregir una representación que haya perdido puntos o los haya encogido. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué se modifica cuando se reduce el volumen del mismo aire encerrado?",
+      "options": [
+        "El número de partículas porque la caja es más angosta.",
+        "La separación media entre las partículas.",
+        "La masa de cada partícula por el simple cambio de espacio."
+      ],
+      "correct": 1,
+      "explanation": "Sin entradas ni salidas se conserva la cantidad de aire y las partículas quedan en un espacio menor."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué palabra se usa para reducir el espacio ocupado por el gas? Responde con el verbo.",
+        "answers": [
+          "comprimir"
+        ],
+        "hint": "Busca la primera palabra del apartado sobre la compresión.",
+        "explanation": "Comprimir significa reducir el volumen ocupado por esa cantidad de gas."
+      },
+      {
+        "q": "¿Qué dibujo contradice el supuesto de que no salió aire?",
+        "options": [
+          "Uno que conserva doce puntos en una caja más angosta.",
+          "Uno que reduce la distancia entre varios puntos.",
+          "Uno que pasa de doce puntos a ocho sin explicar un cambio de clave."
+        ],
+        "correct": 2,
+        "explanation": "Con la misma clave, cuatro puntos ausentes indicarían menos aire en el modelo.",
+        "type": "choice",
+        "hint": "Revisa si la cantidad representada se conserva."
+      }
+    ],
+    "diagram": {
+      "title": "Un gas encerrado",
+      "items": [
+        {
+          "label": "Aire",
+          "detail": "Partículas separadas"
+        },
+        {
+          "label": "Espacio",
+          "detail": "Volumen menor"
+        },
+        {
+          "label": "Modelo",
+          "detail": "Los puntos se acercan"
+        }
+      ]
+    },
+    "iconos": [
+      "🌬️",
+      "📦",
+      "🔎"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Introducción a los gases",
+        "url": "https://phet.colorado.edu/es/simulations/gases-intro"
+      },
+      {
+        "name": "PhET · Presión de los gases",
+        "url": "https://phet.colorado.edu/es/simulations/gas-properties"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt03",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "La materia por dentro",
+    "title": "La altura engaña al medir un líquido",
+    "fig": "tec5 3",
+    "intro": "Dos recipientes de paredes rectas contienen 150 mililitros de agua cada uno. Tienen el mismo fondo de adelante hacia atrás, pero el segundo es el doble de ancho. ¿Qué explica la diferencia de niveles?",
+    "sections": [
+      {
+        "title": "Forma del recipiente",
+        "text": "Un líquido adopta la forma de la parte del recipiente que ocupa. Sus partículas pueden desplazarse y acomodarse sin perderse. En una base más amplia el mismo líquido puede llegar a menor altura."
+      },
+      {
+        "title": "Qué mide el volumen",
+        "text": "El volumen indica el espacio ocupado por una muestra. La abreviatura mL significa mililitros. Para comparar líquidos en recipientes de diferente forma conviene leer medidas de volumen y no solo alturas."
+      }
+    ],
+    "problem": "Si el agua del primer recipiente alcanza 6 cm, ¿por qué podría alcanzar solo 3 cm en el segundo sin perder una gota?",
+    "steps": [
+      "Comprueba que las dos medidas indican 150 mL.",
+      "Observa que la segunda base permite repartir el agua sobre el doble de superficie.",
+      "Relaciona ese cambio con una altura igual a la mitad, si las paredes son rectas."
+    ],
+    "answer": "El segundo recipiente tiene el doble de superficie en su base y la mitad de altura de agua. Los dos conservan el mismo volumen de 150 mL.",
+    "research": "Dibuja dos recipientes en cuadrícula con igual profundidad. Sombrea primero dos columnas de seis cuadros y luego cuatro de tres. Compara cuántos cuadros cubriste.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame dos recipientes rectangulares de distinta base y el mismo volumen de líquido. Pídeme explicar cómo se relacionan ancho y nivel en un dibujo cuadriculado. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Por qué el recipiente ancho presenta un nivel más bajo?",
+      "options": [
+        "El líquido se reparte sobre una superficie de base mayor.",
+        "La cantidad de agua indicada es menor.",
+        "Cada partícula pierde la mitad de su tamaño."
+      ],
+      "correct": 0,
+      "explanation": "Las dos lecturas señalan el mismo volumen y la diferencia está en la base de cada recipiente."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos mililitros de agua contiene el recipiente más ancho del esquema?",
+        "answers": [
+          "150"
+        ],
+        "hint": "Lee el valor y la unidad escritos bajo ese recipiente.",
+        "explanation": "La medida es 150 mL en los dos recipientes."
+      },
+      {
+        "q": "¿Qué dato habría que comparar para saber cuál de dos recipientes muy distintos contiene más agua?",
+        "options": [
+          "Solo el ancho exterior de las bases.",
+          "Solo la altura de la superficie del agua.",
+          "Las lecturas de volumen en mililitros."
+        ],
+        "correct": 2,
+        "explanation": "Un mismo volumen alcanza alturas diferentes cuando cambia la forma del recipiente.",
+        "type": "choice",
+        "hint": "Elige una medida del líquido y no una sola dimensión del recipiente."
+      }
+    ],
+    "diagram": {
+      "title": "Dos formas, un volumen",
+      "items": [
+        {
+          "label": "Cambio",
+          "detail": "Base más amplia"
+        },
+        {
+          "label": "Nivel",
+          "detail": "El agua llega más abajo"
+        },
+        {
+          "label": "Volumen",
+          "detail": "Se conservan 150 mL"
+        }
+      ]
+    },
+    "iconos": [
+      "🫗",
+      "📏",
+      "💧"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Densidad",
+        "url": "https://phet.colorado.edu/es/simulations/density"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt04",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "La materia por dentro",
+    "title": "El material disuelto sigue presente",
+    "fig": "tec5 4",
+    "intro": "En el modelo de una disolución, el fondo celeste representa agua y los nueve puntos violetas representan una sustancia que se disuelve. Al comienzo están juntos y después aparecen repartidos.",
+    "sections": [
+      {
+        "title": "El soluto y el agua",
+        "text": "El soluto es la sustancia que se disuelve. El agua actúa aquí como disolvente. En una disolución uniforme, las partículas del soluto se distribuyen entre las del agua aunque dejen de distinguirse granos a simple vista."
+      },
+      {
+        "title": "Leer la clave",
+        "text": "Los puntos violetas identifican solo el soluto. El agua también está hecha de partículas, aunque el dibujo la representa mediante una zona coloreada. El modelo permite seguir una parte de la mezcla sin dibujar todas las demás."
+      }
+    ],
+    "problem": "Una alumna cree que el soluto desapareció porque ya no hay un grupo de puntos en el fondo. ¿Qué revisarías?",
+    "steps": [
+      "Cuenta la cantidad inicial de puntos violetas.",
+      "Búscalos en distintas alturas del dibujo final.",
+      "Comprueba si disminuyó el número o solo cambió su distribución."
+    ],
+    "answer": "Los nueve puntos siguen en el recipiente. El soluto está distribuido en el agua y ya no aparece como un grupo en el fondo.",
+    "research": "Dibuja dos modelos en papel con seis puntos de soluto. En el segundo añade puntos de otro color para representar también al agua. Incluye una clave y explica qué cambió.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Describe una disolución imaginaria con símbolos para el soluto y el agua. Pídeme recuperar qué representa cada símbolo y corregir un dibujo en el que falta soluto. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "En este modelo, ¿qué representa la zona celeste?",
+      "options": [
+        "El agua que actúa como disolvente.",
+        "Un espacio vacío entre los puntos violetas.",
+        "Los granos de soluto antes de disolverse."
+      ],
+      "correct": 0,
+      "explanation": "El color de fondo representa agua y los puntos permiten seguir el soluto."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llama la sustancia que se disuelve en el agua?",
+        "answers": [
+          "soluto",
+          "el soluto"
+        ],
+        "hint": "Está representada por los puntos violetas.",
+        "explanation": "Se llama soluto a la sustancia que se disuelve."
+      },
+      {
+        "q": "¿Qué cambio se aprecia entre las dos representaciones?",
+        "options": [
+          "El agua queda representada por nueve partículas violetas.",
+          "El soluto se reparte por el líquido sin cambiar el número de puntos.",
+          "Los nueve puntos se transforman en agua."
+        ],
+        "correct": 1,
+        "explanation": "La ubicación de los puntos cambia y la clave del modelo permanece igual.",
+        "type": "choice",
+        "hint": "Compara el lugar que ocupan los grupos antes y después."
+      }
+    ],
+    "diagram": {
+      "title": "Una disolución",
+      "items": [
+        {
+          "label": "Soluto",
+          "detail": "Nueve puntos violetas"
+        },
+        {
+          "label": "Agua",
+          "detail": "Zona celeste del dibujo"
+        },
+        {
+          "label": "Final",
+          "detail": "Puntos repartidos"
+        }
+      ]
+    },
+    "iconos": [
+      "🟣",
+      "💧",
+      "🔍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Introducción a las soluciones",
+        "url": "https://phet.colorado.edu/es/simulations/concentration"
+      },
+      {
+        "name": "PhET · Introducción a los estados de la materia",
+        "url": "https://phet.colorado.edu/es/simulations/states-of-matter-basics"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt05",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "La materia por dentro",
+    "title": "El agua que pasa al espacio superior",
+    "fig": "tec5 5",
+    "intro": "En un recipiente cerrado imaginario, doce puntos representan el agua. Al comienzo aparecen en el líquido. Más tarde quedan ocho allí y cuatro están en el espacio superior. No se muestra el aire del recipiente.",
+    "sections": [
+      {
+        "title": "La evaporación a escala pequeña",
+        "text": "Algunas moléculas de agua de la superficie pueden pasar al estado gaseoso. Una molécula es una partícula de la sustancia. La evaporación puede ocurrir a temperatura ambiente, sin hervir."
+      },
+      {
+        "title": "Contar todo el sistema",
+        "text": "Para seguir el agua del recipiente cerrado hay que considerar el líquido y el vapor. El vapor de agua es invisible. Los puntos del esquema lo hacen visible para explicar dónde está parte del agua."
+      }
+    ],
+    "problem": "¿Por qué disminuye la cantidad de líquido representado si el recipiente sigue cerrado?",
+    "steps": [
+      "Reconoce el grupo inicial de doce puntos en el líquido.",
+      "Cuenta los ocho del líquido y los cuatro del espacio superior.",
+      "Suma ambas cantidades y compara con el comienzo."
+    ],
+    "answer": "Queda menos agua líquida porque una parte pasó a vapor. El modelo conserva los doce puntos dentro del recipiente.",
+    "research": "Representa en papel un tercer momento en que dos de los cuatro puntos de vapor vuelven al líquido. Comprueba cuántos quedan en cada zona y en total. No calientes recipientes.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Guíame para seguir doce símbolos de agua entre líquido y vapor dentro de un recipiente imaginario cerrado. Pídeme distinguir cantidad total y cantidad líquida. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué explican los puntos en el espacio superior del modelo?",
+      "options": [
+        "El aire se transformó en agua líquida.",
+        "El recipiente perdió cuatro partículas por la tapa.",
+        "Una parte del agua pasó al estado gaseoso."
+      ],
+      "correct": 2,
+      "explanation": "Los puntos superiores representan vapor procedente del líquido y continúan dentro del recipiente."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si dos de los cuatro puntos de vapor regresan al líquido, ¿cuántos puntos habrá entonces en el líquido?",
+        "answers": [
+          "10"
+        ],
+        "hint": "Partes de ocho puntos líquidos y agregas dos.",
+        "explanation": "El líquido pasa de ocho a diez y quedan dos puntos de vapor."
+      },
+      {
+        "q": "¿Qué afirmación concuerda con la evaporación?",
+        "options": [
+          "Siempre exige que el recipiente esté abierto.",
+          "Puede ocurrir en la superficie del agua a temperatura ambiente.",
+          "Solo sucede si toda el agua hierve."
+        ],
+        "correct": 1,
+        "explanation": "Una parte de las moléculas superficiales puede pasar al estado gaseoso incluso sin ebullición.",
+        "type": "choice",
+        "hint": "Recuerda la diferencia entre evaporar y hervir."
+      }
+    ],
+    "diagram": {
+      "title": "Agua en dos estados",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "Doce puntos líquidos"
+        },
+        {
+          "label": "Cambio",
+          "detail": "Cuatro puntos en el vapor"
+        },
+        {
+          "label": "Total",
+          "detail": "Doce puntos dentro"
+        }
+      ]
+    },
+    "iconos": [
+      "💧",
+      "🌫️",
+      "🔢"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Introducción a los estados de la materia",
+        "url": "https://phet.colorado.edu/es/simulations/states-of-matter-basics"
+      },
+      {
+        "name": "PhET · Estados de la materia",
+        "url": "https://phet.colorado.edu/es/simulations/states-of-matter"
+      },
+      {
+        "name": "Autoridad Nacional del Agua · Perú",
+        "url": "https://www.gob.pe/ana"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt06",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Lo que cambia y lo que se conserva",
+    "title": "Gotas en la pared exterior de un envase",
+    "fig": "tec5 6",
+    "intro": "Un envase intacto y cerrado, seco por fuera al inicio, contiene agua fresca. Después de un rato en una habitación húmeda aparecen gotas en su pared exterior. ¿De dónde podrían venir?",
+    "sections": [
+      {
+        "title": "Agua que ya estaba en el aire",
+        "text": "El aire suele contener vapor de agua invisible. Cerca de una pared suficientemente fría, parte del vapor puede pasar a líquido. El cambio de gas a líquido se llama condensación."
+      },
+      {
+        "title": "Una explicación comprobable",
+        "text": "Las gotitas quedan en la cara que está en contacto con el aire. Una pared fría también podría cubrirse de gotas si dentro hubiera otro material frío. La humedad y la temperatura importan."
+      }
+    ],
+    "problem": "Si la tapa sigue cerrada, ¿cómo explicarías la aparición de gotas sin suponer una fuga?",
+    "steps": [
+      "Distingue el agua de dentro del vapor que rodea al recipiente.",
+      "Observa qué parte de la pared se enfría en contacto con el aire.",
+      "Explica el cambio de vapor a líquido en esa superficie."
+    ],
+    "answer": "El vapor del aire puede condensarse sobre la pared fría y formar las gotas exteriores. El agua del interior no necesita atravesar el envase.",
+    "research": "Dibuja dos envases cerrados iguales en la misma habitación húmeda, uno frío y otro a temperatura ambiente. Indica dónde esperarías más gotas y explica la razón.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Presenta el caso de un envase frío e intacto con gotas por fuera. Ayúdame a distinguir vapor del ambiente, agua del interior y superficie de condensación. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué material aporta el agua de las gotas según esta explicación?",
+      "options": [
+        "El aire seco que se convierte por completo en agua.",
+        "La pared sólida que se derrite.",
+        "El vapor presente en el aire que rodea al envase."
+      ],
+      "correct": 2,
+      "explanation": "Las moléculas de agua que estaban como vapor en el aire pasan al estado líquido junto a la pared fría."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llama el cambio de vapor de agua a líquido?",
+        "answers": [
+          "condensación",
+          "condensacion",
+          "la condensación"
+        ],
+        "hint": "Es el cambio inverso a la evaporación.",
+        "explanation": "Durante la condensación el vapor pasa al estado líquido."
+      },
+      {
+        "q": "¿Qué comparación ayudaría a revisar la explicación?",
+        "options": [
+          "El color de la tapa antes y después de colocarla.",
+          "Dos envases iguales, uno frío y otro a temperatura ambiente, en el mismo aire húmedo.",
+          "Dos recipientes que solo se diferencian por la etiqueta."
+        ],
+        "correct": 1,
+        "explanation": "Comparar superficies a distinta temperatura en el mismo ambiente ayuda a estudiar cuándo aparecen gotas.",
+        "type": "choice",
+        "hint": "La explicación relaciona la humedad del aire con una superficie fría."
+      }
+    ],
+    "diagram": {
+      "title": "Gotas exteriores",
+      "items": [
+        {
+          "label": "Aire",
+          "detail": "Contiene vapor de agua"
+        },
+        {
+          "label": "Pared fría",
+          "detail": "Favorece la condensación"
+        },
+        {
+          "label": "Gotas",
+          "detail": "Agua líquida por fuera"
+        }
+      ]
+    },
+    "iconos": [
+      "🌬️",
+      "🧊",
+      "💧"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Estados de la materia",
+        "url": "https://phet.colorado.edu/es/simulations/states-of-matter"
+      },
+      {
+        "name": "Autoridad Nacional del Agua · Perú",
+        "url": "https://www.gob.pe/ana"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt07",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Lo que cambia y lo que se conserva",
+    "title": "Una mezcla sin cuchara",
+    "fig": "tec5 7",
+    "intro": "Una caja imaginaria está dividida en dos. Un gas se representa con doce puntos azules y otro con doce anaranjados. Al retirar la separación, ambos pueden desplazarse por toda la caja. Solo usaremos un modelo en papel.",
+    "sections": [
+      {
+        "title": "Movimiento en distintas direcciones",
+        "text": "Las partículas de los gases se mueven constantemente y cambian de dirección al chocar. Cuando se retira la barrera, muchas pasan a la zona en la que antes no había partículas de su grupo."
+      },
+      {
+        "title": "La difusión",
+        "text": "El reparto progresivo debido al movimiento de las partículas se llama difusión. Con el tiempo suelen encontrarse ambos grupos en distintas partes. Eso no exige que cada pequeño espacio tenga exactamente la misma cantidad de ambos."
+      }
+    ],
+    "problem": "¿Qué tendría de extraño un dibujo final donde todos los puntos se han vuelto de un solo color?",
+    "steps": [
+      "Revisa la clave de cada color.",
+      "Cuenta los doce puntos de cada grupo antes de retirar la división.",
+      "Dibuja ambos grupos intercalados conservando la clave y las cantidades."
+    ],
+    "answer": "La mezcla del ejemplo conserva los dos gases. Los veinticuatro puntos se reparten por la caja sin cambiar la identidad de cada grupo.",
+    "research": "Dibuja un momento intermedio de la difusión. Deja más puntos azules en su lado inicial y deja que algunos pasen al otro. Comprueba el total de cada color.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Hazme ordenar tres dibujos descritos con palabras sobre la difusión de dos gases. Pídeme revisar qué se conserva cuando la separación desaparece. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué cambio permite que las partículas se distribuyan por toda la caja?",
+      "options": [
+        "Cambiar el significado de los colores.",
+        "Reducir el número de puntos de cada grupo.",
+        "Retirar la separación que impedía el paso."
+      ],
+      "correct": 2,
+      "explanation": "Al quitar la separación las partículas pueden desplazarse entre las dos regiones."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos puntos representan los dos gases juntos después de mezclarse?",
+        "answers": [
+          "24"
+        ],
+        "hint": "Suma los doce de cada color.",
+        "explanation": "La caja conserva doce puntos azules y doce anaranjados."
+      },
+      {
+        "q": "¿Qué resultado es compatible con la difusión?",
+        "options": [
+          "Las partículas dejan de moverse cuando la mezcla se ve uniforme.",
+          "Cada punto cambia de gas al atravesar el centro.",
+          "Hay puntos de los dos colores en ambos lados, con pequeñas diferencias de cantidad."
+        ],
+        "correct": 2,
+        "explanation": "El movimiento continúa y las cantidades locales pueden variar aunque ambos gases se distribuyan por todo el recipiente.",
+        "type": "choice",
+        "hint": "Recuerda que los colores identifican gases diferentes."
+      }
+    ],
+    "diagram": {
+      "title": "Un modelo de difusión",
+      "items": [
+        {
+          "label": "Grupo A",
+          "detail": "Doce puntos anaranjados"
+        },
+        {
+          "label": "Grupo B",
+          "detail": "Doce puntos azules"
+        },
+        {
+          "label": "Mezcla",
+          "detail": "Ambos se distribuyen"
+        }
+      ]
+    },
+    "iconos": [
+      "🟠",
+      "🔵",
+      "🔄"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Difusión",
+        "url": "https://phet.colorado.edu/es/simulations/diffusion"
+      },
+      {
+        "name": "PhET · Introducción a los gases",
+        "url": "https://phet.colorado.edu/es/simulations/gases-intro"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt08",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Lo que cambia y lo que se conserva",
+    "title": "La masa del hielo al fundirse",
+    "fig": "tec5 8",
+    "intro": "Dos dibujos de una balanza muestran el mismo envase cerrado antes y después de que el hielo se derrita. El conjunto marca 120 g en ambos momentos. El envase vacío con su tapa tiene una masa de 30 g.",
+    "sections": [
+      {
+        "title": "El cambio de estado",
+        "text": "La fusión es el paso de sólido a líquido. Las moléculas de agua se reorganizan y cambian su manera de moverse. Al fundirse el hielo, el agua líquida ocupa menos volumen que ese hielo y puede conservar la misma masa."
+      },
+      {
+        "title": "La balanza incluye el envase",
+        "text": "Los gramos, abreviados g, se usan para expresar masa. Para hallar la masa del agua, descuenta la del envase y su tapa. Si no hay intercambio de materia con el exterior, la masa total se mantiene en este cambio."
+      }
+    ],
+    "problem": "¿Cuál es la masa del hielo inicial y la del agua líquida al terminar?",
+    "steps": [
+      "Lee la primera indicación de 120 g y resta 30 g del envase.",
+      "Realiza la misma resta con la lectura final.",
+      "Compara los valores de la sustancia en ambos estados."
+    ],
+    "answer": "El hielo tenía 90 g de masa y el líquido también tiene 90 g. Cambiaron el estado y el volumen ocupado, mientras la masa permaneció igual.",
+    "research": "Inventa en papel un envase de 40 g que contenga 100 g de hielo. Anota qué marcaría la balanza antes y después de la fusión en el modelo cerrado.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame dos lecturas iguales de una balanza con recipiente cerrado y su masa en vacío. Pídeme justificar la masa de la sustancia antes y después de fundirse. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué incluyen los 120 g que indica la balanza?",
+      "options": [
+        "El agua en el estado correspondiente, el envase y la tapa.",
+        "Solo el envase vacío con la tapa.",
+        "Únicamente las moléculas de agua."
+      ],
+      "correct": 0,
+      "explanation": "La lectura corresponde a todo lo que está sobre la balanza."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos gramos de agua contiene el envase después de fundirse el hielo?",
+        "answers": [
+          "90"
+        ],
+        "hint": "Descuenta los 30 g del envase.",
+        "explanation": "120 g menos 30 g son 90 g."
+      },
+      {
+        "q": "¿Qué conclusión permite la comparación?",
+        "options": [
+          "Un cambio de volumen durante la fusión puede conservar la masa.",
+          "Al fundirse, parte del hielo desaparece necesariamente del envase.",
+          "La masa y el volumen siempre cambian en la misma proporción."
+        ],
+        "correct": 0,
+        "explanation": "La balanza mantiene la lectura aunque cambien la distribución y el volumen del agua.",
+        "type": "choice",
+        "hint": "Compara lo que se observa en el recipiente con las dos lecturas."
+      }
+    ],
+    "diagram": {
+      "title": "Masa del agua",
+      "items": [
+        {
+          "label": "Hielo",
+          "detail": "90 g en estado sólido"
+        },
+        {
+          "label": "Envase",
+          "detail": "30 g con la tapa"
+        },
+        {
+          "label": "Líquido",
+          "detail": "90 g después de fundirse"
+        }
+      ]
+    },
+    "iconos": [
+      "🧊",
+      "⚖️",
+      "💧"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Estados de la materia",
+        "url": "https://phet.colorado.edu/es/simulations/states-of-matter"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt09",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Energía, temperatura y movimiento",
+    "title": "La rapidez de las partículas de un gas",
+    "fig": "tec5 9",
+    "intro": "Compara dos representaciones del mismo gas con igual número de partículas y recipientes del mismo tamaño. Las flechas indican dirección y rapidez. Esta ampliación se trabaja con dibujos, sin calentar envases.",
+    "sections": [
+      {
+        "title": "La clave de las flechas",
+        "text": "Una flecha más larga representa mayor rapidez. Hacia dónde apunta indica la dirección del movimiento. Las partículas pueden ir en direcciones diferentes dentro de una misma muestra."
+      },
+      {
+        "title": "Una relación en promedio",
+        "text": "En un modelo de gas, al aumentar la temperatura crece la energía del movimiento de las partículas en promedio. En el mismo gas se espera mayor rapidez típica. No todas las partículas tienen que moverse exactamente igual."
+      }
+    ],
+    "problem": "¿Cómo reconocerías el dibujo del gas a mayor temperatura si se ocultan los rótulos?",
+    "steps": [
+      "Comprueba que se compara el mismo gas y que las flechas usan una escala común.",
+      "Mira las flechas del conjunto en lugar de elegir un solo punto.",
+      "Identifica dónde las longitudes suelen ser mayores."
+    ],
+    "answer": "El dibujo de la derecha representa mayor temperatura. Las flechas son más largas en conjunto y los puntos conservan su tamaño.",
+    "research": "Representa en papel dos muestras del mismo gas con cinco flechas de distintas direcciones cada una. Elige cuáles serán más largas en promedio y escribe una clave.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Describe dos modelos del mismo gas mediante flechas. Pídeme distinguir rapidez, dirección y número de partículas sin proponer experimentos con recipientes. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué representa la longitud de cada flecha en el modelo?",
+      "options": [
+        "La rapidez de una partícula.",
+        "El peso del recipiente.",
+        "El tamaño de cada partícula."
+      ],
+      "correct": 0,
+      "explanation": "La clave usa la longitud para la rapidez y la orientación de la flecha para la dirección."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué instrumento se emplea para medir la temperatura de una muestra?",
+        "answers": [
+          "termómetro",
+          "termometro",
+          "el termómetro",
+          "un termómetro"
+        ],
+        "hint": "Su lectura puede estar en grados Celsius.",
+        "explanation": "El termómetro mide temperatura. Las flechas solo ayudan a imaginar el modelo."
+      },
+      {
+        "q": "¿Por qué deben usarse flechas dibujadas con la misma escala al comparar?",
+        "options": [
+          "Para cambiar la cantidad de gas sin cambiar su apariencia.",
+          "Para que una longitud mayor represente realmente mayor rapidez en ambos esquemas.",
+          "Para que las partículas se muevan todas hacia la derecha."
+        ],
+        "correct": 1,
+        "explanation": "Una clave común permite comparar longitudes sin confundir una ampliación del dibujo con un cambio físico.",
+        "type": "choice",
+        "hint": "Piensa qué sucedería si se agrandara solo uno de los dibujos."
+      }
+    ],
+    "diagram": {
+      "title": "La clave del movimiento",
+      "items": [
+        {
+          "label": "Punto",
+          "detail": "Representa una partícula"
+        },
+        {
+          "label": "Flecha",
+          "detail": "Dirección y rapidez"
+        },
+        {
+          "label": "Temperatura",
+          "detail": "Se compara el conjunto"
+        }
+      ]
+    },
+    "iconos": [
+      "🔵",
+      "➡️",
+      "🌡️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Introducción a los gases",
+        "url": "https://phet.colorado.edu/es/simulations/gases-intro"
+      },
+      {
+        "name": "PhET · Presión de los gases",
+        "url": "https://phet.colorado.edu/es/simulations/gas-properties"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt10",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Energía, temperatura y movimiento",
+    "title": "Una funda que hace más lento el calentamiento",
+    "fig": "tec5 10",
+    "intro": "En un salón a 24 °C, dos envases iguales comienzan con agua a 14 °C. Al cabo de 15 minutos el agua sin funda marca 19 °C y la que tiene funda llega a 17 °C. Son datos simulados.",
+    "sections": [
+      {
+        "title": "El sentido del calor",
+        "text": "El calor es energía que se transfiere por diferencia de temperatura. Como el ambiente está más cálido que el agua, la transferencia neta de energía ocurre hacia el agua."
+      },
+      {
+        "title": "Aislar no es enfriar",
+        "text": "Un aislante térmico dificulta la transferencia de energía. En el ejemplo la funda reduce cuánto sube la temperatura durante el mismo tiempo. El agua con funda también se calentó y no se mantendrá fresca indefinidamente."
+      }
+    ],
+    "problem": "¿Es correcto anunciar que la funda enfrió el agua dos grados?",
+    "steps": [
+      "Determina el cambio sin funda, de 14 a 19 °C.",
+      "Determina el cambio con funda, de 14 a 17 °C.",
+      "Distingue el aumento en cada envase de la diferencia final entre ambos."
+    ],
+    "answer": "Sin funda el agua aumentó 5 °C y con funda aumentó 3 °C. La funda redujo el aumento en 2 °C. En ambos envases la temperatura subió.",
+    "research": "Dibuja dos líneas desde la marca 14 hasta las lecturas finales. Señala qué tramo representa el aumento de cada muestra y cuál representa la diferencia entre ambas.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame una tabla ficticia de dos envases frescos en un ambiente templado. Pídeme distinguir el aumento de cada temperatura y la diferencia entre los aumentos. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Por qué sube la temperatura de los dos envases?",
+      "options": [
+        "El agua inicial está a más de 24 °C.",
+        "El ambiente está más cálido que el agua de ambos.",
+        "La funda produce frío por sí misma."
+      ],
+      "correct": 1,
+      "explanation": "La diferencia de temperatura permite que ambos envases reciban energía del entorno."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos grados Celsius sube la temperatura del agua con funda en los 15 minutos?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Resta la lectura inicial a la final de ese envase.",
+        "explanation": "17 menos 14 es 3. El aumento fue de 3 °C."
+      },
+      {
+        "q": "¿Qué afirmación se apoya en los datos disponibles?",
+        "options": [
+          "La funda mantuvo el agua exactamente a 14 °C.",
+          "Durante esos 15 minutos la funda redujo el calentamiento.",
+          "El agua con funda permanecerá siempre a 17 °C."
+        ],
+        "correct": 1,
+        "explanation": "Los datos corresponden a un intervalo concreto y muestran menor aumento con la funda.",
+        "type": "choice",
+        "hint": "Fíjate en el tiempo de la tabla y en el cambio de temperatura."
+      }
+    ],
+    "diagram": {
+      "title": "Un calentamiento más lento",
+      "items": [
+        {
+          "label": "Funda",
+          "detail": "Dificulta el paso del calor"
+        },
+        {
+          "label": "Cambio",
+          "detail": "Sube de 14 a 17 °C"
+        },
+        {
+          "label": "Tiempo",
+          "detail": "La prueba dura 15 min"
+        }
+      ]
+    },
+    "iconos": [
+      "🧥",
+      "🌡️",
+      "🕒"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Formas y Cambios de Energía",
+        "url": "https://phet.colorado.edu/es/simulations/energy-forms-and-changes"
+      },
+      {
+        "name": "MINEM · Etiquetas de eficiencia energética (2025)",
+        "url": "https://www.gob.pe/institucion/minem/noticias/1235691-minem-recomienda-a-la-poblacion-adquirir-equipos-con-etiqueta-de-eficiencia-energetica-para-fomentar-el-ahorro-y-proteger-el-medio-ambiente"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt11",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Ciencia para entender tecnologías",
+    "title": "Dos materiales a la misma temperatura",
+    "fig": "tec5 11",
+    "intro": "En un salón, una pieza de metal y otra de madera permanecieron mucho tiempo en el mismo ambiente. Dos termómetros indican 20 °C. Una persona comenta que el metal le pareció más frío. ¿Cómo pueden coincidir las mediciones y variar la sensación?",
+    "sections": [
+      {
+        "title": "Conducción térmica",
+        "text": "Al estar en contacto dos cuerpos a distinta temperatura, se transfiere energía. En este ejemplo la mano está más cálida que ambas piezas. El metal conduce el calor con más facilidad que la madera."
+      },
+      {
+        "title": "Sensación y lectura",
+        "text": "En condiciones parecidas de contacto, la mano puede perder calor más rápidamente hacia el metal. Por eso puede parecer más frío. Las flechas comparan de manera aproximada ese paso de energía y no indican una cantidad exacta."
+      }
+    ],
+    "problem": "Un estudiante cambia la etiqueta del metal a 15 °C basándose solo en la sensación. ¿Es una corrección justificada?",
+    "steps": [
+      "Revisa las dos lecturas de los instrumentos.",
+      "Identifica qué material permite una transferencia de calor más rápida.",
+      "Distingue la sensación de pérdida de calor de la temperatura medida."
+    ],
+    "answer": "Se mantienen las dos etiquetas de 20 °C. La sensación distinta puede explicarse por la rapidez del intercambio de energía.",
+    "research": "En papel representa las dos piezas y una mano más cálida. Dibuja flechas que indiquen el sentido del calor y aclara qué significan. No pruebes superficies calientes o desconocidas.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Propón una comparación imaginaria de dos materiales en una sala a igual temperatura. Pídeme explicar la diferencia entre sensación térmica y lectura del termómetro. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿En qué sentido se transfiere el calor al inicio de este caso?",
+      "options": [
+        "De la madera al metal a través del aire, solo porque se ven diferentes.",
+        "De ambas piezas hacia la mano más cálida.",
+        "De la mano más cálida hacia las dos piezas."
+      ],
+      "correct": 2,
+      "explanation": "La transferencia neta por contacto ocurre desde el cuerpo de mayor temperatura al de menor temperatura."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué pieza del ejemplo conduce el calor con mayor facilidad?",
+        "answers": [
+          "metal",
+          "el metal",
+          "la de metal"
+        ],
+        "hint": "La mano pierde energía más rápido al entrar en contacto con ella.",
+        "explanation": "El metal del ejemplo conduce mejor el calor que la madera."
+      },
+      {
+        "q": "¿Qué significan las tres flechas del lado del metal frente a una del lado de la madera?",
+        "options": [
+          "Ilustran una transferencia más rápida, sin fijar una proporción exacta.",
+          "Prueban que la temperatura del metal es tres veces la de la madera.",
+          "Indican que hay tres termómetros en el metal."
+        ],
+        "correct": 0,
+        "explanation": "El dibujo expresa una comparación. Para calcular una proporción precisa se necesitarían mediciones adicionales.",
+        "type": "choice",
+        "hint": "Vuelve a leer la clave de las flechas."
+      }
+    ],
+    "diagram": {
+      "title": "Dos lecturas iguales",
+      "items": [
+        {
+          "label": "Mano",
+          "detail": "Más cálida que las piezas"
+        },
+        {
+          "label": "Madera",
+          "detail": "Transferencia más lenta"
+        },
+        {
+          "label": "Temperatura",
+          "detail": "Ambas piezas a 20 °C"
+        }
+      ]
+    },
+    "iconos": [
+      "🖐️",
+      "🪵",
+      "🌡️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "PhET · Formas y Cambios de Energía",
+        "url": "https://phet.colorado.edu/es/simulations/energy-forms-and-changes"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt12",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Ciencia para entender tecnologías",
+    "title": "Del movimiento del agua a la electricidad",
+    "fig": "tec5 12",
+    "intro": "Las centrales hidroeléctricas aprovechan el movimiento del agua para producir electricidad. Sigue tres partes del modelo sin manipular aparatos ni acercarte a ninguna instalación.",
+    "sections": [
+      {
+        "title": "Un movimiento que se aprovecha",
+        "text": "El agua almacenada a cierta altura posee energía por su posición. Al descender puede ponerse en movimiento y hacer girar una turbina, una pieza con paletas preparada para recibir ese movimiento."
+      },
+      {
+        "title": "Transformaciones de energía",
+        "text": "La turbina hace girar un generador, dispositivo que transforma parte de la energía del movimiento en energía eléctrica. Otra parte se transfiere al entorno, por ejemplo como calor y sonido. El esquema simplifica el proceso."
+      }
+    ],
+    "problem": "En una exposición falta el cartel que une «agua en movimiento» con «generador». ¿Qué parte debe mostrarse y con qué función?",
+    "steps": [
+      "Identifica el agua que desciende.",
+      "Señala la turbina que comienza a girar por acción del agua.",
+      "Relaciona ese giro con lo que necesita el generador para producir electricidad."
+    ],
+    "answer": "Debe aparecer la turbina. Recibe el movimiento del agua y transmite un giro al generador.",
+    "research": "Prepara en papel tres tarjetas con agua, turbina y generador. Une las tarjetas con flechas y describe una transformación. Agrega una cuestión ambiental que debería estudiar quien proyecte una central.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Describe con tres tarjetas una central hidroeléctrica. Pídeme explicar qué se mueve y qué transformación realiza cada parte sin indicar tareas con aparatos eléctricos. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué función corresponde al generador?",
+      "options": [
+        "Guardar el agua a cierta altura.",
+        "Crear agua nueva para que gire la turbina.",
+        "Transformar parte de la energía del giro en energía eléctrica."
+      ],
+      "correct": 2,
+      "explanation": "El generador recibe movimiento y permite obtener energía eléctrica."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llama la pieza que gira al recibir el movimiento del agua?",
+        "answers": [
+          "turbina",
+          "la turbina",
+          "una turbina"
+        ],
+        "hint": "Tiene paletas y se encuentra antes del generador en el esquema.",
+        "explanation": "La turbina transforma parte del movimiento del agua en un giro aprovechable."
+      },
+      {
+        "q": "¿Qué detalle falta en el esquema simplificado de tres partes?",
+        "options": [
+          "El generador siempre funciona sin recibir movimiento.",
+          "El agua se convierte en el material de los cables.",
+          "Parte de la energía se transfiere al entorno como calor y sonido."
+        ],
+        "correct": 2,
+        "explanation": "Las tres partes muestran la transformación principal. El proceso real también incluye otras transferencias de energía.",
+        "type": "choice",
+        "hint": "Piensa si toda la energía inicial se transforma únicamente en electricidad."
+      }
+    ],
+    "diagram": {
+      "title": "Transformaciones en una central",
+      "items": [
+        {
+          "label": "Agua",
+          "detail": "Desciende y se mueve"
+        },
+        {
+          "label": "Turbina",
+          "detail": "Recibe el movimiento y gira"
+        },
+        {
+          "label": "Generador",
+          "detail": "Produce electricidad"
+        }
+      ]
+    },
+    "iconos": [
+      "💧",
+      "⚙️",
+      "💡"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Electroperú · Generación",
+        "url": "https://www.electroperu.com.pe/"
+      },
+      {
+        "name": "MINEM · Energías renovables para escolares rurales (2025)",
+        "url": "https://www.gob.pe/institucion/minem/noticias/1250155-minem-capacita-a-escolares-rurales-en-uso-eficiente-de-la-energia-y-energias-renovables"
+      },
+      {
+        "name": "PhET · Formas y Cambios de Energía",
+        "url": "https://phet.colorado.edu/es/simulations/energy-forms-and-changes"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt13",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Ciencia para entender tecnologías",
+    "title": "Estaciones que registran sin una persona al lado",
+    "fig": "tec5 13",
+    "intro": "El SENAMHI cuenta con una red de estaciones para observar el tiempo. En Tacna se ha propuesto ampliar el monitoreo. La tabla de esta ficha es un ejemplo inventado para comparar un registro manual y otro automático.",
+    "sections": [
+      {
+        "title": "Medir una propiedad",
+        "text": "Los termómetros aprovechan una propiedad de sus materiales que cambia con la temperatura. Para convertir esa respuesta en una lectura hace falta compararla con referencias conocidas. Un sensor es una parte del instrumento que responde a lo que se quiere medir."
+      },
+      {
+        "title": "Registrar con mayor frecuencia",
+        "text": "Una estación automática puede guardar lecturas a intervalos programados. En el ejemplo, una persona registra a las ocho y a las nueve, y el equipo registra además a las ocho y media. La frecuencia y la exactitud son cualidades diferentes."
+      }
+    ],
+    "problem": "¿Bastan las dos mediciones coincidentes de la tabla para decir que el equipo automático nunca tendrá errores?",
+    "steps": [
+      "Compara ambas lecturas a las ocho y a las nueve.",
+      "Reconoce el registro intermedio que el sistema automático puede guardar.",
+      "Distingue una ventaja de frecuencia de una comprobación permanente de exactitud."
+    ],
+    "answer": "La coincidencia es una buena señal en esos dos momentos. El equipo añade registros intermedios y aún requiere revisiones con referencias apropiadas.",
+    "research": "Dibuja una línea de tres horas. Marca una lectura manual cada hora y una automática cada media hora. Explica qué cambios breves podría mostrar el registro más frecuente.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Inventa lecturas manuales y automáticas de temperatura. Pídeme distinguir frecuencia y exactitud y explicar por qué un instrumento necesita verificación. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué mejora tecnológica ilustra el registro de las ocho y media?",
+      "options": [
+        "Garantizar que nunca habrá errores en las lecturas.",
+        "Modificar la temperatura del aire desde el instrumento.",
+        "Obtener información entre dos visitas de una persona."
+      ],
+      "correct": 2,
+      "explanation": "El equipo puede guardar lecturas con mayor frecuencia según el intervalo programado."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Qué temperatura en grados Celsius registran ambos métodos a las nueve de la mañana?",
+        "answers": [
+          "18"
+        ],
+        "hint": "Lee la última columna del cuadro.",
+        "explanation": "La tabla ficticia muestra 18 °C para ambos registros a las nueve."
+      },
+      {
+        "q": "¿Qué afirmación distingue un dato de práctica de una fuente oficial?",
+        "options": [
+          "La red es real y las temperaturas de la ficha se inventaron para comparar métodos.",
+          "Los datos de esta tabla miden el clima anual de toda una región.",
+          "Las cifras de la ficha corresponden a una estación real de Tacna."
+        ],
+        "correct": 0,
+        "explanation": "La fuente peruana documenta el monitoreo. La ficha presenta un ejemplo didáctico separado de esas mediciones.",
+        "type": "choice",
+        "hint": "Recuerda el origen indicado para la tabla."
+      }
+    ],
+    "diagram": {
+      "title": "Una estación de medición",
+      "items": [
+        {
+          "label": "Sensor",
+          "detail": "Responde a la temperatura"
+        },
+        {
+          "label": "Intervalo",
+          "detail": "Puede guardar más lecturas"
+        },
+        {
+          "label": "Registro",
+          "detail": "Se revisa con referencias"
+        }
+      ]
+    },
+    "iconos": [
+      "🌡️",
+      "⌚",
+      "📊"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "SENAMHI · Estaciones meteorológicas",
+        "url": "https://www.senamhi.gob.pe/?p=estaciones"
+      },
+      {
+        "name": "SENAMHI · Ampliación de la red de monitoreo en Tacna (2026)",
+        "url": "https://www.gob.pe/institucion/senamhi/noticias/1492288-senamhi-consejo-regional-de-tacna-aprueba-propuesta-institucional-para-ampliar-la-red-de-monitoreo-hidrometeorologico"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt14",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Ciencia para entender tecnologías",
+    "title": "PerúSAT-1 y los cambios de un río",
+    "fig": "tec5 14",
+    "intro": "El satélite peruano PerúSAT-1 permite obtener imágenes para estudiar cambios en el territorio. Los dos dibujos de la ficha representan un tramo imaginario de río. No son fotografías de un satélite.",
+    "sections": [
+      {
+        "title": "De la luz a la imagen",
+        "text": "Un sensor óptico registra luz reflejada por distintas superficies de la Tierra. Al ordenar las mediciones se obtiene una imagen. Una toma desde el espacio puede abarcar zonas que tomaría mucho tiempo recorrer por tierra."
+      },
+      {
+        "title": "Comparar con cuidado",
+        "text": "Para comparar anchos se necesita identificar el mismo tramo y usar la misma escala. También conviene conocer las fechas. Una diferencia visible permite formular una pregunta, pero por sí sola no explica la causa del cambio."
+      }
+    ],
+    "problem": "En B el cauce parece más ancho que en A. ¿Se puede asegurar que ocurrió una inundación solo con los dos dibujos?",
+    "steps": [
+      "Reconoce los tres edificios que sirven como referencia en ambas vistas.",
+      "Compara la franja de agua en el mismo lugar.",
+      "Busca qué datos reales faltan, como fechas, escala, límites habituales y observaciones de campo."
+    ],
+    "answer": "El dibujo B representa una franja de agua más ancha. Para explicar un cambio real se necesitan imágenes comparables y otras fuentes, como mediciones del río e informes en tierra.",
+    "research": "En papel traza dos mapas inventados de un valle con tres puntos fijos. Modifica solo la franja de agua y distingue una observación de una posible explicación.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame dos descripciones de imágenes simuladas de un río peruano. Pídeme indicar qué cambió, qué referencias coinciden y qué datos faltan antes de afirmar una causa. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué ventaja ofrece observar desde un satélite?",
+      "options": [
+        "Demuestra la causa exacta de todo cambio en una sola toma.",
+        "Hace innecesaria cualquier comprobación en tierra.",
+        "Permite reunir imágenes de áreas extensas y compararlas entre fechas."
+      ],
+      "correct": 2,
+      "explanation": "Las imágenes amplían la zona observable y pueden combinarse con otras mediciones."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué nombre tiene el satélite peruano mencionado en la ficha?",
+        "answers": [
+          "PerúSAT-1",
+          "PeruSAT-1",
+          "PerúSAT 1",
+          "PeruSAT 1",
+          "Perusat1",
+          "Perúsat1"
+        ],
+        "hint": "Se menciona al comienzo del caso.",
+        "explanation": "PerúSAT-1 se emplea para obtener información sobre el territorio."
+      },
+      {
+        "q": "¿Qué revisión es indispensable antes de comparar anchos en dos vistas?",
+        "options": [
+          "Comprobar que muestran el mismo tramo y la misma escala.",
+          "Cambiar el tamaño de una imagen hasta que el río parezca igual.",
+          "Usar dos colores diferentes para señalar los edificios."
+        ],
+        "correct": 0,
+        "explanation": "Una ampliación distinta puede hacer que una misma franja parezca más ancha.",
+        "type": "choice",
+        "hint": "Piensa qué ocurriría si una imagen tuviera el doble de aumento."
+      }
+    ],
+    "diagram": {
+      "title": "Mirar un territorio",
+      "items": [
+        {
+          "label": "Satélite",
+          "detail": "Registra luz reflejada"
+        },
+        {
+          "label": "Imágenes",
+          "detail": "Se comparan con referencias"
+        },
+        {
+          "label": "Río",
+          "detail": "El cambio requiere explicación"
+        }
+      ]
+    },
+    "iconos": [
+      "🛰️",
+      "🗺️",
+      "🌊"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Ministerio de Defensa · Información geoespacial de PerúSAT-1 (2026)",
+        "url": "https://www.gob.pe/institucion/mindef/noticias/1371358-satelite-perusat-1-logro-un-ahorro-de-mas-de-s-2-mil-millones-por-informacion-geoespacial"
+      },
+      {
+        "name": "CONIDA · Observación satelital para prevenir efectos de El Niño (2026)",
+        "url": "https://www.gob.pe/institucion/conida/noticias/1473169-conida-monitorea-536-puntos-criticos-a-nivel-nacional-desde-el-espacio-para-prevenir-impactos-del-fenomeno-el-nino"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt15",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Ciencia para entender tecnologías",
+    "title": "Dos puntos para vigilar la calidad del aire",
+    "fig": "tec5 15",
+    "intro": "En 2026 el Ministerio del Ambiente informó sobre el monitoreo de la calidad del aire en Cusco. La tabla presenta un caso ficticio. Compara mediciones de partículas finas en dos puntos y a dos horas.",
+    "sections": [
+      {
+        "title": "Qué indican las cifras",
+        "text": "En este caso se mide la masa de partículas diminutas suspendidas en un mismo volumen de aire. La unidad es el microgramo por metro cúbico. Un microgramo es una parte muy pequeña de un gramo y m³ abrevia metro cúbico."
+      },
+      {
+        "title": "El lugar y la hora importan",
+        "text": "A las ocho, A registra 18 y B registra 22. A las dos de la tarde, A marca 25 y B marca 20. La tecnología permite seguir esos cambios en varios puntos. Dos horarios no bastan para afirmar qué lugar tiene siempre mayor concentración."
+      }
+    ],
+    "problem": "Un titular afirma que B tiene siempre más partículas en el aire que A. ¿Cómo lo evaluarías?",
+    "steps": [
+      "Compara A y B a la primera hora.",
+      "Haz la misma comparación en el segundo horario.",
+      "Busca si la palabra «siempre» coincide con los dos resultados."
+    ],
+    "answer": "B presenta mayor valor a las ocho y A a las dos de la tarde. El segundo registro contradice el titular. Harían falta más mediciones para estudiar una tendencia.",
+    "research": "Crea en papel un tercer horario ficticio y compara los dos lugares. Escribe una conclusión limitada a tus datos. Evita recoger polvo o hacer pruebas con humo.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame una tabla ficticia de monitoreo con la misma unidad para dos puntos y dos horas. Pídeme comprobar una afirmación general sin inventar causas ni límites sanitarios. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué conclusión respalda la tabla de práctica?",
+      "options": [
+        "El punto A tiene siempre el valor más alto.",
+        "El punto con valor más alto cambia según la hora.",
+        "Las cifras identifican el origen exacto de las partículas."
+      ],
+      "correct": 1,
+      "explanation": "A las ocho B supera a A, pero por la tarde el orden se invierte."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos microgramos por metro cúbico registra A a las dos de la tarde?",
+        "answers": [
+          "25"
+        ],
+        "hint": "Busca el segundo horario en la columna de A.",
+        "explanation": "La segunda fila de datos indica 25 para el punto A."
+      },
+      {
+        "q": "¿Por qué se debe usar la misma unidad en ambos puntos?",
+        "options": [
+          "Para reemplazar el registro de los horarios.",
+          "Para comparar la masa de partículas en cantidades equivalentes de aire.",
+          "Para asegurar que las dos cifras sean idénticas."
+        ],
+        "correct": 1,
+        "explanation": "Una unidad común permite interpretar la diferencia entre los valores del mismo tipo de medición.",
+        "type": "choice",
+        "hint": "Piensa qué se compara además del número."
+      }
+    ],
+    "diagram": {
+      "title": "Mediciones del aire",
+      "items": [
+        {
+          "label": "Lugares",
+          "detail": "Puntos A y B"
+        },
+        {
+          "label": "Concentración",
+          "detail": "Misma unidad en ambos"
+        },
+        {
+          "label": "Horarios",
+          "detail": "El orden cambia"
+        }
+      ]
+    },
+    "iconos": [
+      "🏙️",
+      "📈",
+      "🕒"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINAM · Monitoreo del aire en Cusco (2026)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1438119-cusco-minam-impulsa-el-monitoreo-de-la-calidad-del-aire-y-la-reduccion-de-la-contaminacion-luminica"
+      },
+      {
+        "name": "MINAM · Sistema Nacional de Información Ambiental",
+        "url": "https://sinia.minam.gob.pe/"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt16",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Tecnología y decisiones ambientales",
+    "title": "La historia de una carpeta de madera",
+    "fig": "tec5 16",
+    "intro": "Una escuela estudia si debe cambiar todas sus carpetas de madera. Algunas todavía se pueden usar y otras requieren evaluación de una persona adulta. Antes de decidir, considera el origen de la madera y la duración de los muebles.",
+    "sections": [
+      {
+        "title": "Mirar el origen",
+        "text": "En 2026, el SERFOR informó sobre daños por tala ilegal de algarrobos en Sechura, Piura. Obtener madera sin respetar las normas puede afectar los bosques y las actividades de las familias que dependen de ellos. Ese caso no indica de dónde provienen los muebles de la escuela ficticia."
+      },
+      {
+        "title": "Pensar en la duración",
+        "text": "La tecnología permite transformar la madera en muebles. También hay diseños con partes reemplazables que pueden alargar su vida útil. Para decidir conviene saber qué muebles siguen siendo seguros, cuáles admiten reparación profesional y cómo se acredita el origen legal de una compra."
+      }
+    ],
+    "problem": "¿Qué recomendarías ante la propuesta de desechar todas las carpetas porque algunas están deterioradas?",
+    "steps": [
+      "Separa la necesidad de contar con muebles seguros del deseo de cambiar todo el mobiliario.",
+      "Solicita que personal capacitado revise qué puede conservarse o repararse.",
+      "Para los reemplazos necesarios, pide información sobre durabilidad y origen de la madera."
+    ],
+    "answer": "«Propongo evaluar primero las carpetas, conservar las aptas y reemplazar las que sea necesario con madera de origen comprobable». Esto puede evitar compras y residuos innecesarios.",
+    "research": "Consulta con tu docente la nota del SERFOR. Elabora una tabla de dos columnas con el problema que documenta y una pregunta que convendría hacer antes de comprar muebles. No manipules muebles deteriorados.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Crea un caso de decisión sobre mobiliario escolar con datos ficticios. Pídeme argumentar cómo considerar la seguridad, el origen de la madera y la duración de los muebles. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué relaciona de manera razonable el caso de Sechura con la compra escolar?",
+      "options": [
+        "La certeza de que todos los muebles escolares proceden de esa zona.",
+        "La prohibición de utilizar cualquier mueble de madera.",
+        "La necesidad de verificar el origen de la madera adquirida."
+      ],
+      "correct": 2,
+      "explanation": "El caso documenta un riesgo de la tala ilegal. Para conocer el origen de una compra concreta se requieren datos de esa compra."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué árbol se menciona en la nota de Sechura?",
+        "answers": [
+          "algarrobo",
+          "el algarrobo",
+          "algarrobos"
+        ],
+        "hint": "Es un árbol característico del bosque seco de Piura.",
+        "explanation": "El SERFOR informó sobre la tala ilegal de algarrobos en Sechura."
+      },
+      {
+        "q": "¿Qué información ayudaría a evitar reemplazos innecesarios?",
+        "options": [
+          "La evaluación del estado y la seguridad de cada mueble.",
+          "Una foto de un salón distinto recién inaugurado.",
+          "El número de colores disponibles en el catálogo."
+        ],
+        "correct": 0,
+        "explanation": "Evaluar lo disponible permite saber qué se puede seguir usando de forma segura y qué necesita reemplazo.",
+        "type": "choice",
+        "hint": "Busca el dato que describe los muebles que la escuela ya tiene."
+      }
+    ],
+    "diagram": {
+      "title": "Una compra responsable",
+      "items": [
+        {
+          "label": "Origen",
+          "detail": "Madera de procedencia legal"
+        },
+        {
+          "label": "Uso",
+          "detail": "Carpetas seguras"
+        },
+        {
+          "label": "Duración",
+          "detail": "Evaluación profesional"
+        }
+      ]
+    },
+    "iconos": [
+      "🌳",
+      "🪑",
+      "🧰"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "SERFOR · Conservación del algarrobo en Piura (2026)",
+        "url": "https://www.gob.pe/institucion/serfor/noticias/1486469-piura-serfor-interviene-ante-denuncia-de-tala-ilegal-de-algarrobos-en-sechura"
+      },
+      {
+        "name": "MINAM · Programa Bosques",
+        "url": "https://www.gob.pe/bosques"
+      },
+      {
+        "name": "MINAM · Reciclaje y conservación del ambiente (2025)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1168738-minam-el-reciclaje-es-clave-para-conservar-el-ambiente-y-motor-del-desarrollo-sostenible-del-pais"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt17",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Tecnología y decisiones ambientales",
+    "title": "¿Adónde va una tableta fuera de uso?",
+    "fig": "tec5 17",
+    "intro": "La clase lee la campaña «Trae tu RAEE» del Ministerio del Ambiente. En un caso imaginario, una tableta dejó de utilizarse. La escuela debe decidir cómo tratar el equipo sin que los estudiantes manipulen residuos.",
+    "sections": [
+      {
+        "title": "Una clase de residuos",
+        "text": "RAEE significa residuos de aparatos eléctricos y electrónicos. Estos aparatos contienen distintos materiales. Algunos se pueden recuperar con procesos especializados y otros requieren cuidado para evitar daños ambientales."
+      },
+      {
+        "title": "La decisión corresponde a adultos",
+        "text": "El personal responsable evalúa si el aparato todavía admite un uso seguro. Si ya es un residuo, consulta la información oficial y coordina la entrega en un punto autorizado. Los estudiantes pueden explicar el proceso con dibujos, sin tocar ni desarmar equipos."
+      }
+    ],
+    "problem": "¿Cómo responderías a la idea de mezclar la tableta descartada con papeles del aula para reciclarla?",
+    "steps": [
+      "Identifica que se trata de un aparato electrónico.",
+      "Distingue el manejo del papel de la gestión especializada de estos equipos.",
+      "Indica a qué persona corresponde consultar la campaña y coordinar la entrega."
+    ],
+    "answer": "«La tableta necesita una ruta de recolección de aparatos electrónicos. El adulto responsable puede consultar al MINAM y coordinar la entrega en un punto autorizado».",
+    "research": "Lee con ayuda docente la campaña del MINAM y prepara un afiche sobre el significado de RAEE usando solo imágenes dibujadas. No recojas residuos.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame ejemplos ficticios de objetos fuera de uso. Pídeme explicar por qué un equipo electrónico debe quedar a cargo de adultos y personal especializado. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué razón justifica una recolección especial de aparatos electrónicos?",
+      "options": [
+        "Todos sus componentes se pueden separar como tarea de aula.",
+        "Contienen materiales que requieren procesos adecuados de recuperación y manejo.",
+        "Están hechos solamente de papel reutilizable."
+      ],
+      "correct": 1,
+      "explanation": "El manejo especializado permite recuperar materiales y reducir impactos sin exponer al alumnado."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué sigla usa la campaña para los residuos de aparatos eléctricos y electrónicos?",
+        "answers": [
+          "RAEE"
+        ],
+        "hint": "Son cuatro letras y la última se repite.",
+        "explanation": "RAEE corresponde a residuos de aparatos eléctricos y electrónicos."
+      },
+      {
+        "q": "¿Cuál es un aporte seguro de la clase?",
+        "options": [
+          "Guardar residuos electrónicos junto con útiles del aula.",
+          "Recoger equipos averiados para examinarlos durante el recreo.",
+          "Preparar una explicación con la información oficial y dibujos propios."
+        ],
+        "correct": 2,
+        "explanation": "La clase puede comunicar lo aprendido sin manipular residuos ni aparatos deteriorados.",
+        "type": "choice",
+        "hint": "Elige una actividad informativa que deje la gestión del equipo en manos adultas."
+      }
+    ],
+    "diagram": {
+      "title": "Gestión de un aparato descartado",
+      "items": [
+        {
+          "label": "Equipo",
+          "detail": "Residuo electrónico"
+        },
+        {
+          "label": "Adulto",
+          "detail": "Consulta al MINAM"
+        },
+        {
+          "label": "Entrega",
+          "detail": "Punto autorizado"
+        }
+      ]
+    },
+    "iconos": [
+      "📱",
+      "🧑",
+      "♻️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINAM · Trae tu RAEE, recicla tus residuos eléctricos y electrónicos",
+        "url": "https://www.gob.pe/institucion/minam/campa%C3%B1as/123696-trae-tu-raee-recicla-tus-residuos-de-aparatos-electricos-y-electronicos"
+      },
+      {
+        "name": "MINAM · Reciclaje y conservación del ambiente (2025)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1168738-minam-el-reciclaje-es-clave-para-conservar-el-ambiente-y-motor-del-desarrollo-sostenible-del-pais"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt18",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+    "unit": "Tecnología y decisiones ambientales",
+    "title": "Comparar dos etiquetas de consumo",
+    "fig": "tec5 18",
+    "intro": "Dos equipos ficticios ofrecen el mismo servicio y tienen igual capacidad. En condiciones comparables, A usa 18 kWh al mes y B usa 24 kWh al mes. El MINEM recomienda revisar la información de eficiencia energética.",
+    "sections": [
+      {
+        "title": "Qué se compara",
+        "text": "El kilovatio hora, abreviado kWh, es una unidad de energía. Para comparar dos consumos revisa que correspondan al mismo periodo, a servicios equivalentes y a condiciones de uso semejantes."
+      },
+      {
+        "title": "Una decisión con límites",
+        "text": "Para la misma tarea, un equipo que necesita menos energía es más eficiente en esas condiciones. El impacto total también depende de cuánto dure, cómo se use y qué ocurra al descartarlo. El menor consumo por sí solo no obliga a sustituir equipos que funcionan."
+      }
+    ],
+    "problem": "Si una escuela necesita adquirir un equipo nuevo, ¿qué opción consume menos en el ejemplo y cuánto representa la diferencia en tres meses?",
+    "steps": [
+      "Compara las cifras mensuales usando la misma unidad.",
+      "Resta 18 a 24 para hallar la diferencia mensual.",
+      "Multiplica por tres si se mantiene el mismo uso durante los tres meses."
+    ],
+    "answer": "A consume 6 kWh menos al mes. En tres meses la diferencia sería de 18 kWh bajo las condiciones indicadas.",
+    "research": "Crea dos etiquetas ficticias para un mismo servicio. Incluye periodo y consumo en ambas. Formula una recomendación y señala otro dato ambiental que te gustaría conocer.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame dos etiquetas ficticias de consumo mensual para equipos de la misma capacidad. Pídeme comparar las cifras y reconocer los límites de la recomendación. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué condición hace justa la comparación del ejemplo?",
+      "options": [
+        "Ambos equipos prestan el mismo servicio durante un periodo equivalente.",
+        "Uno presenta consumo anual y otro solo mensual sin hacer conversiones.",
+        "Cada cifra corresponde a un aparato de capacidad desconocida."
+      ],
+      "correct": 0,
+      "explanation": "Para atribuir la diferencia a la eficiencia se necesita comparar tareas y periodos semejantes."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos kilovatios hora de diferencia hay entre los dos equipos durante un solo mes?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Compara 24 con 18.",
+        "explanation": "24 kWh menos 18 kWh dan 6 kWh en un mes."
+      },
+      {
+        "q": "¿Qué dato falta para estudiar otros impactos además del consumo durante el uso?",
+        "options": [
+          "La duración prevista y la gestión al terminar su vida útil.",
+          "La letra con que se identificó el equipo en el ejercicio.",
+          "La ubicación de las barras en el esquema."
+        ],
+        "correct": 0,
+        "explanation": "El efecto ambiental de un objeto incluye etapas de fabricación, uso y descarte.",
+        "type": "choice",
+        "hint": "Piensa en lo que ocurre antes y después de utilizar el equipo."
+      }
+    ],
+    "diagram": {
+      "title": "Etiquetas comparables",
+      "items": [
+        {
+          "label": "Unidad",
+          "detail": "Kilovatio hora"
+        },
+        {
+          "label": "Periodo",
+          "detail": "Un mes en ambos casos"
+        },
+        {
+          "label": "Diferencia",
+          "detail": "Seis kWh al mes"
+        }
+      ]
+    },
+    "iconos": [
+      "🏷️",
+      "⚡",
+      "📉"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 21 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, pág. digital 293, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=293"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEM · Etiquetas de eficiencia energética (2025)",
+        "url": "https://www.gob.pe/institucion/minem/noticias/1235691-minem-recomienda-a-la-poblacion-adquirir-equipos-con-etiqueta-de-eficiencia-energetica-para-fomentar-el-ahorro-y-proteger-el-medio-ambiente"
+      },
+      {
+        "name": "MINEM · Uso eficiente de la energía en la escuela (2026)",
+        "url": "https://www.gob.pe/institucion/minem/noticias/1462937-minem-promueve-el-uso-eficiente-de-la-energia-desde-las-instituciones-educativas-para-contribuir-al-desarrollo-sostenible-del-pais"
+      },
+      {
+        "name": "MINEM · Medidas de ahorro energético (2026)",
+        "url": "https://www.gob.pe/institucion/minem/noticias/1492472-minem-conoce-las-medidas-de-ahorro-y-eficiencia-energetica-que-contribuyen-a-garantizar-el-suministro-electrico-en-el-pais"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt19",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+    "unit": "Proyecto 1 · Funda para agua fresca",
+    "title": "Del problema térmico a una meta medible",
+    "fig": "tec5 19",
+    "intro": "Un envase con agua fresca empieza a 14 °C en un aula a 24 °C. Se quiere reducir su calentamiento durante una actividad de 15 minutos. En este proyecto se diseña una funda en papel y se analizan registros simulados.",
+    "sections": [
+      {
+        "title": "Necesidad y causa",
+        "text": "Como el ambiente está más cálido, se transfiere energía hacia el agua. Una funda que cubra buena parte del envase podría retrasar el intercambio de calor. El diseño debe dejar libre la tapa y permitir retirar la funda."
+      },
+      {
+        "title": "Un requisito verificable",
+        "text": "El equipo propone que en 15 minutos la temperatura del agua aumente como máximo 3 °C desde los 14 °C iniciales. «Como máximo» admite un aumento menor o igual a ese límite."
+      }
+    ],
+    "problem": "¿Cómo transformar «mantener el agua fresca» en una meta que se pueda revisar al final?",
+    "steps": [
+      "Indica la temperatura inicial y la del ambiente.",
+      "Añade el tiempo del ensayo y el aumento máximo aceptado.",
+      "Suma los tres grados permitidos a la lectura inicial."
+    ],
+    "answer": "«Al empezar en 14 °C, en un ambiente a 24 °C, el agua debe llegar como máximo a 17 °C tras 15 minutos». Además, se debe poder usar la tapa.",
+    "research": "Haz una tarjeta de requisitos con un dato de temperatura, otro de tiempo y una condición de uso. Usa solo los datos del modelo del aula.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame tres metas para una funda térmica de papel. Pídeme identificar cuál se puede comprobar con un tiempo, un valor inicial y un límite final. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué problema busca resolver la funda?",
+      "options": [
+        "Hacer que disminuya la rapidez con que se calienta el agua.",
+        "Aumentar el volumen del recipiente.",
+        "Cambiar la temperatura de toda el aula."
+      ],
+      "correct": 0,
+      "explanation": "La funda busca reducir el paso de calor hacia el contenido durante un tiempo definido."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuál es la mayor temperatura final aceptable en grados Celsius si se parte de 14 °C y se permite aumentar hasta 3 °C?",
+        "answers": [
+          "17"
+        ],
+        "hint": "Suma el aumento permitido a la lectura inicial.",
+        "explanation": "14 + 3 = 17. El límite de 17 °C también cuenta como logro."
+      },
+      {
+        "q": "¿Qué resultado cumple el requisito térmico de este proyecto?",
+        "options": [
+          "16 °C tras 15 minutos desde los 14 °C iniciales.",
+          "18 °C tras 15 minutos desde los 14 °C iniciales.",
+          "16 °C después de solo 2 minutos, sin lectura posterior."
+        ],
+        "correct": 0,
+        "explanation": "Un aumento de 2 °C tras los 15 minutos cumple la meta. Una medición muy temprana todavía no la comprueba.",
+        "type": "choice",
+        "hint": "Revisa al mismo tiempo el valor y la duración."
+      }
+    ],
+    "diagram": {
+      "title": "Meta de la funda",
+      "items": [
+        {
+          "label": "Envase",
+          "detail": "Agua inicialmente a 14 °C"
+        },
+        {
+          "label": "Límite",
+          "detail": "Hasta 17 °C"
+        },
+        {
+          "label": "Tiempo",
+          "detail": "Quince minutos"
+        }
+      ]
+    },
+    "iconos": [
+      "🧴",
+      "🌡️",
+      "🕒"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 22 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, págs. digitales 302–304, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=302"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "PhET · Formas y Cambios de Energía",
+        "url": "https://phet.colorado.edu/es/simulations/energy-forms-and-changes"
+      },
+      {
+        "name": "MINEM · Uso eficiente de la energía en la escuela (2026)",
+        "url": "https://www.gob.pe/institucion/minem/noticias/1462937-minem-promueve-el-uso-eficiente-de-la-energia-desde-las-instituciones-educativas-para-contribuir-al-desarrollo-sostenible-del-pais"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt20",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+    "unit": "Proyecto 1 · Funda para agua fresca",
+    "title": "Elegir una capa de aire atrapado",
+    "fig": "tec5 20",
+    "intro": "Para la funda hay dos opciones, papel delgado y cartón corrugado limpio. En el dibujo se observa un corte imaginario del cartón, con una capa ondulada entre otras dos. No es necesario cortar materiales.",
+    "sections": [
+      {
+        "title": "Una propiedad que interesa",
+        "text": "El aire que queda casi quieto en pequeños espacios dificulta la transferencia de calor. Las ondulaciones del cartón dejan huecos que pueden retener aire. Aplastar las capas cambiaría esa estructura."
+      },
+      {
+        "title": "Una hipótesis que requiere prueba",
+        "text": "El cartón seco podría retrasar más el calentamiento que una hoja delgada. También puede ser menos flexible y debilitarse si se moja. Elegir un material exige considerar sus ventajas y sus límites."
+      }
+    ],
+    "problem": "¿Cuál de las dos opciones ensayarías primero y qué tendrías que verificar?",
+    "steps": [
+      "Relaciona la necesidad de aislar con la estructura del cartón.",
+      "Comprueba en un modelo seco si la tira rodea las esquinas sin aplastarse.",
+      "Plantea comparar su resultado térmico usando el mismo tiempo y la misma temperatura inicial."
+    ],
+    "answer": "«Probaría el cartón corrugado por los espacios de aire. Revisaría si se adapta a la forma y si realmente reduce el aumento de temperatura».",
+    "research": "Con ayuda adulta observa el borde ya visible de una caja limpia y seca. Dibuja sus capas sin abrirlas ni romperlas. Si no tienes una, usa únicamente el esquema.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame dos alternativas de material para una funda y sus propiedades. Pídeme elegir una hipótesis y una prueba para comprobarla sin manipular fuentes de calor. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué característica del cartón puede contribuir al aislamiento?",
+      "options": [
+        "El hecho de que todas las cajas tengan el mismo espesor.",
+        "Los huecos que mantienen parte del aire casi quieto.",
+        "La tinta del nombre de la caja."
+      ],
+      "correct": 1,
+      "explanation": "Las capas onduladas crean espacios donde el aire puede reducir el intercambio térmico."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué gas o mezcla gaseosa queda en los huecos del cartón en el ejemplo?",
+        "answers": [
+          "aire",
+          "el aire"
+        ],
+        "hint": "Es la mezcla que nos rodea.",
+        "explanation": "El cartón corrugado deja espacios que contienen aire."
+      },
+      {
+        "q": "¿Por qué no basta mirar el cartón para declarar que la funda cumple la meta?",
+        "options": [
+          "Hace falta comparar el calentamiento durante el tiempo acordado.",
+          "El color del papel confirma por sí solo la temperatura.",
+          "El espesor garantiza siempre el mismo resultado en cualquier envase."
+        ],
+        "correct": 0,
+        "explanation": "Una propiedad apoya la idea inicial. La prueba debe comprobar el desempeño real del diseño.",
+        "type": "choice",
+        "hint": "Distingue una predicción de un resultado medido."
+      }
+    ],
+    "diagram": {
+      "title": "Material de prueba",
+      "items": [
+        {
+          "label": "Papel",
+          "detail": "Una capa delgada"
+        },
+        {
+          "label": "Cartón",
+          "detail": "Capa interior ondulada"
+        },
+        {
+          "label": "Aire",
+          "detail": "Puede dificultar el paso del calor"
+        }
+      ]
+    },
+    "iconos": [
+      "📄",
+      "📦",
+      "🌬️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 22 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, págs. digitales 302–304, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=302"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "PhET · Formas y Cambios de Energía",
+        "url": "https://phet.colorado.edu/es/simulations/energy-forms-and-changes"
+      },
+      {
+        "name": "MINAM · Escolares aprenden a gestionar residuos sólidos (2026)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1434671-minam-escolares-aprenden-a-conservar-las-lomas-costeras-reutilizar-el-agua-y-gestionar-los-residuos-solidos"
+      },
+      {
+        "name": "MINAM · Reciclaje y conservación del ambiente (2025)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1168738-minam-el-reciclaje-es-clave-para-conservar-el-ambiente-y-motor-del-desarrollo-sostenible-del-pais"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt21",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+    "unit": "Proyecto 1 · Funda para agua fresca",
+    "title": "Medir el contorno y dejar la tapa libre",
+    "fig": "tec5 21",
+    "intro": "El envase de papel del proyecto tiene sección rectangular de 6 cm por 4 cm y una zona recta de 10 cm de alto. La funda debe dejar 1 cm libre arriba y 1 cm abajo. Dibuja dos vistas del modelo.",
+    "sections": [
+      {
+        "title": "Vista superior",
+        "text": "Mirar desde arriba permite seguir el contorno de la base. Una tira que rodee los cuatro lados recorrerá 6 cm, 4 cm, 6 cm y 4 cm. Todavía falta decidir cómo se unirán los extremos."
+      },
+      {
+        "title": "Vista de frente",
+        "text": "La vista frontal permite señalar la altura de la funda en la zona recta. Los dos márgenes libres suman 2 cm. Al descontarlos quedan 8 cm cubiertos. El fondo y la tapa no forman parte de esta banda."
+      }
+    ],
+    "problem": "¿Qué medidas escribes junto al contorno y la altura útil antes de añadir el cierre?",
+    "steps": [
+      "Suma los cuatro lados de la sección rectangular.",
+      "Resta 1 cm arriba y 1 cm abajo a los 10 cm disponibles.",
+      "Indica por separado el recorrido alrededor y la altura de la funda."
+    ],
+    "answer": "La banda debe cubrir 20 cm alrededor del envase y 8 cm de alto. Si los extremos se superponen se necesita un tramo adicional.",
+    "research": "Usa regla y lápiz para representar la base de 6 por 4 cm y una vista frontal de 6 por 10 cm. Marca en color los márgenes y revisa que la tapa quede libre.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame un envase de base rectangular y dos márgenes. Pídeme calcular cuánto rodea la funda y qué altura puede ocupar sin cubrir la tapa. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué se calcula sumando 6 + 4 + 6 + 4?",
+      "options": [
+        "La altura de la parte recta.",
+        "El recorrido alrededor de la base.",
+        "El área de la base del envase."
+      ],
+      "correct": 1,
+      "explanation": "La suma de los cuatro lados corresponde al perímetro que debe rodear la banda."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos centímetros de altura debe cubrir la funda si se dejan los dos márgenes?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Resta 2 a los 10 cm de altura recta.",
+        "explanation": "10 cm menos 1 cm en cada extremo dejan 8 cm."
+      },
+      {
+        "q": "¿Qué parte se aprecia mejor en la vista frontal?",
+        "options": [
+          "La suma de las longitudes de todos los bordes de la tapa.",
+          "Los cuatro lados de la base vistos a la vez.",
+          "Los espacios libres por encima y debajo de la funda."
+        ],
+        "correct": 2,
+        "explanation": "La vista frontal muestra la dimensión vertical y permite ubicar los márgenes superior e inferior.",
+        "type": "choice",
+        "hint": "Piensa en qué vista aparece la altura completa."
+      }
+    ],
+    "diagram": {
+      "title": "Dos vistas para medir",
+      "items": [
+        {
+          "label": "Desde arriba",
+          "detail": "Base de 6 cm por 4 cm"
+        },
+        {
+          "label": "Contorno",
+          "detail": "20 cm sin el cierre"
+        },
+        {
+          "label": "Frente",
+          "detail": "Funda de 8 cm de alto"
+        }
+      ]
+    },
+    "iconos": [
+      "📐",
+      "📏",
+      "🧴"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 22 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, págs. digitales 302–304, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=302"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      },
+      {
+        "name": "PhET · Formas y Cambios de Energía",
+        "url": "https://phet.colorado.edu/es/simulations/energy-forms-and-changes"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt22",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+    "unit": "Proyecto 1 · Funda para agua fresca",
+    "title": "Marcar una tira con pestaña de unión",
+    "fig": "tec5 22",
+    "intro": "La funda necesita 20 cm para rodear el envase y 2 cm adicionales para que los extremos se superpongan. Su altura será de 8 cm. Primero ensaya con una tira de papel limpio que una persona adulta entregue ya preparada.",
+    "sections": [
+      {
+        "title": "Marcas desde el mismo extremo",
+        "text": "Sobre el largo de 22 cm marca 6, 10, 16 y 20 cm, midiendo siempre desde la izquierda. Los intervalos entre marcas forman los cuatro lados y la pestaña restante sirve para cerrar."
+      },
+      {
+        "title": "Una secuencia de armado",
+        "text": "En una mesa despejada, usa una regla y lápiz. Haz dobleces suaves en las marcas con ayuda adulta. Envuelve un modelo seco de papel y sujeta la pestaña con un pequeño trozo de cinta removible. No necesitas líquidos ni herramientas de corte."
+      }
+    ],
+    "problem": "Si una estudiante marca cada cifra como si fuera el ancho de una cara, ¿qué diferencia debe entender?",
+    "steps": [
+      "Distingue los anchos de los lados, 6, 4, 6 y 4 cm.",
+      "Acumula las distancias medidas desde el inicio, 6, 10, 16 y 20 cm.",
+      "Reserva la sección entre los centímetros 20 y 22 para la unión."
+    ],
+    "answer": "Las marcas indican posiciones en la regla. Entre 6 y 10 hay 4 cm, y entre 10 y 16 hay 6 cm. Los últimos 2 cm quedan para cerrar la funda.",
+    "research": "Dibuja el plano de la tira de 22 por 8 cm. Antes de cualquier doblez, calcula el tiempo para marcar, verificar y armar. Si no dispones de materiales, representa cada fase con un dibujo.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Propón cuatro anchos de una sección rectangular y una pestaña. Pídeme transformar los anchos en marcas acumuladas desde un mismo extremo. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué función tienen los 2 cm finales?",
+      "options": [
+        "Aumentar la altura de todas las caras.",
+        "Permitir que la pestaña se superponga para cerrar la banda.",
+        "Reemplazar uno de los lados de 4 cm."
+      ],
+      "correct": 1,
+      "explanation": "Los 20 cm anteriores rodean el envase y la última sección sirve para sujetar los extremos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿En qué marca en centímetros termina la tercera cara al medir desde la izquierda?",
+        "answers": [
+          "16"
+        ],
+        "hint": "Suma los tres primeros anchos de 6, 4 y 6 cm.",
+        "explanation": "El tercer doblez se encuentra a 16 cm del inicio."
+      },
+      {
+        "q": "¿Qué conviene comprobar antes de doblar?",
+        "options": [
+          "Que los intervalos miden 6, 4, 6, 4 y 2 cm y la altura es 8 cm.",
+          "Que todas las marcas se encuentran a 6 cm entre sí.",
+          "Que los cuatro lados y la pestaña miden lo mismo."
+        ],
+        "correct": 0,
+        "explanation": "Revisar las dimensiones antes de armar evita gastar material en una versión que no encaja.",
+        "type": "choice",
+        "hint": "Comprueba los tramos y también el ancho de la banda."
+      }
+    ],
+    "diagram": {
+      "title": "Plano de la tira",
+      "items": [
+        {
+          "label": "Largo",
+          "detail": "22 cm con pestaña"
+        },
+        {
+          "label": "Marcas",
+          "detail": "6, 10, 16 y 20 cm"
+        },
+        {
+          "label": "Cierre",
+          "detail": "Los últimos 2 cm"
+        }
+      ]
+    },
+    "iconos": [
+      "📏",
+      "✏️",
+      "🧩"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 22 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, págs. digitales 302–304, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=302"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      },
+      {
+        "name": "MINAM · Escolares aprenden a gestionar residuos sólidos (2026)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1434671-minam-escolares-aprenden-a-conservar-las-lomas-costeras-reutilizar-el-agua-y-gestionar-los-residuos-solidos"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt23",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+    "unit": "Proyecto 1 · Funda para agua fresca",
+    "title": "Corregir un cierre que no alcanza",
+    "fig": "tec5 23",
+    "intro": "El envase del proyecto mide 20 cm de contorno. El diseño exige una pestaña de 2 cm. La tira A tiene 21 cm de largo y la B tiene 22 cm. Ambas miden 8 cm de alto.",
+    "sections": [
+      {
+        "title": "Detectar el origen del problema",
+        "text": "Si la tira cubre el envase pero los extremos apenas se superponen, comprueba primero el largo total y el contorno. Apretar hasta deformar el envase ocultaría el problema de medida."
+      },
+      {
+        "title": "Un ajuste con menos desperdicio",
+        "text": "La parte disponible para cerrar se obtiene restando el contorno al largo. Una tira de prueba que quede corta puede servir de plantilla para los dobleces. Revisa la medida antes de usar otro material."
+      }
+    ],
+    "problem": "¿Cuál de las dos tiras cumple la unión pedida y cómo puedes aprovechar la otra?",
+    "steps": [
+      "Calcula cuánto queda de A después de cubrir los 20 cm.",
+      "Comprueba de la misma forma cuánto queda de B.",
+      "Compara ambas cantidades con el mínimo previsto de 2 cm."
+    ],
+    "answer": "A deja 1 cm y B deja 2 cm. Elige B para la funda. A puede servir de referencia para situar las primeras cuatro marcas.",
+    "research": "Dibuja una tabla con tiras de 20, 21 y 22 cm. Indica en cada una la parte para cubrir y la que queda para el cierre. Explica por qué no conviene deformar el modelo.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame dos tiras de diferentes largos para una misma funda. Pídeme identificar el origen de un cierre insuficiente y proponer un ajuste que aproveche el papel. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué parte del diseño falla en la tira A?",
+      "options": [
+        "La zona para superponer los extremos mide solo 1 cm.",
+        "El contorno del envase aumentó a 22 cm.",
+        "La altura disponible es de apenas 1 cm."
+      ],
+      "correct": 0,
+      "explanation": "Al usar 20 cm para rodear un envase, la tira de 21 cm deja una pestaña de 1 cm."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos centímetros le faltan a la tira A para tener la misma pestaña que B?",
+        "answers": [
+          "1"
+        ],
+        "hint": "Compara los dos largos totales para un contorno idéntico.",
+        "explanation": "La diferencia entre 22 y 21 cm es 1 cm."
+      },
+      {
+        "q": "¿Qué decisión permite verificar el ajuste sin confundir los resultados?",
+        "options": [
+          "Cambiar de envase cada vez que cambia la tira.",
+          "Probar ambas tiras en el mismo modelo seco de 20 cm de contorno.",
+          "Forzar los dobleces hasta reducir el ancho del modelo."
+        ],
+        "correct": 1,
+        "explanation": "Mantener el envase permite relacionar la diferencia de cierre con el largo de las tiras.",
+        "type": "choice",
+        "hint": "Identifica la condición que debe permanecer igual."
+      }
+    ],
+    "diagram": {
+      "title": "Revisar la unión",
+      "items": [
+        {
+          "label": "Contorno",
+          "detail": "20 cm en las dos pruebas"
+        },
+        {
+          "label": "Tira A",
+          "detail": "Pestaña de 1 cm"
+        },
+        {
+          "label": "Tira B",
+          "detail": "Pestaña de 2 cm"
+        }
+      ]
+    },
+    "iconos": [
+      "📏",
+      "🔎",
+      "🧩"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 22 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, págs. digitales 302–304, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=302"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      },
+      {
+        "name": "MINAM · Reciclaje y conservación del ambiente (2025)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1168738-minam-el-reciclaje-es-clave-para-conservar-el-ambiente-y-motor-del-desarrollo-sostenible-del-pais"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt24",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+    "unit": "Proyecto 1 · Funda para agua fresca",
+    "title": "Tres pruebas para defender una mejora",
+    "fig": "tec5 24",
+    "intro": "El equipo ensaya su funda en tres comparaciones simuladas. En cada ensayo, dos envases iguales con la misma cantidad de agua empiezan a 14 °C y permanecen 15 minutos en un ambiente de 24 °C. La meta es terminar a 17 °C o menos.",
+    "sections": [
+      {
+        "title": "Leer por parejas",
+        "text": "Sin funda, los valores finales son 18, 18 y 19 °C. Con funda, 16, 17 y 17 °C. Compara cada fila porque representa dos envases observados en la misma prueba."
+      },
+      {
+        "title": "Explicar el resultado y sus límites",
+        "text": "En las tres pruebas el envase con funda cumple el límite. La capa de aire del cartón puede dificultar la transferencia de calor. Faltaría comprobar qué ocurre con un tiempo mayor o con una funda húmeda. No se requiere manipular agua para interpretar esta tabla."
+      }
+    ],
+    "problem": "¿Cómo presentarías una evidencia de mejora sin asegurar que la funda sirve en cualquier situación?",
+    "steps": [
+      "Revisa los tres valores con funda, incluyendo los iguales al límite.",
+      "Compara cada valor con su pareja sin funda.",
+      "Explica un posible beneficio y una condición que la tabla no estudia."
+    ],
+    "answer": "«En estas tres pruebas simuladas la funda mantuvo el agua a 17 °C o menos después de 15 minutos. No sabemos si cumpliría esa meta durante una hora».",
+    "research": "Prepara una exposición del modelo en papel. Explica materiales, dimensiones, corrección de la pestaña, resultados y una desventaja del cartón. Usa la tabla como evidencia simulada.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame pares de temperaturas ficticias con y sin funda. Pídeme comprobar un límite, justificar la mejora por filas y señalar un caso que todavía no se ha evaluado. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿En qué prueba es menor la diferencia final entre los dos envases?",
+      "options": [
+        "En la segunda, de 18 a 17 °C.",
+        "En la tercera, de 19 a 17 °C.",
+        "En la primera, de 18 a 16 °C."
+      ],
+      "correct": 0,
+      "explanation": "Las diferencias son de 2 °C, 1 °C y 2 °C, respectivamente."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas de las tres pruebas con funda cumplen el límite de 17 °C o menos?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Las lecturas de 17 °C también cumplen.",
+        "explanation": "Las tres lecturas, 16, 17 y 17 °C, se encuentran dentro del límite."
+      },
+      {
+        "q": "¿Cuál es una limitación de la evidencia?",
+        "options": [
+          "El agua empezó a temperaturas distintas en cada pareja.",
+          "El tiempo observado termina a los 15 minutos.",
+          "Los modelos nunca se compararon con envases sin funda."
+        ],
+        "correct": 1,
+        "explanation": "Las pruebas incluyen comparación y punto inicial común. No proporcionan lecturas para más de 15 minutos.",
+        "type": "choice",
+        "hint": "Busca una condición para la que no se hayan presentado datos."
+      }
+    ],
+    "diagram": {
+      "title": "Presentar los resultados",
+      "items": [
+        {
+          "label": "Límite",
+          "detail": "17 °C o menos"
+        },
+        {
+          "label": "Pruebas",
+          "detail": "Tres pares comparados"
+        },
+        {
+          "label": "Informe",
+          "detail": "Beneficio y límites"
+        }
+      ]
+    },
+    "iconos": [
+      "🌡️",
+      "📊",
+      "🗣️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 22 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, págs. digitales 302–304, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=302"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "PhET · Formas y Cambios de Energía",
+        "url": "https://phet.colorado.edu/es/simulations/energy-forms-and-changes"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt25",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+    "unit": "Proyecto 2 · Guía para seguir un renglón",
+    "title": "Una ayuda que se pueda elegir",
+    "fig": "tec5 25",
+    "intro": "En una biblioteca escolar ficticia de Apurímac, algunos lectores piden una ayuda para mantener a la vista el renglón que están leyendo. Otros prefieren ver la página completa. Diseña una guía opcional con cartulina reutilizada.",
+    "sections": [
+      {
+        "title": "Definir la necesidad",
+        "text": "Dos líneas próximas pueden dificultar volver al comienzo del siguiente renglón. La ayuda debe orientar la mirada sin tapar partes de las letras. Se parte de una tarea y de lo que solicitan los lectores. No se necesita conocer información privada."
+      },
+      {
+        "title": "Acordar una prueba",
+        "text": "El equipo propone una meta de práctica. La guía debe mostrar completa una línea de muestra y ocultar las vecinas en cinco posiciones distintas. Debe poder retirarse sin dejar marcas y usarse solo cuando se desee."
+      }
+    ],
+    "problem": "¿Por qué «construir una cartulina bonita» no permite decidir si la guía resuelve el problema?",
+    "steps": [
+      "Recupera la dificultad que describen los lectores.",
+      "Identifica qué se debe ver al colocar la guía.",
+      "Señala cuántas veces se comprobará y qué ocurrirá al retirarla."
+    ],
+    "answer": "El criterio es funcional. Se deben ver completas cinco líneas, una por vez, sin dejar a la vista letras vecinas ni marcar la hoja.",
+    "research": "Escribe cinco renglones ficticios. Dibuja una franja destacada en una copia y explica qué tendría que hacer una guía móvil para poder cambiar el renglón destacado.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Ayúdame a convertir una necesidad de lectura en dos requisitos que pueda verificar con material de papel. Respeta que la ayuda sea opcional. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué requisito responde directamente a la necesidad de seguir un renglón?",
+      "options": [
+        "Tener el mismo tamaño que todas las páginas de la biblioteca.",
+        "Usar la mayor cantidad posible de colores.",
+        "Mostrar la línea completa sin mezclarla con las vecinas."
+      ],
+      "correct": 2,
+      "explanation": "El objetivo es localizar el renglón sin tapar letras y separar visualmente los contiguos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿En cuántas posiciones se probará la guía según la meta propuesta?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Cada posición corresponde a un renglón de muestra.",
+        "explanation": "El equipo acordó cinco posiciones para su prueba inicial."
+      },
+      {
+        "q": "¿Qué decisión respeta las distintas preferencias del aula?",
+        "options": [
+          "Pegarla de forma permanente sobre la página de un libro.",
+          "Exigir su uso en todas las lecturas.",
+          "Permitir que cada lector elija si usa la guía o la retira."
+        ],
+        "correct": 2,
+        "explanation": "La guía se plantea como una ayuda que se puede elegir, mover y retirar.",
+        "type": "choice",
+        "hint": "Piensa en quienes prefieren ver toda la página."
+      }
+    ],
+    "diagram": {
+      "title": "Una necesidad concreta",
+      "items": [
+        {
+          "label": "Lectura",
+          "detail": "Seguir un renglón"
+        },
+        {
+          "label": "Visibilidad",
+          "detail": "Letras completas"
+        },
+        {
+          "label": "Decisión",
+          "detail": "Uso voluntario"
+        }
+      ]
+    },
+    "iconos": [
+      "📖",
+      "👀",
+      "💬"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 22 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, págs. digitales 302–304, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=302"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Biblioteca Escolar Digital",
+        "url": "https://bibliotecaescolar.minedu.gob.pe/"
+      },
+      {
+        "name": "Gran Teatro Nacional · Servicios de accesibilidad",
+        "url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt26",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+    "unit": "Proyecto 2 · Guía para seguir un renglón",
+    "title": "Una tira de apoyo o una ventana",
+    "fig": "tec5 26",
+    "intro": "Se comparan dos ideas para una ayuda de lectura. Una tira se coloca debajo del renglón. Una ventana de cartulina cubre zonas por encima y por debajo y deja una abertura en medio. Decide según la función requerida.",
+    "sections": [
+      {
+        "title": "Cómo funciona la tira",
+        "text": "Su borde señala dónde termina la línea elegida. Es sencilla y gasta poco material. Al quedar solo debajo del texto, deja visible la línea de arriba."
+      },
+      {
+        "title": "Cómo funciona la ventana",
+        "text": "La cartulina opaca impide ver a través de las zonas cubiertas. La abertura deja pasar la luz de la página hacia los ojos. Para mostrar un renglón completo, la ventana debe tener el largo y la altura adecuados."
+      }
+    ],
+    "problem": "Si el requisito es ocultar el renglón de arriba y el de abajo, ¿qué alternativa conviene ensayar primero?",
+    "steps": [
+      "Señala qué parte cubre cada opción.",
+      "Verifica si el renglón superior queda visible al usar una sola tira debajo.",
+      "Compara ese resultado con la función de las dos bandas de la ventana."
+    ],
+    "answer": "Conviene probar la ventana. Necesita más material y sus medidas se deben ajustar al texto, pero puede cubrir ambos lados de la línea.",
+    "research": "Coloca una tira de papel bajo una línea de una hoja de prueba y luego añade otra arriba. Describe lo que queda visible y ofrece dos usos distintos para las propuestas.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Presenta dos ayudas de lectura de papel. Pídeme elegir entre una tira y una ventana según los requisitos de visibilidad y uso de materiales. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué propiedad permite cubrir las líneas que no se desean mostrar?",
+      "options": [
+        "El nombre del color empleado en la guía.",
+        "La opacidad de la cartulina.",
+        "La transparencia completa de las bandas."
+      ],
+      "correct": 1,
+      "explanation": "Un material opaco bloquea la luz que llega desde el texto cubierto y permite ocultarlo."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué alternativa cubre tanto el renglón de arriba como el de abajo en este diseño?",
+        "answers": [
+          "ventana",
+          "la ventana",
+          "ventana de cartulina",
+          "la ventana de cartulina"
+        ],
+        "hint": "Tiene una abertura central.",
+        "explanation": "La ventana tiene bandas a ambos lados del renglón visible."
+      },
+      {
+        "q": "¿Cuándo podría preferirse una sola tira?",
+        "options": [
+          "Cuando se exige una abertura cerrada por los cuatro lados.",
+          "Cuando basta señalar el borde inferior usando poco papel.",
+          "Cuando hay que ocultar todas las líneas que quedan arriba."
+        ],
+        "correct": 1,
+        "explanation": "La tira cumple una tarea de señalamiento con menor uso de material. Su ventaja depende del requisito elegido.",
+        "type": "choice",
+        "hint": "Compara lo que pide cada lector con lo que cubre una tira."
+      }
+    ],
+    "diagram": {
+      "title": "Comparar alternativas",
+      "items": [
+        {
+          "label": "Tira",
+          "detail": "Marca el borde inferior"
+        },
+        {
+          "label": "Ventana",
+          "detail": "Deja una abertura central"
+        },
+        {
+          "label": "Visibilidad",
+          "detail": "Depende de la tarea"
+        }
+      ]
+    },
+    "iconos": [
+      "📏",
+      "🪟",
+      "👁️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 22 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, págs. digitales 302–304, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=302"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Biblioteca Escolar Digital",
+        "url": "https://bibliotecaescolar.minedu.gob.pe/"
+      },
+      {
+        "name": "Gran Teatro Nacional · Servicios de accesibilidad",
+        "url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional"
+      },
+      {
+        "name": "MINAM · Reciclaje y conservación del ambiente (2025)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1168738-minam-el-reciclaje-es-clave-para-conservar-el-ambiente-y-motor-del-desarrollo-sostenible-del-pais"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt27",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+    "unit": "Proyecto 2 · Guía para seguir un renglón",
+    "title": "Plano de una ventana para leer",
+    "fig": "tec5 27",
+    "intro": "El marco de una guía escolar tendrá 16 cm de ancho y 5 cm de alto. Cada borde ocupa 2 cm hacia el interior. La línea de lectura de prueba mide 10 cm de largo y sus letras alcanzan 0,7 cm de alto.",
+    "sections": [
+      {
+        "title": "Descontar los dos bordes",
+        "text": "Del ancho exterior se restan 2 cm a la izquierda y 2 cm a la derecha. De la altura exterior se restan 2 cm arriba y 2 cm abajo. El espacio restante es la abertura por la que se ve el texto."
+      },
+      {
+        "title": "Probar el ajuste",
+        "text": "La abertura debe ser más larga que el renglón y más alta que sus letras. Conviene revisar además que no muestre partes de los renglones vecinos. Las medidas corresponden a este texto de prueba."
+      }
+    ],
+    "problem": "¿Qué dimensiones tendrá la abertura y cuánto espacio horizontal quedará libre si se centra la línea?",
+    "steps": [
+      "Resta 2 + 2 a los 16 cm de ancho.",
+      "Resta otros 4 cm a los 5 cm de alto.",
+      "Compara el ancho libre con los 10 cm del renglón y reparte la diferencia entre los extremos."
+    ],
+    "answer": "La ventana mide 12 cm por 1 cm. Una línea de 10 cm centrada deja 1 cm libre a cada lado. Las letras de 0,7 cm caben en altura.",
+    "research": "Dibuja el plano a tamaño real en una hoja de práctica. Señala el contorno, la abertura y una línea centrada de 10 cm. Comprueba las medidas con una regla sin cortar la hoja.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Propón un marco de lectura con bordes del mismo ancho. Pídeme obtener ambas medidas interiores y comprobar si cabe un renglón de dimensiones conocidas. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué cálculo determina el ancho libre de la ventana?",
+      "options": [
+        "16 menos 2 menos 2.",
+        "16 menos 2.",
+        "16 más 2 más 2."
+      ],
+      "correct": 0,
+      "explanation": "Se descuenta un borde a la izquierda y otro a la derecha del ancho exterior."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos centímetros mide la altura libre entre las dos bandas de 2 cm si el marco tiene 5 cm de alto?",
+        "answers": [
+          "1"
+        ],
+        "hint": "Descuenta dos bandas del alto total.",
+        "explanation": "5 menos 2 menos 2 es 1 cm de abertura."
+      },
+      {
+        "q": "¿Qué le ocurriría a un renglón de 13 cm con esta ventana, sin moverla durante la lectura?",
+        "options": [
+          "Quedaría completamente visible porque el marco exterior mide 16 cm.",
+          "Sobraría un centímetro a cada lado.",
+          "Parte de la línea quedaría cubierta por los laterales."
+        ],
+        "correct": 2,
+        "explanation": "La abertura útil mide 12 cm. Un renglón de 13 cm excede el espacio libre en 1 cm.",
+        "type": "choice",
+        "hint": "Compara el largo del texto con la medida interior y no con el marco completo."
+      }
+    ],
+    "diagram": {
+      "title": "Medir una abertura",
+      "items": [
+        {
+          "label": "Marco",
+          "detail": "16 cm por 5 cm"
+        },
+        {
+          "label": "Bandas",
+          "detail": "2 cm de alto cada una"
+        },
+        {
+          "label": "Uniones",
+          "detail": "2 cm de ancho cada una"
+        }
+      ]
+    },
+    "iconos": [
+      "📐",
+      "🟩",
+      "🟨"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 22 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, págs. digitales 302–304, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=302"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      },
+      {
+        "name": "PhET · Área de rectángulos",
+        "url": "https://phet.colorado.edu/es/simulations/area-model-introduction"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt28",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+    "unit": "Proyecto 2 · Guía para seguir un renglón",
+    "title": "Armar una guía de cuatro piezas",
+    "fig": "tec5 28",
+    "intro": "Usa un plano o cuatro tiras limpias y secas que una persona adulta entregue ya preparadas. Dos piezas largas de 16 cm por 2 cm cubren las líneas vecinas. Dos piezas laterales de 2 cm por 5 cm mantienen unidas las anteriores.",
+    "sections": [
+      {
+        "title": "Preparar con seguridad",
+        "text": "Trabaja en una mesa despejada con acompañamiento adulto. Usa regla, lápiz y pequeños trozos de cinta removible. Pide cartulina opaca de bordes suaves que se pueda reutilizar. Puedes simular todo sobre un dibujo."
+      },
+      {
+        "title": "Planear el tiempo y el orden",
+        "text": "El equipo prevé 3 minutos para revisar medidas, 5 para ordenar las piezas y 4 para unirlas y verificar. Primero sitúa las tiras largas paralelas con una separación de 1 cm. Luego coloca cada lateral encima de los extremos alineados y une las piezas entre sí."
+      }
+    ],
+    "problem": "¿Cómo construir el marco sin recortar una ventana en el centro de otra hoja?",
+    "steps": [
+      "Coloca arriba y abajo las dos tiras de 16 cm, con un espacio de 1 cm entre ellas.",
+      "Superpón una pieza lateral de 5 cm de alto en cada extremo.",
+      "Une solo las piezas del marco y revisa que el espacio central mida 12 por 1 cm."
+    ],
+    "answer": "El espacio entre las piezas forma la ventana. La guía se apoya libremente sobre la hoja de prueba. La cinta se usa solo en las uniones de cartulina.",
+    "research": "Simula el armado en papel o usa las tiras ya preparadas con un adulto. Anota cuánto tardas en cada etapa y qué retazos limpios se pueden guardar para otro trabajo.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Guíame para ordenar cuatro piezas dibujadas de una guía de lectura. Pídeme comprobar las dimensiones, el tiempo previsto y la posibilidad de reutilizar el papel. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué función cumplen las piezas laterales de 2 por 5 cm?",
+      "options": [
+        "Cubrir el centro completo del renglón.",
+        "Unir los extremos de las bandas y mantener su separación.",
+        "Sustituir a una de las tiras de 16 cm."
+      ],
+      "correct": 1,
+      "explanation": "Las piezas cortas unen las bandas en los extremos y mantienen abierta la ventana central."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos minutos se han previsto en total para revisar, ordenar, unir y comprobar la guía?",
+        "answers": [
+          "12"
+        ],
+        "hint": "Suma 3, 5 y 4.",
+        "explanation": "El plan reúne tres etapas de 3, 5 y 4 minutos, que suman 12."
+      },
+      {
+        "q": "¿Qué alternativa reduce el desperdicio sin impedir el funcionamiento?",
+        "options": [
+          "Tapar toda la abertura con otra cartulina.",
+          "Usar siempre una hoja nueva y descartar todos los retazos.",
+          "Aprovechar cuatro tiras opacas limpias con las medidas adecuadas."
+        ],
+        "correct": 2,
+        "explanation": "Los retazos adecuados permiten formar la ventana sin desechar el centro de una hoja completa.",
+        "type": "choice",
+        "hint": "Relaciona el tamaño de las piezas con la posibilidad de aprovechar material disponible."
+      }
+    ],
+    "diagram": {
+      "title": "Secuencia de armado",
+      "items": [
+        {
+          "label": "Piezas",
+          "detail": "Dos largas y dos laterales"
+        },
+        {
+          "label": "Separación",
+          "detail": "Un centímetro entre bandas"
+        },
+        {
+          "label": "Unión",
+          "detail": "Cinta solo en la cartulina"
+        }
+      ]
+    },
+    "iconos": [
+      "🧩",
+      "📏",
+      "🧰"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 22 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, págs. digitales 302–304, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=302"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINAM · Reciclaje y conservación del ambiente (2025)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1168738-minam-el-reciclaje-es-clave-para-conservar-el-ambiente-y-motor-del-desarrollo-sostenible-del-pais"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt29",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+    "unit": "Proyecto 2 · Guía para seguir un renglón",
+    "title": "Corregir una abertura inclinada",
+    "fig": "tec5 29",
+    "intro": "Una guía de lectura oculta parte de las letras del lado derecho. El plan pide una abertura de 1 cm de alto en toda la línea. Al medir, el extremo A tiene 1,0 cm y el extremo B tiene 0,7 cm.",
+    "sections": [
+      {
+        "title": "Buscar la causa del problema",
+        "text": "Dos tiras rectas que se acercan en un extremo dejan una abertura cada vez menor. Si medimos en una sola esquina, podríamos creer que toda la guía coincide con el plano."
+      },
+      {
+        "title": "Ajustar antes de fijar",
+        "text": "En el modelo de papel, una persona adulta ayuda a soltar la unión removible del lado B. Se corrige la separación sin mover el extremo A. Se revisa también el centro para descartar que una banda esté doblada."
+      }
+    ],
+    "problem": "¿Qué cambio necesita el extremo B para recuperar la medida prevista?",
+    "steps": [
+      "Expresa 1 cm como 10 milímetros y 0,7 cm como 7 milímetros.",
+      "Halla la diferencia de tres milímetros.",
+      "Aumenta el espacio de B hasta 10 milímetros y verifica los dos extremos y el centro."
+    ],
+    "answer": "Hay que ampliar la abertura del lado B en 3 mm. Si las tiras quedan rectas y paralelas, la altura útil será de 1 cm a lo largo de la ventana.",
+    "research": "En una copia del plano marca un extremo de 10 mm y otro de 7 mm. Corrige el segundo con lápiz y vuelve a medir. Comprueba si los renglones de prueba caben de extremo a extremo.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame dos medidas distintas en los extremos de una ventana de lectura. Pídeme encontrar el desajuste en milímetros y definir tres lugares de verificación. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Por qué una sola medición en A no detectaría la falla?",
+      "options": [
+        "Porque ambos extremos miden 0,7 cm.",
+        "Porque la guía no tiene una altura prevista.",
+        "Porque A ya mide 1 cm y el espacio se reduce hacia B."
+      ],
+      "correct": 2,
+      "explanation": "La dimensión correcta en A no garantiza que la separación sea igual en B."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos milímetros debe aumentar el espacio del extremo B?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Compara 7 mm con 10 mm.",
+        "explanation": "La diferencia de 10 mm y 7 mm es 3 mm."
+      },
+      {
+        "q": "¿Para qué conviene comprobar el centro tras ajustar ambos extremos?",
+        "options": [
+          "Para reducir también el extremo A a 7 mm.",
+          "Para reemplazar las mediciones por una opinión sobre el color.",
+          "Para detectar una posible curvatura de las tiras."
+        ],
+        "correct": 2,
+        "explanation": "Una tira doblada puede reducir la abertura central aunque los extremos coincidan.",
+        "type": "choice",
+        "hint": "Imagina que la cartulina se curva hacia la abertura."
+      }
+    ],
+    "diagram": {
+      "title": "Ajuste de la ventana",
+      "items": [
+        {
+          "label": "Plano",
+          "detail": "10 mm en toda la abertura"
+        },
+        {
+          "label": "Falla",
+          "detail": "Solo 7 mm en B"
+        },
+        {
+          "label": "Revisión",
+          "detail": "Extremos y centro"
+        }
+      ]
+    },
+    "iconos": [
+      "📏",
+      "🔎",
+      "✅"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 22 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, págs. digitales 302–304, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=302"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      },
+      {
+        "name": "Gran Teatro Nacional · Servicios de accesibilidad",
+        "url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional"
+      }
+    ]
+  },
+  {
+    "id": "g05ctt30",
+    "grade": 5,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Diseña y construye soluciones tecnológicas para resolver problemas de su entorno",
+    "unit": "Proyecto 2 · Guía para seguir un renglón",
+    "title": "Elegir una versión para dos tamaños de letra",
+    "fig": "tec5 30",
+    "intro": "El equipo ensaya dos guías en cinco renglones de texto común y cinco de letra grande. Un intento cuenta como logro si se ve toda la línea sin mostrar letras vecinas. Los datos son simulados.",
+    "sections": [
+      {
+        "title": "Comparar las versiones",
+        "text": "La abertura de 1 cm funciona en cinco líneas comunes y en dos grandes. La de 1,5 cm funciona en las cinco de cada grupo. Se mantienen las mismas hojas para comparar los dos diseños."
+      },
+      {
+        "title": "Explicar beneficios y límites",
+        "text": "La abertura mayor funcionó mejor en esta muestra. Para construirla con dos bandas de 2 cm habría que aumentar la altura de cada pieza lateral a 5,5 cm. Si otros textos tienen renglones muy juntos, se necesitarán pruebas nuevas."
+      }
+    ],
+    "problem": "¿Qué diseño recomendarías para estas dos hojas y qué dificultad explicarías al público de la feria?",
+    "steps": [
+      "Compara los resultados del texto común.",
+      "Revisa los logros con letra grande.",
+      "Explica la nueva altura de las uniones y una condición en la que todavía se debe probar."
+    ],
+    "answer": "«Para estas dos hojas recomiendo la abertura de 1,5 cm. Funcionó en los diez intentos. Debemos probarla en textos con renglones más cercanos y respetar si alguien prefiere leer sin la guía».",
+    "research": "Presenta el proyecto con dibujos de la necesidad, las piezas, el ajuste y la tabla. Incluye una ventaja, una dificultad y una mejora para aprovechar los materiales sin adherir nada a los libros.",
+    "prompt": "Acompaña a un estudiante de 5.º de primaria del Perú. Dame una tabla ficticia de dos guías probadas con textos de tamaños distintos. Pídeme elegir una versión, mencionar su límite y explicar cómo la modificaría. Usa esquemas de papel o datos inventados y distingue los modelos de lo observado. Evita fuentes de calor, electricidad, herramientas y manipulación de seres vivos. Haz una pregunta por vez y espera mi intento antes de ofrecer una pista.",
+    "quiz": {
+      "q": "¿Qué conclusión está respaldada por la tabla?",
+      "options": [
+        "La abertura de 1,5 cm tuvo más aciertos con la letra grande de la muestra.",
+        "Toda persona debe usar obligatoriamente la guía más grande.",
+        "La abertura de 1 cm falló siempre con texto común."
+      ],
+      "correct": 0,
+      "explanation": "La versión de 1,5 cm consiguió cinco de cinco con letra grande frente a dos de cinco de la otra versión."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas líneas de letra grande adicionales se vieron completas con la versión de 1,5 cm?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Compara cinco aciertos con dos en la misma columna.",
+        "explanation": "Cinco menos dos son tres aciertos más con letra grande."
+      },
+      {
+        "q": "¿Qué decisión demuestra que se reconocen los límites de la prueba?",
+        "options": [
+          "Dar por hecho que una abertura cada vez mayor siempre funciona mejor.",
+          "Probar otras hojas antes de asegurar que funciona con todo tipo de texto.",
+          "Eliminar la opción de leer sin guía porque hubo diez aciertos."
+        ],
+        "correct": 1,
+        "explanation": "La comparación corresponde a dos hojas concretas. Un tipo de letra o una separación diferente puede cambiar el resultado.",
+        "type": "choice",
+        "hint": "Identifica cuántos tipos de texto se probaron realmente."
+      }
+    ],
+    "diagram": {
+      "title": "Informe del proyecto",
+      "items": [
+        {
+          "label": "Texto común",
+          "detail": "Ambas guías logran 5 de 5"
+        },
+        {
+          "label": "Letra grande",
+          "detail": "La segunda mejora 3 casos"
+        },
+        {
+          "label": "Exposición",
+          "detail": "Beneficio y límite de la prueba"
+        }
+      ]
+    },
+    "iconos": [
+      "📖",
+      "🔠",
+      "🗣️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 22 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=130"
+      },
+      {
+        "name": "MINEDU · Ciencia y Tecnología de 5.º de primaria (PDF, págs. digitales 302–304, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=302"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "Gran Teatro Nacional · Servicios de accesibilidad",
+        "url": "https://granteatronacional.pe/noticia/servicios-de-accesibilidad-del-gran-teatro-nacional"
+      },
+      {
+        "name": "MINEDU · Biblioteca Escolar Digital",
+        "url": "https://bibliotecaescolar.minedu.gob.pe/"
+      },
+      {
+        "name": "MINAM · Reciclaje y conservación del ambiente (2025)",
+        "url": "https://www.gob.pe/institucion/minam/noticias/1168738-minam-el-reciclaje-es-clave-para-conservar-el-ambiente-y-motor-del-desarrollo-sostenible-del-pais"
+      }
+    ]
+  }
+]

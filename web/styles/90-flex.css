@@ -1,0 +1,170 @@
+.no-flex-gap .pills{margin-left:-4px;margin-right:-4px}
+.no-flex-gap .pills>.chip{margin:4px}
+.no-flex-gap .list-row>*+*,.no-flex-gap .course-tile>*+*,.no-flex-gap .topic-header>*+*,.no-flex-gap .lesson-cta>*+*,.no-flex-gap .alt>*+*,.no-flex-gap .score>*+*,.no-flex-gap .steps li>*+*,.no-flex-gap .search-field>*+*,.no-flex-gap .test-controls>*+*,.no-flex-gap .pdf-actions>*+*,.no-flex-gap .row-buttons>*+*,.no-flex-gap .diagram-items>div>*+*,.no-flex-gap .note>*+*{margin-left:10px}
+.no-flex-gap .brand img{margin-right:6px}
+.no-flex-gap .solid .icon:first-child,.no-flex-gap .plain .icon:first-child,.no-flex-gap .list-icon+.grow,.no-flex-gap .outline .icon:first-child,.no-flex-gap .hero-button,.no-flex-gap summary .icon:first-child{margin-right:6px}
+.no-flex-gap .hero-button .icon{margin-left:6px}
+.no-flex-gap .area-tile>.pict,.no-flex-gap .lib-ico{margin-bottom:9px}
+.no-flex-gap .home-list>.section-heading:first-child{margin:11px 0 7px}
+@media(max-width:389px){
+ :root{--pad:16px;--bar:61px;--nav:69px}
+ .course-grid,.area-grid{grid-gap:10px}
+ .course-tile{padding:13px 10px;gap:8px;min-height:90px}
+ .course-tile>.pict.lg{width:42px;height:46px}
+ .course-tile b{font-size:.895rem}
+ .exam-grid .course-tile{gap:8px}
+ .exam-grid .course-tile>.pict{width:36px;height:39px}
+ .exam-grid .course-tile b{font-size:.875rem}
+ .hero-info h2{font-size:1.41rem}
+ .hero-info p{font-size:.84rem}
+ .pills{gap:6px}.pills .chip{padding:9px 12px;font-size:.82rem}
+ .grades{gap:7px}
+ .lib-tile{padding:14px}
+ .lib-tile b{font-size:.92rem}
+ .level button{padding:8px 10px}
+ .level{gap:1px}
+ .seg button{font-size:.87rem}
+}
+@media(max-width:355px){
+ :root{--pad:13px}
+ .zones button{font-size:.81rem;min-height:46px}
+ .course-grid{grid-gap:8px}
+ .course-tile{flex-direction:column;gap:6px;justify-content:flex-start;align-items:flex-start;padding:12px}
+ .course-tile .pict{align-self:flex-start}
+ .course-tile b{font-size:.945rem}
+ .grades{gap:5px}
+ .grade-wrap .line{gap:4px}
+ .grade-wrap h2{font-size:1.04rem}
+ .level button{padding:8px;font-size:.82rem}
+ .hero-info{width:64%;padding-left:5%}
+ .hero-info h2{font-size:1.27rem}
+ .hero-info p{font-size:.81rem;margin:6px 0 12px}
+ .hero{min-height:138px}
+ .hero-info .hero-button{font-size:.86rem;padding:8px 13px}
+ .lib-tile{padding:12px 10px}
+ .lib-tile b{font-size:.87rem}
+ .brand{font-size:1.25rem}
+ .nav-item{font-size:.735rem}
+ .pills .chip{padding:8px 10px;font-size:.8rem}
+ .lesson-cta{align-items:stretch;flex-direction:column}
+ .row-buttons,.pdf-actions{gap:7px}
+ .pdf-actions>.wide,.row-buttons>.wide,.seg button{font-size:.86rem}
+ .ring{width:88px;height:88px}.ring strong{font-size:1.13rem}
+ .numbers{font-size:.79rem}
+}
+@media(min-width:440px){
+ :root{--pad:23px;--bar:72px}
+ .hero-info p{font-size:1rem;margin-bottom:19px}
+ .hero-info .hero-button{min-height:48px}
+ .course-grid,.area-grid{grid-gap:15px}
+ .course-tile{min-height:105px;padding:17px 14px;gap:14px}
+ .course-tile>.pict.lg{width:57px;height:58px}
+ .seg button{font-size:.97rem}
+ .atlas-hero{min-height:226px}
+}
+@media(min-width:540px){
+ .inner{padding-left:28px;padding-right:28px}
+ .area-grid,.lib-tiles,.book-grid,.preview-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hero{max-width:675px;margin-left:auto;margin-right:auto}
+ .hero-info{width:54%}.hero-info h2{font-size:1.95rem}
+ .hero-info p{margin-bottom:24px}
+ .course-tile b{font-size:1.04rem}
+ .course-tile>.pict.lg{width:62px;height:62px}
+ .course-tile{min-height:105px}
+ .grades button{min-height:55px}
+ .list-row{padding:16px 3px}
+ .link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+ .atlas-hero{min-height:260px}
+ .book-cover b{font-size:1.2rem}
+}
+@media(min-width:700px){
+ .course-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .course-tile{gap:10px;padding:15px 13px}
+ .course-tile b{font-size:.99rem}
+ .course-tile>.pict.lg{width:50px;height:54px}
+ .area-grid,.lib-tiles,.book-grid,.preview-grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-gap:19px}
+ .hero-info h2{font-size:2rem}
+ .hero-info p{font-size:1.1rem}
+ .top h1,.brand{font-size:1.5rem}
+ .article{padding:10px 25px}
+ .article .title{font-size:1.95rem}
+ .numbers{padding:20px}
+ .intro-box{padding:20px}
+ .inner .lesson-art{max-width:600px;margin:20px auto}
+ .atlas-hero{min-height:280px}
+}
+@media(min-width:920px){
+ body:not(.testing) #app{padding-left:108px}
+ #nav{right:auto;width:108px;height:100vh;border-top:0;border-right:1px solid var(--line);display:flex;align-items:center;justify-content:center;padding:0}
+ .nav-wrap{display:flex;flex-direction:column;gap:11px;width:100%}
+ .nav-item{margin:0 8px}
+ .inner{padding-left:30px;padding-right:30px}
+ .home-layout{display:grid;grid-template-columns:45% minmax(0,1fr);align-items:start;grid-gap:32px}
+ .home-start{position:sticky;top:88px}
+ .home-list>.section-heading:first-child{margin:0 0 12px}
+ .home-list .area-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .home-list .course-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+ .course-tile{gap:10px;padding:15px 12px}
+ .course-tile b{font-size:.98rem}
+ .course-tile>.pict.lg{width:47px;height:52px}
+ .hero-info h2{font-size:1.5rem}
+ .hero-info p{font-size:.92rem;margin-bottom:17px}
+ .grade-wrap .line{flex-wrap:wrap}
+ .level button{font-size:.88rem}
+ .grades button{font-size:1.12rem}
+ .grade-wrap h2{font-size:1.2rem}
+ .book-grid,.preview-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .atlas-hero{min-height:310px}
+ #main{padding-bottom:30px}
+}
+:root[data-zoom=lg] .course-tile,:root[data-zoom=xl] .course-tile{flex-direction:column;align-items:flex-start}
+:root[data-zoom=lg] .grade-wrap>.line,:root[data-zoom=xl] .grade-wrap>.line{flex-wrap:wrap}
+:root[data-zoom=xl] .level{width:100%}
+:root[data-zoom=xl] .zones button{font-size:.75rem}
+:root[data-zoom=xl] .nav-item{font-size:.68rem}
+:root[data-zoom=xl] .hero-info{width:63%}
+:root[data-zoom=xl] .hero-info h2{font-size:1.2rem}
+:root[data-zoom=xl] .hero-info p{font-size:.73rem}
+:root[data-zoom=xl] .lib-tile b,:root[data-zoom=xl] .course-tile b{overflow-wrap:anywhere}
+@media(max-width:390px){
+ :root:not([data-zoom=md]) .seg button{font-size:.73rem}
+ :root:not([data-zoom=md]) .brand{font-size:1.08rem}
+ :root:not([data-zoom=md]) .nav-item{font-size:.65rem}
+ :root:not([data-zoom=md]) .hero-info{width:62%}
+ :root:not([data-zoom=md]) .hero-info h2{font-size:1.05rem}
+ :root:not([data-zoom=md]) .hero-info p{font-size:.71rem}
+ :root:not([data-zoom=md]) .hero-info .hero-button{font-size:.74rem}
+ :root[data-zoom=xl] .lib-tiles,:root[data-zoom=xl] .course-grid,:root[data-zoom=xl] .book-grid{grid-template-columns:minmax(0,1fr)}
+ :root:not([data-zoom=md]) .intro-box,:root:not([data-zoom=md]) .lesson-cta{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.brand i{margin-left:1px}
+@media(min-width:355px) and (max-width:434px){
+ .course-grid{grid-gap:10px}
+ .course-tile{padding:14px 9px;gap:7px}
+ .course-tile>.pict.lg{width:42px;height:46px}
+ .course-tile b{font-size:.89rem;letter-spacing:-.022em}
+ .course-tile>.pict.md{width:35px}
+ .no-flex-gap .course-tile>*+*{margin-left:7px}
+}
+@media(min-width:355px) and (max-width:378px){
+ .course-tile>.pict.lg{width:36px;height:40px}
+ .course-tile b{font-size:.85rem}
+}
+@media(max-width:354px){
+ .no-flex-gap .course-tile>*+*{margin-left:0;margin-top:6px}
+}
+.lesson-art .study-img{width:100%;display:block}
+
+.lesson-art{background:var(--shade);text-align:right;padding:0}
+.lesson-art .view-sheet{position:relative;right:auto;bottom:auto;margin:3px 5px 4px;color:var(--accent);background:transparent}
+.lesson-art .study-img{background:var(--paper);border-radius:16px}
+.projects{margin:12px 0}
+.projects summary{justify-content:flex-start}
+.projects summary .icon:last-child{margin-left:auto}
+
+.printed-related.actual-image{background:transparent;padding:0;margin:16px 0 24px}
+.actual-picture.lesson-art{margin:0 0 5px;border:1px solid var(--line);padding:10px 7px 2px;background:#fff}
+.actual-picture.lesson-art .view-sheet{color:#096c5c}
+.actual-image .credit{color:var(--muted);margin:0 4px;font-size:.72rem;line-height:1.4}

@@ -1,0 +1,25 @@
+.pot-work{max-width:530px}
+.pot-work .pot-info{margin:12px 0 0;line-height:1.4}
+.pot-grid,.pot-paints{display:grid;grid-template-columns:repeat(8,1fr);width:100%;padding:0;gap:1px;background:#c9c1b3;position:relative;border:1px solid #c9c1b3;touch-action:none;border-radius:8px;overflow:hidden;user-select:none}
+.pot-paints{grid-template-columns:repeat(7,1fr);border:0;gap:8px;background:none;margin:4px 0 16px;overflow:visible;touch-action:auto}
+.pot-work button.pot-pixel,.pot-color,.pot-grid.preview div{padding:0 0 100%;height:0;min-height:0;border-radius:0;min-width:0;touch-action:none}
+.pot-work button.pot-pixel:active{transform:none}
+.pot-work .pot-color{border-radius:50%;height:auto;aspect-ratio:1;min-height:36px;padding:0;display:block;font-weight:800;font-size:1.15rem;box-shadow:inset 0 0 0 1px #14282e38;max-width:50px;touch-action:manipulation}
+.pot-color[aria-pressed=true]{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink)}
+.pot-grid:not(.free):not(.preview)::after{content:"";position:absolute;top:0;height:100%;left:50%;transform:translateX(-50%);border-left:3px dashed #122f3c;box-shadow:0 0 1px 1px white;pointer-events:none}
+.pot-work .pot-pixel.pinpoint{box-shadow:inset 0 0 0 3px #e63428,inset 0 0 0 5px white}
+.pot-grid+.solid{margin-top:16px}
+.pot-work .pot-msg{margin:10px 0;font-weight:650;color:var(--accent)}
+.pot-work .details{margin-top:18px}
+.loom-result{max-width:210px;margin:0 auto}
+.pot-grid.preview{gap:0}
+.phrase-player{margin:18px 0;border:1px solid var(--line);padding:13px 16px;border-radius:16px}
+.phrase-player h2{font-size:1.04rem;margin:0}
+.phrase-player .fine{margin:5px 0}
+@media(max-width:360px){.pot-paints{gap:6px}.pot-work .pot-color{font-size:1rem;min-height:32px}}
+.oral-box{padding:14px 16px;margin:6px 0 16px;border:1px solid var(--mid);border-radius:18px;background:var(--soft)}
+.oral-box .line{gap:9px;flex-wrap:wrap}
+.oral-box summary{display:flex;min-height:46px;align-items:center;text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:var(--accent);font-size:.95rem;font-weight:700}
+.oral-box p{white-space:pre-line;line-height:1.64;margin:0 0 12px}
+.oral-box small{line-height:1.45;color:var(--muted);display:block}
+.oral-box .oral-player{background:var(--bg)}

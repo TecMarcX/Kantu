@@ -1,0 +1,29 @@
+from catalog import *
+import hashlib
+data={int(v['id'][1:]):v for v in rd(PERU/'creditos_atlas.json')}
+ref={
+'Patrimonio':('Ministerio de Cultura · Visitas virtuales','https://visitavirtual.cultura.pe/','Traza una vista sencilla del conjunto. Señala un detalle que puedas documentar y formula una hipótesis sobre su función. Busca una fuente para comprobarla.'),
+'Tradiciones':('Museos del Perú · Ministerio de Cultura','https://museos.cultura.pe/','Elabora una cédula de museo con el nombre, procedencia, materiales y uso del objeto o de la expresión cultural. Distingue lo que ves de lo que debas investigar.'),
+'Paisajes':('Sernanp · Áreas naturales del Perú','https://visitaareasnaturales.sernanp.gob.pe/','Localiza la zona en un mapa del Perú. Describe dos elementos del paisaje y averigua un cambio que pueda ocurrir entre las épocas de lluvia y sequía.'),
+'Animales':('Sernanp · Explora las áreas naturales','https://visitaareasnaturales.sernanp.gob.pe/','Dibuja la especie y señala una adaptación. Busca en qué lugar del Perú vive y distingue entre una característica de la especie y una del ejemplar fotografiado.'),
+'Plantas':('MINAM · Sistema Nacional de Información Ambiental','https://sinia.minam.gob.pe/','Dibuja la parte de la planta que observas y coloca su nombre. Averigua si en el Perú tiene un uso alimentario, tradicional, industrial o ecológico.'),
+'Personajes':('Biblioteca Nacional del Perú','https://www.bnp.gob.pe/','Arma una línea de tiempo con dos fechas comprobadas y una obra, acción o idea del personaje. Indica de dónde obtuviste cada dato.')}
+res=[]
+for row in (PERU/'atlas.txt').read_text().splitlines():
+ if row.startswith('@'):
+  area=row[1:];continue
+ if not row.strip():continue
+ ix,title,place,fact,look,*keys=row.split('|')
+ if int(ix) not in data:continue
+ photo=data[int(ix)]
+ file=DEST/photo['image']
+ assert file.is_file() and hashlib.sha256(file.read_bytes()).hexdigest()==photo['sha256']
+ assert photo['author'],ix
+ if photo["author"] in ("Unknown authorUnknown author","AnonymousUnknown author","Unknown author"):photo["author"]="Autoría desconocida"
+ if photo['author'].startswith('No machine-readable author provided.'):
+  photo['author']=photo['author'].split('provided.')[1].split(' assumed')[0].strip()+' (atribución de la ficha)'
+ label,url,task=ref[area]
+ res.append({**photo,'title':title,'location':place,'area':area,'intro':fact,'look':look,'challenge':task,'sourcePE':dict(name=label,url=url),'keys':[title]+(keys[0].split('~') if keys else [])})
+assert len(set(t['id'] for t in res))==len(res)
+savej(PERU/'atlas.json',res)
+print(len(res),'publicaciones del atlas')

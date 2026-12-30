@@ -1,0 +1,81 @@
+from screens import *
+from collections import Counter
+import json
+import pymupdf as pdf
+from PIL import Image
+d=json.load(open(ROOT/'content/peru/laminas.json'))
+vols=json.load(open(ROOT/'content/peru/descargas.json'))
+for fp in (ROOT/'content/peru/obras').glob('*.json'):
+ for v in json.load(open(fp)):vols[v['ref']]=v
+for item in d:
+ if 'path' in item:
+  im=Image.open(BASE/item['path']);im.verify()
+  f=pdf.open(BASE/item['pdf']);assert len(f)==1 and len(f[0].get_links())>=1
+  if item['id']=='wc00':f[0].get_pixmap(matrix=pdf.Matrix(.95,.95)).save(str(TMP/'flor-papel.png'))
+  f.close()
+ else:
+  book=item.get('booklet','bed/primaria.pdf')
+  limit=vols[book]['pages']
+  if item.get('hojas'):assert all(1<=n<=limit for n in item['hojas']) and 'front'not in item and 'back'not in item
+  if 'front' in item:assert item['front']%2==(1 if book in ('bed/primaria.pdf','estante/mapam.pdf') else 0) and item['back']==item['front']+1<=limit
+  else:assert 'back' not in item and 1<=item['page']<=limit
+errors=[]
+page.on('pageerror',lambda e:errors.append(str(e)))
+page.on('response',lambda r:errors.append(r.url) if r.status>=400 else None)
+def buttonpart(s):page.get_by_role('button',name=s,exact=False).first.click(timeout=4000)
+try:
+ openpage()
+ button('Biblioteca')
+ buttonpart('Láminas e ilustraciones')
+ screenshot('publicadas')
+ buttonpart('El pez dorado');screenshot('reverso')
+ button('Volver');button('Recortables');buttonpart('Un felino Ychma')
+ page.get_by_text('Abrir la ficha · pág. 6').wait_for(timeout=3900)
+ assert page.get_by_text('Abrir reverso').count()==0
+ screenshot('recorte-pachacamac')
+ button('Volver');buttonpart('Memoria de piezas y nombres')
+ assert page.get_by_text('Abrir la ficha · pág. 1',exact=True).count()==1
+ assert page.get_by_text('Abrir la ficha · pág. 2',exact=True).count()==1
+ assert page.get_by_text('Abrir reverso').count()==0
+ screenshot('recorte-memoria')
+ button('Volver');button('Origami');buttonpart('Una lúcuma de papel')
+ assert page.get_by_text('Abrir la ficha · pág. 19',exact=True).count()==1
+ assert page.get_by_text('Abrir la ficha · pág. 20',exact=True).count()==1
+ assert page.get_by_text('Abrir reverso').count()==0
+ screenshot('origami-lucuma')
+ button('Volver');button('Para colorear');buttonpart('Paiche')
+ assert 'Abrir la ficha · pág. 14' in page.locator('body').inner_text()
+ assert page.get_by_text('Abrir reverso').count()==0
+ assert 'undefined' not in page.locator('body').inner_text()
+ assert 'Compara el modelo a color' in page.locator('body').inner_text()
+ assert chr(64)+'{' not in page.locator('body').inner_text()
+ screenshot('imarpe')
+ button('Volver')
+ page.locator('.search-input').fill('Proclamación de la Independencia')
+ buttonpart('La proclamación de la Independencia, de Juan Lepiani')
+ assert 'Abrir la ficha · pág. 10' in page.locator('body').inner_text()
+ assert page.get_by_text('Abrir reverso').count()==0
+ screenshot('lamina-independencia')
+ button('Volver');button('Dos caras')
+ page.locator('.search-input').fill('quipu')
+ buttonpart('Quipu')
+ page.get_by_text('Página 34',exact=True).wait_for(timeout=3900)
+ page.get_by_text('Página 35',exact=True).wait_for(timeout=3900)
+ screenshot('quipu')
+ button('Volver');page.locator('.search-input').fill('');button('Sin conexión')
+ buttonpart('La flor y sus partes');screenshot('flor')
+ buttonpart('Ver a tamaño completo')
+ page.wait_for_selector('.zoom-poster img')
+ button('Cerrar')
+ button('Inicio');buttonpart('Ciencia y Tecnología')
+ page.locator('.search-input').fill('La flor y sus partes')
+ click('.topic-row')
+ page.wait_for_selector('.printed-related')
+ screenshot('flor-curso')
+ button('Inicio');buttonpart('Matemática');click('details.projects > summary')
+ buttonpart('La feria de Kantu')
+ screenshot('feria');button('A diez');screenshot('feria-diez')
+ assert not errors,errors
+ print('Verificadas',dict(Counter(x['type'] for x in d)))
+finally:
+ browser.close();p.stop()

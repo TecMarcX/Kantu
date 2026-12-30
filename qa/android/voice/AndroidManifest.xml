@@ -1,0 +1,12 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="pe.kantu.audiotest">
+ <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+ <application android:label="Test privado de temporización" android:allowBackup="false">
+   <service android:name=".Motor" android:exported="true">
+    <intent-filter>
+      <action android:name="android.intent.action.TTS_SERVICE" />
+      <category android:name="android.intent.category.DEFAULT"/>
+    </intent-filter>
+    <meta-data android:name="android.speech.tts" android:resource="@xml/voz"/>
+   </service>
+ </application>
+</manifest>

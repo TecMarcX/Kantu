@@ -1,0 +1,2334 @@
+[
+  {
+    "id": "g03map01",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Patrones de dibujos y movimientos",
+    "title": "Escribo con letras el código de un diseño",
+    "intro": "En el borde de una tarjeta se repite «flor, flor, hoja». En otro, «flor, hoja, flor». Usan las mismas cantidades de flores y hojas. ¿Cómo explicar la diferencia sin dibujar todos los bordes?",
+    "sections": [
+      {
+        "title": "Asigno una letra a cada dibujo",
+        "text": "A la flor le doy la letra A y a la hoja, la B. Cada vez que aparece la misma figura escribo la misma letra. Así, «flor, flor, hoja» se escribe AAB y «flor, hoja, flor» se escribe ABA."
+      },
+      {
+        "title": "Comparo posiciones",
+        "text": "Dos versiones de un patrón conservan el mismo orden de repeticiones aunque cambien los dibujos. «Sol, sol, luna» también sigue AAB si el sol vale A. En ABA son iguales el primer y el último lugar del grupo."
+      }
+    ],
+    "problem": "El diseño de una tarjeta repite AAB. Se ven «flor, flor, hoja, flor, flor, ___». ¿Qué dibujo falta? ¿Podría usar un sol y una nube para representar el mismo patrón?",
+    "steps": [
+      "Separa los lugares en grupos de tres. El primero muestra que A es flor y B es hoja.",
+      "El siguiente grupo ya tiene sus dos A. Falta la B, que representa una hoja.",
+      "Cambia el significado de las letras para todo el diseño. Si A es sol y B es nube, queda «sol, sol, nube» en cada grupo."
+    ],
+    "answer": "Falta una hoja. La versión «sol, sol, nube» repite las posiciones de AAB con otros dibujos.",
+    "research": "Inventa dos cenefas para adornar un cuaderno, una con el código ABB y otra con ABA. Usa las mismas dos figuras y señala en qué posiciones se diferencian.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Propón dos diseños con la misma cantidad de soles y lunas por grupo en diferente orden. Pídeme escribir sus códigos con A y B y crear una tercera versión de uno de ellos. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "Si A significa pez y B significa ola, ¿qué grupo representa ABA?",
+      "options": [
+        "Pez, ola, pez.",
+        "Ola, pez, ola.",
+        "Pez, pez, ola."
+      ],
+      "correct": 0,
+      "explanation": "Las letras de los extremos son A. Por eso los dos extremos deben tener un pez y en el centro debe ir una ola."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un grupo ABB se repite cuatro veces. ¿Cuántas letras B habrá en total?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Cuenta las B de un grupo y repite esa cantidad cuatro veces.",
+        "explanation": "Cada grupo contiene dos B. En cuatro grupos hay 2 + 2 + 2 + 2 = 8."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara qué posiciones tienen dibujos iguales.",
+        "q": "¿Qué pareja de grupos tiene el mismo código si la primera figura de cada grupo vale A y la otra B?",
+        "options": [
+          "Luna, sol, sol y pez, ola, ola.",
+          "Luna, sol, luna y pez, pez, ola.",
+          "Luna, luna, sol y pez, ola, pez."
+        ],
+        "correct": 0,
+        "explanation": "En «luna, sol, sol» y «pez, ola, ola» coinciden los lugares segundo y tercero. Ambos se escriben ABB."
+      }
+    ],
+    "diagram": {
+      "title": "Cada dibujo tiene su letra",
+      "items": [
+        {
+          "label": "A",
+          "detail": "Flor"
+        },
+        {
+          "label": "A",
+          "detail": "Otra flor"
+        },
+        {
+          "label": "B",
+          "detail": "Hoja"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "🧩",
+    "iconos": [
+      "🌺",
+      "🌺",
+      "🍃"
+    ],
+    "fig": "pattern"
+  },
+  {
+    "id": "g03map02",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Patrones de dibujos y movimientos",
+    "title": "Repito instrucciones en un camino de casillas",
+    "intro": "Una ficha parte de la esquina inferior izquierda de una cuadrícula. Para llegar a la estrella debe repetir instrucciones. Cada flecha manda avanzar una sola casilla en la dirección indicada.",
+    "sections": [
+      {
+        "title": "Leo el recorrido por grupos",
+        "text": "El grupo «derecha, derecha, arriba» se escribe → → ↑. Luego de esas tres instrucciones, la ficha está dos casillas más a la derecha y una más arriba. La siguiente repetición empieza donde acabó la anterior."
+      },
+      {
+        "title": "Compruebo el camino y la llegada",
+        "text": "Para saber si se siguió una regla, compara las flechas en orden. Dos caminos pueden llegar a la misma casilla. Si uno sube primero y el otro sube al final, recorren casillas distintas."
+      }
+    ],
+    "problem": "Una cuadrícula tiene cinco columnas y tres filas. Desde la esquina inferior izquierda repite → → ↑ dos veces. ¿Dónde terminas y cuántos movimientos hiciste?",
+    "steps": [
+      "Empieza en la primera columna de la fila inferior. Tras dos pasos a la derecha y uno arriba llegas a la tercera columna de la fila central.",
+      "Repite desde allí. Llegas a la quinta columna y subes a la fila superior.",
+      "Cuenta las flechas, tres en cada grupo. Hiciste 3 + 3 = 6 movimientos."
+    ],
+    "answer": "Terminas en la esquina superior derecha en seis movimientos. La casilla de inicio no cuenta como movimiento.",
+    "research": "En papel cuadriculado, compara dos repeticiones de → → ↑ y dos de ↑ → →. Marca las casillas distintas por las que pasas y el lugar de llegada.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Dibuja con flechas una regla que una ficha pueda repetir dos veces dentro de una cuadrícula. Pídeme indicar la llegada y comprobar si un camino alternativo sigue la misma regla. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "Repites → → ↑ tres veces en una cuadrícula grande. ¿Cuántos movimientos hacia arriba haces?",
+      "options": [
+        "9",
+        "3",
+        "6"
+      ],
+      "correct": 1,
+      "explanation": "En cada grupo hay una flecha hacia arriba. Tres grupos contienen tres de esas flechas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un recorrido repite → ↑ ↑ cuatro veces. ¿Cuántos movimientos tiene en total?",
+        "answers": [
+          "12"
+        ],
+        "hint": "Cuenta todas las flechas de un grupo, sin separar direcciones.",
+        "explanation": "Hay tres movimientos por grupo. Cuatro grupos suman 3 + 3 + 3 + 3 = 12."
+      },
+      {
+        "type": "choice",
+        "hint": "Señala la casilla que tocarías tras la primera flecha de cada recorrido.",
+        "q": "¿Por qué → ↑ y ↑ → no son la misma instrucción aunque lleguen al mismo punto?",
+        "options": [
+          "Solo una de las reglas incluye un movimiento arriba.",
+          "Una regla usa más flechas que la otra.",
+          "Visitan una primera casilla distinta."
+        ],
+        "correct": 2,
+        "explanation": "Una ficha empieza desplazándose hacia la derecha y la otra hacia arriba. La diferencia está en el orden."
+      }
+    ],
+    "diagram": {
+      "title": "Un grupo de tres movimientos",
+      "items": [
+        {
+          "label": "Primero",
+          "detail": "Una casilla a la derecha"
+        },
+        {
+          "label": "Segundo",
+          "detail": "Otra a la derecha"
+        },
+        {
+          "label": "Tercero",
+          "detail": "Una casilla arriba"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "🐾",
+    "iconos": [
+      "➡️",
+      "➡️",
+      "⬆️"
+    ],
+    "fig": "path RRURRU"
+  },
+  {
+    "id": "g03map03",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Patrones de dibujos y movimientos",
+    "title": "Sigo los giros de una flecha sin mover su centro",
+    "intro": "En un dibujo, una flecha señala arriba, luego a la derecha, luego abajo y después a la izquierda. La flecha permanece en el mismo lugar. Lo que cambia es hacia dónde apunta.",
+    "sections": [
+      {
+        "title": "Reconozco un cuarto de vuelta",
+        "text": "Imagina las agujas de un reloj. Pasar de las 12 a las 3 es girar un cuarto de vuelta en el sentido del reloj. Siguiendo ese sentido se llega después a las 6, las 9 y otra vez a las 12."
+      },
+      {
+        "title": "Distingo dibujo y giro",
+        "text": "El primer dibujo muestra la posición inicial. Para llegar al segundo hay un giro. Después de cuatro giros iguales la flecha vuelve a señalar como al principio. Puedes separar grupos de cuatro giros y estudiar los que sobran."
+      }
+    ],
+    "problem": "Una flecha comienza señalando arriba. Gira seis veces, cada vez un cuarto de vuelta en el sentido del reloj. ¿Hacia dónde apunta al final?",
+    "steps": [
+      "Dibuja la posición inicial ↑ sin contarla como giro.",
+      "Haz cuatro giros. Queda →, ↓, ←, ↑. Has completado una vuelta.",
+      "Faltan dos de los seis giros. Pasa de arriba a la derecha y de la derecha hacia abajo."
+    ],
+    "answer": "La flecha acaba apuntando hacia abajo. Cuatro giros completan una vuelta y dos giros más forman media vuelta.",
+    "research": "Dibuja una flecha en una tarjeta y gírala sobre la mesa. Compara el resultado de dos giros en el sentido del reloj y dos en sentido contrario. Empieza ambas veces apuntando arriba.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Haz girar una flecha de papel por cuartos de vuelta. Indica con claridad la posición inicial y el sentido. Pregúntame por la posición después de varios giros y por el dibujo de cierto lugar. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "Una flecha apunta a la derecha. Gira un cuarto de vuelta en el sentido del reloj. ¿Qué sigue?",
+      "options": [
+        "Izquierda.",
+        "Arriba.",
+        "Abajo."
+      ],
+      "correct": 2,
+      "explanation": "La derecha coincide con las 3 del reloj. Un cuarto de vuelta hacia adelante llega a las 6, que quedan abajo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "La primera tarjeta muestra el inicio. Si cada tarjeta nueva añade un giro, ¿cuántos giros se han hecho al llegar a la tarjeta 8?",
+        "answers": [
+          "7"
+        ],
+        "hint": "Cuenta los cambios entre tarjetas consecutivas.",
+        "explanation": "De la primera a la segunda tarjeta hay un giro. De la primera a la octava hay siete cambios."
+      },
+      {
+        "type": "choice",
+        "hint": "Forma grupos de cuatro giros.",
+        "q": "¿Qué tienen en común 4 y 8 giros de un cuarto de vuelta en el mismo sentido?",
+        "options": [
+          "Ambos dejan la flecha en dirección contraria.",
+          "Ambos forman exactamente una vuelta.",
+          "Ambos devuelven la flecha a su dirección inicial."
+        ],
+        "correct": 2,
+        "explanation": "Cuatro giros hacen una vuelta y ocho hacen dos. En ambos casos la dirección final coincide con la inicial."
+      }
+    ],
+    "diagram": {
+      "title": "De arriba hacia abajo",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "Mira arriba"
+        },
+        {
+          "label": "Un giro",
+          "detail": "Mira a la derecha"
+        },
+        {
+          "label": "Dos giros",
+          "detail": "Mira abajo"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "🔄",
+    "iconos": [
+      "⬆️",
+      "➡️",
+      "⬇️"
+    ]
+  },
+  {
+    "id": "g03map04",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Patrones de dibujos y movimientos",
+    "title": "Combino dos patrones que duran tiempos distintos",
+    "intro": "En un juego, las tarjetas de color van «roja, azul» y vuelven a empezar. A la vez hacemos «palma, pausa, pausa» una y otra vez. Cada turno muestra una tarjeta y tiene una acción.",
+    "sections": [
+      {
+        "title": "Anoto dos filas de turnos",
+        "text": "Escribe seis números de turno del 1 al 6. Bajo ellos coloca roja, azul, roja, azul, roja, azul. En otra fila escribe palma, pausa, pausa, palma, pausa, pausa. Lee una columna a la vez para unir color y acción."
+      },
+      {
+        "title": "Busco cuándo empiezan juntos de nuevo",
+        "text": "Después de dos turnos vuelven a empezar los colores, pero la acción del tercer turno es una pausa. Después de tres turnos vuelve la palma, pero con azul. Al completar seis turnos ambos grupos han terminado juntos."
+      }
+    ],
+    "problem": "En el turno 1 aparece la tarjeta roja con una palma. ¿En qué turno vuelve a aparecer por primera vez esa pareja?",
+    "steps": [
+      "Señala las palmas. Hay una en el turno 1, otra en el 4 y otra en el 7.",
+      "Mira los colores de esos turnos. Son rojo, azul y rojo, respectivamente.",
+      "Revisa los turnos intermedios. Del 2 al 6, la única palma aparece con azul."
+    ],
+    "answer": "La pareja vuelve en el turno 7. Se completan seis turnos antes de que empiece otra vez el patrón conjunto.",
+    "research": "Haz dos tiras de papel, una con A y B alternadas y otra con una estrella y dos puntos repetidos. Alinea las tiras desde el inicio y rodea las coincidencias de A con estrella.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Combina un patrón de dos colores y otro de tres gestos, con un gesto por turno. Pide organizar dos filas, identificar coincidencias y distinguir el largo del grupo de la posición en que vuelve a empezar. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "Con «roja, azul» y «palma, pausa, pausa», ¿qué pareja hay en el turno 4 si ambos grupos empiezan en el turno 1?",
+      "options": [
+        "Azul y palma.",
+        "Azul y pausa.",
+        "Roja y palma."
+      ],
+      "correct": 0,
+      "explanation": "El cuarto color es azul. Tras los tres primeros turnos la acción vuelve a empezar por la palma."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una fila repite «sol, luna» y otra «flor, hoja, pez». Empiezan juntas. ¿Cuántos turnos completos pasan antes de que ambas vuelvan a empezar juntas por primera vez?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Cuenta de dos en dos y de tres en tres hasta que los dos conteos lleguen al mismo número.",
+        "explanation": "Al completar seis turnos, la primera fila termina tres grupos y la segunda termina dos. El próximo turno vuelve a ser sol con flor."
+      },
+      {
+        "type": "choice",
+        "hint": "Lee cada fila por separado hasta llegar a su tercera posición.",
+        "q": "Una fila repite A, B y otra repite 1, 2, 3. ¿Qué pareja aparece en el tercer turno si empiezan juntas?",
+        "options": [
+          "B con 3.",
+          "A con 3.",
+          "A con 1."
+        ],
+        "correct": 1,
+        "explanation": "En el tercer turno las letras ya vuelven a A y los números todavía están en 3."
+      }
+    ],
+    "diagram": {
+      "title": "Dos filas al mismo tiempo",
+      "items": [
+        {
+          "label": "Turno 1",
+          "detail": "Roja con palma"
+        },
+        {
+          "label": "Turno 4",
+          "detail": "Azul con palma"
+        },
+        {
+          "label": "Turno 7",
+          "detail": "Roja con palma"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "👏",
+    "iconos": [
+      "🟥",
+      "👏",
+      "🟦"
+    ]
+  },
+  {
+    "id": "g03map05",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Patrones de dibujos y movimientos",
+    "title": "Reconstruyo una franja que empieza a mitad del grupo",
+    "intro": "Una franja repite «verde, morado, naranja». Solo se ve una parte que empieza por morado. Para recuperar un extremo tapado importa saber en qué lugar del grupo comienza el trozo visible.",
+    "sections": [
+      {
+        "title": "Avanzo y retrocedo dentro del grupo",
+        "text": "Al avanzar después de naranja se vuelve a verde. Para ir hacia atrás desde verde hay que regresar al último color del grupo, que es naranja. Escribe dos grupos seguidos para ver esa unión."
+      },
+      {
+        "title": "Busco una marca de referencia",
+        "text": "Elige un dibujo que aparezca una sola vez por grupo. Si sabes dónde va esa marca, puedes completar hacia ambos lados. Al terminar, verifica que el orden se mantenga incluso donde se juntan dos grupos."
+      }
+    ],
+    "problem": "La regla es «verde, morado, naranja». Se ve «___, ___, morado, naranja, verde». ¿Qué dos colores se taparon, leídos de izquierda a derecha?",
+    "steps": [
+      "Ubica el primer morado visible. Justo antes le corresponde verde.",
+      "Retrocede otro lugar. Antes de verde está el naranja del grupo anterior.",
+      "Lee ahora de izquierda a derecha. Queda «naranja, verde, morado, naranja, verde»."
+    ],
+    "answer": "Los colores tapados son naranja y verde, en ese orden. Se averiguó primero el segundo espacio porque estaba al lado de una pista visible.",
+    "research": "Dibuja tres grupos «mar, pez, barco, sol». Tapa una parte al inicio y otra al final. Pide reconstruirla y explicar cuál de los dos sentidos se usó en cada extremo.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Muestra un trozo intermedio de una tira que repite cuatro figuras diferentes. Da el orden del grupo y oculta dos lugares a la izquierda. Pide comprobar la reconstrucción en los dos sentidos. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "Se repite «ave, nube, sol». ¿Qué dibujo va inmediatamente antes de un ave dentro de la tira?",
+      "options": [
+        "Ave.",
+        "Nube.",
+        "Sol."
+      ],
+      "correct": 2,
+      "explanation": "Al terminar un grupo con sol comienza el siguiente con ave. Hay que mirar la unión de los grupos."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Se repite «casa, árbol, río, puente». El trozo visible empieza por río. ¿Qué palabra iba dos lugares antes?",
+        "answers": [
+          "casa",
+          "la casa"
+        ],
+        "hint": "Retrocede primero a árbol y da otro paso hacia atrás.",
+        "explanation": "El orden es casa, árbol, río. La casa se encuentra dos posiciones antes del río."
+      },
+      {
+        "type": "choice",
+        "hint": "Escribe ABCD dos veces y busca los trozos que empiezan con C.",
+        "q": "Si una tira repite ABCD, ¿qué trozo de cuatro letras pudo quedar visible después de tapar el comienzo?",
+        "options": [
+          "CADB",
+          "CBAD",
+          "CDAB"
+        ],
+        "correct": 2,
+        "explanation": "Después de C van D y luego A y B del grupo siguiente. El trozo CDAB conserva el orden."
+      }
+    ],
+    "diagram": {
+      "title": "Dos colores escondidos",
+      "items": [
+        {
+          "label": "Primer espacio",
+          "detail": "Naranja del grupo anterior"
+        },
+        {
+          "label": "Segundo espacio",
+          "detail": "Verde antes de morado"
+        },
+        {
+          "label": "Parte visible",
+          "detail": "Morado, naranja y verde"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "🎏",
+    "iconos": [
+      "🟢",
+      "🟣",
+      "🟠"
+    ]
+  },
+  {
+    "id": "g03map06",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Saltos hasta las centenas",
+    "title": "Leo una columna que atraviesa la centena",
+    "intro": "Una tabla comienza en 180. En cada fila se escriben diez números consecutivos. Al llegar al borde derecho, la fila siguiente continúa con el próximo número. ¿Qué regla siguen los números de una misma columna?",
+    "sections": [
+      {
+        "title": "Relaciono fila y salto",
+        "text": "Desde una casilla, bajar una fila sin cambiar de columna equivale a avanzar diez números. El 180 queda sobre el 190 y el 181 sobre el 191. Los números de una columna conservan su cifra de unidades."
+      },
+      {
+        "title": "Cruzo el cambio de centena",
+        "text": "Si bajas desde 193, sumas una decena. Diecinueve decenas se convierten en veinte y se conservan las tres unidades. Llegas al 203. Al subir una fila en esa columna, quitas diez y vuelves al 193."
+      }
+    ],
+    "problem": "En una tabla con diez números por fila, pinta 183 y baja cuatro filas en la misma columna. ¿Qué casillas quedan pintadas si marcas también las que vas pisando?",
+    "steps": [
+      "Marca el inicio 183 y baja una fila hasta 193.",
+      "Al bajar otra vez aparece 203. Observa que la cifra de unidades sigue siendo 3.",
+      "Completa las dos bajadas que faltan hasta 213 y 223. Comprueba subiendo de diez en diez."
+    ],
+    "answer": "Quedan pintadas 183, 193, 203, 213 y 223. Cuatro movimientos dejan cinco marcas al contar también el inicio.",
+    "research": "Construye cuatro filas de diez números a partir de 280. Sigue la columna de 288. Describe qué cifras cambian cuando bajas del 298 y cuáles se mantienen.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Usa una tabla de diez números consecutivos por fila. Propón recorridos verticales que crucen el 300 y pide anticipar la cifra de unidades antes de calcular. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "En una tabla de diez números por fila, ¿qué número queda justo debajo de 397?",
+      "options": [
+        "497",
+        "398",
+        "407"
+      ],
+      "correct": 2,
+      "explanation": "Bajar una fila aumenta diez. Al pasar de 397 a 407 se conserva el 7 de las unidades."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En una tabla de diez números por fila, desde 512 subes dos filas sin cambiar de columna. ¿A qué número llegas?",
+        "answers": [
+          "492"
+        ],
+        "hint": "Quita una decena por cada fila que subes.",
+        "explanation": "512 − 10 = 502 y 502 − 10 = 492."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara la diferencia entre 396 y 296 con el tamaño de una fila.",
+        "q": "Al bajar una fila desde 296, Diego propone 396. ¿Qué hizo?",
+        "options": [
+          "Retrocedió una fila.",
+          "Sumó una centena en vez de una decena.",
+          "Sumó una unidad en vez de una decena."
+        ],
+        "correct": 1,
+        "explanation": "De 296 a 396 hay 100. Una sola fila añade 10 y lleva a 306."
+      }
+    ],
+    "diagram": {
+      "title": "La columna del tres",
+      "items": [
+        {
+          "label": "Primera marca",
+          "detail": "183"
+        },
+        {
+          "label": "Cruzo de centena",
+          "detail": "193 y 203"
+        },
+        {
+          "label": "Últimas marcas",
+          "detail": "213 y 223"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "GeoGebra · Matemáticas interactivas",
+        "url": "https://www.geogebra.org/math?lang=es"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "🔢",
+    "iconos": [
+      "📋",
+      "⬇️",
+      "🔟"
+    ],
+    "fig": "numbergrid 180 5 183 193 203 213 223"
+  },
+  {
+    "id": "g03map07",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Saltos hasta las centenas",
+    "title": "Descompongo un salto al retroceder por centenas",
+    "intro": "Una ficha retrocede treinta lugares por turno. Está en 412 y debe pasar por debajo de 400. Puedes partir un salto grande en dos tramos más sencillos sin cambiar su tamaño.",
+    "sections": [
+      {
+        "title": "Uso una centena de apoyo",
+        "text": "De 412 a 400 hay 12 lugares. De los 30 que debes retroceder ya usaste 12. Te quedan 18, pues 12 + 18 = 30. Desde 400 retrocede esos 18 para llegar a 382."
+      },
+      {
+        "title": "Distingo ayuda y turno",
+        "text": "Los puntos intermedios sirven para calcular. Un turno completo termina al gastar los treinta lugares. Solo anota en el patrón los números donde termina cada turno, además del inicio."
+      }
+    ],
+    "problem": "Desde 412 se retrocede 30 en cada turno. Hugo anota 412, 400, 382, 352. ¿Qué marca debe sacar de la lista de finales de turno para conservar el inicio y la regla?",
+    "steps": [
+      "Compara los saltos anotados. De 412 a 400 se retrocede 12 y de 400 a 382 se retrocede 18.",
+      "Junta esos dos tramos. 12 + 18 = 30. El primer turno completo termina en 382.",
+      "Desde 382 se quitan otros 30 para llegar a 352. Comprueba al revés sumando 30."
+    ],
+    "answer": "Debe retirar 400 de la lista. Ese número fue una ayuda dentro del primer salto. Las marcas del juego son 412, 382 y 352.",
+    "research": "Parte de 518 y retrocede 40 por vez. Anota en un color los finales de turno y en otro los puntos que usaste de ayuda. Explica por qué no todos entran en el patrón.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Propón un retroceso de dos cifras desde un número apenas mayor que una centena. Ayúdame a dividir el salto en dos tramos que lleguen primero a una centena exacta. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "Retrocedes 35 desde 609. Ya gastaste 9 para llegar a 600. ¿Cuánto queda por retroceder en ese turno?",
+      "options": [
+        "26",
+        "35",
+        "44"
+      ],
+      "correct": 0,
+      "explanation": "El salto entero mide 35. Si ya usaste 9, quedan 35 − 9 = 26."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un turno resta 50 desde 723. ¿En qué número termina ese turno?",
+        "answers": [
+          "673"
+        ],
+        "hint": "Llega primero a 700 y calcula cuánto falta para completar 50.",
+        "explanation": "Se retroceden 23 hasta 700 y luego 27 más. Así se llega a 673."
+      },
+      {
+        "type": "choice",
+        "hint": "Comprueba que ambos saltos tengan exactamente el mismo tamaño indicado.",
+        "q": "En un juego se retrocede 25 por turno desde 313. ¿Qué lista conserva solo el inicio y dos finales de turno?",
+        "options": [
+          "313, 300, 288.",
+          "313, 298, 273.",
+          "313, 288, 263."
+        ],
+        "correct": 2,
+        "explanation": "313 − 25 = 288 y 288 − 25 = 263. La marca 300 quedaría dentro del primer salto."
+      }
+    ],
+    "diagram": {
+      "title": "Un salto de treinta",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "412"
+        },
+        {
+          "label": "Punto de apoyo",
+          "detail": "400 tras quitar 12"
+        },
+        {
+          "label": "Final",
+          "detail": "382 tras quitar 18 más"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "GeoGebra · Matemáticas interactivas",
+        "url": "https://www.geogebra.org/math?lang=es"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "⏪",
+    "iconos": [
+      "🧱",
+      "🔽",
+      "🎯"
+    ],
+    "fig": "calc 412 30 resta"
+  },
+  {
+    "id": "g03map08",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Saltos hasta las centenas",
+    "title": "Cuento los saltos entre dos lugares de una serie",
+    "intro": "En una exposición, la primera tarjeta lleva 225 y cada tarjeta siguiente lleva 25 más. Verás que la tercera tarjeta está a dos saltos de la primera. Para avanzar varios lugares hay que contar los espacios entre tarjetas.",
+    "sections": [
+      {
+        "title": "Numero los lugares",
+        "text": "Dibuja cinco casillas y numéralas del 1 al 5. Entre ellas hay cuatro huecos. Escribe +25 en cada hueco. La tarjeta 1 ya contiene el inicio, así que el primer salto conduce a la tarjeta 2."
+      },
+      {
+        "title": "Agrupo los avances",
+        "text": "Dos avances de 25 suman 50. Cuatro avances suman 100. Para saber qué número ocupa un lugar lejano puedes agrupar los saltos y después comprobar tarjeta por tarjeta."
+      }
+    ],
+    "problem": "La primera tarjeta de una fila muestra 225. Cada siguiente aumenta en 25. ¿Qué número ocupa la quinta? ¿En qué lugar aparece 300?",
+    "steps": [
+      "Entre los lugares 1 y 5 hay cuatro saltos. Dos saltos llevan de 225 a 275.",
+      "Al dar el tercer salto, 275 + 25 = 300. Esa es la cuarta tarjeta.",
+      "Da el último salto hasta 325. Comprueba que en total avanzaste 100 desde 225."
+    ],
+    "answer": "La quinta tarjeta muestra 325. El 300 aparece en la cuarta porque está a tres saltos del inicio.",
+    "research": "Dibuja siete tarjetas que empiecen en 150 y aumenten 25 por vez. Antes de completarlas, calcula cuántos saltos hay de la segunda a la séptima.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Muéstrame solo el valor de la primera tarjeta y el tamaño del salto. Pregunta por un lugar entre el cuarto y el octavo y espera que identifique los espacios antes de calcular. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "La primera tarjeta lleva 320. ¿Cuántos saltos necesitas para llegar a la tarjeta 7?",
+      "options": [
+        "7",
+        "6",
+        "8"
+      ],
+      "correct": 1,
+      "explanation": "Hay un espacio entre cada par de tarjetas consecutivas. Siete tarjetas tienen seis espacios."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "La tarjeta 2 muestra 140. Cada siguiente aumenta 30. ¿Qué número muestra la tarjeta 6?",
+        "answers": [
+          "260"
+        ],
+        "hint": "De la tarjeta 2 a la 6 hay cuatro espacios.",
+        "explanation": "Cuatro saltos de 30 aumentan 120. Se llega a 140 + 120 = 260."
+      },
+      {
+        "type": "choice",
+        "hint": "Separa el número de saltos del lugar que ocupas al final.",
+        "q": "La primera tarjeta muestra 200 y se avanza 20 por tarjeta. ¿En qué lugar aparece 280?",
+        "options": [
+          "En el quinto.",
+          "En el cuarto.",
+          "En el sexto."
+        ],
+        "correct": 0,
+        "explanation": "Los valores son 200, 220, 240, 260 y 280. Después de cuatro saltos se ocupa el quinto lugar."
+      }
+    ],
+    "diagram": {
+      "title": "Cinco tarjetas y cuatro saltos",
+      "items": [
+        {
+          "label": "Lugar 1",
+          "detail": "225"
+        },
+        {
+          "label": "Lugar 3",
+          "detail": "275 tras dos saltos"
+        },
+        {
+          "label": "Lugar 5",
+          "detail": "325 tras cuatro saltos"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "GeoGebra · Matemáticas interactivas",
+        "url": "https://www.geogebra.org/math?lang=es"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "🏷️",
+    "iconos": [
+      "🔖",
+      "↔️",
+      "🎟️"
+    ],
+    "fig": "calc 275 25 suma"
+  },
+  {
+    "id": "g03map09",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Saltos hasta las centenas",
+    "title": "Averiguo la regla cuando solo veo los extremos",
+    "intro": "En una serie creciente de cuatro tarjetas se ven 120 al inicio y 180 al final. Las dos tarjetas del centro están cubiertas. Sabes que los saltos son iguales. Aunque falten dos vecinos, puedes reconstruir toda la serie.",
+    "sections": [
+      {
+        "title": "Mido el cambio completo",
+        "text": "Compara los extremos. Entre 120 y 180 hay un aumento total de 60. Ese aumento corresponde a todo el recorrido. Cuatro tarjetas dejan tres espacios para los saltos."
+      },
+      {
+        "title": "Reparto el cambio en partes iguales",
+        "text": "Busca tres números iguales que juntos sumen 60. Puedes usar seis decenas y dar dos a cada espacio. Como 20 + 20 + 20 = 60, la regla es avanzar 20 cada vez."
+      }
+    ],
+    "problem": "En «120, ___, ___, 180» el salto se repite sin cambiar. Una compañera dice que hay que sumar 30 porque faltan dos números. ¿Funcionará?",
+    "steps": [
+      "Prueba su idea. Partiendo de 120, tres saltos de 30 llegarían a 210. Se pasaría de 180.",
+      "Calcula 180 − 120 = 60 y reparte ese cambio entre los tres espacios, no entre las dos tarjetas tapadas.",
+      "Avanza de 20 en 20. Obtienes 120, 140, 160 y 180. Esta vez el último valor coincide."
+    ],
+    "answer": "La regla correcta suma 20. Las tarjetas tapadas son 140 y 160. La propuesta de 30 contaba las tarjetas cubiertas en lugar de los saltos.",
+    "research": "Prepara cinco tarjetas con 200 en la primera y 240 en la última. Reparte cuatro decenas entre los espacios y comprueba si llegas al extremo esperado.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Ofrece una fila de cuatro o cinco tarjetas con solo los extremos visibles y saltos iguales de decenas completas. Ayúdame a distinguir cuántos espacios hay y qué parte del aumento corresponde a cada uno. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "En «310, ___, ___, 370» los saltos son iguales. ¿Cuánto aumenta cada vez?",
+      "options": [
+        "30",
+        "60",
+        "20"
+      ],
+      "correct": 2,
+      "explanation": "El aumento total es 60 y hay tres saltos. Veinte en cada uno permite llegar a 370."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En «460, ___, ___, ___, 500» los saltos son iguales. ¿Cuánto se suma en cada salto?",
+        "answers": [
+          "10"
+        ],
+        "hint": "Dibuja los cuatro espacios entre las cinco tarjetas.",
+        "explanation": "El cambio completo de 40 se reparte en cuatro saltos de 10."
+      },
+      {
+        "type": "choice",
+        "hint": "Debes poder llegar al centro desde ambos extremos con un salto del mismo tamaño.",
+        "q": "Una serie regular comienza en 250 y termina en 310 tras dos saltos iguales. ¿Qué número quedó en medio?",
+        "options": [
+          "280",
+          "300",
+          "270"
+        ],
+        "correct": 0,
+        "explanation": "La diferencia de 60 se reparte en 30 y 30. Así, 250 + 30 = 280 y 280 + 30 = 310."
+      }
+    ],
+    "diagram": {
+      "title": "Dos tarjetas tapadas",
+      "items": [
+        {
+          "label": "Cambio total",
+          "detail": "180 − 120 = 60"
+        },
+        {
+          "label": "Tres espacios",
+          "detail": "20 + 20 + 20"
+        },
+        {
+          "label": "Centro",
+          "detail": "140 y 160"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "GeoGebra · Matemáticas interactivas",
+        "url": "https://www.geogebra.org/math?lang=es"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "🕵️",
+    "iconos": [
+      "🚩",
+      "↔️",
+      "🏁"
+    ],
+    "fig": "calc 180 120 resta"
+  },
+  {
+    "id": "g03map10",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Saltos hasta las centenas",
+    "title": "Creo un patrón con el centro y dos límites",
+    "intro": "En un juego se necesitan cinco números crecientes. El tercero debe ser 360 y el salto debe sumar 45. Al crear la fila conviene empezar por el dato que ya ocupa un lugar fijo.",
+    "sections": [
+      {
+        "title": "Construyo desde el centro",
+        "text": "Dibuja cinco casillas y escribe 360 en la tercera. A la derecha suma 45 por casilla. Para construir hacia la izquierda deshaz el avance restando 45. Los cinco números deben quedar en el mismo orden creciente."
+      },
+      {
+        "title": "Compruebo las condiciones",
+        "text": "Revisa que los cuatro saltos sumen 45 cada uno y que el número central se mantenga. Si además se exige un límite, compara con él los extremos de la fila. En una serie creciente, los demás están entre esos dos valores."
+      }
+    ],
+    "problem": "Crea cinco tarjetas que aumenten 45 por vez, tengan 360 en el centro y queden todas entre 250 y 460. ¿Es posible?",
+    "steps": [
+      "A la derecha calcula 360 + 45 = 405. Después 405 + 45 = 450.",
+      "A la izquierda calcula 360 − 45 = 315 y 315 − 45 = 270.",
+      "Lee la fila ordenada. El menor es 270 y el mayor es 450. Ambos cumplen los límites y el centro sigue en 360."
+    ],
+    "answer": "Sí. La fila es 270, 315, 360, 405, 450. Todas las tarjetas quedan entre 250 y 460.",
+    "research": "Prueba con 500 en el centro, cinco tarjetas y saltos de 35. Elige dos límites que permitan la fila. Luego cambia un límite para que una tarjeta quede fuera y explica cuál.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Pídeme construir cinco términos con un centro fijo, un aumento de dos cifras y dos límites. Incluye después un caso imposible y pide demostrar qué condición falla. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "El centro de cinco tarjetas es 280 y el aumento es 35 por paso. ¿Qué número queda dos lugares a su izquierda?",
+      "options": [
+        "210",
+        "350",
+        "245"
+      ],
+      "correct": 0,
+      "explanation": "Para ir dos lugares a la izquierda se resta 35 dos veces. De 280 se llega a 245 y luego a 210."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una fila creciente tiene cinco tarjetas, 420 en el centro y saltos de 25. ¿Cuál es la última tarjeta?",
+        "answers": [
+          "470"
+        ],
+        "hint": "El centro está a dos saltos del extremo derecho.",
+        "explanation": "Dos avances de 25 suman 50. El último número es 420 + 50 = 470."
+      },
+      {
+        "type": "choice",
+        "hint": "Construye los dos lugares que siguen al centro.",
+        "q": "Cinco números aumentan de 40 en 40 y el tercero es 300. ¿Pueden ser todos menores que 370?",
+        "options": [
+          "Sí, porque el cuarto es 340.",
+          "Sí, porque 300 es menor que 370.",
+          "No, el último llega a 380."
+        ],
+        "correct": 2,
+        "explanation": "El cuarto es 340 y el quinto es 380. Basta ese último valor para ver que falla el límite."
+      }
+    ],
+    "diagram": {
+      "title": "Cinco tarjetas con centro fijo",
+      "items": [
+        {
+          "label": "Hacia atrás",
+          "detail": "315 y luego 270"
+        },
+        {
+          "label": "Centro",
+          "detail": "360"
+        },
+        {
+          "label": "Hacia adelante",
+          "detail": "405 y luego 450"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "GeoGebra · Matemáticas interactivas",
+        "url": "https://www.geogebra.org/math?lang=es"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "🧰",
+    "iconos": [
+      "⬅️",
+      "🎯",
+      "➡️"
+    ],
+    "fig": "calc 360 45 suma"
+  },
+  {
+    "id": "g03map11",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "El valor de una igualdad",
+    "title": "Leo la igualdad en ambos sentidos",
+    "intro": "En un platillo de la balanza hay cinco cubos azules y en el otro hay dos azules y tres rojos. Todos los cubos pesan lo mismo. Aunque los colores sean diferentes, los platillos quedan a la misma altura.",
+    "sections": [
+      {
+        "title": "Explico qué dice el signo igual",
+        "text": "El signo = afirma que el lado izquierdo y el lado derecho tienen el mismo valor. En 5 = 2 + 3, el lado izquierdo ya muestra la cantidad. A la derecha se indica cómo formarla con dos grupos."
+      },
+      {
+        "title": "Intercambio los lados completos",
+        "text": "Si cinco cubos equilibran dos azules y tres rojos, esos dos grupos también equilibran cinco cubos. Puedes leer 2 + 3 = 5 y 5 = 2 + 3. Cambia el orden de los lados completos y se conserva la relación."
+      }
+    ],
+    "problem": "Rosa escribe 5 = 2 + 3. Manuel dice que esa escritura no sirve porque después de = debería haber un solo número. ¿Cómo lo comprobarías?",
+    "steps": [
+      "Representa 5 con cinco cubos del mismo peso en un lado.",
+      "En el otro lado coloca dos cubos azules y tres rojos. Hay cinco cubos de igual peso en cada lado.",
+      "Intercambia los dos platillos en tu dibujo. La igualdad se conserva porque ambos tienen el mismo valor."
+    ],
+    "answer": "La escritura de Rosa es correcta. El signo = permite comparar un número con una operación, en cualquiera de los dos sentidos.",
+    "research": "En papel, prepara tarjetas con 12, 8 + 4 y 15 − 3. Elige dos tarjetas y coloca una a cada lado del signo igual, y lee la relación en los dos sentidos.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Propón igualdades con un número a la izquierda y una operación a la derecha. Usa grupos de hasta veinte piezas. Pídeme representarlas y explicar si se mantienen al intercambiar ambos lados. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Qué escritura expresa la misma relación que 8 + 6 = 14 al cambiar los lados completos?",
+      "options": [
+        "14 = 8 + 6",
+        "14 + 8 = 6",
+        "14 = 8 − 6"
+      ],
+      "correct": 0,
+      "explanation": "Intercambiar los lados coloca el 14 a la izquierda y la suma 8 + 6 a la derecha. Ambos siguen valiendo 14."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Completa la igualdad escribiendo el número de la izquierda. ___ = 18 − 7.",
+        "answers": [
+          "11"
+        ],
+        "hint": "Averigua cuánto vale el lado derecho.",
+        "explanation": "18 − 7 vale 11. La lectura 11 = 18 − 7 expresa la misma cantidad en los dos lados."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara el valor de los dos lados.",
+        "q": "¿Por qué es correcta la escritura 16 = 9 + 7?",
+        "options": [
+          "Los dos lados representan dieciséis.",
+          "Hay más cifras a la derecha.",
+          "Solo porque el 16 está primero."
+        ],
+        "correct": 0,
+        "explanation": "La suma 9 + 7 vale 16. El signo igual se justifica por el valor de cada lado, sin depender de su posición."
+      }
+    ],
+    "diagram": {
+      "title": "Dos maneras de ver cinco",
+      "items": [
+        {
+          "label": "Izquierda",
+          "detail": "5 cubos azules"
+        },
+        {
+          "label": "Derecha",
+          "detail": "2 azules y 3 rojos"
+        },
+        {
+          "label": "Equilibrio",
+          "detail": "5 = 2 + 3"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "⚖️",
+    "iconos": [
+      "🟦",
+      "🟦",
+      "🟥"
+    ],
+    "fig": "balance"
+  },
+  {
+    "id": "g03map12",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "El valor de una igualdad",
+    "title": "Relaciono filas iguales con una suma de partes distintas",
+    "intro": "En un tablero hay tres filas de cuatro fichas. Un grupo mira las filas y otro cuenta siete fichas con una marca y cinco sin ella. Dos formas de mirar las mismas piezas pueden dar una igualdad.",
+    "sections": [
+      {
+        "title": "Agrupo por filas",
+        "text": "Tres filas con cuatro fichas cada una se representan como 3 × 4. Puedes comprobar contando 4 + 4 + 4. La multiplicación describe cuántos grupos iguales hay y cuántas fichas tiene cada uno."
+      },
+      {
+        "title": "Cambio el criterio de agrupación",
+        "text": "Si separas las fichas por una marca, los dos grupos pueden tener distinto tamaño. Al sumar las marcadas y las demás, se cuenta cada ficha una sola vez. El total debe coincidir con el de las filas."
+      }
+    ],
+    "problem": "¿Puede un tablero de tres filas de cuatro fichas contener siete fichas marcadas y cinco sin marcar, sin que falten ni sobren fichas?",
+    "steps": [
+      "Calcula cuántas posiciones hay en el tablero. 3 × 4 = 12.",
+      "Junta las dos clases de fichas. 7 + 5 = 12.",
+      "Compara las cantidades y representa la relación completa con 3 × 4 = 7 + 5."
+    ],
+    "answer": "Sí. Las dos formas de contar dan doce. Los grupos 7 y 5 no necesitan ser del mismo tamaño porque se están sumando.",
+    "research": "Dibuja cuatro filas de cinco círculos. Señala ocho de ellos con una raya y deja los demás sin marcar. Escribe una igualdad que use una multiplicación y una suma.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Propón un tablero con filas iguales de hasta veinte fichas en total. Indica dos tipos de fichas y pídeme comparar la multiplicación por filas con la suma por tipos. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Qué suma representa tantas fichas como 4 filas de 4?",
+      "options": [
+        "9 + 6",
+        "9 + 7",
+        "4 + 4"
+      ],
+      "correct": 1,
+      "explanation": "Las cuatro filas de cuatro dan 16. Entre las propuestas, 9 + 7 también vale 16."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Hay 3 filas de 6 tarjetas. En otra mesa hay 10 tarjetas azules. ¿Cuántas amarillas deben añadirse a esas 10 para igualar el tablero?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Primero averigua cuántos lugares ocupan las tres filas.",
+        "explanation": "3 × 6 = 18. Para pasar de 10 a 18 se añaden 8. Por eso 3 × 6 = 10 + 8."
+      },
+      {
+        "type": "choice",
+        "hint": "Hay que contar las mismas fichas de dos formas.",
+        "q": "Cuatro filas de tres fichas se separan por color en dos montones. ¿Qué condición permite escribir 4 × 3 = 5 + 7?",
+        "options": [
+          "Que cada fila reciba una ficha más.",
+          "Que los dos montones tengan la misma cantidad.",
+          "Que cada ficha quede en uno solo de los dos montones y se usen todas."
+        ],
+        "correct": 2,
+        "explanation": "Si se cuentan todas una vez, las doce fichas pueden verse en cuatro filas de tres o en dos grupos de cinco y siete."
+      }
+    ],
+    "diagram": {
+      "title": "El mismo tablero de dos maneras",
+      "items": [
+        {
+          "label": "Filas",
+          "detail": "3 grupos de 4"
+        },
+        {
+          "label": "Marcas",
+          "detail": "7 con marca y 5 sin ella"
+        },
+        {
+          "label": "Igualdad",
+          "detail": "3 × 4 = 7 + 5"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "🟠",
+    "iconos": [
+      "🟠",
+      "➕",
+      "🟢"
+    ],
+    "fig": "array 3 4"
+  },
+  {
+    "id": "g03map13",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "El valor de una igualdad",
+    "title": "Comparo lo que queda con grupos iguales",
+    "intro": "Una mesa tiene 18 fichas y se guardan 3 en una caja. En otra mesa hay 3 filas de 5. Queremos saber si ambas quedan con la misma cantidad sin juntar las colecciones.",
+    "sections": [
+      {
+        "title": "Represento lo que se retira",
+        "text": "Escribe primero lo que había y luego lo que se quita. La cantidad que queda en la primera mesa se representa por 18 − 3. El orden importa porque el primer número indica el inicio."
+      },
+      {
+        "title": "Represento lo que está agrupado",
+        "text": "Para la segunda mesa usa 3 × 5, que expresa tres grupos de cinco. Si el producto es igual a lo que quedó en la primera, puedes unir ambas expresiones con el signo =."
+      }
+    ],
+    "problem": "Elena duda entre 18 − 3 = 3 × 5 y 18 − 5 = 3 × 5. En la primera mesa se retiraron tres fichas. ¿Qué escritura describe la situación y conserva la igualdad?",
+    "steps": [
+      "De las 18 fichas se retiran 3, así que quedan 15. La expresión correspondiente es 18 − 3.",
+      "En la otra mesa, 5 + 5 + 5 = 15. Esto se escribe 3 × 5.",
+      "Verifica la otra propuesta. 18 − 5 da 13, una cantidad distinta de 15."
+    ],
+    "answer": "La escritura correcta es 18 − 3 = 3 × 5. Ambos lados representan quince fichas.",
+    "research": "Dibuja 16 puntos y tacha cuatro. En otra hoja, representa los que quedaron en filas iguales. Anota dos multiplicaciones distintas que expresen la misma cantidad que tu resta.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Inventa dos mesas con hasta veinte objetos cada una. En una se retiran piezas y en la otra hay grupos iguales. Pídeme representar la situación y comprobar si puedo poner el signo igual. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Qué resta representa la misma cantidad que 4 × 4?",
+      "options": [
+        "18 − 4",
+        "20 − 5",
+        "19 − 3"
+      ],
+      "correct": 2,
+      "explanation": "El producto vale 16. También 19 − 3 = 16. Las otras restas valen 15 y 14."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En una caja había 20 fichas. ¿Cuántas deben retirarse para que queden tantas como en 2 filas de 7?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Calcula primero qué cantidad debe quedar.",
+        "explanation": "2 × 7 = 14. Se deben quitar 20 − 14 = 6. Se comprueba con 20 − 6 = 2 × 7."
+      },
+      {
+        "type": "choice",
+        "hint": "Calcula cada expresión por separado.",
+        "q": "¿Cuál es el error en 17 − 2 = 4 × 3?",
+        "options": [
+          "El producto vale 15 y la resta 12.",
+          "El lado izquierdo vale 15 y el derecho 12.",
+          "No se puede comparar una resta con una multiplicación."
+        ],
+        "correct": 1,
+        "explanation": "Una resta y un producto sí pueden tener el mismo valor. En este caso se compararon 15 y 12, y son diferentes."
+      }
+    ],
+    "diagram": {
+      "title": "Dos mesas tras el cambio",
+      "items": [
+        {
+          "label": "Primera mesa",
+          "detail": "Había 18 fichas"
+        },
+        {
+          "label": "Se retiran 3",
+          "detail": "Quedan 15"
+        },
+        {
+          "label": "Otra mesa",
+          "detail": "3 × 5 = 15"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "📦",
+    "iconos": [
+      "📥",
+      "➖",
+      "🧺"
+    ],
+    "fig": "array 3 5"
+  },
+  {
+    "id": "g03map14",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "El valor de una igualdad",
+    "title": "Formo dos multiplicaciones con la misma colección",
+    "intro": "Con las mismas 18 fichas puedes cubrir tres filas de seis o dos filas de nueve. El dibujo cambia porque reorganizas las filas. La cantidad se conserva si no agregas ni quitas fichas.",
+    "sections": [
+      {
+        "title": "Busco otros grupos completos",
+        "text": "Prueba con tres filas de seis y cuenta 6 + 6 + 6. Luego vuelve a ordenar las fichas en dos filas, repartiendo una en cada fila por turno. Si todas se usan y las dos filas quedan iguales, tienes otra multiplicación."
+      },
+      {
+        "title": "Justifico con el total",
+        "text": "Al formar dos filas obtienes nueve en cada una. Como 9 + 9 también da 18, se cumple 3 × 6 = 2 × 9. El número de filas por sí solo no alcanza para comparar colecciones."
+      }
+    ],
+    "problem": "Julio dice que tres filas de seis siempre tienen más fichas que dos filas de nueve porque tres es mayor que dos. ¿Cómo puedes comprobar su afirmación?",
+    "steps": [
+      "Coloca 18 fichas de papel en tres filas de seis. Cuenta las tres filas completas.",
+      "Desarma el arreglo y usa las mismas fichas para formar dos filas de nueve.",
+      "Comprueba que no sobró ninguna. El primer arreglo tiene más filas y el segundo más fichas en cada fila."
+    ],
+    "answer": "Los dos arreglos contienen dieciocho fichas. Julio comparó solo la cantidad de filas y olvidó el tamaño de cada una.",
+    "research": "Recorta doce cuadrados de papel. Forma primero tres filas de cuatro y luego dos filas iguales usando todas las piezas. Escribe la igualdad y dibuja las dos versiones.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Usa una colección de entre doce y veinte fichas que pueda ordenarse de dos formas en filas iguales. Pídeme encontrar ambas multiplicaciones y explicar qué se conserva al reorganizar. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Qué otro arreglo usa las mismas 20 fichas que 4 filas de 5?",
+      "options": [
+        "3 filas de 6.",
+        "2 filas de 10.",
+        "2 filas de 9."
+      ],
+      "correct": 1,
+      "explanation": "4 × 5 = 20 y 2 × 10 = 20. Los dos arreglos alternativos de 18 fichas dejarían dos sin colocar."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Reorganizas 4 filas de 4 fichas en 2 filas iguales usando todas. ¿Cuántas fichas tendrá cada fila nueva?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Busca dos grupos iguales que sumen el total del arreglo original.",
+        "explanation": "4 × 4 = 16. Dos filas de ocho completan las dieciséis fichas. Se cumple 4 × 4 = 2 × 8."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara los dos productos antes de decidir.",
+        "q": "Mila quiere usar todas las fichas de 3 filas de 5 para formar 2 filas de 7. ¿Lo logrará?",
+        "options": [
+          "Le sobrará una ficha.",
+          "Usará exactamente todas.",
+          "Le faltará una ficha."
+        ],
+        "correct": 0,
+        "explanation": "El primer arreglo tiene 15 y el segundo necesita 14. Queda una ficha fuera, así que los productos no son equivalentes."
+      }
+    ],
+    "diagram": {
+      "title": "Reorganizo las mismas fichas",
+      "items": [
+        {
+          "label": "Primer arreglo",
+          "detail": "3 filas de 6"
+        },
+        {
+          "label": "Segundo arreglo",
+          "detail": "2 filas de 9"
+        },
+        {
+          "label": "Equivalencia",
+          "detail": "3 × 6 = 2 × 9"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "🔲",
+    "iconos": [
+      "🟦",
+      "🔄",
+      "🟩"
+    ],
+    "fig": "array 3 6"
+  },
+  {
+    "id": "g03map15",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Cómo mantener el equilibrio",
+    "title": "Compenso un cambio entre dos partes de un total",
+    "intro": "En una cesta hay 11 ovillos y en otra hay 7. Al pasar dos ovillos de la primera a la segunda no se pierde ninguno. ¿Cómo expresar con una igualdad lo que ocurría antes y lo que ocurre después?",
+    "sections": [
+      {
+        "title": "Sigo lo que sale y lo que entra",
+        "text": "Quitar 2 a la primera cesta cambia 11 en 9. Esos mismos 2 llegan a la segunda y cambian 7 en 9. Se resta en una parte y se suma en la otra porque se están moviendo los mismos objetos."
+      },
+      {
+        "title": "Comparo el antes con el después",
+        "text": "La igualdad 11 + 7 = 9 + 9 compara los dos momentos. En cada lado se cuentan ambas cestas. Que las partes queden iguales es posible, pero el total también se conserva con otros traslados."
+      }
+    ],
+    "problem": "Se quiere cambiar 11 + 7 por una suma que empiece en 9 y mantenga el mismo total. ¿Qué debe pasar con la segunda parte?",
+    "steps": [
+      "Observa cuánto cambia la primera parte. Pasar de 11 a 9 es quitar 2.",
+      "Para mantener el total, añade esos 2 a la parte de 7. Ahora hay 9.",
+      "Comprueba el antes y el después. 11 + 7 y 9 + 9 valen 18."
+    ],
+    "answer": "La segunda parte aumenta de 7 a 9. Así se compensa lo que perdió la primera y se mantiene el total de 18.",
+    "research": "Prepara 13 fichas en un grupo y 6 en otro. Traslada una ficha y luego otras dos sin añadir fichas nuevas. Escribe las tres sumas obtenidas y explica la igualdad.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Plantea una suma de dos partes con total de hasta veinte. Cambia una parte y pide compensar ese cambio en la otra sin volver a contar todos los objetos. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "Para conservar el valor de 12 + 6 al cambiar el 12 por 10, ¿qué debe ocurrir con el 6?",
+      "options": [
+        "Debe quedarse en 6.",
+        "Debe aumentar a 8.",
+        "Debe bajar a 4."
+      ],
+      "correct": 1,
+      "explanation": "Al primer grupo le faltan dos. La segunda parte debe ganar esos dos para mantener el valor 18."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Completa 8 + 9 = 11 + ___.",
+        "answers": [
+          "6"
+        ],
+        "hint": "El 8 aumentó en tres. La otra parte debe disminuir en la misma cantidad.",
+        "explanation": "Como 8 pasa a 11, se quitan tres del 9. Queda 6 y las dos sumas dan 17."
+      },
+      {
+        "type": "choice",
+        "hint": "Comprueba si los objetos permanecen dentro de la colección.",
+        "q": "¿Qué cambio conserva el total de dos grupos con seis fichas cada uno?",
+        "options": [
+          "Añadir tres fichas a cada grupo.",
+          "Quitar tres fichas de cada grupo.",
+          "Pasar tres fichas del primero al segundo."
+        ],
+        "correct": 2,
+        "explanation": "Al pasar tres del primero al segundo quedan 3 y 9. Se mantienen las doce fichas, aunque cambie el reparto."
+      }
+    ],
+    "diagram": {
+      "title": "De una cesta a otra",
+      "items": [
+        {
+          "label": "Antes",
+          "detail": "11 + 7"
+        },
+        {
+          "label": "Traslado",
+          "detail": "Salen 2 y llegan 2"
+        },
+        {
+          "label": "Después",
+          "detail": "9 + 9"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "🔁",
+    "iconos": [
+      "🧺",
+      "↔️",
+      "🧺"
+    ],
+    "fig": "twoSums 11 7 9 9"
+  },
+  {
+    "id": "g03map16",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Cómo mantener el equilibrio",
+    "title": "Reparo el equilibrio después de dos cambios distintos",
+    "intro": "Dos equipos empatan con catorce puntos. En la siguiente ronda ganan cantidades distintas. Puedes saber quién queda por delante y cómo recuperar el empate comparando solo lo que cambió.",
+    "sections": [
+      {
+        "title": "Verifico el empate inicial",
+        "text": "Un equipo tiene 8 + 6 puntos y el otro 10 + 4. Ambas sumas dan 14. Si los dos reciben el mismo aumento o la misma rebaja, sus valores seguirán siendo iguales."
+      },
+      {
+        "title": "Comparo los cambios",
+        "text": "Si uno recibe tres puntos y otro recibe solo uno, ambos han ganado un punto en común. El primer equipo gana dos más. Para empatar basta completar esos dos puntos en el segundo equipo."
+      }
+    ],
+    "problem": "Costa empieza con 8 + 6 y Sierra con 10 + 4. Costa gana 3 y Sierra gana 1. ¿Cuántos puntos más necesitaría Sierra para empatar sin cambiar los de Costa?",
+    "steps": [
+      "Compara el inicio. 8 + 6 = 10 + 4, de modo que parten empatados.",
+      "Calcula los nuevos puntajes. Costa llega a 17 y Sierra a 15.",
+      "La diferencia es 17 − 15 = 2. También se obtiene comparando los aumentos, 3 − 1 = 2."
+    ],
+    "answer": "Sierra necesita dos puntos más para alcanzar a Costa en 17. La diferencia surgió en la nueva ronda.",
+    "research": "Dibuja dos marcadores con 12 puntos cada uno. Quita 4 al primero y 1 al segundo. Explica cómo recuperar la igualdad añadiendo puntos a un solo marcador.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Inventa un empate inicial con dos sumas diferentes. Aplica dos cambios distintos y pide recuperar la igualdad modificando un solo lado. Mantén los puntajes entre cero y veinte. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "Dos equipos empatan con 11. Uno suma 4 y el otro suma 2. ¿Quién queda arriba y por cuánto?",
+      "options": [
+        "El primero por 4.",
+        "El segundo por 2.",
+        "El primero por 2."
+      ],
+      "correct": 2,
+      "explanation": "Ambos sumaron dos puntos y el primero recibió otros dos. Los puntajes quedan 15 y 13."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Dos colecciones tienen 18 fichas cada una. A la primera le quitas 5 y a la segunda 2. ¿Cuántas fichas debes devolver a la primera para igualarlas?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Calcula qué cantidad se quitó de más en la primera.",
+        "explanation": "Quedan 13 y 16. Si devuelves 3 a la primera, ambas quedan con 16 fichas."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara la dirección y el tamaño del cambio en cada lado.",
+        "q": "Si dos equipos empezaron empatados, ¿qué cambio asegura otro empate?",
+        "options": [
+          "Se suma un punto a uno y se quita uno al otro.",
+          "Se descuenta un punto a ambos, si tienen al menos uno.",
+          "Se suman dos puntos solo al que juega primero."
+        ],
+        "correct": 1,
+        "explanation": "Una rebaja igual en ambos conserva el empate. Cambios diferentes rompen el equilibrio."
+      }
+    ],
+    "diagram": {
+      "title": "Antes y después de la ronda",
+      "items": [
+        {
+          "label": "Costa",
+          "detail": "8 + 6 = 14"
+        },
+        {
+          "label": "Sierra",
+          "detail": "10 + 4 = 14"
+        },
+        {
+          "label": "Nueva ronda",
+          "detail": "17 frente a 15"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "⚖️",
+    "iconos": [
+      "🔵",
+      "🟢",
+      "⚖️"
+    ],
+    "fig": "twoSums 8 6 10 4"
+  },
+  {
+    "id": "g03map17",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Cómo mantener el equilibrio",
+    "title": "Encuentro la parte oculta que iguala un producto",
+    "intro": "Una mesa muestra cuatro filas de cuatro tarjetas. La otra tiene nueve a la vista y varias bajo un pañuelo. Si ambas mesas tienen la misma cantidad, el producto dice cuánto deben sumar la parte visible y la oculta.",
+    "sections": [
+      {
+        "title": "Calculo el valor que deben compartir",
+        "text": "La igualdad 4 × 4 = 9 + □ representa la situación. El cuadrado indica una cantidad que falta descubrir. La mesa que está completa muestra 16 tarjetas, así que el lado de la suma también debe valer 16."
+      },
+      {
+        "title": "Uso la relación entre sumar y restar",
+        "text": "Al total de 16 quítale las nueve tarjetas ya contadas. Lo que queda completa la suma. Comprueba colocando el número hallado en el cuadrado y calcula otra vez los dos lados."
+      }
+    ],
+    "problem": "Al ver 4 × 4 = 9 + □, Luis escribe 16 dentro del cuadrado. ¿Qué cantidad debe ir allí para conservar la igualdad?",
+    "steps": [
+      "Calcula el producto de la izquierda. Cuatro grupos de cuatro valen 16.",
+      "El 16 representa toda la mesa. Como nueve son visibles, faltan 16 − 9 = 7.",
+      "Comprueba la propuesta de Luis. 9 + 16 sería mayor que 16. En cambio, 9 + 7 = 16."
+    ],
+    "answer": "Debe escribir 7 en el cuadrado. El 16 corresponde al valor completo de cada lado.",
+    "research": "Dibuja tres filas de seis estrellas. Cubre algunas con un papel y cuenta las visibles. Escribe una igualdad con un cuadrado para las tapadas. Descúbrelas para verificar.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Presenta una igualdad entre un producto y una suma con una parte oculta. Usa hasta veinte objetos en cada lado y pídeme distinguir el valor del lado completo de la parte escondida. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "En 3 × 5 = 9 + □, ¿cuánto vale el cuadrado?",
+      "options": [
+        "5",
+        "6",
+        "15"
+      ],
+      "correct": 1,
+      "explanation": "El producto vale 15. Solo falta la parte que completa el 9 hasta llegar a 15. Esa cantidad es 6."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Qué número falta en □ + 8 = 4 × 5?",
+        "answers": [
+          "12"
+        ],
+        "hint": "Halla el valor de las cuatro filas y descuenta ocho.",
+        "explanation": "4 × 5 = 20. Como 20 − 8 = 12, se comprueba que 12 + 8 = 4 × 5."
+      },
+      {
+        "type": "choice",
+        "hint": "Debes separar la parte conocida del total de las dos filas.",
+        "q": "Para hallar la parte que falta en 2 × 9 = 11 + □, ¿qué cálculo ayuda?",
+        "options": [
+          "18 + 11",
+          "18 − 11",
+          "11 − 2"
+        ],
+        "correct": 1,
+        "explanation": "Las dos filas reúnen 18. Quitar las 11 ya conocidas deja 7, la cantidad que completa la igualdad."
+      }
+    ],
+    "diagram": {
+      "title": "Parto del valor completo",
+      "items": [
+        {
+          "label": "Cuatro por cuatro",
+          "detail": "16 tarjetas"
+        },
+        {
+          "label": "A la vista",
+          "detail": "9 tarjetas"
+        },
+        {
+          "label": "Cubiertas",
+          "detail": "16 − 9 = 7"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "❔",
+    "iconos": [
+      "🔲",
+      "🟡",
+      "🔎"
+    ],
+    "fig": "segment 16 9"
+  },
+  {
+    "id": "g03map18",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Cómo mantener el equilibrio",
+    "title": "Descubro cuántos grupos hacen falta en una igualdad",
+    "intro": "A la izquierda de una mesa hay diez tarjetas rojas y diez azules. A la derecha hay paquetes de cinco tarjetas cada uno. Si las dos colecciones son equivalentes, ¿cuántos paquetes hay?",
+    "sections": [
+      {
+        "title": "Identifico lo desconocido",
+        "text": "En 10 + 10 = □ × 5, el cuadrado representa el número de paquetes. Cada paquete ya tiene cinco tarjetas. Primero determina el total que deben reunir todos los paquetes."
+      },
+      {
+        "title": "Cuento grupos completos",
+        "text": "Empieza con cero y añade cinco tarjetas por paquete. Anota 5, 10, 15 y 20. Cuenta cuántas veces agregaste cinco. Es importante distinguir la cantidad de paquetes y la cantidad de tarjetas que contienen."
+      }
+    ],
+    "problem": "Para igualar una colección de 10 + 10 tarjetas, Lita propone tres paquetes de cinco. ¿Cuántos paquetes completos necesita en realidad?",
+    "steps": [
+      "El total buscado es 20. Revisa la propuesta. Con tres paquetes, 5 + 5 + 5 = 15.",
+      "Faltan cinco tarjetas para igualar las veinte. Un paquete más completa la colección.",
+      "Cuenta los paquetes. Son cuatro y 4 × 5 = 10 + 10."
+    ],
+    "answer": "Se necesitan cuatro paquetes de cinco. Tres paquetes dejarían una diferencia de cinco tarjetas.",
+    "research": "Dibuja 18 tarjetas formando dos grupos de distinto color. En otra hoja dibuja bolsas con tres tarjetas cada una hasta igualar la colección. Explica qué cuenta el número de bolsas.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Propón una suma con valor entre doce y veinte y paquetes de tamaño fijo que completen exactamente ese valor. Pide encontrar el número de paquetes mediante sumas repetidas y justificar la igualdad. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Qué número falta en 8 + 4 = □ × 3?",
+      "options": [
+        "4",
+        "3",
+        "12"
+      ],
+      "correct": 0,
+      "explanation": "Se buscan grupos de tres que alcancen doce. La cuenta 3, 6, 9, 12 usa cuatro grupos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos grupos de 4 equilibran una colección de 9 + 7 objetos?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Avanza de cuatro en cuatro hasta completar el valor de la suma.",
+        "explanation": "9 + 7 vale 16. Los totales 4, 8, 12 y 16 corresponden a cuatro grupos."
+      },
+      {
+        "type": "choice",
+        "hint": "Observa qué palabra acompaña al cuadrado.",
+        "q": "¿Qué representa □ en «Hay □ paquetes de seis tarjetas cada uno. En total reúnen 11 + 7 tarjetas»?",
+        "options": [
+          "La cantidad de paquetes.",
+          "Las tarjetas en cada paquete.",
+          "El total de tarjetas de ambos lados juntos."
+        ],
+        "correct": 0,
+        "explanation": "El tamaño de cada paquete ya se conoce. Para llegar a dieciocho con paquetes de seis se necesitan tres paquetes."
+      }
+    ],
+    "diagram": {
+      "title": "Cuento paquetes de cinco",
+      "items": [
+        {
+          "label": "Total",
+          "detail": "10 + 10 = 20"
+        },
+        {
+          "label": "Por paquete",
+          "detail": "5 tarjetas"
+        },
+        {
+          "label": "Paquetes",
+          "detail": "4 × 5 = 20"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "🎁",
+    "iconos": [
+      "🧮",
+      "📦",
+      "🔍"
+    ],
+    "fig": "array 4 5"
+  },
+  {
+    "id": "g03map19",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Cómo mantener el equilibrio",
+    "title": "Recupero el inicio de una resta que iguala a varias filas",
+    "intro": "Una cesta tenía cierta cantidad de semillas de papel. Se retiraron cinco y lo que quedó alcanza para tres filas de cuatro. El número oculto aparece antes de la resta. ¿Cómo se recupera?",
+    "sections": [
+      {
+        "title": "Encuentro primero lo que quedó",
+        "text": "En □ − 5 = 3 × 4, el lado derecho representa las semillas que quedaron después de retirar las cinco. Tres grupos de cuatro suman doce. Esas doce semillas forman una parte de lo que había."
+      },
+      {
+        "title": "Deshago la acción",
+        "text": "Para reconstruir el inicio junta lo que quedó y lo que se retiró. Sumar cinco al resultado deshace la resta de cinco. El número inicial debe ser mayor que doce porque se retiraron semillas."
+      }
+    ],
+    "problem": "¿En qué se equivoca Ana al proponer 12 − 5 para hallar el inicio de □ − 5 = 3 × 4?",
+    "steps": [
+      "Calcula la cantidad final. Las tres filas contienen 3 × 4 = 12 semillas.",
+      "Para recuperar el inicio devuelve las cinco retiradas. 12 + 5 = 17. Restarlas otra vez quitaría cinco que ya salieron.",
+      "Sustituye el cuadrado por 17. A la izquierda 17 − 5 vale 12 y a la derecha 3 × 4 también vale 12."
+    ],
+    "answer": "Había 17 semillas de papel. Ana estaba quitando por segunda vez las cinco que debía devolver para reconstruir el inicio.",
+    "research": "Prepara cuatro filas de tres fichas y deja seis aparte. Imagina que las seis fueron retiradas de la colección inicial. Escribe la igualdad y reconstruye el inicio con todas las fichas.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Dame un problema donde se desconozca la cantidad inicial, se retire una parte y el resto forme filas iguales. Usa un inicio de hasta veinte objetos. Pide justificar la operación inversa. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Qué número completa □ − 3 = 2 × 7?",
+      "options": [
+        "14",
+        "11",
+        "17"
+      ],
+      "correct": 2,
+      "explanation": "Dos filas de siete dan 14 después de quitar tres. Para saber cuánto había se suman las tres retiradas. El inicio fue 17."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Qué número completa □ − 4 = 3 × 5?",
+        "answers": [
+          "19"
+        ],
+        "hint": "Recupera lo que había juntando el producto y lo retirado.",
+        "explanation": "Quedaron 15 porque 3 × 5 = 15. Al devolver cuatro obtienes 19 y se verifica 19 − 4 = 15."
+      },
+      {
+        "type": "choice",
+        "hint": "Observa si el cuadrado aparece antes o después del signo de resta.",
+        "q": "¿Qué cambia entre □ − 3 = 12 y 15 − □ = 12?",
+        "options": [
+          "En ambas falta lo retirado.",
+          "En la primera falta el inicio y en la segunda falta lo retirado.",
+          "En ambas falta la cantidad final."
+        ],
+        "correct": 1,
+        "explanation": "La primera se completa con 15 porque se recupera el inicio. La segunda con 3 porque se busca lo que salió."
+      }
+    ],
+    "diagram": {
+      "title": "Junto las dos partes",
+      "items": [
+        {
+          "label": "Quedaron",
+          "detail": "3 × 4 = 12"
+        },
+        {
+          "label": "Se retiraron",
+          "detail": "5 semillas"
+        },
+        {
+          "label": "Había",
+          "detail": "12 + 5 = 17"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "🧺",
+    "iconos": [
+      "🌰",
+      "➖",
+      "🟢"
+    ],
+    "fig": "segment 17 5"
+  },
+  {
+    "id": "g03map20",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Cambios a lo largo del tiempo",
+    "title": "Anoto lo que había antes del primer día",
+    "intro": "El aula comienza la semana con dos libros ya forrados. Cada día de trabajo se forran dos más. Al organizar una tabla, el inicio merece una columna propia. Así se puede distinguir lo que ya había de lo que se avanza.",
+    "sections": [
+      {
+        "title": "Relaciono los días con los totales",
+        "text": "En una fila de la tabla escribe «Inicio, lunes, martes». Bajo cada palabra coloca los libros forrados en total, «2, 4, 6». El lunes y el martes muestran lo que hay al final de cada día. Antes del lunes ya había dos."
+      },
+      {
+        "title": "Leo cuánto aumenta por día",
+        "text": "En el dibujo, cada barra muestra un total. Para hallar lo que se añadió el martes, compara su altura con la del lunes. El cambio es 6 − 4 = 2. Si la regla continúa, el próximo total será dos más que el último."
+      }
+    ],
+    "problem": "El miércoles también se forran dos libros. ¿Cuántos libros estarán forrados en total al terminar el miércoles? ¿Cuántos se forraron en esos tres días?",
+    "steps": [
+      "Distingue los dos libros del inicio de los nuevos. Al terminar el martes hay seis en total.",
+      "Sigue la regla el miércoles. Se llega a 6 + 2 = 8 libros forrados.",
+      "Para saber cuántos son nuevos, quita los dos del inicio. 8 − 2 = 6."
+    ],
+    "answer": "Al terminar el miércoles hay ocho libros forrados. Seis se forraron durante los tres días de trabajo y dos ya estaban listos.",
+    "research": "Haz una tabla con una columna de inicio y tres de días. Coloca cinco marcas al principio y añade tres por día. Señala con colores diferentes lo que ya había y lo que se añadió.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Construye una tabla de tres días con una cantidad inicial distinta de cero y aumentos iguales. Pregunta por separado el total final y lo añadido desde el inicio. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "Una tabla de afiches muestra «Inicio 3, lunes 5, martes 7». ¿Cuántos afiches nuevos se añadieron entre el inicio y el final del martes?",
+      "options": [
+        "2",
+        "7",
+        "4"
+      ],
+      "correct": 2,
+      "explanation": "El total final es siete y ya había tres. El aumento en los dos días es 7 − 3 = 4."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Empiezas con 6 páginas ilustradas. Terminas 3 más cada día durante 4 días. ¿Cuántas páginas ilustradas habrá en total al final?",
+        "answers": [
+          "18"
+        ],
+        "hint": "Después de sumar los cuatro avances, recuerda agregar lo que había al empezar.",
+        "explanation": "En cuatro días terminas 3 + 3 + 3 + 3 = 12 páginas nuevas. Con las seis iniciales se llega a 18."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa qué anotarías antes de hacer el primer cambio.",
+        "q": "¿Qué representa la columna «Inicio» de una tabla de avance?",
+        "options": [
+          "Lo que había antes del primer día de trabajo.",
+          "Solo lo añadido en el primer día.",
+          "El avance que se hará el último día."
+        ],
+        "correct": 0,
+        "explanation": "La columna inicial registra el valor de partida. Después puedes comparar cada día con ese valor."
+      }
+    ],
+    "diagram": {
+      "title": "Libros forrados en total",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "2 libros listos"
+        },
+        {
+          "label": "Lunes",
+          "detail": "4 en total"
+        },
+        {
+          "label": "Martes",
+          "detail": "6 en total"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "GeoGebra · Matemáticas interactivas",
+        "url": "https://www.geogebra.org/math?lang=es"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "📅",
+    "iconos": [
+      "📚",
+      "📖",
+      "📊"
+    ],
+    "fig": "barsv 2 4 6 Inicio Lunes Martes"
+  },
+  {
+    "id": "g03map21",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Cambios a lo largo del tiempo",
+    "title": "Comparo dos avances aunque empiecen en cantidades distintas",
+    "intro": "Dos equipos preparan flores de papel. Sol comienza con 2 y Luna con 6. El equipo con más flores al principio puede avanzar a un ritmo distinto del otro. Una tabla permite seguirlos durante los mismos días.",
+    "sections": [
+      {
+        "title": "Alineo los momentos",
+        "text": "Escribe tres columnas, «Inicio, lunes, martes». El equipo Sol registra 2, 5 y 8 flores. El equipo Luna registra 6, 7 y 8. Cada fila corresponde a un equipo. El dibujo de barras muestra solo la fila de Sol."
+      },
+      {
+        "title": "Comparo cambios y totales",
+        "text": "Sol aumenta tres flores por día y Luna aumenta una. Al terminar el lunes, Luna aún tiene más flores. El martes, las cantidades coinciden. Para explicar ese encuentro debes mirar a la vez la ventaja inicial y lo que añade cada equipo."
+      }
+    ],
+    "problem": "Al terminar el martes los dos equipos tienen ocho flores. ¿Quiere decir que ambos hicieron la misma cantidad de flores nuevas? Si continúan a ese ritmo, ¿quién tendrá más el miércoles?",
+    "steps": [
+      "Sol empezó con dos y terminó el martes con ocho. Hizo 8 − 2 = 6 flores nuevas.",
+      "Luna empezó con seis y terminó con ocho. Hizo 8 − 6 = 2 flores nuevas.",
+      "Si la regla continúa, Sol pasa de 8 a 11 y Luna pasa de 8 a 9 el miércoles."
+    ],
+    "answer": "Llegaron a ocho con avances distintos. Sol hizo seis flores nuevas y Luna hizo dos. El miércoles, Sol tendría dos más que Luna.",
+    "research": "Prepara dos filas de fichas. La primera comienza con una y gana tres por ronda. La segunda comienza con cinco y gana una por ronda. Registra los totales hasta que coincidan y continúa una ronda más.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Muestra dos filas con cantidades iniciales y aumentos distintos que lleguen a coincidir en tres o cuatro días. Pide encontrar cuándo se igualan y justificar cuál avanzó más. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "Un equipo pasa de 3 a 9 dibujos y otro de 7 a 10 en los mismos dos días. ¿Qué equipo añadió más dibujos?",
+      "options": [
+        "El segundo, porque terminó con diez.",
+        "El primero, porque añadió seis.",
+        "Ambos, porque trabajaron dos días."
+      ],
+      "correct": 1,
+      "explanation": "El primero añadió 9 − 3 = 6 y el segundo 10 − 7 = 3. El total final más alto pertenece al segundo, pero el avance mayor fue del primero."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un equipo empieza con 4 tarjetas y añade 3 por día. Otro empieza con 8 y añade 1 por día. ¿Después de cuántos días tendrán por primera vez la misma cantidad?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Anota en dos filas los totales al final del primer y del segundo día.",
+        "explanation": "Al primer día tienen 7 y 9. Al segundo día tienen 10 y 10. Coinciden después de dos días."
+      },
+      {
+        "type": "choice",
+        "hint": "Como partían empatados, compara los aumentos.",
+        "q": "Ayer dos equipos tenían nueve afiches cada uno. Hoy uno agregó cinco y otro dos. ¿Qué diferencia queda entre sus totales?",
+        "options": [
+          "Ningún afiche.",
+          "Siete afiches.",
+          "Tres afiches."
+        ],
+        "correct": 2,
+        "explanation": "Los nuevos totales son catorce y once. La diferencia es tres, la misma que hay entre cinco y dos."
+      }
+    ],
+    "diagram": {
+      "title": "Flores del equipo Sol",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "2 flores"
+        },
+        {
+          "label": "Lunes",
+          "detail": "2 + 3 = 5"
+        },
+        {
+          "label": "Martes",
+          "detail": "5 + 3 = 8"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "GeoGebra · Matemáticas interactivas",
+        "url": "https://www.geogebra.org/math?lang=es"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "⏱️",
+    "iconos": [
+      "🟠",
+      "🔵",
+      "📈"
+    ],
+    "fig": "barsv 2 5 8 Inicio Lunes Martes"
+  },
+  {
+    "id": "g03map22",
+    "subject": "Matemática",
+    "grade": 3,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Cambios a lo largo del tiempo",
+    "title": "Distingo una disminución de un tramo sin cambio",
+    "intro": "En una caja hay ocho ovillos el lunes, seis el martes y seis el miércoles. ¿Se puede decir que cada día quedan dos menos? Para decidirlo revisa todos los intervalos de la tabla.",
+    "sections": [
+      {
+        "title": "Comparo momentos consecutivos",
+        "text": "Del lunes al martes la cantidad registrada disminuye en dos. Del martes al miércoles vuelve a marcar seis. En ese tramo el cambio del total es cero. Dos barras de la misma altura muestran dos registros con el mismo valor."
+      },
+      {
+        "title": "Explico qué permiten afirmar los datos",
+        "text": "Saber que el martes y el miércoles hay seis ovillos no demuestra que nadie tocó la caja. Pudieron sacar uno y devolverlo antes del registro. Para predecir el jueves haría falta una regla que describa lo que ocurrirá."
+      }
+    ],
+    "problem": "Pedro dice que el jueves quedarán cuatro ovillos porque cada día se retiran dos. ¿Qué dato de la tabla obliga a revisar su explicación?",
+    "steps": [
+      "Si la cantidad bajara dos cada día, del lunes al martes pasaría de ocho a seis. Ese tramo coincide.",
+      "Con la misma regla, el miércoles debería haber cuatro. Sin embargo, se registraron seis.",
+      "El cambio fue de dos menos y luego de cero. El registro no muestra una disminución diaria constante."
+    ],
+    "answer": "El dato del miércoles contradice la regla. El jueves podrían quedar cuatro, pero la tabla por sí sola no permite asegurarlo.",
+    "research": "Representa con fichas los registros 8, 6 y 6. Inventa dos historias que produzcan los últimos dos registros, una sin mover fichas y otra retirando y devolviendo alguna.",
+    "prompt": "Guía a una familia con un estudiante de 3.º de primaria en el Perú. Presenta tres o cuatro registros con una disminución y un tramo sin cambio. Pide comprobar si una regla propuesta funciona en todos los intervalos y distinguir una certeza de una posibilidad. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "Las cantidades registradas son 15, 12, 12 y 9. ¿Entre qué registros el cambio del total fue cero?",
+      "options": [
+        "Entre el segundo y el tercero.",
+        "Entre el tercero y el cuarto.",
+        "Entre el primero y el segundo."
+      ],
+      "correct": 0,
+      "explanation": "Los registros segundo y tercero son ambos 12. En los otros dos intervalos el total baja tres."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "El lunes hay 18 hojas, el martes 14 y el miércoles 14. ¿En cuántas hojas disminuyó el total del lunes al miércoles?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Compara el primer registro con el último.",
+        "explanation": "El descenso total es 18 − 14 = 4. El segundo intervalo no añade otra disminución."
+      },
+      {
+        "type": "choice",
+        "hint": "Distingue lo que se contó de lo que pudo ocurrir mientras nadie contaba.",
+        "q": "Dos registros seguidos de una caja indican diez fichas. ¿Qué se sabe con certeza?",
+        "options": [
+          "El siguiente registro también tendrá diez.",
+          "La cantidad registrada en ambos momentos fue la misma.",
+          "Nadie movió ninguna ficha entre los registros."
+        ],
+        "correct": 1,
+        "explanation": "Los dos registros muestran el mismo total. Los movimientos entre ellos y el registro futuro requieren más información."
+      }
+    ],
+    "diagram": {
+      "title": "Ovillos en la caja",
+      "items": [
+        {
+          "label": "Lunes",
+          "detail": "8 ovillos"
+        },
+        {
+          "label": "Martes",
+          "detail": "6, bajó en 2"
+        },
+        {
+          "label": "Miércoles",
+          "detail": "6, sin cambio en el total"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "GeoGebra · Matemáticas interactivas",
+        "url": "https://www.geogebra.org/math?lang=es"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 3.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      }
+    ],
+    "icono": "📉",
+    "iconos": [
+      "🗓️",
+      "⬇️",
+      "⏸️"
+    ],
+    "fig": "barsv 8 6 6 Lunes Martes Miércoles"
+  }
+]

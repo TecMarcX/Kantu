@@ -1,0 +1,1608 @@
+[
+  {
+    "id": "g01psh01",
+    "grade": 1,
+    "subject": "Personal Social",
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Huellas de mi historia",
+    "title": "Dos voces para un recuerdo",
+    "intro": "Si dos personas te cuentan el mismo día, cada una puede recordar un detalle distinto. Escuchar ambas voces ayuda a completar la historia.",
+    "sections": [
+      {
+        "title": "Lo que alguien vivió",
+        "text": "Un testimonio es lo que cuenta una persona sobre algo que vio, escuchó o vivió. Para conocer una experiencia, haz una pregunta sencilla como «¿Qué recuerdas de ese día?»."
+      },
+      {
+        "title": "Detalles que se juntan",
+        "text": "Compara qué recuerdan las dos personas. Una puede contar dónde estaban y otra qué hicieron allí. Si los recuerdos no coinciden, pregunta por otra pista sin decidir a la fuerza."
+      }
+    ],
+    "problem": "La abuela de Luz recuerda «En tu primer día de clase llevaste una mochila verde». Su tío dice «Ese día saludaste a tu maestra con una sonrisa». ¿Qué sabemos al juntar las dos voces?",
+    "steps": [
+      "Identifica el hecho compartido. Ambos hablan del primer día de clase de Luz.",
+      "Guarda el dato de la abuela sobre la mochila.",
+      "Añade lo que observó el tío sobre el saludo."
+    ],
+    "answer": "Según esos recuerdos, Luz llevó una mochila verde y saludó sonriendo a su maestra el primer día de clase.",
+    "research": "Pregunta a dos personas de confianza por un momento alegre que compartieron. Dibuja algo que ambas recuerden y un detalle que solo una haya contado. También puedes usar personajes de un cuento.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 1.º de primaria. Da dos testimonios cortos de un mismo primer día de escuela. Pide encontrar un dato común y otro que aporte solo una persona. Usa personajes inventados. Evita pedir datos personales o fotos. Espera su respuesta antes de darle pistas.",
+    "quiz": {
+      "q": "¿Quién da un testimonio sobre una actuación del aula?",
+      "options": [
+        "Quien inventa una actuación futura.",
+        "Quien escoge un disfraz sin conocer el hecho.",
+        "Quien cuenta lo que vio al asistir."
+      ],
+      "correct": 2,
+      "explanation": "Una persona que asistió puede contar lo que vio y oyó."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Elige «dos» o «una». Si escucho a Rita y a José, tengo ___ voces.",
+        "answers": [
+          "dos"
+        ],
+        "hint": "Cuenta a las personas que hablan.",
+        "explanation": "Rita aporta una voz y José aporta otra."
+      },
+      {
+        "q": "Un familiar recuerda la música y otro el baile de la misma fiesta. ¿Qué haces?",
+        "options": [
+          "Borro el recuerdo de la música.",
+          "Junto ambos detalles.",
+          "Digo que nadie estuvo allí."
+        ],
+        "correct": 1,
+        "explanation": "Una fiesta puede tener música y baile. Cada voz añade una parte.",
+        "type": "choice",
+        "hint": "Piensa si ambas cosas pudieron ocurrir."
+      }
+    ],
+    "diagram": {
+      "title": "Un día de clase",
+      "items": [
+        {
+          "label": "Abuela",
+          "detail": "Mochila verde."
+        },
+        {
+          "label": "Tío",
+          "detail": "Saludo con sonrisa."
+        },
+        {
+          "label": "Junto",
+          "detail": "El primer día de Luz."
+        }
+      ]
+    },
+    "iconos": [
+      "👵",
+      "🧑",
+      "🎤"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      },
+      {
+        "name": "Archivo General de la Nación · Archivos y memoria del Perú",
+        "url": "https://www.gob.pe/agn"
+      }
+    ]
+  },
+  {
+    "id": "g01psh02",
+    "grade": 1,
+    "subject": "Personal Social",
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Huellas de mi historia",
+    "title": "Lo que cuenta una fotografía",
+    "intro": "Una foto conserva una parte de un momento. Mirarla con atención permite separar los detalles que aparecen de las cosas que todavía necesitamos averiguar.",
+    "sections": [
+      {
+        "title": "Lo que está a la vista",
+        "text": "Imagina una foto donde dos personas sonríen junto a una torta. Puedes describir la torta y las sonrisas. Hay detalles que quedan fuera de la imagen, como quién tomó la foto."
+      },
+      {
+        "title": "Lo que queda por preguntar",
+        "text": "Una fecha al dorso o el relato de alguien que estuvo allí pueden dar más información. Si la imagen no indica un lugar ni una fecha, puedes decir «Todavía no lo sé»."
+      }
+    ],
+    "problem": "En una foto sin fecha se ve a una niña junto a una torta con velas. Leo dice que la fiesta fue un domingo. ¿Cómo podría comprobarlo?",
+    "steps": [
+      "Describe la pista visible. Aparecen una niña, una torta y velas.",
+      "Busca una fecha, un calendario o un mensaje que indique el día. En esta foto faltan.",
+      "Pregunta a alguien que estuvo allí o busca una invitación de la misma fiesta con el día anotado."
+    ],
+    "answer": "La foto sola no permite saber si fue domingo. Una invitación de esa fiesta o un testimonio puede aportar el dato.",
+    "research": "Con permiso, observen una foto familiar sin enviarla a nadie. También sirve un dibujo inventado. Di dos cosas visibles y una pregunta que la imagen deje abierta.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 1.º de primaria. Describe una fotografía ficticia de una celebración en Perú sin fecha visible. Pide separar lo que se observa de lo que habría que preguntar a alguien presente. Usa personajes inventados. Evita pedir datos personales o fotos. Espera su respuesta antes de darle pistas.",
+    "quiz": {
+      "q": "Una foto muestra una pelota sobre el pasto. ¿Qué puedes afirmar directamente?",
+      "options": [
+        "El partido terminó empatado.",
+        "Hay una pelota sobre el pasto.",
+        "La foto se tomó un martes."
+      ],
+      "correct": 1,
+      "explanation": "La ubicación de la pelota aparece en la imagen. El día y el marcador requieren otras pistas."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Elige «fecha» o «color». Para saber en qué día se tomó una foto busco la ___.",
+        "answers": [
+          "fecha"
+        ],
+        "hint": "Busca un dato del calendario.",
+        "explanation": "La fecha ubica el momento de la fotografía."
+      },
+      {
+        "q": "¿Qué pregunta puede aclarar quién hizo una foto familiar?",
+        "options": [
+          "¿Cuántas ventanas veo?",
+          "¿Cuál es mi fruta preferida?",
+          "¿Quién tomó esta foto?"
+        ],
+        "correct": 2,
+        "explanation": "Preguntar por quien tomó la foto puede identificar a la persona detrás de la cámara.",
+        "type": "choice",
+        "hint": "Buscas a quien usó la cámara."
+      }
+    ],
+    "diagram": {
+      "title": "Una foto sin fecha",
+      "items": [
+        {
+          "label": "Observo",
+          "detail": "Una niña en la foto."
+        },
+        {
+          "label": "Veo",
+          "detail": "Una torta con velas."
+        },
+        {
+          "label": "Pregunto",
+          "detail": "¿Qué día fue?"
+        }
+      ]
+    },
+    "iconos": [
+      "📷",
+      "🎂",
+      "❓"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      },
+      {
+        "name": "Archivo General de la Nación · Archivos y memoria del Perú",
+        "url": "https://www.gob.pe/agn"
+      },
+      {
+        "name": "Biblioteca Nacional del Perú · BNP Digital",
+        "url": "https://bibliotecadigital.bnp.gob.pe/"
+      }
+    ]
+  },
+  {
+    "id": "g01psh03",
+    "grade": 1,
+    "subject": "Personal Social",
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Huellas de mi historia",
+    "title": "Un objeto guarda una historia",
+    "intro": "Un objeto que ya se dejó de usar puede dar pistas sobre la vida cotidiana de otra época. Su forma y los recuerdos de quienes lo usaron se complementan.",
+    "sections": [
+      {
+        "title": "Busca señales de uso",
+        "text": "Una radio antigua puede tener una perilla para elegir la estación y una rejilla por donde sale el sonido. Su aspecto permite hacer preguntas sobre la manera de escuchar noticias."
+      },
+      {
+        "title": "Pregunta por las personas",
+        "text": "Una radio guardada no te dice quién se reunía a escucharla. Una persona que usó la radio puede explicar qué escuchaban y en qué momento del día."
+      }
+    ],
+    "problem": "Rita ve una radio antigua a pilas en un estante. Su abuelo cuenta «Escuchábamos las noticias del valle al desayunar». ¿Qué pista aporta el abuelo que no aparece en la radio?",
+    "steps": [
+      "Identifica el objeto del relato. Es una radio.",
+      "La radio permite saber que servía para escuchar sonidos.",
+      "El abuelo añade qué escuchaban y a qué hora del día, al desayunar."
+    ],
+    "answer": "El abuelo recuerda que escuchaban noticias del valle durante el desayuno. Esos datos ayudan a conocer una costumbre de su hogar.",
+    "research": "Con un adulto, mira un objeto antiguo sin encenderlo ni abrirlo. Pregunta para qué servía y dibuja una escena de su uso. Puedes elegir un objeto de un museo virtual.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 1.º de primaria. Presenta un objeto antiguo como una radio a pilas y un testimonio corto de quien la usaba. Pide distinguir las pistas del objeto y las del relato. Usa personajes inventados. Evita pedir datos personales o fotos. Espera su respuesta antes de darle pistas.",
+    "quiz": {
+      "q": "¿Quién puede contar para qué usaba una radio antigua en su casa?",
+      "options": [
+        "Una persona que la usó.",
+        "Quien nunca oyó hablar de ella.",
+        "Un dibujo de una radio sin palabras."
+      ],
+      "correct": 0,
+      "explanation": "Alguien que la utilizó puede recordar situaciones concretas de uso."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Elige «radio» o «silla». En el relato escuchaban las noticias por la ___.",
+        "answers": [
+          "radio"
+        ],
+        "hint": "Busca el aparato que produce sonido.",
+        "explanation": "La radio permite escuchar voces, música y noticias."
+      },
+      {
+        "q": "¿Qué pregunta investiga una costumbre del hogar?",
+        "options": [
+          "¿Cuántos dedos tengo?",
+          "¿Cuánto falta para mañana?",
+          "¿En qué momento escuchaban la radio?"
+        ],
+        "correct": 2,
+        "explanation": "Preguntar cuándo usaban la radio ayuda a conocer cómo organizaban su día.",
+        "type": "choice",
+        "hint": "Busca una acción que se repetía."
+      }
+    ],
+    "diagram": {
+      "title": "La radio de casa",
+      "items": [
+        {
+          "label": "Objeto",
+          "detail": "Radio del estante."
+        },
+        {
+          "label": "Pista",
+          "detail": "Funcionaba con pilas."
+        },
+        {
+          "label": "Recuerdo",
+          "detail": "Noticias al desayunar."
+        }
+      ]
+    },
+    "iconos": [
+      "📻",
+      "🔋",
+      "👂"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      },
+      {
+        "name": "Ministerio de Cultura · Museos en Línea",
+        "url": "https://museos.cultura.pe/"
+      }
+    ]
+  },
+  {
+    "id": "g01psh04",
+    "grade": 1,
+    "subject": "Personal Social",
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Huellas de mi historia",
+    "title": "Crecí y aprendí algo nuevo",
+    "intro": "Hay cambios que se notan en lo que ya puedes hacer. Una historia personal también cuenta quién te acompañó y qué te ayudó a aprender.",
+    "sections": [
+      {
+        "title": "Reconozco un cambio",
+        "text": "Piensa en una tarea cotidiana. Tal vez antes necesitabas ayuda para guardar los colores y hoy puedes hacerlo con menos apoyo. Cada persona aprende a su propio ritmo."
+      },
+      {
+        "title": "Busco una razón",
+        "text": "Para explicar el cambio, recuerda una pista sobre cómo aprendiste. Practicar, observar a otra persona o encontrar una forma distinta de hacer la tarea pueden ayudar."
+      }
+    ],
+    "problem": "Cuando Isa era más pequeña pedía ayuda para atar sus pasadores. Su tía le enseñó con dos lazos y practicaron juntas. Ahora Isa los ata sola. ¿Qué cambió y qué la ayudó?",
+    "steps": [
+      "Ubica la tarea. Isa quería atar sus pasadores.",
+      "Compara la ayuda que necesitaba con lo que hace en el presente.",
+      "Recupera dos pistas sobre el aprendizaje. La tía mostró los lazos y las dos practicaron."
+    ],
+    "answer": "Isa aprendió a atar sus pasadores. El ejemplo de su tía y la práctica la ayudaron a hacerlo por sí misma.",
+    "research": "Dibuja una habilidad que hayas aprendido con otras personas o con un apoyo. Cuenta cómo era al empezar y qué te ayudó. Puedes usar una historia inventada.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 1.º de primaria. Plantea un aprendizaje cotidiano con una dificultad inicial, un apoyo y un cambio observado. Invita a explicar el cambio respetando los distintos ritmos de aprendizaje. Usa personajes inventados. Evita pedir datos personales o fotos. Espera su respuesta antes de darle pistas.",
+    "quiz": {
+      "q": "¿Qué dato explica cómo aprendió Isa?",
+      "options": [
+        "Los zapatos eran azules.",
+        "El suelo tenía baldosas.",
+        "Practicó con su tía."
+      ],
+      "correct": 2,
+      "explanation": "Practicar los lazos con alguien que sabía hacerlos la ayudó a aprender."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Completa con «práctica» o «ventana». Repetir una tarea para aprender es una forma de ___.",
+        "answers": [
+          "práctica",
+          "practica"
+        ],
+        "hint": "Lo intentas varias veces.",
+        "explanation": "La práctica ayuda a conocer mejor los pasos."
+      },
+      {
+        "q": "¿Qué frase muestra un cambio en una habilidad?",
+        "options": [
+          "Antes me ayudaban a abrocharme y hoy puedo hacerlo.",
+          "Mi chompa tiene botones.",
+          "Tengo una chompa verde."
+        ],
+        "correct": 0,
+        "explanation": "Compara cómo se hacía la misma tarea en dos momentos.",
+        "type": "choice",
+        "hint": "Busca algo que se aprendió a hacer."
+      }
+    ],
+    "diagram": {
+      "title": "Atar los pasadores",
+      "items": [
+        {
+          "label": "Al principio",
+          "detail": "Pedía ayuda."
+        },
+        {
+          "label": "Aprendí",
+          "detail": "Practiqué dos lazos."
+        },
+        {
+          "label": "Hoy",
+          "detail": "Puedo atarlos."
+        }
+      ]
+    },
+    "iconos": [
+      "👟",
+      "👐",
+      "🎀"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      },
+      {
+        "name": "Archivo General de la Nación · Archivos y memoria del Perú",
+        "url": "https://www.gob.pe/agn"
+      }
+    ]
+  },
+  {
+    "id": "g01psh05",
+    "grade": 1,
+    "subject": "Personal Social",
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Huellas de mi historia",
+    "title": "La memoria de una receta",
+    "intro": "Algunas familias conservan una receta y la adaptan con el tiempo. Escuchar cómo la preparan dos generaciones ayuda a conocer qué cambió y qué se conserva.",
+    "sections": [
+      {
+        "title": "Una costumbre compartida",
+        "text": "Una persona puede aprender una receta de alguien mayor y luego enseñarla a otra. A veces se mantiene el ingrediente principal o el día en que se comparte el plato."
+      },
+      {
+        "title": "Una nueva manera de hacerla",
+        "text": "Una familia puede usar una herramienta distinta o cambiar un ingrediente por otro que encuentra más cerca. Pregunta el motivo del cambio y evita suponer que en todas las casas ocurre lo mismo."
+      }
+    ],
+    "problem": "En una familia de Cusco, la abuela recuerda que desgranaban el choclo a mano para la sopa del domingo. Su hija cuenta que ahora compran choclo desgranado para ahorrar tiempo. ¿Qué se conserva?",
+    "steps": [
+      "Reconoce el plato y el día que comparten ambos relatos.",
+      "Compara cómo llega el choclo a la cocina. Antes lo desgranaban y ahora lo compran listo.",
+      "Identifica el motivo mencionado por la hija. Quieren ahorrar tiempo."
+    ],
+    "answer": "Se conserva la sopa con choclo del domingo. Cambió la manera de conseguir los granos para ahorrar tiempo.",
+    "research": "Pregunta a dos personas por una comida que recuerden. Sin cocinar, dibuja un ingrediente que conserven y una cosa que haya cambiado. Si sus platos son distintos, describe esa diferencia.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 1.º de primaria. Crea dos relatos ficticios sobre una comida familiar peruana transmitida entre generaciones. Pide localizar una costumbre que continúa y la razón de un cambio. No propongas cocinar. Usa personajes inventados. Evita pedir datos personales o fotos. Espera su respuesta antes de darle pistas.",
+    "quiz": {
+      "q": "Una familia sigue comiendo sopa de choclo los domingos. ¿Qué se conserva?",
+      "options": [
+        "La costumbre de compartir esa sopa el domingo.",
+        "La obligación de usar la misma olla.",
+        "La edad de las personas."
+      ],
+      "correct": 0,
+      "explanation": "Se repite el plato en el mismo día de la semana aunque puedan cambiar otros detalles."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Elige «tiempo» o «ruido». Según la hija, compran el choclo desgranado para ahorrar ___.",
+        "answers": [
+          "tiempo"
+        ],
+        "hint": "Recuerda la razón que contó.",
+        "explanation": "Ya no necesitan separar los granos uno por uno en casa."
+      },
+      {
+        "q": "¿Cómo puedes comprobar por qué cambió una receta?",
+        "options": [
+          "Adivino por el color del plato.",
+          "Pregunto a quienes la preparaban.",
+          "Imagino que todas las familias comen igual."
+        ],
+        "correct": 1,
+        "explanation": "Quienes prepararon la receta pueden contar sus propios motivos.",
+        "type": "choice",
+        "hint": "Busca una voz que conozca la historia."
+      }
+    ],
+    "diagram": {
+      "title": "Sopa de domingo",
+      "items": [
+        {
+          "label": "Ingrediente",
+          "detail": "Choclo en granos."
+        },
+        {
+          "label": "Plato",
+          "detail": "Sopa de choclo."
+        },
+        {
+          "label": "Costumbre",
+          "detail": "Domingo en familia."
+        }
+      ]
+    },
+    "iconos": [
+      "🌽",
+      "🥣",
+      "👪"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      },
+      {
+        "name": "Archivo General de la Nación · Archivos y memoria del Perú",
+        "url": "https://www.gob.pe/agn"
+      }
+    ]
+  },
+  {
+    "id": "g01psh06",
+    "grade": 1,
+    "subject": "Personal Social",
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Tiempo y memoria del barrio",
+    "title": "Un calendario de la escuela",
+    "intro": "Un calendario permite recuperar el día en que ocurrió una actividad. Puedes marcar una fecha con un dibujo y volver a ella para contar lo que pasó.",
+    "sections": [
+      {
+        "title": "Día y mes",
+        "text": "Cada mes tiene casillas con números que indican los días. Para contar cuándo ocurrió algo, busca el número y el nombre del mes. El día 5 de mayo y el 5 de junio son fechas distintas."
+      },
+      {
+        "title": "Un día de referencia",
+        "text": "Si señalas el día de hoy, la casilla del día anterior indica ayer y la del siguiente indica mañana. Esas palabras van cambiando a medida que pasan los días."
+      }
+    ],
+    "problem": "En el calendario del aula la feria fue el 8 de junio. Hoy es 9 de junio. ¿Qué día fue la feria si contamos desde hoy? ¿Qué fecha será mañana?",
+    "steps": [
+      "Localiza el día 9 de junio como el día de hoy.",
+      "Retrocede un día hasta el 8. Ese día fue la feria.",
+      "Avanza un día desde el 9. Llegas al 10 de junio."
+    ],
+    "answer": "La feria fue ayer, 8 de junio. Mañana será 10 de junio.",
+    "research": "Dibuja tres casillas de días seguidos y marca en la del medio una actividad del aula. Imagina que estás en la última casilla y cuenta cuándo hiciste la actividad.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 1.º de primaria. Presenta tres días seguidos del mismo mes con una feria ficticia en el primero. Cambia el día que se toma como hoy y pide explicar cuándo fue la feria. Usa personajes inventados. Evita pedir datos personales o fotos. Espera su respuesta antes de darle pistas.",
+    "quiz": {
+      "q": "Si hoy es 12 de abril, ¿qué fecha fue ayer?",
+      "options": [
+        "13 de abril",
+        "11 de abril",
+        "12 de mayo"
+      ],
+      "correct": 1,
+      "explanation": "Ayer es el día inmediatamente anterior. Al retroceder desde el 12 llegas al 11."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Elige «ayer» o «mañana». Si hoy es 6 de mayo, el 7 de mayo será ___.",
+        "answers": [
+          "mañana"
+        ],
+        "hint": "Avanza un día desde el 6.",
+        "explanation": "El día que sigue a hoy se llama mañana."
+      },
+      {
+        "q": "¿Qué dato distingue el 4 de marzo del 4 de abril?",
+        "options": [
+          "El número de día",
+          "La cantidad de dibujos",
+          "El mes"
+        ],
+        "correct": 2,
+        "explanation": "Ambas fechas tienen el número 4. Los meses son diferentes.",
+        "type": "choice",
+        "hint": "Escucha la palabra que cambia."
+      }
+    ],
+    "diagram": {
+      "title": "La feria del aula",
+      "items": [
+        {
+          "label": "Hoy",
+          "detail": "9 de junio."
+        },
+        {
+          "label": "Marco",
+          "detail": "Busco el día 8."
+        },
+        {
+          "label": "Feria",
+          "detail": "Fue ayer."
+        }
+      ]
+    },
+    "iconos": [
+      "📅",
+      "🖍️",
+      "🎪"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      },
+      {
+        "name": "Archivo General de la Nación · Archivos y memoria del Perú",
+        "url": "https://www.gob.pe/agn"
+      }
+    ]
+  },
+  {
+    "id": "g01psh07",
+    "grade": 1,
+    "subject": "Personal Social",
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Tiempo y memoria del barrio",
+    "title": "Lo que duró una actividad",
+    "intro": "Algunas cosas se hacen en un momento y otras toman muchos días. Para comparar su duración, pregunta cuándo empezó y cuándo terminó cada actividad.",
+    "sections": [
+      {
+        "title": "Un rato o varios días",
+        "text": "Un aplauso puede durar muy poco. Pintar un mural entre toda la clase puede ocupar varias jornadas. El comienzo y el final nos ayudan a calcular cuánto duró cada cosa."
+      },
+      {
+        "title": "Días de trabajo",
+        "text": "Si trabajamos el lunes, el martes y el miércoles, contamos tres días de trabajo. Conviene marcar los días en que realmente se hizo la actividad, sobre todo cuando hubo descansos."
+      }
+    ],
+    "problem": "En una escuela de Huancayo, la clase pintó un mural el lunes, martes y miércoles. El jueves todos aplaudieron al verlo terminado. ¿Qué duró más, pintar el mural o el aplauso breve?",
+    "steps": [
+      "Nombra los días en que pintaron. Son lunes, martes y miércoles.",
+      "Cuenta cada día de pintura una vez. Fueron tres días de trabajo.",
+      "Compara esas jornadas con el aplauso breve que dieron el jueves."
+    ],
+    "answer": "La pintura duró más. Trabajaron en ella tres días y aplaudieron solo un momento.",
+    "research": "Dibuja una actividad del colegio que dure un rato y otra que tome varios días. Pregunta a dos personas cómo recuerdan el comienzo y el final de una de ellas.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 1.º de primaria. Presenta dos actividades escolares de distinta duración, una muy corta y otra que tomó varias jornadas. Pide comparar y justificar usando las pistas del relato. Usa personajes inventados. Evita pedir datos personales o fotos. Espera su respuesta antes de darle pistas.",
+    "quiz": {
+      "q": "¿Qué actividad del relato ocupó tres días de trabajo?",
+      "options": [
+        "Aplaudir al final",
+        "Pintar el mural",
+        "Mirar el reloj"
+      ],
+      "correct": 1,
+      "explanation": "Los tres días de pintura fueron lunes, martes y miércoles."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Completa con «poco» o «mucho». Frente a tres días de pintura, un aplauso breve dura ___ tiempo.",
+        "answers": [
+          "poco"
+        ],
+        "hint": "Un aplauso breve termina pronto.",
+        "explanation": "La duración del aplauso es mucho menor."
+      },
+      {
+        "q": "Una clase ensayó el lunes y el viernes. Descansó los demás días. ¿Cuántos días ensayó?",
+        "options": [
+          "Dos",
+          "Cinco",
+          "Siete"
+        ],
+        "correct": 0,
+        "explanation": "Se cuentan solo los días que tuvieron ensayo, el lunes y el viernes.",
+        "type": "choice",
+        "hint": "Señala las dos jornadas mencionadas."
+      }
+    ],
+    "diagram": {
+      "title": "El mural de la clase",
+      "items": [
+        {
+          "label": "Actividad",
+          "detail": "Pintar juntos."
+        },
+        {
+          "label": "Un rato",
+          "detail": "Aplaudir al final."
+        },
+        {
+          "label": "Varios días",
+          "detail": "Tres días de pintura."
+        }
+      ]
+    },
+    "iconos": [
+      "🎨",
+      "🕐",
+      "🗓️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      },
+      {
+        "name": "Biblioteca Nacional del Perú · BNP Digital",
+        "url": "https://bibliotecadigital.bnp.gob.pe/"
+      }
+    ]
+  },
+  {
+    "id": "g01psh08",
+    "grade": 1,
+    "subject": "Personal Social",
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Tiempo y memoria del barrio",
+    "title": "Cambios en el camino a la escuela",
+    "intro": "Un mismo camino puede cambiar con los años. Para saber qué pasó, compara relatos o imágenes del mismo lugar y busca una explicación del cambio.",
+    "sections": [
+      {
+        "title": "Reconozco el lugar",
+        "text": "Una esquina, un árbol grande o la puerta de una escuela pueden ayudar a reconocer un sitio en dos imágenes distintas. Observa qué sigue en su lugar y qué apareció con el tiempo."
+      },
+      {
+        "title": "Pregunto por el motivo",
+        "text": "Ver una vereda nueva indica un cambio. Para conocer la razón de la obra, pregunta a personas que lo recuerden o revisa un aviso de la comunidad. Distingue sus palabras de tus propias ideas."
+      }
+    ],
+    "problem": "En dos dibujos fechados de la entrada de una escuela aparece el mismo árbol. En el más antiguo hay tierra y en el reciente hay una vereda. Una vecina cuenta que se hizo para caminar sin pisar barro cuando llovía. ¿Qué cambió y por qué?",
+    "steps": [
+      "Ubica el árbol y la puerta en las dos escenas para reconocer el lugar.",
+      "Compara el suelo. Donde había tierra ahora se ve una vereda.",
+      "Recupera el motivo que contó la vecina. La gente quería caminar sin pisar barro."
+    ],
+    "answer": "Apareció una vereda junto al árbol. Según la vecina, la construyeron para evitar el barro de los días de lluvia.",
+    "research": "Con una persona adulta, elige un lugar público conocido y pregunta qué ha cambiado allí. Haz dos dibujos sin señalar tu casa ni datos de tu ruta personal.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 1.º de primaria. Inventa dos vistas de una misma entrada de escuela en el Perú. Mantén un elemento y cambia otro. Ofrece un testimonio sobre la razón y pide separar las pistas. Usa personajes inventados. Evita pedir datos personales o fotos. Espera su respuesta antes de darle pistas.",
+    "quiz": {
+      "q": "¿Qué se conserva en los dos dibujos de la entrada?",
+      "options": [
+        "La vereda nueva",
+        "El camino de tierra sin cambios",
+        "El mismo árbol"
+      ],
+      "correct": 2,
+      "explanation": "El árbol aparece en ambas vistas y permite reconocer el lugar."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Elige «vereda» o «laguna». Para caminar sin pisar barro construyeron una ___.",
+        "answers": [
+          "vereda"
+        ],
+        "hint": "Es una parte del camino para peatones.",
+        "explanation": "Según el relato, la vereda facilita el paso en días de lluvia."
+      },
+      {
+        "q": "¿De dónde conocemos el motivo de la obra en esta historia?",
+        "options": [
+          "Del color de la puerta",
+          "Del relato de la vecina",
+          "Del tamaño de las hojas"
+        ],
+        "correct": 1,
+        "explanation": "Los dibujos muestran un cambio. La vecina explica por qué se hizo.",
+        "type": "choice",
+        "hint": "Recuerda quién mencionó la lluvia."
+      }
+    ],
+    "diagram": {
+      "title": "El camino del barrio",
+      "items": [
+        {
+          "label": "Problema",
+          "detail": "Barro con la lluvia."
+        },
+        {
+          "label": "Cambio",
+          "detail": "Una vereda nueva."
+        },
+        {
+          "label": "Lugar",
+          "detail": "Cerca de la escuela."
+        }
+      ]
+    },
+    "iconos": [
+      "🌧️",
+      "🛤️",
+      "🏫"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      },
+      {
+        "name": "Archivo General de la Nación · Archivos y memoria del Perú",
+        "url": "https://www.gob.pe/agn"
+      },
+      {
+        "name": "Ministerio de Cultura · Museos en Línea",
+        "url": "https://museos.cultura.pe/"
+      }
+    ]
+  },
+  {
+    "id": "g01psh09",
+    "grade": 1,
+    "subject": "Personal Social",
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Tiempo y memoria del barrio",
+    "title": "Armamos un museo del aula",
+    "intro": "Un museo reúne y cuida objetos que ayudan a contar historias. En el aula se puede preparar una muestra de dibujos sobre cómo era la escuela en otros años.",
+    "sections": [
+      {
+        "title": "Elijo una pista",
+        "text": "Un cuaderno antiguo, una foto autorizada o el dibujo de un objeto pueden aportar información. Pregunta quién lo utilizó y para qué servía. Si desconoces la fecha, deja esa pregunta abierta."
+      },
+      {
+        "title": "Una tarjeta para visitar",
+        "text": "Junto a cada dibujo coloca un aviso corto. Di qué representa, para qué se usaba y quién contó la historia. Una copia dibujada permite compartir el recuerdo sin mover el objeto original."
+      }
+    ],
+    "problem": "Para el museo, Elena dibuja una campana. Un antiguo profesor contó que la hacían sonar para anunciar el recreo. No recuerda el año. ¿Qué puede poner en la tarjeta?",
+    "steps": [
+      "Nombra lo que se ve en el dibujo. Es una campana escolar.",
+      "Añade su uso según el profesor. Anunciaba el recreo.",
+      "Aclara de dónde procede el dato y deja la fecha como desconocida."
+    ],
+    "answer": "«Campana escolar. Anunciaba el recreo, según un antiguo profesor. Año por averiguar».",
+    "research": "Con un adulto, explora un museo virtual del Ministerio de Cultura. Escoge una pieza, dibújala y explica un dato de su descripción. Señala una pregunta que te quede.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 1.º de primaria. Ayuda a crear una tarjeta de museo escolar sobre una campana antigua. Distingue un dato del testimonio y una fecha desconocida. Invita a presentar la tarjeta en voz alta. Usa personajes inventados. Evita pedir datos personales o fotos. Espera su respuesta antes de darle pistas.",
+    "quiz": {
+      "q": "¿Qué información ayuda a entender para qué servía la campana?",
+      "options": [
+        "Anunciaba el recreo.",
+        "El dibujo tiene un borde azul.",
+        "El papel es pequeño."
+      ],
+      "correct": 0,
+      "explanation": "El uso de la campana era avisar a la escuela que empezaba el recreo."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Elige «museo» o «mercado». Un lugar que conserva y muestra objetos de la historia es un ___.",
+        "answers": [
+          "museo"
+        ],
+        "hint": "Tiene piezas y avisos que explican su historia.",
+        "explanation": "Los museos conservan objetos y comunican lo que se conoce sobre ellos."
+      },
+      {
+        "q": "¿Qué haces si no conoces el año de una pieza?",
+        "options": [
+          "Pongo el año que más me gusta.",
+          "Indico que falta averiguarlo.",
+          "Copio la fecha de cualquier otra pieza."
+        ],
+        "correct": 1,
+        "explanation": "Dejar la pregunta abierta permite buscar una pista real.",
+        "type": "choice",
+        "hint": "Una fecha necesita una fuente."
+      }
+    ],
+    "diagram": {
+      "title": "Una pieza del aula",
+      "items": [
+        {
+          "label": "Lugar",
+          "detail": "Nuestra escuela."
+        },
+        {
+          "label": "Tarjeta",
+          "detail": "Campana del recreo."
+        },
+        {
+          "label": "Muestra",
+          "detail": "Dibujo de la pieza."
+        }
+      ]
+    },
+    "iconos": [
+      "🏫",
+      "🏷️",
+      "🖼️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      },
+      {
+        "name": "Ministerio de Cultura · Museos en Línea",
+        "url": "https://museos.cultura.pe/"
+      },
+      {
+        "name": "Ministerio de Cultura · Visitas virtuales",
+        "url": "https://visitavirtual.cultura.pe/"
+      }
+    ]
+  },
+  {
+    "id": "g01psh10",
+    "grade": 1,
+    "subject": "Personal Social",
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Patrimonio y tradiciones del Perú",
+    "title": "Chan Chan y sus muros de tierra",
+    "intro": "En la provincia de Trujillo, en La Libertad, se conserva parte de Chan Chan. Fue una gran ciudad del pueblo chimú. Sus muros permiten conocer algo de la vida del pasado.",
+    "sections": [
+      {
+        "title": "La tierra como pista",
+        "text": "Las personas que construyeron Chan Chan usaron tierra para levantar muros. Una parte de sus paredes tiene figuras en relieve. Observar esos detalles ayuda a conocer los materiales y el trabajo de quienes vivieron allí."
+      },
+      {
+        "title": "Cuidar para aprender",
+        "text": "Un sitio antiguo es parte del patrimonio que compartimos. En una visita, sigue el recorrido permitido y observa los muros sin tocarlos. Puedes dibujar un detalle para recordarlo y dejar la pieza en su lugar."
+      }
+    ],
+    "problem": "En una visita imaginaria, Ana observa figuras en un muro de Chan Chan. Quiere mostrarlas al salón sin dañar el lugar. ¿Qué puede hacer y qué contaría?",
+    "steps": [
+      "Reconoce el lugar. Es una antigua ciudad del pueblo chimú en La Libertad.",
+      "Observa desde el camino permitido las formas que sobresalen de la pared.",
+      "Dibuja el detalle sin tocar el muro y cuenta que la construcción se hizo con tierra."
+    ],
+    "answer": "Ana puede llevar un dibujo al aula y explicar que observó figuras en un muro de tierra de Chan Chan.",
+    "research": "Con ayuda de un adulto, mira la ficha de Chan Chan del Ministerio de Cultura. Haz un dibujo de un detalle visible y di qué parte proviene de la imagen y cuál del texto.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 1.º de primaria. Describe una visita imaginaria a Chan Chan con un muro de tierra y un relieve. Pide explicar qué pistas deja el muro y cómo observarlo con respeto. Usa personajes inventados. Evita pedir datos personales o fotos. Espera su respuesta antes de darle pistas.",
+    "quiz": {
+      "q": "¿De qué material se levantaron los muros antiguos de Chan Chan?",
+      "options": [
+        "Plástico",
+        "Tierra",
+        "Vidrio moderno"
+      ],
+      "correct": 1,
+      "explanation": "La tierra fue un material de construcción de esta antigua ciudad chimú."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Completa con «Chimú» o «Lima». Chan Chan fue una ciudad del pueblo ___.",
+        "answers": [
+          "chimú",
+          "chimu"
+        ],
+        "hint": "Su nombre empieza con «chi».",
+        "explanation": "El pueblo chimú tuvo en Chan Chan una ciudad muy importante."
+      },
+      {
+        "q": "¿Qué acción ayuda a conservar un muro antiguo durante la visita?",
+        "options": [
+          "Observarlo desde el recorrido autorizado.",
+          "Escribir el nombre en el muro.",
+          "Llevarse un pedacito de tierra del muro."
+        ],
+        "correct": 0,
+        "explanation": "Seguir el recorrido sin tocar los muros protege las huellas del pasado.",
+        "type": "choice",
+        "hint": "Puedes dibujar lo que observas."
+      }
+    ],
+    "diagram": {
+      "title": "Una ciudad del pasado",
+      "items": [
+        {
+          "label": "Lugar",
+          "detail": "Chan Chan."
+        },
+        {
+          "label": "Material",
+          "detail": "Muros de tierra."
+        },
+        {
+          "label": "Cuidado",
+          "detail": "Observo sin tocar."
+        }
+      ]
+    },
+    "iconos": [
+      "🏛️",
+      "🧱",
+      "👀"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      },
+      {
+        "name": "Ministerio de Cultura · Zona Arqueológica Chan Chan",
+        "url": "https://patrimoniomundial.cultura.pe/sitiosdelpatrimoniomundial/zona-arqueol%C3%B3gica-chan-chan"
+      },
+      {
+        "name": "UNESCO · Zona arqueológica de Chan Chan",
+        "url": "https://whc.unesco.org/es/list/366"
+      }
+    ]
+  },
+  {
+    "id": "g01psh11",
+    "grade": 1,
+    "subject": "Personal Social",
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Patrimonio y tradiciones del Perú",
+    "title": "El kené y la memoria de un pueblo",
+    "intro": "El pueblo Shipibo-Konibo de la Amazonía peruana conserva un arte de diseños llamado kené. Sus líneas y formas pueden verse en telas, cerámicas y otros objetos.",
+    "sections": [
+      {
+        "title": "Una tradición viva",
+        "text": "En muchas familias, artistas con experiencia enseñan a otras personas a realizar los diseños. Aprender mirando, practicando y escuchando mantiene vivo ese conocimiento. Cada artista puede crear una obra propia."
+      },
+      {
+        "title": "Un nombre que importa",
+        "text": "El kené expresa una manera de comprender el mundo. En el Perú fue reconocido como Patrimonio Cultural de la Nación en 2008. Al contar su historia, nombra al pueblo y a la persona creadora cuando conozcas su nombre."
+      }
+    ],
+    "problem": "Una artista Shipibo-Konibo cuenta que aprendió el kené observando a su madre y que hoy comparte ese saber con su hija. ¿Cómo pasa el conocimiento entre las tres personas?",
+    "steps": [
+      "Ubica a la madre que enseñó a la artista.",
+      "La artista observó y practicó los diseños hasta aprender.",
+      "Ahora comparte lo aprendido con su hija. Reconoce el saber que continúa."
+    ],
+    "answer": "El conocimiento pasó de la madre a la artista y de la artista a su hija. Las tres participan en la historia de una tradición viva.",
+    "research": "Con una persona adulta, consulta la ficha del pueblo Shipibo-Konibo del Ministerio de Cultura. Busca la palabra kené y explica con tus palabras a qué se refiere. Reconoce su origen al compartirlo.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 1.º de primaria. Cuenta una historia ficticia de aprendizaje familiar del kené del pueblo Shipibo-Konibo. Pide identificar quién enseña y quién aprende. Evita inventar significados de diseños específicos. Usa personajes inventados. Evita pedir datos personales o fotos. Espera su respuesta antes de darle pistas.",
+    "quiz": {
+      "q": "¿Con qué pueblo se relaciona el arte del kené?",
+      "options": [
+        "Un grupo inventado de la escuela",
+        "Un equipo de fútbol",
+        "Shipibo-Konibo"
+      ],
+      "correct": 2,
+      "explanation": "El kené es un arte de diseños del pueblo Shipibo-Konibo de la Amazonía."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Completa con «kené» o «reloj». El arte de diseños de este relato se llama ___.",
+        "answers": [
+          "kené",
+          "kene"
+        ],
+        "hint": "Su nombre comienza con la letra k.",
+        "explanation": "La palabra kené nombra este arte de diseños."
+      },
+      {
+        "q": "¿Qué acción mantiene viva una tradición?",
+        "options": [
+          "Borrar el nombre de sus creadores.",
+          "Compartir el saber con quienes desean aprender.",
+          "Decir que nadie la practica hoy."
+        ],
+        "correct": 1,
+        "explanation": "Cuando se comparte y practica un saber, otras personas pueden continuarlo.",
+        "type": "choice",
+        "hint": "Recuerda a la artista y a su hija."
+      }
+    ],
+    "diagram": {
+      "title": "El arte del kené",
+      "items": [
+        {
+          "label": "Origen",
+          "detail": "Amazonía peruana."
+        },
+        {
+          "label": "En telas",
+          "detail": "Diseños con líneas."
+        },
+        {
+          "label": "En cerámica",
+          "detail": "Formas que se unen."
+        }
+      ]
+    },
+    "iconos": [
+      "🌿",
+      "🧵",
+      "🏺"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      },
+      {
+        "name": "Ministerio de Cultura · Pueblo Shipibo-Konibo y diseño kené",
+        "url": "https://bdpi.cultura.gob.pe/pueblos/shipibo-konibo"
+      }
+    ]
+  },
+  {
+    "id": "g01psh12",
+    "grade": 1,
+    "subject": "Personal Social",
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Patrimonio y tradiciones del Perú",
+    "title": "Tejidos de la isla de Taquile",
+    "intro": "En la isla de Taquile, en el lago Titicaca, muchas personas practican el arte textil. Los tejidos cuentan parte de la historia de esta comunidad de Puno.",
+    "sections": [
+      {
+        "title": "Una prenda y su historia",
+        "text": "Un chullo tejido abriga la cabeza. Para conocer su historia también podemos preguntar quién lo tejió, dónde aprendió esa persona y cómo se usa la prenda. Una sola mirada no responde todas las preguntas."
+      },
+      {
+        "title": "Aprender de otras personas",
+        "text": "Las personas que tejen pueden compartir técnicas y recuerdos con quienes vienen aprendiendo. Si dos prendas tienen colores diferentes, ambas pueden formar parte de una tradición. Conviene escuchar a sus creadores."
+      }
+    ],
+    "problem": "En una historia de Taquile, un tejedor muestra un chullo y dice «Aprendí a tejer con mi papá». ¿Qué sabemos por la prenda y qué conocemos por sus palabras?",
+    "steps": [
+      "Observa el chullo. Puedes reconocer una prenda tejida que cubre la cabeza.",
+      "Escucha la frase del tejedor. Nombra a la persona que le enseñó.",
+      "Une las pistas para explicar la historia de esa prenda."
+    ],
+    "answer": "El chullo permite observar el tejido. El relato indica que el tejedor aprendió de su papá.",
+    "research": "Elige una prenda que tengas permiso de observar. Pregunta cómo fue hecha o de dónde llegó. Compara la información visible con la que aporta una persona que conoce su historia.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 1.º de primaria. Presenta un chullo de Taquile y un testimonio ficticio de quien lo tejió. Pide diferenciar detalles visibles de datos que se conocen solo al escuchar el relato. Usa personajes inventados. Evita pedir datos personales o fotos. Espera su respuesta antes de darle pistas.",
+    "quiz": {
+      "q": "¿En qué lago se encuentra la isla de Taquile?",
+      "options": [
+        "Titicaca",
+        "Un estanque del aula",
+        "Un río de la costa"
+      ],
+      "correct": 0,
+      "explanation": "La isla está en el lago Titicaca, en Puno."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Elige «chullo» o «vaso». La prenda tejida que abriga la cabeza es un ___.",
+        "answers": [
+          "chullo"
+        ],
+        "hint": "Busca el nombre del gorro del relato.",
+        "explanation": "Un chullo es una prenda que cubre la cabeza y suele tener orejeras."
+      },
+      {
+        "q": "¿Qué pregunta permite conocer cómo se aprendió el tejido?",
+        "options": [
+          "¿Cuántas sillas hay aquí?",
+          "¿Qué hora es?",
+          "¿Quién te enseñó a tejer?"
+        ],
+        "correct": 2,
+        "explanation": "La respuesta puede mostrar cómo se comparte un saber entre personas.",
+        "type": "choice",
+        "hint": "Pregunta por la persona que enseñó."
+      }
+    ],
+    "diagram": {
+      "title": "Una prenda de Taquile",
+      "items": [
+        {
+          "label": "Lugar",
+          "detail": "Lago Titicaca."
+        },
+        {
+          "label": "Trabajo",
+          "detail": "Tejer con hilo."
+        },
+        {
+          "label": "Prenda",
+          "detail": "Un chullo."
+        }
+      ]
+    },
+    "iconos": [
+      "🌊",
+      "🧶",
+      "🧢"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      },
+      {
+        "name": "PROMPERÚ · Puno y la festividad de la Candelaria",
+        "url": "https://www.peru.travel/es/destinos/puno"
+      },
+      {
+        "name": "PUCP (2025) · Tradiciones en el arte de Taquile",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/RPUC_e7335153666ff1d9267009b443c7a480"
+      }
+    ]
+  },
+  {
+    "id": "g01psh13",
+    "grade": 1,
+    "subject": "Personal Social",
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Patrimonio y tradiciones del Perú",
+    "title": "Un pañuelo en la marinera norteña",
+    "intro": "La marinera norteña es una danza en pareja vinculada a lugares como La Libertad. En ella podemos observar pasos, gestos y pañuelos que se mueven con la música.",
+    "sections": [
+      {
+        "title": "Observar una danza",
+        "text": "Una foto muestra una posición de quienes bailan y algunos objetos que usan. Para conocer cómo se mueven los pañuelos, podemos mirar una presentación o escuchar a alguien que la presenció."
+      },
+      {
+        "title": "Lo que continúa",
+        "text": "Algunas personas conocen la danza en casa, en una academia o durante una celebración. Preguntar cómo la aprendieron permite descubrir la historia de esa práctica sin suponer que todas las familias la viven de la misma forma."
+      }
+    ],
+    "problem": "En Trujillo, Omar ve una foto de dos personas bailando con pañuelos. Su tía explica que los movían al compás de la música. ¿Qué dato añade el testimonio?",
+    "steps": [
+      "Observa qué se distingue en la imagen. Hay una pareja con pañuelos.",
+      "Una sola foto muestra un instante y no permite escuchar la música.",
+      "La tía recuerda el ritmo y cuenta cómo movían los pañuelos al bailar."
+    ],
+    "answer": "La foto permite reconocer los pañuelos. La tía añade que se movían al compás de la música.",
+    "research": "Pregunta a una persona de confianza si recuerda una danza de su localidad. Dibuja qué objeto o gesto menciona y anota quién le enseñó a bailar, si lo sabe.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 1.º de primaria. Describe una fotografía imaginaria de marinera norteña y una frase de una persona que asistió. Pide diferenciar lo que se puede ver de lo que se conoce por el relato. Usa personajes inventados. Evita pedir datos personales o fotos. Espera su respuesta antes de darle pistas.",
+    "quiz": {
+      "q": "¿Qué objeto aparece en las manos de la pareja del relato?",
+      "options": [
+        "Una lámpara",
+        "Una mochila",
+        "Un pañuelo"
+      ],
+      "correct": 2,
+      "explanation": "En el ejemplo de marinera norteña, la pareja mueve pañuelos con la música."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Completa con «pareja» o «caja». En la marinera norteña dos personas bailan en ___.",
+        "answers": [
+          "pareja"
+        ],
+        "hint": "Son dos personas que danzan juntas.",
+        "explanation": "Bailar en pareja significa que dos personas participan juntas en la danza."
+      },
+      {
+        "q": "¿Qué permite escuchar el ritmo de una presentación pasada?",
+        "options": [
+          "Una grabación con sonido.",
+          "Una foto sin sonido.",
+          "El color de un pañuelo."
+        ],
+        "correct": 0,
+        "explanation": "La grabación conserva sonidos que una foto fija por sí sola no reproduce.",
+        "type": "choice",
+        "hint": "Piensa qué fuente puedes oír."
+      }
+    ],
+    "diagram": {
+      "title": "Marinera norteña",
+      "items": [
+        {
+          "label": "Escucho",
+          "detail": "Música de la danza."
+        },
+        {
+          "label": "Observo",
+          "detail": "Bailan en pareja."
+        },
+        {
+          "label": "Gesto",
+          "detail": "Mueven el pañuelo."
+        }
+      ]
+    },
+    "iconos": [
+      "🎵",
+      "🕺",
+      "👋"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      },
+      {
+        "name": "UCV (2026) · Marinera norteña e identidad en La Libertad",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/UCVV_154b8765fc1ffffd611048d69227fdd7"
+      }
+    ]
+  },
+  {
+    "id": "g01psh14",
+    "grade": 1,
+    "subject": "Personal Social",
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Celebraciones y memoria",
+    "title": "La Candelaria en Puno",
+    "intro": "En Puno, la festividad de la Virgen de la Candelaria reúne a muchas personas en febrero. Algunas participan en actos religiosos, otras en danzas, música o preparativos.",
+    "sections": [
+      {
+        "title": "Voces de una celebración",
+        "text": "Una bailarina puede contar cómo se preparó para la danza. Una persona que observó la fiesta puede recordar los trajes y la música. Escuchar a ambas ayuda a saber qué pasó en distintos momentos."
+      },
+      {
+        "title": "Una memoria compartida",
+        "text": "Las familias y los grupos participantes conservan recuerdos de distintos años. Muchas personas aprenden los pasos, preparan trajes o ensayan con otras. Cada persona puede vivir la fiesta de forma diferente."
+      }
+    ],
+    "problem": "En dos relatos imaginarios de Puno, Julia cuenta «Ensayamos la danza muchas tardes». Daniel recuerda «Ese día vi los trajes y escuché los tambores». ¿Quién habla de los preparativos y quién cuenta lo que vio en la fiesta?",
+    "steps": [
+      "Escucha la palabra «ensayamos». Julia practicó los pasos para la presentación.",
+      "Daniel habla de lo que vio y oyó durante la fiesta.",
+      "Relaciona las dos voces. Los ensayos ayudan a preparar la presentación que después ve el público."
+    ],
+    "answer": "Julia cuenta los preparativos y Daniel recuerda el día de la fiesta. Sus voces ayudan a conocer dos momentos de la celebración.",
+    "research": "Con ayuda de alguien mayor, observa una imagen de la Candelaria en una fuente sobre Puno. Describe un detalle visible y prepara una pregunta para quien haya participado.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 1.º de primaria. Inventa los testimonios de una persona que preparó un traje y otra que asistió a la Candelaria en Puno. Pregunta qué aporta cada relato sin atribuir la misma experiencia a todo el Perú. Usa personajes inventados. Evita pedir datos personales o fotos. Espera su respuesta antes de darle pistas.",
+    "quiz": {
+      "q": "¿En qué lugar se desarrolla la celebración de este relato?",
+      "options": [
+        "Puno",
+        "Tacna",
+        "Piura"
+      ],
+      "correct": 0,
+      "explanation": "El relato trata de la festividad de la Virgen de la Candelaria en Puno."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Elige «ensayo» o «despedida». Practicar la danza antes de presentarla es un ___.",
+        "answers": [
+          "ensayo"
+        ],
+        "hint": "Los pasos se practican con anticipación.",
+        "explanation": "El ensayo permite preparar la presentación."
+      },
+      {
+        "q": "¿Qué detalle del relato de Daniel se conoce por el oído?",
+        "options": [
+          "El color del traje.",
+          "La forma de una máscara.",
+          "El sonido de los tambores."
+        ],
+        "correct": 2,
+        "explanation": "Los tambores producen un sonido que se puede escuchar durante la celebración.",
+        "type": "choice",
+        "hint": "Busca lo que se escucha."
+      }
+    ],
+    "diagram": {
+      "title": "La Candelaria",
+      "items": [
+        {
+          "label": "Lugar",
+          "detail": "Puno en febrero."
+        },
+        {
+          "label": "Fiesta",
+          "detail": "Trajes y danzas."
+        },
+        {
+          "label": "Música",
+          "detail": "Sonido de tambores."
+        }
+      ]
+    },
+    "iconos": [
+      "📍",
+      "🎭",
+      "🥁"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      },
+      {
+        "name": "PROMPERÚ · Puno y la festividad de la Candelaria",
+        "url": "https://www.peru.travel/es/destinos/puno"
+      },
+      {
+        "name": "PUCP (2026) · Danza e identidad en la Candelaria de Puno",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/PUCP_6213d19feed3cdf277105e01a5369b16"
+      }
+    ]
+  },
+  {
+    "id": "g01psh15",
+    "grade": 1,
+    "subject": "Personal Social",
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Celebraciones y memoria",
+    "title": "Inti Raymi, la Fiesta del Sol",
+    "intro": "En el Cusco se presenta el Inti Raymi cada 24 de junio. Su nombre se relaciona con la Fiesta del Sol. La celebración de hoy recuerda una festividad de la época inca.",
+    "sections": [
+      {
+        "title": "Una representación actual",
+        "text": "Personas de nuestro tiempo preparan personajes, palabras y movimientos para representar una celebración del pasado. Un visitante puede contar cómo fue la presentación que vio."
+      },
+      {
+        "title": "Huellas de épocas diferentes",
+        "text": "Una foto de la presentación actual permite ver el vestuario usado ese día. Para averiguar cómo se celebraba en tiempos de los incas, los investigadores consultan también relatos antiguos y otras huellas del pasado."
+      }
+    ],
+    "problem": "Pedro ve una fotografía del Inti Raymi tomada el 24 de junio de 2025. Dice que la cámara retrató la época de los incas. ¿Qué pista le ayudaría a corregir su idea?",
+    "steps": [
+      "Revisa la fecha de la fotografía. Se tomó en el año 2025.",
+      "Recuerda que el Inti Raymi se representa hoy en el Cusco.",
+      "Distingue el momento de la foto de la época del pasado que recuerda la presentación."
+    ],
+    "answer": "La cámara registró una presentación de 2025. Los personajes representan una festividad de un pasado mucho más lejano.",
+    "research": "Con ayuda de un adulto, consulta la página de EMUFEC del Cusco. Busca la fecha del Inti Raymi y marca el día y el mes en un calendario de papel.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 1.º de primaria. Cuenta una visita imaginaria al Inti Raymi en el Cusco. Ayuda a distinguir una foto actual de la celebración y el pasado que se representa. Pregunta qué pista aporta la fecha. Usa personajes inventados. Evita pedir datos personales o fotos. Espera su respuesta antes de darle pistas.",
+    "quiz": {
+      "q": "¿Qué fecha se asocia con la presentación del Inti Raymi en el Cusco?",
+      "options": [
+        "El 1 de enero",
+        "El 24 de junio",
+        "El 25 de diciembre"
+      ],
+      "correct": 1,
+      "explanation": "La presentación de la Fiesta del Sol en el Cusco tiene lugar el 24 de junio."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Elige «Sol» o «Mar». El Inti Raymi se conoce como la Fiesta del ___.",
+        "answers": [
+          "sol"
+        ],
+        "hint": "Busca el astro que ilumina el día.",
+        "explanation": "El nombre Fiesta del Sol recuerda el sentido de esta celebración."
+      },
+      {
+        "q": "¿Qué muestra directamente una foto tomada en una representación de este año?",
+        "options": [
+          "Cómo fue la representación de este año.",
+          "Una escena fotografiada en época inca.",
+          "Todo lo sucedido hace muchos siglos."
+        ],
+        "correct": 0,
+        "explanation": "Una fotografía registra un instante de la época en que se tomó, aunque los personajes representen otra época.",
+        "type": "choice",
+        "hint": "Mira cuándo se tomó la foto."
+      }
+    ],
+    "diagram": {
+      "title": "Inti Raymi en el Cusco",
+      "items": [
+        {
+          "label": "Recuerda",
+          "detail": "La Fiesta del Sol."
+        },
+        {
+          "label": "Fecha",
+          "detail": "24 de junio."
+        },
+        {
+          "label": "Escena",
+          "detail": "Personajes de hoy."
+        }
+      ]
+    },
+    "iconos": [
+      "☀️",
+      "📆",
+      "🎭"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 1.º de primaria (PDF, pág. 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      },
+      {
+        "name": "EMUFEC del Cusco · Inti Raymi, Fiesta del Sol",
+        "url": "https://www.emufec.gob.pe/inti-raymi"
+      },
+      {
+        "name": "Ministerio de Cultura (2024) · El Inti Raymi y el lienzo del centinela",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MCUL_34867a44bf87eae3dbcd13bbb449ef9f"
+      }
+    ]
+  }
+]

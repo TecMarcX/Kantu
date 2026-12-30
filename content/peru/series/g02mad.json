@@ -1,0 +1,1627 @@
+[
+  {
+    "id": "g02mad01",
+    "grade": 2,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Recojo y ordeno respuestas",
+    "title": "Una pregunta para cada persona",
+    "intro": "El aula va a escoger un solo juego para el recreo. ¿Cómo hacemos para que la voz de cada participante cuente una vez?",
+    "sections": [
+      {
+        "title": "Lo que quiero saber",
+        "text": "Una encuesta recoge respuestas a una pregunta. Si queremos elegir un juego para hoy, preguntemos qué juego prefiere cada participante para hoy."
+      },
+      {
+        "title": "Las mismas opciones",
+        "text": "Muestra a todos la misma lista de juegos y pide elegir uno. Pregunta a cada persona una sola vez. Puedes guardar un voto por persona sin pedir nombres."
+      }
+    ],
+    "problem": "En el aula de Luz compiten la ronda y la soga. Dos compañeros levantan la mano por ambos juegos. ¿Cómo pueden elegir uno por persona?",
+    "steps": [
+      "Luz explica que cada persona tiene un voto.",
+      "Muestra las dos opciones y repite la votación desde el inicio.",
+      "Entrega a cada compañero un papel para dibujar su única elección."
+    ],
+    "answer": "Cada persona entrega un solo papel. Así ambos juegos se comparan con la misma regla.",
+    "research": "Dibuja dos cuentos a elección. Pregunta a tres personas cuál leerían primero y recoge un solo voto de cada una.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 2.º de primaria. Ofrece dos preguntas para escoger una fruta de la feria. Pide reconocer cuál permite elegir una sola opción. Usa datos ficticios. Haz una pregunta por vez y espera su intento antes de dar una pista.",
+    "quiz": {
+      "q": "Para decidir el paseo de hoy, ¿qué pregunta recoge un voto por persona?",
+      "options": [
+        "¿Conoces el parque?",
+        "¿Qué lugares has visitado?",
+        "¿Qué eliges hoy, parque o museo?"
+      ],
+      "correct": 2,
+      "explanation": "La pregunta que pide elegir entre parque y museo ofrece dos destinos para un solo voto."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si 6 personas votan una vez cada una, ¿cuántos votos recoges?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Imagina un papel en cada mano derecha.",
+        "explanation": "Cada participante entrega un voto. Con seis participantes hay seis votos."
+      },
+      {
+        "q": "¿Cuál es una regla justa para escoger un cuento?",
+        "options": [
+          "Un grupo elige entre más cuentos.",
+          "Todos reciben las mismas opciones.",
+          "Votan dos veces quienes leen rápido."
+        ],
+        "correct": 1,
+        "explanation": "Las mismas opciones y un voto por persona permiten comparar las preferencias.",
+        "type": "choice",
+        "hint": "Piensa qué opciones recibe cada grupo."
+      }
+    ],
+    "diagram": {
+      "title": "Una elección",
+      "items": [
+        {
+          "label": "Objetivo",
+          "detail": "Elegir un juego."
+        },
+        {
+          "label": "Opciones",
+          "detail": "Ronda o soga."
+        },
+        {
+          "label": "Un voto",
+          "detail": "Una sola elección por persona."
+        }
+      ]
+    },
+    "iconos": [
+      "🗳️",
+      "🎲",
+      "✋"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ]
+  },
+  {
+    "id": "g02mad02",
+    "grade": 2,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Recojo y ordeno respuestas",
+    "title": "Una lista que conserva cada respuesta",
+    "intro": "Oye estas respuestas en orden. «Mango, pera, mango». Si anotas cada una, quedan tres votos aunque solo haya dos frutas distintas.",
+    "sections": [
+      {
+        "title": "Guardo el orden",
+        "text": "Una lista permite anotar un dato después de otro. Si una nueva persona repite una respuesta, anótala de nuevo. Esa persona también cuenta."
+      },
+      {
+        "title": "Reviso sin saltar",
+        "text": "Recorre la lista con el dedo. Por cada dato coloca una ficha junto al dibujo de su fruta. Al terminar, debe haber una ficha por respuesta."
+      }
+    ],
+    "problem": "En Piura, cinco votos de ejemplo llegan así. Mango, pera, mango, mango, pera. ¿Cuántos votos hay para mango?",
+    "steps": [
+      "Dibuja dos frutas para separar las fichas.",
+      "Coloca una ficha por respuesta. El mango aparece en los lugares 1, 3 y 4.",
+      "Cuenta las fichas del mango. Revisa que junto a la pera queden dos."
+    ],
+    "answer": "Hay tres votos para mango y dos para pera. Las cinco fichas representan los cinco votos.",
+    "research": "Pide a alguien que diga seis veces «sol» o «luna» en el orden que quiera. Guarda cada respuesta y cuenta las lunas.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 2.º de primaria. Dicta cinco nombres de frutas de dos tipos, uno por turno. Al terminar pide leer la lista y agrupar los votos. Usa datos ficticios. Haz una pregunta por vez y espera su intento antes de dar una pista.",
+    "quiz": {
+      "q": "En «pan, papa, papa, pan, papa», ¿cuántas veces aparece papa?",
+      "options": [
+        "2",
+        "3",
+        "5"
+      ],
+      "correct": 1,
+      "explanation": "Papa ocupa los lugares segundo, tercero y quinto."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En «tren, bus, tren, tren, bus, tren», ¿cuántos votos recibió el tren?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Señala una palabra cada vez.",
+        "explanation": "Tren aparece en los lugares 1, 3, 4 y 6."
+      },
+      {
+        "q": "Cuatro niños eligen «sol, sol, sol, luna». ¿Qué guarda «sol, luna»?",
+        "options": [
+          "Los cuatro votos en orden.",
+          "El número de votos por dibujo.",
+          "Los dos tipos de respuesta."
+        ],
+        "correct": 2,
+        "explanation": "Al quitar las repeticiones vemos los nombres de las opciones, pero perdemos sus cantidades.",
+        "type": "choice",
+        "hint": "Compara el número de palabras de las dos listas."
+      }
+    ],
+    "diagram": {
+      "title": "Cinco voces",
+      "items": [
+        {
+          "label": "Mango",
+          "detail": "Puestos 1, 3 y 4."
+        },
+        {
+          "label": "Pera",
+          "detail": "Puestos 2 y 5."
+        },
+        {
+          "label": "Lista",
+          "detail": "Tres mangos y dos peras."
+        }
+      ]
+    },
+    "iconos": [
+      "🥭",
+      "🍐",
+      "📝"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ]
+  },
+  {
+    "id": "g02mad03",
+    "grade": 2,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Recojo y ordeno respuestas",
+    "title": "Marcas en grupos de cinco",
+    "intro": "En una feria cada visitante vota por un dibujo. Si hacemos una marca por voto podemos contar sin volver a escribir los nombres.",
+    "sections": [
+      {
+        "title": "Cuatro y una más",
+        "text": "Traza cuatro rayitas de pie. Para el quinto voto, cruza esas cuatro con una raya inclinada. El paquete completo vale cinco votos."
+      },
+      {
+        "title": "Inicio otro grupo",
+        "text": "Con el sexto voto empieza un grupo nuevo. Para leer el total, cuenta primero los paquetes de cinco y después las marcas sueltas."
+      }
+    ],
+    "problem": "El dibujo del cóndor tiene dos grupos completos y tres rayitas sueltas. ¿Cuántas personas lo eligieron?",
+    "steps": [
+      "Da cinco votos al primer grupo.",
+      "Añade los cinco del segundo grupo y llega a diez.",
+      "Cuenta las tres sueltas a partir de diez. Once, doce y trece."
+    ],
+    "answer": "El cóndor tiene 13 votos. La raya que cruza las otras cuatro ya está contada en cada grupo de cinco.",
+    "research": "Alguien da entre siete y quince palmadas lentas. Registra cada una y comprueba la cantidad con quien participó.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 2.º de primaria. Da un número de palmadas entre seis y catorce. Pregunta cuántos grupos de cinco se formarán y cuántas marcas quedarán sueltas. Usa datos ficticios. Haz una pregunta por vez y espera su intento antes de dar una pista.",
+    "quiz": {
+      "q": "Hay un grupo completo de cinco y cuatro marcas sueltas. ¿Cuántos votos hay?",
+      "options": [
+        "9",
+        "8",
+        "10"
+      ],
+      "correct": 0,
+      "explanation": "Suma 5 y 4. Al grupo nuevo aún le falta una marca para valer cinco."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con 12 votos en grupos de cinco, ¿cuántas marcas sueltas quedan?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Forma dos paquetes completos.",
+        "explanation": "Diez votos forman dos paquetes. De doce quedan dos."
+      },
+      {
+        "q": "¿Cómo se anota el sexto voto?",
+        "options": [
+          "Cruzando por primera vez cuatro rayas.",
+          "Con dos nuevas marcas después del paquete.",
+          "Con una raya nueva junto al paquete."
+        ],
+        "correct": 2,
+        "explanation": "El paquete cruzado ya representa cinco votos. Una raya más lleva a seis.",
+        "type": "choice",
+        "hint": "Recuerda cuánto vale el grupo cruzado."
+      }
+    ],
+    "diagram": {
+      "title": "Leo rayas",
+      "items": [
+        {
+          "label": "Una marca",
+          "detail": "Un voto."
+        },
+        {
+          "label": "Un paquete",
+          "detail": "Cuatro y la que cruza."
+        },
+        {
+          "label": "Dos y tres",
+          "detail": "5 + 5 + 3 = 13."
+        }
+      ]
+    },
+    "iconos": [
+      "✏️",
+      "🖐️",
+      "➕"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ]
+  },
+  {
+    "id": "g02mad04",
+    "grade": 2,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Recojo y ordeno respuestas",
+    "title": "Una fila sin votos también cuenta",
+    "intro": "Una tabla puede mostrar todas las opciones de una encuesta, incluso una que nadie eligió.",
+    "sections": [
+      {
+        "title": "Leo por filas",
+        "text": "En una tabla de frecuencia, una columna nombra la opción y otra dice cuántas veces fue elegida. Esa cantidad se llama frecuencia. Sigue la misma fila al leer."
+      },
+      {
+        "title": "El cero tiene significado",
+        "text": "Cuando terminó la encuesta y nadie eligió una opción, escribe 0. Una celda vacía podría significar que aún falta hacer el conteo."
+      }
+    ],
+    "problem": "Para un dibujo se puede elegir choclo, papa o yuca. Llegan cinco votos. Choclo, papa, papa, choclo, papa. ¿Cómo queda la tabla?",
+    "steps": [
+      "Prepara las filas de choclo, papa y yuca.",
+      "Registra dos votos en la fila de choclo y tres en la de papa.",
+      "Comprueba que ya leíste los cinco votos. Escribe cero en la fila de yuca."
+    ],
+    "answer": "La tabla registra choclo 2, papa 3 y yuca 0. Las tres filas juntas suman 5.",
+    "research": "Inventa tres animales como opciones y reparte seis votos entre solo dos de ellos. Completa la tabla sin dejar espacios vacíos.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 2.º de primaria. Propón una lista de cinco votos en la que falte una de tres opciones. Pide completar las tres filas y explicar el cero. Usa datos ficticios. Haz una pregunta por vez y espera su intento antes de dar una pista.",
+    "quiz": {
+      "q": "En una encuesta terminada, la fila «tren» dice 0. ¿Qué indica?",
+      "options": [
+        "Falta preguntar a todos.",
+        "Tren recibió un voto.",
+        "Nadie escogió tren."
+      ],
+      "correct": 2,
+      "explanation": "El registro ya terminó. Cero expresa que no apareció esa opción."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Se vota por sol, nube o luna. Salen sol, sol, luna, sol. ¿Cuántos votos recibió nube?",
+        "answers": [
+          "0"
+        ],
+        "hint": "Busca cada aparición de nube.",
+        "explanation": "Nube no aparece en los cuatro votos. Su frecuencia es cero."
+      },
+      {
+        "q": "¿Qué escribes al lado de «gato» en una tabla de mascotas elegidas?",
+        "options": [
+          "Cuántas personas eligieron gato.",
+          "El total de todos los animales juntos.",
+          "El lugar de gato en la lista."
+        ],
+        "correct": 0,
+        "explanation": "La cantidad de una fila cuenta solo las veces que se eligió su opción.",
+        "type": "choice",
+        "hint": "Sigue con el dedo la fila de gato."
+      }
+    ],
+    "diagram": {
+      "title": "Tres filas",
+      "items": [
+        {
+          "label": "Choclo",
+          "detail": "2 votos."
+        },
+        {
+          "label": "Papa",
+          "detail": "3 votos."
+        },
+        {
+          "label": "Yuca",
+          "detail": "0 votos."
+        }
+      ]
+    },
+    "iconos": [
+      "🌽",
+      "🥔",
+      "⭕"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ]
+  },
+  {
+    "id": "g02mad05",
+    "grade": 2,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Compruebo mis registros",
+    "title": "¿Falta un voto o hay uno de más?",
+    "intro": "Si cada participante emite un voto, el total de las filas debe coincidir con el número de votantes.",
+    "sections": [
+      {
+        "title": "Una comprobación",
+        "text": "Suma las cantidades de todas las filas. Si el total es menor, faltan registros. Si es mayor, puede haber votos repetidos o un error de suma."
+      },
+      {
+        "title": "Vuelvo a los papeles",
+        "text": "Compara cada voto original con una marca de la tabla. Aunque los totales coincidan, una respuesta puede haberse guardado en la fila equivocada."
+      }
+    ],
+    "problem": "Ocho estudiantes entregaron un voto cada uno. La tabla dice cuento 4 y poema 3. Al revisar se encuentra un voto por poema sin anotar. ¿Qué cambia?",
+    "steps": [
+      "Suma 4 + 3 y encuentra siete registros para ocho votos.",
+      "Compara los ocho papeles con las filas. Hay un poema sin registrar.",
+      "Añade un voto a poema. Ahora cuento tiene 4 y poema tiene 4."
+    ],
+    "answer": "La tabla corregida suma 8. Ambas opciones tienen 4 votos. El papel encontrado indica en qué fila corregir.",
+    "research": "Haz seis votos de papel para dos opciones. Guarda uno a un lado mientras haces la tabla. Revisa el total y recupera la opción que falta.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 2.º de primaria. Simula una votación de nueve participantes con un registro repetido. Deja que el niño detecte la diferencia y revise la lista original. Usa datos ficticios. Haz una pregunta por vez y espera su intento antes de dar una pista.",
+    "quiz": {
+      "q": "Votaron 9 personas una vez. Se registraron 5 y 6 votos. ¿Qué ves?",
+      "options": [
+        "Sobran 2 registros.",
+        "Faltan 2 registros.",
+        "Está completo."
+      ],
+      "correct": 0,
+      "explanation": "5 + 6 da 11. Al comparar 11 con 9 encontramos dos registros de más."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Hay 10 votos y dos filas con 4 y 5 registros. ¿Cuántos registros faltan?",
+        "answers": [
+          "1"
+        ],
+        "hint": "Primero suma ambas filas.",
+        "explanation": "La tabla muestra 9 y debía mostrar 10. Falta uno."
+      },
+      {
+        "q": "Hay 6 votos y la tabla suma 6. ¿Cómo revisas si cada uno está en su fila?",
+        "options": [
+          "Sumo otra vez sin mirar los votos.",
+          "Comparo voto por voto con las filas.",
+          "Miro solo la fila más grande."
+        ],
+        "correct": 1,
+        "explanation": "Dos votos intercambiados de fila pueden dejar igual el total. Revisar el detalle permite detectarlos.",
+        "type": "choice",
+        "hint": "Piensa qué ocurre si dos papeles se cambian de lugar."
+      }
+    ],
+    "diagram": {
+      "title": "Busco la diferencia",
+      "items": [
+        {
+          "label": "Participan",
+          "detail": "8 personas."
+        },
+        {
+          "label": "Anotados",
+          "detail": "4 + 3 = 7."
+        },
+        {
+          "label": "Reviso",
+          "detail": "Faltaba un voto por poema."
+        }
+      ]
+    },
+    "iconos": [
+      "👥",
+      "📋",
+      "🔎"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ]
+  },
+  {
+    "id": "g02mad06",
+    "grade": 2,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Leo y dibujo pictogramas",
+    "title": "Dibujos en fila, un voto por estrella",
+    "intro": "En un pictograma, los dibujos representan cantidades. La clave explica cuánto vale cada dibujo.",
+    "sections": [
+      {
+        "title": "Una fila por juego",
+        "text": "Pon el nombre del juego al inicio. Si cada estrella vale un voto, dibuja a su derecha una estrella por cada persona que lo escogió."
+      },
+      {
+        "title": "Alineo los símbolos",
+        "text": "Empieza todas las filas a la misma distancia del borde izquierdo. Usa estrellas iguales y deja el mismo espacio entre ellas para comparar de un vistazo."
+      }
+    ],
+    "problem": "En el recreo hay cinco votos por soga y tres por pelota. ¿Cómo muestras los votos si cada estrella vale uno?",
+    "steps": [
+      "Escribe los nombres uno debajo del otro.",
+      "Traza cinco estrellas en la fila de soga y tres en la de pelota.",
+      "Empareja las primeras tres estrellas de cada fila. En soga quedan dos sin pareja."
+    ],
+    "answer": "El pictograma muestra 5 votos por soga y 3 por pelota. Soga tiene 2 votos más.",
+    "research": "Dibuja dos filas de estrellas para cuatro votos por baile y seis por canto. Escribe la clave y comprueba las filas contando.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 2.º de primaria. Muestra dos filas con círculos y clave de un voto. Pregunta qué opción tuvo menos y cuántos círculos le faltan para empatar. Usa datos ficticios. Haz una pregunta por vez y espera su intento antes de dar una pista.",
+    "quiz": {
+      "q": "Cada estrella vale un voto. Si la fila tiene seis estrellas, ¿cuántos votos muestra?",
+      "options": [
+        "3",
+        "6",
+        "12"
+      ],
+      "correct": 1,
+      "explanation": "Cuenta una vez cada estrella porque la clave vale uno."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una estrella vale un voto. ¿Cuántas estrellas necesitas para 7 votos?",
+        "answers": [
+          "7"
+        ],
+        "hint": "Dibuja una por persona.",
+        "explanation": "Con siete votos se dibujan siete estrellas."
+      },
+      {
+        "q": "Hay cuatro estrellas para sol y dos para luna. Una estrella vale un voto. ¿Cuántos votos le faltan a luna para empatar?",
+        "options": [
+          "4",
+          "6",
+          "2"
+        ],
+        "correct": 2,
+        "explanation": "Con dos votos nuevos, luna pasaría de 2 a 4.",
+        "type": "choice",
+        "hint": "Empareja cada estrella de luna con una de sol."
+      }
+    ],
+    "diagram": {
+      "title": "El recreo",
+      "items": [
+        {
+          "label": "Clave",
+          "detail": "Una estrella vale un voto."
+        },
+        {
+          "label": "Soga",
+          "detail": "Cinco estrellas."
+        },
+        {
+          "label": "Pelota",
+          "detail": "Tres estrellas."
+        }
+      ]
+    },
+    "iconos": [
+      "⭐",
+      "🪢",
+      "⚽"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ],
+    "fig": "star 5 3 Soga Pelota"
+  },
+  {
+    "id": "g02mad07",
+    "grade": 2,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Leo y dibujo pictogramas",
+    "title": "Una estrella representa dos",
+    "intro": "Un aula eligió frutas para un dibujo. Hay muchos votos y poco espacio. Podemos usar una estrella para representar cada pareja de votos.",
+    "sections": [
+      {
+        "title": "Armo parejas",
+        "text": "La clave dice «una estrella vale dos votos». Junta los votos de dos en dos y dibuja una estrella por cada pareja completa."
+      },
+      {
+        "title": "Compruebo de dos en dos",
+        "text": "Para volver a los votos toca las estrellas y cuenta de dos en dos. Con dos estrellas dices dos y cuatro. Con tres llegas a seis."
+      }
+    ],
+    "problem": "Mango recibe 6 votos, pera 8 y uva 4. ¿Cuántas estrellas lleva cada fila si una representa dos votos?",
+    "steps": [
+      "Agrupa los seis votos del mango en tres parejas.",
+      "Haz cuatro parejas con los ocho votos de la pera y dos con los cuatro de la uva.",
+      "Cuenta de dos en dos las cuatro estrellas de pera para revisar. Dos, cuatro, seis y ocho."
+    ],
+    "answer": "Se dibujan 3 estrellas para mango, 4 para pera y 2 para uva. Cada estrella representa 2 votos.",
+    "research": "Forma parejas con diez cuadrados de papel. Cambia cada pareja por una estrella dibujada y comprueba si puedes volver a contar diez.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 2.º de primaria. Propón tres cantidades pares pequeñas de votos de una feria peruana. Pide agruparlos en parejas y elegir el número de estrellas. Usa datos ficticios. Haz una pregunta por vez y espera su intento antes de dar una pista.",
+    "quiz": {
+      "q": "Una estrella vale dos votos. ¿Cuántas estrellas muestran 12 votos?",
+      "options": [
+        "10",
+        "6",
+        "12"
+      ],
+      "correct": 1,
+      "explanation": "Forma parejas hasta contar 2, 4, 6, 8, 10 y 12. Son seis parejas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Cada estrella representa dos votos. ¿Cuántos votos representan 5 estrellas?",
+        "answers": [
+          "10"
+        ],
+        "hint": "Cuenta de dos en dos cinco veces.",
+        "explanation": "Al tocar las estrellas dices 2, 4, 6, 8 y 10."
+      },
+      {
+        "q": "Un equipo recibe dos votos nuevos. Si una estrella vale dos, ¿qué agregas?",
+        "options": [
+          "Una estrella.",
+          "Dos estrellas.",
+          "Cuatro estrellas."
+        ],
+        "correct": 0,
+        "explanation": "Los dos nuevos votos forman una sola pareja.",
+        "type": "choice",
+        "hint": "Busca cuántas parejas completas hay en dos votos."
+      }
+    ],
+    "diagram": {
+      "title": "Votos en parejas",
+      "items": [
+        {
+          "label": "Agrupo",
+          "detail": "6 votos forman 3 parejas."
+        },
+        {
+          "label": "Dibujo",
+          "detail": "Una estrella por pareja."
+        },
+        {
+          "label": "Verifico",
+          "detail": "3 estrellas valen 6 votos."
+        }
+      ]
+    },
+    "iconos": [
+      "🟡",
+      "⭐",
+      "🧮"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ],
+    "fig": "stars2 3 4 2 Mango Pera Uva"
+  },
+  {
+    "id": "g02mad08",
+    "grade": 2,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Leo y dibujo pictogramas",
+    "title": "Comparo filas que valen de dos en dos",
+    "intro": "Si cada estrella vale dos votos, una diferencia de tres estrellas significa más de tres votos.",
+    "sections": [
+      {
+        "title": "Emparejo dibujos",
+        "text": "En dos filas que usan la misma clave, forma parejas de estrellas, una de cada fila. Observa cuántas estrellas quedan sin compañera en la fila mayor."
+      },
+      {
+        "title": "Leo la diferencia",
+        "text": "Cuenta solo las sobrantes usando la clave. Si sobran dos estrellas y cada una vale dos, la diferencia es de cuatro votos."
+      }
+    ],
+    "problem": "En un concurso, llama tiene 5 estrellas, loro 3 y pez 2. Cada estrella vale dos votos. ¿Cuántos votos más tiene llama que pez?",
+    "steps": [
+      "Compara solo las filas de llama y pez.",
+      "Empareja dos estrellas de llama con las dos de pez. Quedan tres de llama.",
+      "Cuenta los votos que representan esas tres. Dos, cuatro y seis."
+    ],
+    "answer": "Llama tiene 6 votos más que pez. También puedes verificar con 10 votos de llama menos 4 de pez.",
+    "research": "Dibuja una fila con seis estrellas y otra con cuatro. Usa clave de dos y rodea los votos que representan las estrellas sobrantes.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 2.º de primaria. Crea un concurso de animales con tres filas de estrellas que valen dos votos cada una. Pide comparar la segunda con la tercera. Usa datos ficticios. Haz una pregunta por vez y espera su intento antes de dar una pista.",
+    "quiz": {
+      "q": "Hay 6 y 4 estrellas. Cada una vale dos votos. ¿Qué diferencia hay en votos?",
+      "options": [
+        "2",
+        "10",
+        "4"
+      ],
+      "correct": 2,
+      "explanation": "Sobran dos estrellas de dos votos. Son cuatro votos de diferencia."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una fila tiene 7 estrellas y otra 3. Cada estrella vale dos votos. ¿Cuántos votos más tiene la primera?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Primero resta las cantidades de estrellas.",
+        "explanation": "Sobran cuatro estrellas. Dos, cuatro, seis y ocho son los votos de esas estrellas."
+      },
+      {
+        "q": "Con clave de dos votos, una fila supera a otra por una estrella. ¿Qué necesita la más corta para empatar?",
+        "options": [
+          "Un voto nuevo.",
+          "Dos votos nuevos.",
+          "Cuatro votos nuevos."
+        ],
+        "correct": 1,
+        "explanation": "Una estrella de diferencia equivale a dos votos. Con esos dos votos se igualan.",
+        "type": "choice",
+        "hint": "Lee la clave antes de contestar."
+      }
+    ],
+    "diagram": {
+      "title": "El concurso",
+      "items": [
+        {
+          "label": "Llama",
+          "detail": "5 estrellas, 10 votos."
+        },
+        {
+          "label": "Loro",
+          "detail": "3 estrellas, 6 votos."
+        },
+        {
+          "label": "Pez",
+          "detail": "2 estrellas, 4 votos."
+        }
+      ]
+    },
+    "iconos": [
+      "🦙",
+      "🦜",
+      "🐟"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ],
+    "fig": "stars2 5 3 2 Llama Loro Pez"
+  },
+  {
+    "id": "g02mad09",
+    "grade": 2,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Leo y dibujo pictogramas",
+    "title": "Los mismos votos con otra clave",
+    "intro": "Dos pictogramas pueden mostrar la misma cantidad usando distintos números de dibujos. Mira la clave de cada uno antes de comparar.",
+    "sections": [
+      {
+        "title": "Primero leo cada uno",
+        "text": "Si un círculo vale un voto, seis círculos representan seis votos. Si una estrella vale dos, tres estrellas también representan seis votos."
+      },
+      {
+        "title": "Paso de una clave a otra",
+        "text": "Dibuja dos círculos debajo de cada estrella que vale dos. Ahora todos los votos tienen un círculo y es más fácil comprobar las cantidades."
+      }
+    ],
+    "problem": "Un grupo muestra 8 soles de un voto cada uno. Otro muestra 4 estrellas de dos votos cada una. ¿Qué grupo tiene más votos?",
+    "steps": [
+      "Cuenta los ocho soles. Representan ocho votos.",
+      "Cambia cada estrella por dos círculos. Cuenta 2, 4, 6 y 8.",
+      "Compara los votos de ambos grupos aunque sus dibujos sean distintos."
+    ],
+    "answer": "Los grupos empatan con 8 votos cada uno. El primer grupo usó el doble de dibujos.",
+    "research": "Representa seis objetos de dos maneras. Usa primero un punto por objeto y después un cuadrado por pareja. Explica ambas claves.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 2.º de primaria. Muestra dos pictogramas cortos, uno con clave de uno y otro de dos. Haz que el niño compare cantidades de votos y justifique un empate. Usa datos ficticios. Haz una pregunta por vez y espera su intento antes de dar una pista.",
+    "quiz": {
+      "q": "Hay 5 círculos de un voto y 3 estrellas de dos votos. ¿Quién tiene más?",
+      "options": [
+        "Las estrellas con 6 votos.",
+        "Los círculos con 5 votos.",
+        "Empatan con 5 votos."
+      ],
+      "correct": 0,
+      "explanation": "Tres pares suman seis. Seis supera a cinco aunque se vean menos estrellas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Quiero cambiar 5 estrellas de dos votos por círculos de un voto. ¿Cuántos círculos dibujo?",
+        "answers": [
+          "10"
+        ],
+        "hint": "Pon dos círculos por estrella.",
+        "explanation": "Las cinco parejas dan diez votos. Hace falta un círculo por cada voto."
+      },
+      {
+        "q": "¿Qué representa los mismos votos que 4 puntos de un voto?",
+        "options": [
+          "Cuatro flores de dos votos.",
+          "Dos flores de dos votos.",
+          "Tres flores de dos votos."
+        ],
+        "correct": 1,
+        "explanation": "Dos flores de dos votos dan cuatro votos en total.",
+        "type": "choice",
+        "hint": "Convierte primero las flores en votos."
+      }
+    ],
+    "diagram": {
+      "title": "Dos maneras de mostrar ocho",
+      "items": [
+        {
+          "label": "Soles",
+          "detail": "8 de un voto."
+        },
+        {
+          "label": "Estrellas",
+          "detail": "4 de dos votos."
+        },
+        {
+          "label": "Compruebo",
+          "detail": "Ambos tienen 8 votos."
+        }
+      ]
+    },
+    "iconos": [
+      "🌞",
+      "⭐",
+      "🔍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ]
+  },
+  {
+    "id": "g02mad10",
+    "grade": 2,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Barras para decidir",
+    "title": "De una tabla a barras verticales",
+    "intro": "Una barra vertical crece de abajo hacia arriba. Para mostrar las respuestas de una tabla puedes construir torres de cuadrados iguales.",
+    "sections": [
+      {
+        "title": "Preparo el gráfico",
+        "text": "Pon el título. Traza una línea de abajo y escribe debajo de ella el nombre de cada opción. Deja espacio entre las barras."
+      },
+      {
+        "title": "Un cuadrado por respuesta",
+        "text": "Sobre la línea pinta un cuadrado por voto. Apila los cuadrados sin dejar huecos. Cuenta otra vez cada torre y compárala con la fila de la tabla."
+      }
+    ],
+    "problem": "Una tabla de colores favoritos muestra rojo 3, azul 5 y verde 1. ¿Cómo dibujamos las tres barras?",
+    "steps": [
+      "Escribe «Colores favoritos» y prepara los nombres sobre el papel cuadriculado.",
+      "Desde la misma línea pinta tres cuadrados para rojo, cinco para azul y uno para verde.",
+      "Cuenta las tres torres. Los nueve cuadrados coinciden con los nueve votos."
+    ],
+    "answer": "La barra azul es la más alta con cinco cuadrados. La roja llega a tres y la verde a uno.",
+    "research": "Haz tres torres con cuadrados de papel para cuatro votos por uva, uno por fresa y dos por mango. Pasa el gráfico a tu cuaderno.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 2.º de primaria. Dicta una tabla con tres juguetes y frecuencias menores que ocho. Solicita dibujar barras que crecen hacia arriba y contar sus cuadrados. Usa datos ficticios. Haz una pregunta por vez y espera su intento antes de dar una pista.",
+    "quiz": {
+      "q": "Cada cuadrado indica un voto. La tabla dice «ronda 4». ¿Cómo queda su barra?",
+      "options": [
+        "Dos cuadrados uno sobre otro.",
+        "Cuatro cuadrados uno sobre otro.",
+        "Cuatro cuadrados separados por huecos."
+      ],
+      "correct": 1,
+      "explanation": "Cuatro votos forman una torre continua de cuatro cuadrados iguales."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si cada casilla representa un voto, ¿cuántas casillas coloreo para 6 votos?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Relaciona cada respuesta con una casilla.",
+        "explanation": "Cada voto añade una casilla. Seis votos necesitan seis casillas."
+      },
+      {
+        "q": "¿Qué debe aparecer junto a cada barra para identificar la opción?",
+        "options": [
+          "Su nombre o dibujo debajo.",
+          "Solo el título de toda la encuesta.",
+          "Solo el número de participantes."
+        ],
+        "correct": 0,
+        "explanation": "Cada nombre permite saber a qué opción pertenecen los cuadrados.",
+        "type": "choice",
+        "hint": "Piensa cómo distinguirías los juegos representados."
+      }
+    ],
+    "diagram": {
+      "title": "Colores favoritos",
+      "items": [
+        {
+          "label": "Rojo",
+          "detail": "3 cuadrados."
+        },
+        {
+          "label": "Azul",
+          "detail": "5 cuadrados."
+        },
+        {
+          "label": "Verde",
+          "detail": "1 cuadrado."
+        }
+      ]
+    },
+    "iconos": [
+      "🟥",
+      "🟦",
+      "🟩"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ],
+    "fig": "barsv 3 5 1 Rojo Azul Verde"
+  },
+  {
+    "id": "g02mad11",
+    "grade": 2,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Barras para decidir",
+    "title": "Las barras que comparten el primer lugar",
+    "intro": "En una votación puede haber dos opciones con más votos que las demás. Las barras permiten descubrir si hay empate.",
+    "sections": [
+      {
+        "title": "Reviso todas las alturas",
+        "text": "Mira la parte superior de las barras que parten de la misma línea. Dos barras igual de altas, hechas con cuadrados iguales, muestran la misma cantidad."
+      },
+      {
+        "title": "Verifico el primer puesto",
+        "text": "Antes de declarar un empate por el primer lugar, busca si existe una barra todavía más alta. Si la encuentras, el empate quedará en otro puesto."
+      }
+    ],
+    "problem": "En la elección de instrumentos, tambor tiene 6 cuadrados, guitarra 6 y trompeta 4. ¿Hay un único instrumento favorito?",
+    "steps": [
+      "Compara tambor y guitarra. Las dos torres llegan a seis.",
+      "Mira trompeta. Su torre llega a cuatro y queda abajo.",
+      "Nombra todos los instrumentos que alcanzan la mayor altura."
+    ],
+    "answer": "Tambor y guitarra comparten el primer lugar con 6 votos cada uno. Superan a trompeta por dos votos.",
+    "research": "Dibuja tres barras con dos empatadas en el segundo lugar. Cambia la tercera barra para que ahora las dos empaten en el primero.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 2.º de primaria. Propón tres alturas de barras cortas con un empate en el puesto más bajo. Pide distinguir el empate del primer lugar. Usa datos ficticios. Haz una pregunta por vez y espera su intento antes de dar una pista.",
+    "quiz": {
+      "q": "Tres barras miden 3, 3 y 5 cuadrados. ¿Cuántas comparten el primer lugar?",
+      "options": [
+        "Dos.",
+        "Las tres.",
+        "Solo una."
+      ],
+      "correct": 2,
+      "explanation": "La barra de cinco es la única más alta. Las de tres comparten el segundo lugar."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Las barras de sol, río y mar tienen 4, 7 y 7 cuadrados. ¿Cuántas barras empatan en el primer lugar?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Busca el mayor número y cuenta cuántas veces aparece.",
+        "explanation": "Las dos barras de siete son las más altas."
+      },
+      {
+        "q": "Hay 5 votos por quena, 2 por cajón y 5 por arpa. Llega otro voto por arpa. ¿Qué ocurre?",
+        "options": [
+          "Quena y arpa siguen empatadas.",
+          "Arpa queda primera con 6.",
+          "Cajón empata con quena."
+        ],
+        "correct": 1,
+        "explanation": "El voto adicional lleva a arpa de cinco a seis. Quena se queda en cinco.",
+        "type": "choice",
+        "hint": "Cambia solo la barra que recibe el voto."
+      }
+    ],
+    "diagram": {
+      "title": "Una elección musical",
+      "items": [
+        {
+          "label": "Tambor",
+          "detail": "6 votos."
+        },
+        {
+          "label": "Guitarra",
+          "detail": "6 votos."
+        },
+        {
+          "label": "Trompeta",
+          "detail": "4 votos."
+        }
+      ]
+    },
+    "iconos": [
+      "🥁",
+      "🎸",
+      "🎺"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ],
+    "fig": "barsv 6 6 4 Tambor Guitarra Trompeta"
+  },
+  {
+    "id": "g02mad12",
+    "grade": 2,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Barras para decidir",
+    "title": "Una barra con ventaja de salida",
+    "intro": "Si una torre empieza un cuadro más arriba, su punta puede engañarnos. Antes de comparar, revisa dónde comienza cada barra.",
+    "sections": [
+      {
+        "title": "La línea de partida",
+        "text": "Todas las barras deben descansar sobre la misma línea. Una barra de tres cuadrados sigue teniendo tres aunque la dibujes un cuadro más arriba."
+      },
+      {
+        "title": "Arreglo el gráfico",
+        "text": "Cuenta los cuadrados pintados. Baja la barra que empieza en el aire hasta la línea común sin cambiar su cantidad. Comprueba cada altura con el registro."
+      }
+    ],
+    "problem": "Gato recibió 3 votos, perro 4 y conejo 2. La barra de gato empezó un cuadro por encima de la línea y parece empatar con perro. ¿Cómo arreglas el gráfico?",
+    "steps": [
+      "Cuenta los tres cuadrados de gato y los cuatro de perro.",
+      "Mueve los tres de gato un lugar hacia abajo para que toquen la línea.",
+      "Comprueba que todas parten de la misma base y compara las puntas."
+    ],
+    "answer": "El gráfico corregido muestra tres cuadrados de gato, cuatro de perro y dos de conejo. Perro supera a gato por uno.",
+    "research": "Sobre una cuadrícula apila dos tiras de tres cuadrados. Sube una tira un espacio y explica por qué sigue teniendo tres cuadrados.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 2.º de primaria. Narra un error de base en una barra. Solicita explicar cómo corregirlo sin alterar los datos originales. Usa datos ficticios. Haz una pregunta por vez y espera su intento antes de dar una pista.",
+    "quiz": {
+      "q": "Dos barras tienen cuatro casillas iguales. Una empieza más arriba. ¿Qué hago para compararlas?",
+      "options": [
+        "Las apoyo en la misma línea.",
+        "Borro una casilla de la más alta.",
+        "Añado una casilla a la otra."
+      ],
+      "correct": 0,
+      "explanation": "Alinear las bases conserva los cuatro votos de cada opción."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una barra de 5 casillas pintadas comienza dos espacios más arriba. ¿Cuántas casillas pintadas conserva al bajarla?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Mover no añade ni quita casillas.",
+        "explanation": "Los espacios en blanco no representan votos. La barra mantiene sus cinco casillas."
+      },
+      {
+        "q": "La tabla dice «loro 3» pero su barra muestra cuatro cuadrados desde la base correcta. ¿Qué cambio hago para que coincidan?",
+        "options": [
+          "Bajo la barra sin quitar cuadrados.",
+          "Añado un cuadrado.",
+          "Quito un cuadrado."
+        ],
+        "correct": 2,
+        "explanation": "Cuatro cuadrados representan un voto de más. Al retirar uno se muestran los tres de la tabla.",
+        "type": "choice",
+        "hint": "Compara la cantidad pintada con el registro."
+      }
+    ],
+    "diagram": {
+      "title": "Barras ya corregidas",
+      "items": [
+        {
+          "label": "Gato",
+          "detail": "3 votos."
+        },
+        {
+          "label": "Perro",
+          "detail": "4 votos."
+        },
+        {
+          "label": "Conejo",
+          "detail": "2 votos."
+        }
+      ]
+    },
+    "iconos": [
+      "🐈",
+      "🐕",
+      "🐇"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ],
+    "fig": "barsv 3 4 2 Gato Perro Conejo"
+  },
+  {
+    "id": "g02mad13",
+    "grade": 2,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Barras para decidir",
+    "title": "¿Qué dos talleres abrimos?",
+    "intro": "Un gráfico ayuda a tomar decisiones cuando conocemos la regla para elegir. Hay que explicar la decisión con los datos que la apoyan.",
+    "sections": [
+      {
+        "title": "Primero la regla",
+        "text": "Si se abrirán dos talleres con más votos, mira la barra más alta y luego la siguiente. Si hay un empate por el último puesto, hace falta acordar cómo resolverlo."
+      },
+      {
+        "title": "Explico a quiénes representa",
+        "text": "Menciona las cantidades y el grupo que votó. Si solo participó tu salón, conocemos las preferencias de ese salón. Otro grupo podría elegir algo distinto."
+      }
+    ],
+    "problem": "Un aula puede abrir dos talleres. Dibujo recibió 7 votos, danza 3 y teatro 5. ¿Cuáles propone si elige los dos más votados?",
+    "steps": [
+      "Busca la barra más alta. Dibujo llega a siete.",
+      "Compara las otras dos. Teatro llega a cinco y danza a tres.",
+      "Nombra las dos primeras y explica con cuántos votos superan a danza."
+    ],
+    "answer": "El aula propone dibujo con 7 y teatro con 5 votos. Recibieron cuatro y dos votos más que danza, respectivamente.",
+    "research": "Haz una votación imaginaria sobre tres cuentos. Decide cuáles leer primero si caben dos y escribe una frase con los votos que justifican tu elección.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 2.º de primaria. Da los votos de tres talleres en una sola aula. Pregunta por los dos más elegidos y si los datos representan a todo el colegio. Usa datos ficticios. Haz una pregunta por vez y espera su intento antes de dar una pista.",
+    "quiz": {
+      "q": "Hay 5 votos por baile, 8 por pintura y 3 por canto. ¿Qué dos talleres tienen más votos?",
+      "options": [
+        "Baile y canto.",
+        "Pintura y canto.",
+        "Pintura y baile."
+      ],
+      "correct": 2,
+      "explanation": "Ocho y cinco son las cantidades mayores. Canto quedó por debajo con tres."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Hay 7 votos para tejido y 4 para pintura. ¿Por cuántos votos supera tejido a pintura?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Cuenta desde cuatro hasta siete.",
+        "explanation": "La diferencia entre 7 y 4 es 3."
+      },
+      {
+        "q": "Solo votó segundo B. ¿De quiénes conocemos las elecciones?",
+        "options": [
+          "De quienes votaron en segundo B.",
+          "De todo segundo grado.",
+          "De todas las familias de la escuela."
+        ],
+        "correct": 0,
+        "explanation": "Un gráfico de segundo B recoge las respuestas de quienes participaron en ese salón.",
+        "type": "choice",
+        "hint": "Recuerda a quién se hizo la pregunta."
+      }
+    ],
+    "diagram": {
+      "title": "Talleres en el aula",
+      "items": [
+        {
+          "label": "Dibujo",
+          "detail": "7 votos."
+        },
+        {
+          "label": "Danza",
+          "detail": "3 votos."
+        },
+        {
+          "label": "Teatro",
+          "detail": "5 votos."
+        }
+      ]
+    },
+    "iconos": [
+      "🎨",
+      "💃",
+      "🎭"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ],
+    "fig": "barsv 7 3 5 Dibujo Danza Teatro"
+  },
+  {
+    "id": "g02mad14",
+    "grade": 2,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "¿Puede ocurrir?",
+    "title": "Un solo lanzamiento de dado",
+    "intro": "Un dado común tiene seis caras con uno, dos, tres, cuatro, cinco o seis puntos. Al lanzarlo, leemos solo la cara de arriba.",
+    "sections": [
+      {
+        "title": "Un resultado posible",
+        "text": "Algo es posible si existe una manera de que ocurra. Aunque el dado ahora muestre cuatro, en otro lanzamiento podría mostrar un punto."
+      },
+      {
+        "title": "Un resultado imposible",
+        "text": "Algo es imposible si no hay manera de que ocurra con esas reglas. Mira todas las caras antes de decidir. En un solo lanzamiento no sumamos caras distintas."
+      }
+    ],
+    "problem": "En un juego se avanza si salen más de cuatro puntos. ¿Se puede avanzar? ¿Y si el juego pide más de seis?",
+    "steps": [
+      "Nombra los resultados del uno al seis.",
+      "Busca los mayores que cuatro. Encuentras cinco y seis.",
+      "Busca algún número mayor que seis. Ninguna cara lo tiene."
+    ],
+    "answer": "Avanzar con más de cuatro es posible. Lograr más de seis con un solo dado común es imposible.",
+    "research": "Dibuja las seis caras de un dado. Pide a alguien proponer una condición posible y otra imposible. Señala cada cara que sirva.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 2.º de primaria. Inventa condiciones con «menos de» y «más de» para un único lanzamiento de un dado común. Pide justificar cada respuesta. Usa datos ficticios. Haz una pregunta por vez y espera su intento antes de dar una pista.",
+    "quiz": {
+      "q": "Con un dado común, ¿qué resultado es imposible en una tirada?",
+      "options": [
+        "Obtener menos de un punto.",
+        "Obtener más de cinco puntos.",
+        "Obtener cuatro puntos."
+      ],
+      "correct": 0,
+      "explanation": "El menor resultado es uno. Seis es mayor que cinco y cuatro también aparece."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas caras de un dado con números del 1 al 6 tienen más de tres puntos?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Enumera las caras que muestran 4 o más.",
+        "explanation": "Las caras 4, 5 y 6 cumplen la condición. Hay tres."
+      },
+      {
+        "q": "Ana obtuvo cuatro. ¿Puede volver a salir cuatro al lanzar el mismo dado?",
+        "options": [
+          "No, ya salió una vez.",
+          "Ahora solo pueden salir cinco o seis.",
+          "Sí, esa cara sigue ahí."
+        ],
+        "correct": 2,
+        "explanation": "El lanzamiento anterior conserva todas las caras disponibles.",
+        "type": "choice",
+        "hint": "Piensa si cambió el dado."
+      }
+    ],
+    "diagram": {
+      "title": "Un dado común",
+      "items": [
+        {
+          "label": "Una tirada",
+          "detail": "Leo la cara superior."
+        },
+        {
+          "label": "Resultados",
+          "detail": "1, 2, 3, 4, 5 o 6."
+        },
+        {
+          "label": "Más de 4",
+          "detail": "Sirven 5 y 6."
+        }
+      ]
+    },
+    "iconos": [
+      "🎲",
+      "🔢",
+      "💡"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ],
+    "fig": "dado 4"
+  },
+  {
+    "id": "g02mad15",
+    "grade": 2,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "¿Puede ocurrir?",
+    "title": "La ruleta cambia de colores",
+    "intro": "En una ruleta la flecha termina dentro de una parte de color. Si se detiene sobre una línea, en nuestro juego volvemos a girar.",
+    "sections": [
+      {
+        "title": "Miro todas las partes",
+        "text": "Un color puede salir aunque aparezca en una sola parte. Para saber si es posible que salga, basta encontrar ese color en la rueda."
+      },
+      {
+        "title": "Cambio una regla del juego",
+        "text": "Al cubrir una parte con otro color, revisa la rueda nueva. Un color deja de ser posible si todas sus partes desaparecen."
+      }
+    ],
+    "problem": "Una ruleta tiene dos partes rojas, tres azules y una verde. Si pintamos de azul la única verde, ¿puede salir verde? ¿Y rojo?",
+    "steps": [
+      "Observa la rueda original. Hay una sola parte verde.",
+      "Colorea esa parte de azul en una copia. Ahora hay cuatro azules.",
+      "Busca las dos partes rojas. Siguen allí y ya no queda verde."
+    ],
+    "answer": "Después del cambio es imposible que salga verde y aún es posible que salga rojo.",
+    "research": "Dibuja una rueda partida en cuatro. Usa tres colores. Cambia el color de una parte para que queden solo dos colores posibles.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 2.º de primaria. Describe una ruleta con pocos sectores de colores. Propón pintar uno y pregunta qué colores continúan siendo posibles. Usa datos ficticios. Haz una pregunta por vez y espera su intento antes de dar una pista.",
+    "quiz": {
+      "q": "Una rueda tiene dos partes rojas y tres amarillas. Una roja cambia a amarilla. ¿Puede salir rojo?",
+      "options": [
+        "No, desapareció por completo.",
+        "Sí, queda una parte roja.",
+        "Sí, hay dos partes rojas aún."
+      ],
+      "correct": 1,
+      "explanation": "Al cambiar solo una de las dos rojas, se conserva una parte roja."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una ruleta tiene 3 partes moradas. ¿Cuántas partes moradas debes cubrir para que sea imposible obtener morado?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Comprueba si quedaría alguna sin cubrir.",
+        "explanation": "Mientras se vea una parte morada puede salir. Hay que cubrir las tres."
+      },
+      {
+        "q": "Una ruleta solo tiene azul y rojo. ¿Cómo haces posible que salga verde?",
+        "options": [
+          "Pinto de verde una parte.",
+          "Giro más veces la misma rueda.",
+          "Cambio una parte azul a rojo."
+        ],
+        "correct": 0,
+        "explanation": "Una parte verde añade ese resultado a los posibles. Girar más veces deja los colores iguales.",
+        "type": "choice",
+        "hint": "Mira qué color falta en la rueda."
+      }
+    ],
+    "diagram": {
+      "title": "La rueda original",
+      "items": [
+        {
+          "label": "Rojo",
+          "detail": "Dos partes."
+        },
+        {
+          "label": "Azul",
+          "detail": "Tres partes."
+        },
+        {
+          "label": "Verde",
+          "detail": "Una sola parte."
+        }
+      ]
+    },
+    "iconos": [
+      "🔴",
+      "🔵",
+      "🟢"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ],
+    "fig": "ruleta 2 3 1"
+  },
+  {
+    "id": "g02mad16",
+    "grade": 2,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "¿Puede ocurrir?",
+    "title": "Lo que pasó y lo que puede pasar",
+    "intro": "Tres días seguidos de sol no nos dicen con certeza qué veremos mañana. Un registro guarda lo que ocurrió durante los días observados.",
+    "sections": [
+      {
+        "title": "Leo el registro",
+        "text": "Anota lo que ves siempre a la misma hora. Si no viste lluvia en tres recreos, puedes decir que observaste cero recreos con lluvia en esos tres días."
+      },
+      {
+        "title": "Pienso en el siguiente día",
+        "text": "Una opción que aparece cero veces en el registro todavía puede ocurrir otro día. Pregúntate si existe algo que de verdad impida que ocurra."
+      }
+    ],
+    "problem": "En un pueblo donde a veces llueve, no llovió en los últimos cuatro recreos. Mario dice que mañana es imposible que llueva. ¿Tiene razón?",
+    "steps": [
+      "Revisa los cuatro recreos del registro. En ninguno llovió.",
+      "Recuerda que el pueblo sí tiene días de lluvia.",
+      "Separa lo observado de lo que todavía puede pasar en el recreo de mañana."
+    ],
+    "answer": "Mario no puede descartar la lluvia de mañana. Cuatro recreos secos describen el pasado y mañana podría llover.",
+    "research": "Con ayuda de una persona adulta, registra desde casa si llueve a la misma hora durante tres días. Di qué observaste y qué queda por saber.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 2.º de primaria. Da el registro de tres recreos sin lluvia de un pueblo donde llueve a veces. Pide separar una observación de una predicción. Usa datos ficticios. Haz una pregunta por vez y espera su intento antes de dar una pista.",
+    "quiz": {
+      "q": "En tres recreos nadie jugó soga. Mañana habrá una soga disponible. ¿Qué puedes decir?",
+      "options": [
+        "Es imposible porque nadie jugó antes.",
+        "Es obligatorio que mañana jueguen soga.",
+        "Es posible que mañana jueguen soga."
+      ],
+      "correct": 2,
+      "explanation": "El registro cuenta tres recreos pasados. Mañana podrán elegir si juegan con la soga."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "El lunes y martes no llovió, el miércoles sí. ¿Cuántos días con lluvia registra la lista?",
+        "answers": [
+          "1"
+        ],
+        "hint": "Cuenta solo los días que dicen que sí llovió.",
+        "explanation": "El miércoles es el único día con lluvia en los tres registrados."
+      },
+      {
+        "q": "Una moneda tiene cara y sello. En tres lanzamientos salió cara. ¿Qué puede ocurrir en el siguiente?",
+        "options": [
+          "Solo puede salir cara.",
+          "Puede salir cara o sello.",
+          "Debe salir sello."
+        ],
+        "correct": 1,
+        "explanation": "Los dos lados siguen en la moneda. Los tres resultados anteriores no eliminan ningún lado.",
+        "type": "choice",
+        "hint": "Revisa si desapareció algún lado de la moneda."
+      }
+    ],
+    "diagram": {
+      "title": "Cuatro recreos",
+      "items": [
+        {
+          "label": "Registro",
+          "detail": "Cuatro días observados."
+        },
+        {
+          "label": "Sin lluvia",
+          "detail": "Cero recreos con lluvia."
+        },
+        {
+          "label": "Mañana",
+          "detail": "Podría llover."
+        }
+      ]
+    },
+    "iconos": [
+      "📆",
+      "☀️",
+      "🌧️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, pág. 268, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=268"
+      }
+    ]
+  }
+]

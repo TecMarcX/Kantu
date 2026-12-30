@@ -1,0 +1,53 @@
+.count-sheet{max-width:580px}
+.count-sheet .title{font-size:1.32rem;margin:8px 0}
+.count-sheet .reader-tabs button{min-width:0;padding:9px 4px;font-size:.87rem}
+.block-score{margin-top:12px;color:var(--accent);font-size:.85rem;font-weight:700}
+.ab-brief{line-height:1.48;font-size:.94rem;margin:0 0 14px}
+.abacus-grid{display:grid;gap:5px;padding:0}
+.abacus-col{padding:10px 2px 5px;display:flex;flex-direction:column;border-radius:16px;align-items:center;color:var(--dot);background:var(--board);text-align:center;overflow:hidden}
+.tone-0{--dot:#184E8E;--board:#e1edff}
+.tone-1{--dot:#0d6955;--board:#def5e9}
+.tone-2{--dot:#733990;--board:#f1e5fc}
+.tone-3{--dot:#863717;--board:#ffe8d8}
+.abacus-col b{font-size:clamp(.67rem,2.8vw,.9rem);letter-spacing:-.025em}
+.abacus-col .ab-n{font:800 2rem/1.4 var(--headline)}
+.ab-beads{display:grid;gap:3px;grid-template-columns:repeat(5,1fr);width:93%;max-width:96px;align-content:end;margin:auto 0 8px;min-height:50px;grid-auto-rows:10px}
+.ab-beads i{display:block;background:var(--dot);border-radius:5px;box-shadow:inset 0 -2px rgba(0,0,0,.11)}
+.abacus-col small{font-size:.8rem;line-height:1.45;font-weight:700}
+.ab-actions{width:100%;display:flex;justify-content:center;gap:4px;align-items:center;margin-top:6px}
+.ab-change.ib,.ab-reset.ib{min-width:0;width:44px;height:44px;border-radius:12px;border:1px solid var(--mid);padding:0}
+.ab-change.ib{max-width:48%;color:var(--dot);background:white;border:none}
+.ab-change.ib:only-child{max-width:94%;width:90%}
+.ab-total{padding:10px 14px;display:flex;align-items:center;gap:8px;justify-content:space-between;background:var(--shade);border-radius:14px;margin:7px 0 9px;color:var(--muted);font-size:.93rem}
+.ab-total b{font:800 1.35rem/1.2 var(--headline);color:var(--ink)}
+.change-row,.block-done{display:flex;gap:7px;margin:5px 0}
+.change-row button,.block-done .solid{flex:1;font-size:.92rem;min-height:44px;padding:7px 4px;min-width:0}
+.change-row button:disabled{opacity:.5;cursor:default}
+.ab-note{font-weight:650;font-size:.92rem;line-height:1.45}
+.ab-note:not(:empty){padding:11px 14px;margin:8px 0;background:var(--soft);color:var(--accent);border-radius:14px}
+.ab-note.retry:not(:empty){background:var(--idea);color:var(--idea-ink)}
+.count-sheet .details{margin-top:12px}
+@media(max-width:408px){
+.abacus-col:nth-last-child(4):first-child .ab-actions,.abacus-col:nth-last-child(4):first-child~.abacus-col .ab-actions{flex-direction:column}
+.abacus-col:nth-last-child(4):first-child .ab-change,.abacus-col:nth-last-child(4):first-child~.abacus-col .ab-change{width:88%;max-width:88%}
+}
+@media(max-width:336px){.ab-change.ib{min-height:46px}.abacus-col b{font-size:.62rem}.change-row button{font-size:.8rem}.ab-brief{font-size:.87rem}.count-sheet .reader-tabs button{font-size:.76rem}}
+.study-table{border:1px solid var(--mid);border-radius:14px;margin:14px 0 16px;overflow:auto;max-width:100%}
+.study-table table{width:100%;border-spacing:0;font-size:.93rem;line-height:1.35;color:var(--ink);text-align:left;font-variant-numeric:tabular-nums}
+.study-table caption{font-weight:750;text-align:left;padding:11px 13px;background:var(--soft);color:var(--accent)}
+.study-table th,.study-table td{padding:10px;border-top:1px solid var(--line);min-width:78px}
+.study-table thead{background:var(--shade)}
+.study-table tbody th{font-weight:700}
+.study-table tbody tr:nth-child(even){background:var(--shade)}
+.word-tabs button{font-size:.84rem;min-width:0;padding:7px 2px;letter-spacing:-.015em;min-height:44px}
+@media(max-width:392px){.seg.word-tabs{display:grid;grid-template-columns:repeat(2,1fr)}.seg.word-tabs button{font-size:.9rem}}
+.word-picture.spell-card{padding:17px 12px;min-height:0;gap:8px}
+.word-picture.spell-card img{height:76px;width:76px}
+.word-picture.spell-card b,.word-picture.question-word b{font-size:1.24rem;text-align:center;line-height:1.32;overflow-wrap:anywhere}
+.word-picture.spell-card .outline{margin:3px 0 0;background:var(--panel)}
+.word-picture .word-guide{letter-spacing:.15em;word-spacing:.5em;font-weight:700;line-height:1.25;margin:0 0 3px;overflow-wrap:anywhere}
+#spell-error:not(:empty){color:var(--bad);padding:3px 0 7px}
+#vocab-feedback .show-en{font:800 1.44rem/1.35 var(--headline);margin:6px 0 9px;color:var(--accent)}
+.help-reader blockquote{margin:11px 0;background:var(--soft);padding:13px 16px;border-radius:14px;white-space:pre-line}
+.help-reader p{line-height:1.58}.help-reader h3,.help-reader h4{margin-bottom:6px}
+.read-help{margin-left:4px}

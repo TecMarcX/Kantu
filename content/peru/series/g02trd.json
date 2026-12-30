@@ -1,0 +1,1457 @@
+[
+  {
+    "id": "g02trd01",
+    "subject": "Competencias transversales",
+    "grade": 2,
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Busco y organizo recursos",
+    "title": "Busco una especie con palabras clave",
+    "intro": "Necesitas saber cómo reconocer a un oso de anteojos. El Atlas del Perú de Kantu tiene imágenes y fichas guardadas en el equipo. ¿Qué palabras pondrías en su buscador?",
+    "sections": [
+      {
+        "title": "Elijo palabras que distinguen",
+        "text": "Una palabra clave nombra lo que buscas. «Animal» abarca muchos seres vivos. «Oso de anteojos» identifica al animal de la pregunta. En el Atlas puedes empezar con «oso» y completar el nombre para precisar."
+      },
+      {
+        "title": "Reviso el resultado",
+        "text": "Abre la ficha y compara el título con tu pregunta. La explicación del oso de anteojos señala que las manchas de la cara y el pecho varían entre ejemplares. Un título y una pista del texto ayudan a decidir si encontraste lo necesario."
+      }
+    ],
+    "problem": "Carla busca el gallito de las rocas. Prueba con «aves» y no distingue la ficha que quiere. ¿Qué otra búsqueda puede hacer?",
+    "steps": [
+      "Localiza en su pregunta el nombre que distingue a esa ave.",
+      "En «Atlas del Perú» prueba «gallito de las rocas» y revisa los títulos obtenidos.",
+      "Abre la ficha y busca un dato sobre el ave, como la cresta del macho adulto."
+    ],
+    "answer": "Puede usar «gallito de las rocas» como búsqueda y confirmar el resultado con el título y un detalle de la ficha.",
+    "research": "Con un adulto, busca «oso de anteojos» en el Atlas sin conexión. En papel, escribe tres títulos de animales en tarjetas. Elige qué palabra ayudaría a encontrar uno solo.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Presenta tres títulos de un atlas peruano con animales distintos. Pídeme elegir una palabra clave precisa y verificar qué título responde a la pregunta. Haz una pregunta por vez. Propón una práctica con apoyo adulto y una alternativa en papel. Usa ejemplos sin datos personales. No pidas instalar programas, compartir archivos ni conectarse a internet.",
+    "quiz": {
+      "q": "¿Qué búsqueda es más precisa para encontrar una ficha sobre la rana gigante del Titicaca?",
+      "options": [
+        "Agua.",
+        "Animales del mundo.",
+        "Rana gigante del Titicaca."
+      ],
+      "correct": 2,
+      "explanation": "El nombre de la especie distingue mejor el tema. Muchas otras fichas podrían mencionar agua o animales."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Para encontrar «gallito de las rocas» y descartar «gallo de corral», ¿qué palabra elegirías entre rocas y corral?",
+        "answers": [
+          "rocas"
+        ],
+        "hint": "Usa el final del nombre del ave.",
+        "explanation": "«Rocas» es una palabra que aparece en el título buscado y no en el otro."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara las letras de la búsqueda con las del nombre.",
+        "q": "Escribes «cantutaa» y no aparece «Cantuta». ¿Qué revisarías primero?",
+        "options": [
+          "Si el título aparece con otra foto.",
+          "Si escribí una letra de más.",
+          "Si la imagen se descargó dos veces."
+        ],
+        "correct": 1,
+        "explanation": "Una a de más puede impedir que el buscador reconozca el nombre. Corrige la palabra y vuelve a buscar."
+      }
+    ],
+    "diagram": {
+      "title": "De la pregunta a la ficha",
+      "items": [
+        {
+          "label": "Tema",
+          "detail": "Oso de anteojos"
+        },
+        {
+          "label": "Búsqueda",
+          "detail": "Escribo el nombre"
+        },
+        {
+          "label": "Resultado",
+          "detail": "Leo una pista de la ficha"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Biblioteca Escolar Digital",
+        "url": "https://bibliotecaescolar.minedu.gob.pe/"
+      },
+      {
+        "name": "Sernanp · Áreas naturales del Perú",
+        "url": "https://visitaareasnaturales.sernanp.gob.pe/"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 330, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=330"
+      }
+    ],
+    "icono": "🔎",
+    "iconos": [
+      "🐻",
+      "⌨️",
+      "📖"
+    ]
+  },
+  {
+    "id": "g02trd02",
+    "subject": "Competencias transversales",
+    "grade": 2,
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Busco y organizo recursos",
+    "title": "Un filtro para ver solo plantas",
+    "intro": "En el Atlas del Perú de Kantu aparecen paisajes, animales y plantas. Quieres observar flores de cantuta. Además de escribir el nombre, puedes pedir que se muestren solo fichas del grupo «Plantas».",
+    "sections": [
+      {
+        "title": "Reduzco la lista",
+        "text": "Un filtro deja visibles los resultados que cumplen una condición. Al elegir «Plantas», la lista muestra especies de ese grupo. Las fichas de animales siguen guardadas y puedes volver a verlas al cambiar de filtro."
+      },
+      {
+        "title": "Combino dos condiciones",
+        "text": "Si además escribes «cantuta», el resultado debe pertenecer al grupo elegido y coincidir con la palabra. Para volver a ver todos los grupos, elige «Todo». Borra también la búsqueda si quieres ver la lista completa."
+      }
+    ],
+    "problem": "Luz dejó activo «Animales» y luego buscó «quinua». ¿Qué cambio necesita para ver la ficha de la planta?",
+    "steps": [
+      "Mira qué grupo está seleccionado. «Animales» limita la lista.",
+      "Cambia a «Plantas» o a «Todo». Conserva la palabra «quinua».",
+      "Busca el título «Quinua» entre los resultados y comprueba la categoría."
+    ],
+    "answer": "Debe cambiar el filtro. «Quinua» y «Plantas» son condiciones compatibles. La ficha estaba fuera del grupo anterior.",
+    "research": "Prueba con ayuda los filtros «Plantas» y «Animales» en el Atlas. Sin pantalla, reúne tarjetas de papel con dibujos de flores y animales. Cubre un grupo y explica por qué las tarjetas ocultas siguen en la mesa.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Simula una lista con dos plantas y dos animales del Perú. Da una búsqueda con un filtro equivocado y pide cambiar una sola condición para que aparezca el resultado. Haz una pregunta por vez. Propón una práctica con apoyo adulto y una alternativa en papel. Usa ejemplos sin datos personales. No pidas instalar programas, compartir archivos ni conectarse a internet.",
+    "quiz": {
+      "q": "Seleccionas «Plantas» y dejan de verse las vicuñas. ¿Qué ocurrió?",
+      "options": [
+        "Las vicuñas cambiaron de categoría.",
+        "Se muestran solo fichas de plantas.",
+        "Se borraron las fotos de vicuñas."
+      ],
+      "correct": 1,
+      "explanation": "El filtro cambia la parte de la lista que se ve. Las demás fichas continúan en el Atlas."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué filtro del Atlas usarías para buscar maíz y quinua? Escribe Plantas o Animales.",
+        "answers": [
+          "Plantas"
+        ],
+        "hint": "Piensa a qué grupo pertenecen ambos cultivos.",
+        "explanation": "El maíz y la quinua son plantas. Ese filtro permite buscar sus fichas en el mismo grupo."
+      },
+      {
+        "type": "choice",
+        "hint": "Hay dos condiciones que pueden limitar la lista.",
+        "q": "Quieres ver la lista completa y aún aparece una palabra en la búsqueda. ¿Qué haces?",
+        "options": [
+          "Escribo el nombre de una sola especie.",
+          "Elijo «Plantas» y conservo la palabra.",
+          "Elijo «Todo» y dejo la búsqueda vacía."
+        ],
+        "correct": 2,
+        "explanation": "«Todo» devuelve los grupos y vaciar la búsqueda retira la condición de texto."
+      }
+    ],
+    "diagram": {
+      "title": "Elijo el grupo",
+      "items": [
+        {
+          "label": "Todo",
+          "detail": "Veo distintas categorías"
+        },
+        {
+          "label": "Plantas",
+          "detail": "Busco la cantuta"
+        },
+        {
+          "label": "Animales",
+          "detail": "Busco una vicuña"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Biblioteca Escolar Digital",
+        "url": "https://bibliotecaescolar.minedu.gob.pe/"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 330, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=330"
+      }
+    ],
+    "icono": "🌺",
+    "iconos": [
+      "🧭",
+      "🌱",
+      "🐾"
+    ]
+  },
+  {
+    "id": "g02trd03",
+    "subject": "Competencias transversales",
+    "grade": 2,
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Busco y organizo recursos",
+    "title": "Amplío una foto para descubrir un detalle",
+    "intro": "En el Atlas del Perú, la foto de las Líneas de Nasca muestra un colibrí visto desde arriba. En una pantalla pequeña cuesta distinguir el trazo de las alas. ¿Cómo mirar un detalle sin perder la vista del conjunto?",
+    "sections": [
+      {
+        "title": "Del conjunto al detalle",
+        "text": "Observa primero toda la figura para ubicar el pico y las alas. Toca la foto o el control «Ampliar». En la vista ampliada, busca los cambios de dirección de una de las líneas. El tamaño visible depende de la pantalla."
+      },
+      {
+        "title": "Vuelvo a comparar",
+        "text": "Cierra la vista ampliada para volver a la ficha y lee su explicación. Ampliar la vista cambia cómo observas la imagen. La fotografía guardada sigue siendo la misma y una parte borrosa puede seguir sin distinguirse."
+      }
+    ],
+    "problem": "Pablo quiere saber dónde se une un ala al cuerpo del colibrí. Al ampliar, se fija solo en la punta de las plumas. ¿Cómo recupera la referencia?",
+    "steps": [
+      "Vuelve a mirar el contorno entero para encontrar el cuerpo.",
+      "Ubica el sitio donde empieza el ala y dirige allí la atención al ampliar.",
+      "Regresa a la vista completa y comprueba si puedes señalar el mismo punto."
+    ],
+    "answer": "Conviene alternar la figura completa y el detalle. La vista general ubica el ala y la ampliada ayuda a seguir el trazo.",
+    "research": "Abre con ayuda «Líneas de Nasca» en el Atlas y compara las dos vistas. Sin pantalla, dibuja en papel un ave y haz otra versión más grande de un ala. Muestra dónde encaja en el primer dibujo.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Ayúdame a elegir cuándo observar una imagen completa y cuándo ampliarla. Usa un colibrí dibujado en el suelo y pregunta qué detalle estudiaría en cada vista. Haz una pregunta por vez. Propón una práctica con apoyo adulto y una alternativa en papel. Usa ejemplos sin datos personales. No pidas instalar programas, compartir archivos ni conectarse a internet.",
+    "quiz": {
+      "q": "Si quieres distinguir un trazo pequeño de la foto en el Atlas, ¿qué control te ayuda?",
+      "options": [
+        "Guardar.",
+        "Mis apuntes.",
+        "Ampliar."
+      ],
+      "correct": 2,
+      "explanation": "«Ampliar» abre una vista para observar la imagen. Guardar y anotar sirven para otras tareas."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Para observar toda la figura y saber dónde queda una de sus partes, ¿qué vista eliges primero? Escribe completa o parcial.",
+        "answers": [
+          "completa",
+          "la completa",
+          "vista completa"
+        ],
+        "hint": "Busca la vista donde quepan a la vez el cuerpo, el pico y las alas.",
+        "explanation": "La figura completa permite situar una parte en relación con las otras."
+      },
+      {
+        "type": "choice",
+        "hint": "Distingue el tamaño en pantalla de la información original.",
+        "q": "Una zona sigue borrosa tras ampliar. ¿Qué explicación es razonable?",
+        "options": [
+          "La foto original puede no mostrar ese detalle con claridad.",
+          "Se cambió la forma real del geoglifo.",
+          "Ampliar siempre añade detalles nuevos."
+        ],
+        "correct": 0,
+        "explanation": "Una vista más grande no recupera automáticamente información que la foto no registró."
+      }
+    ],
+    "diagram": {
+      "title": "Miro en dos tamaños",
+      "items": [
+        {
+          "label": "Foto completa",
+          "detail": "Localizo la figura"
+        },
+        {
+          "label": "Detalle",
+          "detail": "Sigo una línea del ala"
+        },
+        {
+          "label": "Regreso",
+          "detail": "Ubico el detalle en la figura"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "Ministerio de Cultura · Líneas y geoglifos de Nasca y Palpa",
+        "url": "https://patrimoniomundial.cultura.pe/sitiosdelpatrimoniomundial/l%C3%ADneas-y-geoglifos-de-nasca-y-palpa"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 330, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=330"
+      }
+    ],
+    "icono": "🔍",
+    "iconos": [
+      "🏜️",
+      "🐦",
+      "🖼️"
+    ]
+  },
+  {
+    "id": "g02trd04",
+    "subject": "Competencias transversales",
+    "grade": 2,
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Busco y organizo recursos",
+    "title": "Uso un marcador para volver a una ficha",
+    "intro": "Un equipo prepara una exposición sobre el volcán Misti y la catarata de Gocta. Desea volver a esas dos fichas del Atlas sin buscar de nuevo entre todos los lugares del Perú.",
+    "sections": [
+      {
+        "title": "Marco una ficha",
+        "text": "Al abrir una ficha, el botón «Guardar» con forma de marcador permite incluirla en «Guardados». Si el marcador ya está activo, la ficha ya pertenece a esa lista. Revisa su estado antes de tocarlo."
+      },
+      {
+        "title": "Distingo marcador e imagen",
+        "text": "El marcador permite volver a la ficha con su texto y sus actividades. «Guardar la imagen» prepara una copia de la foto. Si quieres volver a leer las preguntas de la ficha, usa el marcador."
+      }
+    ],
+    "problem": "Eva guardó una imagen de Gocta y la ve entre las fotos del equipo. También quiere abrir fácilmente la explicación del Atlas. ¿Qué puede hacer?",
+    "steps": [
+      "Distingue el archivo de imagen de la ficha que contiene texto.",
+      "Abre «Catarata de Gocta» en el Atlas. Si aún no está marcada, usa «Guardar».",
+      "Ve a «Guardados» y busca el título para volver a su explicación."
+    ],
+    "answer": "Debe marcar la ficha y abrirla desde «Guardados». La imagen por sí sola no contiene las preguntas de observación.",
+    "research": "Con permiso de un adulto, localiza «Volcán Misti» y revisa el marcador. Sin pantalla, coloca una pestaña de papel en una página de un libro para volver a ella y explica cómo se parece al marcador.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Compara una ficha marcada con una imagen guardada aparte. Pide elegir la opción para volver a leer un texto y la opción para conservar solo la imagen. Haz una pregunta por vez. Propón una práctica con apoyo adulto y una alternativa en papel. Usa ejemplos sin datos personales. No pidas instalar programas, compartir archivos ni conectarse a internet.",
+    "quiz": {
+      "q": "¿Qué conserva el marcador de una ficha en Kantu?",
+      "options": [
+        "Un acceso a la ficha en «Guardados».",
+        "Una nueva fotografía tomada por el dispositivo.",
+        "Una copia impresa de toda la colección."
+      ],
+      "correct": 0,
+      "explanation": "El marcador añade un acceso a la lista «Guardados». No toma otra foto ni imprime la ficha."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿En qué lista buscas una ficha marcada en Kantu? Elige Guardados o Plantas.",
+        "answers": [
+          "Guardados",
+          "en Guardados"
+        ],
+        "hint": "Es la lista que reúne los elementos que decidiste marcar.",
+        "explanation": "«Guardados» reúne las fichas elegidas. «Plantas» filtra un tipo de contenido del Atlas."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa qué acción sería posible si la ficha ya está en la lista.",
+        "q": "Una ficha muestra «Quitar de guardados». ¿Qué indica el mensaje?",
+        "options": [
+          "Que solo existe una foto sin texto.",
+          "Que todavía hace falta marcarla por primera vez.",
+          "Que la ficha ya está marcada."
+        ],
+        "correct": 2,
+        "explanation": "El botón ofrece retirarla porque ya figura en «Guardados». Si quieres conservarla allí, deja el marcador como está."
+      }
+    ],
+    "diagram": {
+      "title": "Dos lugares para la exposición",
+      "items": [
+        {
+          "label": "Misti",
+          "detail": "Localizo su ficha"
+        },
+        {
+          "label": "Marcador",
+          "detail": "Reviso si ya está activo"
+        },
+        {
+          "label": "Guardados",
+          "detail": "Vuelvo a las fichas elegidas"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Biblioteca Escolar Digital",
+        "url": "https://bibliotecaescolar.minedu.gob.pe/"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 330, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=330"
+      }
+    ],
+    "icono": "🔖",
+    "iconos": [
+      "🗻",
+      "⭐",
+      "📚"
+    ]
+  },
+  {
+    "id": "g02trd05",
+    "subject": "Competencias transversales",
+    "grade": 2,
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Busco y organizo recursos",
+    "title": "Guardo una idea y una duda en Mis apuntes",
+    "intro": "En la ficha «Vicuña» del Atlas del Perú, una estudiante descubre que la vicuña es un animal silvestre de la puna. Quiere conservar ese dato y recordar una pregunta para clase.",
+    "sections": [
+      {
+        "title": "Separo lo aprendido de lo pendiente",
+        "text": "Abre «Mis apuntes» dentro de la ficha. Escribe una idea corta con tus palabras, como «La vicuña vive en la puna». En otra línea formula una duda, por ejemplo «¿Cómo se protege del frío?»."
+      },
+      {
+        "title": "Compruebo en qué ficha quedó",
+        "text": "Los apuntes de Kantu se guardan automáticamente en ese dispositivo y quedan asociados a la ficha abierta. Para volver a ver la nota, regresa a esa misma ficha. Respeta lo que ya esté escrito en el espacio."
+      }
+    ],
+    "problem": "Mario escribió su duda en «Vicuña» y la busca en «Alpaca». No aparece. ¿Qué conviene revisar antes de volver a escribir?",
+    "steps": [
+      "Recuerda el título donde se tomó el apunte. Fue «Vicuña».",
+      "Vuelve a abrir esa ficha en el mismo dispositivo.",
+      "Despliega «Mis apuntes» y comprueba si aparece la pregunta."
+    ],
+    "answer": "Conviene revisar «Mis apuntes» en «Vicuña». Aunque los dos animales se parezcan, las fichas tienen espacios de notas separados.",
+    "research": "Con ayuda, elige una ficha y añade un dato de estudio y una duda en un espacio disponible. En papel, dobla una hoja en dos partes y escribe ambos bajo el título de la ficha.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Muestra una breve descripción de una vicuña y pide una nota con un dato y una pregunta pendiente. Ayúdame a distinguir lo que dice la fuente de lo que todavía quiero saber. Haz una pregunta por vez. Propón una práctica con apoyo adulto y una alternativa en papel. Usa ejemplos sin datos personales. No pidas instalar programas, compartir archivos ni conectarse a internet.",
+    "quiz": {
+      "q": "¿Cuál de estas líneas sirve como duda pendiente tras leer que la vicuña es silvestre?",
+      "options": [
+        "La vicuña es silvestre.",
+        "La ficha se llama Vicuña.",
+        "¿Qué lugares de la puna prefiere?"
+      ],
+      "correct": 2,
+      "explanation": "Una pregunta expresa algo que falta averiguar. Las otras dos líneas comunican datos que ya conocemos."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "En Kantu, «Mis ___» es el espacio para registrar una idea de la ficha. Completa con apuntes o fotos.",
+        "answers": [
+          "apuntes"
+        ],
+        "hint": "Piensa en una nota que escribes para recordar.",
+        "explanation": "«Mis apuntes» es el espacio de escritura que acompaña a la ficha."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca una manera de separar lo confirmado de lo pendiente.",
+        "q": "¿Qué organización ayuda a revisar más tarde el apunte?",
+        "options": [
+          "Escribir el dato en una línea y la pregunta en otra.",
+          "Unir una suposición y un dato sin distinguirlos.",
+          "Escribir solamente un título que ya conoces."
+        ],
+        "correct": 0,
+        "explanation": "Separar en dos líneas ayuda a reconocer de inmediato la idea y la duda."
+      }
+    ],
+    "diagram": {
+      "title": "Una nota con dos partes",
+      "items": [
+        {
+          "label": "Ficha",
+          "detail": "Vicuña"
+        },
+        {
+          "label": "Idea",
+          "detail": "Vive en la puna"
+        },
+        {
+          "label": "Pregunta",
+          "detail": "¿Cómo se protege del frío?"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "Sernanp · Áreas naturales del Perú",
+        "url": "https://visitaareasnaturales.sernanp.gob.pe/"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 330, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=330"
+      }
+    ],
+    "icono": "📝",
+    "iconos": [
+      "🦙",
+      "💡",
+      "❓"
+    ]
+  },
+  {
+    "id": "g02trd06",
+    "subject": "Competencias transversales",
+    "grade": 2,
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Busco y organizo recursos",
+    "title": "Reconozco un recurso disponible sin conexión",
+    "intro": "La clase prepara dibujos de flores. El aula no tiene internet. ¿Cómo saber qué ilustración se podrá abrir en el dispositivo?",
+    "sections": [
+      {
+        "title": "Encuentro lo que ya está en el equipo",
+        "text": "En la Biblioteca de Kantu abre «Láminas e ilustraciones». El filtro «Sin conexión» muestra el material que el equipo ya tiene. Algunas obras vienen incluidas y otras aparecen allí si antes se descargaron."
+      },
+      {
+        "title": "Reviso la disponibilidad",
+        "text": "Elige el curso Ciencia y Tecnología y busca «flor». Abre «La flor y sus partes». Comprueba el aviso «Disponible sin conexión» y sigue la línea que llega a un pétalo. El filtro «Dos caras» indica si hay frente y reverso. Ese dato por sí solo no indica si la obra ya está en el equipo."
+      }
+    ],
+    "problem": "Alma ve dos recursos sobre plantas. Uno dice que se descargará al abrirlo por primera vez y el otro indica «Disponible sin conexión». Sin internet, ¿cuál puede usar ahora?",
+    "steps": [
+      "Lee el mensaje de cada recurso antes de intentar abrir el archivo.",
+      "El primero requiere una descarga y el aula no tiene conexión.",
+      "El segundo ya está disponible. Abre la ilustración y localiza la parte que necesitas."
+    ],
+    "answer": "Alma puede usar el segundo recurso porque está en el equipo. El otro puede esperar.",
+    "research": "Con un adulto, localiza la ilustración de la flor y dibuja una de sus partes. En papel, prepara tarjetas de libros con las marcas «en el aula» o «por traer». Elige los que podrías consultar ahora.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Plantea casos de publicaciones ya disponibles y otras que faltan por descargar. Pregúntame cuál puedo leer en un lugar sin internet y qué aviso me ayuda a decidir. Haz una pregunta por vez. Propón una práctica con apoyo adulto y una alternativa en papel. Usa ejemplos sin datos personales. No pidas instalar programas, compartir archivos ni conectarse a internet.",
+    "quiz": {
+      "q": "¿Qué sabes de un recurso solo por verlo en «Dos caras»?",
+      "options": [
+        "Ya está guardado en el equipo.",
+        "Tiene frente y reverso.",
+        "Necesita internet cada vez que se abre."
+      ],
+      "correct": 1,
+      "explanation": "El filtro describe las caras del material. Hay que revisar aparte su disponibilidad."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Para ver solo lo que ya está en el equipo, completa el filtro «Sin ___». Elige conexión o título.",
+        "answers": [
+          "conexión"
+        ],
+        "hint": "Piensa qué falta en un aula sin internet.",
+        "explanation": "«Sin conexión» reúne los materiales que ya se encuentran en el dispositivo."
+      },
+      {
+        "type": "choice",
+        "hint": "Necesitas algo que ya esté en el equipo.",
+        "q": "Una ficha anuncia una primera descarga y no hay internet. ¿Qué puedes hacer hoy?",
+        "options": [
+          "Pulsar varias veces el mismo enlace de descarga.",
+          "Buscar otro material disponible sobre el mismo tema.",
+          "Cambiar de curso para que el archivo se descargue solo."
+        ],
+        "correct": 1,
+        "explanation": "Otro recurso local puede servir al mismo propósito. Repetir el intento sin conexión no completa una descarga."
+      }
+    ],
+    "diagram": {
+      "title": "Una ilustración para hoy",
+      "items": [
+        {
+          "label": "Biblioteca",
+          "detail": "Láminas e ilustraciones"
+        },
+        {
+          "label": "Sin conexión",
+          "detail": "Ya está en el equipo"
+        },
+        {
+          "label": "Flor",
+          "detail": "Sigo la línea del pétalo"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Kit de láminas para primaria (PDF en biblioteca, 39 MB)",
+        "url": "https://bibliotecaescolar.minedu.gob.pe/items/92fae058-b1e6-45c2-b57c-b67e1c8f9a73"
+      },
+      {
+        "name": "LadyofHats y Serg!o · La flor y sus partes, Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Mature_flower_diagram-es.svg"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 330, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=330"
+      }
+    ],
+    "icono": "🌺",
+    "iconos": [
+      "📚",
+      "📴",
+      "🌷"
+    ]
+  },
+  {
+    "id": "g02trd07",
+    "subject": "Competencias transversales",
+    "grade": 2,
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Aprendo con retos interactivos",
+    "title": "Configuro una práctica de cálculos con ayuda",
+    "intro": "Quieres escribir resultados de sumas y ver por qué acertaste o en qué te equivocaste antes de seguir. Hay dos decisiones distintas al preparar una prueba en Kantu.",
+    "sections": [
+      {
+        "title": "Elijo la forma de responder",
+        "text": "En «Preparar prueba» elige 2.º de primaria y Matemática. «Resolver cálculos» sirve para escribir resultados numéricos. «Marcar alternativas» permite escoger una respuesta de una lista. «Completar palabras» sirve para escribir palabras cortas."
+      },
+      {
+        "title": "Decido cuándo ver la explicación",
+        "text": "En el modo «Con ayuda» compruebas cada respuesta y lees su explicación antes de pasar a otra. En «Simulacro» hay un plazo y revisas las soluciones al terminar. El modo y el tipo de pregunta se eligen por separado."
+      }
+    ],
+    "problem": "Luis quiere elegir entre respuestas ya escritas y leer la explicación de cada una al responder. ¿Qué dos opciones necesita combinar?",
+    "steps": [
+      "Identifica la forma de respuesta. Luis quiere escoger de una lista.",
+      "Selecciona «Marcar alternativas». Revisa que haya preguntas disponibles para el curso elegido.",
+      "Selecciona «Con ayuda» porque Luis quiere leer cada explicación antes de seguir."
+    ],
+    "answer": "La combinación es «Marcar alternativas» y «Con ayuda». Una opción define cómo responde y la otra cuándo revisa.",
+    "research": "Con un adulto, prepara una práctica breve de Matemática en el equipo. En papel, hagan dos tarjetas con la misma suma, una con opciones y otra con espacio para escribir el resultado. Pongan la explicación al reverso.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Presenta dos deseos de práctica, uno sobre cómo responder y otro sobre cuándo recibir la explicación. Ayúdame a combinar un tipo de pregunta y un modo apropiados. Haz una pregunta por vez. Propón una práctica con apoyo adulto y una alternativa en papel. Usa ejemplos sin datos personales. No pidas instalar programas, compartir archivos ni conectarse a internet.",
+    "quiz": {
+      "q": "Quieres escribir el resultado de 16 + 8 sin elegir de una lista. ¿Qué tipo de pregunta seleccionas?",
+      "options": [
+        "Resolver cálculos.",
+        "Completar palabras.",
+        "Marcar alternativas."
+      ],
+      "correct": 0,
+      "explanation": "La respuesta que necesitas escribir es un número. El formato de cálculo ofrece ese tipo de entrada."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué modo reúne las soluciones para el final? Elige Simulacro o Con ayuda.",
+        "answers": [
+          "Simulacro",
+          "el simulacro"
+        ],
+        "hint": "Recuerda cuál tiene un plazo de respuesta.",
+        "explanation": "En «Simulacro» se revisan las soluciones al terminar la prueba."
+      },
+      {
+        "type": "choice",
+        "hint": "Distingue lo que escribes de cuándo revisas.",
+        "q": "Ana ya usa «Con ayuda» y quiere pasar de cálculos a palabras sin perder las explicaciones inmediatas. ¿Qué debe ajustar?",
+        "options": [
+          "Solo el número de preguntas.",
+          "Solo el tipo de pregunta, si hay palabras disponibles.",
+          "Solo el modo, pasando a Simulacro."
+        ],
+        "correct": 1,
+        "explanation": "El tipo de pregunta cambia la entrada. Mantener «Con ayuda» permite seguir revisando cada explicación al responder."
+      }
+    ],
+    "diagram": {
+      "title": "Dos decisiones antes de empezar",
+      "items": [
+        {
+          "label": "Curso",
+          "detail": "Matemática de segundo"
+        },
+        {
+          "label": "Formato",
+          "detail": "Escribo un número"
+        },
+        {
+          "label": "Con ayuda",
+          "detail": "Reviso cada explicación"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 330, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=330"
+      }
+    ],
+    "icono": "🧮",
+    "iconos": [
+      "🎒",
+      "🔢",
+      "💬"
+    ]
+  },
+  {
+    "id": "g02trd08",
+    "subject": "Competencias transversales",
+    "grade": 2,
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Aprendo con retos interactivos",
+    "title": "Distingo repetir y reflejar en el taller",
+    "intro": "Al mirar un tejido puedes reconocer dibujos que aparecen varias veces. En el Taller de patrones de Kantu vas a practicar con cuadros de colores. En una pantalla, una misma fila puede dar dos resultados según la regla del juego.",
+    "sections": [
+      {
+        "title": "Leo el modelo de la izquierda",
+        "text": "La cuadrícula tiene ocho columnas. Cada columna es una tira vertical. Las cuatro primeras muestran el modelo. Se pinta en las otras cuatro. En «Repetir» empiezas la quinta columna copiando la primera y sigues en el mismo orden."
+      },
+      {
+        "title": "Pruebo el efecto de un espejo",
+        "text": "En «Reflejar» imagina un espejo entre las columnas 4 y 5. La quinta copia a la cuarta, la sexta a la tercera, la séptima a la segunda y la octava a la primera. Tras completar el dibujo, pulsa «Comprobar». Si hay un error, compara la fila señalada con el modelo."
+      }
+    ],
+    "problem": "En una fila hay, de izquierda a derecha, maíz, pino, añil y morado. Al usar «Reflejar», Sara pintó de maíz el cuadro 5. ¿Cómo lo corrige?",
+    "steps": [
+      "Ubica el centro entre los cuadros 4 y 5 de la misma fila.",
+      "Mira el cuadro 4. Es morado y es el vecino del 5 al otro lado del espejo.",
+      "Elige morado y vuelve a pintar el cuadro 5. Sigue hacia afuera y comprueba el diseño."
+    ],
+    "answer": "El cuadro 5 debe quedar morado. Maíz iría allí si se usara «Repetir».",
+    "research": "Con un adulto, prueba las dos reglas en el taller o en tiras de ocho cuadrados de papel. Si tienen la tarjeta «Faja» del Museo Pachacamac, busquen qué motivos se repiten en esa pieza. Inventen su propio diseño.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Usa cuatro símbolos diferentes como modelo. Pídeme completar una fila por repetición y otra por reflejo. Si me equivoco, indica la columna que debo comparar y deja que corrija. Haz una pregunta por vez. Propón una práctica con apoyo adulto y una alternativa en papel. Usa ejemplos sin datos personales. No pidas instalar programas, compartir archivos ni conectarse a internet.",
+    "quiz": {
+      "q": "El modelo empieza por pino y termina por añil. En «Repetir», ¿con qué color comienza la mitad derecha?",
+      "options": [
+        "Pino.",
+        "El último color usado en otra fila.",
+        "Añil."
+      ],
+      "correct": 0,
+      "explanation": "Al repetir se copia el orden inicial, así que el primer cuadro de ambas mitades coincide."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En «Reflejar», ¿de qué columna del modelo se copia el color de la columna 6? Escribe el número.",
+        "answers": [
+          "3"
+        ],
+        "hint": "La columna 6 es la segunda desde el centro hacia la derecha. Cuenta dos desde el centro hacia la izquierda.",
+        "explanation": "Las parejas centrales son 4 con 5 y 3 con 6. Por eso se mira la columna 3."
+      },
+      {
+        "type": "choice",
+        "hint": "La mitad izquierda se conserva para comparar.",
+        "q": "El taller señala una casilla de la segunda fila. ¿Cómo usas esa pista?",
+        "options": [
+          "Reviso la pareja de esa casilla en la misma fila.",
+          "Cambio de modo sin mirar la fila.",
+          "Intento repintar las cuatro columnas del modelo."
+        ],
+        "correct": 0,
+        "explanation": "La pista localiza una diferencia. Revisar esa fila permite corregirla sin alterar el modelo."
+      }
+    ],
+    "diagram": {
+      "title": "El centro de un reflejo",
+      "items": [
+        {
+          "label": "Columna 4",
+          "detail": "Último cuadro del modelo"
+        },
+        {
+          "label": "Columna 5",
+          "detail": "Copia a su vecino del centro"
+        },
+        {
+          "label": "Comprobar",
+          "detail": "Reviso la fila indicada"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "Museo Pachacamac · Faja (tarjetas del museo, PDF de 6 MB, p. 12)",
+        "url": "https://pachacamac.cultura.pe/sites/default/files/material/archivos/Flashcards%20El%20ABC%20de%20las%20colecciones%20del%20Museo%20Pachacamac.pdf#page=12"
+      },
+      {
+        "name": "MINEDU · Semana de la Educación Artística (2025)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/60708-bienvenidos-a-la-semana-de-la-educacion-artistica-2025"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 330, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=330"
+      }
+    ],
+    "icono": "🧩",
+    "iconos": [
+      "🧵",
+      "🪞",
+      "✅"
+    ]
+  },
+  {
+    "id": "g02trd09",
+    "subject": "Competencias transversales",
+    "grade": 2,
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Aprendo con retos interactivos",
+    "title": "Dibujo por casillas y guardo mi diseño",
+    "intro": "Una pequeña flor se puede construir con una casilla de color maíz y otras cuatro a su alrededor. El reto es pintarlas en una cuadrícula y guardar una imagen de tu creación.",
+    "sections": [
+      {
+        "title": "Preparo el espacio y la paleta",
+        "text": "En «Crear», dentro del Taller de patrones de Kantu, toda la cuadrícula se puede pintar. Busca una zona libre de tres filas por tres columnas. Si hay un trabajo que debes conservar, usa papel. Selecciona «Maíz» y toca el centro de la zona. Cambia a «Morado» y toca las casillas de arriba, abajo y ambos lados del centro."
+      },
+      {
+        "title": "Corrijo un punto y conservo la imagen",
+        "text": "Una fila va de lado a lado y una columna va de arriba abajo. Si coloreaste una esquina de más, elige «Marfil» y toca solo esa casilla para devolverle el fondo. «Guardar mi diseño» permite obtener una imagen PNG, un archivo que conserva el dibujo."
+      }
+    ],
+    "problem": "Inés quiere una flor en forma de cruz. Tiene un centro amarillo y cinco casillas moradas, incluida una esquina que se pintó por error. ¿Cómo corrige el dibujo sin empezar otra vez?",
+    "steps": [
+      "Cuenta los vecinos que tocan los lados del centro. Son cuatro.",
+      "Ubica la esquina que solo toca la punta del centro. Elige «Marfil» y toca esa esquina.",
+      "Revisa que queden el centro y los cuatro vecinos. Con ayuda de un adulto, pulsa «Guardar mi diseño» si quieres conservar una imagen."
+    ],
+    "answer": "Inés conserva cinco casillas de color. La corrección afecta solo a la esquina sobrante.",
+    "research": "Prueba en una cuadrícula vacía con un adulto. Si usan papel, dibujen nueve cuadrados y coloquen papelitos de colores en lugar de pintar. Retiren un papelito para ensayar una corrección.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Ayúdame a crear un dibujo de pocos cuadros en una cuadrícula de tres por tres. Indica posiciones con palabras sencillas. Pídeme reconocer una casilla sobrante y corregirla. Haz una pregunta por vez. Propón una práctica con apoyo adulto y una alternativa en papel. Usa ejemplos sin datos personales. No pidas instalar programas, compartir archivos ni conectarse a internet.",
+    "quiz": {
+      "q": "¿Qué modo del taller permite pintar también en la mitad izquierda?",
+      "options": [
+        "Reflejar.",
+        "Crear.",
+        "Repetir."
+      ],
+      "correct": 1,
+      "explanation": "En «Crear» está disponible toda la cuadrícula. En los otros dos modos la mitad izquierda es el modelo."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué color devuelve el fondo a una casilla en el taller? Elige Marfil o Maíz.",
+        "answers": [
+          "Marfil"
+        ],
+        "hint": "Es el tono claro de las casillas vacías.",
+        "explanation": "«Marfil» devuelve el color del fondo. «Maíz» pinta de amarillo."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa en qué querrías volver a mirar.",
+        "q": "¿Qué obtienes con «Guardar mi diseño» en este taller?",
+        "options": [
+          "Un archivo de imagen con mi dibujo.",
+          "Una prueba con preguntas sobre mi dibujo.",
+          "Un texto que cuenta cómo pinté cada cuadro."
+        ],
+        "correct": 0,
+        "explanation": "El archivo PNG muestra cómo quedó la cuadrícula pintada. No guarda una explicación de los pasos."
+      }
+    ],
+    "diagram": {
+      "title": "Una flor de cinco cuadros",
+      "items": [
+        {
+          "label": "Maíz",
+          "detail": "Una casilla central"
+        },
+        {
+          "label": "Morado",
+          "detail": "Cuatro casillas vecinas"
+        },
+        {
+          "label": "Imagen PNG",
+          "detail": "Guardo el dibujo"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Semana de la Educación Artística (2025)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/60708-bienvenidos-a-la-semana-de-la-educacion-artistica-2025"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 330, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=330"
+      }
+    ],
+    "icono": "🎨",
+    "iconos": [
+      "🟨",
+      "🌼",
+      "🖼️"
+    ]
+  },
+  {
+    "id": "g02trd10",
+    "subject": "Competencias transversales",
+    "grade": 2,
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Creo con imágenes y textos",
+    "title": "Coloco el cursor para corregir una frase",
+    "intro": "En una página escrita en un editor de textos aparece «Miave vuela». Faltó separar dos palabras. Con el cursor se puede corregir justo ese lugar sin volver a escribir la oración.",
+    "sections": [
+      {
+        "title": "Reconozco la marca de escritura",
+        "text": "En un editor de textos del equipo, el cursor de escritura es una pequeña marca, a menudo una raya vertical que parpadea. Señala dónde aparecerá lo próximo que escribas. Toca o haz clic entre dos letras para colocarla. En un teclado con flechas puedes moverla letra por letra."
+      },
+      {
+        "title": "Hago espacio entre palabras",
+        "text": "Si te falta separar dos palabras, coloca el cursor en la unión y pulsa una vez la barra espaciadora. Lee el resultado. Para añadir una letra que falta, coloca el cursor donde iría y escribe solo esa letra."
+      }
+    ],
+    "problem": "Nora escribió «Elgato duerme». ¿Dónde coloca el cursor y qué tecla usa para obtener «El gato duerme»?",
+    "steps": [
+      "Lee en voz alta para reconocer las palabras «El» y «gato».",
+      "Sitúa la marca de escritura después de la letra l y antes de la g.",
+      "Pulsa la barra espaciadora una vez. Comprueba que las palabras quedaron separadas y que «duerme» conserva su lugar."
+    ],
+    "answer": "La marca va entre la l y la g. Un espacio allí forma «El gato duerme».",
+    "research": "Con un adulto, prueba la corrección en una frase nueva de un editor disponible sin conexión. En papel, usa tarjetas con letras y una tira delgada como cursor. Separa dos palabras insertando una tarjeta en blanco.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Muéstrame una frase sobre un ave con dos palabras pegadas. Pide indicar entre qué letras pondría el cursor y qué tecla pulsaría. Comprueba el resultado conmigo. Haz una pregunta por vez. Propón una práctica con apoyo adulto y una alternativa en papel. Usa ejemplos sin datos personales. No pidas instalar programas, compartir archivos ni conectarse a internet.",
+    "quiz": {
+      "q": "En «Lasal», ¿qué haría la barra espaciadora con el cursor entre la primera a y la s?",
+      "options": [
+        "Borraría la letra s.",
+        "Separaría las dos partes.",
+        "Movería la primera parte al final."
+      ],
+      "correct": 1,
+      "explanation": "La barra introduce un espacio en el lugar del cursor. La lectura queda «La sal», con dos palabras distintas."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "A «Pto» le falta una letra para formar el nombre de un ave que hace «cuac». ¿Qué letra escribes entre la P y la t?",
+        "answers": [
+          "a"
+        ],
+        "hint": "Di el nombre del ave despacio.",
+        "explanation": "El cursor va después de P. Al introducir la a se forma «Pato»."
+      },
+      {
+        "type": "choice",
+        "hint": "Fíjate en la pequeña raya que puedes mover.",
+        "q": "¿Dónde aparece la letra nueva al pulsar una tecla en un texto sin seleccionar?",
+        "options": [
+          "Siempre al comienzo de la página.",
+          "En el lugar de la marca de escritura.",
+          "Siempre al final de la frase."
+        ],
+        "correct": 1,
+        "explanation": "El cursor señala el punto donde se insertará la letra. Por eso puedes completar palabras en mitad del texto."
+      }
+    ],
+    "diagram": {
+      "title": "Una corrección pequeña",
+      "items": [
+        {
+          "label": "Miave",
+          "detail": "Veo dos palabras juntas"
+        },
+        {
+          "label": "Cursor",
+          "detail": "Después de la i"
+        },
+        {
+          "label": "Mi ave",
+          "detail": "Agrego un espacio"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "LibreOffice · Teclado en Writer",
+        "url": "https://help.libreoffice.org/latest/es/text/swriter/04/01020000.html"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 330, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=330"
+      }
+    ],
+    "icono": "⌨️",
+    "iconos": [
+      "👀",
+      "📍",
+      "📝"
+    ]
+  },
+  {
+    "id": "g02trd11",
+    "subject": "Competencias transversales",
+    "grade": 2,
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Creo con imágenes y textos",
+    "title": "Inserto mi dibujo en una página con título",
+    "intro": "Tienes un dibujo de una flor guardado como imagen y quieres verlo debajo del título «Mi jardín». Puedes reunir ambos en un documento de un editor de textos instalado en el equipo.",
+    "sections": [
+      {
+        "title": "Preparo un lugar para la imagen",
+        "text": "Con ayuda, abre una página nueva en un editor como Writer. Escribe el título y pasa a una línea nueva con la tecla Enter o Intro. Revisa que el cursor esté debajo del título. En algunos equipos la tecla muestra una flecha doblada."
+      },
+      {
+        "title": "Elijo el archivo correcto",
+        "text": "En Writer, abre «Insertar» y luego «Imagen». Con un adulto, busca en la carpeta de tus dibujos, revisa el nombre y la vista pequeña del archivo si se muestra. Elige el dibujo y confirma la inserción. Los nombres de los controles pueden cambiar en otros editores."
+      }
+    ],
+    "problem": "En la carpeta de Lía hay dos dibujos propios, flor.png y nube.png. El título de su página es «La flor de mi maceta». ¿Cómo añade la imagen que corresponde?",
+    "steps": [
+      "Sitúa el cursor debajo del título en el documento.",
+      "Abre «Insertar» y «Imagen». Localiza flor.png y verifica que muestra la flor.",
+      "Confirma la selección y observa si la imagen y el título se ven en la misma página."
+    ],
+    "answer": "Lía debe insertar flor.png debajo del título. Escribir ese nombre en la página solo mostraría letras.",
+    "research": "Con un adulto, inserta un dibujo tuyo en un documento nuevo sin internet. Si no cuentan con editor, prepara dos dibujos de papel, un título y una hoja. Elige el dibujo que corresponde y ponlo bajo el título.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Ofrece tres nombres de archivos de dibujos propios y un título. Pídeme elegir una imagen y explicar dónde colocarla. Simula el menú de un editor de textos con lenguaje sencillo. Haz una pregunta por vez. Propón una práctica con apoyo adulto y una alternativa en papel. Usa ejemplos sin datos personales. No pidas instalar programas, compartir archivos ni conectarse a internet.",
+    "quiz": {
+      "q": "Escribiste «pez.png» debajo del título y ves solo esas letras. ¿Qué paso permite mostrar el dibujo en Writer?",
+      "options": [
+        "Usar «Insertar» e «Imagen» y elegir el archivo.",
+        "Escribir el nombre en letras más grandes.",
+        "Añadir otro espacio debajo del nombre."
+      ],
+      "correct": 0,
+      "explanation": "Escribir un nombre produce texto. La orden de insertar una imagen incorpora el dibujo guardado."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "En el menú «Insertar» de Writer, ¿qué opción sirve para añadir un dibujo guardado? Elige Imagen o Tabla.",
+        "answers": [
+          "Imagen",
+          "la imagen"
+        ],
+        "hint": "Busca el tipo de contenido al que pertenece el dibujo.",
+        "explanation": "«Imagen» permite elegir un archivo de dibujo. «Tabla» crea una cuadrícula para organizar información."
+      },
+      {
+        "type": "choice",
+        "hint": "El lugar del cursor ayuda a indicar dónde quieres el dibujo.",
+        "q": "Quieres que tu imagen quede debajo del título. ¿Qué preparas antes de insertarla?",
+        "options": [
+          "Un espacio entre dos letras del título.",
+          "Otro documento que solo tenga el título.",
+          "Una nueva línea bajo el título, con el cursor allí."
+        ],
+        "correct": 2,
+        "explanation": "Colocar el cursor en la línea siguiente prepara un espacio para la imagen sin partir el título."
+      }
+    ],
+    "diagram": {
+      "title": "Mi jardín en una página",
+      "items": [
+        {
+          "label": "Carpeta",
+          "detail": "Busco mis dibujos"
+        },
+        {
+          "label": "flor.png",
+          "detail": "Reviso qué dibujo es"
+        },
+        {
+          "label": "Documento",
+          "detail": "Título y dibujo juntos"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "LibreOffice · Insertar imagen en Writer",
+        "url": "https://help.libreoffice.org/latest/es/text/swriter/guide/insert_graphic.html"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 330, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=330"
+      }
+    ],
+    "icono": "🖼️",
+    "iconos": [
+      "📁",
+      "🌻",
+      "📄"
+    ]
+  },
+  {
+    "id": "g02trd12",
+    "subject": "Competencias transversales",
+    "grade": 2,
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Creo con imágenes y textos",
+    "title": "Añado un pie de imagen que explica el dibujo",
+    "intro": "Una página tiene por título «Animales de la puna». Bajo un dibujo de una vicuña, una línea dice «La vicuña busca pastos en la puna». Esa línea ayuda a comprender la escena.",
+    "sections": [
+      {
+        "title": "Distingo el título del pie de imagen",
+        "text": "El título presenta el tema de la página. Un pie de imagen, también llamado leyenda, acompaña a un dibujo o a una foto en particular. Puede decir qué ser vemos, dónde está o qué hace. Conviene que aporte un detalle útil."
+      },
+      {
+        "title": "Uno cada texto a su dibujo",
+        "text": "En un editor de textos puedes escribir la frase en una línea cercana, bajo la imagen. Algunos editores también ofrecen «Insertar leyenda». Revisa que no quede entre dos dibujos sin saber a cuál pertenece y que se lea bien, por ejemplo con letras oscuras sobre fondo claro."
+      }
+    ],
+    "problem": "Hay dos dibujos en la página «Aves del Perú». Arriba, un colibrí toma néctar. Abajo, un pelícano está en la orilla. Debes ubicar «El pelícano descansa junto al mar». ¿Dónde va?",
+    "steps": [
+      "Lee qué ave nombra la frase y qué hace.",
+      "Encuentra el dibujo que muestra al pelícano en la orilla.",
+      "Coloca la frase debajo de ese dibujo y revisa que la letra se distinga del fondo."
+    ],
+    "answer": "La frase va bajo el segundo dibujo. Su ubicación ayuda a relacionar el dato con el ave correcta.",
+    "research": "Con un adulto, crea dos pies para dibujos tuyos en un editor sin conexión o en tiras de papel. Intercámbialos y observa qué detalles permiten volver a colocar cada uno en su sitio.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Describe dos escenas ilustradas de la puna y dame tres posibles pies de imagen. Pregúntame qué frase sitúo bajo cada escena y qué detalle añade al título general. Haz una pregunta por vez. Propón una práctica con apoyo adulto y una alternativa en papel. Usa ejemplos sin datos personales. No pidas instalar programas, compartir archivos ni conectarse a internet.",
+    "quiz": {
+      "q": "Una página se titula «Mi huerto» y un dibujo muestra un brote de maíz. ¿Qué pie aporta un detalle de ese dibujo?",
+      "options": [
+        "Mi huerto.",
+        "Del maíz sale una hojita verde.",
+        "Dibujos de la página."
+      ],
+      "correct": 1,
+      "explanation": "La frase de la hojita explica algo visible en la imagen. Las otras opciones solo presentan la página."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Para presentar el tema de toda la página, ¿qué usarías? Elige título o leyenda.",
+        "answers": [
+          "título",
+          "el título"
+        ],
+        "hint": "La otra opción acompaña solo a una imagen.",
+        "explanation": "El título presenta el conjunto. La leyenda explica una imagen concreta."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa en el contraste entre las letras y el fondo.",
+        "q": "El pie se pierde sobre una zona oscura de la foto. ¿Qué cambio facilita leerlo?",
+        "options": [
+          "Colocarlo debajo con letra oscura sobre fondo claro.",
+          "Usar un tono casi igual al de la foto.",
+          "Separarlo de la foto y ponerlo bajo otro dibujo."
+        ],
+        "correct": 0,
+        "explanation": "Si las letras se distinguen del fondo y el texto queda junto a la imagen correcta, es más fácil entender el mensaje."
+      }
+    ],
+    "diagram": {
+      "title": "Del tema al detalle",
+      "items": [
+        {
+          "label": "Vicuña",
+          "detail": "Identifico al animal"
+        },
+        {
+          "label": "Pie de imagen",
+          "detail": "Explico qué hace"
+        },
+        {
+          "label": "Página",
+          "detail": "Reviso que la frase quede cerca"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "LibreOffice · Leyendas para imágenes",
+        "url": "https://help.libreoffice.org/latest/es/text/swriter/guide/captions.html"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 330, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=330"
+      }
+    ],
+    "icono": "🏷️",
+    "iconos": [
+      "🦙",
+      "✍️",
+      "📄"
+    ]
+  },
+  {
+    "id": "g02trd13",
+    "subject": "Competencias transversales",
+    "grade": 2,
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Creo con imágenes y textos",
+    "title": "Ordeno una historia moviendo miniaturas",
+    "intro": "Una presentación digital cuenta una historia de una semilla en tres pantallas. Cada pantalla se llama diapositiva y reúne una imagen y su frase. Una quedó fuera de lugar. ¿Hay que volver a dibujar?",
+    "sections": [
+      {
+        "title": "Veo las escenas juntas",
+        "text": "En un programa de presentaciones como Impress, el «Clasificador de diapositivas» muestra versiones pequeñas de las pantallas. Esas miniaturas ayudan a comparar escenas. Observa primero el dibujo y la frase de cada una."
+      },
+      {
+        "title": "Cambio el orden de una escena",
+        "text": "En el clasificador se puede arrastrar una miniatura hasta su nuevo lugar y soltarla allí. La diapositiva se mueve con su texto y su dibujo. Después reproduce la presentación desde el inicio para confirmar el orden."
+      }
+    ],
+    "problem": "Las diapositivas dicen «Sale un brote», «La planta tiene varias hojas» y «Siembro la semilla». ¿Qué movimiento permite contar la historia en orden?",
+    "steps": [
+      "Busca la acción que ocurre antes del brote. Es la siembra.",
+      "Toma la miniatura «Siembro la semilla» y muévela delante de «Sale un brote».",
+      "Reproduce las tres pantallas. Comprueba que se vean la siembra, el brote y la planta con hojas."
+    ],
+    "answer": "Se mueve la tercera miniatura al primer lugar. Basta un movimiento porque las otras dos escenas ya estaban en el orden correcto entre sí.",
+    "research": "Con un adulto, organicen tres escenas inventadas en una presentación sin conexión o en tarjetas de papel. Pongan un dibujo y una oración en cada escena. Desordénenlas y prueben a arreglarlas moviendo una sola.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Inventa una historia de tres escenas breves sobre un dibujo que cobra forma. Ponlas en un orden que se arregle moviendo una miniatura. Pregunta cuál movería y comprueba conmigo el nuevo orden. Haz una pregunta por vez. Propón una práctica con apoyo adulto y una alternativa en papel. Usa ejemplos sin datos personales. No pidas instalar programas, compartir archivos ni conectarse a internet.",
+    "quiz": {
+      "q": "¿Qué se mueve al arrastrar una miniatura completa en el clasificador?",
+      "options": [
+        "La diapositiva con su dibujo y su texto.",
+        "Solo la primera palabra de la frase.",
+        "Solo el dibujo de esa pantalla."
+      ],
+      "correct": 0,
+      "explanation": "La miniatura representa toda una diapositiva. Al cambiar su posición, se desplaza el conjunto."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Las escenas se llaman «Pinto el dibujo», «Termino el cuadro» y «Hago el boceto», en ese orden. Si quieres empezar con el boceto o dibujo inicial, ¿qué número de escena debes mover al inicio?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Busca la posición actual de «Hago el boceto».",
+        "explanation": "El boceto está en la tercera posición. Al pasarlo al inicio quedan después la pintura y el cuadro terminado."
+      },
+      {
+        "type": "choice",
+        "hint": "Hace falta revisar la relación entre las tres escenas.",
+        "q": "¿Cómo compruebas que la historia se entiende después de mover las miniaturas?",
+        "options": [
+          "Reviso solo la última palabra de la última escena.",
+          "La veo desde el inicio y escucho cómo suenan las frases al leerlas.",
+          "Cambio el color de todas las letras antes de verla."
+        ],
+        "correct": 1,
+        "explanation": "Recorrer la presentación completa ayuda a descubrir si falta un paso o si una imagen quedó fuera de orden."
+      }
+    ],
+    "diagram": {
+      "title": "La planta crece",
+      "items": [
+        {
+          "label": "Primera",
+          "detail": "Siembro la semilla"
+        },
+        {
+          "label": "Segunda",
+          "detail": "Sale el brote"
+        },
+        {
+          "label": "Tercera",
+          "detail": "Veo varias hojas"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "LibreOffice · Cambiar el orden de las diapositivas",
+        "url": "https://help.libreoffice.org/latest/es/text/simpress/guide/arrange_slides.html"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 330, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=330"
+      }
+    ],
+    "icono": "🎞️",
+    "iconos": [
+      "🌰",
+      "🌱",
+      "🌿"
+    ]
+  },
+  {
+    "id": "g02trd14",
+    "subject": "Competencias transversales",
+    "grade": 2,
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Creo con imágenes y textos",
+    "title": "Conservo el original y reviso mi copia en PDF",
+    "intro": "Actividad de ampliación con un adulto. Preparaste una página con tus dibujos de plantas. Quieres seguir escribiendo mañana y también ver cómo quedaría una copia para leer. Con un adulto puedes conservar dos archivos con funciones distintas.",
+    "sections": [
+      {
+        "title": "Guardo el documento editable",
+        "text": "En un editor como Writer, guarda primero el trabajo en el formato propio del programa. Por ejemplo, «Huerto.odt» se puede volver a abrir en Writer para corregir frases y mover imágenes. Las letras del final del nombre ayudan a reconocer el formato."
+      },
+      {
+        "title": "Preparo una copia para leer",
+        "text": "La opción «Exportar a PDF» prepara otra versión que conserva la distribución de la página para leerla. Abre «Huerto.pdf» y verifica que estén el título, los dibujos y sus pies. Si corriges el original más adelante, vuelve a exportar para obtener una copia actualizada."
+      }
+    ],
+    "problem": "Teo nota que a su copia «Flores.pdf» le falta una palabra. También guardó el documento «Flores.odt». ¿Cómo obtiene una copia revisada y conserva el archivo de trabajo?",
+    "steps": [
+      "Abre «Flores.odt» en el editor. Corrige la palabra y guarda el documento de trabajo.",
+      "Con ayuda, exporta una copia con un nombre distinto, por ejemplo «Flores revisadas.pdf».",
+      "Abre la copia nueva y revisa que aparezcan la palabra corregida y el dibujo completo."
+    ],
+    "answer": "Teo corrige el documento de trabajo y prepara una nueva copia PDF. El archivo editable queda disponible para seguir escribiendo.",
+    "research": "Con un adulto, prueba con una hoja inventada en un editor sin conexión. En papel, haz un dibujo a lápiz y una copia a mano en otra hoja. Añade un detalle al primero y compara qué ocurre con la copia.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Simula un archivo editable de un huerto y una copia PDF hecha ayer. Pide decidir en cuál continuar el trabajo y cómo comprobar que la nueva copia muestra la última corrección. Haz una pregunta por vez. Propón una práctica con apoyo adulto y una alternativa en papel. Usa ejemplos sin datos personales. No pidas instalar programas, compartir archivos ni conectarse a internet.",
+    "quiz": {
+      "q": "¿Cuál abrirías en Writer para continuar un trabajo guardado en su formato propio?",
+      "options": [
+        "Río.pdf, la copia de lectura.",
+        "Río.png, un dibujo usado en la página.",
+        "Río.odt."
+      ],
+      "correct": 2,
+      "explanation": "El archivo ODT conserva el trabajo de Writer para seguir editando el texto y las imágenes de la página."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Para preparar la copia de lectura, completa «Exportar a ___». Elige PDF u ODT.",
+        "answers": [
+          "PDF",
+          ".pdf"
+        ],
+        "hint": "Busca el formato usado para conservar la distribución de la página al leerla.",
+        "explanation": "PDF es el formato de la copia de lectura de este ejemplo. ODT es el archivo de trabajo de Writer."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa en dos hojas distintas y en cuándo hiciste la copia.",
+        "q": "Hoy añadiste un dibujo al original. ¿Por qué no se ve en el PDF que preparaste ayer?",
+        "options": [
+          "El dibujo se verá al abrir más veces la copia anterior.",
+          "Cualquier cambio del original modifica al instante todos los PDF anteriores.",
+          "La copia se creó antes del cambio y hace falta exportar de nuevo."
+        ],
+        "correct": 2,
+        "explanation": "El PDF de ayer conserva el estado de ayer. Para que incluya el cambio de hoy se prepara una nueva copia."
+      }
+    ],
+    "diagram": {
+      "title": "Dos archivos para un trabajo",
+      "items": [
+        {
+          "label": "Original",
+          "detail": "Escribo y corrijo"
+        },
+        {
+          "label": "PDF",
+          "detail": "Exporto una copia"
+        },
+        {
+          "label": "Revisión",
+          "detail": "Compruebo texto y dibujos"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "LibreOffice · Exportar a PDF",
+        "url": "https://help.libreoffice.org/latest/es/text/shared/01/ref_pdf_export.html"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 330, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=330"
+      }
+    ],
+    "icono": "📑",
+    "iconos": [
+      "📝",
+      "📄",
+      "🔍"
+    ]
+  }
+]

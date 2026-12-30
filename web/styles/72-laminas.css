@@ -1,0 +1,12 @@
+.muestra-lamina{margin:0 0 13px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--shade)}
+.muestra-lamina>.line{gap:8px;padding:7px 12px;flex-wrap:wrap;font-size:.94rem}
+.muestra-lamina .voltear-lamina{min-height:43px;padding:7px 12px}
+.muestra-lamina .paginas-lamina{margin:0;padding:0;display:flex;flex-wrap:wrap}
+.muestra-lamina .paginas-lamina button{padding:6px 10px;min-height:42px}
+.muestra-lamina .ver-lamina{display:block;width:100%;color:var(--accent);font-size:.9rem;font-weight:730}
+.muestra-lamina .ver-lamina img{width:100%;height:auto;display:block;max-height:51vh;object-fit:contain;background:#fff}
+.ver-lamina span{display:flex;align-items:center;justify-content:center;gap:5px;padding:11px 4px}
+.muestra-lamina .fine{margin:4px 12px 15px}
+body[data-page=singlePrint] .solid.wide+.outline.wide,body[data-page=singlePrint] .outline.wide+.outline.wide{margin-top:8px}
+body[data-page=singlePrint] .muestra-lamina+.print-pair .print-front,body[data-page=singlePrint] .muestra-lamina+.print-pair .print-back{padding:10px 6px;min-height:64px}
+body[data-page=singlePrint] .muestra-lamina+.print-pair svg{display:none}

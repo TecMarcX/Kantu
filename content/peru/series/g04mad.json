@@ -1,0 +1,2634 @@
+[
+  {
+    "fig": "data4 tabla 3 5 6 4 2 1 Uno Dos Cuento Cómic Poema",
+    "id": "g04mad01",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "De la encuesta a la tabla",
+    "title": "Una encuesta con dos preguntas que se cruzan",
+    "intro": "En una escuela ficticia de Huánuco, cada lector elige un tipo de texto y señala si leyó uno o dos durante una actividad. Para responder preguntas sobre ambas características hay que conservar las respuestas juntas.",
+    "sections": [
+      {
+        "title": "Dos clases de datos",
+        "text": "«¿Qué tipo elegiste?» recoge una categoría, como cuento, cómic o poema. «¿Cuántos textos de ese tipo leíste?» recoge una cantidad entera. Para esta actividad solo participaron quienes leyeron uno o dos textos de un único tipo."
+      },
+      {
+        "title": "Un registro por persona",
+        "text": "Una tabla de doble entrada combina dos características. En cada fila está el tipo de lectura y en cada columna la cantidad leída. Una celda indica cuántas personas cumplen ambas condiciones."
+      }
+    ],
+    "problem": "Una estudiante leyó dos cómics y aún no aparece en la tabla. Hay 6 lectores de un cómic y 4 de dos cómics. ¿Qué casilla cambia al registrar su respuesta?",
+    "steps": [
+      "Selecciona la fila Cómic.",
+      "Busca la columna Dos, porque esa fue la cantidad de textos leídos.",
+      "Suma una persona a las cuatro de esa casilla. Mantén las otras iguales."
+    ],
+    "answer": "La celda Cómic y Dos pasa de 4 a 5 lectores. Se añade una persona aunque haya leído dos textos.",
+    "research": "Crea seis entrevistas imaginarias con una categoría y una cantidad por persona. Regístralas en una tabla y comprueba que la suma de todas las casillas sea seis.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Propón registros inventados de tipo y cantidad de lecturas. Pide identificar la fila y columna que cambia cuando se añade un nuevo lector. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "¿Qué pregunta recoge una cantidad que se puede contar?",
+      "options": [
+        "¿Qué tipo de texto preferiste?",
+        "¿Qué título recuerdas?",
+        "¿Cuántos poemas leíste?"
+      ],
+      "correct": 2,
+      "explanation": "El número de poemas es una cantidad entera. Las otras respuestas nombran un tipo o un título."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Hay 5 lectores en la casilla Cuento y Dos. Si se suman 2 lectores de dos cuentos cada uno, ¿cuántos lectores quedan en esa casilla?",
+        "answers": [
+          "7"
+        ],
+        "hint": "Cuenta personas, no cuentos.",
+        "explanation": "Cinco lectores más dos lectores suman siete. La columna Dos indica lo que leyó cada persona."
+      },
+      {
+        "q": "¿Por qué se guardan juntas las dos respuestas de cada persona?",
+        "options": [
+          "Para contar dos personas por cada entrevista.",
+          "Para saber qué cantidad corresponde a cada tipo elegido.",
+          "Para reemplazar las cantidades por nombres."
+        ],
+        "correct": 1,
+        "explanation": "Relacionar ambas respuestas permite ubicar a cada lector en una casilla.",
+        "type": "choice",
+        "hint": "Piensa qué se necesita para elegir una fila y una columna."
+      }
+    ],
+    "diagram": {
+      "title": "Dos preguntas relacionadas",
+      "items": [
+        {
+          "label": "Entrevista",
+          "detail": "Una respuesta por lector."
+        },
+        {
+          "label": "Categoría",
+          "detail": "Cómic."
+        },
+        {
+          "label": "Cantidad",
+          "detail": "Dos textos."
+        }
+      ]
+    },
+    "iconos": [
+      "📝",
+      "📚",
+      "🔢"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Estadísticas del Perú",
+        "url": "https://www.gob.pe/inei/"
+      },
+      {
+        "name": "MINEDU · Estadística escolar ESCALE",
+        "url": "https://escale.minedu.gob.pe/"
+      }
+    ]
+  },
+  {
+    "fig": "freq 4 3 1 0_goles 1_gol 2_goles",
+    "id": "g04mad02",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "De la encuesta a la tabla",
+    "title": "Un cero no es una respuesta en blanco",
+    "intro": "Un equipo ficticio de Arequipa reunió diez tarjetas sobre el número de goles que marcó cada participante en una práctica. Ocho tienen un número y dos están en blanco.",
+    "sections": [
+      {
+        "title": "El cero informa",
+        "text": "Escribir 0 significa que la persona no anotó un gol en la práctica. Una tarjeta vacía no permite decidir cuántos goles marcó. Se registra aparte como respuesta pendiente o ausente."
+      },
+      {
+        "title": "Dos totales útiles",
+        "text": "En la tabla se cuentan solo respuestas con número. Para comprobar las tarjetas recibidas, suma las respuestas válidas y las que faltan. Aclara cuál de los dos totales usas al informar."
+      }
+    ],
+    "problem": "Cuatro tarjetas indican 0, tres indican 1 y una indica 2. Se entregaron diez tarjetas. ¿Cuántas quedaron sin dato y cuántas indican cero goles?",
+    "steps": [
+      "Suma las frecuencias con dato, 4 + 3 + 1 = 8.",
+      "Compara las ocho respuestas con las diez tarjetas, 10 − 8 = 2.",
+      "Conserva las cuatro respuestas de cero goles en su propia fila."
+    ],
+    "answer": "Hay dos tarjetas sin dato y cuatro que indican cero. Sumarlas como si fueran iguales cambiaría el resultado de la encuesta.",
+    "research": "Inventa nueve tarjetas con números de 0 a 2 y deja una en blanco. Haz un registro de las respuestas con número y otro de los espacios en blanco. Verifica el total.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Presenta doce tarjetas ficticias con algunos ceros y espacios vacíos. Pide calcular ambos grupos por separado y justificar por qué se distinguen. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "Una tarjeta tiene escrito 0 goles. ¿Cómo se registra?",
+      "options": [
+        "Como un espacio sin responder.",
+        "Como una respuesta válida de cero.",
+        "Como una tarjeta que debe retirarse."
+      ],
+      "correct": 1,
+      "explanation": "El cero comunica una cantidad conocida. La ausencia del dato indica que falta información."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "De 15 tarjetas, hay 6 con cero, 4 con uno y 2 con dos. ¿Cuántas tarjetas quedaron sin dato?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Suma las tarjetas con número y resta ese resultado de 15.",
+        "explanation": "6 + 4 + 2 = 12 respuestas con dato. Faltan 15 − 12 = 3."
+      },
+      {
+        "q": "¿Cómo informarías los cuatro ceros del ejemplo inicial?",
+        "options": [
+          "Seis personas marcaron cero al incluir las tarjetas vacías.",
+          "Las diez personas contestaron con un número.",
+          "Cuatro de las ocho personas que respondieron con un número marcaron cero."
+        ],
+        "correct": 2,
+        "explanation": "Los dos espacios vacíos no aportan una cantidad. Solo cuatro tarjetas registran cero goles.",
+        "type": "choice",
+        "hint": "Compara las tarjetas completas con las que estaban vacías."
+      }
+    ],
+    "diagram": {
+      "title": "Diez tarjetas",
+      "items": [
+        {
+          "label": "Recibidas",
+          "detail": "Diez en total."
+        },
+        {
+          "label": "Con número",
+          "detail": "Ocho, entre ellas cuatro ceros."
+        },
+        {
+          "label": "Sin dato",
+          "detail": "Dos pendientes."
+        }
+      ]
+    },
+    "iconos": [
+      "📋",
+      "🥅",
+      "🔍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Estadísticas del Perú",
+        "url": "https://www.gob.pe/inei/"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      }
+    ]
+  },
+  {
+    "fig": "data4 tabla 2 1 1 2 1 1 Mañana Tarde Dibujo Teatro Danza",
+    "id": "g04mad03",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "De la encuesta a la tabla",
+    "title": "De las entrevistas al recuento por turno",
+    "intro": "En un centro cultural imaginario de Ica, ocho personas eligen un taller y un solo turno. El equipo quiere organizar las entrevistas sin perder la relación entre las respuestas.",
+    "sections": [
+      {
+        "title": "Una lista ordenada",
+        "text": "Anota una pareja por persona. En la mañana aparecen Dibujo, Teatro, Danza y Dibujo. En la tarde aparecen Teatro, Dibujo, Teatro y Danza. Cada aparición vale una respuesta."
+      },
+      {
+        "title": "Del listado a las celdas",
+        "text": "Usa los nombres de los talleres como filas y los turnos como columnas. Señala cada palabra de la lista una sola vez mientras aumentas en uno la celda correspondiente. Al final verifica ambas columnas."
+      }
+    ],
+    "problem": "Según las listas, ¿cuántas personas eligieron Teatro por la tarde? ¿Cómo comprobar que se registraron las ocho entrevistas?",
+    "steps": [
+      "En la lista de la tarde marca las dos apariciones de Teatro.",
+      "Suma las celdas de la mañana, 2 + 1 + 1 = 4.",
+      "Suma las de la tarde, 1 + 2 + 1 = 4, y reúne los dos turnos."
+    ],
+    "answer": "Teatro por la tarde tiene 2 personas. Las columnas suman 4 y 4, de modo que hay 8 registros. Conviene cotejarlos también con la lista.",
+    "research": "Inventa ocho respuestas con tres talleres y dos turnos. Haz la tabla y pide a alguien que escoja una casilla para comprobarla en la lista original.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Entrega dos listas de talleres por turno con repeticiones. Pide completar seis casillas y verificar tanto los totales como una celda elegida. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "En la lista de mañana «teatro, danza, teatro, dibujo», ¿qué celda recibe dos marcas?",
+      "options": [
+        "Teatro y mañana.",
+        "Danza y mañana.",
+        "Teatro y tarde."
+      ],
+      "correct": 0,
+      "explanation": "Teatro aparece dos veces en el listado de la mañana."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una lista tiene 5 entrevistas para la mañana y 7 para la tarde. Si nadie respondió dos veces, ¿cuántas entrevistas hay en total?",
+        "answers": [
+          "12"
+        ],
+        "hint": "Reúne los dos grupos de respuestas.",
+        "explanation": "5 + 7 = 12 entrevistas de personas distintas."
+      },
+      {
+        "q": "La tabla suma ocho, pero una marca de danza fue a teatro. ¿Cómo detectar el cambio?",
+        "options": [
+          "Sumar el total general una vez más.",
+          "Cambiar el orden de los nombres de los talleres.",
+          "Comparar cada celda con las elecciones originales."
+        ],
+        "correct": 2,
+        "explanation": "Mover una marca puede conservar el total. El cotejo por taller permite identificar el error.",
+        "type": "choice",
+        "hint": "El total por sí solo puede ocultar un cambio de fila."
+      }
+    ],
+    "diagram": {
+      "title": "Un turno por persona",
+      "items": [
+        {
+          "label": "Mañana",
+          "detail": "Cuatro entrevistas."
+        },
+        {
+          "label": "Tarde",
+          "detail": "Cuatro entrevistas."
+        },
+        {
+          "label": "Registro",
+          "detail": "Cada respuesta en una celda."
+        }
+      ]
+    },
+    "iconos": [
+      "🌤️",
+      "🌇",
+      "✍️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Estadísticas del Perú",
+        "url": "https://www.gob.pe/inei/"
+      },
+      {
+        "name": "INEI · Biblioteca virtual",
+        "url": "https://www.inei.gob.pe/biblioteca-virtual/"
+      }
+    ]
+  },
+  {
+    "fig": "data4 tabla 12 8 9 11 6 14 Aula_A Aula_B Cuentos Poesía Cómics",
+    "id": "g04mad04",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Información en dos direcciones",
+    "title": "El total de la fila y el de la columna",
+    "intro": "Dos aulas ficticias de Tarapoto registraron préstamos de cuentos, poesía y cómics. Una fila reúne un tipo de libro y una columna reúne los préstamos de un aula.",
+    "sections": [
+      {
+        "title": "Sumar una fila",
+        "text": "La fila Cuentos contiene 12 préstamos del aula A y 8 del aula B. Al sumar por la fila obtenemos todos los préstamos de cuentos de las dos aulas."
+      },
+      {
+        "title": "Sumar una columna",
+        "text": "La columna B contiene 8, 11 y 14. Sumarla permite conocer los préstamos de todos los tipos en esa aula. El 8 pertenece a la fila Cuentos y a la columna B al mismo tiempo."
+      }
+    ],
+    "problem": "¿Cuántos cuentos prestaron entre las dos aulas? ¿Cuántos préstamos de todos los tipos tuvo el aula B?",
+    "steps": [
+      "Sigue la fila Cuentos y calcula 12 + 8.",
+      "Sigue la columna B y suma 8 + 11 + 14.",
+      "Nombra el tipo de total que obtuviste en cada suma."
+    ],
+    "answer": "Hubo 20 préstamos de cuentos entre ambas aulas y 33 préstamos de todos los tipos en B. Los dos totales incluyen los 8 cuentos de B.",
+    "research": "Copia la tabla de la ficha. Marca con un círculo los préstamos de cómics y con un recuadro los del aula A. Explica por qué una casilla recibe dos marcas.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Plantea una tabla de tres tipos de libros y dos grupos. Pide calcular un total por fila y otro por columna y señalar la celda compartida. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "Con 9 préstamos de poesía en A y 11 en B, ¿qué total corresponde a la fila Poesía?",
+      "options": [
+        "2 préstamos.",
+        "11 préstamos.",
+        "20 préstamos."
+      ],
+      "correct": 2,
+      "explanation": "Para reunir ambos grupos sumamos 9 + 11 = 20. Restar calcularía una diferencia."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "El aula A registra 12 cuentos, 9 libros de poesía y 6 cómics. ¿Cuántos préstamos reúne esa aula?",
+        "answers": [
+          "27"
+        ],
+        "hint": "Suma los tres datos de la columna A.",
+        "explanation": "12 + 9 + 6 = 27 préstamos."
+      },
+      {
+        "q": "¿Puedes sumar sin más «todos los cuentos» y «todos los préstamos de B» para contar préstamos distintos de esos grupos?",
+        "options": [
+          "No, se contarían dos veces los cuentos de B.",
+          "Sí, una fila y una columna nunca comparten datos.",
+          "Sí, porque ambos totales superan diez."
+        ],
+        "correct": 0,
+        "explanation": "La casilla de cuentos prestados en B está incluida en ambas sumas.",
+        "type": "choice",
+        "hint": "Localiza el cruce de la fila Cuentos con la columna B."
+      }
+    ],
+    "diagram": {
+      "title": "Tipos de préstamo",
+      "items": [
+        {
+          "label": "Cuentos",
+          "detail": "12 y 8."
+        },
+        {
+          "label": "Poesía",
+          "detail": "9 y 11."
+        },
+        {
+          "label": "Cómics",
+          "detail": "6 y 14."
+        }
+      ]
+    },
+    "iconos": [
+      "📘",
+      "📙",
+      "📗"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "MINEDU · Estadística escolar ESCALE",
+        "url": "https://escale.minedu.gob.pe/"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      }
+    ]
+  },
+  {
+    "fig": "data4 tabla 8 7 6 ? 5 4 Lunes Martes Manzana Plátano Pera",
+    "id": "g04mad05",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Información en dos direcciones",
+    "title": "Una casilla perdida y dos comprobaciones",
+    "intro": "En el registro de una feria de práctica se borró la cantidad de plátanos del martes. Un resumen conserva los totales y ofrece dos formas de recuperar el dato.",
+    "sections": [
+      {
+        "title": "Uso el total de fila",
+        "text": "Si se vendieron 16 plátanos entre los dos días y 6 fueron del lunes, la cantidad del martes completa esos 16. Una resta permite recuperar la parte."
+      },
+      {
+        "title": "Uso el total de columna",
+        "text": "El martes hubo 21 frutas entre los tres tipos. Para hallar los plátanos, retira de ese total las 7 manzanas y las 4 peras. Los dos caminos deberían coincidir."
+      }
+    ],
+    "problem": "¿Cuántos plátanos se vendieron el martes según el total de la fila y el total de la columna?",
+    "steps": [
+      "Por fila calcula 16 − 6 = 10.",
+      "Por columna reúne los otros tipos del martes, 7 + 4 = 11.",
+      "Calcula 21 − 11 y compara el resultado con el de la fila."
+    ],
+    "answer": "Se vendieron 10 plátanos el martes. Se comprueba con 6 + 10 = 16 en la fila y 7 + 10 + 4 = 21 en la columna.",
+    "research": "Copia la tabla completa y tapa con papel la cifra de peras del lunes. Da el total de la fila a otra persona para que recupere el dato.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Crea una tabla de tres frutas y dos días, oculta una casilla y conserva sus totales de fila y columna. Pide dos comprobaciones. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "El lunes se registran 8 manzanas y el martes 7. ¿Qué cifra resume ambos días para la manzana?",
+      "options": [
+        "15.",
+        "1.",
+        "8."
+      ],
+      "correct": 0,
+      "explanation": "La fila completa contiene 8 + 7 = 15 manzanas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En otra feria se vendieron 25 frutas el sábado. Hubo 9 manzanas y 6 peras. Si las demás eran plátanos, ¿cuántos plátanos hubo?",
+        "answers": [
+          "10"
+        ],
+        "hint": "Quita del total los otros dos tipos de fruta.",
+        "explanation": "25 − (9 + 6) = 25 − 15 = 10 plátanos."
+      },
+      {
+        "q": "Si dos métodos dan 10 y 12 para la misma casilla, ¿qué conviene hacer?",
+        "options": [
+          "Escribir 11 porque queda en medio.",
+          "Revisar los datos y las operaciones antes de completar la tabla.",
+          "Elegir siempre el resultado más alto."
+        ],
+        "correct": 1,
+        "explanation": "Una misma frecuencia debe tener un valor único. La diferencia indica algo que hay que revisar.",
+        "type": "choice",
+        "hint": "Comprueba cada total con sus partes correspondientes."
+      }
+    ],
+    "diagram": {
+      "title": "Frutas del martes",
+      "items": [
+        {
+          "label": "Manzanas",
+          "detail": "Siete."
+        },
+        {
+          "label": "Plátanos",
+          "detail": "Cantidad por descubrir."
+        },
+        {
+          "label": "Peras",
+          "detail": "Cuatro."
+        }
+      ]
+    },
+    "iconos": [
+      "🍎",
+      "🍌",
+      "🍐"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Estadísticas del Perú",
+        "url": "https://www.gob.pe/inei/"
+      },
+      {
+        "name": "INEI · Biblioteca virtual",
+        "url": "https://www.inei.gob.pe/biblioteca-virtual/"
+      }
+    ]
+  },
+  {
+    "fig": "data4 tabla 18 12 7 13 5 5 Norte Sur Dibujo Tejido Cometas",
+    "id": "g04mad06",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Información en dos direcciones",
+    "title": "Un empate general con grupos diferentes",
+    "intro": "Dos grupos de una feria escolar imaginaria de Puno visitaron tres talleres. Los grupos tienen la misma cantidad de visitas, pero sus preferencias pueden ser distintas.",
+    "sections": [
+      {
+        "title": "Comparación por filas",
+        "text": "Compara primero el mismo taller en ambos grupos. En Dibujo hay 18 visitas del Norte y 12 del Sur. La diferencia es 6 a favor del Norte."
+      },
+      {
+        "title": "Compensación",
+        "text": "En Tejido el Sur tiene 13 visitas y el Norte 7. La diferencia de 6 ahora favorece al Sur. En Cometas ambos tienen 5. Una diferencia puede compensar otra al sumar los totales."
+      }
+    ],
+    "problem": "¿Los dos grupos registran igual número de visitas? ¿Eso significa que visitaron por igual cada taller?",
+    "steps": [
+      "Suma Norte, 18 + 7 + 5 = 30.",
+      "Suma Sur, 12 + 13 + 5 = 30.",
+      "Compara uno por uno los talleres y señala dónde cambian las cantidades."
+    ],
+    "answer": "Cada grupo registra 30 visitas. El Norte tiene 6 más en Dibujo, el Sur tiene 6 más en Tejido y en Cometas hay empate.",
+    "research": "Dibuja dos columnas que sumen 20 usando tres filas. Haz que solo una fila coincida y explica cómo se compensan las diferencias de las otras dos.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Propón dos grupos con el mismo total en tres talleres y una sola fila empatada. Pide demostrar cómo se compensan las otras diferencias. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "¿En qué taller del ejemplo hay igual cantidad de visitas del Norte y del Sur?",
+      "options": [
+        "Tejido.",
+        "Cometas.",
+        "Dibujo."
+      ],
+      "correct": 1,
+      "explanation": "Cometas registra 5 visitas de cada grupo. Los otros dos talleres tienen diferencias."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En Tejido, Sur tiene 13 visitas y Norte 7. ¿Cuántas visitas más tiene Sur en ese taller?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Resta el valor menor del mayor.",
+        "explanation": "13 − 7 = 6 visitas de diferencia."
+      },
+      {
+        "q": "¿Qué demuestra que dos grupos tengan el mismo total?",
+        "options": [
+          "Que cada categoría debe tener el mismo valor.",
+          "Que eligieron el mismo taller favorito.",
+          "Que coinciden al sumar todas sus categorías."
+        ],
+        "correct": 2,
+        "explanation": "Un total igual puede formarse con partes diferentes. Conviene revisar las filas por separado.",
+        "type": "choice",
+        "hint": "Piensa en cómo se formaron los dos totales de 30."
+      }
+    ],
+    "diagram": {
+      "title": "Preferencias por grupo",
+      "items": [
+        {
+          "label": "Dibujo",
+          "detail": "Norte tiene seis más."
+        },
+        {
+          "label": "Tejido",
+          "detail": "Sur tiene seis más."
+        },
+        {
+          "label": "Cometas",
+          "detail": "Cinco por grupo."
+        }
+      ]
+    },
+    "iconos": [
+      "🎨",
+      "🧵",
+      "🪁"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Estadísticas del Perú",
+        "url": "https://www.gob.pe/inei/"
+      },
+      {
+        "name": "MINEDU · Estadística escolar ESCALE",
+        "url": "https://escale.minedu.gob.pe/"
+      }
+    ]
+  },
+  {
+    "fig": "data4 tabla 12 4 8 8 5 10 Mañana Tarde Teatro Juegos Cerámica",
+    "id": "g04mad07",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Información en dos direcciones",
+    "title": "Elijo un taller con dos condiciones",
+    "intro": "Un equipo de Chiclayo simula la elección de un taller que funcionará en dos turnos. Para elegirlo se requieren al menos 15 solicitudes en total y al menos 6 por cada turno.",
+    "sections": [
+      {
+        "title": "Dos pruebas para una opción",
+        "text": "«Al menos» incluye la cantidad indicada y todas las que la superan. Si un taller alcanza el total, aún hay que comprobar cada turno antes de elegirlo."
+      },
+      {
+        "title": "Descarto con razones",
+        "text": "Teatro reúne 12 solicitudes de mañana y 4 de tarde. Alcanza 16, pero el turno de la tarde tiene menos de 6. Cumplir solo el total deja pendiente la segunda condición."
+      }
+    ],
+    "problem": "Juegos registra 8 y 8, y Cerámica 5 y 10. ¿Cuál de los tres talleres cumple las dos condiciones?",
+    "steps": [
+      "Revisa Teatro. La tarde tiene 4, así que no cumple.",
+      "Juegos tiene 8 + 8 = 16 y cada turno supera 6.",
+      "Cerámica suma 15, pero su mañana tiene solo 5."
+    ],
+    "answer": "Se elige Juegos. Alcanza el total y hay al menos seis solicitudes en ambos turnos.",
+    "research": "Cambia el mínimo por turno de 6 a 5 y conserva el mínimo total de 15. Revisa las tres filas y escribe qué nuevo taller cumple ambas condiciones.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Crea una tabla ficticia de tres actividades en dos horarios. Pide elegir con un mínimo de participantes en total y otro por horario. Verifica que solo una resulte elegible. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "Con un mínimo de 6 por turno, ¿qué pareja cumple ese requisito?",
+      "options": [
+        "5 y 10.",
+        "6 y 7.",
+        "12 y 4."
+      ],
+      "correct": 1,
+      "explanation": "Seis alcanza el mínimo y siete lo supera. En las otras parejas aparece un valor menor que seis."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Cerámica tiene 5 solicitudes de mañana y 10 de tarde. ¿Cuántas solicitudes nuevas en la mañana faltan para llegar a 6 en ese turno?",
+        "answers": [
+          "1"
+        ],
+        "hint": "Compara cinco con el mínimo por turno.",
+        "explanation": "6 − 5 = 1 solicitud más por la mañana."
+      },
+      {
+        "q": "¿Por qué Teatro y Juegos no reciben la misma decisión si los dos suman 16?",
+        "options": [
+          "Teatro tiene menos de seis en uno de sus turnos.",
+          "Juegos reúne más solicitudes en total.",
+          "Los dos tienen exactamente ocho por turno."
+        ],
+        "correct": 0,
+        "explanation": "El segundo requisito se verifica por turno. Juegos lo cumple en ambos y Teatro solo en uno.",
+        "type": "choice",
+        "hint": "Compara las dos columnas de cada taller."
+      }
+    ],
+    "diagram": {
+      "title": "Dos requisitos",
+      "items": [
+        {
+          "label": "Teatro",
+          "detail": "Falta en la tarde."
+        },
+        {
+          "label": "Juegos",
+          "detail": "Cumple los dos mínimos."
+        },
+        {
+          "label": "Cerámica",
+          "detail": "Falta en la mañana."
+        }
+      ]
+    },
+    "iconos": [
+      "🎭",
+      "🧩",
+      "🏺"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      },
+      {
+        "name": "MINEDU · Estadística escolar ESCALE",
+        "url": "https://escale.minedu.gob.pe/"
+      }
+    ]
+  },
+  {
+    "fig": "pictv 10 3 6 4 Habas Maíz Papa",
+    "id": "g04mad08",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Pictogramas y barras con escala",
+    "title": "Deshago el valor de las estrellas",
+    "intro": "Una feria escolar de Cusco usa un pictograma vertical para llevar la cuenta de bolsas de semillas. La columna de papa tiene cuatro estrellas y representa 40 bolsas. ¿Cómo descubrir la clave?",
+    "sections": [
+      {
+        "title": "Una equivalencia común",
+        "text": "Cada estrella representa la misma cantidad de bolsas en las tres columnas. Si se conoce el valor de una columna y cuántos símbolos tiene, divide la cantidad entre los símbolos."
+      },
+      {
+        "title": "Compruebo en otra columna",
+        "text": "La columna de habas tiene tres estrellas y la de maíz seis. Multiplica la clave encontrada por las estrellas de cada tipo para conocer las cantidades representadas."
+      }
+    ],
+    "problem": "Si las cuatro estrellas de papa representan 40 bolsas, ¿qué valor tiene una estrella y cuántas bolsas de maíz representan seis?",
+    "steps": [
+      "Divide 40 entre 4 para obtener 10 bolsas por estrella.",
+      "Calcula 6 × 10 para el maíz.",
+      "Comprueba la clave en papa con 4 × 10 = 40."
+    ],
+    "answer": "Una estrella vale 10 bolsas. Las seis estrellas de maíz representan 60 bolsas, el doble de las tres estrellas de habas.",
+    "research": "Dibuja cinco estrellas para representar 100 bolsas. Oculta la clave y pide a otra persona que la calcule. Comprueba la respuesta con una segunda columna.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Propón un pictograma vertical con clave de 10 o 20. Da una cantidad conocida y pide reconstruir la clave antes de interpretar otra categoría. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "Si cinco estrellas equivalen a 100 bolsas, ¿cuánto representa cada estrella?",
+      "options": [
+        "5 bolsas.",
+        "50 bolsas.",
+        "20 bolsas."
+      ],
+      "correct": 2,
+      "explanation": "La clave se obtiene al repartir 100 entre 5. Cada estrella representa 20 bolsas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una columna con 3 estrellas representa 60 libros. Con esa clave, ¿cuántos libros representan 5 estrellas?",
+        "answers": [
+          "100"
+        ],
+        "hint": "Primero averigua cuánto vale una estrella.",
+        "explanation": "60 ÷ 3 = 20. Cinco estrellas representan 5 × 20 = 100 libros."
+      },
+      {
+        "q": "¿Qué dato permite hallar una clave que falta?",
+        "options": [
+          "Solo el nombre de una categoría.",
+          "La cantidad representada por un grupo conocido de símbolos.",
+          "Solo la forma de las estrellas."
+        ],
+        "correct": 1,
+        "explanation": "Dividir una cantidad conocida entre su número de símbolos recupera la equivalencia.",
+        "type": "choice",
+        "hint": "Busca una relación entre símbolos y objetos."
+      }
+    ],
+    "diagram": {
+      "title": "Bolsas de semillas",
+      "items": [
+        {
+          "label": "Habas",
+          "detail": "Tres estrellas."
+        },
+        {
+          "label": "Maíz",
+          "detail": "Seis estrellas."
+        },
+        {
+          "label": "Papa",
+          "detail": "Cuatro estrellas valen cuarenta."
+        }
+      ]
+    },
+    "iconos": [
+      "🫘",
+      "🌽",
+      "🥔"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      },
+      {
+        "name": "INEI · Estadísticas del Perú",
+        "url": "https://www.gob.pe/inei/"
+      }
+    ]
+  },
+  {
+    "fig": "picth 20 4 3 5 Danza Teatro Circo",
+    "id": "g04mad09",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Pictogramas y barras con escala",
+    "title": "Reviso un pictograma con un registro de entradas",
+    "intro": "Una feria cultural de práctica en Trujillo usa una estrella por cada 20 entradas. El registro original dice Danza 80, Teatro 80 y Circo 100. En el pictograma hay un error.",
+    "sections": [
+      {
+        "title": "Comparo en la misma unidad",
+        "text": "Para revisar una fila, convierte sus estrellas en entradas con la clave de 20. Después compara el resultado con el registro de la feria."
+      },
+      {
+        "title": "La corrección más pequeña",
+        "text": "Si una fila tiene una estrella menos de la que corresponde, basta añadirla a esa fila. Cambiar la clave común afectaría a las demás categorías."
+      }
+    ],
+    "problem": "El pictograma tiene cuatro estrellas de Danza, tres de Teatro y cinco de Circo. ¿Qué fila hay que corregir y cuánto falta?",
+    "steps": [
+      "Danza representa 4 × 20 = 80 y Circo representa 5 × 20 = 100.",
+      "Teatro representa 3 × 20 = 60, pero el registro indica 80.",
+      "Faltan 80 − 60 = 20 entradas, que equivalen a una estrella."
+    ],
+    "answer": "Añade una estrella a Teatro. Así quedan cuatro en esa fila y se conserva la clave para las otras dos.",
+    "research": "Dibuja la versión corregida. Suma las estrellas y convierte el total a entradas. Comprueba que coincide con 80 + 80 + 100.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Crea un pictograma horizontal que contenga una sola estrella de más o de menos. Ofrece un registro de control y pide corregir solo la fila equivocada. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "Una fila de cinco estrellas vale 100 entradas según la clave de 20. El registro correcto indica 80. ¿Qué ajuste corresponde?",
+      "options": [
+        "Quitar una estrella.",
+        "Añadir una estrella.",
+        "Duplicar la clave."
+      ],
+      "correct": 0,
+      "explanation": "Sobran 20 entradas representadas, justo el valor de una estrella."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si faltan 60 entradas en un pictograma con clave de 20, ¿cuántas estrellas completas se agregan?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Divide la diferencia entre el valor de una estrella.",
+        "explanation": "60 ÷ 20 = 3 estrellas completas."
+      },
+      {
+        "q": "¿Por qué se conserva la clave si las otras dos filas coinciden con el registro?",
+        "options": [
+          "Cada fila debe tener una clave distinta.",
+          "Cambiarla alteraría también las cantidades correctas.",
+          "La clave solo sirve para la primera fila."
+        ],
+        "correct": 1,
+        "explanation": "Todos los símbolos comparten un valor. La corrección se hace donde apareció el error.",
+        "type": "choice",
+        "hint": "Imagina qué ocurriría con todas las estrellas al cambiar su valor."
+      }
+    ],
+    "diagram": {
+      "title": "Entradas para revisar",
+      "items": [
+        {
+          "label": "Registro",
+          "detail": "Teatro tiene ochenta."
+        },
+        {
+          "label": "Gráfico",
+          "detail": "Solo muestra sesenta."
+        },
+        {
+          "label": "Ajuste",
+          "detail": "Falta una estrella."
+        }
+      ]
+    },
+    "iconos": [
+      "🎟️",
+      "🎪",
+      "✨"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Estadísticas del Perú",
+        "url": "https://www.gob.pe/inei/"
+      },
+      {
+        "name": "MINEDU · Estadística escolar ESCALE",
+        "url": "https://escale.minedu.gob.pe/"
+      }
+    ]
+  },
+  {
+    "fig": "data4 barra 20 80 120 60 Ica Pisco Nasca Libros",
+    "id": "g04mad10",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Pictogramas y barras con escala",
+    "title": "Construyo un eje vertical de veinte en veinte",
+    "intro": "Tres bibliotecas ficticias registran 80, 120 y 60 libros prestados. Un gráfico de barras verticales con escala de 20 en 20 permite mostrar las tres cantidades en poco espacio.",
+    "sections": [
+      {
+        "title": "Comienzo en cero",
+        "text": "Para representar las cantidades con barras, parte de cero y usa intervalos del mismo tamaño. Etiqueta el eje con 0, 20, 40, 60 y sigue hasta alcanzar la mayor cantidad."
+      },
+      {
+        "title": "Intervalos y marcas",
+        "text": "La cantidad de intervalos indica la altura de cada barra. Para 80 libros hay cuatro tramos de 20. Entre 0 y 80 se escriben cinco números al incluir ambos extremos."
+      }
+    ],
+    "problem": "Si la barra más alta llega a 120 libros y cada tramo vale 20, ¿cuántos intervalos y cuántas marcas necesita el eje desde el cero hasta 120?",
+    "steps": [
+      "Calcula 120 ÷ 20 = 6 intervalos.",
+      "Escribe 0, 20, 40, 60, 80, 100 y 120.",
+      "Cuenta siete marcas porque se incluye la inicial del cero."
+    ],
+    "answer": "El eje necesita seis intervalos y siete marcas numeradas. Las barras de Ica, Pisco y Nasca alcanzan cuatro, seis y tres intervalos respectivamente.",
+    "research": "En una hoja cuadriculada dibuja las tres barras usando un cuadro por cada 20 libros. Comprueba las alturas leyendo el eje en sentido contrario.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Presenta tres cantidades múltiplos de 20. Pide diseñar un eje que empiece en cero y distinguir las marcas de los intervalos. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "Con una escala de 20, ¿qué cantidad representa una barra de cinco intervalos?",
+      "options": [
+        "80.",
+        "100.",
+        "120."
+      ],
+      "correct": 1,
+      "explanation": "Cinco intervalos de 20 representan 5 × 20 = 100 unidades."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Desde cero hasta 140, con pasos de 20, ¿cuántos intervalos hay?",
+        "answers": [
+          "7"
+        ],
+        "hint": "Divide 140 entre el salto de la escala.",
+        "explanation": "140 ÷ 20 = 7 intervalos. Al contar el cero habrá ocho marcas."
+      },
+      {
+        "q": "¿Qué etiquetas conservan el mismo salto de 20?",
+        "options": [
+          "0, 20, 40, 60.",
+          "0, 20, 30, 60.",
+          "0, 10, 30, 50."
+        ],
+        "correct": 0,
+        "explanation": "En la serie correcta cada etiqueta supera en veinte a la anterior.",
+        "type": "choice",
+        "hint": "Comprueba la diferencia en cada par de vecinos."
+      }
+    ],
+    "diagram": {
+      "title": "Eje de libros",
+      "items": [
+        {
+          "label": "Escala",
+          "detail": "Cada tramo vale 20."
+        },
+        {
+          "label": "Mayor altura",
+          "detail": "Seis tramos."
+        },
+        {
+          "label": "Cantidad",
+          "detail": "120 libros."
+        }
+      ]
+    },
+    "iconos": [
+      "📏",
+      "📊",
+      "📚"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Estadísticas del Perú",
+        "url": "https://www.gob.pe/inei/"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      }
+    ]
+  },
+  {
+    "fig": "data4 barra 30 60 105 150 Naranja Mango Limón Cajas",
+    "id": "g04mad11",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Pictogramas y barras con escala",
+    "title": "Entre dos marcas de una escala de treinta",
+    "intro": "En una feria imaginaria de Piura, el registro de cajas usa una escala de 30 en 30. Algunas barras pueden terminar exactamente a medio camino entre dos marcas.",
+    "sections": [
+      {
+        "title": "La mitad de un intervalo",
+        "text": "Entre 90 y 120 hay 30 unidades. La mitad de 30 es 15. Por eso, una barra que termina justo a la mitad representa 90 + 15 = 105."
+      },
+      {
+        "title": "Leo sin redondear",
+        "text": "Si el gráfico o el enunciado confirma que la barra termina a la mitad, puedes usar ese dato exacto. Si solo parece cercana a la mitad, comprueba el registro antes de dar una cantidad precisa."
+      }
+    ],
+    "problem": "La barra de mango llega a la mitad entre 90 y 120 cajas. La de limón llega a 150. ¿Cuántas cajas más hay de limón?",
+    "steps": [
+      "Halla el tamaño del tramo, 120 − 90 = 30.",
+      "Toma la mitad de 30 y suma 15 a 90 para obtener 105.",
+      "Calcula 150 − 105 = 45."
+    ],
+    "answer": "Hay 105 cajas de mango y 150 de limón. La diferencia es de 45 cajas, equivalente a un intervalo y medio.",
+    "research": "Traza dos marcas con los números 60 y 90. Añade el punto medio y explica por qué su valor es mayor que 60 y menor que 90.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Da un gráfico de práctica con escala de 30 y una barra que termina exactamente en la mitad de un tramo. Pide calcularla y compararla con otra. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "¿Qué valor está a mitad de camino entre 60 y 90?",
+      "options": [
+        "70.",
+        "80.",
+        "75."
+      ],
+      "correct": 2,
+      "explanation": "El intervalo mide 30 y su mitad es 15. Al sumar 15 a 60 se obtiene 75."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En otra escala de 30, una barra termina exactamente entre 120 y 150. ¿Cuántas cajas representa?",
+        "answers": [
+          "135"
+        ],
+        "hint": "Suma a 120 la mitad de un intervalo de 30.",
+        "explanation": "La mitad de 30 es 15. Entonces 120 + 15 = 135 cajas."
+      },
+      {
+        "q": "¿Qué ocurre al leer como 120 una cantidad exacta de 105?",
+        "options": [
+          "Se restan 15 unidades.",
+          "Se agregan 15 unidades de más.",
+          "Se conserva la misma cantidad."
+        ],
+        "correct": 1,
+        "explanation": "120 − 105 = 15. La lectura aproximada supera el valor exacto.",
+        "type": "choice",
+        "hint": "Compara los dos valores de la misma barra."
+      }
+    ],
+    "diagram": {
+      "title": "Cajas en la feria",
+      "items": [
+        {
+          "label": "Intervalo",
+          "detail": "De 90 a 120."
+        },
+        {
+          "label": "Mitad",
+          "detail": "Quince unidades."
+        },
+        {
+          "label": "Mango",
+          "detail": "Ciento cinco cajas."
+        }
+      ]
+    },
+    "iconos": [
+      "🧺",
+      "📊",
+      "🎯"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      },
+      {
+        "name": "INEI · Biblioteca virtual",
+        "url": "https://www.inei.gob.pe/biblioteca-virtual/"
+      }
+    ]
+  },
+  {
+    "fig": "data4 doble 10 30 50 40 20 20 30 Arte Ciencia Lectura Lunes Martes",
+    "id": "g04mad12",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Comparo dos series de barras",
+    "title": "Dos barras por taller y una sola leyenda",
+    "intro": "Una escuela ficticia de Cusco registra visitas a tres talleres en dos días. Cada taller tiene dos barras juntas. El nombre bajo el par indica el taller. La leyenda indica qué día corresponde a cada barra.",
+    "sections": [
+      {
+        "title": "Dentro de un par",
+        "text": "Para comparar un solo taller, mira sus dos barras. En Arte, la primera marca 30 visitas del lunes y la segunda 50 del martes. La diferencia es 20 visitas."
+      },
+      {
+        "title": "Entre varios pares",
+        "text": "Para comparar los talleres del martes toma solo la segunda barra de cada par. Se leen 50 en Arte, 20 en Ciencia y 30 en Lectura."
+      }
+    ],
+    "problem": "El martes, ¿cuántas visitas más recibió Arte que Ciencia? ¿Por qué no usamos las dos barras de Arte para responder?",
+    "steps": [
+      "Selecciona el martes en la leyenda.",
+      "Busca la segunda barra de Arte y la segunda de Ciencia.",
+      "Resta 50 − 20 = 30."
+    ],
+    "answer": "Arte recibió 30 visitas más que Ciencia el martes. Usar las dos barras de Arte compararía días distintos del mismo taller.",
+    "research": "Dibuja una tabla con filas para talleres y columnas para días. Copia las seis cantidades de las barras y verifica la fila de Lectura.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Presenta tres pares de barras para dos días. Pide elegir cuándo comparar dos barras vecinas y cuándo tomar la misma posición en dos pares distintos. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "En Lectura hubo 20 visitas el lunes y 30 el martes. ¿En cuánto aumentaron?",
+      "options": [
+        "10 visitas.",
+        "20 visitas.",
+        "50 visitas."
+      ],
+      "correct": 0,
+      "explanation": "30 − 20 = 10 visitas de aumento. La suma de 50 corresponde a los dos días juntos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "El lunes hubo 30 visitas a Arte, 40 a Ciencia y 20 a Lectura. ¿Cuántas visitas hubo en total ese día?",
+        "answers": [
+          "90"
+        ],
+        "hint": "Toma la primera barra de cada par y suma.",
+        "explanation": "30 + 40 + 20 = 90 visitas del lunes."
+      },
+      {
+        "q": "¿Qué comparación usa las dos barras del mismo par?",
+        "options": [
+          "Arte y Ciencia durante el martes.",
+          "Los tres talleres del lunes.",
+          "Las visitas a Ciencia en lunes y martes."
+        ],
+        "correct": 2,
+        "explanation": "En un par se conserva el taller y cambian los días señalados en la leyenda.",
+        "type": "choice",
+        "hint": "Mira qué nombre está debajo del par."
+      }
+    ],
+    "diagram": {
+      "title": "Dos días en la feria",
+      "items": [
+        {
+          "label": "Primera barra",
+          "detail": "Lunes."
+        },
+        {
+          "label": "Segunda barra",
+          "detail": "Martes."
+        },
+        {
+          "label": "Diferencia",
+          "detail": "Comparo los dos valores pedidos."
+        }
+      ]
+    },
+    "iconos": [
+      "🔵",
+      "🟢",
+      "🧮"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      },
+      {
+        "name": "MINEDU · Estadística escolar ESCALE",
+        "url": "https://escale.minedu.gob.pe/"
+      }
+    ]
+  },
+  {
+    "fig": "data4 doble 20 20 80 80 100 60 60 A B C Inicio Final",
+    "id": "g04mad13",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Comparo dos series de barras",
+    "title": "El mayor crecimiento no siempre termina arriba",
+    "intro": "Tres viveros de práctica registran plantones al inicio y al final de un proyecto. La cantidad final y el aumento responden a preguntas distintas.",
+    "sections": [
+      {
+        "title": "Leo el dato final",
+        "text": "La segunda barra de cada vivero muestra la cantidad al terminar. El vivero con más plantones al final puede haber empezado ya con muchos."
+      },
+      {
+        "title": "Calculo el cambio",
+        "text": "Para hallar cuánto aumentó cada vivero, resta su cantidad inicial de la final. Si ambas son iguales, el cambio es cero. Compara después las diferencias."
+      }
+    ],
+    "problem": "A pasa de 20 a 80 plantones, B de 80 a 100 y C conserva 60. ¿Cuál aumentó más y cuál terminó con más plantones?",
+    "steps": [
+      "Calcula en A, 80 − 20 = 60, y en B, 100 − 80 = 20.",
+      "En C el cambio es 60 − 60 = 0.",
+      "Compara los aumentos 60, 20 y 0, y luego los finales 80, 100 y 60."
+    ],
+    "answer": "A tuvo el mayor crecimiento, 60 plantones. B terminó con la cantidad más alta, 100 plantones.",
+    "research": "Inventa dos viveros que acaben con 90 plantones partiendo de cantidades diferentes. Comprueba cuál crece más y por qué el final queda empatado.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Propón tres viveros ficticios en los que el mayor crecimiento y el valor final mayor pertenezcan a grupos diferentes. Pide demostrar las dos respuestas. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "¿Qué dato hace falta además del resultado final para calcular un crecimiento?",
+      "options": [
+        "Solo el valor final del vivero vecino.",
+        "Solo el número de viveros.",
+        "La cantidad inicial del mismo vivero."
+      ],
+      "correct": 2,
+      "explanation": "El crecimiento se calcula comparando la cantidad final con el punto de partida del mismo grupo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un vivero empezó con 40 plantones y terminó con 120. ¿En cuántos plantones aumentó?",
+        "answers": [
+          "80"
+        ],
+        "hint": "Resta el valor del inicio al del final.",
+        "explanation": "120 − 40 = 80 plantones más."
+      },
+      {
+        "q": "Si dos barras de un vivero muestran 60 al inicio y 60 al final, ¿qué concluyes sobre el cambio total?",
+        "options": [
+          "La cantidad final es igual a la inicial.",
+          "Aumentó en 120 plantones.",
+          "Perdió 60 plantones."
+        ],
+        "correct": 0,
+        "explanation": "El cambio entre ambos registros es 60 − 60 = 0. No sabemos qué ocurrió en los días intermedios.",
+        "type": "choice",
+        "hint": "Resta cantidades iguales."
+      }
+    ],
+    "diagram": {
+      "title": "Dos comparaciones",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "Cada vivero parte de una cantidad."
+        },
+        {
+          "label": "Aumento",
+          "detail": "El mayor es 60 en A."
+        },
+        {
+          "label": "Final",
+          "detail": "El más alto es 100 en B."
+        }
+      ]
+    },
+    "iconos": [
+      "🌱",
+      "📈",
+      "📊"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      },
+      {
+        "name": "MINEDU · Estadística escolar ESCALE",
+        "url": "https://escale.minedu.gob.pe/"
+      }
+    ]
+  },
+  {
+    "fig": "data4 doble 10 40 10 20 40 10 20 Bici Bus A_pie Día_1 Día_2",
+    "id": "g04mad14",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Comparo dos series de barras",
+    "title": "Dos días, un total y una decisión",
+    "intro": "Una encuesta ficticia de movilidad registra los viajes de dos días escolares en Tacna. Cada viaje tiene un solo medio principal. El equipo prepara una ficha para el medio con más viajes acumulados.",
+    "sections": [
+      {
+        "title": "Reúno cantidades compatibles",
+        "text": "Suma las dos barras de cada medio para conocer los viajes de ambos días. Como contamos viajes, una misma persona puede aparecer en dos días distintos sin que eso sea un error."
+      },
+      {
+        "title": "Justifico con el total correcto",
+        "text": "Una barra alta en un día no asegura que ese medio tenga el mayor total. Compara los pares completos y expresa la decisión en viajes, sin confundirlos con personas diferentes."
+      }
+    ],
+    "problem": "Bici registra 40 y 10 viajes, Bus 20 y 40, y A pie 10 y 20. ¿Qué ficha elegiría el equipo si solo prepara una?",
+    "steps": [
+      "Suma las barras de Bici, 40 + 10 = 50.",
+      "Reúne las de Bus, 20 + 40 = 60, y las de A pie, 10 + 20 = 30.",
+      "Compara los tres totales y selecciona el mayor."
+    ],
+    "answer": "La ficha de Bus representa el mayor total, con 60 viajes. Son 10 más que los de Bici y 30 más que los de A pie.",
+    "research": "Cambia el segundo dato de Bici a 30 y vuelve a calcular los tres totales. Justifica si el equipo debería mantener su decisión.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Crea un registro ficticio de viajes por tres medios en dos días. Pide elegir por el total conjunto y distinguir entre viajes registrados y personas distintas. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "Si se anotan dos viajes de una persona en días distintos, ¿qué cantidad se registra al contar viajes?",
+      "options": [
+        "Dos viajes.",
+        "Dos personas diferentes.",
+        "Cero viajes por repetición."
+      ],
+      "correct": 0,
+      "explanation": "La unidad del registro es cada viaje, aunque una misma persona participe en dos días distintos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En otra práctica Bici tiene 40 viajes el primer día y 30 el segundo. Bus suma 60 entre ambos días. ¿Cuántos viajes más registra Bici que Bus?",
+        "answers": [
+          "10"
+        ],
+        "hint": "Suma primero los viajes de Bici y luego compara.",
+        "explanation": "Bici acumula 40 + 30 = 70 viajes. La diferencia es 70 − 60 = 10."
+      },
+      {
+        "q": "¿Qué conclusión evita confundir los datos de transporte?",
+        "options": [
+          "En esos días viajaron en bus 60 personas distintas con seguridad.",
+          "Todos los días del año habrá 60 viajes en bus.",
+          "En los dos días hubo 60 viajes en bus."
+        ],
+        "correct": 2,
+        "explanation": "La tabla informa de viajes en dos días concretos. No identifica personas distintas ni permite asegurar todo el año.",
+        "type": "choice",
+        "hint": "Comprueba el período y la unidad de conteo."
+      }
+    ],
+    "diagram": {
+      "title": "Viajes de dos días",
+      "items": [
+        {
+          "label": "Bici",
+          "detail": "Cincuenta viajes."
+        },
+        {
+          "label": "Bus",
+          "detail": "Sesenta viajes."
+        },
+        {
+          "label": "A pie",
+          "detail": "Treinta viajes."
+        }
+      ]
+    },
+    "iconos": [
+      "🚲",
+      "🚌",
+      "🚶"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Estadísticas del Perú",
+        "url": "https://www.gob.pe/inei/"
+      },
+      {
+        "name": "INEI · Biblioteca virtual",
+        "url": "https://www.inei.gob.pe/biblioteca-virtual/"
+      }
+    ]
+  },
+  {
+    "fig": "data4 tabla 8 1 5 6 2 5 Aula_A Aula_B Mango Pera Uva",
+    "id": "g04mad15",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Frecuencia y media como equilibrio",
+    "title": "¿Puede cambiar la moda al unir dos aulas?",
+    "intro": "Dos aulas de una historia de Lambayeque votan por una fruta para un mural. La opción más elegida en una clase puede cambiar cuando se juntan los votos de ambas.",
+    "sections": [
+      {
+        "title": "Recuento conjunto",
+        "text": "La frecuencia es el número de votos por opción. La moda es la opción que alcanza la frecuencia más alta. Para conocer la moda del conjunto, suma los votos por fruta en todas las aulas."
+      },
+      {
+        "title": "Cada voto cuenta",
+        "text": "Cada estudiante votó una vez. Unir solo los nombres de los ganadores de cada aula dejaría fuera los votos de las demás opciones. Conviene usar la tabla completa."
+      }
+    ],
+    "problem": "En A hay 8 votos por mango, 5 por pera y 2 por uva. En B hay 1 por mango, 6 por pera y 5 por uva. ¿La fruta favorita de A sigue siendo la más elegida al unir las aulas?",
+    "steps": [
+      "En A gana mango con 8 votos.",
+      "Calcula Mango 8 + 1 = 9, Pera 5 + 6 = 11 y Uva 2 + 5 = 7.",
+      "Compara las tres frecuencias conjuntas."
+    ],
+    "answer": "La opción favorita de A cambia al reunir las aulas. La moda del conjunto es pera y su frecuencia es 11. Mango queda con 9.",
+    "research": "Crea dos aulas ficticias cuyos totales favorezcan a frutas distintas. Suma por filas y comprueba cuál fruta obtiene la mayor frecuencia al reunirlas.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Presenta una tabla de dos clases y tres preferencias. Pide distinguir la moda de un aula, la moda conjunta y la frecuencia que la justifica. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "En el ejemplo, ¿qué representa el número 11?",
+      "options": [
+        "La cantidad de aulas consultadas.",
+        "La frecuencia conjunta de pera.",
+        "El total de votos de todas las frutas."
+      ],
+      "correct": 1,
+      "explanation": "Once es la suma de los votos por pera en A y B. La categoría correspondiente es pera."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si una fruta recibe 7 votos en un aula y 9 en otra sin votantes repetidos, ¿cuántos votos reúne?",
+        "answers": [
+          "16"
+        ],
+        "hint": "Suma los votos de las dos aulas para la misma fruta.",
+        "explanation": "7 + 9 = 16 votos conjuntos."
+      },
+      {
+        "q": "¿Qué dato permite calcular la moda conjunta sin perder votos?",
+        "options": [
+          "Las frecuencias de cada fruta en las dos aulas.",
+          "Solo el nombre ganador de cada aula.",
+          "Solo el número de aulas participantes."
+        ],
+        "correct": 0,
+        "explanation": "Hay que reunir todos los votos de cada opción antes de comparar las frecuencias.",
+        "type": "choice",
+        "hint": "Los votos de opciones que no ganaron también cuentan."
+      }
+    ],
+    "diagram": {
+      "title": "Votos reunidos",
+      "items": [
+        {
+          "label": "Mango",
+          "detail": "Nueve."
+        },
+        {
+          "label": "Pera",
+          "detail": "Once."
+        },
+        {
+          "label": "Uva",
+          "detail": "Siete."
+        }
+      ]
+    },
+    "iconos": [
+      "🥭",
+      "🍐",
+      "🍇"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "MINEDU · Estadística escolar ESCALE",
+        "url": "https://escale.minedu.gob.pe/"
+      },
+      {
+        "name": "INEI · Estadísticas del Perú",
+        "url": "https://www.gob.pe/inei/"
+      }
+    ]
+  },
+  {
+    "fig": "data4 media 2 4 6",
+    "id": "g04mad16",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Frecuencia y media como equilibrio",
+    "title": "Reparto para encontrar la media",
+    "intro": "Tres canastas de una feria ficticia tienen 2, 4 y 6 mandarinas. ¿Cuántas tendría cada una si se repartiera todo por igual sin agregar ni quitar fruta?",
+    "sections": [
+      {
+        "title": "Un reparto imaginario",
+        "text": "La media aritmética o promedio es la cantidad que correspondería a cada grupo en un reparto igual del total. Puedes explorarla con dibujos, moviendo marcas desde donde sobran hacia donde faltan."
+      },
+      {
+        "title": "La línea de equilibrio",
+        "text": "Cada columna muestra una canasta. La línea punteada marca el nivel común. Lo que una columna supera esa línea puede completar lo que falta a otra hasta alcanzarla."
+      }
+    ],
+    "problem": "Con 2, 4 y 6 mandarinas, ¿cuántas debes mover de C a A para que todas tengan la misma cantidad? ¿Qué media resulta?",
+    "steps": [
+      "Reúne el total, 2 + 4 + 6 = 12.",
+      "Divide 12 entre las tres canastas y obtén 4.",
+      "Pasa dos mandarinas dibujadas de C a A. B ya tenía cuatro."
+    ],
+    "answer": "La media es 4 mandarinas por canasta. Basta mover 2 de C a A. Después del reparto hay 4 + 4 + 4 = 12, el mismo total.",
+    "research": "Dibuja tres grupos de 3, 5 y 7 semillas. Tacha en el grupo mayor lo que trasladarías al menor y comprueba el reparto igual sin cambiar el total.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Da tres cantidades con media entera. Pide equilibrar con dibujos y después comprobar sumando y dividiendo. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "¿Qué debe conservarse al redistribuir para encontrar la media?",
+      "options": [
+        "La altura inicial de cada columna.",
+        "La cantidad de la columna más alta.",
+        "La suma de todas las cantidades."
+      ],
+      "correct": 2,
+      "explanation": "En el reparto imaginario se traslada lo que ya existe entre grupos, manteniendo el total."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si las canastas tienen 3, 5 y 7 mandarinas, ¿cuántas mandarinas por canasta representa la media?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Suma las tres cantidades y divide entre tres.",
+        "explanation": "3 + 5 + 7 = 15. Al repartir 15 entre 3 resulta 5."
+      },
+      {
+        "q": "¿Qué indica una barra que llega exactamente a la línea de la media?",
+        "options": [
+          "Ese grupo siempre contiene el total.",
+          "Ese grupo ya tiene la cantidad del reparto igual.",
+          "Ese grupo obliga a quitar una unidad."
+        ],
+        "correct": 1,
+        "explanation": "La línea marca el valor común. Una barra que llega a ella no necesita ganar ni perder unidades.",
+        "type": "choice",
+        "hint": "Observa la columna del medio en el ejemplo."
+      }
+    ],
+    "diagram": {
+      "title": "Mandarinas compartidas",
+      "items": [
+        {
+          "label": "Total",
+          "detail": "Doce entre tres canastas."
+        },
+        {
+          "label": "Cambio",
+          "detail": "Pasan dos de C a A."
+        },
+        {
+          "label": "Equilibrio",
+          "detail": "Cuatro por canasta."
+        }
+      ]
+    },
+    "iconos": [
+      "🧺",
+      "↔️",
+      "⚖️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "PhET · Media, comparte y equilibra",
+        "url": "https://phet.colorado.edu/es/simulations/mean-share-and-balance"
+      },
+      {
+        "name": "INEI · Estadísticas del Perú",
+        "url": "https://www.gob.pe/inei/"
+      }
+    ]
+  },
+  {
+    "fig": "data4 media 7 3 5 5",
+    "id": "g04mad17",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Frecuencia y media como equilibrio",
+    "title": "La media equilibra lo que falta y lo que sobra",
+    "intro": "Cuatro mesas de un taller de cerámica muestran 7, 3, 5 y 5 dibujos de vasijas. Una estudiante propone que la media sea cinco. Se puede probar su idea sin repetir toda la división.",
+    "sections": [
+      {
+        "title": "Comparo con el nivel propuesto",
+        "text": "A la mesa A le sobran dos dibujos respecto de 5. A B le faltan dos. C y D ya tienen cinco. Las cantidades sobrantes y faltantes se compensan."
+      },
+      {
+        "title": "Cuándo aceptar una media",
+        "text": "Si se puede completar lo que falta usando exactamente lo que sobra, el nivel propuesto representa el reparto igual del total. Si al final quedan cantidades sin repartir, revisa la propuesta."
+      }
+    ],
+    "problem": "Prueba si el nivel 5 corresponde a 7, 3, 5 y 5. ¿Qué ocurriría si alguien propusiera 6 como media?",
+    "steps": [
+      "Para llegar a 5, traslada 2 de A a B en el dibujo.",
+      "Comprueba el total de las cuatro mesas, 7 + 3 + 5 + 5 = 20.",
+      "Para tener 6 en cada mesa se necesitarían 4 × 6 = 24, cuatro más de los disponibles."
+    ],
+    "answer": "Cinco es el nivel de equilibrio. El nivel seis no puede obtenerse con esos veinte dibujos porque harían falta cuatro más.",
+    "research": "Prueba si 6 es la media de 8, 4, 7 y 5. Cuenta por separado las unidades que sobran y las que faltan frente a seis.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Plantea cuatro cantidades y un nivel entero propuesto. Pide comprobarlo mediante sobrantes y faltantes antes de usar la división. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "Con una meta de equilibrio de 5, ¿qué ocurre en una mesa con 7 dibujos?",
+      "options": [
+        "Faltan 2 para llegar al nivel.",
+        "Sobran 2 respecto al nivel propuesto.",
+        "Sobran 5 dibujos."
+      ],
+      "correct": 1,
+      "explanation": "La mesa ya supera la meta y la diferencia es 7 − 5 = 2."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En 8, 4, 7 y 5, ¿cuántas unidades en total sobran por encima del nivel 6?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Cuenta solo el exceso de los grupos que superan seis.",
+        "explanation": "Ocho supera a seis en dos y siete lo supera en uno. En total sobran tres unidades."
+      },
+      {
+        "q": "Si un nivel propuesto deja 3 unidades sobrantes y faltan 5 para completar otras columnas, ¿qué concluyes?",
+        "options": [
+          "El nivel es la media exacta.",
+          "El nivel está por debajo de la media.",
+          "El nivel está por encima de la media."
+        ],
+        "correct": 2,
+        "explanation": "Faltan más unidades de las que se pueden trasladar. El nivel exigiría aumentar el total.",
+        "type": "choice",
+        "hint": "Compara lo que se necesita con lo disponible."
+      }
+    ],
+    "diagram": {
+      "title": "Compruebo el nivel cinco",
+      "items": [
+        {
+          "label": "A",
+          "detail": "Sobran dos."
+        },
+        {
+          "label": "B",
+          "detail": "Faltan dos."
+        },
+        {
+          "label": "C y D",
+          "detail": "Ambas ya tienen cinco."
+        }
+      ]
+    },
+    "iconos": [
+      "🟦",
+      "🟥",
+      "⚖️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "PhET · Media, comparte y equilibra",
+        "url": "https://phet.colorado.edu/es/simulations/mean-share-and-balance"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      }
+    ]
+  },
+  {
+    "fig": "data4 tabla 6 8 2 ? 8 ? Lunes Martes Sala_A Sala_B Total",
+    "id": "g04mad18",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Frecuencia y media como equilibrio",
+    "title": "Un dato desconocido a partir de la media",
+    "intro": "En una biblioteca de práctica se registran los préstamos en dos salas durante dos días. Se conocen tres cantidades, 6, 8 y 2. La media de los cuatro registros fue de 5 préstamos. Falta el cuarto dato.",
+    "sections": [
+      {
+        "title": "Recupero el total",
+        "text": "La media expresa un reparto igual. Si los cuatro registros tuvieran cinco préstamos cada uno, sumarían 4 × 5 = 20. El total que se usó para calcular la media también fue 20."
+      },
+      {
+        "title": "Separo lo conocido",
+        "text": "Suma los tres datos disponibles y resta esa suma del total. Los totales de las columnas se utilizan para comprobar, sin incluirlos otra vez como registros."
+      }
+    ],
+    "problem": "La sala A tuvo 6 préstamos el lunes y 8 el martes. La sala B tuvo 2 el lunes. ¿Cuántos préstamos tuvo la sala B el martes y qué total hubo ese día?",
+    "steps": [
+      "Calcula el total de los cuatro registros, 4 × 5 = 20.",
+      "Suma 6 + 8 + 2 = 16 y resta 20 − 16 = 4.",
+      "Reúne ambas salas del martes, 8 + 4 = 12."
+    ],
+    "answer": "La sala B tuvo 4 préstamos el martes y entre las dos salas hubo 12 ese día. Los totales diarios 8 y 12 suman 20.",
+    "research": "Elige tres cantidades que sumen 12. Imagina cuatro registros con media 4 y averigua el cuarto dato. Comprueba reconstruyendo la media.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Da cuatro registros de préstamos con uno oculto y la media entera de los cuatro. Pide reconstruir el total antes de hallar el dato faltante. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "¿Cuál es el total de cuatro registros si su media es 7?",
+      "options": [
+        "28.",
+        "11.",
+        "21."
+      ],
+      "correct": 0,
+      "explanation": "Cuatro grupos con siete unidades cada uno representan un total de 4 × 7 = 28."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Tres registros tienen media 6. Dos de ellos valen 7 y 5. ¿Cuánto vale el tercer registro?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Calcula primero el total de tres grupos de seis.",
+        "explanation": "3 × 6 = 18 en total. Los conocidos suman 7 + 5 = 12. Falta 18 − 12 = 6."
+      },
+      {
+        "q": "¿Por qué la fila Total del ejemplo no cuenta como otra sala?",
+        "options": [
+          "Siempre representa otra biblioteca.",
+          "Solo incluye préstamos sin registrar.",
+          "Ya reúne los datos de las dos salas."
+        ],
+        "correct": 2,
+        "explanation": "Si se suman otra vez los totales junto con sus partes, se cuentan dos veces los mismos préstamos.",
+        "type": "choice",
+        "hint": "Mira cómo se formó el ocho de la última fila."
+      }
+    ],
+    "diagram": {
+      "title": "Recupero una cantidad",
+      "items": [
+        {
+          "label": "Media",
+          "detail": "Cinco por registro."
+        },
+        {
+          "label": "Total",
+          "detail": "Veinte en cuatro registros."
+        },
+        {
+          "label": "Dato faltante",
+          "detail": "Cuatro en la sala B."
+        }
+      ]
+    },
+    "iconos": [
+      "📈",
+      "🔢",
+      "🔎"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "PhET · Media, comparte y equilibra",
+        "url": "https://phet.colorado.edu/es/simulations/mean-share-and-balance"
+      },
+      {
+        "name": "MINEDU · Estadística escolar ESCALE",
+        "url": "https://escale.minedu.gob.pe/"
+      }
+    ]
+  },
+  {
+    "fig": "data4 media 2 4 6 8",
+    "id": "g04mad19",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Decisiones con promedios",
+    "title": "¿Cómo cambia el promedio al sumar un dato?",
+    "intro": "Una biblioteca ficticia presta 2, 4 y 6 revistas durante los tres primeros días de la semana. El cuarto día presta 8. Para actualizar el promedio hay que cambiar tanto el total como la cantidad de días.",
+    "sections": [
+      {
+        "title": "El valor anterior",
+        "text": "Los primeros días reúnen 2 + 4 + 6 = 12 revistas. La media es 12 ÷ 3 = 4 revistas por día. El cuarto día supera esa media."
+      },
+      {
+        "title": "El dato nuevo",
+        "text": "Al incluir las ocho revistas se reparten veinte entre cuatro días. Si se usaran tres días al dividir, se estaría dejando fuera un día del registro aunque ya se incluyeron sus revistas."
+      }
+    ],
+    "problem": "¿Cuál es el nuevo promedio diario y cuánto aumentó respecto de los primeros tres días?",
+    "steps": [
+      "Recupera el primer promedio, 12 ÷ 3 = 4.",
+      "Actualiza el total, 12 + 8 = 20, y el número de días, 3 + 1 = 4.",
+      "Calcula 20 ÷ 4 = 5 y compara 5 − 4 = 1."
+    ],
+    "answer": "El promedio sube de 4 a 5 revistas por día. Aumenta en una revista diaria aunque el cuarto día se prestaron ocho.",
+    "research": "Cambia la cantidad del cuarto día de ocho a cuatro. Calcula el nuevo promedio de los cuatro días y explica qué ocurrió cuando el dato añadido coincidió con la primera media.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Da tres cantidades con media entera y una cuarta que cambie el promedio en una unidad. Pide actualizar los dos datos de la división y comparar las medias. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "Al pasar de tres registros a cuatro, ¿entre qué número se reparte el nuevo total para calcular la media?",
+      "options": [
+        "3.",
+        "El valor del último registro.",
+        "4."
+      ],
+      "correct": 2,
+      "explanation": "Hay cuatro registros. El divisor es la cantidad de datos incluidos en el total."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una práctica tiene registros de 3, 5 y 7 préstamos. Si se añade un cuarto día con 5 préstamos, ¿cuál es la nueva media en préstamos por día?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Suma los cuatro registros y divide entre cuatro.",
+        "explanation": "3 + 5 + 7 + 5 = 20. Dividir 20 entre 4 da 5 préstamos por día."
+      },
+      {
+        "q": "¿Qué dato adicional dejaría igual una media inicial de 6?",
+        "options": [
+          "6.",
+          "8.",
+          "4."
+        ],
+        "correct": 0,
+        "explanation": "Agregar un grupo que ya está en el nivel del reparto igual conserva ese nivel.",
+        "type": "choice",
+        "hint": "Imagina un nuevo grupo que no necesite dar ni recibir unidades."
+      }
+    ],
+    "diagram": {
+      "title": "Un día más",
+      "items": [
+        {
+          "label": "Antes",
+          "detail": "Doce revistas en tres días."
+        },
+        {
+          "label": "Después",
+          "detail": "Veinte revistas en cuatro días."
+        },
+        {
+          "label": "Promedio",
+          "detail": "Sube de cuatro a cinco."
+        }
+      ]
+    },
+    "iconos": [
+      "📚",
+      "📅",
+      "⚖️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "PhET · Media, comparte y equilibra",
+        "url": "https://phet.colorado.edu/es/simulations/mean-share-and-balance"
+      },
+      {
+        "name": "PhET · Centro y variabilidad",
+        "url": "https://phet.colorado.edu/es/simulations/center-and-variability"
+      }
+    ]
+  },
+  {
+    "fig": "data4 media 2 2 3 5",
+    "id": "g04mad20",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Decisiones con promedios",
+    "title": "El valor más repetido y el reparto igual",
+    "intro": "Cuatro grupos de una feria de Ayacucho presentaron 2, 2, 3 y 5 maquetas. Un estudiante pregunta qué cantidad es la más habitual y otro quiere saber cuál sería el reparto igual.",
+    "sections": [
+      {
+        "title": "Una pregunta de repeticiones",
+        "text": "Para la moda busca el valor que aparece con mayor frecuencia. Dos maquetas aparece en dos grupos. Tres y cinco aparecen una vez cada uno."
+      },
+      {
+        "title": "Otra pregunta de equilibrio",
+        "text": "Para la media reúne las maquetas de los cuatro grupos y divide entre cuatro. Una respuesta puede ser distinta de la otra porque se están haciendo preguntas diferentes."
+      }
+    ],
+    "problem": "¿Qué cantidad usarías para informar del número más frecuente y cuál para un reparto igual de las maquetas?",
+    "steps": [
+      "Cuenta las apariciones de 2, 3 y 5.",
+      "Calcula el total de maquetas, 2 + 2 + 3 + 5 = 12.",
+      "Divide el total entre los cuatro grupos, 12 ÷ 4 = 3."
+    ],
+    "answer": "La moda es 2 maquetas porque es la cantidad más repetida. La media es 3 maquetas por grupo, que corresponde al reparto igual.",
+    "research": "Prueba con 1, 3, 3 y 5 maquetas. Calcula ambas medidas y comprueba si pueden coincidir. Escribe qué pregunta responde cada una.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Da cuatro cantidades pequeñas cuya moda sea única y diferente de su media entera. Pregunta qué medida responde a cada una de dos decisiones prácticas. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "¿Cuál pregunta requiere calcular la media?",
+      "options": [
+        "¿Cuántas maquetas tendría cada grupo si todas se repartieran por igual?",
+        "¿Qué cantidad aparece más veces?",
+        "¿Cuál es la cantidad más grande?"
+      ],
+      "correct": 0,
+      "explanation": "La media representa el reparto igual. Contar repeticiones permite hallar la moda y buscar el mayor valor identifica el máximo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En los datos 1, 3, 3 y 5, ¿cuál es la media en maquetas por grupo?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Suma todas las cantidades y divide entre los cuatro grupos.",
+        "explanation": "1 + 3 + 3 + 5 = 12 y 12 ÷ 4 = 3. En este caso la media coincide con la moda."
+      },
+      {
+        "q": "En los datos 2, 2, 3 y 5, ¿qué afirmación diferencia las dos medidas?",
+        "options": [
+          "La cantidad más repetida es 3 y el reparto igual es 2.",
+          "La cantidad más repetida es 2 y el reparto igual es 3.",
+          "Las dos medidas deben valer 5 por ser el máximo."
+        ],
+        "correct": 1,
+        "explanation": "El 2 aparece dos veces. El total de 12 se reparte entre cuatro para obtener 3.",
+        "type": "choice",
+        "hint": "Cuenta repeticiones y realiza el reparto por separado."
+      }
+    ],
+    "diagram": {
+      "title": "Dos respuestas útiles",
+      "items": [
+        {
+          "label": "Datos",
+          "detail": "Dos, dos, tres y cinco."
+        },
+        {
+          "label": "Moda",
+          "detail": "Dos maquetas."
+        },
+        {
+          "label": "Media",
+          "detail": "Tres maquetas por grupo."
+        }
+      ]
+    },
+    "iconos": [
+      "📦",
+      "🔁",
+      "⚖️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "PhET · Media, comparte y equilibra",
+        "url": "https://phet.colorado.edu/es/simulations/mean-share-and-balance"
+      },
+      {
+        "name": "INEI · Estadísticas del Perú",
+        "url": "https://www.gob.pe/inei/"
+      }
+    ]
+  },
+  {
+    "fig": "dado 4",
+    "id": "g04mad21",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Resultados y probabilidad",
+    "title": "Comparar sucesos en un dado equilibrado",
+    "intro": "Para una actividad de mesa se imagina un dado equilibrado cuyas caras tienen los números del 1 al 6. Las seis caras cuentan con la misma posibilidad de quedar arriba. El dibujo muestra solo una de ellas.",
+    "sections": [
+      {
+        "title": "Casos favorables",
+        "text": "Un caso favorable es un resultado que cumple la condición que interesa. Para «obtener un número par» sirven 2, 4 y 6. Para «obtener un número mayor que 4» sirven 5 y 6."
+      },
+      {
+        "title": "Comparo con la misma regla",
+        "text": "Cuando todos los resultados elementales son igualmente probables, el suceso que reúne más casos favorables tiene mayor probabilidad. Un suceso es seguro si incluye todos los resultados posibles."
+      }
+    ],
+    "problem": "En un lanzamiento, ¿es más probable obtener un número par u obtener uno mayor que 4? ¿Puede un resultado cumplir ambas condiciones?",
+    "steps": [
+      "Escribe las seis posibilidades, 1, 2, 3, 4, 5 y 6.",
+      "Compara las tres caras pares con las dos mayores que 4.",
+      "Revisa si algún número pertenece a las dos listas."
+    ],
+    "answer": "Es más probable obtener un número par porque lo cumplen tres caras frente a dos. El 6 cumple ambas condiciones. No se puede saber cuál cara saldrá en el próximo lanzamiento.",
+    "research": "En papel dibuja seis caras numeradas. Encierra los resultados menores que cuatro y subraya los mayores que dos. Cuenta los que pertenecen a ambos grupos.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Usa un dado equilibrado imaginario de seis caras. Pide listar los casos favorables de dos sucesos, compararlos e identificar si pueden coincidir en alguna cara. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "¿Cuál suceso es seguro al lanzar ese dado?",
+      "options": [
+        "Obtener un número mayor que 1.",
+        "Obtener un número menor que 7.",
+        "Obtener un número par."
+      ],
+      "correct": 1,
+      "explanation": "Las seis caras son menores que siete. La condición de superar el uno descarta esa cara y la de ser par descarta los números impares."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántas caras del dado del 1 al 6 muestran un número mayor que 2?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Enumera los resultados después del dos.",
+        "explanation": "Las caras 3, 4, 5 y 6 cumplen la condición. Son cuatro."
+      },
+      {
+        "q": "¿Qué par de sucesos tiene la misma posibilidad en ese dado?",
+        "options": [
+          "Salir 1 y salir mayor que 1, por separado.",
+          "Salir par y salir 6, por separado.",
+          "Salir par y salir impar, considerados por separado."
+        ],
+        "correct": 2,
+        "explanation": "Los pares son 2, 4 y 6. Los impares son 1, 3 y 5. Hay tres caras para cada suceso.",
+        "type": "choice",
+        "hint": "Compara cuántas caras cumplen cada condición."
+      }
+    ],
+    "diagram": {
+      "title": "Un solo lanzamiento",
+      "items": [
+        {
+          "label": "Dado",
+          "detail": "Seis caras igualmente probables."
+        },
+        {
+          "label": "Pares",
+          "detail": "Dos, cuatro y seis."
+        },
+        {
+          "label": "Mayores que 4",
+          "detail": "Cinco y seis."
+        }
+      ]
+    },
+    "iconos": [
+      "🎲",
+      "🔢",
+      "⚖️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Estadísticas del Perú",
+        "url": "https://www.gob.pe/inei/"
+      }
+    ]
+  },
+  {
+    "fig": "data4 cruce Sol Luna Rojo Azul Verde",
+    "id": "g04mad22",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Resultados y probabilidad",
+    "title": "Seis combinaciones para un distintivo",
+    "intro": "En un taller ficticio de Tacna se elige un color al azar entre rojo, azul y verde. Después se elige un dibujo entre sol y luna. Las opciones de cada paso son igualmente probables y el primer paso no modifica el segundo.",
+    "sections": [
+      {
+        "title": "Organizo los resultados",
+        "text": "Escribe cada color en una fila y cada dibujo en una columna. Cada cruce forma un distintivo posible. Tres colores por dos dibujos producen seis pares igualmente probables."
+      },
+      {
+        "title": "Comparo condiciones",
+        "text": "Para obtener una luna sirven las tres celdas de su columna. Para que el color sea azul sirven las dos celdas de la fila Azul. La celda Azul y Luna cumple las dos condiciones."
+      }
+    ],
+    "problem": "¿Qué es más probable, obtener cualquier luna u obtener cualquier distintivo azul? ¿Qué distintivo cumple ambas condiciones?",
+    "steps": [
+      "Cuenta todos los pares de la tabla, 3 × 2 = 6.",
+      "Cuenta tres celdas con luna y dos con azul.",
+      "Busca la celda donde coinciden la fila Azul y la columna Luna."
+    ],
+    "answer": "Es más probable obtener luna, con tres casos frente a dos. El distintivo azul con luna cumple las dos condiciones.",
+    "research": "Dibuja cuatro colores y dos figuras en una tabla. Completa todos los pares y compara la cantidad de casos que llevan una figura elegida con los de un color elegido.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Plantea dos elecciones al azar independientes con tres colores y dos emblemas equiprobables por etapa. Pide formar una tabla y comparar la posibilidad de obtener un color o una figura. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "¿Cuántos pares distintos tienen color verde con los dibujos sol y luna?",
+      "options": [
+        "3.",
+        "2.",
+        "6."
+      ],
+      "correct": 1,
+      "explanation": "Verde puede combinarse con sol o con luna. Hay dos celdas en la fila de ese color."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si hay cuatro colores y dos dibujos que se pueden combinar libremente, ¿cuántos distintivos diferentes hay?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Cada color forma dos pares.",
+        "explanation": "4 × 2 = 8 combinaciones diferentes."
+      },
+      {
+        "q": "¿Qué suceso es menos probable que obtener cualquier sol en la tabla de seis pares?",
+        "options": [
+          "Obtener un sol rojo.",
+          "Obtener cualquier luna.",
+          "Obtener cualquier dibujo, sol o luna."
+        ],
+        "correct": 0,
+        "explanation": "Solo una celda tiene sol rojo, frente a tres celdas con sol de cualquier color.",
+        "type": "choice",
+        "hint": "Distingue una combinación concreta de una columna completa."
+      }
+    ],
+    "diagram": {
+      "title": "Distintivos posibles",
+      "items": [
+        {
+          "label": "Colores",
+          "detail": "Tres opciones."
+        },
+        {
+          "label": "Sol",
+          "detail": "Tres combinaciones."
+        },
+        {
+          "label": "Luna",
+          "detail": "Tres combinaciones."
+        }
+      ]
+    },
+    "iconos": [
+      "🔴",
+      "☀️",
+      "🌙"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Estadísticas del Perú",
+        "url": "https://www.gob.pe/inei/"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      }
+    ]
+  },
+  {
+    "fig": "ruleta 2 4 2",
+    "id": "g04mad23",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Resultados y probabilidad",
+    "title": "Un cambio en los sectores de una ruleta",
+    "intro": "Una ruleta imaginaria tiene ocho sectores iguales, dos rojos, cuatro azules y dos verdes. Todos tienen la misma posibilidad de ser elegidos. El grupo estudia qué cambiaría al repintar un sector.",
+    "sections": [
+      {
+        "title": "Antes del cambio",
+        "text": "Azul es el color más probable porque ocupa cuatro sectores. Rojo y verde tienen la misma probabilidad porque cada uno ocupa dos. El resultado de un giro concreto sigue siendo incierto."
+      },
+      {
+        "title": "Después del cambio",
+        "text": "Para repintar un sector azul de rojo, quita uno a la cuenta azul y añade uno a la roja. Comprueba que el número total de sectores sigue siendo ocho."
+      }
+    ],
+    "problem": "Si un sector azul pasa a rojo, ¿cómo cambia el orden de posibilidades entre los tres colores?",
+    "steps": [
+      "Calcula los nuevos sectores azules, 4 − 1 = 3.",
+      "Calcula los rojos, 2 + 1 = 3. Los verdes siguen siendo 2.",
+      "Comprueba que 3 + 3 + 2 = 8 y compara los tres recuentos."
+    ],
+    "answer": "Rojo y azul quedan empatados con tres sectores cada uno. Verde, con dos, es el menos probable. El dibujo muestra la ruleta antes del cambio.",
+    "research": "Dibuja la ruleta en una hoja. Partiendo del dibujo inicial, repinta en el papel un sector azul de verde y otro azul de rojo. Explica qué color queda ahora con menos sectores.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Da una ruleta ficticia de ocho sectores iguales. Pide trasladar una unidad de un color a otro, comprobar el total y comparar probabilidades antes y después. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "Antes del cambio, ¿qué colores tienen la misma probabilidad?",
+      "options": [
+        "Azul y verde.",
+        "Rojo y azul.",
+        "Rojo y verde."
+      ],
+      "correct": 2,
+      "explanation": "Rojo y verde ocupan dos sectores cada uno, mientras azul tiene cuatro."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En una ruleta hay 5 sectores amarillos y 3 morados. Si uno amarillo se vuelve morado, ¿cuántos sectores morados habrá?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Suma el sector recién pintado a los tres morados.",
+        "explanation": "3 + 1 = 4 morados. Los amarillos pasan de cinco a cuatro."
+      },
+      {
+        "q": "Tras el cambio del ejemplo quedan tres rojos, tres azules y dos verdes. ¿Qué es seguro al elegir un sector?",
+        "options": [
+          "Será rojo o azul.",
+          "Será rojo, azul o verde.",
+          "Será azul porque antes era el más probable."
+        ],
+        "correct": 1,
+        "explanation": "Los ocho sectores pertenecen a uno de los tres colores. El verde todavía es posible.",
+        "type": "choice",
+        "hint": "Busca una condición que abarque todos los sectores."
+      }
+    ],
+    "diagram": {
+      "title": "Antes de repintar",
+      "items": [
+        {
+          "label": "Rojo",
+          "detail": "Dos sectores."
+        },
+        {
+          "label": "Azul",
+          "detail": "Cuatro sectores."
+        },
+        {
+          "label": "Verde",
+          "detail": "Dos sectores."
+        }
+      ]
+    },
+    "iconos": [
+      "🔴",
+      "🔵",
+      "🟢"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Estadísticas del Perú",
+        "url": "https://www.gob.pe/inei/"
+      }
+    ]
+  },
+  {
+    "fig": "freq 24 12 4 Bus Bici A_pie",
+    "id": "g04mad24",
+    "grade": 4,
+    "subject": "Matemática",
+    "competency": "Resuelve problemas de gestión de datos e incertidumbre",
+    "unit": "Resultados y probabilidad",
+    "title": "Una predicción con datos y límites",
+    "intro": "En una encuesta de práctica, 40 tarjetas indican el medio usado para llegar a una feria de Huancavelica. Cada tarjeta contiene una respuesta. Se mezclan bien para elegir una al azar, todas con igual oportunidad.",
+    "sections": [
+      {
+        "title": "Un sorteo definido",
+        "text": "La tabla registra 24 tarjetas de bus, 12 de bicicleta y 4 de viaje a pie. La probabilidad de elegir una respuesta depende de cuántas tarjetas de esa clase hay en la caja."
+      },
+      {
+        "title": "Hasta dónde llega la conclusión",
+        "text": "Para el sorteo de esas tarjetas se conocen todos los resultados posibles. Para una feria futura pueden cambiar los asistentes o sus recorridos. Una predicción sobre otro día debe señalar esa diferencia."
+      }
+    ],
+    "problem": "En esta caja, ¿es más probable sacar una tarjeta de bus o una de los otros dos medios juntos? ¿Qué se puede asegurar sobre la siguiente feria?",
+    "steps": [
+      "Reúne las tarjetas de bicicleta y a pie, 12 + 4 = 16.",
+      "Compara las 24 de bus con las 16 de otros medios.",
+      "Distingue el sorteo de un conjunto conocido de la asistencia futura."
+    ],
+    "answer": "Bus es más probable en el sorteo porque cuenta con ocho tarjetas más que las otras dos opciones juntas. En la siguiente feria los datos podrían variar y habría que volver a registrarlos.",
+    "research": "Inventa una caja con tres tipos de tarjetas y 20 en total. Elige las cantidades para que una categoría tenga menos tarjetas que las otras dos juntas, aunque sea la mayor por separado.",
+    "prompt": "Guía a una familia del Perú con un estudiante de 4.º de primaria. Da tres frecuencias para una caja de tarjetas equiprobables. Pide comparar una opción con las demás juntas y escribir qué parte de la predicción no se puede extender a otra situación. Utiliza datos inventados de práctica, sin nombres reales. Pide señalar los datos usados y justifica cada operación después de que haya respondido.",
+    "quiz": {
+      "q": "En una caja de 20 tarjetas iguales hay 9 de bus, 7 de bicicleta y 4 de viaje a pie. ¿Qué es más probable al sacar una?",
+      "options": [
+        "Obtener bicicleta o viaje a pie.",
+        "Obtener bus.",
+        "Ambos sucesos son igual de probables."
+      ],
+      "correct": 0,
+      "explanation": "Bicicleta o viaje a pie reúne 7 + 4 = 11 tarjetas, más que las 9 de bus."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En el ejemplo de 40 tarjetas, ¿cuántas tarjetas más hay de bus que de bicicleta y viaje a pie juntos?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Resta de 24 el total de las otras dos categorías.",
+        "explanation": "12 + 4 = 16 y 24 − 16 = 8 tarjetas de diferencia."
+      },
+      {
+        "q": "¿Qué conclusión se limita al conjunto que conocemos?",
+        "options": [
+          "Todos los visitantes futuros usarán bus.",
+          "Al sortear entre estas 40 tarjetas, es más probable obtener bus que viaje a pie.",
+          "Nunca más aparecerá una tarjeta de viaje a pie."
+        ],
+        "correct": 1,
+        "explanation": "Hay 24 tarjetas de bus y 4 de viaje a pie. La comparación corresponde al conjunto de la caja, sin asegurar viajes futuros.",
+        "type": "choice",
+        "hint": "Distingue la caja que se sortea de una feria futura."
+      }
+    ],
+    "diagram": {
+      "title": "Cuarenta tarjetas",
+      "items": [
+        {
+          "label": "Bus",
+          "detail": "Veinticuatro."
+        },
+        {
+          "label": "Bicicleta",
+          "detail": "Doce."
+        },
+        {
+          "label": "A pie",
+          "detail": "Cuatro."
+        }
+      ]
+    },
+    "iconos": [
+      "🚌",
+      "🚲",
+      "🚶"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 25 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=143"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, págs. 269–270, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=269"
+      },
+      {
+        "name": "INEI · Perú, compendio estadístico 2026",
+        "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8776138-peru-compendio-estadistico-2026"
+      },
+      {
+        "name": "INEI · Estadísticas del Perú",
+        "url": "https://www.gob.pe/inei/"
+      }
+    ]
+  }
+]

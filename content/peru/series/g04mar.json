@@ -1,0 +1,2646 @@
+[
+  {
+    "id": "g04mar01",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Patrones con simetría",
+    "title": "Combino el color y el reflejo de una pareja",
+    "intro": "En una cinta decorativa se alternan parejas azules y verdes. Las dos flechas de cada pareja apuntan hacia la línea vertical que las separa. La primera siempre apunta a la derecha.",
+    "sections": [
+      {
+        "title": "Un eje por pareja",
+        "text": "Imagina que doblas el papel sobre la línea vertical. Una flecha debe caer justo sobre su compañera. Esa línea es el eje de simetría. Las puntas quedan a la misma distancia del eje, una a cada lado."
+      },
+      {
+        "title": "Dos condiciones a la vez",
+        "text": "El reflejo conserva el color y el tamaño, pero invierte derecha e izquierda. Primero identifica el color de la pareja. Después determina hacia dónde apunta la compañera."
+      }
+    ],
+    "problem": "Se ven dos flechas azules enfrentadas y luego una verde hacia la derecha. ¿Cómo es la cuarta flecha?",
+    "steps": [
+      "La cuarta figura completa la pareja verde.",
+      "Su punta debe mirar hacia el eje situado a su izquierda.",
+      "Comprueba que, al doblar por ese eje, ambas flechas verdes coincidan."
+    ],
+    "answer": "La cuarta flecha es verde y apunta a la izquierda.",
+    "research": "Dibuja tres parejas en una tira de papel, alternando azul y verde. Marca sus ejes y comprueba cada pareja al doblar o calcar.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Propón una pareja de símbolos con un espejo vertical. Pídeme explicar qué se conserva y qué cambia al reflejarlos. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Qué dos rasgos se conservan al reflejar una flecha horizontal en un eje vertical?",
+      "options": [
+        "Color y sentido horizontal",
+        "Color y tamaño",
+        "Tamaño y lado del eje"
+      ],
+      "correct": 1,
+      "explanation": "El reflejo mantiene color y tamaño. En este caso invierte el sentido horizontal y cambia de lado."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "La punta de una flecha queda a tres casillas del eje. ¿A cuántas casillas del eje queda la punta reflejada?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Al doblar, las puntas coinciden.",
+        "explanation": "La distancia al eje se conserva en la reflexión."
+      },
+      {
+        "type": "choice",
+        "hint": "Cuenta parejas completas antes de elegir la dirección.",
+        "q": "Si alternamos una pareja azul y una verde, empezando con azul, ¿cómo empieza la tercera pareja?",
+        "options": [
+          "Azul hacia la derecha",
+          "Azul hacia la izquierda",
+          "Verde hacia la derecha"
+        ],
+        "correct": 0,
+        "explanation": "La tercera pareja repite la primera y comienza hacia la derecha."
+      }
+    ],
+    "diagram": {
+      "title": "Una pareja frente al espejo",
+      "items": [
+        {
+          "label": "Primera flecha",
+          "detail": "Apunta a la derecha"
+        },
+        {
+          "label": "Eje vertical",
+          "detail": "Queda entre las dos"
+        },
+        {
+          "label": "Compañera",
+          "detail": "Apunta a la izquierda"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "🪞",
+    "iconos": [
+      "➡️",
+      "🪞",
+      "⬅️"
+    ],
+    "fig": "reg4 01"
+  },
+  {
+    "id": "g04mar02",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Patrones con simetría",
+    "title": "Reflejo una fila completa sin perder el orden",
+    "intro": "A la izquierda de un espejo vertical hay tres flechas. De izquierda a derecha son azul hacia la derecha, naranja hacia la derecha y violeta hacia la izquierda. ¿Cómo se ve la mitad reflejada?",
+    "sections": [
+      {
+        "title": "Empiezo junto al eje",
+        "text": "En una reflexión de varias figuras, la más cercana al eje también será la más cercana al otro lado. Para dibujar la mitad derecha desde el eje, lee primero la flecha violeta, luego la naranja y al final la azul."
+      },
+      {
+        "title": "Reflejo cada dirección",
+        "text": "El orden de los colores se invierte y cada flecha cambia de sentido horizontal. Son dos comprobaciones distintas. Una fila podría tener los colores correctos y todavía contener un error de dirección."
+      }
+    ],
+    "problem": "En el lado derecho ya se ven la violeta hacia la derecha y la azul hacia la izquierda. ¿Qué flecha va entre ellas?",
+    "steps": [
+      "Ubica a la naranja, segunda desde el eje en la mitad izquierda.",
+      "Cuenta dos lugares desde el eje en la mitad derecha.",
+      "Invierte el sentido de la naranja original, que apuntaba a la derecha."
+    ],
+    "answer": "Falta una flecha naranja hacia la izquierda. Desde el eje, los colores de la derecha son violeta, naranja y azul.",
+    "research": "Dibuja cuatro flechas de dos colores a un lado de un pliegue. Pide a alguien completar la otra mitad y comprueben color y sentido por separado.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Dame tres flechas de distintos colores a la izquierda de un eje vertical. Pregúntame el orden y la dirección de las tres reflejadas. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Qué flecha queda más cerca del eje a la derecha?",
+      "options": [
+        "Violeta hacia la izquierda",
+        "Azul hacia la izquierda",
+        "Violeta hacia la derecha"
+      ],
+      "correct": 2,
+      "explanation": "La violeta era la más cercana a la izquierda y su punta cambia de sentido al reflejarse."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una fila tiene cuatro flechas a la izquierda del eje y ninguna encima del eje. ¿Cuántas flechas habrá en total al completar el reflejo?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Se necesita una compañera por cada figura.",
+        "explanation": "Las cuatro originales y las cuatro reflejadas suman ocho."
+      },
+      {
+        "type": "choice",
+        "hint": "Empieza por el color que estaba junto al eje.",
+        "q": "A la izquierda se leen rojo, verde y verde, en ese orden. ¿Cómo se lee la mitad derecha de izquierda a derecha?",
+        "options": [
+          "Verde, verde, rojo",
+          "Rojo, verde, verde",
+          "Verde, rojo, verde"
+        ],
+        "correct": 0,
+        "explanation": "La figura que estaba más a la derecha en la primera mitad queda primera en el reflejo."
+      }
+    ],
+    "diagram": {
+      "title": "Colores a la derecha del eje",
+      "items": [
+        {
+          "label": "Azul",
+          "detail": "La más alejada"
+        },
+        {
+          "label": "Naranja",
+          "detail": "A mitad del grupo"
+        },
+        {
+          "label": "Violeta",
+          "detail": "Junto al espejo"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "🔄",
+    "iconos": [
+      "🔵",
+      "🟠",
+      "🟣"
+    ],
+    "fig": "reg4 02"
+  },
+  {
+    "id": "g04mar03",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Patrones con simetría",
+    "title": "Cambio el eje y descubro qué flechas se invierten",
+    "intro": "Dos hileras de flechas están separadas por una línea horizontal. En la fila superior hay una roja hacia arriba, una verde hacia abajo y una azul hacia la derecha.",
+    "sections": [
+      {
+        "title": "Un espejo horizontal",
+        "text": "Si doblaras el papel por la línea, lo de arriba pasaría abajo. Las figuras reflejadas conservan su columna. El cambio ocurre entre arriba y abajo."
+      },
+      {
+        "title": "La dirección depende del eje",
+        "text": "Una flecha que subía ahora baja. Una que bajaba ahora sube. Una flecha horizontal hacia la derecha sigue apuntando a la derecha al pasar a la fila inferior."
+      }
+    ],
+    "problem": "En la fila de abajo se ve la roja hacia abajo y la azul hacia la derecha. ¿Cómo se completa la columna central?",
+    "steps": [
+      "Busca la flecha que está arriba en la misma columna.",
+      "Conserva su color verde y la distancia al eje.",
+      "Cambia la dirección hacia abajo por su reflejo hacia arriba."
+    ],
+    "answer": "En el centro de la fila inferior va una flecha verde hacia arriba.",
+    "research": "Dibuja una flecha hacia la derecha en papel cuadriculado. Compara el reflejo bajo un eje horizontal con el reflejo al otro lado de un eje vertical.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Propón un espejo horizontal y tres flechas de cuatro direcciones posibles. Ayúdame a justificar qué flechas cambian de sentido. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Cuál conserva su sentido al reflejarse en un eje horizontal?",
+      "options": [
+        "Una hacia arriba",
+        "Una flecha hacia la izquierda",
+        "Una hacia abajo"
+      ],
+      "correct": 1,
+      "explanation": "El espejo horizontal intercambia arriba y abajo y mantiene izquierda y derecha."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una punta está 4 cm por encima de un eje horizontal. ¿A qué distancia en cm quedan la punta y su reflejo entre sí?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Incluye los 4 cm de cada lado.",
+        "explanation": "Hay 4 cm de la punta al eje y otros 4 cm hasta su reflejo. En total son 8 cm."
+      },
+      {
+        "type": "choice",
+        "hint": "Observa qué espejo conserva arriba y abajo.",
+        "q": "Una flecha roja mira arriba. Su reflejo también mira arriba. ¿Cuál de estos ejes puede explicarlo?",
+        "options": [
+          "Un eje vertical",
+          "Cualquiera de los dos",
+          "Un eje horizontal"
+        ],
+        "correct": 0,
+        "explanation": "La reflexión respecto de un eje vertical mantiene el sentido de una flecha vertical."
+      }
+    ],
+    "diagram": {
+      "title": "Tres sentidos del reflejo",
+      "items": [
+        {
+          "label": "Hacia arriba",
+          "detail": "Pasa a apuntar abajo"
+        },
+        {
+          "label": "Hacia la derecha",
+          "detail": "Mantiene su dirección"
+        },
+        {
+          "label": "Hacia abajo",
+          "detail": "Pasa a apuntar arriba"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "↕️",
+    "iconos": [
+      "⬆️",
+      "➡️",
+      "⬇️"
+    ],
+    "fig": "reg4 03"
+  },
+  {
+    "id": "g04mar04",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Patrones con simetría",
+    "title": "Una figura central pertenece a las dos mitades",
+    "intro": "En una franja simétrica de cinco lugares, el eje atraviesa el círculo central. Hay círculos de distintos tamaños y colores. ¿Se necesitan dos círculos en el centro?",
+    "sections": [
+      {
+        "title": "Emparejo los extremos",
+        "text": "Numera los lugares del 1 al 5. Al doblar la franja por el centro, el lugar 1 coincide con el 5 y el 2 con el 4. Los círculos de una pareja deben compartir color y tamaño."
+      },
+      {
+        "title": "El centro se refleja en sí mismo",
+        "text": "Un círculo centrado sobre el eje coincide consigo mismo. Por eso se cuenta una sola vez. Para formar una franja de este tipo con dos parejas usamos cuatro círculos y agregamos uno central."
+      }
+    ],
+    "problem": "La franja empieza con un círculo azul pequeño y otro violeta grande. El del centro es verde y el último es azul pequeño. ¿Qué falta en el lugar 4?",
+    "steps": [
+      "Marca el eje en el lugar 3.",
+      "Reconoce que los lugares 2 y 4 están a un paso del centro.",
+      "Copia el color y el tamaño del círculo del lugar 2."
+    ],
+    "answer": "En el lugar 4 debe ir un círculo violeta grande. El verde central queda donde está.",
+    "research": "Diseña una franja simétrica con siete círculos. Señala las parejas con arcos y comprueba cuántos círculos quedan sin compañero distinto.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Dame una fila de siete círculos con un eje que pase por el central. Oculta dos lugares de parejas distintas y ayúdame a reconstruirlos. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "En una fila simétrica de siete lugares, ¿con qué lugar coincide el 2 al doblar por el centro?",
+      "options": [
+        "5",
+        "6",
+        "7"
+      ],
+      "correct": 1,
+      "explanation": "El centro es 4. El 2 está dos pasos antes y el 6 dos pasos después."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una franja tiene cuatro parejas de círculos y un solo círculo central. ¿Cuántos círculos son en total?",
+        "answers": [
+          "9"
+        ],
+        "hint": "Cada pareja aporta dos círculos.",
+        "explanation": "Cuatro parejas aportan 4 × 2 = 8 círculos. Al añadir el central llegan a 9."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara el primero con el quinto y el segundo con el cuarto.",
+        "q": "¿Qué franja de círculos del mismo tamaño tiene simetría respecto al centro?",
+        "options": [
+          "Rojo, azul, verde, rojo, azul",
+          "Azul, verde, rojo, rojo, azul",
+          "Rojo, azul, verde, azul, rojo"
+        ],
+        "correct": 2,
+        "explanation": "En la fila que empieza y termina con rojo, los dos círculos a los lados del verde son azules."
+      }
+    ],
+    "diagram": {
+      "title": "Una franja de cinco círculos",
+      "items": [
+        {
+          "label": "Azul pequeño",
+          "detail": "Lugares 1 y 5"
+        },
+        {
+          "label": "Violeta grande",
+          "detail": "Lugares 2 y 4"
+        },
+        {
+          "label": "Verde central",
+          "detail": "Lugar 3"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "🎯",
+    "iconos": [
+      "🔵",
+      "🟣",
+      "🟢"
+    ],
+    "fig": "reg4 04"
+  },
+  {
+    "id": "g04mar05",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Patrones con simetría",
+    "title": "Busco el lugar 38 de una cenefa simétrica",
+    "intro": "El bloque de una cenefa tiene cuatro flechas. Azul hacia la derecha, naranja hacia la derecha, naranja hacia la izquierda y azul hacia la izquierda. El bloque se repite sin dejar espacios.",
+    "sections": [
+      {
+        "title": "Uso grupos completos",
+        "text": "En los lugares 4, 8, 12 y los demás múltiplos de 4 termina un bloque. Para averiguar una posición lejana, busca cuántos bloques completos caben hasta ese lugar."
+      },
+      {
+        "title": "Interpreto lo que sobra",
+        "text": "Si queda un lugar, corresponde al primero del bloque siguiente. Con dos o tres se elige el segundo o el tercero. Si el resto es cero, la posición buscada cierra un bloque."
+      }
+    ],
+    "problem": "¿Qué color y dirección corresponden al lugar 38 sin dibujar las 38 flechas?",
+    "steps": [
+      "Calcula que 9 × 4 = 36 y que 10 × 4 = 40 ya supera 38.",
+      "Después de los nueve bloques completos quedan 38 − 36 = 2 lugares.",
+      "Busca la segunda flecha del bloque y verifica su orientación."
+    ],
+    "answer": "El lugar 38 lleva una flecha naranja hacia la derecha. En el 39 aparecerá su reflejo.",
+    "research": "Diseña otro bloque simétrico de cuatro elementos. Elige una posición entre 20 y 40, predícela con los grupos completos y comprueba dibujando solo el bloque que la contiene.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Plantea posiciones lejanas en una cenefa de cuatro figuras con reflejo. Incluye un múltiplo exacto y pide que explique el resto. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Cuál es la flecha del lugar 28 en la cenefa descrita?",
+      "options": [
+        "Azul hacia la izquierda",
+        "Azul hacia la derecha",
+        "Naranja hacia la izquierda"
+      ],
+      "correct": 0,
+      "explanation": "28 = 7 × 4. Termina el séptimo bloque y corresponde a la cuarta flecha."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En la posición 43, ¿cuántos bloques de cuatro flechas quedan completos antes de empezar el bloque que contiene esa posición?",
+        "answers": [
+          "10"
+        ],
+        "hint": "Busca el mayor múltiplo de cuatro menor que 43.",
+        "explanation": "Diez bloques ocupan 40 lugares. El 43 está en el bloque siguiente."
+      },
+      {
+        "type": "choice",
+        "hint": "Avanza un bloque entero sin cambiar el lugar interno.",
+        "q": "¿Qué posición tiene exactamente la misma flecha que el lugar 38?",
+        "options": [
+          "42",
+          "40",
+          "41"
+        ],
+        "correct": 0,
+        "explanation": "38 + 4 = 42. Ambas posiciones son segundas en su bloque."
+      }
+    ],
+    "diagram": {
+      "title": "El lugar dentro del bloque",
+      "items": [
+        {
+          "label": "Azul",
+          "detail": "Abre y cierra cada grupo"
+        },
+        {
+          "label": "Naranja",
+          "detail": "Ocupa los lugares 2 y 3"
+        },
+        {
+          "label": "Reflejo",
+          "detail": "Cambia el sentido en la segunda mitad"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "🔢",
+    "iconos": [
+      "🔵",
+      "🟠",
+      "🪞"
+    ],
+    "fig": "reg4 05"
+  },
+  {
+    "id": "g04mar06",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Reglas hasta cuatro cifras",
+    "title": "Reconstruyo un avance de cuatro cifras con dos vecinos",
+    "intro": "En un registro de una imprenta se leen las cantidades acumuladas 1850, 2225, 2600, una casilla borrada y 3350. Cada turno agrega la misma cantidad de tarjetas.",
+    "sections": [
+      {
+        "title": "Calculo la diferencia",
+        "text": "En un patrón aditivo con salto fijo, restar dos términos consecutivos permite hallar cuánto se agrega. Prueba en otro par. Aquí 2225 − 1850 = 375 y 2600 − 2225 = 375."
+      },
+      {
+        "title": "Me apoyo en una centena cercana",
+        "text": "Para sumar 375 puedes sumar 400 y luego quitar los 25 que agregaste de más. También puedes comprobar la casilla borrada restando el salto al dato siguiente."
+      }
+    ],
+    "problem": "¿Qué total debía anotarse entre 2600 y 3350?",
+    "steps": [
+      "Usa el salto de 375 calculado con los primeros turnos.",
+      "Suma 2600 + 400 = 3000 y corrige 3000 − 25 = 2975.",
+      "Desde el otro vecino, verifica que 3350 − 375 también da 2975."
+    ],
+    "answer": "La casilla corresponde a 2975 tarjetas. Los dos saltos que la rodean son de 375.",
+    "research": "Elige un inicio de cuatro cifras y un salto de 175. Escribe cinco términos, oculta el tercero y recupéralo de dos maneras.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Inventa una serie creciente de cuatro cifras con un salto cercano a una centena. Oculta un término interior y pídeme comprobarlo desde ambos lados. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "En 2750, 3125, 3500, ¿qué salto se repite?",
+      "options": [
+        "425",
+        "375",
+        "325"
+      ],
+      "correct": 1,
+      "explanation": "3125 − 2750 = 375 y 3500 − 3125 = 375."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un registro aumenta 375 por turno. Si ahora marca 3350, ¿qué cantidad marcará al terminar el siguiente turno?",
+        "answers": [
+          "3725"
+        ],
+        "hint": "Suma 400 y corrige 25.",
+        "explanation": "3350 + 400 − 25 = 3725."
+      },
+      {
+        "type": "choice",
+        "hint": "Para retroceder, deshaz el aumento exacto.",
+        "q": "¿Qué operación recupera el término anterior a 4100 si el avance es de 375?",
+        "options": [
+          "4100 − 375",
+          "4100 + 375",
+          "4100 − 400 − 25"
+        ],
+        "correct": 0,
+        "explanation": "Restar 375 da 3725. Restar 400 y otros 25 reduciría 425."
+      }
+    ],
+    "diagram": {
+      "title": "Dos caminos a la casilla",
+      "items": [
+        {
+          "label": "Anterior",
+          "detail": "2600"
+        },
+        {
+          "label": "Salto",
+          "detail": "Sumo 400 y quito 25"
+        },
+        {
+          "label": "Revisión",
+          "detail": "Resto 375 a 3350"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Generador de Funciones",
+        "url": "https://phet.colorado.edu/es/simulations/function-builder"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "➕",
+    "iconos": [
+      "🟦",
+      "➕",
+      "🔎"
+    ],
+    "fig": "reg4 06"
+  },
+  {
+    "id": "g04mar07",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Reglas hasta cuatro cifras",
+    "title": "Retrocedo 480 sin perder una decena",
+    "intro": "Un almacén escolar distribuye 480 hojas en cada entrega. Las cantidades que quedan forman una serie descendente. Conviene comprobar tanto el tamaño del salto como su sentido.",
+    "sections": [
+      {
+        "title": "Una resta compensada",
+        "text": "Quitar 480 equivale a quitar 500 y devolver 20. Por ejemplo, 5200 − 500 = 4700 y 4700 + 20 = 4720. Al devolver 20 se corrige lo que se quitó de más."
+      },
+      {
+        "title": "Verifico en sentido contrario",
+        "text": "Si al avanzar un lugar se restan 480, al retroceder se suman 480. Las dos operaciones se deshacen entre sí. Así se puede verificar un término usando el anterior y el siguiente."
+      }
+    ],
+    "problem": "Completa el registro 5200, 4720, ¿?, 3760, 3280. ¿Cuántas hojas quedan en el punto que falta?",
+    "steps": [
+      "Comprueba el primer descenso. 5200 − 4720 = 480.",
+      "Calcula 4720 − 500 + 20 = 4240.",
+      "Retrocede desde 3760 y suma 480. Obtienes 4240."
+    ],
+    "answer": "En ese registro quedan 4240 hojas. Después se entregan otras 480 y quedan 3760.",
+    "research": "Crea una serie que empiece en 6100 y baje de 390 en 390. Explica por qué, al restar 400, conviene devolver 10.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Plantea un patrón decreciente de cuatro cifras con una resta cercana a una centena. Pídeme detectar si una compensación se hizo en la dirección correcta. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Cuál de estas expresiones representa quitar exactamente 480 a 6300?",
+      "options": [
+        "6300 − 500 + 20",
+        "6300 − 400 + 80",
+        "6300 − 500 − 20"
+      ],
+      "correct": 0,
+      "explanation": "Si se quitan 500, se retiran 20 de más. Deben devolverse."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si el patrón continúa desde 3280 y se restan 480, ¿cuántas hojas quedan?",
+        "answers": [
+          "2800"
+        ],
+        "hint": "Quita 500 y devuelve 20.",
+        "explanation": "3280 − 500 + 20 = 2800."
+      },
+      {
+        "type": "choice",
+        "hint": "Antes había más. Invierte el salto.",
+        "q": "En un patrón descendente de 480 en 480, ¿qué término está justo antes de 3040?",
+        "options": [
+          "3520",
+          "2560",
+          "3500"
+        ],
+        "correct": 0,
+        "explanation": "3040 + 480 = 3520. Se comprueba al restar 480."
+      }
+    ],
+    "diagram": {
+      "title": "Un descenso bien medido",
+      "items": [
+        {
+          "label": "Depósito",
+          "detail": "Hay 4720 hojas"
+        },
+        {
+          "label": "Entrega",
+          "detail": "Salen 480"
+        },
+        {
+          "label": "Comprobación",
+          "detail": "3760 más 480 da 4240"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Generador de Funciones",
+        "url": "https://phet.colorado.edu/es/simulations/function-builder"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "➖",
+    "iconos": [
+      "📦",
+      "📉",
+      "🔍"
+    ],
+    "fig": "reg4 07"
+  },
+  {
+    "id": "g04mar08",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Reglas hasta cuatro cifras",
+    "title": "Alterno dos cambios y descubro el avance de cada vuelta",
+    "intro": "En un juego de puntos, los movimientos se alternan. Primero se ganan 200 puntos y luego se usan 50. Esas dos acciones juntas forman una vuelta.",
+    "sections": [
+      {
+        "title": "Comparo saltos vecinos",
+        "text": "La serie empieza en 1120. Al agregar 200 se llega a 1320. Quitar 50 lleva a 1270. Los saltos no son iguales entre sí, pero la pareja de saltos sí se repite."
+      },
+      {
+        "title": "Un atajo para vueltas enteras",
+        "text": "Después de una vuelta hay 200 − 50 = 150 puntos más. Para avanzar dos lugares desde el inicio puedes sumar directamente 150. Para avanzar un solo lugar revisa cuál de los dos cambios corresponde."
+      }
+    ],
+    "problem": "En 1120, 1320, 1270, 1470, 1420, ¿qué número sigue y por qué?",
+    "steps": [
+      "De 1270 a 1470 se sumaron 200.",
+      "De 1470 a 1420 se quitaron 50. Acaba de completarse una vuelta.",
+      "Al comenzar otra vuelta corresponden 200 más. Calcula 1420 + 200."
+    ],
+    "answer": "Sigue 1620. También se llega a ese valor avanzando dos lugares desde 1470 y sumando 150.",
+    "research": "Inventa un patrón que alterne sumar 300 y quitar 80. Dibuja arcos de dos colores para los saltos y calcula el cambio de una vuelta.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Crea una serie con dos saltos alternos, uno positivo y otro de disminución. Pídeme usar el cambio de una vuelta completa para comprobar un término. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Qué sucede en una vuelta de sumar 200 y quitar 50?",
+      "options": [
+        "Se pierden 150 puntos",
+        "Se ganan 150 puntos",
+        "Se ganan 250 puntos"
+      ],
+      "correct": 1,
+      "explanation": "De los 200 que se ganan se usan 50, por lo que quedan 150 más."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Desde 1120 puntos, ¿cuántos habrá después de tres vueltas completas de ganar 200 y usar 50?",
+        "answers": [
+          "1570"
+        ],
+        "hint": "Cada vuelta agrega 150.",
+        "explanation": "Tres vueltas aportan 3 × 150 = 450. El total es 1120 + 450 = 1570."
+      },
+      {
+        "type": "choice",
+        "hint": "Respeta cuál cambio ocurre primero.",
+        "q": "Otro juego alterna sumar 90 y restar 30. Empieza en 2000. ¿Qué tres términos vienen después?",
+        "options": [
+          "2090, 2060, 2150",
+          "2090, 2180, 2270",
+          "1970, 2060, 2030"
+        ],
+        "correct": 0,
+        "explanation": "2000 + 90 = 2090, luego 2090 − 30 = 2060 y 2060 + 90 = 2150."
+      }
+    ],
+    "diagram": {
+      "title": "Una vuelta del juego",
+      "items": [
+        {
+          "label": "Primero",
+          "detail": "Gano 200"
+        },
+        {
+          "label": "Después",
+          "detail": "Uso 50"
+        },
+        {
+          "label": "En conjunto",
+          "detail": "Quedan 150 puntos más"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Generador de Funciones",
+        "url": "https://phet.colorado.edu/es/simulations/function-builder"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "🔁",
+    "iconos": [
+      "📈",
+      "📉",
+      "🧮"
+    ],
+    "fig": "reg4 08"
+  },
+  {
+    "id": "g04mar09",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Reglas hasta cuatro cifras",
+    "title": "Recupero el inicio de un patrón de divisiones exactas",
+    "intro": "Una máquina de números divide entre tres en cada paso. Se borró la cantidad de entrada y quedaron las tarjetas 1620, 540 y 180. En este reto las divisiones son exactas.",
+    "sections": [
+      {
+        "title": "Reconozco la regla",
+        "text": "Una resta fija quitaría siempre la misma cantidad. Aquí 1620 − 540 = 1080 y 540 − 180 = 360. En cambio, 1620 ÷ 3 = 540 y 540 ÷ 3 = 180."
+      },
+      {
+        "title": "Deshago una división",
+        "text": "Si una cantidad se reparte entre tres y conoces cuánto queda en una parte, juntar las tres partes recupera el total. Para volver un paso en esta serie, multiplica por tres."
+      }
+    ],
+    "problem": "¿Qué entrada produjo 1620 después de la primera división?",
+    "steps": [
+      "Identifica el primer número visible, 1620.",
+      "Reúne tres partes de 1620. Calcula 1600 × 3 + 20 × 3 = 4800 + 60.",
+      "Comprueba hacia delante que 4860 ÷ 3 = 1620."
+    ],
+    "answer": "La entrada fue 4860. Al dividir sucesivamente entre tres se obtienen 1620, 540 y 180.",
+    "research": "Elige un número de dos cifras. Multiplícalo por tres dos veces y presenta la serie de mayor a menor para que alguien descubra las divisiones.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Dame una serie corta que divida entre tres o entre cuatro sin residuos. Oculta el inicio y espera a que explique la operación inversa. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Qué número sigue a 180 al mantener la regla de la máquina?",
+      "options": [
+        "60",
+        "540",
+        "90"
+      ],
+      "correct": 0,
+      "explanation": "El movimiento hacia delante divide entre tres. 180 ÷ 3 = 60."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Otra máquina divide entre cuatro y entrega 315. ¿Qué número recibió?",
+        "answers": [
+          "1260"
+        ],
+        "hint": "Junta cuatro partes iguales de 315.",
+        "explanation": "315 × 4 = 1260 y 1260 ÷ 4 = 315."
+      },
+      {
+        "type": "choice",
+        "hint": "Comprueba los dos saltos, no solo el primero.",
+        "q": "¿Cuál de estas series usa la misma regla de dividir entre tres en cada paso?",
+        "options": [
+          "2430, 810, 405",
+          "2430, 810, 270",
+          "2430, 1215, 405"
+        ],
+        "correct": 1,
+        "explanation": "2430 ÷ 3 = 810 y 810 ÷ 3 = 270."
+      }
+    ],
+    "diagram": {
+      "title": "Dos sentidos de una regla",
+      "items": [
+        {
+          "label": "Retroceder",
+          "detail": "Busco el término previo"
+        },
+        {
+          "label": "Multiplicar",
+          "detail": "Reúno tres partes"
+        },
+        {
+          "label": "Dividir",
+          "detail": "Verifico hacia delante"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Generador de Funciones",
+        "url": "https://phet.colorado.edu/es/simulations/function-builder"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "➗",
+    "iconos": [
+      "⏪",
+      "✖️",
+      "➗"
+    ],
+    "fig": "reg4 09"
+  },
+  {
+    "id": "g04mar10",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Igualdades y términos desconocidos",
+    "title": "Completo dos sumas que representan el mismo total",
+    "intro": "Dos aulas juntaron la misma cantidad de semillas en dos jornadas. Una anotó 1180 y 620. La otra registró 1320 el primer día y olvidó el segundo dato.",
+    "sections": [
+      {
+        "title": "Una igualdad con un espacio",
+        "text": "Escribe 1180 + 620 = 1320 + □. El cuadrado representa un número que falta. Ambos lados deben valer lo mismo. Para hallar el término desconocido puedes calcular el total y quitar la parte conocida."
+      },
+      {
+        "title": "Una segunda estrategia",
+        "text": "Si un lado tiene un primer sumando mayor, su segundo sumando debe disminuir en la misma cantidad para mantener el total. Aquí el primero subió de 1180 a 1320, una diferencia de 140."
+      }
+    ],
+    "problem": "¿Cuántas semillas reunió la segunda aula en su segunda jornada?",
+    "steps": [
+      "Calcula el valor común. 1180 + 620 = 1800.",
+      "Resta la parte conocida de la segunda aula. 1800 − 1320 = 480.",
+      "Verifica por compensación. El primer sumando subió 140 y el segundo bajó 140, pues 620 − 140 = 480."
+    ],
+    "answer": "Fueron 480 semillas. Se cumple 1180 + 620 = 1320 + 480.",
+    "research": "Diseña dos sumas que den 2500. Cambia un sumando en 125 y explica qué tiene que pasar con el otro.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Dame una igualdad entre dos sumas de cuatro cifras con un sumando oculto. Pídeme resolverla por total y por compensación. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "Si 1450 + 350 = 1550 + □, ¿cuánto vale el cuadrado?",
+      "options": [
+        "250",
+        "350",
+        "450"
+      ],
+      "correct": 0,
+      "explanation": "El primer sumando sube 100. El segundo debe bajar 100, de 350 a 250."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Completa 2100 + 650 = 2300 + □. ¿Qué número falta?",
+        "answers": [
+          "450"
+        ],
+        "hint": "Compara 2100 con 2300.",
+        "explanation": "El primer sumando aumenta 200. Al segundo le corresponden 650 − 200 = 450."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa cómo recuperar los 80 retirados.",
+        "q": "Si al primer sumando le quito 80 y deseo conservar el total, ¿qué hago con el segundo?",
+        "options": [
+          "Le quito 80",
+          "Le agrego 80",
+          "Lo dejo igual"
+        ],
+        "correct": 1,
+        "explanation": "El aumento de 80 en una parte compensa la disminución de 80 en la otra."
+      }
+    ],
+    "diagram": {
+      "title": "Un total que no cambia",
+      "items": [
+        {
+          "label": "Total",
+          "detail": "1800 semillas"
+        },
+        {
+          "label": "Primer sumando",
+          "detail": "Sube 140"
+        },
+        {
+          "label": "Segundo sumando",
+          "detail": "Baja 140"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "⚖️",
+    "iconos": [
+      "🧮",
+      "⬆️",
+      "⬇️"
+    ],
+    "fig": "reg4 10"
+  },
+  {
+    "id": "g04mar11",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Igualdades y términos desconocidos",
+    "title": "Corrijo una cadena que usa mal el signo igual",
+    "intro": "Se reparten 90 hojas por igual entre tres grupos. Después cada grupo recibe ocho hojas más. Un estudiante anotó «90 ÷ 3 = 30 + 8 = 38». El resultado final sirve, pero hay que revisar cómo lo escribió.",
+    "sections": [
+      {
+        "title": "Qué promete el signo igual",
+        "text": "Cuando dos expresiones están unidas por «=», deben tener el mismo valor. En una cadena, todas las expresiones deben valer lo mismo. Comprueba primero el fragmento a la izquierda de cada signo."
+      },
+      {
+        "title": "Registro los pasos",
+        "text": "Si el resultado de una cuenta se usa en otra que cambia la cantidad, escribe dos igualdades separadas. También puedes reunir las operaciones con paréntesis para mostrar qué calculaste primero."
+      }
+    ],
+    "problem": "¿Cómo representarías el reparto y la entrega adicional sin afirmar que 30 y 38 son iguales?",
+    "steps": [
+      "Calcula las hojas que recibió cada grupo en el reparto. 90 ÷ 3 = 30.",
+      "Registra el cambio por separado. 30 + 8 = 38.",
+      "Prueba unir el cálculo completo con su valor. (90 ÷ 3) + 8 = 38."
+    ],
+    "answer": "Cada grupo termina con 38 hojas. Las dos igualdades correctas son 90 ÷ 3 = 30 y 30 + 8 = 38.",
+    "research": "Escribe dos pasos para repartir 64 semillas entre ocho grupos y añadir cinco a cada grupo. Comprueba cada signo igual por separado.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Propón una anotación incorrecta que encadene una división y una suma. Pídeme detectar la primera igualdad falsa y corregirla de dos formas. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Cuál de estas cadenas es válida?",
+      "options": [
+        "24 ÷ 3 = 8 + 4 = 12",
+        "24 ÷ 3 = 4 + 4 = 8",
+        "24 ÷ 3 = 8 − 1 = 7"
+      ],
+      "correct": 1,
+      "explanation": "En la cadena válida, 24 ÷ 3 y 4 + 4 valen 8. Las tres partes coinciden."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En la cadena correcta 48 ÷ 6 = □ + 3 = 8, ¿qué número falta?",
+        "answers": [
+          "5"
+        ],
+        "hint": "La suma del centro debe dar ocho.",
+        "explanation": "48 ÷ 6 vale 8. La parte que falta es 8 − 3 = 5."
+      },
+      {
+        "type": "choice",
+        "hint": "Revisa si se quitan dos a la cantidad repartida o al número de grupos.",
+        "q": "¿Cómo se escribe que primero se reparte 60 entre 5 y luego se quitan 2 a cada parte?",
+        "options": [
+          "(60 ÷ 5) − 2 = 10",
+          "60 ÷ (5 − 2) = 20",
+          "60 ÷ 5 = 12 − 2"
+        ],
+        "correct": 0,
+        "explanation": "Se reparte primero. Cada grupo recibe 12 y después queda con 10."
+      }
+    ],
+    "diagram": {
+      "title": "Dos cuentas, dos registros",
+      "items": [
+        {
+          "label": "Reparto",
+          "detail": "90 ÷ 3 da 30"
+        },
+        {
+          "label": "Entrega adicional",
+          "detail": "30 + 8 da 38"
+        },
+        {
+          "label": "Revisión",
+          "detail": "Cada igualdad une valores iguales"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "🟰",
+    "iconos": [
+      "📦",
+      "🧮",
+      "📋"
+    ],
+    "fig": "reg4 11"
+  },
+  {
+    "id": "g04mar12",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Igualdades y términos desconocidos",
+    "title": "Uso una primera equivalencia para descubrir la segunda",
+    "intro": "En un juego de canje, una ficha verde vale lo mismo que 18 puntos menos 6. Una roja vale lo mismo que una verde más 7 puntos. Los valores son propios de este juego.",
+    "sections": [
+      {
+        "title": "Elijo por dónde empezar",
+        "text": "La primera pista permite hallar un valor usando solo números. En la otra pista aparece un dato que todavía falta. Guarda las dos relaciones separadas para no confundir los colores."
+      },
+      {
+        "title": "Reemplazo sin cambiar el valor",
+        "text": "Cuando un dibujo y una cantidad valen lo mismo, puedes sustituir uno por la otra. En la segunda relación cambia «verde» por el número que obtuviste al resolver la primera."
+      }
+    ],
+    "problem": "¿Cuántos puntos representa una ficha roja? ¿Cómo sabes que usaste ambas pistas?",
+    "steps": [
+      "Calcula el valor de la verde. 18 − 6 = 12.",
+      "En «roja = verde + 7», reemplaza la verde por 12. Ahora 12 + 7 = 19.",
+      "Comprueba hacia atrás. 19 − 7 = 12 y 12 + 6 = 18."
+    ],
+    "answer": "La roja vale 19 puntos. La verde vale 12 y la diferencia entre ambas es 7.",
+    "research": "Dibuja dos tarjetas y escribe una pista con números para la primera y otra con un dibujo para la segunda. Pide resolverlas en el orden adecuado.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Dame un juego de canje inventado con dos equivalencias de suma o resta. Pregunta cuál se puede resolver primero y qué valor se reemplaza. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "En el juego de la ficha, ¿qué expresión representa el valor de la roja?",
+      "options": [
+        "(18 + 6) − 7",
+        "(18 − 6) + 7",
+        "18 − (6 + 7)"
+      ],
+      "correct": 1,
+      "explanation": "La verde equivale a 18 − 6 y a ese valor se le agregan 7 puntos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En otro juego, una estrella vale 32 − 8 puntos y una luna equivale a una estrella más 9 puntos. ¿Cuántos puntos vale la luna?",
+        "answers": [
+          "33"
+        ],
+        "hint": "Primero descubre el valor de la estrella.",
+        "explanation": "32 − 8 = 24. La luna vale 24 + 9 = 33."
+      },
+      {
+        "type": "choice",
+        "hint": "Para igualar a la roja debes completar lo que le falta a la azul.",
+        "q": "Si una ficha azul vale 5 puntos menos que la roja de 19, ¿qué igualdad lo muestra?",
+        "options": [
+          "Azul + 19 = 5",
+          "Azul + 5 = 19",
+          "Azul − 5 = 19"
+        ],
+        "correct": 1,
+        "explanation": "La azul vale 14. Al añadir 5 se recuperan los 19 de la roja."
+      }
+    ],
+    "diagram": {
+      "title": "Un canje en dos pasos",
+      "items": [
+        {
+          "label": "Verde",
+          "detail": "18 menos 6 puntos"
+        },
+        {
+          "label": "Roja",
+          "detail": "Una verde y 7 puntos"
+        },
+        {
+          "label": "Sustitución",
+          "detail": "12 más 7 puntos"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "🎟️",
+    "iconos": [
+      "🟢",
+      "🔴",
+      "➕"
+    ],
+    "fig": "reg4 12"
+  },
+  {
+    "id": "g04mar13",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Igualdades y términos desconocidos",
+    "title": "Convierto paquetes en unidades antes de calcular una caja",
+    "intro": "En una feria de Cusco se agrupan 24 tarjetas en cuatro paquetes iguales. Una caja pequeña contiene tres de esos paquetes. ¿Cuántas tarjetas se guardan en ella?",
+    "sections": [
+      {
+        "title": "Pongo nombre a las unidades",
+        "text": "El número cuatro cuenta paquetes y el 24 cuenta tarjetas. Para expresar un paquete en tarjetas, reparte 24 en cuatro partes iguales. El resultado indica cuántas tarjetas hay por paquete."
+      },
+      {
+        "title": "Junto partes iguales",
+        "text": "La siguiente relación usa paquetes. Reemplaza cada paquete por su cantidad de tarjetas. Si hay tres paquetes iguales, se puede sumar tres veces esa cantidad o multiplicarla por tres."
+      }
+    ],
+    "problem": "¿Qué dos equivalencias explican cuántas tarjetas caben en la caja de tres paquetes?",
+    "steps": [
+      "Un paquete contiene 24 ÷ 4 = 6 tarjetas.",
+      "La caja contiene 3 × 6 = 18 tarjetas.",
+      "Como sobra un paquete de los cuatro originales, comprueba que 18 + 6 = 24."
+    ],
+    "answer": "La caja tiene 18 tarjetas. Se usaron las relaciones «un paquete equivale a seis tarjetas» y «una caja equivale a tres paquetes».",
+    "research": "Dibuja 32 puntos en cuatro paquetes iguales y rodea tres paquetes. Registra la división y la multiplicación que indican cuántos puntos quedaron rodeados.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Plantea dos niveles de agrupación con fichas de feria. Pídeme explicar por qué primero divido y luego multiplico, nombrando las unidades. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Cuál cálculo obtiene las tarjetas de una caja de tres paquetes del ejemplo?",
+      "options": [
+        "3 × (24 ÷ 4)",
+        "24 ÷ (4 × 3)",
+        "24 × 4 ÷ 3"
+      ],
+      "correct": 0,
+      "explanation": "La división halla un paquete y multiplicar por tres reúne los tres de la caja."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Se distribuyen 60 tarjetas en cinco paquetes iguales. ¿Cuántas tarjetas suman dos de esos paquetes?",
+        "answers": [
+          "24"
+        ],
+        "hint": "Divide entre cinco antes de reunir dos paquetes.",
+        "explanation": "Cada paquete tiene 60 ÷ 5 = 12 tarjetas. Dos reúnen 24."
+      },
+      {
+        "type": "choice",
+        "hint": "Cuenta primero cuántas bolsas quedan fuera.",
+        "q": "Tres bolsas iguales contienen 27 semillas en total. Si reúnes dos bolsas, ¿cuántas semillas quedan fuera de esa reunión?",
+        "options": [
+          "18",
+          "3",
+          "9"
+        ],
+        "correct": 2,
+        "explanation": "Queda una bolsa. Cada una tiene 27 ÷ 3 = 9 semillas."
+      }
+    ],
+    "diagram": {
+      "title": "De paquetes a tarjetas",
+      "items": [
+        {
+          "label": "Reparto",
+          "detail": "24 tarjetas en 4 partes"
+        },
+        {
+          "label": "Paquete",
+          "detail": "6 tarjetas"
+        },
+        {
+          "label": "Caja",
+          "detail": "3 veces 6 tarjetas"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "🧺",
+    "iconos": [
+      "🧮",
+      "📦",
+      "✖️"
+    ],
+    "fig": "reg4 13"
+  },
+  {
+    "id": "g04mar14",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Igualdades y términos desconocidos",
+    "title": "Descubro entre cuántos grupos se repartió",
+    "intro": "Una clase repartió 72 fichas por igual entre varios equipos. A cada equipo le tocó lo mismo que al repartir 12 fichas entre dos equipos. Se usaron todas las fichas.",
+    "sections": [
+      {
+        "title": "La incógnita está después del signo de división",
+        "text": "Una incógnita es un valor que falta conocer. Escribe 72 ÷ □ = 12 ÷ 2. El cuadrado ocupa el lugar del divisor y representa el número de equipos de la clase."
+      },
+      {
+        "title": "Repartos con el mismo resultado",
+        "text": "Calcula primero cuántas fichas recibe cada equipo en el reparto conocido. Después pregúntate cuántas veces cabe esa cantidad en el total de 72."
+      }
+    ],
+    "problem": "¿Cuántos equipos participaron en el reparto de 72 fichas?",
+    "steps": [
+      "El lado conocido vale 12 ÷ 2 = 6 fichas por equipo.",
+      "Busca el número de equipos que cumple 6 × □ = 72. Calcula 72 ÷ 6 = 12.",
+      "Comprueba los repartos. 72 ÷ 12 = 6 y 12 ÷ 2 = 6."
+    ],
+    "answer": "Participaron 12 equipos. El 12 buscado cuenta equipos y el 6 indica fichas por equipo.",
+    "research": "Inventa dos repartos con distintos totales y el mismo resultado de cinco fichas por grupo. Tapa uno de los divisores y recupéralo.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Dame una igualdad con dos divisiones exactas y oculta un divisor. Pregúntame qué representa cada número antes de calcular. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Qué producto comprueba que 72 ÷ □ = 6 cuando el cuadrado vale 12?",
+      "options": [
+        "6 × 12 = 72",
+        "12 × 12 = 144",
+        "72 × 6 = 432"
+      ],
+      "correct": 0,
+      "explanation": "El número de equipos por la cantidad de fichas de cada uno recupera el total."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Completa 96 ÷ □ = 16 ÷ 2 con un número natural. ¿Qué número va en el cuadrado?",
+        "answers": [
+          "12"
+        ],
+        "hint": "Calcula el lado derecho y busca cuántas veces cabe en 96.",
+        "explanation": "16 ÷ 2 = 8 y 96 ÷ 8 = 12. La prueba es 96 ÷ 12 = 8."
+      },
+      {
+        "type": "choice",
+        "hint": "Sustituye el cuadrado por 10 y calcula.",
+        "q": "Si 60 ÷ □ = 10, ¿qué ocurre si se usa 10 como divisor?",
+        "options": [
+          "El cociente es 10 y la igualdad se mantiene",
+          "El cociente es 50 y sobra una parte",
+          "El cociente es 6 y la igualdad falla"
+        ],
+        "correct": 2,
+        "explanation": "60 ÷ 10 da 6. Para que el resultado sea 10 se necesita dividir entre 6."
+      }
+    ],
+    "diagram": {
+      "title": "Dos repartos iguales por grupo",
+      "items": [
+        {
+          "label": "Primer cálculo",
+          "detail": "12 ÷ 2 da 6"
+        },
+        {
+          "label": "Total de la clase",
+          "detail": "72 fichas"
+        },
+        {
+          "label": "Búsqueda",
+          "detail": "Cuántas veces cabe 6 en 72"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "➗",
+    "iconos": [
+      "🧩",
+      "📦",
+      "🔎"
+    ],
+    "fig": "reg4 14"
+  },
+  {
+    "id": "g04mar15",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Igualdades y términos desconocidos",
+    "title": "Reconstruyo un total a partir de lo que recibió cada equipo",
+    "intro": "Una biblioteca repartió todos sus separadores de libros por igual entre ocho equipos. Cada equipo recibió tres grupos de cuatro separadores.",
+    "sections": [
+      {
+        "title": "Lo que falta al principio",
+        "text": "En □ ÷ 8 = 3 × 4, la incógnita es el dividendo, es decir, la cantidad inicial que se reparte. El 8 cuenta equipos y la multiplicación indica lo que recibe cada uno."
+      },
+      {
+        "title": "La operación inversa",
+        "text": "Si las partes son iguales y no sobra nada, el total se recupera multiplicando el tamaño de una parte por el número de partes. Revisa que la división del total dé la cantidad esperada."
+      }
+    ],
+    "problem": "¿Cuántos separadores tenía la biblioteca antes de repartirlos?",
+    "steps": [
+      "Cada equipo recibió 3 × 4 = 12 separadores.",
+      "Reúne los ocho grupos. 8 × 12 = 8 × 10 + 8 × 2 = 80 + 16.",
+      "Comprueba que 96 ÷ 8 = 12 y que 3 × 4 también vale 12."
+    ],
+    "answer": "El total era de 96 separadores. El número desconocido ocupa el primer lugar de la división.",
+    "research": "Elige cinco equipos y dibuja dos grupos de tres objetos en cada uno. Escribe la igualdad con el total tapado y calcula su valor.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Dame un reparto exacto con el total desconocido y una multiplicación que describe lo recibido. Espera a que identifique el dividendo. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "En □ ÷ 8 = 3 × 4, ¿qué representa el 12 obtenido a la derecha?",
+      "options": [
+        "Cantidad de equipos",
+        "Separadores por equipo",
+        "Total de todos los equipos"
+      ],
+      "correct": 1,
+      "explanation": "El producto informa lo que recibe una parte. Todavía hace falta reunir las ocho partes."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Completa □ ÷ 6 = 5 × 3. ¿Cuál es el total que falta?",
+        "answers": [
+          "90"
+        ],
+        "hint": "Obtén el producto de la derecha y reúne seis partes.",
+        "explanation": "5 × 3 = 15. Seis partes de 15 suman 90."
+      },
+      {
+        "type": "choice",
+        "hint": "El dividendo se escribe antes del signo de división.",
+        "q": "¿Qué igualdad tiene como incógnita el total que se va a repartir?",
+        "options": [
+          "63 ÷ □ = 9",
+          "63 ÷ 7 = □",
+          "□ ÷ 7 = 9"
+        ],
+        "correct": 2,
+        "explanation": "El cuadrado delante del signo ÷ representa la cantidad original."
+      }
+    ],
+    "diagram": {
+      "title": "Recupero el dividendo",
+      "items": [
+        {
+          "label": "Reparto",
+          "detail": "Total aún desconocido"
+        },
+        {
+          "label": "Cada equipo",
+          "detail": "3 grupos de 4"
+        },
+        {
+          "label": "Todos juntos",
+          "detail": "8 veces 12"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "🧮",
+    "iconos": [
+      "🔢",
+      "📚",
+      "✖️"
+    ],
+    "fig": "reg4 15"
+  },
+  {
+    "id": "g04mar16",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Estrategias para el equilibrio",
+    "title": "Duplico todos los términos de una igualdad",
+    "intro": "Dos bolsas iguales de semillas y cinco semillas sueltas reúnen 29 semillas. Otra mesa quiere formar dos colecciones idénticas a esa sin abrir las bolsas.",
+    "sections": [
+      {
+        "title": "Dos copias del mismo lado",
+        "text": "En «2 bolsas + 5 = 29», cada bolsa representa la misma cantidad. Al hacer dos copias se reúnen cuatro bolsas y dos grupos de cinco semillas sueltas. También hay que duplicar el total."
+      },
+      {
+        "title": "Una regla de la igualdad",
+        "text": "Multiplicar ambos lados de una igualdad por el mismo número conserva el equilibrio. Si dejas sin duplicar una parte de una suma, el nuevo grupo ya no tiene dos copias completas."
+      }
+    ],
+    "problem": "¿Es correcta la propuesta «4 bolsas + 5 = 58» para describir las dos colecciones juntas?",
+    "steps": [
+      "Cuenta las bolsas de los dos juegos. 2 + 2 = 4.",
+      "Cuenta todas las sueltas. 5 + 5 = 10.",
+      "Comprueba los totales. 29 + 29 = 58. La propuesta solo incluyó cinco sueltas."
+    ],
+    "answer": "La igualdad correcta es «4 bolsas + 10 = 58». A la propuesta le faltaban cinco semillas sueltas.",
+    "research": "Dibuja dos copias de una colección formada por una caja y tres fichas sueltas. Si cada colección vale 14 fichas, escribe la nueva igualdad.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Propón una igualdad con bolsas iguales y piezas sueltas. Muéstrame una duplicación incompleta y pídeme explicar cuál parte se olvidó. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "Si 3 sobres + 2 sellos suman 20 sellos, ¿qué representa dos copias completas?",
+      "options": [
+        "3 sobres + 4 sellos = 40 sellos",
+        "6 sobres + 2 sellos = 40 sellos",
+        "6 sobres + 4 sellos = 40 sellos"
+      ],
+      "correct": 2,
+      "explanation": "Los sobres, los sellos sueltos y el total se duplican."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con la igualdad inicial «2 bolsas + 5 = 29», ¿cuántas semillas contiene una bolsa?",
+        "answers": [
+          "12"
+        ],
+        "hint": "Retira primero las cinco sueltas del total.",
+        "explanation": "29 − 5 = 24. Las dos bolsas son iguales y 24 ÷ 2 = 12."
+      },
+      {
+        "type": "choice",
+        "hint": "Un lado pasa a 36 y el otro sigue igual.",
+        "q": "Si duplicas un lado que vale 18 y dejas el otro en 18, ¿cuál es la diferencia nueva?",
+        "options": [
+          "18",
+          "0",
+          "36"
+        ],
+        "correct": 0,
+        "explanation": "La diferencia entre 36 y 18 es 18."
+      }
+    ],
+    "diagram": {
+      "title": "Duplicar por completo",
+      "items": [
+        {
+          "label": "Bolsas",
+          "detail": "De 2 a 4"
+        },
+        {
+          "label": "Sueltas",
+          "detail": "De 5 a 10"
+        },
+        {
+          "label": "Total",
+          "detail": "De 29 a 58"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "⚖️",
+    "iconos": [
+      "🛍️",
+      "✌️",
+      "🟰"
+    ],
+    "fig": "reg4 16"
+  },
+  {
+    "id": "g04mar17",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Estrategias para el equilibrio",
+    "title": "Reparto ambos lados de una igualdad en tres partes",
+    "intro": "Tres cajas de tarjetas con igual contenido y nueve tarjetas sueltas suman 66 tarjetas. Queremos saber qué hay en una caja sin abrirla.",
+    "sections": [
+      {
+        "title": "Un reparto parejo",
+        "text": "Imagina tres mesas. Si das una caja y tres tarjetas sueltas a cada mesa, repartes exactamente las tres cajas y las nueve sueltas. Cada mesa recibe la misma cantidad."
+      },
+      {
+        "title": "La igualdad en una mesa",
+        "text": "Dividir ambos lados por tres mantiene la igualdad. El lado de las cajas queda como «una caja + 3». El lado del total queda como 66 ÷ 3. Ahora se puede averiguar el contenido de una caja."
+      }
+    ],
+    "problem": "¿Cuántas tarjetas hay dentro de una caja?",
+    "steps": [
+      "Divide el total en tres grupos. 66 ÷ 3 = 22.",
+      "Cada grupo tiene una caja y 9 ÷ 3 = 3 sueltas. Calcula 22 − 3 = 19.",
+      "Reúne lo original para verificar. 3 × 19 + 9 = 57 + 9 = 66."
+    ],
+    "answer": "Cada caja contiene 19 tarjetas. Cada mesa recibiría 22 contando las tres sueltas.",
+    "research": "Resuelve el mismo reto quitando primero las nueve sueltas y dividiendo después. Explica por qué ambos métodos dan 19.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Crea un reparto exacto con varias cajas idénticas y tarjetas sueltas divisibles por el número de cajas. Ayúdame a comparar dos formas de resolverlo. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Qué igualdad resulta al repartir en tres partes «3 cajas + 9 = 66»?",
+      "options": [
+        "1 caja + 9 = 22",
+        "1 caja + 3 = 66",
+        "1 caja + 3 = 22"
+      ],
+      "correct": 2,
+      "explanation": "Se dividen entre tres las cajas, las tarjetas sueltas y el total."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Cuatro bolsas iguales y 12 botones sueltos suman 80 botones. ¿Cuántos botones hay dentro de una bolsa?",
+        "answers": [
+          "17"
+        ],
+        "hint": "Cada uno de los cuatro grupos recibe 20 botones contando tres sueltos.",
+        "explanation": "80 ÷ 4 = 20 y 12 ÷ 4 = 3. La bolsa contiene 20 − 3 = 17."
+      },
+      {
+        "type": "choice",
+        "hint": "Separa todas las tarjetas sueltas antes de repartir.",
+        "q": "¿Qué otra operación obtiene el contenido de una caja del ejemplo?",
+        "options": [
+          "(66 − 9) ÷ 3",
+          "66 ÷ 3 − 9",
+          "(66 + 9) ÷ 3"
+        ],
+        "correct": 0,
+        "explanation": "Al retirar nueve quedan 57 tarjetas en cajas. 57 ÷ 3 = 19."
+      }
+    ],
+    "diagram": {
+      "title": "El reparto por mesa",
+      "items": [
+        {
+          "label": "Tres partes",
+          "detail": "66 entre 3 da 22"
+        },
+        {
+          "label": "Sueltas",
+          "detail": "9 entre 3 da 3"
+        },
+        {
+          "label": "Dentro de la caja",
+          "detail": "22 menos 3 da 19"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "📦",
+    "iconos": [
+      "➗",
+      "🎟️",
+      "🧮"
+    ],
+    "fig": "reg4 17"
+  },
+  {
+    "id": "g04mar18",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Estrategias para el equilibrio",
+    "title": "Cancelo grupos iguales presentes en los dos lados",
+    "intro": "Una colección tiene cuatro sacos con igual número de granos de muestra y 11 granos sueltos. Otra tiene dos sacos del mismo tamaño y contenido y 35 granos sueltos. Ambas suman igual cantidad de granos.",
+    "sections": [
+      {
+        "title": "Retiro lo que se repite",
+        "text": "Si dos cantidades son iguales y retiramos la misma cantidad de ambas, los restos siguen siendo iguales. Podemos retirar dos sacos de cada colección aunque todavía no sepamos cuánto contiene un saco."
+      },
+      {
+        "title": "Resuelvo la igualdad reducida",
+        "text": "Una vez retirados los sacos comunes queda «2 sacos + 11 = 35». Para conocer el valor de los sacos, quita también 11 granos de cada lado. Los dos sacos restantes contienen la misma cantidad."
+      }
+    ],
+    "problem": "¿Cuántos granos hay en cada saco y cómo se comprueba el equilibrio inicial?",
+    "steps": [
+      "Cancela dos sacos de cada lado. Quedan dos sacos más 11 frente a 35.",
+      "Los dos sacos reúnen 35 − 11 = 24. Divide entre dos y obtén 12.",
+      "Comprueba los totales. 4 × 12 + 11 = 59 y 2 × 12 + 35 = 59."
+    ],
+    "answer": "Cada saco tiene 12 granos de muestra. Ambas colecciones reúnen 59 granos.",
+    "research": "Representa los sacos con tarjetas iguales y los granos con puntos. Tacha por parejas lo que retiras y explica por qué las cantidades siguen iguales.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Plantea dos lados con sobres idénticos y fichas sueltas. Pregúntame qué puedo cancelar aunque no sepa el valor de los sobres. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Qué condición permite retirar un saco de cada lado con seguridad matemática?",
+      "options": [
+        "Los dos lados tienen más de diez granos",
+        "Ambos sacos tienen el mismo color",
+        "Ambos sacos contienen igual cantidad"
+      ],
+      "correct": 2,
+      "explanation": "Retirar cantidades iguales conserva una igualdad. El color por sí solo no garantiza el contenido."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Cinco sobres iguales y 4 fichas sueltas suman lo mismo que tres de esos sobres y 20 fichas. ¿Cuántas fichas hay en cada sobre?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Cancela tres sobres de cada lado y luego quita cuatro fichas.",
+        "explanation": "Quedan 2 sobres + 4 = 20. Dos sobres valen 16 y uno vale 8."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara cuánto se quitó de cada una.",
+        "q": "¿Qué sucede si de dos cantidades iguales quito 8 a la primera y 5 a la segunda?",
+        "options": [
+          "Siguen iguales",
+          "La primera queda 3 por encima",
+          "La primera queda 3 por debajo"
+        ],
+        "correct": 2,
+        "explanation": "La primera perdió tres unidades más, por eso queda tres unidades por debajo."
+      }
+    ],
+    "diagram": {
+      "title": "Quitar lo mismo en ambos lados",
+      "items": [
+        {
+          "label": "Sacos iguales",
+          "detail": "Cancelo dos por lado"
+        },
+        {
+          "label": "Granos sueltos",
+          "detail": "Quito 11 por lado"
+        },
+        {
+          "label": "Quedan",
+          "detail": "Dos sacos equivalen a 24 granos"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "⚖️",
+    "iconos": [
+      "🧺",
+      "➖",
+      "🔍"
+    ],
+    "fig": "reg4 18"
+  },
+  {
+    "id": "g04mar19",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Estrategias para el equilibrio",
+    "title": "Averiguo dos precios con dos compras",
+    "intro": "En un puesto imaginario, tres canastas pequeñas iguales cuestan 15 soles. Dos canastas iguales a las anteriores y una piña cuestan 19 soles. No hay descuentos ni otros cobros.",
+    "sections": [
+      {
+        "title": "Elijo una compra para comenzar",
+        "text": "En la primera compra solo hay un tipo de producto y las tres canastas tienen el mismo precio. Al dividir el total entre tres obtenemos el precio de una."
+      },
+      {
+        "title": "Sustituyo en la segunda compra",
+        "text": "El precio de una canasta sirve para calcular cuánto se pagó por dos. Resta esa parte del segundo total. El dinero restante corresponde a la piña."
+      }
+    ],
+    "problem": "¿Cuánto cuesta la piña? ¿Qué valor debe conservarse en las dos compras?",
+    "steps": [
+      "Una canasta vale 15 ÷ 3 = 5 soles.",
+      "Dos canastas valen 2 × 5 = 10 soles y la piña cuesta 19 − 10 = 9 soles.",
+      "Comprueba ambos recibos. 3 × 5 = 15 y 2 × 5 + 9 = 19."
+    ],
+    "answer": "La piña cuesta 9 soles. Cada canasta mantiene el precio de 5 soles en las dos compras.",
+    "research": "Dibuja un tercer recibo con una canasta y dos piñas de este puesto. Calcula su importe y explica qué precio usaste para cada dibujo.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Inventa dos compras en soles con precios naturales. En la primera incluye varias unidades de un mismo producto y en la segunda mezcla dos productos. Pídeme verificar ambos recibos. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "En el mismo puesto, ¿cuánto se paga por una canasta y una piña?",
+      "options": [
+        "10 soles",
+        "14 soles",
+        "24 soles"
+      ],
+      "correct": 1,
+      "explanation": "Se suman los dos precios unitarios, 5 + 9 = 14 soles."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En otra feria, cuatro cuadernos iguales cuestan 24 soles. Dos de esos cuadernos y una carpeta cuestan 20 soles. ¿Cuánto cuesta la carpeta en soles?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Halla primero el costo de dos cuadernos.",
+        "explanation": "Cada cuaderno cuesta 6 soles. Dos cuestan 12 y la carpeta cuesta 20 − 12 = 8 soles."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara los productos que se retiraron y añadieron.",
+        "q": "¿Por qué 19 − 15 no da el precio de la piña del primer puesto?",
+        "options": [
+          "Las dos compras llevan igual número de canastas",
+          "Los precios se duplicaron en la segunda compra",
+          "La segunda compra tiene una canasta menos"
+        ],
+        "correct": 2,
+        "explanation": "La diferencia de 4 soles representa cambiar una canasta de 5 por una piña de 9."
+      }
+    ],
+    "diagram": {
+      "title": "Dos precios relacionados",
+      "items": [
+        {
+          "label": "Canasta",
+          "detail": "15 entre 3 da 5 soles"
+        },
+        {
+          "label": "Piña",
+          "detail": "19 menos 10 da 9 soles"
+        },
+        {
+          "label": "Segunda compra",
+          "detail": "10 más 9 da 19 soles"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Explorador de Igualdades",
+        "url": "https://phet.colorado.edu/es/simulations/equality-explorer"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "🧺",
+    "iconos": [
+      "🧺",
+      "🍍",
+      "🪙"
+    ],
+    "fig": "reg4 19"
+  },
+  {
+    "id": "g04mar20",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Relaciones entre dos magnitudes",
+    "title": "Combino dos columnas de una tabla para predecir una cantidad",
+    "intro": "Una feria escolar sirve seis vasos de refresco por bandeja completa. Tres bandejas llevan 18 vasos y cinco llevan 30. Podemos combinar estos pedidos para preparar uno mayor.",
+    "sections": [
+      {
+        "title": "Dos magnitudes relacionadas",
+        "text": "Una magnitud es algo que se puede contar o medir. Aquí contamos bandejas y vasos. Cada columna empareja una cantidad de bandejas con el número de vasos que lleva."
+      },
+      {
+        "title": "Sumar pedidos completos",
+        "text": "Como todas las bandejas llevan seis vasos, puedes sumar dos cantidades de bandejas y sus respectivos vasos. Antes de hacerlo verifica que se use la misma cantidad por bandeja y que no haya vasos adicionales."
+      }
+    ],
+    "problem": "¿Cuántos vasos llevan ocho bandejas completas si aprovechamos las columnas de tres y cinco bandejas?",
+    "steps": [
+      "Comprueba que 18 ÷ 3 = 6 y 30 ÷ 5 = 6.",
+      "Suma los pedidos de bandejas. 3 + 5 = 8. Ahora suma los vasos. 18 + 30 = 48.",
+      "Revisa con el valor de una bandeja. 8 × 6 = 48."
+    ],
+    "answer": "Ocho bandejas llevan 48 vasos. El resultado coincide por combinación de pedidos y por multiplicación.",
+    "research": "Construye la columna de diez bandejas usando dos veces la de cinco. Después encuentra otra combinación de bandejas completas que dé la misma cantidad.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Propón una tabla de recipientes iguales y unidades. Dame dos columnas que sirvan para construir una tercera por suma. Pídeme comprobar la regla por unidad. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Qué relación permite combinar las columnas de esta tabla?",
+      "options": [
+        "Cada pedido tiene seis vasos extra",
+        "El número de vasos es siempre el de bandejas más seis",
+        "Cada bandeja lleva seis vasos"
+      ],
+      "correct": 2,
+      "explanation": "Seis es la cantidad que aporta cada bandeja completa. No se añaden vasos extra por pedido."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con seis vasos por bandeja, ¿cuántas bandejas completas hacen falta para 72 vasos?",
+        "answers": [
+          "12"
+        ],
+        "hint": "Averigua cuántos grupos de seis caben en 72.",
+        "explanation": "72 ÷ 6 = 12 y se comprueba con 12 × 6 = 72."
+      },
+      {
+        "type": "choice",
+        "hint": "Multiplica por seis la cantidad de bandejas.",
+        "q": "¿Cuál nueva pareja corresponde a la misma relación?",
+        "options": [
+          "7 bandejas y 36 vasos",
+          "7 bandejas y 48 vasos",
+          "7 bandejas y 42 vasos"
+        ],
+        "correct": 2,
+        "explanation": "7 × 6 = 42. Los otros valores corresponden a seis y ocho bandejas."
+      }
+    ],
+    "diagram": {
+      "title": "Un pedido combinado",
+      "items": [
+        {
+          "label": "Bandejas",
+          "detail": "3 más 5 dan 8"
+        },
+        {
+          "label": "Vasos",
+          "detail": "18 más 30 dan 48"
+        },
+        {
+          "label": "Verificación",
+          "detail": "8 veces 6 son 48"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Generador de Funciones",
+        "url": "https://phet.colorado.edu/es/simulations/function-builder"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "🥛",
+    "iconos": [
+      "🍽️",
+      "🥛",
+      "🧮"
+    ],
+    "fig": "reg4 20"
+  },
+  {
+    "id": "g04mar21",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Relaciones entre dos magnitudes",
+    "title": "Distingo el envío fijo del precio por libro",
+    "intro": "Una librería imaginaria cobra una sola tarifa por enviar todo el pedido. Un libro con envío cuesta 10 soles, dos cuestan 14 y tres cuestan 18. Cada libro vale lo mismo.",
+    "sections": [
+      {
+        "title": "Una parte que cambia",
+        "text": "Compara dos pedidos consecutivos. De uno a dos libros, el costo sube 14 − 10 = 4 soles. De dos a tres sube otros 4. Esa diferencia es el precio de un libro adicional."
+      },
+      {
+        "title": "Una parte que se paga una vez",
+        "text": "Del pedido de un libro quita el precio del libro. Quedan 10 − 4 = 6 soles de envío. Para un pedido de varios libros multiplica por cuatro y agrega seis una sola vez."
+      }
+    ],
+    "problem": "¿Cuánto costará recibir cinco libros juntos y por qué sería incorrecto multiplicar 10 por 5?",
+    "steps": [
+      "El precio de cinco libros sin envío es 5 × 4 = 20 soles.",
+      "Agrega los 6 soles de un solo envío. El total es 26.",
+      "Comprueba desde el pedido de tres libros. Dos libros más agregan 8 soles a los 18, lo que da 26."
+    ],
+    "answer": "Cinco libros juntos cuestan 26 soles. Al multiplicar 10 por 5 se cobrarían cinco envíos.",
+    "research": "Construye una tabla para uno, dos y cuatro paquetes que valen 3 soles cada uno con un único envío de 5 soles. Explica qué parte no cambia.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Dame tres costos de pedidos con una tarifa fija y un precio por unidad. Guíame para descubrir ambos y calcular un pedido nuevo. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Cuánto cuesta añadir un libro más al mismo pedido del ejemplo?",
+      "options": [
+        "6 soles",
+        "10 soles",
+        "4 soles"
+      ],
+      "correct": 2,
+      "explanation": "Al comparar lo que cuestan dos y tres libros, la diferencia es de 4 soles. El envío no cambia."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con un solo envío de 6 soles y libros de 4 soles, ¿cuántos libros incluye un pedido de 34 soles?",
+        "answers": [
+          "7"
+        ],
+        "hint": "Retira los seis soles antes de repartir el resto.",
+        "explanation": "34 − 6 = 28 y 28 ÷ 4 = 7 libros."
+      },
+      {
+        "type": "choice",
+        "hint": "Cuenta los envíos incluidos en los dos precios.",
+        "q": "¿Qué sucede al sumar directamente el precio con envío de dos libros y el de tres para formar un pedido de cinco?",
+        "options": [
+          "Se cobran 4 soles de menos",
+          "Se obtiene el costo exacto",
+          "Se cobran 6 soles de más"
+        ],
+        "correct": 2,
+        "explanation": "14 + 18 = 32 y un pedido de cinco cuesta 26. La diferencia de 6 es un envío repetido."
+      }
+    ],
+    "diagram": {
+      "title": "Partes de un pedido",
+      "items": [
+        {
+          "label": "Envío",
+          "detail": "6 soles por todo el pedido"
+        },
+        {
+          "label": "Libro",
+          "detail": "4 soles por cada uno"
+        },
+        {
+          "label": "Total",
+          "detail": "Cinco libros cuestan 26 soles con envío"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Generador de Funciones",
+        "url": "https://phet.colorado.edu/es/simulations/function-builder"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "📚",
+    "iconos": [
+      "📦",
+      "📘",
+      "🪙"
+    ],
+    "fig": "reg4 21"
+  },
+  {
+    "id": "g04mar22",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Relaciones entre dos magnitudes",
+    "title": "Calculo una disminución cuando faltan minutos en la tabla",
+    "intro": "En un modelo de riego, un depósito contiene 2750 mililitros de agua al inicio. Cada minuto completo se usan 500 mililitros. La tabla registra el inicio y los minutos uno, dos y cuatro.",
+    "sections": [
+      {
+        "title": "Minutos y mililitros",
+        "text": "La abreviatura mL significa mililitros. El minuto cero indica el inicio, antes de consumir agua. Al minuto uno quedan 2250 mL y al minuto dos quedan 1750 mL."
+      },
+      {
+        "title": "Observo la distancia entre tiempos",
+        "text": "Entre las marcas de 2 y 4 minutos transcurren dos minutos, aunque las dos columnas estén juntas. Multiplica el número de minutos transcurridos por lo que se consume cada minuto. Después resta esa cantidad del agua disponible."
+      }
+    ],
+    "problem": "¿Cuánta agua queda al minuto cuatro si la tabla salta del minuto dos al cuatro?",
+    "steps": [
+      "Calcula la diferencia de tiempo. 4 − 2 = 2 minutos.",
+      "En ese tramo salen 2 × 500 = 1000 mL. Resta 1750 − 1000 = 750 mL.",
+      "Comprueba desde el inicio. En cuatro minutos salen 2000 mL y 2750 − 2000 = 750."
+    ],
+    "answer": "Al minuto cuatro quedan 750 mL. El consumo entre las dos últimas columnas equivale a dos minutos de uso.",
+    "research": "Sin usar agua real, dibuja las columnas de los minutos cero, tres y cinco. Compara cuánto disminuye la cantidad en los dos tramos.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Propón una tabla de un depósito que pierde una cantidad fija por minuto. Omite una medición y ayúdame a considerar la duración real del tramo. Evita cantidades negativas. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Cuánta agua queda al terminar el tercer minuto?",
+      "options": [
+        "1750 mL",
+        "1250 mL",
+        "750 mL"
+      ],
+      "correct": 1,
+      "explanation": "Desde los 1750 mL del minuto dos transcurre un minuto más. 1750 − 500 = 1250 mL."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos mililitros quedan al terminar el minuto cinco del mismo modelo?",
+        "answers": [
+          "250"
+        ],
+        "hint": "Al minuto cuatro quedaban 750 mL.",
+        "explanation": "750 − 500 = 250 mL. A partir de allí ya no alcanza para otro minuto completo a ese ritmo."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara el consumo acumulado con la reserva inicial.",
+        "q": "¿Por qué no se pueden seguir restando 500 mL durante seis minutos completos?",
+        "options": [
+          "Cada minuto se consumen solo 250 mL",
+          "Al inicio ya había 3000 mL",
+          "Se necesitarían 3000 mL y al inicio hay 2750 mL"
+        ],
+        "correct": 2,
+        "explanation": "6 × 500 = 3000 mL. Faltarían 250 mL para completar los seis minutos."
+      }
+    ],
+    "diagram": {
+      "title": "Tiempo y cantidad restante",
+      "items": [
+        {
+          "label": "Tiempo",
+          "detail": "Pasan dos minutos"
+        },
+        {
+          "label": "Consumo",
+          "detail": "Salen 1000 mL"
+        },
+        {
+          "label": "Agua restante",
+          "detail": "Quedan 750 mL"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Generador de Funciones",
+        "url": "https://phet.colorado.edu/es/simulations/function-builder"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "💧",
+    "iconos": [
+      "🕒",
+      "💦",
+      "📉"
+    ],
+    "fig": "reg4 22"
+  },
+  {
+    "id": "g04mar23",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Relaciones entre dos magnitudes",
+    "title": "Encuentro un dato que rompe la regla y justifico la corrección",
+    "intro": "Una imprenta prepara paquetes de 12 etiquetas. Su registro dice que hay 12 etiquetas en un paquete, 24 en dos, 35 en tres y 48 en cuatro. Una cantidad está mal anotada.",
+    "sections": [
+      {
+        "title": "Compruebo cada pareja",
+        "text": "Una regla de cambio debe explicar todos los pares de valores. Multiplica la cantidad de paquetes por 12. No basta con que coincidan el primer y el último dato."
+      },
+      {
+        "title": "Reviso los saltos vecinos",
+        "text": "Cada paquete extra aumenta el total en 12. Un dato equivocado en el centro puede producir dos saltos extraños. Observa las diferencias antes y después de la columna sospechosa."
+      }
+    ],
+    "problem": "¿Qué registro corriges y cómo demuestras que el cambio arregla dos saltos?",
+    "steps": [
+      "En el registro, de 24 a 35 se suman 11 y de 35 a 48 se suman 13.",
+      "Calcula el total para tres paquetes. 3 × 12 = 36.",
+      "Sustituye 35 por 36. Ahora 36 − 24 = 12 y 48 − 36 = 12."
+    ],
+    "answer": "Tres paquetes contienen 36 etiquetas. El dato corregido cumple la regla y ambos aumentos vuelven a ser de 12.",
+    "research": "Crea una tabla para cinco cajas de ocho tarjetas cada una. Cambia a propósito un dato interior y pide a otra persona explicar qué saltos permiten descubrirlo.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Inventa una tabla de cuatro pares con una cantidad fija por paquete y un solo dato mal anotado. Pídeme justificar la corrección con dos pruebas. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Cuál comprobación muestra directamente que 35 es incorrecto para tres paquetes?",
+      "options": [
+        "35 − 11 = 24",
+        "3 × 12 = 36",
+        "35 + 1 = 36"
+      ],
+      "correct": 1,
+      "explanation": "Multiplicar el número de paquetes por su contenido da el valor que debe aparecer en la columna."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En cajas de ocho piezas se registraron para una, dos, tres y cuatro cajas los totales 8, 16, 25 y 32. ¿Qué número debe reemplazar al 25?",
+        "answers": [
+          "24"
+        ],
+        "hint": "Busca el contenido de tres cajas.",
+        "explanation": "3 × 8 = 24. Además, 24 − 16 = 8 y 32 − 24 = 8."
+      },
+      {
+        "type": "choice",
+        "hint": "Un número interior participa en dos restas vecinas.",
+        "q": "¿Qué conclusión es razonable si un solo valor interior produce dos diferencias equivocadas?",
+        "options": [
+          "La regla de paquetes iguales nunca funciona",
+          "Siempre hay que cambiar dos valores",
+          "Ese mismo valor puede afectar ambos saltos"
+        ],
+        "correct": 2,
+        "explanation": "La cantidad central se usa al calcular el salto que llega y el que sale de ella."
+      }
+    ],
+    "diagram": {
+      "title": "Reviso todos los pares",
+      "items": [
+        {
+          "label": "Tres paquetes",
+          "detail": "La cantidad registrada es 35"
+        },
+        {
+          "label": "Doce por paquete",
+          "detail": "3 veces 12 da 36"
+        },
+        {
+          "label": "Corrección",
+          "detail": "Hay saltos de 12 a ambos lados"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Generador de Funciones",
+        "url": "https://phet.colorado.edu/es/simulations/function-builder"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "🔎",
+    "iconos": [
+      "📦",
+      "🏷️",
+      "📝"
+    ],
+    "fig": "reg4 23"
+  },
+  {
+    "id": "g04mar24",
+    "subject": "Matemática",
+    "grade": 4,
+    "competency": "Resuelve problemas de regularidad, equivalencia y cambio",
+    "unit": "Relaciones entre dos magnitudes",
+    "title": "Dos equipos se alcanzan y luego cambian de posición",
+    "intro": "Dos equipos preparan tarjetas para una biblioteca de aula. Antes de empezar el conteo, el equipo A ya tiene 12 y añade cuatro por día. El equipo B empieza sin tarjetas y añade ocho por día.",
+    "sections": [
+      {
+        "title": "El inicio y el aumento diario",
+        "text": "El día cero registra lo que ya había. Para calcular el total de A, multiplica los días por cuatro y suma 12. Para B, multiplica los días por ocho. Compara siempre datos del mismo día."
+      },
+      {
+        "title": "Una ventaja que cambia",
+        "text": "Cada día B prepara cuatro tarjetas más que A. Por eso la ventaja inicial de 12 tarjetas de A se reduce en cuatro por día. Después de alcanzar a A, el equipo B seguirá aumentando más rápido mientras se mantengan las reglas."
+      }
+    ],
+    "problem": "¿Al final de qué día tienen la misma cantidad? ¿Quién tendrá más al terminar el cuarto día y por cuántas tarjetas?",
+    "steps": [
+      "Calcula cuánto tarda en desaparecer la ventaja de A. 12 ÷ 4 = 3 días.",
+      "Al final del día tres, A tiene 12 + 3 × 4 = 24 y B tiene 3 × 8 = 24.",
+      "Al final del día cuatro, A llega a 28 y B a 32. La diferencia es 32 − 28 = 4."
+    ],
+    "answer": "Empatan al terminar el tercer día. Al finalizar el cuarto, el equipo B lleva cuatro tarjetas de ventaja.",
+    "research": "Prolonga la tabla hasta el sexto día si se mantienen los aumentos. Explica cómo cambia la diferencia entre los equipos en los días cuatro, cinco y seis.",
+    "prompt": "Guía a una familia con un estudiante de 4.º de primaria en el Perú. Dame dos equipos con distintas cantidades de inicio y distintos aumentos diarios. Haz que se alcancen después de un número entero de días y pídeme comprobar qué pasa al día siguiente. Haz una pregunta por vez. Espera mi intento y ofrece una pista antes de mostrar el resultado. Pídeme explicar cómo lo comprobé.",
+    "quiz": {
+      "q": "¿Qué dato explica que B pueda alcanzar a A aunque comenzó con menos tarjetas?",
+      "options": [
+        "Ambos producen ocho tarjetas por día",
+        "Prepara cuatro tarjetas más que A cada día",
+        "Prepara cuatro tarjetas menos que A cada día"
+      ],
+      "correct": 1,
+      "explanation": "B añade ocho y A cuatro. Cada día se reducen en cuatro las 12 tarjetas de ventaja inicial."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si mantienen ese ritmo, ¿cuántas tarjetas tendrá el equipo A al terminar el quinto día?",
+        "answers": [
+          "32"
+        ],
+        "hint": "Recuerda las doce que ya tenía al inicio.",
+        "explanation": "El equipo A tiene 12 + 5 × 4 = 32 tarjetas."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara lo que añade cada equipo durante un día más.",
+        "q": "Al final del quinto día, ¿cómo cambió la ventaja de B respecto al cuarto día?",
+        "options": [
+          "Se mantuvo en 4 tarjetas",
+          "B volvió a quedar 4 por debajo",
+          "Pasó de 4 a 8 tarjetas"
+        ],
+        "correct": 2,
+        "explanation": "Al día cinco, B tiene 40 y A tiene 32. La diferencia de 8 supera en cuatro a la del día anterior."
+      }
+    ],
+    "diagram": {
+      "title": "Dos avances en paralelo",
+      "items": [
+        {
+          "label": "Equipo A",
+          "detail": "Empieza con 12 y suma 4"
+        },
+        {
+          "label": "Equipo B",
+          "detail": "Empieza con 0 y suma 8"
+        },
+        {
+          "label": "Encuentro",
+          "detail": "Ambos tienen 24 al día 3"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 24 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=138"
+      },
+      {
+        "name": "PhET · Generador de Funciones",
+        "url": "https://phet.colorado.edu/es/simulations/function-builder"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 4.º de primaria (PDF, página digital 251, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=251"
+      },
+      {
+        "name": "MINEDU · Ciclo IV y capacidades (PDF, página digital 250, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=250"
+      }
+    ],
+    "icono": "📚",
+    "iconos": [
+      "🟦",
+      "🟩",
+      "🟰"
+    ],
+    "fig": "reg4 24"
+  }
+]

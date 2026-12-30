@@ -1,0 +1,1687 @@
+[
+  {
+    "id": "g02psh01",
+    "subject": "Personal Social",
+    "grade": 2,
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Mis recuerdos en el tiempo",
+    "title": "¿Cuándo fue «ayer» en un diario antiguo?",
+    "intro": "En un diario inventado, Elena escribió el jueves «Ayer llevé mi primer libro a casa. Mañana lo devolveré». El lunes siguiente, Elena vuelve a leer la hoja. ¿Qué día llevó el libro?",
+    "sections": [
+      {
+        "title": "Busco el día de quien escribe",
+        "text": "«Ayer», «hoy» y «mañana» dependen del día en que habla o escribe una persona. En una página antigua, primero busca la fecha o el día de la anotación."
+      },
+      {
+        "title": "Distingo un recuerdo de un plan",
+        "text": "El día anterior al jueves fue miércoles. El siguiente fue viernes. «Llevé» cuenta algo ocurrido. «Devolveré» anuncia lo que Elena pensaba hacer, aunque la página aún no confirma si lo hizo."
+      }
+    ],
+    "problem": "Un diario dice «Martes. Ayer escogí un poema y mañana lo leeré al grupo». ¿Cuándo fue la elección y en qué día se esperaba la lectura?",
+    "steps": [
+      "Ubica el martes en una fila de días. Ese es el día en que se escribió la nota.",
+      "Retrocede un día desde el martes. El poema se eligió el lunes.",
+      "Avanza un día desde el martes. El miércoles era el día previsto para leerlo."
+    ],
+    "answer": "Escogió el poema el lunes y pensaba leerlo el miércoles. Haría falta una nota posterior o un testimonio para saber si llegó a leerlo.",
+    "research": "Dibuja tres hojas de un diario imaginario. Marca el día del centro. Inventa una frase con «ayer» y otra con «mañana» y ubica cada acción en la hoja que le corresponde.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Inventa un diario escolar de tres líneas con el día de escritura. Pide ubicar un recuerdo y un plan sin convertir el plan en un hecho confirmado. Haz una pregunta por vez. Usa ejemplos sin datos personales. Distingue lo que se sabe por una fuente de lo imaginado.",
+    "quiz": {
+      "q": "El viernes Nico escribió «Ayer terminé mi dibujo». Alguien lee la nota el domingo. ¿Cuándo terminó Nico su dibujo?",
+      "options": [
+        "El jueves.",
+        "El viernes.",
+        "El sábado."
+      ],
+      "correct": 0,
+      "explanation": "La palabra «ayer» se cuenta desde el viernes, cuando Nico escribió la nota. El día anterior fue jueves."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Una nota del lunes dice «Mañana ensayaré». ¿Qué día pensaba ensayar? Escribe el día de la semana.",
+        "answers": [
+          "martes",
+          "el martes"
+        ],
+        "hint": "Avanza un día desde el lunes.",
+        "explanation": "El día siguiente al lunes es martes."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca una acción ya terminada.",
+        "q": "¿Qué segunda nota confirma que el ensayo previsto para el martes sí ocurrió?",
+        "options": [
+          "«Martes. Tal vez ensayemos después».",
+          "«Lunes. Tenemos ganas de ensayar».",
+          "«Martes. Acabamos de ensayar»."
+        ],
+        "correct": 2,
+        "explanation": "«Acabamos de ensayar» indica que el ensayo ocurrió. Los otros mensajes expresan ganas o posibilidades."
+      }
+    ],
+    "diagram": {
+      "title": "El diario de Elena",
+      "items": [
+        {
+          "label": "Jueves",
+          "detail": "Escribió la nota"
+        },
+        {
+          "label": "Miércoles",
+          "detail": "Llevó el libro a casa"
+        },
+        {
+          "label": "Viernes",
+          "detail": "Pensaba devolverlo"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Archivo General de la Nación · Perú",
+        "url": "https://www.gob.pe/agn"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      }
+    ],
+    "icono": "📅",
+    "iconos": [
+      "📔",
+      "⏪",
+      "🎒"
+    ]
+  },
+  {
+    "id": "g02psh02",
+    "subject": "Personal Social",
+    "grade": 2,
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Mis recuerdos en el tiempo",
+    "title": "Una línea de tiempo con las pistas de mis cuadernos",
+    "intro": "Sami guarda tres trabajos de su vida escolar. Uno dice «Julio de primero», otro «Marzo de segundo» y otro «Mayo de primero». Aunque julio aparece después de marzo en un calendario, ¿qué trabajo hizo antes?",
+    "sections": [
+      {
+        "title": "Ordeno primero los años escolares",
+        "text": "Una línea de tiempo muestra los hechos del más antiguo al más reciente. En este relato, Sami pasó de primero a segundo al año siguiente. Reúne primero los trabajos de cada grado."
+      },
+      {
+        "title": "Ordeno dentro de cada grupo",
+        "text": "Entre los trabajos de primero, mayo va antes de julio. Después coloca el de segundo. Escribe junto a cada trabajo qué pista usaste. Si uno no tiene fecha, déjalo pendiente hasta encontrar otra pista."
+      }
+    ],
+    "problem": "Alba terminó un dibujo en octubre de primero. Escribió un cuento en abril de segundo y una adivinanza en junio de primero. ¿En qué orden aparecieron los tres trabajos?",
+    "steps": [
+      "Agrupa los trabajos de primero, el dibujo y la adivinanza.",
+      "En un mismo año, junio viene antes de octubre. Por eso la adivinanza va antes que el dibujo.",
+      "Coloca al final el cuento. Su etiqueta indica que Alba ya cursaba segundo."
+    ],
+    "answer": "De lo más antiguo a lo más reciente van la adivinanza de junio, el dibujo de octubre y el cuento de abril del año escolar siguiente.",
+    "research": "Inventa tres títulos de trabajos de dos grados seguidos y etiquétalos con grado y mes. Pide que alguien los ordene. Retira una etiqueta y explica qué dato hace falta.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Presenta tres trabajos de dos años escolares consecutivos, con un mes tardío del primer año y uno temprano del segundo. Guíame para construir la línea de tiempo. Haz una pregunta por vez. Usa ejemplos sin datos personales. Distingue lo que se sabe por una fuente de lo imaginado.",
+    "quiz": {
+      "q": "¿Qué trabajo hizo primero Sami si cursó primero un año y segundo al siguiente?",
+      "options": [
+        "El de marzo de segundo.",
+        "El de julio de primero.",
+        "El de mayo de primero."
+      ],
+      "correct": 2,
+      "explanation": "Los dos trabajos de primero son anteriores a segundo. En el mismo año mayo ocurre antes de julio."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Dos trabajos son del mismo año escolar. Uno dice abril y el otro agosto. ¿Qué mes corresponde al trabajo más antiguo?",
+        "answers": [
+          "abril"
+        ],
+        "hint": "Recorre los meses desde enero.",
+        "explanation": "Abril llega antes que agosto dentro del mismo año."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca una pista que indique un momento.",
+        "q": "Una hoja suelta no tiene grado ni fecha. ¿Qué dato ayuda mejor a situarla?",
+        "options": [
+          "El tamaño de las letras de la hoja.",
+          "Una nota fechada que menciona cuándo se hizo esa hoja.",
+          "El color favorito de quien la hizo."
+        ],
+        "correct": 1,
+        "explanation": "Una anotación que identifica el trabajo y su fecha ofrece una referencia de tiempo. El tamaño de letra puede variar en un mismo día."
+      }
+    ],
+    "diagram": {
+      "title": "Las tres etiquetas de Sami",
+      "items": [
+        {
+          "label": "Mayo",
+          "detail": "Primer grado"
+        },
+        {
+          "label": "Julio",
+          "detail": "También de primero"
+        },
+        {
+          "label": "Marzo",
+          "detail": "Al año siguiente, en segundo"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "Archivo General de la Nación · Perú",
+        "url": "https://www.gob.pe/agn"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      }
+    ],
+    "icono": "📚",
+    "iconos": [
+      "📝",
+      "📘",
+      "🗓️"
+    ]
+  },
+  {
+    "id": "g02psh03",
+    "subject": "Personal Social",
+    "grade": 2,
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Mis recuerdos en el tiempo",
+    "title": "Dos cosas que ocurren a la vez en la feria",
+    "intro": "En una feria escolar imaginaria de Tarapoto, mientras un equipo acomoda canastas, otro termina un cartel. Cuando los dos acaban, se abren las puertas. ¿Cuántas acciones sucedieron al mismo tiempo?",
+    "sections": [
+      {
+        "title": "Escucho la palabra «mientras»",
+        "text": "Dos acciones son simultáneas cuando al menos una parte de ellas ocurre al mismo tiempo. Pueden empezar o terminar en momentos distintos. «Mientras» y «a la vez» suelen dar esa pista."
+      },
+      {
+        "title": "Dibujo dos caminos del tiempo",
+        "text": "Traza dos filas. En la de arriba dibuja las canastas y abajo el cartel en el mismo tramo. A la derecha de ambas filas señala la apertura de puertas. Así distingues lo simultáneo de lo que vino después."
+      }
+    ],
+    "problem": "Durante el recreo, Eva pintó un letrero. Mientras pintaba, Raúl colocó sillas. Al terminar ambos, la maestra abrió la feria. ¿Qué dos hechos dibujarías uno debajo del otro en el mismo tramo?",
+    "steps": [
+      "Busca la acción que estaba en marcha cuando Raúl colocó las sillas. Eva estaba pintando.",
+      "Dibuja la pintura del letrero y la colocación de sillas en la misma parte de dos filas.",
+      "Sitúa la apertura más adelante. Las palabras «al terminar ambos» indican que ocurrió después."
+    ],
+    "answer": "Pintar el letrero y colocar las sillas fueron acciones simultáneas. La apertura se representa después de ambas.",
+    "research": "Inventa una escena con dos personas preparando una feria en el mismo momento. Dibuja lo que hicieron a la vez y escribe al lado una acción que empezó cuando terminaron.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Describe tres tareas de una feria peruana, dos que coinciden y una posterior. Pide ubicarlas en dos filas y explicar qué palabra muestra la coincidencia. Haz una pregunta por vez. Usa ejemplos sin datos personales. Distingue lo que se sabe por una fuente de lo imaginado.",
+    "quiz": {
+      "q": "Ana canta mientras Juan reparte programas. Luego ambos saludan. ¿Qué pasó durante el canto?",
+      "options": [
+        "Juan repartió programas.",
+        "Los dos saludaron al final.",
+        "Ana ya había terminado de cantar."
+      ],
+      "correct": 0,
+      "explanation": "«Mientras» conecta el reparto con el canto. El saludo empieza después."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Dos tareas se realizan a la vez. ¿Cómo se llaman? Elige simultáneas o sucesivas.",
+        "answers": [
+          "simultáneas",
+          "simultaneas"
+        ],
+        "hint": "Piensa en tareas que comparten un momento.",
+        "explanation": "Las acciones simultáneas coinciden en el tiempo. Las sucesivas ocurren una después de otra."
+      },
+      {
+        "type": "choice",
+        "hint": "Imagina dos líneas, una larga y una corta dentro de ella.",
+        "q": "Una tarea comenzó antes y duró hasta que terminó la otra. ¿Qué podemos afirmar?",
+        "options": [
+          "Empezaron exactamente juntas.",
+          "Coincidieron durante un tiempo.",
+          "Una terminó antes de que la otra empezara."
+        ],
+        "correct": 1,
+        "explanation": "Compartieron un tramo de tiempo aunque sus comienzos hayan sido distintos."
+      }
+    ],
+    "diagram": {
+      "title": "La feria de Tarapoto",
+      "items": [
+        {
+          "label": "Equipo uno",
+          "detail": "Acomoda las canastas"
+        },
+        {
+          "label": "Equipo dos",
+          "detail": "A la vez, termina el cartel"
+        },
+        {
+          "label": "Visitantes",
+          "detail": "Entran cuando todo está listo"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "Ministerio de Cultura · Museo Nacional de la Cultura Peruana y sus archivos",
+        "url": "https://museos.cultura.pe/museos/museo-nacional-de-la-cultura-peruana"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      }
+    ],
+    "icono": "🎪",
+    "iconos": [
+      "🧺",
+      "🎨",
+      "👥"
+    ]
+  },
+  {
+    "id": "g02psh04",
+    "subject": "Personal Social",
+    "grade": 2,
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Mis recuerdos en el tiempo",
+    "title": "Causas y consecuencias de un cambio en casa",
+    "intro": "En una historia inventada de Iquitos, una familia escuchaba cuentos por la radio al caer la tarde. El programa pasó a la mañana, cuando los niños estudiaban. Ahora leen juntos un cuento después de cenar.",
+    "sections": [
+      {
+        "title": "Pregunto por qué cambió la costumbre",
+        "text": "Una causa ayuda a explicar un cambio. Aquí cambió el horario del programa y la familia ya no podía escucharlo junta. La historia explica ese motivo. No basta con saber qué ocurrió primero."
+      },
+      {
+        "title": "Pregunto qué ocurrió después",
+        "text": "Una consecuencia es algo que sucede a raíz del cambio. La familia empezó a escoger libros para la noche. Mantuvo algo importante, compartir relatos. Otra consecuencia posible sería visitar más la biblioteca, pero el relato no dice que lo hicieran."
+      }
+    ],
+    "problem": "Una biblioteca cerraba a las seis y pasó a cerrar a las cuatro. Por eso la familia de Luz dejó de ir después de la escuela y ahora va los sábados. ¿Cuál fue la causa y qué cambió?",
+    "steps": [
+      "Busca «por eso». Las palabras anteriores explican el nuevo horario de cierre.",
+      "Identifica la decisión de la familia después del cambio. Ahora va los sábados.",
+      "Reconoce qué continúa. La familia sigue visitando la biblioteca, aunque en otro momento."
+    ],
+    "answer": "La biblioteca cierra más temprano. Ese cambio llevó a la familia a ir los sábados. Se mantiene la costumbre de visitarla.",
+    "research": "Dibuja una rutina imaginaria que cambió debido a la lluvia. Marca con una flecha el motivo y con otra lo que ocurrió a partir del cambio. Agrega una consecuencia posible con la palabra «quizás».",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Cuenta una historia familiar inventada sobre un cambio de horario. Ayuda a separar la causa, la consecuencia observada y una posibilidad aún sin confirmar. Haz una pregunta por vez. Usa ejemplos sin datos personales. Distingue lo que se sabe por una fuente de lo imaginado.",
+    "quiz": {
+      "q": "En la historia de Iquitos, ¿qué costumbre se mantuvo?",
+      "options": [
+        "Escuchar el mismo programa cada tarde.",
+        "Compartir cuentos en familia.",
+        "Ir juntos a la radio por la mañana."
+      ],
+      "correct": 1,
+      "explanation": "Pasaron de la radio a la lectura, pero continuaron compartiendo relatos."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "La lluvia hizo que se aplazara una salida. ¿Qué papel cumple la lluvia en el relato? Elige causa o consecuencia.",
+        "answers": [
+          "causa",
+          "la causa"
+        ],
+        "hint": "Pregunta por qué se aplazó la salida.",
+        "explanation": "La lluvia explica el aplazamiento. La salida aplazada es la consecuencia."
+      },
+      {
+        "type": "choice",
+        "hint": "Observa qué parte se anuncia con «quizás».",
+        "q": "«La familia empezó a leer de noche. Quizás pronto pida libros prestados». ¿Qué se sabe con seguridad por el relato?",
+        "options": [
+          "Que irá mañana a una biblioteca.",
+          "Que ya pidió un libro prestado.",
+          "Que empezó a leer de noche."
+        ],
+        "correct": 2,
+        "explanation": "La lectura ya se cuenta como un hecho. Pedir libros es una posibilidad."
+      }
+    ],
+    "diagram": {
+      "title": "Cuentos en familia",
+      "items": [
+        {
+          "label": "Radio",
+          "detail": "Cambia la hora del programa"
+        },
+        {
+          "label": "Noche",
+          "detail": "Se reúnen después de cenar"
+        },
+        {
+          "label": "Libro",
+          "detail": "Ahora leen un cuento juntos"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      }
+    ],
+    "icono": "🕰️",
+    "iconos": [
+      "📻",
+      "🌙",
+      "📖"
+    ]
+  },
+  {
+    "id": "g02psh05",
+    "subject": "Personal Social",
+    "grade": 2,
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Las voces de mi comunidad",
+    "title": "Una entrevista sobre los juegos del barrio",
+    "intro": "¿Se jugaba a lo mismo en el recreo cuando otras personas eran pequeñas? Un testimonio es el relato de alguien sobre algo que vivió o presenció. Una buena pregunta deja que la persona cuente su propio recuerdo.",
+    "sections": [
+      {
+        "title": "Pregunto sin sugerir la respuesta",
+        "text": "«¿A qué jugabas y cómo lo hacían?» permite escuchar varias respuestas. «Seguro jugabas con una pelota, ¿verdad?» propone de antemano lo que queremos oír. Pide permiso para conversar y acepta si alguien prefiere no responder."
+      },
+      {
+        "title": "Diferencio su experiencia de la de otros",
+        "text": "Si una persona recuerda que saltaba la soga con su grupo, sabemos algo de ese grupo. Para conocer lo que hacían otros estudiantes hacen falta más testimonios. Puedes anotar la idea sin nombres ni datos privados."
+      }
+    ],
+    "problem": "Una vecina de un relato inventado recuerda «En el recreo dibujábamos casillas de mundo en el piso». Leo anotó «En todo el Perú solo se jugaba mundo». ¿Cómo corregir su nota?",
+    "steps": [
+      "Identifica quién habla y a quiénes recuerda. Es una vecina que cuenta lo que hacía su grupo.",
+      "Revisa si menciona otros colegios, otras zonas o todos los juegos. No lo hace.",
+      "Atribuye el recuerdo a la vecina y conserva solo el juego que nombró."
+    ],
+    "answer": "«La vecina recuerda que su grupo dibujaba casillas para jugar mundo durante el recreo». Queda por averiguar a qué más jugaban en esa escuela.",
+    "research": "Con un adulto de confianza que desee conversar, pregunta por un juego de su niñez. Si prefieres, inventa un diálogo y márcalo como imaginario. Compara una regla con la de un juego actual.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Representa a una persona ficticia que recuerda los juegos del recreo en el Perú. Espera mi pregunta, responde brevemente y ayúdame a redactar una nota que respete el alcance del testimonio. Haz una pregunta por vez. Usa ejemplos sin datos personales. Distingue lo que se sabe por una fuente de lo imaginado.",
+    "quiz": {
+      "q": "¿Qué pregunta invita a contar un recuerdo sin sugerir el juego?",
+      "options": [
+        "¿Qué hacían en el recreo cuando eras pequeño?",
+        "¿Jugaban solamente fútbol, cierto?",
+        "¿Tu juego favorito era la soga, verdad?"
+      ],
+      "correct": 0,
+      "explanation": "Preguntar qué hacían deja que la persona elija el recuerdo. Las otras preguntas proponen un juego de antemano."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Una persona describe un juego que practicó cuando era niña. Elige testimonio o predicción para nombrar ese relato.",
+        "answers": [
+          "testimonio",
+          "un testimonio"
+        ],
+        "hint": "Habla de una experiencia que ya vivió.",
+        "explanation": "El testimonio expresa un recuerdo de la persona. Una predicción se refiere a algo que todavía no sucede."
+      },
+      {
+        "type": "choice",
+        "hint": "Distingue lo recordado de lo que falta confirmar.",
+        "q": "Alguien recuerda el juego, pero duda de una regla. ¿Cómo lo registrarías?",
+        "options": [
+          "Diría que nadie conocía esa regla.",
+          "Usaría una regla de hoy como si fuera la de antes.",
+          "Anotaría el juego y dejaría la regla como duda."
+        ],
+        "correct": 2,
+        "explanation": "Se puede conservar el recuerdo sin completar una parte incierta con una suposición."
+      }
+    ],
+    "diagram": {
+      "title": "Del recuerdo a la nota",
+      "items": [
+        {
+          "label": "Escucha",
+          "detail": "Pido permiso para conversar"
+        },
+        {
+          "label": "Pregunta",
+          "detail": "¿Cómo jugaba tu grupo?"
+        },
+        {
+          "label": "Apunte",
+          "detail": "Cuento lo que me dijeron"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "Ministerio de Cultura · Museo Nacional de la Cultura Peruana y sus archivos",
+        "url": "https://museos.cultura.pe/museos/museo-nacional-de-la-cultura-peruana"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      }
+    ],
+    "icono": "💬",
+    "iconos": [
+      "👂",
+      "❓",
+      "📝"
+    ]
+  },
+  {
+    "id": "g02psh06",
+    "subject": "Personal Social",
+    "grade": 2,
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Las voces de mi comunidad",
+    "title": "Dos recuerdos distintos del día de mercado",
+    "intro": "En un caso imaginario de Cajamarca, dos personas recuerdan el mercado del barrio. Una cuenta «Se armaba los viernes». Otra dice «Yo iba los domingos». ¿Es posible que las dos recuerden bien?",
+    "sections": [
+      {
+        "title": "Averiguo de qué época hablan",
+        "text": "El mismo mercado puede haber cambiado de horario. Pregunta «¿En qué época ibas?» y «¿A cuál mercado te refieres?». Así averiguas si los testimonios se refieren al mismo lugar y al mismo tiempo."
+      },
+      {
+        "title": "Busco un documento con fecha",
+        "text": "Un aviso de cada época ayuda a comparar los días anunciados. Un aviso indica lo programado. Para saber si la feria abrió una fecha concreta también sirve el relato de alguien que asistió ese día."
+      }
+    ],
+    "problem": "La primera persona iba en 2008 y la segunda en 2022. Un aviso de 2008 anuncia viernes y otro de 2022, domingos, para el mismo mercado. ¿Qué explicación encaja con las fuentes?",
+    "steps": [
+      "Une cada recuerdo con el aviso de su época. Coinciden los días de la semana.",
+      "Observa que los avisos corresponden a años distintos del mismo mercado.",
+      "Propón una explicación limitada a los datos. Los días anunciados cambiaron entre esas fechas. No se indica el año exacto del cambio."
+    ],
+    "answer": "Los recuerdos pueden ser correctos. El día anunciado era distinto en 2008 y 2022. Para ubicar cuándo cambió buscaríamos avisos de los años intermedios.",
+    "research": "Prepara dos avisos ficticios del mismo taller en años diferentes. Cambia el día de atención. Cuenta cómo dos participantes podrían recordar días distintos y tener razón.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Presenta dos recuerdos que parecen contradecirse sobre una feria imaginaria. Deja que primero pregunte por el lugar y la época. Después muestra dos avisos que ayuden a compararlos. Haz una pregunta por vez. Usa ejemplos sin datos personales. Distingue lo que se sabe por una fuente de lo imaginado.",
+    "quiz": {
+      "q": "Dos personas recuerdan días diferentes para una misma feria. ¿Qué pregunta aclararía si hablan de épocas distintas?",
+      "options": [
+        "¿De qué color era tu bolsa?",
+        "¿En qué año asistías?",
+        "¿Qué fruta preferías comprar?"
+      ],
+      "correct": 1,
+      "explanation": "El año permite situar cada recuerdo y comprobar si se refiere al mismo periodo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un aviso de 2016 dice sábados y otro de 2021 dice lunes. ¿Cuántos años separan las fechas de esos avisos?",
+        "answers": [
+          "5"
+        ],
+        "hint": "Cuenta los pasos desde 2016 hasta 2021.",
+        "explanation": "De 2016 a 2021 pasan cinco años. Ese dato no revela en qué momento cambió el horario."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca el lugar y el año de la pregunta.",
+        "q": "¿Qué nueva fuente ayuda a averiguar el día anunciado en 2019?",
+        "options": [
+          "Una foto sin fecha de un puesto cerrado.",
+          "Un aviso del mismo mercado fechado en 2019.",
+          "Un anuncio de otro mercado de 2019."
+        ],
+        "correct": 1,
+        "explanation": "El aviso del mismo lugar y año puede indicar el día que se anunciaba entonces."
+      }
+    ],
+    "diagram": {
+      "title": "Un mercado, dos épocas",
+      "items": [
+        {
+          "label": "Recuerdos",
+          "detail": "Viernes y domingos"
+        },
+        {
+          "label": "Avisos",
+          "detail": "Identifico el año de cada uno"
+        },
+        {
+          "label": "Comparación",
+          "detail": "Los días anunciados cambiaron"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "Archivo General de la Nación · Perú",
+        "url": "https://www.gob.pe/agn"
+      },
+      {
+        "name": "Biblioteca Nacional del Perú · Biblioteca Digital",
+        "url": "https://bibliotecadigital.bnp.gob.pe/"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      }
+    ],
+    "icono": "🏪",
+    "iconos": [
+      "🗣️",
+      "🧾",
+      "📆"
+    ]
+  },
+  {
+    "id": "g02psh07",
+    "subject": "Personal Social",
+    "grade": 2,
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Las voces de mi comunidad",
+    "title": "Fotos, voces y papeles en un archivo",
+    "intro": "El Museo Nacional de la Cultura Peruana conserva documentos, fotografías y grabaciones de sonido. Estos materiales forman parte de sus archivos. ¿Qué consultarías para saber cómo sonaba una celebración?",
+    "sections": [
+      {
+        "title": "Cada fuente guarda pistas distintas",
+        "text": "Una foto muestra un instante de la celebración. En una grabación podemos escuchar voces o instrumentos. Un programa escrito puede indicar los nombres de las actividades y la hora que se había previsto."
+      },
+      {
+        "title": "Verifico que sea el mismo evento",
+        "text": "Antes de unir pistas, busca el nombre de la celebración, el lugar y la fecha en las etiquetas. Una grabación de otro año puede servir para comparar, aunque la música de una presentación puede variar."
+      }
+    ],
+    "problem": "En un archivo de aula imaginario hay una foto de un desfile de 2020, un audio del mismo desfile y un programa de 2021. ¿Con qué fuentes explicarías qué se veía y qué se oía en 2020?",
+    "steps": [
+      "Ubica el año solicitado y aparta el programa del año siguiente.",
+      "Usa la foto para identificar elementos visibles, como los colores de una bandera.",
+      "Escucha el audio para reconocer sonidos. Comprueba que su etiqueta se refiera al mismo desfile de 2020."
+    ],
+    "answer": "Usaría la foto y el audio de 2020. El programa de 2021 puede aportar datos para comparar ambas ediciones, pero no confirma los sonidos de 2020.",
+    "research": "Dibuja tres etiquetas de archivo para una fiesta imaginaria. En cada una coloca tipo de fuente, lugar inventado y año. Escribe una pregunta que solo una de ellas pueda responder directamente.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Prepara un pequeño archivo ficticio de un desfile con una foto descrita, una grabación descrita y un programa. Ayúdame a elegir dos según la fecha y la pregunta. Haz una pregunta por vez. Usa ejemplos sin datos personales. Distingue lo que se sabe por una fuente de lo imaginado.",
+    "quiz": {
+      "q": "¿Dónde buscarías la hora anunciada para el inicio de una fiesta?",
+      "options": [
+        "En una grabación de aplausos sin indicación de hora.",
+        "En una foto del traje sin reloj.",
+        "En el programa escrito con los horarios."
+      ],
+      "correct": 2,
+      "explanation": "Un horario indica cuándo estaba previsto empezar. Los aplausos y el traje ofrecen otras pistas."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Necesito reconocer un sonido. ¿Qué elijo entre una foto y un audio? Escribe foto o audio.",
+        "answers": [
+          "audio",
+          "un audio",
+          "el audio"
+        ],
+        "hint": "Busca la fuente que puedes escuchar.",
+        "explanation": "Un audio guarda sonidos del momento de la grabación."
+      },
+      {
+        "type": "choice",
+        "hint": "Lee el año de cada etiqueta.",
+        "q": "Una foto y un audio llevan el mismo nombre de fiesta, pero uno dice 2010 y otro 2020. ¿Cómo conviene usarlos?",
+        "options": [
+          "Como registros de años diferentes.",
+          "Como prueba de que la fiesta duró diez años.",
+          "Como dos partes del mismo instante."
+        ],
+        "correct": 0,
+        "explanation": "Una fiesta puede repetirse en otros años. Las fechas indican momentos diferentes y no una sola celebración continua."
+      }
+    ],
+    "diagram": {
+      "title": "Archivo de una celebración",
+      "items": [
+        {
+          "label": "Foto",
+          "detail": "Colores y personas visibles"
+        },
+        {
+          "label": "Audio",
+          "detail": "Voces e instrumentos"
+        },
+        {
+          "label": "Etiqueta",
+          "detail": "Lugar y fecha del evento"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "Ministerio de Cultura · Museo Nacional de la Cultura Peruana y sus archivos",
+        "url": "https://museos.cultura.pe/museos/museo-nacional-de-la-cultura-peruana"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      }
+    ],
+    "icono": "🎙️",
+    "iconos": [
+      "📷",
+      "🎧",
+      "📂"
+    ]
+  },
+  {
+    "id": "g02psh08",
+    "subject": "Personal Social",
+    "grade": 2,
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Las voces de mi comunidad",
+    "title": "Lo anunciado y lo ocurrido en una noticia local",
+    "intro": "Un aviso escolar imaginario de Piura dice «El jueves abriremos la biblioteca del barrio». Una noticia publicada el sábado cuenta que la lluvia retrasó la apertura hasta el viernes. ¿Qué fecha incluirías en la historia de la biblioteca?",
+    "sections": [
+      {
+        "title": "Leo para qué se escribió cada texto",
+        "text": "Un aviso invita o anuncia con anticipación. Una noticia puede contar lo que ya pasó. Fíjate en palabras como «abriremos» y «abrió» para distinguir una intención de un hecho ocurrido."
+      },
+      {
+        "title": "Separo tres momentos",
+        "text": "La fecha prevista puede cambiar. La fecha del hecho señala cuándo ocurrió y la de publicación indica cuándo apareció el texto que lo cuenta. Pueden ser tres días distintos."
+      }
+    ],
+    "problem": "Un volante anuncia la apertura para el día 10. Una noticia del 13 informa «La biblioteca abrió el 12, dos días después de lo previsto». ¿Qué día abrió y qué representa el día 13?",
+    "steps": [
+      "Anota el día que figuraba en la invitación. El 10 era el plan.",
+      "Localiza la acción pasada «abrió el 12». Esa es la fecha del hecho según la noticia.",
+      "Revisa la fecha impresa en la noticia. Se publicó el día 13, después de la apertura."
+    ],
+    "answer": "La apertura ocurrió el día 12 según la noticia. El día 13 se publicó el informe. El 10 fue la primera fecha anunciada.",
+    "research": "Inventa un aviso de una feria y una noticia corta sobre un cambio de fecha. Subraya el día previsto, encierra el día en que se realizó y señala el de publicación.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Crea un aviso y una noticia ficticia posterior sobre la inauguración de una biblioteca. Pregunta por separado cuándo se pensaba abrir, cuándo se abrió y cuándo apareció la noticia. Haz una pregunta por vez. Usa ejemplos sin datos personales. Distingue lo que se sabe por una fuente de lo imaginado.",
+    "quiz": {
+      "q": "En el relato de Piura, ¿por qué la biblioteca abrió el viernes?",
+      "options": [
+        "El sábado se publicó la noticia.",
+        "La lluvia retrasó la apertura.",
+        "El aviso ya decía viernes."
+      ],
+      "correct": 1,
+      "explanation": "La noticia menciona la lluvia como causa del retraso. La publicación ocurrió después de la apertura."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "La invitación anunciaba el día 6. Un reporte del día 10 indica que la feria se realizó el 8 del mismo mes. ¿Cuántos días después de lo anunciado se hizo la feria?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Compara el 6 con el día en que se realizó.",
+        "explanation": "Del 6 al 8 hay dos días. El 10 es la fecha del reporte."
+      },
+      {
+        "type": "choice",
+        "hint": "Observa si el verbo indica algo sucedido o algo esperado.",
+        "q": "¿Qué frase describe una apertura que ya ocurrió?",
+        "options": [
+          "Esperamos abrir pronto.",
+          "El local abrirá el viernes.",
+          "El local abrió sus puertas ayer."
+        ],
+        "correct": 2,
+        "explanation": "«Abrió» y «ayer» sitúan la apertura en el pasado. Las otras frases anticipan una apertura."
+      }
+    ],
+    "diagram": {
+      "title": "Tres momentos en Piura",
+      "items": [
+        {
+          "label": "Aviso",
+          "detail": "Anunciaba el jueves"
+        },
+        {
+          "label": "Lluvia",
+          "detail": "La apertura pasó al viernes"
+        },
+        {
+          "label": "Noticia",
+          "detail": "Se publicó el sábado"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "Biblioteca Nacional del Perú · Biblioteca Digital",
+        "url": "https://bibliotecadigital.bnp.gob.pe/"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      }
+    ],
+    "icono": "📰",
+    "iconos": [
+      "🗞️",
+      "🌧️",
+      "📕"
+    ]
+  },
+  {
+    "id": "g02psh09",
+    "subject": "Personal Social",
+    "grade": 2,
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Objetos que cuentan historias",
+    "title": "El regalo que inició la colección del Museo Larco",
+    "intro": "La historia del Museo Larco cuenta que en 1923 Rafael Larco Hoyle recibió de su padre un vaso retrato mochica. Fue la primera pieza de su colección. En 1926 fundó el museo. ¿Qué sucedió antes de que el museo existiera?",
+    "sections": [
+      {
+        "title": "Distingo la pieza de la colección",
+        "text": "Una pieza es un objeto. Una colección reúne piezas que se conservan y estudian. El vaso retrato representa un rostro y ya era antiguo cuando lo recibió Rafael. La fecha de un regalo y la de fabricación del vaso indican hechos distintos."
+      },
+      {
+        "title": "Relaciono una historia personal con la comunidad",
+        "text": "Un regalo familiar fue el comienzo de la colección. Después se incorporaron más piezas y se fundó el museo. Hoy el museo permite que otras personas conozcan la colección y su historia."
+      }
+    ],
+    "problem": "Tres tarjetas dicen «1926, fundación del museo», «1923, regalo del vaso» y «1925, llegaron otras piezas». ¿Cómo ordenarlas para contar la historia?",
+    "steps": [
+      "Busca el año más antiguo de las tarjetas, 1923. Coloca allí el regalo.",
+      "Sigue con 1925. La colección creció con otras piezas antes de la fundación.",
+      "Cierra con 1926. En ese año se fundó el museo, cuando ya existía una colección."
+    ],
+    "answer": "El vaso llegó como regalo en 1923. La colección creció en 1925. En 1926 se fundó el Museo Larco. El vaso se hizo mucho antes de estos tres momentos.",
+    "research": "En familia, dibuja tres viñetas con el regalo, el aumento de la colección y la fundación. Revisa la historia de la colección en la fuente del museo para reconocer el rostro del vaso.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Usa los datos documentados del Museo Larco, regalo en 1923, otras piezas en 1925 y fundación en 1926. Pide contar el orden y distinguir cuándo se recibió el vaso de cuándo se fabricó. Haz una pregunta por vez. Usa ejemplos sin datos personales. Distingue lo que se sabe por una fuente de lo imaginado.",
+    "quiz": {
+      "q": "¿Qué indica el año 1923 en la historia del vaso retrato?",
+      "options": [
+        "El momento en que se fundó el museo.",
+        "El momento en que Rafael lo recibió como regalo.",
+        "El año de fabricación del vaso mochica."
+      ],
+      "correct": 1,
+      "explanation": "La historia de la colección fecha el regalo en 1923. La pieza es anterior y el museo se fundó después."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si el regalo fue en 1923 y la fundación del museo en 1926, ¿cuál es la diferencia entre ambos años? Escribe el número.",
+        "answers": [
+          "3"
+        ],
+        "hint": "Desde 1923 cuenta los pasos hasta 1926.",
+        "explanation": "Se avanza a 1924, 1925 y 1926. La diferencia entre los años es tres."
+      },
+      {
+        "type": "choice",
+        "hint": "Revisa la relación entre el regalo y la colección.",
+        "q": "¿Qué afirmación une un hecho familiar y uno de la comunidad?",
+        "options": [
+          "El museo abrió antes de que existiera la colección.",
+          "Un regalo inició una colección que luego se mostró en un museo.",
+          "El padre de Rafael fabricó el vaso en 1923."
+        ],
+        "correct": 1,
+        "explanation": "La primera pieza fue un regalo familiar y luego pasó a formar parte de una colección que otras personas pueden conocer."
+      }
+    ],
+    "diagram": {
+      "title": "Del regalo al museo",
+      "items": [
+        {
+          "label": "1923",
+          "detail": "Regalo de un vaso retrato"
+        },
+        {
+          "label": "1925",
+          "detail": "Llegan más piezas"
+        },
+        {
+          "label": "1926",
+          "detail": "Se funda el museo"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "Museo Larco · Historia de la colección",
+        "url": "https://www.museolarco.org/coleccion/#historiacoleccion"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      }
+    ],
+    "icono": "🏛️",
+    "iconos": [
+      "🎁",
+      "🏺",
+      "🗓️"
+    ]
+  },
+  {
+    "id": "g02psh10",
+    "subject": "Personal Social",
+    "grade": 2,
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Objetos que cuentan historias",
+    "title": "El cuenco de Pachacámac y los recipientes de hoy",
+    "intro": "Las tarjetas del Museo Pachacamac muestran un dibujo de un cuenco por una cara y la foto de la pieza con una explicación por la otra. El cuenco es una vasija abierta. ¿Qué sabemos al mirar su forma y qué añade la explicación?",
+    "sections": [
+      {
+        "title": "La imagen y la ficha",
+        "text": "En la foto se distingue la abertura ancha y se ven figuras en los lados. La ficha explica que el cuenco es de cerámica y servía para guardar alimentos. El texto ayuda a conocer su uso."
+      },
+      {
+        "title": "Comparo una necesidad de dos épocas",
+        "text": "Imagina que hoy guardamos alimentos en un recipiente de metal. Al compararlo con el cuenco del museo encontramos una misma necesidad, conservar la comida, y materiales diferentes. También hay cuencos de cerámica en la actualidad."
+      }
+    ],
+    "problem": "Sofía mira la foto del cuenco antiguo y asegura que contenía maíz todos los días. La tarjeta solo menciona alimentos. ¿Qué puede afirmar con respaldo de la ficha?",
+    "steps": [
+      "Separa el dato escrito, guardar alimentos, de la suposición de Sofía, guardar siempre maíz.",
+      "Revisa si la tarjeta menciona un alimento específico o indica cada cuánto se usaba.",
+      "Cuenta lo que la ficha confirma y deja el contenido exacto como pregunta."
+    ],
+    "answer": "La ficha identifica una vasija de cerámica para guardar alimentos. Con esa información no se sabe si contenía maíz ni si se usaba todos los días.",
+    "research": "Busca con ayuda la tarjeta «Cuenco» en las páginas 6 y 7 del PDF del Museo Pachacamac. Compara el dibujo y la fotografía. Luego dibuja un recipiente actual y señala para qué sirve.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Guía una comparación entre el cuenco de cerámica para guardar alimentos del Museo Pachacamac y un recipiente actual de metal para el mismo uso. Distingue forma visible, material indicado y suposición. Haz una pregunta por vez. Usa ejemplos sin datos personales. Distingue lo que se sabe por una fuente de lo imaginado.",
+    "quiz": {
+      "q": "¿Qué dato aporta directamente el texto de la tarjeta del cuenco?",
+      "options": [
+        "Que una familia lo usaba cada mañana.",
+        "Que se usaba para guardar alimentos.",
+        "Que se utilizaba solo para el maíz."
+      ],
+      "correct": 1,
+      "explanation": "El texto informa para qué servía la vasija. Identificar a sus dueños o nombrar un alimento único exigiría otras pistas."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "El cuenco de cerámica y el recipiente de metal guardan alimentos. ¿En qué se diferencian? Elige material o uso.",
+        "answers": [
+          "material",
+          "el material"
+        ],
+        "hint": "Compara de qué está hecho cada uno.",
+        "explanation": "Cerámica y metal son materiales diferentes. En este ejemplo ambos sirven para guardar alimentos."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa qué se observa sin leer una ficha adicional.",
+        "q": "¿Cuál es una pista visible en una foto del cuenco visto desde arriba?",
+        "options": [
+          "El número de veces que se utilizó.",
+          "El nombre de quien lo hizo.",
+          "La forma de la abertura."
+        ],
+        "correct": 2,
+        "explanation": "La abertura forma parte de la pieza visible. Su autor y la frecuencia de uso requieren más información."
+      }
+    ],
+    "diagram": {
+      "title": "Dos caras de una tarjeta",
+      "items": [
+        {
+          "label": "Dibujo",
+          "detail": "Reconozco una vasija abierta"
+        },
+        {
+          "label": "Foto",
+          "detail": "Observo la pieza y sus figuras"
+        },
+        {
+          "label": "Uso",
+          "detail": "Servía para guardar alimentos"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "Museo Pachacamac · Tarjetas de dos caras, El ABC de las colecciones (PDF, 6 MB)",
+        "url": "https://pachacamac.cultura.pe/sites/default/files/material/archivos/Flashcards%20El%20ABC%20de%20las%20colecciones%20del%20Museo%20Pachacamac.pdf"
+      },
+      {
+        "name": "Museo Pachacamac · Hojas educativas para niñas y niños (PDF, 3 MB)",
+        "url": "https://pachacamac.cultura.pe/sites/default/files/material/archivos/material_educativo_0.pdf"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      }
+    ],
+    "icono": "🥣",
+    "iconos": [
+      "🎨",
+      "📷",
+      "🍲"
+    ]
+  },
+  {
+    "id": "g02psh11",
+    "subject": "Personal Social",
+    "grade": 2,
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Objetos que cuentan historias",
+    "title": "El quipu y otras formas de guardar cuentas",
+    "intro": "En el Atlas del Perú, «Quipu» muestra un dibujo de cuerdas con nudos. En las tarjetas del Museo Pachacamac hay una fotografía de un quipu de algodón. Las dos imágenes nos ayudan a conocer una manera antigua de registrar cantidades.",
+    "sections": [
+      {
+        "title": "Reúno dos clases de imágenes",
+        "text": "Un dibujo puede destacar cómo se unen las cuerdas. La fotografía permite observar el aspecto de una pieza concreta. La ficha del museo explica que sus cuerdas anudadas servían para llevar cuentas."
+      },
+      {
+        "title": "Comparo con un registro actual",
+        "text": "En una biblioteca escolar de hoy se puede escribir en un cuaderno cuántos libros se prestaron. Tanto ese cuaderno como el quipu del ejemplo permiten guardar cantidades. Las formas de hacer el registro son distintas."
+      }
+    ],
+    "problem": "Pilar dice «El dibujo enseña cuerdas, así que ya sé cuántas papas se contaron con ese quipu». ¿Qué información falta?",
+    "steps": [
+      "Observa que una imagen permite reconocer cuerdas y nudos.",
+      "Lee qué confirma la tarjeta del museo. Se utilizó para llevar cuentas.",
+      "Busca si indica qué se contó y qué valor tiene cada señal. Sin esos datos no se puede nombrar el producto ni la cantidad."
+    ],
+    "answer": "Sabemos que el quipu del museo servía para llevar cuentas. La información presentada no permite afirmar que fueran papas ni decir cuántas había.",
+    "research": "Busca «Quipu» en el Atlas del Perú y la foto de la página 35 de las tarjetas del Museo Pachacamac. Dibuja una diferencia entre las dos imágenes. Añade una pregunta que quede abierta.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Compara una ilustración de un quipu con la descripción del Museo Pachacamac de cuerdas de algodón anudadas para llevar cuentas. Ayúdame a reconocer qué se observa y qué no se puede calcular. Haz una pregunta por vez. Usa ejemplos sin datos personales. Distingue lo que se sabe por una fuente de lo imaginado.",
+    "quiz": {
+      "q": "¿Qué tienen en común un quipu usado para contar y una lista de cantidades en el cuaderno?",
+      "options": [
+        "Ambos se leen contando cada nudo como uno.",
+        "Permiten volver a consultar cantidades.",
+        "Los dos necesitan hojas y lápiz."
+      ],
+      "correct": 1,
+      "explanation": "El fin compartido es conservar información sobre cantidades. Los materiales y la manera de anotarlas son diferentes."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Cómo se llama el registro andino de cuerdas anudadas que estudiaste? Escribe su nombre.",
+        "answers": [
+          "quipu",
+          "khipu",
+          "kipu",
+          "quipo"
+        ],
+        "hint": "Empieza por el sonido «qui».",
+        "explanation": "El quipu es un registro hecho con cuerdas. También se encuentra escrito khipu."
+      },
+      {
+        "type": "choice",
+        "hint": "Identifica qué imagen corresponde al objeto que conserva el museo.",
+        "q": "¿Qué fuente conviene usar para ver el aspecto de la pieza específica del Museo Pachacamac?",
+        "options": [
+          "Un dibujo libre de cuerdas hecho en clase.",
+          "La lista de préstamos de la biblioteca.",
+          "La fotografía que acompaña la ficha de esa pieza."
+        ],
+        "correct": 2,
+        "explanation": "La foto documenta esa pieza. El dibujo de clase puede ayudar a explicar una idea sin reproducir los detalles del objeto."
+      }
+    ],
+    "diagram": {
+      "title": "Dos fuentes sobre el quipu",
+      "items": [
+        {
+          "label": "Atlas",
+          "detail": "Una ilustración de las cuerdas"
+        },
+        {
+          "label": "Museo",
+          "detail": "Foto de una pieza con nudos"
+        },
+        {
+          "label": "Comparación",
+          "detail": "Otra manera de guardar cuentas"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "Ministerio de Cultura · El ABC de las colecciones del Museo Pachacamac (2023, PDF, pág. digital 29, 7 MB)",
+        "url": "https://pachacamac.cultura.pe/sites/default/files/material/archivos/Catalogo%20Flashcards%20Pachacamac_0.pdf#page=29"
+      },
+      {
+        "name": "Museo Pachacamac · Tarjetas de dos caras, El ABC de las colecciones (PDF, 6 MB)",
+        "url": "https://pachacamac.cultura.pe/sites/default/files/material/archivos/Flashcards%20El%20ABC%20de%20las%20colecciones%20del%20Museo%20Pachacamac.pdf"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      }
+    ],
+    "icono": "🧶",
+    "iconos": [
+      "🖼️",
+      "🪢",
+      "📒"
+    ]
+  },
+  {
+    "id": "g02psh12",
+    "subject": "Personal Social",
+    "grade": 2,
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Objetos que cuentan historias",
+    "title": "Pachacámac, un lugar con muchas épocas",
+    "intro": "El Santuario de Pachacámac está en el valle de Lurín, en Lima. Hace mucho tiempo llegaban personas de diferentes lugares para visitar este centro sagrado. Hoy un museo ayuda a conocer su historia. ¿Cómo sabemos que el lugar cambió a lo largo de varias generaciones?",
+    "sections": [
+      {
+        "title": "Un lugar puede cambiar muchas veces",
+        "text": "El museo ordena la historia del santuario en una línea de tiempo. Ya había actividad allí antes de la llegada de los incas. Más adelante los incas levantaron nuevos edificios, entre ellos el Templo del Sol."
+      },
+      {
+        "title": "Distingo una vista actual de la historia completa",
+        "text": "Una fotografía actual permite ver cómo se conserva parte del conjunto. Para saber qué edificio es anterior a otro necesitamos consultar estudios del lugar, una línea de tiempo o la explicación del museo."
+      }
+    ],
+    "problem": "Un estudiante mira la foto del santuario y dice «Todo se construyó el mismo día porque se ve junto». ¿Qué pistas del museo permiten revisar su idea?",
+    "steps": [
+      "Localiza en la historia del museo las visitas de personas al santuario antes de la llegada de los incas.",
+      "Identifica una obra posterior, el Templo del Sol construido por los incas.",
+      "Compara los momentos. Las construcciones pueden estar cerca y tener edades distintas."
+    ],
+    "answer": "El santuario ya recibía visitantes antes de que los incas construyeran el Templo del Sol. La cercanía de dos obras no significa que se hicieron al mismo tiempo.",
+    "research": "Busca «Santuario de Pachacámac» en el Atlas del Perú. Describe un detalle del lugar y, con ayuda, consulta la línea de tiempo del museo. Explica algo sobre el pasado que la foto sola no permite saber.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Describe el santuario de Pachacámac, sus antiguos visitantes y la construcción posterior del Templo del Sol por los incas. Ayúdame a ordenar esos hechos sin exigir fechas ni memorizar periodos. Haz una pregunta por vez. Usa ejemplos sin datos personales. Distingue lo que se sabe por una fuente de lo imaginado.",
+    "quiz": {
+      "q": "¿Qué dato indica que había una historia anterior a la construcción inca del Templo del Sol?",
+      "options": [
+        "El museo ofrece hojas para dibujar.",
+        "Hoy se pueden ver fotografías del sitio.",
+        "Personas de distintos lugares ya visitaban el santuario."
+      ],
+      "correct": 2,
+      "explanation": "Las visitas anteriores a la obra inca muestran que el lugar ya era importante. Los recursos actuales explican su historia."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Quiénes levantaron el Templo del Sol de Pachacámac según la historia del museo? Elige incas o visitantes actuales.",
+        "answers": [
+          "incas",
+          "los incas"
+        ],
+        "hint": "Piensa en los constructores de la obra antigua.",
+        "explanation": "El templo se vincula con la etapa inca del santuario. Quienes lo visitan hoy observan una construcción anterior."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca una fuente organizada desde lo más antiguo hasta lo reciente.",
+        "q": "¿Qué recurso ayuda mejor a ordenar los distintos momentos de un sitio histórico?",
+        "options": [
+          "Un mapa que solo señala dónde queda el lugar.",
+          "Una línea de tiempo preparada por el museo.",
+          "Una foto actual sin información de fechas."
+        ],
+        "correct": 1,
+        "explanation": "La línea de tiempo relaciona cada hecho con su momento. El mapa sirve sobre todo para situar el lugar."
+      }
+    ],
+    "diagram": {
+      "title": "Un sitio con historia",
+      "items": [
+        {
+          "label": "Visitantes",
+          "detail": "Llegaban al antiguo santuario"
+        },
+        {
+          "label": "Obra posterior",
+          "detail": "Se levantó el Templo del Sol"
+        },
+        {
+          "label": "Museo",
+          "detail": "Investiga y explica el pasado"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "Museo Pachacamac · Historia del santuario arqueológico",
+        "url": "https://pachacamac.cultura.pe/bienvenidos-al-santuario-arqueologico-de-pachacamac"
+      },
+      {
+        "name": "Museo Pachacamac · Hojas educativas para niñas y niños (PDF, 3 MB)",
+        "url": "https://pachacamac.cultura.pe/sites/default/files/material/archivos/material_educativo_0.pdf"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      }
+    ],
+    "icono": "🏛️",
+    "iconos": [
+      "👣",
+      "🧱",
+      "🔎"
+    ]
+  },
+  {
+    "id": "g02psh13",
+    "subject": "Personal Social",
+    "grade": 2,
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Fiestas y relatos del Perú",
+    "title": "La danza de las tijeras en dos generaciones",
+    "intro": "La danza de las tijeras forma parte de las tradiciones de distintas comunidades quechuas de los Andes. En ella se combinan danza, música y desafíos de habilidad. ¿Cómo investigar si una comunidad mantiene la tradición?",
+    "sections": [
+      {
+        "title": "Escucho relatos de dos momentos",
+        "text": "En una historia imaginaria, una abuela cuenta que cuando era pequeña veía a los danzantes en la fiesta local. Su nieta cuenta que los vio este año en esa misma fiesta. Sus palabras permiten comparar dos momentos."
+      },
+      {
+        "title": "Señalo qué cambió y qué falta averiguar",
+        "text": "La abuela recuerda que se reunían en un patio. La nieta vio la presentación en un campo deportivo. Las dos recuerdan danza y música. Preguntaríamos a quienes organizaron la fiesta por qué eligieron otro lugar."
+      }
+    ],
+    "problem": "Un compañero afirma que el patio se quedó pequeño. Los relatos solo mencionan que antes usaban el patio y ahora el campo deportivo. ¿Qué sabemos y qué queda como pregunta?",
+    "steps": [
+      "Busca la información que aparece en cada recuerdo. Son dos lugares para una fiesta de la misma comunidad.",
+      "Compara las presentaciones. En ambas hubo danza y música, aunque en espacios distintos.",
+      "Revisa si alguien explicó la razón del cambio. Que faltara espacio es una posibilidad por comprobar."
+    ],
+    "answer": "Los testimonios indican un cambio de lugar y una tradición que las dos generaciones vieron. Para saber el motivo habría que consultar a los organizadores.",
+    "research": "Busca «Danza de las tijeras» en el Atlas del Perú. Describe una parte del traje que se vea. Formula una pregunta sobre la historia de la fiesta que harías a una persona de la comunidad.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Construye dos testimonios ficticios sobre celebraciones de una misma comunidad andina en dos épocas. Incluye la danza de las tijeras. Pide distinguir un cambio, algo que continuó y un motivo todavía desconocido. Haz una pregunta por vez. Usa ejemplos sin datos personales. Distingue lo que se sabe por una fuente de lo imaginado.",
+    "quiz": {
+      "q": "¿Qué tienen en común los recuerdos de la abuela y la nieta del ejemplo?",
+      "options": [
+        "Las dos vieron danza acompañada de música.",
+        "Las dos asistieron al mismo patio.",
+        "Las dos explicaron por qué se cambió de sitio."
+      ],
+      "correct": 0,
+      "explanation": "La música y la danza aparecen en ambos relatos. Cada una menciona un lugar distinto y falta conocer el motivo."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "En el ejemplo, la fiesta pasó de un patio a un campo deportivo. ¿El lugar muestra cambio o permanencia?",
+        "answers": [
+          "cambio",
+          "un cambio"
+        ],
+        "hint": "Compara los dos espacios mencionados.",
+        "explanation": "El lugar es distinto en los dos recuerdos. La danza es lo que se mantiene."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa qué queda registrado en una imagen fija.",
+        "q": "Una foto de una presentación actual permite conocer directamente…",
+        "options": [
+          "la razón de todos los cambios de la fiesta.",
+          "un detalle visible del traje.",
+          "cómo sonaba la música de años anteriores."
+        ],
+        "correct": 1,
+        "explanation": "La foto permite describir lo visible en ese momento. El sonido y las decisiones de otros años requieren otras fuentes."
+      }
+    ],
+    "diagram": {
+      "title": "La fiesta en dos recuerdos",
+      "items": [
+        {
+          "label": "Abuela",
+          "detail": "Vio la danza en el patio"
+        },
+        {
+          "label": "Nieta",
+          "detail": "La vio en el campo deportivo"
+        },
+        {
+          "label": "Pregunta",
+          "detail": "¿Por qué cambió el lugar?"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "Ministerio de Cultura · Pueblos quechuas, danzas y saberes",
+        "url": "https://bdpi.cultura.gob.pe/pueblos/quechuas"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      }
+    ],
+    "icono": "🎻",
+    "iconos": [
+      "👀",
+      "🎶",
+      "💬"
+    ]
+  },
+  {
+    "id": "g02psh14",
+    "subject": "Personal Social",
+    "grade": 2,
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Fiestas y relatos del Perú",
+    "title": "Inti Raymi en Cusco, la fiesta y su representación",
+    "intro": "El 24 de junio se representa en Cusco el Inti Raymi o Fiesta del Sol. Esta puesta en escena recuerda una celebración de época inca. ¿Una foto de la representación de hoy muestra directamente a las personas que vivieron en aquel tiempo?",
+    "sections": [
+      {
+        "title": "Reconozco dos tiempos",
+        "text": "La historia que se representa pertenece al pasado. Las personas que representan esa historia participan en una celebración actual. Las crónicas, textos que cuentan hechos del pasado, son otra pista para conocer la fiesta antigua."
+      },
+      {
+        "title": "Leo el recorrido de la celebración",
+        "text": "La empresa municipal de festejos del Cusco presenta tres escenarios para la representación, el Qorikancha, la Plaza de Armas y Saqsaywaman. El programa indica dónde se representa hoy la fiesta. Una crónica antigua aporta información de otros tiempos."
+      }
+    ],
+    "problem": "En un mural hay una foto reciente del Inti Raymi y un cartel que dice «Foto tomada en tiempos de los incas». ¿Cómo corregirías la descripción?",
+    "steps": [
+      "Distingue lo que muestra la foto, una persona actual que representa a un personaje del pasado.",
+      "Indica la ciudad y el nombre de la celebración sin inventar el año de la fotografía.",
+      "Explica que la escena recuerda una fiesta antigua y que la foto registra una representación reciente."
+    ],
+    "answer": "Una descripción precisa sería «Representación reciente del Inti Raymi en Cusco. La escena recuerda la antigua Fiesta del Sol».",
+    "research": "Abre «Inti Raymi» en el Atlas del Perú. Separa en dos columnas los detalles que observas en la imagen y los datos que conoces gracias al texto que la acompaña.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Ayuda a comparar una foto reciente de la representación del Inti Raymi con una crónica del pasado. Pide una descripción que distinga la época representada del momento en que se tomó la foto. Haz una pregunta por vez. Usa ejemplos sin datos personales. Distingue lo que se sabe por una fuente de lo imaginado.",
+    "quiz": {
+      "q": "¿Cuál es una buena fuente para revisar el recorrido actual del Inti Raymi?",
+      "options": [
+        "El programa de sus organizadores del Cusco.",
+        "Una historia que imagina un recorrido distinto.",
+        "Un dibujo de un solo personaje sin nombre del lugar."
+      ],
+      "correct": 0,
+      "explanation": "El programa de los organizadores indica los escenarios previstos para la representación actual."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un recorrido incluye el Qorikancha, la Plaza de Armas y Saqsaywaman. ¿Cuántos escenarios diferentes menciona?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Cuenta cada lugar nombrado una vez.",
+        "explanation": "El templo, la plaza y el sitio de Saqsaywaman son los tres escenarios mencionados."
+      },
+      {
+        "type": "choice",
+        "hint": "Compara el tiempo de la foto con el de la afirmación.",
+        "q": "¿Cuál de estas ideas necesitaría más pruebas que una foto reciente del Inti Raymi?",
+        "options": [
+          "Que en la foto se distinguen los colores de los trajes.",
+          "Que hoy se representa a personajes de otra época.",
+          "Que todos los trajes eran idénticos en época inca."
+        ],
+        "correct": 2,
+        "explanation": "Una foto de hoy muestra trajes de una representación actual. Para comparar con una época antigua se consultan otras fuentes."
+      }
+    ],
+    "diagram": {
+      "title": "Una fiesta, dos tiempos",
+      "items": [
+        {
+          "label": "Crónica",
+          "detail": "Relata una fiesta del pasado"
+        },
+        {
+          "label": "Representación",
+          "detail": "La evocan en el Cusco de hoy"
+        },
+        {
+          "label": "Foto",
+          "detail": "Registra la escena actual"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "EMUFEC Cusco · Inti Raymi y sus escenarios",
+        "url": "https://www.emufec.gob.pe/inti-raymi"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      }
+    ],
+    "icono": "☀️",
+    "iconos": [
+      "📜",
+      "🎭",
+      "📷"
+    ]
+  },
+  {
+    "id": "g02psh15",
+    "subject": "Personal Social",
+    "grade": 2,
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Fiestas y relatos del Perú",
+    "title": "El Inca Garcilaso de la Vega y los relatos familiares",
+    "intro": "El Inca Garcilaso de la Vega nació en Cusco y aprendió quechua en su familia. Escuchó relatos de sus parientes sobre el pasado andino. Años después escribió sobre la historia de los incas. ¿Cómo llega un recuerdo de una generación a otra?",
+    "sections": [
+      {
+        "title": "De la conversación a la escritura",
+        "text": "Un recuerdo puede pasar de una persona a otra al conversar. Al escribir, una persona elige y organiza lo que contará. En un mismo libro puede reunir recuerdos escuchados, experiencias propias y lecturas."
+      },
+      {
+        "title": "La fecha de un libro",
+        "text": "En 1609 se publicó la primera parte de los Comentarios reales. Publicar significa poner una obra al alcance de sus lectores. El año del libro y las épocas de los hechos que relata pueden ser muy distintos."
+      }
+    ],
+    "problem": "Una niña comenta «Si los Comentarios reales aparecieron en 1609, todo lo que cuentan pasó en 1609». ¿Qué pista permite revisar su idea?",
+    "steps": [
+      "Recuerda que Garcilaso escuchó relatos familiares sobre tiempos anteriores.",
+      "Distingue cuándo ocurrió lo narrado de cuándo el autor lo escribió y lo publicó.",
+      "Usa la fecha para señalar la publicación de la primera parte. Los hechos más antiguos necesitan su propia ubicación en el tiempo."
+    ],
+    "answer": "1609 es el año de publicación de la primera parte del libro. En sus páginas también se cuentan historias de épocas anteriores.",
+    "research": "En el Atlas del Perú busca «Inca Garcilaso de la Vega». Lee con una persona adulta la nota sobre su retrato. Explica si esa imagen se hizo durante la vida del autor o después y qué pista usaste.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Explica en palabras sencillas cómo el Inca Garcilaso de la Vega reunió relatos familiares y lecturas. Ayúdame a ubicar primero lo contado, luego la escritura y después la publicación, sin inventar frases del autor. Haz una pregunta por vez. Usa ejemplos sin datos personales. Distingue lo que se sabe por una fuente de lo imaginado.",
+    "quiz": {
+      "q": "¿Qué ejemplo muestra que un relato oral pasó a una fuente escrita?",
+      "options": [
+        "Una persona escuchó un recuerdo familiar y lo anotó en un cuaderno.",
+        "Una persona leyó en voz alta un cuento impreso.",
+        "Dos personas conversaron sin escribir lo que dijeron."
+      ],
+      "correct": 0,
+      "explanation": "El relato fue escuchado y después quedó registrado con palabras escritas. Leer en voz alta recorre el camino contrario."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué lengua andina aprendió el Inca Garcilaso en su familia? Escribe el nombre de la lengua.",
+        "answers": [
+          "quechua",
+          "el quechua",
+          "runa simi",
+          "runasimi"
+        ],
+        "hint": "Es una lengua originaria hablada en Cusco y otras regiones.",
+        "explanation": "El quechua fue la lengua materna del Inca Garcilaso y le permitió conversar con su familia materna."
+      },
+      {
+        "type": "choice",
+        "hint": "Busca la fecha de lo narrado.",
+        "q": "Un libro de 2020 cuenta una fiesta ocurrida en 1990. ¿Qué año pondrías en la línea de tiempo de la fiesta?",
+        "options": [
+          "1990.",
+          "2020.",
+          "El año en que yo leí el libro."
+        ],
+        "correct": 0,
+        "explanation": "La fiesta ocurrió en 1990. El libro que la cuenta apareció más tarde."
+      }
+    ],
+    "diagram": {
+      "title": "Un recuerdo llega a los lectores",
+      "items": [
+        {
+          "label": "Familia",
+          "detail": "Cuenta historias del pasado"
+        },
+        {
+          "label": "Escritor",
+          "detail": "Ordena recuerdos y lecturas"
+        },
+        {
+          "label": "Libro",
+          "detail": "Primera parte publicada en 1609"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "Biblioteca Virtual Miguel de Cervantes y BNP · Biografía del Inca Garcilaso",
+        "url": "https://www.cervantesvirtual.com/portales/inca_garcilaso_de_la_vega/autor_apunte/"
+      },
+      {
+        "name": "Biblioteca Virtual Miguel de Cervantes · Cronología del Inca Garcilaso",
+        "url": "https://www.cervantesvirtual.com/portales/inca_garcilaso_de_la_vega/autor_cronologia/"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      }
+    ],
+    "icono": "📚",
+    "iconos": [
+      "👂",
+      "🖋️",
+      "📖"
+    ]
+  },
+  {
+    "id": "g02psh16",
+    "subject": "Personal Social",
+    "grade": 2,
+    "competency": "Construye interpretaciones históricas",
+    "unit": "Fiestas y relatos del Perú",
+    "title": "Ricardo Palma y la reapertura de la Biblioteca Nacional",
+    "intro": "En sus relatos, Ricardo Palma combinó historias del pasado con su imaginación. Palma también dirigió la Biblioteca Nacional del Perú. Para conocer su trabajo allí podemos consultar una biografía, el relato investigado de la vida de una persona.",
+    "sections": [
+      {
+        "title": "De escritor a director",
+        "text": "Palma, autor de las Tradiciones peruanas, también ayudó a recuperar libros. La biblioteca había perdido muchos libros durante la guerra. Cuando Palma asumió su dirección en 1883, pidió a personas e instituciones que donaran libros. Donar es entregar algo voluntariamente para ayudar."
+      },
+      {
+        "title": "Un resultado para la comunidad",
+        "text": "Las donaciones ayudaron a reunir libros para los lectores. La Biblioteca Nacional volvió a abrir el 28 de julio de 1884. La cronología de Palma, una lista de hechos ordenados por fecha, permite situar estos momentos."
+      }
+    ],
+    "problem": "Un mural escolar dice «Primero abrió de nuevo la biblioteca. Después Palma pidió libros para poder reabrirla». ¿Cómo ordenarías la historia para mostrar qué ayudó a la reapertura?",
+    "steps": [
+      "Empieza por el problema. Se habían perdido muchos libros de la biblioteca.",
+      "Sigue con la acción que ayudó a resolverlo. Palma pidió donaciones y se reunieron ejemplares.",
+      "Termina con el resultado. En 1884 la biblioteca volvió a recibir lectores."
+    ],
+    "answer": "La pérdida de libros motivó la búsqueda de donaciones. Los libros reunidos ayudaron a que la biblioteca volviera a abrir en 1884.",
+    "research": "Busca «Ricardo Palma» en el Atlas del Perú. Anota una actividad de Palma como escritor y otra como director de la biblioteca. Dibuja qué cambió para quienes querían leer.",
+    "prompt": "Guía a una familia con un estudiante de 2.º de primaria en el Perú. Cuenta con sencillez cómo las donaciones solicitadas por Ricardo Palma ayudaron a reabrir la Biblioteca Nacional del Perú en 1884. Pide identificar el problema, la acción y una consecuencia. Distingue su biografía de sus relatos literarios. Haz una pregunta por vez. Usa ejemplos sin datos personales. Distingue lo que se sabe por una fuente de lo imaginado.",
+    "quiz": {
+      "q": "¿Qué fuente serviría mejor para confirmar el año en que Palma asumió la dirección de la biblioteca?",
+      "options": [
+        "Una cronología investigada de su vida.",
+        "Una fotografía actual de una sala sin fecha histórica.",
+        "Un cuento inventado en clase sobre un bibliotecario."
+      ],
+      "correct": 0,
+      "explanation": "La cronología reúne acontecimientos de la vida de Palma con sus fechas. Una escena inventada o una foto actual no confirma ese nombramiento."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Una familia entrega voluntariamente libros para que se queden en la biblioteca. ¿Es una donación o un préstamo?",
+        "answers": [
+          "donación",
+          "una donación",
+          "la donación"
+        ],
+        "hint": "En un préstamo se espera la devolución.",
+        "explanation": "En la donación los libros pasan a la biblioteca para quedarse. En un préstamo se devuelven."
+      },
+      {
+        "type": "choice",
+        "hint": "Piensa qué puede hacer una persona cuando una biblioteca vuelve a abrir.",
+        "q": "¿Qué consecuencia de la reapertura alcanzó a la comunidad?",
+        "options": [
+          "Las donaciones dejaron de ser necesarias para siempre.",
+          "Los lectores pudieron volver a consultar los libros reunidos.",
+          "Palma comenzó a dirigir la biblioteca después de la reapertura."
+        ],
+        "correct": 1,
+        "explanation": "La reapertura permitió recibir de nuevo a lectores. Palma ya era director y el relato no asegura qué necesidades habría después."
+      }
+    ],
+    "diagram": {
+      "title": "La biblioteca reúne libros",
+      "items": [
+        {
+          "label": "Palma",
+          "detail": "Pide apoyo para la biblioteca"
+        },
+        {
+          "label": "Donaciones",
+          "detail": "Llegan ejemplares para los lectores"
+        },
+        {
+          "label": "1884",
+          "detail": "La biblioteca vuelve a abrir"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional, competencia 17 (PDF)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=111"
+      },
+      {
+        "name": "Oswaldo Holguín, PUCP · Biografía de Ricardo Palma",
+        "url": "https://www.cervantesvirtual.com/portales/ricardo_palma/apunte_biobibliografico/"
+      },
+      {
+        "name": "Oswaldo Holguín, PUCP · Cronología de Ricardo Palma",
+        "url": "https://www.cervantesvirtual.com/portales/ricardo_palma/autor_cronologia/"
+      },
+      {
+        "name": "Biblioteca Nacional del Perú · Biblioteca Digital",
+        "url": "https://bibliotecadigital.bnp.gob.pe/"
+      },
+      {
+        "name": "MINEDU · Desempeños de 2.º de primaria (PDF, página digital 94, 124 MB)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=94"
+      }
+    ],
+    "icono": "📖",
+    "iconos": [
+      "🖋️",
+      "📦",
+      "🏛️"
+    ]
+  }
+]

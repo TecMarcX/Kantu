@@ -1,0 +1,41 @@
+.chasqui{max-width:550px;margin-inline:auto}
+.ch-titulo,.ch-titulo span,.ch-pista,.ch-secuencia,.ch-flechas,.ch-mandos,.ch-programa,.ch-accion,.ch-flechas button,.ch-bloque{display:flex;align-items:center;gap:7px}
+.ch-titulo{justify-content:space-between;flex-wrap:wrap;line-height:1.3;color:var(--muted);font-size:.9rem;font-weight:650}
+.ch-titulo b{font-size:1.14rem;letter-spacing:-.025em;color:var(--ink)}
+.ch-pista{color:var(--accent);background:var(--soft);border-radius:16px;min-height:42px;padding:6px 12px;font-weight:750}
+.ch-objetivo{margin:8px 0 13px;line-height:1.4;font-size:1rem;font-weight:550}
+.ch-cuadro{max-width:406px;margin:0 auto;background:#abcbaa;border-radius:22px;border-bottom:5px solid #80a99c;padding:7px;box-shadow:inset 0 0 0 1px #97c3af}
+.ch-tablero{position:relative;display:grid;grid-template-columns:repeat(var(--columnas),1fr);border-radius:16px;overflow:hidden}
+.ch-celda{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#eef4da;border:1.7px solid #abcdad;border-radius:9px}
+.ch-celda::before{display:block;content:"";padding-top:93%}
+.ch-celda>svg{position:absolute;width:94%;height:96%;left:3%;bottom:2%}
+.ch-celda.roca{background:#c7e4c0}
+.ch-celda.final{background:#ffe0a4}
+.ch-celda.paso{background:#d1ead3}
+.ch-celda.paso:not(.final)::after{position:absolute;content:"";width:24%;height:24%;border-radius:45%;background:#339280}
+.ch-llama{position:absolute;width:calc(100% / var(--columnas));height:calc(100% / var(--filas));display:flex;justify-content:center;align-items:center;pointer-events:none;filter:drop-shadow(0 2px 1px #39452934)}
+.ch-llama svg{width:100%;height:100%}
+.ch-llama b{position:absolute;bottom:0;right:0;background:#095b4d;color:#fff;border:1px solid white;border-radius:50%;width:1.3em;height:1.3em;font-size:.85rem;line-height:1.15em;text-align:center}
+.ch-secuencia{justify-content:flex-end;gap:2px;margin-top:8px}
+.ch-secuencia b{margin-right:auto}
+.ch-accion{justify-content:center;color:var(--accent);background:none;width:44px;height:42px}
+.ch-programa{min-height:54px;border:1px solid var(--mid);padding:6px;border-radius:15px;flex-wrap:wrap;gap:4px}
+.ch-programa small{padding:4px 6px;font-weight:550;font-size:.9rem;line-height:1.4;color:var(--muted)}
+.ch-bloque{justify-content:center;padding:6px;gap:2px;font-size:.9rem;font-weight:800;background:var(--shade);min-width:40px;min-height:40px;border-radius:10px;color:var(--ink)}
+.ch-bloque.actual{background:var(--accent);color:var(--accent-text)}
+.ch-bloque.problema{background:var(--bad-bg);color:var(--bad);outline:2px solid var(--bad)}
+.chasqui .ch-bloque:disabled{opacity:1}
+.ch-flechas{margin:10px 0 14px}
+.ch-flechas button{border-radius:14px;background:var(--soft);color:var(--accent);height:50px;flex:1;justify-content:center;gap:0;font-size:1rem;font-weight:750}
+.ch-flechas .repeticiones{flex:1.36;background:#ffedc5;color:#7b4a0b;gap:4px}
+.ch-flechas button:active,.ch-bloque:active{transform:scale(.96)}
+.ch-accion:disabled,.ch-flechas button:disabled,.ch-mandos button:disabled,.ch-pista:disabled{opacity:.4}
+.ch-mandos{display:grid;grid-template-columns:1fr 1.38fr}
+.ch-mandos button{min-height:49px}
+.ch-aviso{border-radius:14px;background:var(--soft);padding:10px 12px;margin:11px 0;color:var(--accent);font-size:.95rem;line-height:1.46;font-weight:650}
+.ch-aviso.fallo{background:#fff1cf;color:#72440a}
+.ch-aviso.ok{color:var(--ok);background:var(--good-bg)}
+.ch-balance,.ch-ayuda p{color:var(--muted);font-size:.95rem;line-height:1.48;margin:10px 0}
+.ch-ayuda{margin:18px 0}
+@media(max-width:349px){.ch-flechas{gap:4px}.ch-flechas button{padding:0;min-width:38px}.ch-mandos button{padding-inline:6px}.ch-cuadro{border-width:3px}}
+@media(max-height:730px){.ch-cuadro{max-width:310px}.ch-objetivo{font-size:.93rem;margin:6px 0 9px}}

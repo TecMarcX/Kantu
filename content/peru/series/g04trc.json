@@ -1,0 +1,2210 @@
+[
+ {
+  "id": "g04trc01",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Indago en distintos medios",
+  "title": "De muchos resultados a una pista local",
+  "intro": "Una búsqueda se puede ajustar. Si salen cientos de resultados, agrega una pista que los distinga. Si la lista queda vacía, retira algún detalle o prueba otra expresión.",
+  "sections": [
+   {
+    "title": "De general a preciso",
+    "text": "Con el docente ensayamos «tortugas». Aparecen temas del mar y del río. Nos interesa una noticia sobre crías en Loreto. Buscamos «taricayas Loreto 2025» y comprobamos quién informa."
+   },
+   {
+    "title": "Si la búsqueda se cierra demasiado",
+    "text": "Un título puede decir «repoblamiento» aunque busquemos la liberación de crías. Conservamos el animal y la región, cambiamos la acción y revisamos el texto de la noticia del SERNANP."
+   }
+  ],
+  "problem": "El buscador del aula no encuentra la frase «tortuguitas que llegaron al río en una tarde de fiesta». ¿Cómo reiniciamos la búsqueda?",
+  "steps": [
+   "Reconocemos las pistas seguras, la especie y el lugar.",
+   "Quitamos detalles que quizá el título omita.",
+   "Probamos con el año si aparecen noticias de distintas campañas."
+  ],
+  "answer": "Empezamos con «taricayas Loreto» y luego «taricayas Loreto 2025». En la noticia buscamos el dato sobre las crías.",
+  "quiz": {
+   "q": "«Aves» da noticias de muchos sitios. Se investiga el cóndor en Arequipa. ¿Cuál sería una búsqueda más precisa?",
+   "options": [
+    "Aves y animales",
+    "Noticias del Perú",
+    "Cóndor Arequipa"
+   ],
+   "correct": 2,
+   "explanation": "La especie y el lugar juntos acotan la lista a lo que se investiga."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Si «taricayas Loreto» da noticias de varios años y buscamos la campaña de 2025, ¿qué número agregamos?",
+    "answers": [
+     "2025"
+    ],
+    "explanation": "El año separa esa campaña de las anteriores.",
+    "hint": "Busca un dato de tiempo."
+   },
+   {
+    "q": "Una frase de doce palabras no encuentra títulos en un catálogo. ¿Cómo puedes obtener más candidatos sobre la misma planta?",
+    "options": [
+     "Conservar el nombre de la planta y retirar detalles.",
+     "Repetir la frase con más adjetivos.",
+     "Añadir la hora a la frase completa."
+    ],
+    "correct": 0,
+    "explanation": "Reducir detalles deja aparecer títulos que usan otras palabras para la misma planta.",
+    "type": "choice",
+    "hint": "Piensa qué palabra identifica el tema."
+   }
+  ],
+  "research": "Inventa tres títulos sobre animales del Perú y busca en ellos dos palabras. Cambia una palabra y cuenta qué títulos siguen en tu lista.",
+  "diagram": {
+   "title": "Búsquedas sucesivas",
+   "items": [
+    {
+     "label": "Especie",
+     "detail": "Taricaya."
+    },
+    {
+     "label": "Lugar",
+     "detail": "Loreto."
+    },
+    {
+     "label": "Campaña",
+     "detail": "El año 2025."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "SERNANP · Recuperación de taricayas en Loreto (2025)",
+    "url": "https://www.gob.pe/institucion/sernanp/noticias/1292839-loreto-areas-naturales-protegidas-logran-autosostenibilidad-en-repoblamiento-de-taricayas-tras-10-anos-en-sierra-del-divisor"
+   },
+   {
+    "name": "MINEDU · Biblioteca Escolar Digital",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Simula un pequeño buscador de noticias de fauna peruana. Haz que el primer intento devuelva demasiados títulos y otro ninguno. Pide una mejora para cada intento. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "🐢",
+   "📍",
+   "📅"
+  ]
+ },
+ {
+  "id": "g04trc02",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Indago en distintos medios",
+  "title": "Un titular aproximado y un recuento preciso",
+  "intro": "Un titular o una línea de resumen puede dar una cantidad aproximada. En la versión completa de la noticia conviene buscar la cifra exacta y qué se contó.",
+  "sections": [
+   {
+    "title": "Dos formas de contar lo ocurrido",
+    "text": "En 2025, el SERNANP informó de la liberación de cerca de 500 taricayas en Loreto. El texto detalla 488 crías. «Cerca de» avisa que la cantidad está redondeada."
+   },
+   {
+    "title": "Compruebo las partes",
+    "text": "La nota menciona 323 nacimientos en Monte Sinaí y 165 en Contamana. Son dos grupos de la misma campaña. Juntos forman el total de 488. Sumarlos otra vez a ese total contaría cada cría dos veces."
+   }
+  ],
+  "problem": "¿Qué cifra debe ir en una tabla que pide el número exacto de crías de esa campaña?",
+  "steps": [
+   "Distinguimos la frase aproximada del recuento.",
+   "Comprobamos que 323 + 165 = 488.",
+   "Anotamos la unidad, el lugar, el año y la fuente."
+  ],
+  "answer": "La fila dirá «Loreto, 2025, 488 crías de taricaya, SERNANP». La frase «cerca de 500» sirve en un resumen.",
+  "quiz": {
+   "q": "El titular dice «casi 80 cuentos» y el texto confirma 78. ¿Qué va en la columna de cantidades exactas?",
+   "options": [
+    "78 cuentos",
+    "158 cuentos",
+    "80 cuentos"
+   ],
+   "correct": 0,
+   "explanation": "«Casi» anuncia una aproximación. El cuerpo de la nota ofrece la cantidad precisa."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "El boletín informa que 21 y 36 libros de dos cajas diferentes forman toda la donación. ¿Cuántos libros son en total?",
+    "answers": [
+     "57"
+    ],
+    "explanation": "Cada caja aporta libros distintos. Sumamos 21 y 36.",
+    "hint": "Agrega las decenas y luego las unidades."
+   },
+   {
+    "q": "Una nota dice «unas 100 visitas» y otra línea precisa 98 visitas del mismo día. ¿Qué conclusión se sostiene?",
+    "options": [
+     "98 puede resumirse como unas 100.",
+     "Hubo 198 visitas en total.",
+     "La diferencia prueba que faltan dos registros."
+    ],
+    "correct": 0,
+    "explanation": "Ambas líneas pueden referirse al mismo grupo con distinto grado de precisión.",
+    "type": "choice",
+    "hint": "Observa qué indica «unas»."
+   }
+  ],
+  "research": "En una noticia inventada reúne 34 plantones de un vivero y 63 de otro. Redacta un titular aproximado y una fila con el total exacto.",
+  "diagram": {
+   "title": "Crías de taricaya",
+   "items": [
+    {
+     "label": "Resumen",
+     "detail": "Cerca de 500."
+    },
+    {
+     "label": "Texto",
+     "detail": "488 crías."
+    },
+    {
+     "label": "Prueba",
+     "detail": "323 más 165."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "SERNANP · Recuperación de taricayas en Loreto (2025)",
+    "url": "https://www.gob.pe/institucion/sernanp/noticias/1292839-loreto-areas-naturales-protegidas-logran-autosostenibilidad-en-repoblamiento-de-taricayas-tras-10-anos-en-sierra-del-divisor"
+   },
+   {
+    "name": "MINEDU · Recursos de la Biblioteca Escolar Digital (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1422581-biblioteca-escolar-digital-del-minedu-ofrece-recursos-educativos-a-5-millones-de-estudiantes"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Prepara una noticia escolar con un total aproximado y dos partes exactas. Ayúdame a comprobar la cifra sin contar dos veces. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "📰",
+   "📄",
+   "🔎"
+  ]
+ },
+ {
+  "id": "g04trc03",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Indago en distintos medios",
+  "title": "¿A qué se refiere el número de la noticia?",
+  "intro": "Para tomar apuntes de un medio digital, conserva las palabras que acompañan a cada cifra. Una cantidad sin su categoría puede dar lugar a una noticia diferente.",
+  "sections": [
+   {
+    "title": "El maíz peruano",
+    "text": "En mayo de 2026, el Ministerio del Ambiente destacó 52 razas nativas de maíz y miles de variedades en el Perú. El artículo emplea dos nombres para grupos de distinto alcance."
+   },
+   {
+    "title": "Dos casillas distintas",
+    "text": "En la ficha escribimos «razas nativas» junto a 52. Junto a «variedades» anotamos «miles, sin cantidad exacta en este pasaje». Mantenemos esas etiquetas al pasar del texto a una tabla."
+   }
+  ],
+  "problem": "Una diapositiva dice «En el Perú hay 52 variedades de maíz». ¿Qué conviene cambiar a partir de la nota?",
+  "steps": [
+   "Buscamos en la fuente el número 52.",
+   "Leemos el grupo de palabras que lo sigue.",
+   "Comparamos ese grupo con el título de la diapositiva."
+  ],
+  "answer": "Escribimos «El MINAM destaca 52 razas nativas de maíz en el Perú». La cifra se refiere a razas nativas.",
+  "quiz": {
+   "q": "El portal dice «15 escuelas presentaron 42 láminas». ¿Qué apunte conserva los dos datos?",
+   "options": [
+    "42 escuelas y 15 láminas.",
+    "57 escuelas participantes.",
+    "15 escuelas y 42 láminas."
+   ],
+   "correct": 2,
+   "explanation": "Las palabras junto a cada cifra identifican los grupos contados y evitan sumas sin sentido."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "«Siete viveros entregaron 84 plantones». Escribe la palabra que nombra lo contado con 84.",
+    "answers": [
+     "plantones"
+    ],
+    "explanation": "El 84 indica la cantidad entregada. Siete es el número de viveros.",
+    "hint": "Busca qué entregaron."
+   },
+   {
+    "q": "Una reseña menciona «ocho autores y decenas de lectores». ¿Cuál es el registro más fiel?",
+    "options": [
+     "Ocho autores, cantidad exacta de lectores pendiente.",
+     "Ocho lectores y diez autores.",
+     "Ocho autores y exactamente veinte lectores."
+    ],
+    "correct": 0,
+    "explanation": "«Decenas» no permite saber el total preciso de lectores.",
+    "type": "choice",
+    "hint": "Decide qué cantidad está escrita con precisión."
+   }
+  ],
+  "research": "Prepara dos fichas de papel, una para cada categoría del pasaje. Pide a otra persona que reconstruya el mensaje con ambas.",
+  "diagram": {
+   "title": "Número y significado",
+   "items": [
+    {
+     "label": "Cultivo",
+     "detail": "Maíz peruano."
+    },
+    {
+     "label": "Número",
+     "detail": "52."
+    },
+    {
+     "label": "Categoría",
+     "detail": "Razas nativas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MINAM · Diversidad del maíz en el Perú (2026)",
+    "url": "https://www.gob.pe/institucion/minam/noticias/1386863-dia-nacional-del-maiz-peru-preserva-52-razas-nativas-y-su-diversidad-genetica"
+   },
+   {
+    "name": "MINEDU · Biblioteca Escolar Digital",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Inventa una reseña de un museo que indique por separado salas, piezas y visitantes. Guíame para crear un registro con sus etiquetas. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "🌽",
+   "🔢",
+   "🏷️"
+  ]
+ },
+ {
+  "id": "g04trc04",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Indago en distintos medios",
+  "title": "¿A quiénes representa una encuesta escolar?",
+  "intro": "Una encuesta recoge respuestas a una pregunta. Para interpretar sus resultados hace falta distinguir a quiénes se invitó y quiénes pudieron contestar.",
+  "sections": [
+   {
+    "title": "Un caso en Huánuco",
+    "text": "En una escuela imaginaria, dos aulas reciben un formulario anónimo sobre lecturas. Por una falla de conexión, solo responde cuarto A. De sus 20 respuestas, 13 eligen relatos y 7 eligen poemas."
+   },
+   {
+    "title": "El límite de la noticia",
+    "text": "Podemos decir que los relatos tuvieron más votos entre esas 20 respuestas. Nos falta conocer la opinión de cuarto B. El docente puede ofrecerle las mismas opciones en papel sin pedir nombres."
+   }
+  ],
+  "problem": "¿Publicamos «Las dos aulas prefieren relatos» en el mural interno?",
+  "steps": [
+   "Comprobamos de qué aula llegaron respuestas.",
+   "Comparamos las 13 elecciones con las 7 de poemas.",
+   "Escribimos un título que indique el grupo consultado."
+  ],
+  "answer": "«Los relatos recibieron más votos entre quienes respondieron en cuarto A». Falta recoger las respuestas de cuarto B.",
+  "quiz": {
+   "q": "Invitaron a tres aulas y solo respondió una. ¿Qué informa mejor el gráfico?",
+   "options": [
+    "Las preferencias de las tres aulas.",
+    "Lo que eligieron las dos aulas ausentes.",
+    "Las preferencias de quienes respondieron."
+   ],
+   "correct": 2,
+   "explanation": "Las respuestas recibidas permiten describir a ese grupo. Las demás preferencias se desconocen."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "De 30 personas invitadas a un sondeo respondieron 18 una vez cada una. ¿Cuántas quedaron sin responder?",
+    "answers": [
+     "12"
+    ],
+    "explanation": "La diferencia entre las 30 invitaciones y las 18 respuestas es 12.",
+    "hint": "Resta a los invitados quienes sí contestaron."
+   },
+   {
+    "q": "La encuesta del aula quedó incompleta porque un equipo no tuvo conexión. ¿Cómo recoger su opinión de forma comparable?",
+    "options": [
+     "Ofrecer en papel la misma pregunta con las mismas opciones.",
+     "Preguntarle por otro tema y juntar los votos.",
+     "Asignarle el voto más frecuente del resto."
+    ],
+    "correct": 0,
+    "explanation": "Conservar la pregunta y las opciones permite leer juntos los resultados obtenidos por dos medios.",
+    "type": "choice",
+    "hint": "Distingue el medio que cambia de la pregunta que debe mantenerse."
+   }
+  ],
+  "research": "Inventa resultados de dos mesas de trabajo. Oculta los de una mesa y escribe qué puedes afirmar sin verlos. Luego destápalos y compara.",
+  "diagram": {
+   "title": "Voces de una encuesta",
+   "items": [
+    {
+     "label": "Invitación",
+     "detail": "Dos aulas."
+    },
+    {
+     "label": "Respuestas",
+     "detail": "Un aula participó."
+    },
+    {
+     "label": "Informe",
+     "detail": "Indico quién opinó."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MINEDU · Participación democrática en las escuelas (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1405171-minedu-juramenta-a-49-lideres-estudiantiles-de-lima-metropolitana-para-fortalecer-la-participacion-democratica-en-las-escuelas"
+   },
+   {
+    "name": "MINJUSDH · Protección de datos de niñas y niños (2025)",
+    "url": "https://www.gob.pe/institucion/minjus/noticias/1095043-vacaciones-2025-minjusdh-te-aconseja-como-proteger-los-datos-personales-de-ninas-ninos-y-adolescentes"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Simula una consulta escolar en que solo responda una parte del grupo. Pide un titular fiel a los datos y otra vía para participar. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "🏫",
+   "🗳️",
+   "📝"
+  ]
+ },
+ {
+  "id": "g04trc05",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Indago en distintos medios",
+  "title": "El fragmento del buscador deja algo fuera",
+  "intro": "Un fragmento es un trozo del texto que aparece en una lista de resultados. Las palabras que faltan pueden cambiar lo que esperamos de una actividad.",
+  "sections": [
+   {
+    "title": "La visita a la biblioteca",
+    "text": "En un ejemplo inventado, el buscador muestra «Taller de historietas abierto a escolares…». El aviso completo añade «con reserva previa del docente hasta el martes». Abierto a escolares y con reserva son condiciones compatibles."
+   },
+   {
+    "title": "Una lectura que evita confusiones",
+    "text": "Con una persona adulta revisamos el aviso completo del organizador. Buscamos quién puede participar, qué debe hacer y hasta cuándo. Si faltan datos, el docente confirma antes de organizar la salida."
+   }
+  ],
+  "problem": "La clase quiere ir directamente al taller el miércoles. ¿Qué debe comprobar antes?",
+  "steps": [
+   "Leemos la línea que sigue al fragmento.",
+   "Señalamos el requisito y el plazo.",
+   "Consultamos al docente si ya hizo la reserva."
+  ],
+  "answer": "Primero hay que confirmar que el docente reservó hasta el martes y que hay cupo. El fragmento solo indicaba a quién se dirigía el taller.",
+  "quiz": {
+   "q": "El buscador muestra «Entrada libre…» y el aviso añade «hasta llenar las 40 plazas». ¿Qué significa?",
+   "options": [
+    "Toda persona tiene asiento asegurado.",
+    "Cada plaza cuesta 40 soles.",
+    "No se cobra y hay cupos limitados."
+   ],
+   "correct": 2,
+   "explanation": "El precio y el número de plazas son condiciones diferentes. El aviso completo aclara ambas."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "«Visitas de lunes a viernes, excepto el jueves por mantenimiento». ¿Qué día de ese intervalo queda fuera?",
+    "answers": [
+     "jueves",
+     "el jueves"
+    ],
+    "explanation": "«Excepto» introduce el día en que se suspende la visita.",
+    "hint": "Lee la aclaración tras la coma."
+   },
+   {
+    "q": "Un resultado dice «Préstamo de libros…». ¿Cómo averiguar si permiten llevarlos a casa?",
+    "options": [
+     "Consultar las condiciones completas del préstamo.",
+     "Deducirlo del tamaño de la portada.",
+     "Contar cuántas veces aparece el título."
+    ],
+    "correct": 0,
+    "explanation": "Las condiciones indican si se presta a domicilio o solo en sala.",
+    "type": "choice",
+    "hint": "Busca la parte que explica cómo funciona el servicio."
+   }
+  ],
+  "research": "Inventa un aviso con una condición importante en la segunda línea. Muestra la primera línea a otro equipo. Compara su predicción con el aviso completo.",
+  "diagram": {
+   "title": "Una frase incompleta",
+   "items": [
+    {
+     "label": "Resultado",
+     "detail": "Taller abierto."
+    },
+    {
+     "label": "Aviso",
+     "detail": "Con reserva previa."
+    },
+    {
+     "label": "Acción",
+     "detail": "Confirmar el cupo."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MINEDU · Biblioteca Escolar Digital",
+    "url": "https://bibliotecaescolar.minedu.gob.pe/"
+   },
+   {
+    "name": "Biblioteca Nacional del Perú · Colecciones digitales",
+    "url": "https://bibliotecadigital.bnp.gob.pe/"
+   },
+   {
+    "name": "Casa de la Literatura Peruana",
+    "url": "https://www.casadelaliteratura.gob.pe/"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Crea un resultado breve de biblioteca y guarda para el segundo turno una condición que aparezca en el aviso completo. Ayúdame a cambiar mi conclusión. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "🔎",
+   "📖",
+   "📅"
+  ]
+ },
+ {
+  "id": "g04trc06",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Colaboramos con acuerdos",
+  "title": "Una conversación en vivo y otra por turnos",
+  "intro": "En una actividad sincrónica las personas coinciden al mismo tiempo. En una asincrónica cada quien puede participar en otro momento, dentro del plazo acordado.",
+  "sections": [
+   {
+    "title": "Una entrevista en clase",
+    "text": "Un grupo de Tacna quiere ensayar cómo una pregunta da paso inmediato a una respuesta. La docente propone un encuentro en vivo durante la clase. Los equipos pueden participar con voz, tarjeta o texto."
+   },
+   {
+    "title": "Un banco de preguntas",
+    "text": "Para reunir preguntas de dos turnos escolares, la docente deja abierto un foro privado hasta el viernes. Un foro es un espacio con mensajes organizados por temas. Quienes entran por la tarde encuentran lo que dejó el turno de mañana."
+   }
+  ],
+  "problem": "Dos aulas tienen horarios distintos y preparan una entrevista. ¿Qué hacemos primero?",
+  "steps": [
+   "Distinguimos reunir ideas de ensayar respuestas inmediatas.",
+   "Elegimos el foro para los aportes en distintos horarios.",
+   "Fijamos el cierre y reservamos un ensayo dentro de cada aula."
+  ],
+  "answer": "El foro recoge las preguntas hasta el viernes. Luego cada aula ensaya en vivo con la lista compartida.",
+  "quiz": {
+   "q": "Dos grupos trabajan a horas diferentes y deben proponer títulos antes del martes. ¿Qué plan les sirve?",
+   "options": [
+    "Exigir que todos estén en la misma llamada ahora.",
+    "Cerrar la actividad al terminar el primer turno.",
+    "Dejar un foro de propuestas abierto hasta el plazo."
+   ],
+   "correct": 2,
+   "explanation": "El foro permite aportar sin coincidir y mantiene las propuestas disponibles."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "Una sesión en la que todos coinciden al mismo tiempo, ¿es sincrónica o asincrónica?",
+    "answers": [
+     "sincrónica",
+     "síncrona"
+    ],
+    "explanation": "La coincidencia en el tiempo caracteriza a la actividad sincrónica.",
+    "hint": "Piensa en una conversación en vivo."
+   },
+   {
+    "q": "Hoy ensayan una entrevista y quieren oír cada respuesta al terminar la pregunta. ¿Qué medio responde mejor al propósito?",
+    "options": [
+     "Una conversación en vivo dirigida por la docente.",
+     "Una consulta que se revisará el próximo mes.",
+     "Una carpeta de respuestas sin fecha de revisión."
+    ],
+    "correct": 0,
+    "explanation": "Durante el ensayo en vivo el grupo ajusta la pregunta siguiente al escuchar a la otra persona.",
+    "type": "choice",
+    "hint": "Observa cuándo necesitan la respuesta."
+   }
+  ],
+  "research": "Coloca en una línea de tiempo tres tarjetas para proponer preguntas, elegirlas y ensayar. Marca en cuál necesitan estar juntos y por qué.",
+  "diagram": {
+   "title": "Elegimos el momento",
+   "items": [
+    {
+     "label": "A la vez",
+     "detail": "Ensayar un diálogo."
+    },
+    {
+     "label": "Por turnos",
+     "detail": "Dejar propuestas."
+    },
+    {
+     "label": "Acuerdo",
+     "detail": "Fijar un plazo."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MINEDU · Participación democrática en las escuelas (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1405171-minedu-juramenta-a-49-lideres-estudiantiles-de-lima-metropolitana-para-fortalecer-la-participacion-democratica-en-las-escuelas"
+   },
+   {
+    "name": "MIMP · Entornos digitales seguros para niñas y niños (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1490142-mimp-promueve-entornos-digitales-seguros-para-ninos-y-adolescentes"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Simula dos aulas que comparten una tarea en horarios distintos. Pide elegir un medio para elaborar la lista y otro para conversar al instante. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "⏰",
+   "📬",
+   "📋"
+  ]
+ },
+ {
+  "id": "g04trc07",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Colaboramos con acuerdos",
+  "title": "Cada respuesta en su hilo",
+  "intro": "Un hilo reúne un mensaje y las respuestas sobre el mismo asunto. En un foro con varios hilos, leer el asunto y el primer mensaje evita mezclar conversaciones.",
+  "sections": [
+   {
+    "title": "El encuentro de lectores",
+    "text": "El foro de la clase tiene dos hilos, «Elección del cuento» y «Horario del encuentro». Un equipo propone una historia de la Amazonía y explica por qué. Su mensaje corresponde al primero."
+   },
+   {
+    "title": "Una pregunta diferente",
+    "text": "El mismo equipo quiere acordar cómo presentar los dibujos. Comprueba si ya existe esa conversación. Si falta, propone al docente un nuevo hilo con un asunto breve que identifique la tarea."
+   }
+  ],
+  "problem": "En «Horario» alguien propone cambiar el final del cuento. ¿Cómo ordenamos el intercambio?",
+  "steps": [
+   "Reconocemos que la idea se refiere al texto.",
+   "Buscamos si existe un hilo de revisión del cuento.",
+   "Pedimos retomarla allí o abrir ese tema con el docente."
+  ],
+  "answer": "«Tu propuesta trata del final. ¿La comentamos en Revisión del cuento para poder encontrarla después?».",
+  "quiz": {
+   "q": "El foro tiene los hilos «Materiales» y «Salida». ¿Dónde responderías «Podemos usar cartón limpio para el modelo»?",
+   "options": [
+    "En Salida.",
+    "En ambos hilos con el mismo mensaje.",
+    "En Materiales."
+   ],
+   "correct": 2,
+   "explanation": "El cartón es un recurso para construir el modelo. Basta incluir la propuesta en el tema adecuado."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "Entre «Horarios» y «Lecturas», ¿qué hilo corresponde a «Ensayemos a las diez»? Escribe el título.",
+    "answers": [
+     "Horarios"
+    ],
+    "explanation": "La expresión «a las diez» se refiere al momento del ensayo.",
+    "hint": "Busca el asunto relacionado con la hora."
+   },
+   {
+    "q": "Ya existe un hilo para decidir el título del periódico. Tienes otra propuesta de título. ¿Qué facilita compararlos?",
+    "options": [
+     "Añadir la propuesta al hilo de precios.",
+     "Abrir otro hilo de títulos por cada integrante.",
+     "Responder en el hilo que contiene las demás propuestas."
+    ],
+    "correct": 2,
+    "explanation": "Al reunir las opciones en una sola conversación el grupo puede leerlas juntas.",
+    "type": "choice",
+    "hint": "Piensa dónde buscará la lista el resto de la clase."
+   }
+  ],
+  "research": "Dibuja un foro con dos hilos. Prepara cinco mensajes en tarjetas, coloca cada uno donde corresponda y explica si necesitas otro hilo.",
+  "diagram": {
+   "title": "Un foro ordenado",
+   "items": [
+    {
+     "label": "Hilo",
+     "detail": "Una conversación."
+    },
+    {
+     "label": "Respuesta",
+     "detail": "Sigue el tema."
+    },
+    {
+     "label": "Tema nuevo",
+     "detail": "Otro asunto."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MINEDU · Participación democrática en las escuelas (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1405171-minedu-juramenta-a-49-lideres-estudiantiles-de-lima-metropolitana-para-fortalecer-la-participacion-democratica-en-las-escuelas"
+   },
+   {
+    "name": "MINEDU · Seguridad de la información (2025)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/102131-seguridad-de-la-informacion"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Dame tres asuntos de un foro escolar y cinco respuestas mezcladas. Invítame a ubicarlas y justificar si falta una conversación. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "🧵",
+   "💬",
+   "📌"
+  ]
+ },
+ {
+  "id": "g04trc08",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Colaboramos con acuerdos",
+  "title": "Dos equipos editan la misma página",
+  "intro": "Una página colaborativa permite que varias personas aporten al mismo documento. Acordar partes y turnos evita reemplazar por accidente el aporte de otro equipo.",
+  "sections": [
+   {
+    "title": "El museo del aula",
+    "text": "La clase de Moquegua arma una página con dos secciones, «Objetos» y «Usos». Cada equipo redacta una sección en el espacio privado preparado por la docente. El título queda para el final."
+   },
+   {
+    "title": "En la unión aparecen dudas",
+    "text": "El equipo de Objetos escribió «canasta» y el de Usos puso «canasto grande». Antes de unificar los nombres, consultan si hablan del mismo objeto. Una persona designada hace la corrección acordada."
+   }
+  ],
+  "problem": "Dos equipos cambian una y otra vez la introducción. ¿Cómo evitamos perder propuestas?",
+  "steps": [
+   "Pausamos los cambios en esa parte.",
+   "Leemos ambas propuestas y anotamos lo que aporta cada una.",
+   "Acordamos una redacción y un turno para colocarla."
+  ],
+  "answer": "Una persona incorpora la versión acordada y otra comprueba que incluya las ideas elegidas. El grupo conserva los borradores.",
+  "quiz": {
+   "q": "Dos grupos preparan a la vez una guía en la misma página. ¿Cómo evitan reemplazar el texto del otro?",
+   "options": [
+    "Reescribir los dos la página entera a la vez.",
+    "Borrar las secciones que aún estén incompletas.",
+    "Asignar secciones y revisar juntos al final."
+   ],
+   "correct": 2,
+   "explanation": "El reparto reduce cambios sobre el mismo texto y la revisión conecta las partes."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "En una página hay «Materiales» y «Pasos». ¿En qué sección va «Dobla la hoja por la mitad»? Escribe el título.",
+    "answers": [
+     "Pasos"
+    ],
+    "explanation": "Doblar es una acción del procedimiento.",
+    "hint": "Distingue lo que usamos de lo que hacemos."
+   },
+   {
+    "q": "Dos partes de la guía dan horarios distintos para una misma exposición. ¿Qué hacen antes de corregir?",
+    "options": [
+     "Confirmar el horario con quien organiza la exposición.",
+     "Conservar los dos horarios sin aclaración.",
+     "Elegir la hora que aparece en letra más grande."
+    ],
+    "correct": 0,
+    "explanation": "El acuerdo debe apoyarse en un dato comprobado para que la guía resulte útil.",
+    "type": "choice",
+    "hint": "Busca quién conoce el horario real de la actividad."
+   }
+  ],
+  "research": "Simula una página con dos tarjetas separadas. Redacta una parte con tu equipo y acuerda quién revisará la continuidad entre ambas.",
+  "diagram": {
+   "title": "Una página compartida",
+   "items": [
+    {
+     "label": "Reparto",
+     "detail": "Delimitamos zonas."
+    },
+    {
+     "label": "Edición",
+     "detail": "Cada cual en su parte."
+    },
+    {
+     "label": "Revisión",
+     "detail": "Leemos la unión."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "Indecopi · Creatividad estudiantil en Ilo (2026)",
+    "url": "https://www.gob.pe/institucion/indecopi/noticias/1441510-el-indecopi-promueve-la-creatividad-y-la-innovacion-entre-estudiantes-de-ilo-en-moquegua"
+   },
+   {
+    "name": "MINEDU · Participación democrática en las escuelas (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1405171-minedu-juramenta-a-49-lideres-estudiantiles-de-lima-metropolitana-para-fortalecer-la-participacion-democratica-en-las-escuelas"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Inventa una página de museo escolar con dos secciones y un nombre de objeto que no coincida. Pide un acuerdo antes de editar. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "🗺️",
+   "✏️",
+   "🔍"
+  ]
+ },
+ {
+  "id": "g04trc09",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Colaboramos con acuerdos",
+  "title": "Un comentario que se puede resolver",
+  "intro": "Un comentario permite señalar una parte del trabajo y conversar sobre ella sin cambiar directamente el texto del equipo. Resolver el comentario indica que ya se atendió.",
+  "sections": [
+   {
+    "title": "Una pista en el recorrido",
+    "text": "La guía de un museo escolar dice «Luego pasen allí». La persona revisora selecciona «allí» y pregunta «¿Se refieren a la sala del tejido o al patio?». Queda claro qué parte necesita atención."
+   },
+   {
+    "title": "La respuesta se comprueba",
+    "text": "El equipo confirma que se refiere a la sala del tejido y cambia la frase. Quien revisa lee la indicación completa. Cuando ya identifica el destino, marca el comentario como resuelto según el acuerdo del aula."
+   }
+  ],
+  "problem": "Alguien responde «Lo arreglaremos», pero la guía todavía dice «allí». ¿Cerramos el comentario?",
+  "steps": [
+   "Revisamos qué duda se planteó.",
+   "Volvemos a leer la versión compartida.",
+   "Comprobamos si el destino ya aparece en el recorrido."
+  ],
+  "answer": "El comentario sigue abierto. La promesa expresa intención y todavía falta ver el cambio en la guía.",
+  "quiz": {
+   "q": "La ficha dice «Añade un poco» sin mencionar el material. ¿Qué comentario orienta una revisión concreta?",
+   "options": [
+    "¿Cuándo empezaste a escribir?",
+    "¿Te gusta el color de la ficha?",
+    "¿Qué material agregamos en este paso?"
+   ],
+   "correct": 2,
+   "explanation": "La duda está en el objeto de la acción. Preguntar por él orienta la mejora."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "El acuerdo es cerrar las dudas solo tras ver la corrección. Si la frase sigue igual y falta el dato pedido, ¿el comentario queda abierto o cerrado?",
+    "answers": [
+     "abierto"
+    ],
+    "explanation": "Aún no se puede comprobar la mejora solicitada.",
+    "hint": "Distingue ofrecer un cambio de hacerlo."
+   },
+   {
+    "q": "El comentario pedía indicar el día. La versión nueva dice «Feria el viernes». ¿Qué paso permite cerrar esa duda?",
+    "options": [
+     "Verificar que «viernes» responde a lo pedido.",
+     "Mover la duda a un párrafo sin relación.",
+     "Pedir cambiar el tipo de letra antes de revisar."
+    ],
+    "correct": 0,
+    "explanation": "La condición era incluir el día y el cambio ya lo precisa.",
+    "type": "choice",
+    "hint": "Recuerda el pedido original."
+   }
+  ],
+  "research": "En una hoja escribe «Lleva eso a la mesa». Añade al margen una pregunta precisa. Por parejas, revisen la respuesta y decidan cuándo cerrar el comentario.",
+  "diagram": {
+   "title": "De la duda al acuerdo",
+   "items": [
+    {
+     "label": "Señalo",
+     "detail": "Una frase concreta."
+    },
+    {
+     "label": "Pregunto",
+     "detail": "Explico la duda."
+    },
+    {
+     "label": "Compruebo",
+     "detail": "Releo el cambio."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MINEDU · Participación democrática en las escuelas (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1405171-minedu-juramenta-a-49-lideres-estudiantiles-de-lima-metropolitana-para-fortalecer-la-participacion-democratica-en-las-escuelas"
+   },
+   {
+    "name": "Indecopi · Creatividad estudiantil en Ilo (2026)",
+    "url": "https://www.gob.pe/institucion/indecopi/noticias/1441510-el-indecopi-promueve-la-creatividad-y-la-innovacion-entre-estudiantes-de-ilo-en-moquegua"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Representa una ronda de comentarios sobre una guía con dos indicaciones confusas. Déjame preguntar, solicitar un cambio y comprobarlo antes de cerrar. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "📌",
+   "❓",
+   "✅"
+  ]
+ },
+ {
+  "id": "g04trc10",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Colaboramos con acuerdos",
+  "title": "Un resumen para quienes entran después",
+  "intro": "Un acta breve es un registro de lo acordado en una reunión. Si alguien entra más tarde al espacio del aula, debe poder reconocer qué está decidido, qué falta y quién dará el siguiente paso.",
+  "sections": [
+   {
+    "title": "Las propuestas del grupo",
+    "text": "En una conversación moderada se propusieron aves y árboles para una muestra. La clase eligió aves. Alguien sugirió el patio, pero aún falta que la docente confirme si está disponible."
+   },
+   {
+    "title": "De la conversación al acta",
+    "text": "El grupo deja esta nota en el aula privada. «Tema acordado, aves del Perú. Lugar propuesto, patio. Mañana la docente confirmará el espacio». Así se conserva la diferencia entre una idea y una decisión."
+   }
+  ],
+  "problem": "Una compañera que faltó pregunta dónde instalará el mural. ¿Qué podemos contestar hoy?",
+  "steps": [
+   "Separamos el acuerdo de la sugerencia.",
+   "Buscamos quién confirmará el espacio y cuándo.",
+   "Respondemos con lo que se sabe por ahora."
+  ],
+  "answer": "«Aún falta confirmar el lugar. Se propuso el patio y mañana la docente nos avisará».",
+  "quiz": {
+   "q": "El grupo aprobó hacer un periódico y dejó la fecha para mañana. ¿Qué título va en la parte de acuerdos?",
+   "options": [
+    "El periódico saldrá mañana.",
+    "Aún falta elegir el producto.",
+    "Haremos un periódico."
+   ],
+   "correct": 2,
+   "explanation": "Mañana se decidirá la fecha. El producto ya fue aprobado."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "Se sugirió la biblioteca sin confirmar su disponibilidad. ¿El lugar está decidido o pendiente?",
+    "answers": [
+     "pendiente"
+    ],
+    "explanation": "Una sugerencia todavía necesita confirmación.",
+    "hint": "Fíjate si alguien aceptó el lugar de forma definitiva."
+   },
+   {
+    "q": "¿Qué frase aclara el siguiente paso de una reunión si faltan materiales por confirmar?",
+    "options": [
+     "El equipo de materiales revisará la lista el lunes.",
+     "En la conversación se habló de materiales.",
+     "Nos interesaron varios materiales."
+    ],
+    "correct": 0,
+    "explanation": "El aviso de la revisión identifica la tarea, el equipo responsable y el momento de revisión.",
+    "type": "choice",
+    "hint": "Busca una acción futura con responsable y fecha."
+   }
+  ],
+  "research": "Simula una conversación con tres propuestas y un solo acuerdo. Deja un acta breve para otro equipo y comprueba si distingue lo pendiente.",
+  "diagram": {
+   "title": "Registro de una reunión",
+   "items": [
+    {
+     "label": "Acuerdo",
+     "detail": "Tema elegido."
+    },
+    {
+     "label": "Pendiente",
+     "detail": "Lugar por confirmar."
+    },
+    {
+     "label": "Próximo paso",
+     "detail": "Consultar mañana."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MINEDU · Participación democrática en las escuelas (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1405171-minedu-juramenta-a-49-lideres-estudiantiles-de-lima-metropolitana-para-fortalecer-la-participacion-democratica-en-las-escuelas"
+   },
+   {
+    "name": "MIMP · Entornos digitales seguros para niñas y niños (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1490142-mimp-promueve-entornos-digitales-seguros-para-ninos-y-adolescentes"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Inventa seis mensajes de un encuentro escolar que incluyan una propuesta rechazada, una elegida y una decisión pendiente. Ayúdame a resumir el resultado. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "✅",
+   "⏳",
+   "📆"
+  ]
+ },
+ {
+  "id": "g04trc11",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Probamos la accesibilidad",
+  "title": "Un mapa que se entiende sin distinguir colores",
+  "intro": "La accesibilidad busca que distintas personas puedan obtener la información y participar. Si un mapa depende solo del color, quien no distinga dos tonos podría confundir los lugares.",
+  "sections": [
+   {
+    "title": "Señales que se complementan",
+    "text": "En el mapa de una feria de Cusco, los puestos de lectura y dibujo usan dos colores. El grupo añade círculos para lectura y triángulos para dibujo. Al lado, una leyenda explica cada señal con palabras."
+   },
+   {
+    "title": "Una copia de prueba",
+    "text": "Hacemos una copia en blanco y negro. Pedimos a otro equipo ubicar el taller de dibujo. Si confunde los símbolos, mejoramos sus formas y el contraste entre señales y fondo. Esta prueba detecta una barrera concreta."
+   }
+  ],
+  "problem": "En el plano hay dos puntos verdes y dos rojos iguales. En la copia todos parecen grises. ¿Cómo recuperamos la diferencia?",
+  "steps": [
+   "Anotamos qué lugar representa cada color en el original.",
+   "Damos una forma distinta a cada tipo de lugar.",
+   "Añadimos una leyenda y repetimos la prueba sin color."
+  ],
+  "answer": "La forma y el nombre ayudan a distinguir los lugares incluso cuando desaparece la diferencia de color.",
+  "quiz": {
+   "q": "En un calendario solo el color distingue ensayo y función. ¿Qué ayuda si los tonos se ven iguales?",
+   "options": [
+    "Cambiar a dos tonos muy parecidos del mismo color.",
+    "Añadir una palabra o símbolo distinto para cada actividad.",
+    "Hacer todos los recuadros igual de grandes."
+   ],
+   "correct": 1,
+   "explanation": "Las palabras o símbolos conservan la diferencia entre actividades cuando el color no se distingue."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "En la leyenda, un círculo marca lectura y un triángulo marca dibujo. ¿Qué figura buscas para dibujar?",
+    "answers": [
+     "triángulo",
+     "un triángulo",
+     "el triángulo"
+    ],
+    "explanation": "La leyenda relaciona cada actividad con una figura diferente.",
+    "hint": "Busca la forma asociada a dibujo."
+   },
+   {
+    "q": "Un cartel tiene letras amarillas muy claras sobre fondo blanco. ¿Qué cambio aumenta más el contraste?",
+    "options": [
+     "Aclarar el amarillo hasta casi blanco.",
+     "Usar letras negras sobre fondo blanco.",
+     "Poner blanco en letras y fondo."
+    ],
+    "correct": 1,
+    "explanation": "El negro y el blanco se distinguen mucho por su claridad. Eso ayuda a separar las letras del fondo.",
+    "type": "choice",
+    "hint": "Piensa qué combinación deja ver mejor los bordes de cada letra."
+   }
+  ],
+  "research": "Crea un plano de tres estaciones de una feria usando solo lápiz. Pide ubicar una estación sin dar pistas orales. Revisa la leyenda según el resultado.",
+  "diagram": {
+   "title": "Señales del mapa",
+   "items": [
+    {
+     "label": "Círculo",
+     "detail": "Punto de lectura."
+    },
+    {
+     "label": "Triángulo",
+     "detail": "Taller de dibujo."
+    },
+    {
+     "label": "Leyenda",
+     "detail": "Explica las señales."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   },
+   {
+    "name": "MDN · Color, contraste y diseño accesible",
+    "url": "https://developer.mozilla.org/es/docs/Learn_web_development/Core/Accessibility/CSS_and_JavaScript"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Describe un plano escolar que dependa del color. Pregunta qué símbolos y textos añadiría. Simula una prueba con una copia en blanco y negro. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "🔵",
+   "🔺",
+   "📋"
+  ]
+ },
+ {
+  "id": "g04trc12",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Probamos la accesibilidad",
+  "title": "El sonido que falta en los subtítulos",
+  "intro": "Los subtítulos accesibles muestran por escrito lo que se dice y los sonidos necesarios para comprender una escena. Deben aparecer cuando ocurre la acción y durar lo suficiente para leerse.",
+  "sections": [
+   {
+    "title": "La puerta del teatrín",
+    "text": "En un video inventado, una figura de papel se detiene al oír tres golpes. No se ve a quien toca. El subtítulo «[Tres golpes en la puerta]» explica por qué se interrumpe el personaje."
+   },
+   {
+    "title": "Reviso con el sonido apagado",
+    "text": "La siguiente frase del personaje es «Ya voy». Si las palabras aparecen mucho antes del golpe, cambia la historia. Comparamos el orden con la escena original y corregimos el momento de cada texto."
+   }
+  ],
+  "problem": "¿Por qué una persona que ve el video sin sonido cree que el personaje habla solo?",
+  "steps": [
+   "Revisamos si aparecen las palabras del personaje.",
+   "Buscamos si se muestra el sonido que provoca la respuesta.",
+   "Colocamos el aviso del golpe justo cuando ocurre."
+  ],
+  "answer": "Primero se lee «[Tres golpes en la puerta]» y después «Ya voy». Así se entiende la causa de la respuesta.",
+  "quiz": {
+   "q": "En un video suena una campana fuera de la imagen y la clase sale al recreo. ¿Qué subtítulo explica el cambio?",
+   "options": [
+    "[El aula tiene ventanas]",
+    "[Hay estudiantes]",
+    "[Suena la campana]"
+   ],
+   "correct": 2,
+   "explanation": "La campana es el sonido que explica la salida aunque no se vea su origen."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "El perro se esconde después de un trueno. ¿El aviso «[Trueno]» debe aparecer antes o después de que el perro se esconda?",
+    "answers": [
+     "antes"
+    ],
+    "explanation": "El sonido precede a la reacción. El texto debe acompañar al sonido.",
+    "hint": "Identifica qué ocurrió primero en la historia."
+   },
+   {
+    "q": "Los subtítulos correctos aparecen varios segundos después de cada respuesta. ¿Qué conviene ajustar?",
+    "options": [
+     "El color del vestuario de la escena.",
+     "El orden de los personajes en los créditos.",
+     "El momento en que aparece el texto."
+    ],
+    "correct": 2,
+    "explanation": "El contenido es correcto. La dificultad está en que el texto llega tarde para seguir la conversación.",
+    "type": "choice",
+    "hint": "Compara cuándo aparece el mensaje y cuándo habla el personaje."
+   }
+  ],
+  "research": "Dibuja tres cuadros de un relato con un sonido importante que ocurre fuera de la vista. Añade subtítulos y comprueba si otra persona identifica la causa del cambio.",
+  "diagram": {
+   "title": "Una escena subtitulada",
+   "items": [
+    {
+     "label": "Suceso",
+     "detail": "Tocan la puerta."
+    },
+    {
+     "label": "Texto",
+     "detail": "Se indica el golpe."
+    },
+    {
+     "label": "Momento",
+     "detail": "Cuando se oye."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   },
+   {
+    "name": "Ayuda de YouTube · Añadir subtítulos y describir sonidos",
+    "url": "https://support.google.com/youtube/answer/2734796?hl=es"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Crea una escena breve en que un sonido fuera de cuadro haga que un personaje cambie de acción. Invítame a ordenar subtítulos y revisarlos. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "🚪",
+   "💬",
+   "⏱️"
+  ]
+ },
+ {
+  "id": "g04trc13",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Probamos la accesibilidad",
+  "title": "Enlaces que anuncian su destino",
+  "intro": "Un enlace lleva a otro contenido. Su texto puede indicar el destino. Algunas personas usan un lector de pantalla, una herramienta que puede leer en voz alta una lista de enlaces sin las oraciones que los rodean.",
+  "sections": [
+   {
+    "title": "Dos mapas del SENAMHI",
+    "text": "El aula consulta dos mapas del libro «Climas del Perú» del SENAMHI, uno de Loreto y otro de Ucayali. En el borrador hay dos enlaces llamados «Ver aquí». Al escuchar solo esos nombres resulta difícil elegir el mapa de Loreto."
+   },
+   {
+    "title": "El nombre permite decidir",
+    "text": "La docente prepara enlaces con los nombres «Mapa climático de Loreto en PDF» y «Mapa climático de Ucayali en PDF». PDF indica el formato del documento. El equipo comprueba que cada enlace corresponda al mapa nombrado. Los mapas están en las páginas digitales 44 y 57 del libro, respectivamente."
+   }
+  ],
+  "problem": "¿Cómo comprobamos si una lista de enlaces se entiende sin el resto de la página?",
+  "steps": [
+   "Copiamos solo los textos de los enlaces en tarjetas.",
+   "Leemos cada tarjeta en voz alta y preguntamos qué se espera encontrar.",
+   "Cambiamos los nombres ambiguos y comparamos con los títulos de los mapas."
+  ],
+  "answer": "Al escuchar «Mapa climático de Ucayali en PDF» es posible elegir el recurso por su región y formato.",
+  "quiz": {
+   "q": "Hay dos mapas, uno de Puno y otro de Ica. ¿Qué nombre permite reconocer el segundo al escuchar solo la lista?",
+   "options": [
+    "Abrir aquí",
+    "Segundo archivo",
+    "Mapa de Ica"
+   ],
+   "correct": 2,
+   "explanation": "El tipo de documento y la región identifican el destino aun si la lista se reordena."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "Un enlace se llama «Guía de aves de Piura en PDF». ¿Qué región indica el nombre?",
+    "answers": [
+     "Piura"
+    ],
+    "explanation": "Piura identifica el territorio tratado en la guía.",
+    "hint": "Busca el nombre que sigue a «aves de»."
+   },
+   {
+    "q": "El enlace dice «Horario de talleres» y conduce a la lista de materiales. ¿Qué debe hacer el equipo con el docente?",
+    "options": [
+     "Cambiar únicamente el tamaño de la palabra «Horario».",
+     "Corregir el destino o el nombre para que coincidan.",
+     "Añadir una copia del mismo enlace con idéntico texto."
+    ],
+    "correct": 1,
+    "explanation": "El nombre guía una decisión y debe describir el recurso al que se llega.",
+    "type": "choice",
+    "hint": "Compara lo anunciado con lo que se encuentra."
+   }
+  ],
+  "research": "Inventa tres recursos sobre tu región. Prepara tarjetas con sus nombres de enlace. Intercámbialas y verifica si permiten anticipar el destino.",
+  "diagram": {
+   "title": "Dos mapas climáticos",
+   "items": [
+    {
+     "label": "Destino uno",
+     "detail": "Mapa climático de Loreto."
+    },
+    {
+     "label": "Destino dos",
+     "detail": "Mapa climático de Ucayali."
+    },
+    {
+     "label": "Enlace",
+     "detail": "Indica cuál se abre."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   },
+   {
+    "name": "MDN · Enlaces, encabezados y accesibilidad",
+    "url": "https://developer.mozilla.org/es/docs/Learn_web_development/Core/Accessibility/HTML"
+   },
+   {
+    "name": "SENAMHI · Mapa climático de Loreto (PDF, pág. 44)",
+    "url": "https://www.senamhi.gob.pe/load/file/01404SENA-4.pdf#page=44"
+   },
+   {
+    "name": "SENAMHI · Mapa climático de Ucayali (PDF, pág. 57)",
+    "url": "https://www.senamhi.gob.pe/load/file/01404SENA-4.pdf#page=57"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Presenta una lista de tres enlaces ficticios llamados «Más». Describe sus destinos y pídeme nombres que sirvan al oírlos por separado. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "📘",
+   "📗",
+   "🔗"
+  ]
+ },
+ {
+  "id": "g04trc14",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Probamos la accesibilidad",
+  "title": "Encabezados que sirven para recorrer una guía",
+  "intro": "Un encabezado es el título de una parte del documento. Cuando se marca como encabezado en el editor, algunas herramientas permiten saltar de una sección a otra sin leer toda la página.",
+  "sections": [
+   {
+    "title": "Una guía larga",
+    "text": "En la guía «Huertos escolares» aparecen tres secciones, «Preparación de la tierra», «Siembra» y «Riego». Si se lee solo esa lista, se puede decidir a qué parte ir para saber cuándo regar."
+   },
+   {
+    "title": "Un título visible y reconocible",
+    "text": "Agrandar las letras cambia la apariencia. Para que un lector de pantalla también reconozca los títulos como tales, el equipo usa el estilo de encabezado y comprueba el esquema del documento con el docente."
+   }
+  ],
+  "problem": "La sección «Riego» se ve en grande, pero falta en la lista de encabezados del editor. ¿Qué comprobamos?",
+  "steps": [
+   "Ubicamos la línea «Riego».",
+   "Comparamos su estilo con el de «Siembra», que sí figura en la lista.",
+   "Pedimos al docente aplicar el mismo nivel de encabezado y revisar la lista."
+  ],
+  "answer": "La sección «Riego» debe aparecer junto a «Siembra» en el esquema. La lista permite saltar a cada sección.",
+  "quiz": {
+   "q": "Una guía incluye «Tema A» y «Tema B». ¿Qué pareja ayuda a encontrar cómo sembrar sin leerlo todo?",
+   "options": [
+    "Primera parte y segunda parte",
+    "Tema uno y tema dos",
+    "Siembra y cosecha"
+   ],
+   "correct": 2,
+   "explanation": "Los títulos que describen el contenido permiten elegir directamente la sección buscada."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "La lista muestra «Materiales», «Armado» y «Prueba». ¿A qué encabezado saltas para saber qué necesitas reunir?",
+    "answers": [
+     "Materiales"
+    ],
+    "explanation": "Esa sección anuncia los recursos necesarios antes de armar y probar.",
+    "hint": "Distingue los objetos de las acciones posteriores."
+   },
+   {
+    "q": "Un título en negrita no aparece en el esquema automático de la guía. ¿Qué revisas primero?",
+    "options": [
+     "Si tiene aplicado el estilo de encabezado.",
+     "Si las letras tienen otro color.",
+     "Si hay una foto debajo."
+    ],
+    "correct": 0,
+    "explanation": "El estilo de encabezado permite al editor reconocer la función del texto.",
+    "type": "choice",
+    "hint": "Busca una opción que identifique la estructura del documento."
+   }
+  ],
+  "research": "Prepara la lista de encabezados de una guía para visitar una exposición escolar. Pide a otro grupo elegir dónde buscar el horario y revisa los títulos ambiguos.",
+  "diagram": {
+   "title": "Un recorrido por títulos",
+   "items": [
+    {
+     "label": "Título",
+     "detail": "Huertos escolares."
+    },
+    {
+     "label": "Sección",
+     "detail": "La siembra."
+    },
+    {
+     "label": "Otra sección",
+     "detail": "El riego."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   },
+   {
+    "name": "MDN · Enlaces, encabezados y accesibilidad",
+    "url": "https://developer.mozilla.org/es/docs/Learn_web_development/Core/Accessibility/HTML"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Inventa una guía con títulos generales como «Parte uno». Ayúdame a sustituirlos por encabezados que expliquen el contenido. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "📕",
+   "🌱",
+   "💧"
+  ]
+ },
+ {
+  "id": "g04trc15",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Probamos la accesibilidad",
+  "title": "Sigo el recorrido del teclado",
+  "intro": "Algunas personas recorren una página con el teclado. El foco indica qué control recibirá la siguiente acción. Puede verse como un borde alrededor de un botón o enlace.",
+  "sections": [
+   {
+    "title": "Una práctica con tarjetas",
+    "text": "En una pantalla de práctica hay tres controles, «Inicio», «Lectura» y «Preguntas». El docente muestra cómo la tecla de tabulación mueve el foco entre controles de una página preparada. Un marco de cartón permite imitar la prueba en papel."
+   },
+   {
+    "title": "Detectar una barrera",
+    "text": "En una segunda versión, el foco pasa de Inicio a Preguntas y nunca llega a Lectura. El equipo describe lo que observó para que el docente lo revise. También comprueba si la marca se ve durante todo el recorrido."
+   }
+  ],
+  "problem": "Un enlace se abre con el ratón, pero nadie logra alcanzarlo con el tabulador en toda la vuelta. ¿Cómo informamos del problema?",
+  "steps": [
+   "Anotamos los nombres de los controles por los que pasa el foco.",
+   "Señalamos cuál quedó fuera del recorrido.",
+   "Entregamos al docente una descripción de la prueba sin datos personales."
+  ],
+  "answer": "«En la página de práctica, el teclado pasa de Inicio a Preguntas y vuelve al inicio sin llegar a Lectura».",
+  "quiz": {
+   "q": "En una práctica el borde salta de «A» a «C» y vuelve a «A». Hay tres controles A, B y C. ¿Qué hay que comunicar?",
+   "options": [
+    "Se alcanzaron los tres controles.",
+    "El foco se detuvo siempre en A.",
+    "B quedó fuera del recorrido."
+   ],
+   "correct": 2,
+   "explanation": "El borde del foco se vio en A y C. La vuelta se completó sin llegar a B."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "¿Qué palabra nombra la posición activa del teclado en un control, foco o fondo?",
+    "answers": [
+     "foco",
+     "el foco"
+    ],
+    "explanation": "El foco señala qué control recibirá la acción del teclado.",
+    "hint": "Piensa en el borde que cambia de lugar."
+   },
+   {
+    "q": "Un borde claro casi desaparece sobre el fondo blanco. ¿Qué facilita seguir el foco?",
+    "options": [
+     "Quitar por completo la marca del control activo.",
+     "Dar el mismo borde permanente a todos los controles.",
+     "Un contorno oscuro que se distinga del fondo."
+    ],
+    "correct": 2,
+    "explanation": "Una marca visible y diferente identifica qué control está activo.",
+    "type": "choice",
+    "hint": "Quien usa el teclado necesita ubicar una posición que va cambiando."
+   }
+  ],
+  "research": "Dibuja cuatro controles en una hoja. Mueve un marco de papel por tres de ellos y vuelve al primero. Pide identificar cuál se quedó fuera y ensaya un recorrido completo.",
+  "diagram": {
+   "title": "Una prueba sin ratón",
+   "items": [
+    {
+     "label": "Tecla",
+     "detail": "Tabulador."
+    },
+    {
+     "label": "Foco",
+     "detail": "Marca el control."
+    },
+    {
+     "label": "Recorrido",
+     "detail": "Orden comprensible."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   },
+   {
+    "name": "MDN · Accesibilidad mediante el teclado",
+    "url": "https://developer.mozilla.org/es/docs/Web/Accessibility/Guides/Understanding_WCAG/Keyboard"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Propón una pantalla imaginaria con cuatro controles y un recorrido del foco que omita uno. Pídeme describir la barrera y sugerir cómo volver a probar. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "⌨️",
+   "🔲",
+   "➡️"
+  ]
+ },
+ {
+  "id": "g04trc16",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Convivimos y cuidamos al grupo",
+  "title": "En línea no significa disponible",
+  "intro": "Un indicador de conexión puede mostrar que una aplicación está abierta. No asegura que una persona esté mirando la pantalla ni que pueda contestar en ese momento.",
+  "sections": [
+   {
+    "title": "Un pedido después de clase",
+    "text": "En un foro de aula moderado, el grupo acordó revisar propuestas durante la mañana siguiente. Alguien ve un punto verde junto al equipo encargado y quiere mandar varios avisos para que responda esa noche."
+   },
+   {
+    "title": "Un mensaje suficiente",
+    "text": "El grupo deja preparado un solo pedido para el horario acordado. «Mañana, al revisar el foro, ¿pueden confirmar el título elegido?». En una situación de peligro o malestar se busca ayuda de inmediato con una persona adulta de confianza."
+   }
+  ],
+  "problem": "El indicador sigue encendido y falta una opinión sobre el color del afiche. ¿Cómo actuamos?",
+  "steps": [
+   "Identificamos que es una consulta de clase que puede esperar.",
+   "Revisamos el horario acordado por los equipos.",
+   "Preparamos una pregunta y dejamos tiempo para responder."
+  ],
+  "answer": "Esperamos al turno de clase. El punto verde por sí solo no dice si el equipo está disponible.",
+  "quiz": {
+   "q": "Un equipo aparece conectado de noche. La opinión sobre el cuento se acordó para mañana. ¿Qué decisión respeta el acuerdo?",
+   "options": [
+    "Exigir respuesta porque el indicador está encendido.",
+    "Esperar a la sesión prevista para preguntar.",
+    "Registrar la demora como falta de colaboración."
+   ],
+   "correct": 1,
+   "explanation": "Un indicador de conexión no demuestra disponibilidad. La consulta puede esperar a la sesión acordada."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "El equipo revisará las opiniones el martes. Si hoy es lunes y el tema puede esperar, ¿qué día corresponde revisarlas?",
+    "answers": [
+     "martes",
+     "el martes"
+    ],
+    "explanation": "Respetar la fecha da a todas las personas tiempo para participar.",
+    "hint": "Identifica el día acordado por el grupo."
+   },
+   {
+    "q": "Alguien recibe un mensaje que le produce miedo fuera del horario escolar. ¿Qué corresponde hacer?",
+    "options": [
+     "Esperar a la votación del curso para decidir.",
+     "Pedir en el foro que todos interpreten el mensaje.",
+     "Pedir ayuda ahora a una persona adulta de confianza."
+    ],
+    "correct": 2,
+    "explanation": "El miedo merece apoyo inmediato y privado de una persona adulta. El horario del foro se aplica a tareas comunes.",
+    "type": "choice",
+    "hint": "Distingue una consulta de clase de una situación que preocupa."
+   }
+  ],
+  "research": "En tarjetas separa dos casos, una duda sobre un afiche y un mensaje que asusta. Justifica en cuál esperas el horario y en cuál pides ayuda adulta inmediata.",
+  "diagram": {
+   "title": "El tiempo de los demás",
+   "items": [
+    {
+     "label": "Acuerdo",
+     "detail": "Horario de consulta."
+    },
+    {
+     "label": "Mensaje",
+     "detail": "Un pedido claro."
+    },
+    {
+     "label": "Descanso",
+     "detail": "Espero el turno."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MIMP · Entornos digitales seguros para niñas y niños (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1490142-mimp-promueve-entornos-digitales-seguros-para-ninos-y-adolescentes"
+   },
+   {
+    "name": "MIMP · Día de la Internet Segura (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1351029-mimp-refuerza-la-proteccion-de-ninas-ninos-y-adolescentes-en-entornos-digitales-por-el-dia-de-la-internet-segura"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Dame una situación de consulta escolar y otra en que se necesite ayuda adulta. Guíame para distinguir la urgencia y respetar el descanso. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "🕒",
+   "💬",
+   "🌙"
+  ]
+ },
+ {
+  "id": "g04trc17",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Convivimos y cuidamos al grupo",
+  "title": "Cuando la conexión interrumpe una idea",
+  "intro": "En una reunión a distancia, una voz puede entrecortarse. Cuidar la participación incluye comprobar qué se escuchó y ofrecer otra manera de terminar la idea.",
+  "sections": [
+   {
+    "title": "Se perdió una palabra",
+    "text": "La clase oyó «Propongo que la muestra sea el…». Al regresar el sonido, el grupo ya discute si oyó lunes o martes. Adivinar el final cambiaría el aporte de la persona."
+   },
+   {
+    "title": "Una pregunta con opciones",
+    "text": "Quien modera dice «Oímos que propusiste una fecha. ¿Quieres repetir el día o dejarlo escrito?». Espera el turno y lee la propuesta completa para que la persona la confirme."
+   }
+  ],
+  "problem": "La conexión se interrumpe justo antes de cerrar una decisión. ¿Cómo respetamos la intervención?",
+  "steps": [
+   "Señalamos hasta dónde se oyó la propuesta.",
+   "Reservamos el turno y ofrecemos un medio alternativo disponible.",
+   "Dejamos la parte incompleta como pendiente hasta confirmarla."
+  ],
+  "answer": "El grupo puede avanzar con otros asuntos mientras la docente ayuda a recuperar la propuesta antes de decidir la fecha.",
+  "quiz": {
+   "q": "Se escuchó «El lugar que propongo es…» y se cortó el audio. ¿Qué respuesta conserva mejor la idea de quien hablaba?",
+   "options": [
+    "Seguro elegiste el patio, lo anoto así.",
+    "Oímos el inicio. ¿Puedes completar el lugar por voz o texto?",
+    "Como no se oyó el final, contamos tu idea como un voto en contra."
+   ],
+   "correct": 1,
+   "explanation": "Repetir la parte recibida y pedir la que falta conserva la intención de la persona."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "La frase interrumpida fue «Nos reuniremos a las…». ¿Qué dato falta, la hora o el lugar?",
+    "answers": [
+     "hora",
+     "la hora"
+    ],
+    "explanation": "La expresión «a las» introduce aquí una hora para la reunión.",
+    "hint": "Observa las dos últimas palabras."
+   },
+   {
+    "q": "Al volver la conexión, la compañera escribe la propuesta en el espacio de mensajes del aula. ¿Cómo confirmar que quedó bien registrada?",
+    "options": [
+     "Usar la suposición hecha durante el corte.",
+     "Leerle el acuerdo anotado y preguntarle si recoge su propuesta.",
+     "Descartar el texto porque empezó hablando."
+    ],
+    "correct": 1,
+    "explanation": "Devolver la idea a quien la propuso permite verificar si se entendió bien.",
+    "type": "choice",
+    "hint": "Busca una comprobación con la propia participante."
+   }
+  ],
+  "research": "Por parejas, simulen una frase que se pierde a la mitad. Practiquen devolver el turno sin completar la idea de otra persona. Confirmen lo que se entendió.",
+  "diagram": {
+   "title": "Recuperamos el turno",
+   "items": [
+    {
+     "label": "Voz",
+     "detail": "La frase se cortó."
+    },
+    {
+     "label": "Pausa",
+     "detail": "Reservamos el turno."
+    },
+    {
+     "label": "Alternativa",
+     "detail": "Una tarjeta escrita."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MINEDU · Participación democrática en las escuelas (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1405171-minedu-juramenta-a-49-lideres-estudiantiles-de-lima-metropolitana-para-fortalecer-la-participacion-democratica-en-las-escuelas"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Interrumpe una frase imaginaria durante una asamblea y pregúntame cómo devolver la palabra sin inventar el final. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "🎙️",
+   "✋",
+   "📝"
+  ]
+ },
+ {
+  "id": "g04trc18",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Convivimos y cuidamos al grupo",
+  "title": "Un apodo que cambia al pasar al mural",
+  "intro": "Un apodo que suena gracioso a una parte del grupo puede incomodar a quien lo recibe. En un espacio digital compartido puede seguir visible mucho después de terminar una conversación.",
+  "sections": [
+   {
+    "title": "El nombre del equipo",
+    "text": "En un mural privado, una persona cambia el nombre de un equipo por un apodo sobre la manera de hablar de uno de sus integrantes. Este pide retirarlo. Algunas personas creen que basta con dejar de comentarlo."
+   },
+   {
+    "title": "Una reparación visible",
+    "text": "El grupo avisa a la docente sin difundir la burla. Con su ayuda recupera el nombre acordado, revisa las demás partes del mural y ofrece una disculpa sin exigir respuesta ni perdón."
+   }
+  ],
+  "problem": "¿Por qué dejar de comentar el apodo puede ser insuficiente?",
+  "steps": [
+   "Revisamos si el nombre que incomoda continúa expuesto.",
+   "Escuchamos el pedido de retirarlo sin repetir la expresión.",
+   "Pedimos ayuda para corregir el mural y comprobar cómo quedó."
+  ],
+  "answer": "El apodo sigue visible hasta que se cambia. Recuperar el nombre acordado y atender a la persona ayuda a reparar el daño.",
+  "quiz": {
+   "q": "Quien recibe un apodo en el mural pide retirarlo. ¿Qué debe pesar más en la decisión?",
+   "options": [
+    "Contar cuántas personas se rieron para decidir si se queda.",
+    "Esperar a que el apodo se olvide aunque continúe visible.",
+    "Respetar el pedido y corregir el mural con la docente."
+   ],
+   "correct": 2,
+   "explanation": "El grupo debe atender el límite expresado y detener la exposición sin convertirlo en votación."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "El nombre acordado fue «Colibríes». Tras un cambio que incomodó al equipo, ¿qué nombre hay que recuperar?",
+    "answers": [
+     "Colibríes",
+     "los colibríes"
+    ],
+    "explanation": "Recuperar el nombre elegido por el equipo corrige el cambio que no se acordó.",
+    "hint": "Busca cómo se llamó el grupo al inicio."
+   },
+   {
+    "q": "Ya se corrigió el título del mural, pero la expresión sigue en dos comentarios. ¿Cuál es el siguiente paso?",
+    "options": [
+     "Informar en privado a la docente para revisar también esos comentarios.",
+     "Dar por terminado el asunto porque cambió el título.",
+     "Copiar los comentarios a otra sala para pedir opiniones."
+    ],
+    "correct": 0,
+    "explanation": "La corrección necesita abarcar los lugares en que continúa la exposición y evitar que se difunda más.",
+    "type": "choice",
+    "hint": "Comprueba si la expresión sigue visible en otro lugar."
+   }
+  ],
+  "research": "Propón una regla para elegir nombres de equipos y un procedimiento de corrección si alguien se siente incómodo. Usa equipos ficticios y evita escribir apodos ofensivos.",
+  "diagram": {
+   "title": "Cuidamos cómo nombramos",
+   "items": [
+    {
+     "label": "Nombre",
+     "detail": "Apodo no elegido."
+    },
+    {
+     "label": "Límite",
+     "detail": "Piden retirarlo."
+    },
+    {
+     "label": "Reparación",
+     "detail": "Corregimos con apoyo."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MINEDU · Los estudiantes pueden pedir apoyo ante el acoso (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1470333-minedu-advierte-que-ningun-estudiante-debe-enfrentar-el-bullying-en-soledad"
+   },
+   {
+    "name": "UNICEF · Cómo actuar ante el ciberacoso",
+    "url": "https://www.unicef.org/es/end-violence/ciberacoso-que-es-y-como-detenerlo"
+   },
+   {
+    "name": "MIMP · Entornos digitales seguros para niñas y niños (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1490142-mimp-promueve-entornos-digitales-seguros-para-ninos-y-adolescentes"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Presenta un caso ficticio de cambio de nombre en un mural sin escribir el apodo. Pide una respuesta que cuide a la persona y corrija el espacio. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "🏷️",
+   "🛑",
+   "🤝"
+  ]
+ },
+ {
+  "id": "g04trc19",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Convivimos y cuidamos al grupo",
+  "title": "Los aplausos no deciden una votación",
+  "intro": "Una reacción digital, como un aplauso, puede indicar apoyo a varias ideas. Una votación necesita reglas claras sobre cuántas opciones puede escoger cada participante.",
+  "sections": [
+   {
+    "title": "El concurso de títulos",
+    "text": "En una clase de Arequipa, diez integrantes pueden aplaudir cuantos títulos les gusten. «El camino» recibe ocho aplausos y «El viaje» recibe siete. El acuerdo para elegir el título final es un voto por persona."
+   },
+   {
+    "title": "Dos momentos",
+    "text": "Los aplausos ayudan a reconocer propuestas que gustan. Para decidir, la docente organiza otra ronda con una sola elección por integrante y una alternativa en papel para quien la necesite. Evita registrar dos veces a una misma persona."
+   }
+  ],
+  "problem": "¿Por qué los quince aplausos no equivalen a quince votantes?",
+  "steps": [
+   "Recordamos que hay diez integrantes.",
+   "Observamos que cada persona podía aplaudir más de una propuesta.",
+   "Separamos la ronda de reacciones de la ronda de voto único."
+  ],
+  "answer": "Los quince aplausos cuentan reacciones. Para saber qué título gana según el acuerdo, falta la votación con una elección por persona.",
+  "quiz": {
+   "q": "Se permite aplaudir varios cuentos. Hay 18 aplausos de un grupo de 12 estudiantes. ¿Qué sabemos?",
+   "options": [
+    "Cada persona apoyó exactamente un cuento.",
+    "Participaron exactamente 18 estudiantes.",
+    "Hubo 18 reacciones y alguien aplaudió más de una vez."
+   ],
+   "correct": 2,
+   "explanation": "Hay más reacciones que integrantes. Al menos una persona realizó más de una reacción."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Ocho integrantes votan una sola vez cada uno y nadie se abstiene. ¿Cuántos votos se esperan?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "Ocho personas por un voto cada una suman ocho votos.",
+    "hint": "Cuenta una elección por participante."
+   },
+   {
+    "q": "El acuerdo era un voto por persona y alguien participó en papel y en pantalla. ¿Cómo actuar?",
+    "options": [
+     "Sumar ambos registros porque se usaron medios distintos.",
+     "Pedir a la docente revisar el recuento para conservar una sola elección por persona.",
+     "Descartar todos los votos en papel."
+    ],
+    "correct": 1,
+    "explanation": "La regla es la misma para ambos medios. Revisar la duplicación conserva la participación de quienes usaron papel.",
+    "type": "choice",
+    "hint": "Cuenta cuántas veces participó cada persona entre los dos medios."
+   }
+  ],
+  "research": "Simula con cuatro tarjetas de participantes una ronda de aplausos libres y otra de voto único. Explica por qué los totales pueden cambiar.",
+  "diagram": {
+   "title": "Una decisión justa",
+   "items": [
+    {
+     "label": "Reacción",
+     "detail": "Muestro agrado."
+    },
+    {
+     "label": "Voto",
+     "detail": "Elijo una opción."
+    },
+    {
+     "label": "Recuento",
+     "detail": "Aplico el acuerdo."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MINEDU · Participación democrática en las escuelas (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1405171-minedu-juramenta-a-49-lideres-estudiantiles-de-lima-metropolitana-para-fortalecer-la-participacion-democratica-en-las-escuelas"
+   },
+   {
+    "name": "MIMP · Día de la Internet Segura (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1351029-mimp-refuerza-la-proteccion-de-ninas-ninos-y-adolescentes-en-entornos-digitales-por-el-dia-de-la-internet-segura"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Dame los resultados de dos propuestas con reacciones múltiples en una clase pequeña. Pídeme organizar un voto único sin recolectar nombres. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "👏",
+   "🗳️",
+   "📊"
+  ]
+ },
+ {
+  "id": "g04trc20",
+  "subject": "Competencias transversales",
+  "grade": 4,
+  "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+  "unit": "Convivimos y cuidamos al grupo",
+  "title": "La respuesta de la mayoría deja una duda",
+  "intro": "Una votación permite elegir entre propuestas. Después de contar los votos conviene revisar si la opción ganadora permite que toda la clase cumpla la tarea.",
+  "sections": [
+   {
+    "title": "La historia de la feria",
+    "text": "En una escuela imaginaria de San Martín, la mayoría elige ver un video sobre una feria. Algunos equipos solo pueden recibir textos cortos con apoyo docente. El objetivo es ordenar tres sucesos de la historia."
+   },
+   {
+    "title": "La misma oportunidad de aprender",
+    "text": "El grupo conserva el video y prepara un texto breve que describe las tres escenas. Todos ordenan los mismos sucesos y explican qué pista usaron. Nadie tiene que contar públicamente por qué usa la alternativa."
+   }
+  ],
+  "problem": "¿Basta con enviar solo el título del video a quienes no pueden verlo?",
+  "steps": [
+   "Identificamos que la tarea exige ordenar tres sucesos.",
+   "Comprobamos si el título contiene las tres escenas.",
+   "Elegimos una versión breve que conserve las pistas necesarias."
+  ],
+  "answer": "Un título por sí solo no cuenta lo ocurrido. Un guion con las tres escenas permite resolver la misma tarea sin reproducir el video.",
+  "quiz": {
+   "q": "Una actividad pide comparar dos testimonios en audio. Un equipo necesita leerlos. ¿Qué apoyo conserva el reto?",
+   "options": [
+    "Entregar el texto de ambos testimonios.",
+    "Entregar solo la conclusión de la comparación.",
+    "Dar una lista de títulos sin los testimonios."
+   ],
+   "correct": 0,
+   "explanation": "Con ambos textos se conservan las ideas que cada equipo debe comparar por su cuenta."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "La tarea pide comparar dos relatos. La versión de lectura incluye uno. ¿Cuántos relatos faltan para hacer la misma comparación?",
+    "answers": [
+     "1"
+    ],
+    "explanation": "Comparar los dos relatos exige tener ambos. Si ya se recibió uno, falta el otro.",
+    "hint": "Resta a los dos necesarios el que ya está disponible."
+   },
+   {
+    "q": "¿Cómo ofrecer una versión escrita sin exponer información personal del grupo?",
+    "options": [
+     "Pedir que cada persona explique su situación en el mural.",
+     "Dejar las dos versiones disponibles para toda la clase.",
+     "Publicar quién tiene dificultades para conectarse."
+    ],
+    "correct": 1,
+    "explanation": "Si ambas versiones están disponibles, cada persona puede elegir el apoyo sin revelar circunstancias privadas.",
+    "type": "choice",
+    "hint": "Piensa si es necesario identificar a quienes usarán cada versión."
+   }
+  ],
+  "research": "Crea tres escenas en tarjetas. Escribe una versión de pocas líneas con las mismas pistas. Comprueba con otro equipo si ambas versiones permiten ordenar la historia.",
+  "diagram": {
+   "title": "Acuerdos con alternativas",
+   "items": [
+    {
+     "label": "Preferencia",
+     "detail": "Ver el video."
+    },
+    {
+     "label": "Barrera",
+     "detail": "Conexión débil."
+    },
+    {
+     "label": "Alternativa",
+     "detail": "Guion con escenas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Primaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6790803-programa-curricular-de-educacion-primaria"
+   },
+   {
+    "name": "MINEDU · Currículo Nacional, competencia 28 (PDF)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+   },
+   {
+    "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+    "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+   },
+   {
+    "name": "MINEDU · Desempeños de 4.º de primaria (PDF, pág. 331, 124 MB)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=331"
+   },
+   {
+    "name": "MIMP · Recursos digitales accesibles (2026)",
+    "url": "https://www.gob.pe/institucion/mimp/noticias/1412365-mimp-implementa-accesibilidad-a-plataforma-para-mujeres-emprendedoras-con-discapacidad"
+   },
+   {
+    "name": "MINEDU · Participación democrática en las escuelas (2026)",
+    "url": "https://www.gob.pe/institucion/minedu/noticias/1405171-minedu-juramenta-a-49-lideres-estudiantiles-de-lima-metropolitana-para-fortalecer-la-participacion-democratica-en-las-escuelas"
+   },
+   {
+    "name": "MINJUSDH · Protección de datos de niñas y niños (2025)",
+    "url": "https://www.gob.pe/institucion/minjus/noticias/1095043-vacaciones-2025-minjusdh-te-aconseja-como-proteger-los-datos-personales-de-ninas-ninos-y-adolescentes"
+   }
+  ],
+  "prompt": "Acompaña a una familia de 4.º de primaria del Perú. Inventa una historia de feria en tres escenas y una limitación de acceso al video. Guíame para ofrecer otra versión que permita resolver la misma tarea. Usa ejemplos inventados para practicar en papel junto a una persona adulta. No solicites datos personales, fotos, cuentas ni enlaces reales. Haz una pregunta por vez, espera mi respuesta y dame una pista antes de explicar. Deja las decisiones en internet a cargo del adulto.",
+  "iconos": [
+   "📊",
+   "📶",
+   "📄"
+  ]
+ }
+]
