@@ -1,5 +1,21 @@
 # Kantu · Retomar 5.º de secundaria
 
+## Avance en `/workspace/yachay`
+
+Se recuperaron y cotejaron los dos ZIP de `avance-5to`. Los 8.026 materiales de ese corte conservan sus huellas. El inventario actual contiene 8.328 recursos, incluidas las 296 locuciones recuperadas y tres videoclases con sus portadas.
+
+Comunicación de 5.º ya tiene 184 fichas y 552 preguntas. Oralidad tiene 60 fichas, Lectura y Literatura 64 y Escritura 60. Se preservaron las fichas 01–48 de cada frente, con el ajuste previsto en la tercera pregunta de la ficha 42 de Escritura. Las notas de cada frente permanecen en `tmp/colegio`, `tmp/admision` y `tmp/universidad`.
+
+Pasó `qa/probar-curso.sh 11 'Comunicación'` con 184 temas abiertos en Chromium, 920 páginas de fichas y 1.213 citas. Pasó también `python qa/narraciones.py --completo` con 675 lecturas y 2.906 dictados. Los tres casos de Lectura con dos localizadores de una misma obra muestran las dos partes en la ficha. El TSV del frente conserva ambas y el catálogo global ofrece un salto directo por obra.
+
+El APK local está en `dist/Kantu-Prueba.apk`, con su huella en `dist/Kantu-Prueba.sha256`. Pasaron la firma v2 y v3, `qa/apk.py dist/Kantu-Prueba.apk --primaria` y `sha256sum -c`. Se verificaron los 8.328 materiales dentro del APK. Durante el armado se detectó un aviso de atributos SVG en la ficha preexistente `g08arv38` de Arte y Cultura. El APK usa la firma local de pruebas. Las comprobaciones del curso usaron Chromium y el APK no se instaló en un dispositivo Android.
+
+El cotejo editorial sigue pendiente para 27 páginas de 16 PDF de Oralidad. El proxy devolvió 403 al intentar recuperar los originales. El detalle está en `tmp/colegio/g11coo_qa.log`. Lectura conserva cuatro URL pendientes de revalidación en `tmp/admision/col11/validacion_contenido.log`. Se guardó la propuesta de dominios en el borrador del entorno. Tras aplicar el acceso, recupera los PDF citados, conserva sus huellas y repite solo el cotejo pendiente. La secuencia continúa con Ciencia y Tecnología una vez cerrado Comunicación.
+
+Para la entrega de GitHub Releases, hacen falta los cursos restantes y la clave de firma del entorno original. La clave local de pruebas de esta máquina tiene otro certificado. La publicación de la versión 0.0.1 debe conservar las publicaciones previas y permitir actualizar el APK estable.
+
+## Corte original `avance-5to`
+
 Corte del 1 de enero de 2027. El desarrollo está en pausa. [Descargar los archivos del avance](https://github.com/TecMarcX/Kantu/releases/tag/avance-5to) · [Prompt para copiar](https://github.com/TecMarcX/Kantu/releases/download/avance-5to/Prompt.txt).
 
 ## Cómo continuar

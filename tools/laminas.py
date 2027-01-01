@@ -498,6 +498,21 @@ ficha_publicada('matp113',15,'Guía ilustrada del museo de la PUCP','Cómo se en
 ficha_publicada('matp113',16,'Guía ilustrada del museo de la PUCP','La canasta de cartulina y su borde',
  'Mira la canasta terminada y los pasos 5 y 6. Distingue el borde, la base, el asa y la pared. La ficha propone transformar la idea en un envase cilíndrico cerrado y sin asa. ¿Qué superficie nueva se debe contar al calcular el material?',
  'g11mag72','cartulina~envase cilíndrico~borde de canasta~área de material',grados=[11],cursos=['Matemática','Arte y Cultura'])
+ficha_publicada('alumnosm',3,'Guía ilustrada de visita','Cómo elegir un museo según lo que queremos aprender',
+ 'Lee las dos recomendaciones de la parte inferior. Redacta un pedido de visita para tu promoción con un objetivo, una actividad vinculada a la colección y una consulta concreta sobre la atención a tu grupo.',
+ 'g11coe01','museo~plan de visita~propósito de aprendizaje',grados=[11],cursos=['Comunicación'])
+ficha_publicada('entrevistaspcm',9,'Ficha de la Secretaría de Gobierno Digital','Cómo escribir una guía de entrevista',
+ 'Contrasta las recomendaciones de la página impresa 11 con la pregunta «¿No te parece excelente el servicio?». Reescríbela para que la persona pueda contar lo que ocurrió, aunque su experiencia haya sido distinta a la tuya.',
+ 'g11coe03','guía de entrevista~pregunta abierta~pregunta dirigida',grados=[11],cursos=['Comunicación'])
+ficha_publicada('litb3563',2,'Leyenda del mapa lingüístico','Familias, colores y números del mapa lingüístico del Perú',
+ 'Busca dos números que compartan color y explica qué tienen en común. Lee el mapa junto a esta leyenda. En la reseña de la obra, indica a qué edición corresponden las categorías y evita dar la cantidad de esta lámina como cifra actual.',
+ 'g11coe04','leyenda de mapa~familias lingüísticas~diversidad cultural',grados=[11],cursos=['Comunicación'])
+ficha_publicada('lita2730',3,'Boletín ilustrado de la Casa de la Literatura Peruana','Dos poemarios de Minerva en 1927',
+ 'Compara los comentarios y las fotografías de los libros de Magda Portal y Carlos Oquendo de Amat. ¿Cuál menciona un formato inusual? Elige un dato que puedan comprobar ambas fichas y una valoración que exigiría contrastar con otra fuente.',
+ 'g11col23','Minerva~vanguardia peruana~poemario~libro objeto',grados=[11],cursos=['Comunicación'])
+ficha_publicada('lita3031',40,'Página comentada de la Casa de la Literatura Peruana','Recursos de la narrativa gráfica',
+ 'En la página impresa 38, compara la cartela con los globos de diálogo. Distingue cómo se representan la voz, un ruido y el movimiento. Convierte un episodio de un relato en tres viñetas y justifica qué decides mostrar en cada una.',
+ 'g11coe41','narrativa gráfica~viñetas~cartelas~líneas cinéticas',grados=[11],cursos=['Comunicación','Arte y Cultura'])
 reg={d['id']:d for d in ls}
 assert len(reg)==len(ls)
 for line in (PERU/'temas_laminas.tsv').read_text().splitlines():
