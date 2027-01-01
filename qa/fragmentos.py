@@ -22,6 +22,9 @@ try:
  assert start[1],start
  assert not any('/packs/p' in e for e in events),events
  assert any('/packs/s' in e for e in events),events
+ page.evaluate("inspect.show('search',{query:'El proceso de la literatura',filter:'readings'})")
+ assert 'Siete ensayos' in page.locator('#filter-results').inner_text()
+ assert not any('/packs/p' in e for e in events),events
  frame=page.evaluate("""()=>{
  let q=inspect;let idx=new Set(),num=0,err=[];
  for(let d of q.lessons){

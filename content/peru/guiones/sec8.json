@@ -1,0 +1,3088 @@
+[
+ {
+  "id": "sec801",
+  "title": "Por qué dos cambios del 20 % no se anulan",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "descuento",
+   "porcentajes sucesivos",
+   "base de cálculo",
+   "recuperar un precio",
+   "variación porcentual",
+   "aumento",
+   "factor equivalente"
+  ],
+  "zone": "C",
+  "intro": "Sigue el precio de una casaca en una feria. Compara una rebaja y un aumento, y halla qué porcentaje recupera el precio inicial.",
+  "task": "Una prenda de S/ 150 baja un 40 %. ¿Qué fracción del nuevo precio debes sumar para volver al inicial?",
+  "answer": "Tras la rebaja queda el 60 % de 150, que es S/ 90. Hay que recuperar S/ 60. La fracción buscada es 60/90 = 2/3 del precio rebajado. Dos tercios de 90 son 60.",
+  "cover": 3,
+  "frames": [
+   [
+    "Precio en soles",
+    "En una feria escolar, una casaca cuesta cien soles. La línea punteada nos ayudará a comparar todos los precios con este valor.",
+    "cotas",
+    "El precio de la casaca, en soles",
+    "Precio inicial~Tras la rebaja~Tras el alza",
+    "100,80,96",
+    1
+   ],
+   [
+    "Primera base",
+    "El veinte por ciento de cien es veinte. Restamos veinte soles. Tras la rebaja, la casaca cuesta ochenta soles.",
+    "cotas",
+    "100 × 0,80 = 80",
+    "Precio inicial~Tras la rebaja~Tras el alza",
+    "100,80,96",
+    2
+   ],
+   [
+    "La base cambió",
+    "Después sube el veinte por ciento del precio rebajado. Ahora cada décimo vale ocho soles. El aumento de dos décimos es de dieciséis soles.",
+    "label",
+    "0,20 × 80 = 16"
+   ],
+   [
+    "Dos cambios, un saldo",
+    "Sumamos dieciséis a ochenta. La barra morada queda corta en cuatro soles. El segundo cambio se aplicó a una base menor.",
+    "cotas",
+    "80 + 16 = 96",
+    "Precio inicial~Tras la rebaja~Tras el alza",
+    "100,80,96"
+   ],
+   [
+    "Combina los factores",
+    "Multiplicar por ocho décimos y luego por uno coma dos equivale a conservar el noventa y seis por ciento del precio inicial.",
+    "label",
+    "0,80 × 1,20 = 0,96"
+   ],
+   [
+    "¿Cuánto falta recuperar?",
+    "Para volver de ochenta a cien se deben sumar veinte soles. Divide esa diferencia entre ochenta porque ese es el precio al que se aplicará el aumento.",
+    "label",
+    "20 ÷ 80 = 0,25 = 25 %"
+   ],
+   [
+    "Comprueba con otro monto",
+    "En una casaca de doscientos soles, la rebaja del veinte por ciento deja ciento sesenta. Si se aumenta la cuarta parte de ciento sesenta, volvemos a doscientos.",
+    "cotas",
+    "160 × 1,25 = 200",
+    "Precio inicial~Menos 20 %~Más 25 %",
+    "200,160,200"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 152",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=152"
+   }
+  ]
+ },
+ {
+  "id": "sec802",
+  "title": "Cómo se construye un exponente negativo",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "potencias de diez",
+   "exponente negativo",
+   "exponente entero",
+   "notación científica",
+   "notación exponencial",
+   "menos que uno",
+   "potencias negativas"
+  ],
+  "zone": "C",
+  "intro": "Construye una tabla dividiendo entre diez en cada paso. Úsala para interpretar la medida de una lámina metálica muy delgada.",
+  "task": "Una medida de 0,00072 m se escribe con un coeficiente desde 1 hasta menos de 10. ¿Qué coeficiente y exponente se usan?",
+  "answer": "Desde 7,2 se divide entre 10 cuatro veces para llegar a 0,00072. La escritura es 7,2 × 10⁻⁴ m. El coeficiente está entre 1 y 10, sin llegar a 10.",
+  "cover": 4,
+  "frames": [
+   [
+    "Una fila que se divide entre diez",
+    "Empezamos con diez al cuadrado, que es cien. Al dividir entre diez obtenemos diez a la primera. El exponente baja en una unidad.",
+    "potenciaDiez",
+    1,
+    2,
+    1
+   ],
+   [
+    "¿Qué valor corresponde al cero?",
+    "Volvemos a dividir entre diez. Diez entre diez da uno. Así, diez elevado a cero vale uno y la misma regla se conserva en la tabla.",
+    "potenciaDiez",
+    1,
+    1,
+    0
+   ],
+   [
+    "Un paso más hacia la derecha",
+    "Divide uno entre diez. El resultado es un décimo. El exponente desciende desde cero hasta menos uno y el valor sigue siendo positivo.",
+    "potenciaDiez",
+    1,
+    0,
+    "-1"
+   ],
+   [
+    "De décimos a milésimos",
+    "Al repetir dos veces la división aparecen un centésimo y un milésimo. Diez elevado a menos tres equivale a uno entre mil.",
+    "potenciaDiez",
+    1,
+    "-1",
+    "-3"
+   ],
+   [
+    "Aplicar la potencia a una medida",
+    "Una lámina tiene un espesor de tres milésimos de metro. Parte de tres y divídelo entre diez tres veces. Ahora la segunda fila muestra esos productos.",
+    "potenciaDiez",
+    3,
+    0,
+    "-3"
+   ],
+   [
+    "La misma medida de dos formas",
+    "Si en lugar de tres milésimos escribimos treinta diezmilésimos, el valor permanece igual. El coeficiente es diez veces mayor y la potencia es diez veces menor.",
+    "label",
+    "3 × 10⁻³ = 30 × 10⁻⁴"
+   ],
+   [
+    "Elegir la forma científica",
+    "En la notación científica de una medida positiva, el coeficiente debe ser como mínimo uno y menor que diez. Entre las dos expresiones seleccionamos la que empieza en tres.",
+    "label",
+    "0,003 m = 3 × 10⁻³ m"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 151",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=151"
+   }
+  ]
+ },
+ {
+  "id": "sec803",
+  "title": "Del histograma a la línea de frecuencias",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "intervalos",
+   "histograma",
+   "clase",
+   "polígono de frecuencias",
+   "marca de clase",
+   "amplitud",
+   "tiempo de espera"
+  ],
+  "zone": "C",
+  "intro": "Con los minutos de espera de veinte personas, construye un histograma y luego usa los puntos medios para dibujar el polígono de frecuencias.",
+  "task": "Si seis personas esperaron desde 10 hasta menos de 15 minutos, ¿qué punto se dibuja en el polígono? ¿Cuántas esperaron exactamente 12,5 minutos?",
+  "answer": "Se coloca el punto con coordenada horizontal 12,5, el centro de la clase, y vertical 6, la frecuencia. La agrupación impide saber cuántas personas esperaron exactamente 12,5 minutos.",
+  "cover": 4,
+  "frames": [
+   [
+    "El significado de las bases",
+    "Anotamos veinte esperas menores que veinte minutos. Los intervalos miden cinco minutos e incluyen su inicio. Una espera de cinco minutos pertenece al segundo intervalo.",
+    "frecuencias",
+    "contar",
+    5,
+    0,
+    3,
+    8,
+    6,
+    3
+   ],
+   [
+    "Leer las alturas",
+    "Desde cinco hasta menos de diez minutos hay ocho casos. Las bases tienen la misma amplitud, por lo que podemos comparar las frecuencias usando las alturas.",
+    "frecuencias",
+    "barras",
+    5,
+    0,
+    3,
+    8,
+    6,
+    3
+   ],
+   [
+    "Controlar el total",
+    "Reúne los conteos de todas las barras. Tres, ocho, seis y tres completan las veinte esperas. Cada dato debe figurar en un único intervalo.",
+    "label",
+    "3 + 8 + 6 + 3 = 20"
+   ],
+   [
+    "Localizar el centro",
+    "La primera marca de clase es el promedio de cero y cinco. En la siguiente clase se promedian cinco y diez. La marca indica la ubicación horizontal del punto.",
+    "frecuencias",
+    "centros",
+    5,
+    0,
+    3,
+    8,
+    6,
+    3
+   ],
+   [
+    "Une las marcas a la altura de cada barra",
+    "Coloca cada punto en el centro del borde superior. Traza segmentos entre puntos consecutivos. El punto más alto corresponde a la segunda clase.",
+    "frecuencias",
+    "poligono",
+    5,
+    0,
+    3,
+    8,
+    6,
+    3
+   ],
+   [
+    "¿Qué representa el pico?",
+    "Retiramos las barras. El punto sobre siete coma cinco resume ocho esperas del intervalo completo. Es posible que nadie haya esperado justo siete minutos y medio.",
+    "frecuencias",
+    "solo",
+    5,
+    0,
+    3,
+    8,
+    6,
+    3
+   ],
+   [
+    "Leer sin inventar datos",
+    "Podemos sumar los dos primeros grupos. Once personas esperaron menos de diez minutos. Para contar las que esperaron menos de ocho necesitaríamos datos más detallados.",
+    "frecuencias",
+    "barras",
+    5,
+    0,
+    3,
+    8,
+    6,
+    3
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 172",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=172"
+   }
+  ]
+ },
+ {
+  "id": "sec804",
+  "title": "Dos dados y treinta y seis resultados",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "dados",
+   "resultados equiprobables",
+   "probabilidad",
+   "al menos un seis",
+   "suceso contrario",
+   "suma de dos dados",
+   "pares ordenados"
+  ],
+  "zone": "C",
+  "intro": "Distingue los resultados de dos dados por su color. Averigua qué suma es más frecuente en el modelo y calcula la probabilidad de ver al menos un seis.",
+  "task": "En dos dados justos e independientes, ¿es más probable obtener suma 8 o suma 10?",
+  "answer": "La suma 8 aparece en cinco pares, desde (2, 6) hasta (6, 2). La suma 10 solo aparece en (4, 6), (5, 5) y (6, 4). Como 5/36 supera a 3/36, la suma 8 es más probable.",
+  "cover": 3,
+  "frames": [
+   [
+    "Un dado por cada eje",
+    "Las filas representan el dado verde y las columnas, el azul. Si los dos son justos e independientes, cada uno de los treinta y seis pares tiene la misma probabilidad.",
+    "dados",
+    "todos"
+   ],
+   [
+    "El orden da información",
+    "La casilla resaltada indica seis en el verde y uno en el azul. En la primera fila y la última columna aparece el resultado inverso. Ambos suman siete.",
+    "dados",
+    "par",
+    6
+   ],
+   [
+    "La menor suma posible",
+    "Escribimos las sumas dentro de las casillas. Solo dos unos dan una suma de dos. Hay una sola casilla favorable de las treinta y seis.",
+    "dados",
+    "suma",
+    2
+   ],
+   [
+    "La diagonal del siete",
+    "Ahora busca el siete. La diagonal recorre seis filas porque cada valor del dado verde tiene un compañero posible para completar siete. Ninguna suma ocupa más casillas.",
+    "dados",
+    "suma",
+    7
+   ],
+   [
+    "Al menos un seis",
+    "Cambiamos de pregunta. Nos sirven la fila del seis y la columna del seis. Como comparten una esquina, contamos seis casillas más cinco.",
+    "dados",
+    "almenos",
+    6
+   ],
+   [
+    "El suceso contrario",
+    "También podemos contar los pares que carecen de seises. Quedan cinco opciones por dado. Al multiplicarlas obtenemos veinticinco pares.",
+    "dados",
+    "ninguno",
+    6
+   ],
+   [
+    "Dos caminos, el mismo resultado",
+    "Si de los treinta y seis resultados retiramos los veinticinco sin seises, quedan once. La probabilidad de observar por lo menos un seis es once sobre treinta y seis.",
+    "label",
+    "1 − 25/36 = 11/36"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 173",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=173"
+   }
+  ]
+ },
+ {
+  "id": "sec805",
+  "title": "Reconstruir la recta de un depósito",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "pendiente",
+   "función afín",
+   "función lineal",
+   "cambio por minuto",
+   "valor inicial",
+   "dos puntos",
+   "variación",
+   "término independiente"
+  ],
+  "zone": "C",
+  "intro": "Un depósito recibe agua a un ritmo constante. Dos lecturas bastan para averiguar cuánto había al inicio y prever una lectura intermedia.",
+  "task": "En otra prueba hay 8 litros al minuto 1 y 20 al minuto 5. Con ingreso constante y sin salidas, ¿cuántos litros había inicialmente?",
+  "answer": "El incremento es de 12 litros en 4 minutos. Dividir da 3 litros por minuto. Un minuto antes de la primera lectura había 8 − 3 = 5 litros. Al minuto 5 se comprueba que 5 + 3 × 5 = 20.",
+  "cover": 4,
+  "frames": [
+   [
+    "Dos lecturas",
+    "En el minuto uno hay cinco litros. En el minuto cuatro hay once. Durante esos cuatro minutos el agua entró siempre al mismo ritmo y nada salió del depósito.",
+    "cards",
+    "1 min → 5 L",
+    "4 min → 11 L"
+   ],
+   [
+    "Compara los intervalos",
+    "Se añadieron seis litros y transcurrieron tres minutos. Dividir el cambio del volumen entre el tiempo transcurrido nos da dos litros por minuto.",
+    "label",
+    "(11 − 5) ÷ (4 − 1) = 2"
+   ],
+   [
+    "Retrocede un minuto",
+    "Si después de un minuto había cinco litros y entraron dos en ese minuto, al inicio había tres. Marca ese valor en el eje vertical.",
+    "pares",
+    2,
+    3,
+    1,
+    "min",
+    "L",
+    "linea"
+   ],
+   [
+    "La regla del volumen",
+    "Cada minuto suma dos litros a los tres del inicio. Al minuto dos el depósito contiene siete litros y al minuto tres contiene nueve.",
+    "pares",
+    2,
+    3,
+    3,
+    "min",
+    "L",
+    "linea"
+   ],
+   [
+    "Comprueba con la segunda lectura",
+    "Usa cuatro minutos. Dos por cuatro es ocho, más los tres litros del inicio da once. El punto final coincide con la lectura observada.",
+    "pares",
+    2,
+    3,
+    4,
+    "min",
+    "L",
+    "linea"
+   ],
+   [
+    "Grafica solo lo que ingresó",
+    "Si dibujas solo el agua que entró, empiezas en cero. La pendiente se mantiene. El volumen del depósito supera en tres litros al volumen añadido.",
+    "pares",
+    2,
+    0,
+    4,
+    "min",
+    "L",
+    "linea"
+   ],
+   [
+    "Pon a prueba el modelo",
+    "Podemos estimar el volumen a los dos minutos y medio. Para prever qué ocurre mucho después, primero hay que verificar la capacidad y el flujo.",
+    "label",
+    "3 + 2 × 2,5 = 8 litros"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 159",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   }
+  ]
+ },
+ {
+  "id": "sec806",
+  "title": "Rectángulos que conservan el área",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "proporción inversa",
+   "proporcionalidad inversa",
+   "magnitudes inversas",
+   "producto constante",
+   "rectángulo",
+   "área fija",
+   "perímetro"
+  ],
+  "zone": "C",
+  "intro": "Rediseña un huerto de veinticuatro metros cuadrados. Analiza qué ocurre con el largo y con el contorno al cambiar el ancho.",
+  "task": "Para un área de 24 m² se elige un ancho de 1,5 m. ¿Cuál es el otro lado y cuántos metros mide el contorno?",
+  "answer": "Divide 24 entre 1,5 para obtener 16 m. El contorno es 2 × (16 + 1,5) = 35 m. Comprueba el área multiplicando 16 por 1,5.",
+  "cover": 2,
+  "frames": [
+   [
+    "Fija la superficie",
+    "El huerto debe tener veinticuatro metros cuadrados. Cada celda representa un metro cuadrado. Con dos filas de doce celdas se cumple la condición.",
+    "area",
+    12,
+    2,
+    "suelo"
+   ],
+   [
+    "Duplica el ancho",
+    "Para formar cuatro filas con las mismas veinticuatro celdas, cada fila tendrá seis. Al duplicar el ancho, el largo se reduce a la mitad.",
+    "area",
+    6,
+    4,
+    "suelo"
+   ],
+   [
+    "Ensaya otro diseño",
+    "Con tres filas, corresponden ocho celdas a cada una. Los lados cambian y el producto de sus longitudes se mantiene en veinticuatro.",
+    "area",
+    8,
+    3,
+    "suelo"
+   ],
+   [
+    "Expresa la relación",
+    "Para hallar el largo en metros divide veinticuatro entre el ancho en metros. Solo se admiten anchos positivos. El modelo describe una proporcionalidad inversa.",
+    "label",
+    "largo = 24 ÷ ancho"
+   ],
+   [
+    "Mide el borde del primer diseño",
+    "Para colocar una cerca contamos los cuatro bordes. Dos lados de doce metros y dos de dos suman veintiocho metros.",
+    "area",
+    12,
+    2,
+    "borde"
+   ],
+   [
+    "Mide un borde diferente",
+    "Un huerto de seis por cuatro necesita veinte metros de cerca. La superficie permanece y el perímetro disminuye ocho metros frente al primer diseño.",
+    "area",
+    6,
+    4,
+    "borde"
+   ],
+   [
+    "Decide qué conviene comparar",
+    "El suelo que se acondiciona cuesta lo mismo por área en ambos casos. Si la cerca se cobra por metro, el diseño de seis por cuatro necesita menos dinero para el borde.",
+    "cards",
+    "24 m²",
+    "28 m frente a 20 m"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 159",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=159"
+   }
+  ]
+ },
+ {
+  "id": "sec807",
+  "title": "Al ampliar un molde, ¿qué pasa con el área?",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "semejanza de triángulos",
+   "razón de áreas",
+   "lados correspondientes",
+   "semejanza",
+   "perímetro",
+   "factor de escala"
+  ],
+  "zone": "C",
+  "intro": "Compara dos plantillas triangulares. Averigua por qué el factor del contorno difiere del que cambia la superficie.",
+  "task": "Un triángulo se amplía con razón 5/2. El original tiene perímetro de 14 cm y área de 8 cm². ¿Cuáles son las nuevas medidas?",
+  "answer": "El contorno se multiplica por 5/2 y llega a 35 cm. La superficie se multiplica por (5/2)² = 25/4. Entonces pasa de 8 a 50 cm².",
+  "cover": 3,
+  "frames": [
+   [
+    "Busca los lados correspondientes",
+    "Compara el lado más corto con el más corto, y sigue el orden de longitudes. En la ampliación, seis pasa a nueve, ocho a doce y diez a quince.",
+    "svg",
+    "g08mag08"
+   ],
+   [
+    "Tres razones coinciden",
+    "Cada longitud mayor dividida entre su correspondiente menor produce tres medios. Al comprobar los tres pares justificamos la semejanza de estos triángulos.",
+    "label",
+    "9/6 = 12/8 = 15/10 = 3/2"
+   ],
+   [
+    "Suma las longitudes",
+    "El contorno inicial mide veinticuatro centímetros y el nuevo mide treinta y seis. La comparación de perímetros conserva la razón de los lados.",
+    "cards",
+    "6 + 8 + 10 = 24",
+    "9 + 12 + 15 = 36"
+   ],
+   [
+    "Ancho y altura cambian juntos",
+    "Multiplica base por altura y divide entre dos. Con ocho y seis resulta veinticuatro. Con doce y nueve resulta cincuenta y cuatro. Son centímetros cuadrados.",
+    "svg",
+    "g08mag12"
+   ],
+   [
+    "El factor aparece dos veces",
+    "Tanto la base como la altura reciben el mismo factor. Al multiplicarlas aparecen dos factores de tres medios. El área se multiplica por nueve cuartos.",
+    "label",
+    "(3/2) × (3/2) = 9/4"
+   ],
+   [
+    "Comprueba en sentido inverso",
+    "Divide cincuenta y cuatro entre veinticuatro. Esa razón compara superficies. Para recuperar la razón de longitudes toma su raíz cuadrada positiva.",
+    "label",
+    "√(54/24) = √(9/4) = 3/2"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 165",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=165"
+   }
+  ]
+ },
+ {
+  "id": "sec808",
+  "title": "Dos alturas en una pirámide",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "pirámide",
+   "área lateral",
+   "volumen de una pirámide",
+   "apotema lateral",
+   "prisma",
+   "altura perpendicular",
+   "desarrollo plano"
+  ],
+  "zone": "C",
+  "intro": "Identifica qué segmento sirve para calcular el material que recubre una pirámide regular y cuál sirve para hallar el espacio que encierra.",
+  "task": "Una pirámide regular tiene base cuadrada de 6 cm de lado, altura interior de 4 cm y apotema lateral de 5 cm. ¿Qué área lateral y volumen tiene?",
+  "answer": "Cada triángulo tiene un área de 6 × 5 ÷ 2 = 15 cm². Las cuatro caras suman 60 cm². La base mide 36 cm². El volumen es 36 × 4 ÷ 3 = 48 cm³.",
+  "cover": 1,
+  "frames": [
+   [
+    "Despliega una maqueta",
+    "Al abrir una pirámide regular de base cuadrada aparecen cuatro triángulos iguales y un cuadrado. Para cubrir las paredes nos interesan los cuatro triángulos.",
+    "svg",
+    "g08mag26"
+   ],
+   [
+    "Cambia de modelo y observa los segmentos",
+    "Ahora el lado de la base mide diez centímetros. El segmento rojo mide trece y termina en el borde. El otro baja perpendicularmente al centro y mide doce.",
+    "svg",
+    "g08mag27"
+   ],
+   [
+    "Recubre las caras inclinadas",
+    "La apotema lateral es la altura del triángulo en cada cara. Multiplica diez por trece y divide entre dos. Luego suma las áreas de las cuatro caras.",
+    "label",
+    "4 × (10 × 13 ÷ 2) = 260 cm²"
+   ],
+   [
+    "Calcula el volumen",
+    "Para el volumen usamos la altura perpendicular al plano de la base. El cuadrado tiene área cien. Multiplica por doce y divide entre tres.",
+    "label",
+    "100 × 12 ÷ 3 = 400 cm³"
+   ],
+   [
+    "Compara con un prisma",
+    "Observa otro par de cuerpos. Si tienen la misma área de base e igual altura perpendicular, el volumen de la pirámide es un tercio del volumen del prisma.",
+    "svg",
+    "g08mag28"
+   ],
+   [
+    "Revisa las unidades",
+    "El recubrimiento lateral se mide en unidades cuadradas. El espacio interior se mide en unidades cúbicas. La pregunta decide qué altura utilizar.",
+    "cards",
+    "Caras → cm²",
+    "Volumen → cm³"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 166",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=166"
+   }
+  ]
+ },
+ {
+  "id": "sec809",
+  "title": "Leer una escala por tramos de la SUNAT",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "tramos",
+   "porcentajes",
+   "UIT",
+   "escala progresiva",
+   "SUNAT",
+   "impuesto",
+   "tasa marginal"
+  ],
+  "zone": "C",
+  "intro": "Trabaja con un ejemplo histórico de 2024. Divide una base imponible ya calculada entre dos tramos y comprueba el resultado en soles.",
+  "task": "En el mismo ejemplo histórico, la base imponible es 6 UIT. ¿Cuánto suman los dos tramos en UIT y en soles de 2024?",
+  "answer": "Las primeras 5 UIT aportan 5 × 0,08 = 0,40 UIT. La sexta aporta 0,14 UIT. El total de 0,54 UIT, multiplicado por 5 150 soles por UIT, da S/ 2 781.",
+  "cover": 2,
+  "frames": [
+   [
+    "Usa el año del ejemplo",
+    "En el ejemplo de la SUNAT de dos mil veinticuatro, una unidad impositiva tributaria valía cinco mil ciento cincuenta soles. Ese valor puede cambiar según el año.",
+    "cards",
+    "Año 2024",
+    "1 UIT",
+    "S/ 5150"
+   ],
+   [
+    "Identifica la base",
+    "Partimos de una base imponible de ocho unidades ya calculada después de las deducciones del ejemplo. Cada casilla representa una unidad. Marca primero cinco.",
+    "tiras",
+    5,
+    8
+   ],
+   [
+    "Separa los tramos",
+    "Las primeras cinco unidades reciben la tasa del ocho por ciento. Las tres restantes están dentro del segundo tramo y reciben la tasa del catorce por ciento.",
+    "svg",
+    "g08maq47"
+   ],
+   [
+    "Calcula las partes",
+    "Ocho por ciento de cinco es cero coma cuarenta. Catorce por ciento de tres es cero coma cuarenta y dos. Ambas cantidades todavía están expresadas en unidades tributarias.",
+    "cards",
+    "5 × 0,08 = 0,40",
+    "3 × 0,14 = 0,42"
+   ],
+   [
+    "Cambia de unidad",
+    "Multiplicamos la suma de ambas partes por el valor en soles de la unidad para ese año. El resultado es cuatro mil doscientos veintitrés soles.",
+    "label",
+    "0,82 × 5150 = S/ 4223"
+   ],
+   [
+    "Haz una prueba de control",
+    "Divide el resultado en unidades tributarias entre las ocho unidades de la base. La proporción global queda entre el ocho y el catorce por ciento, como se esperaba.",
+    "label",
+    "0,82 ÷ 8 = 10,25 %"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 152",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=152"
+   },
+   {
+    "name": "SUNAT · Ejemplo de quinta categoría de 2024",
+    "url": "https://www.gob.pe/7319-calcular-el-impuesto-a-la-renta-de-quinta-categoria"
+   },
+   {
+    "name": "SUNAT · Declaración y pago de rentas del trabajo",
+    "url": "https://personas.sunat.gob.pe/trabajador-dependiente/declaracion-pago-0"
+   }
+  ]
+ },
+ {
+  "id": "sec810",
+  "title": "Cuando tres noticias vienen de una sola fuente",
+  "subjects": [
+   "Comunicación"
+  ],
+  "keys": [
+   "información",
+   "verificar",
+   "radio",
+   "origen",
+   "dato",
+   "fuentes independientes",
+   "contraste de fuentes"
+  ],
+  "zone": "C",
+  "intro": "Sigue la ruta de un anuncio escolar ficticio y descubre cómo verificar su contenido antes de repetirlo en la radio.",
+  "task": "Dos páginas afirman que la feria se postergó. Ambas adjuntan la misma captura sin fecha. ¿Qué necesitas para informar al colegio?",
+  "answer": "Busca el aviso completo, su fecha y su autor. Consulta la programación vigente o a la organización de la feria. Las dos copias proceden de la misma imagen y podrían corresponder a otro año.",
+  "cover": 3,
+  "frames": [
+   [
+    "El anuncio de las ocho",
+    "Imagina que escuchas un aviso en la radio del colegio. Mañana, dicen, la sala de lectura abrirá a las ocho. Vas a preparar la noticia del recreo.",
+    "textoMarcado",
+    "Radio escolar",
+    "Mañana abriremos *a las ocho*.",
+    "Identifica el dato que quieres comprobar."
+   ],
+   [
+    "Dos coincidencias",
+    "Otra emisora anuncia lo mismo. Un boletín del barrio repite la hora. Hay tres publicaciones que coinciden. ¿De dónde obtuvo cada una el horario?",
+    "cotejo",
+    "Tres publicaciones, el mismo horario",
+    "La sala atenderá *desde las ocho*.",
+    "Habrá atención *a partir de las ocho*.",
+    "Emisora local",
+    "Boletín vecinal"
+   ],
+   [
+    "Rastrea el origen",
+    "Al preguntar a las tres redacciones descubres que todas leyeron un mismo volante. Varias publicaciones pueden depender de una sola fuente.",
+    "cadena",
+    1,
+    "Origen~1 volante~del año pasado",
+    "Reproducción~3 medios~del barrio",
+    "Dato~8 a. m.~sin verificar"
+   ],
+   [
+    "Revisa el año",
+    "En la parte inferior del volante se lee una fecha del año pasado. El dato se refería a otra jornada. Todavía falta comprobar el horario actual.",
+    "textoMarcado",
+    "Pie del volante",
+    "Programa de la *edición anterior*",
+    "La fecha cambia el alcance de la información."
+   ],
+   [
+    "Contrasta con la programación actual",
+    "La encargada de la sala confirma la hora vigente con la programación actualizada. Mañana abrirán a las nueve. El anuncio anterior necesita una corrección.",
+    "cotejo",
+    "Dos documentos de años distintos",
+    "Apertura a las *ocho*.",
+    "Apertura a las *nueve*.",
+    "Volante anterior",
+    "Programa vigente"
+   ],
+   [
+    "Comunica la corrección",
+    "Identifica la jornada, comunica el horario vigente y explica de dónde salió la confusión. Así los oyentes tienen suficiente información para corregir sus planes.",
+    "textoMarcado",
+    "Boletín del recreo",
+    "Mañana la sala abrirá *a las nueve*.",
+    "La responsable confirmó el programa de esta edición."
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 94",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=94"
+   },
+   {
+    "name": "JNE · Formación de periodistas para verificar información, 2026",
+    "url": "https://www.gob.pe/institucion/jne/noticias/1452882-jne-capacita-a-61-periodistas-contra-la-desinformacion-electoral"
+   }
+  ]
+ },
+ {
+  "id": "sec811",
+  "title": "Dos avisos con «se» y dos concordancias",
+  "subjects": [
+   "Comunicación"
+  ],
+  "keys": [
+   "se impersonal",
+   "pasiva refleja",
+   "concordancia verbal",
+   "sujeto paciente",
+   "aviso",
+   "verbo en plural"
+  ],
+  "zone": "C",
+  "intro": "Corrige dos avisos de una biblioteca en los que cambia la relación entre el verbo y los grupos de palabras con sentido plural.",
+  "task": "Completa «Se ___ cuadernos y se ___ a los visitantes». Usa repartir y orientar en presente y justifica cada elección.",
+  "answer": "Se reparten cuadernos y se orienta a los visitantes. Cuadernos es el sujeto paciente plural de la primera construcción. La segunda es impersonal con se y se mantiene en singular.",
+  "cover": 2,
+  "frames": [
+   [
+    "Una acción en la biblioteca",
+    "Lee el aviso sobre la recepción de libros. Cambia un libro por varios. Escucha cómo la forma del verbo también necesita cambiar.",
+    "cotejo",
+    "Una donación o varias",
+    "Se *recibe* un libro.",
+    "Se *reciben* varios libros.",
+    "Singular",
+    "Plural"
+   ],
+   [
+    "Una prueba de sustitución",
+    "Un libro es recibido por el equipo. Varios libros son recibidos por el equipo. En las dos oraciones los libros reciben la acción.",
+    "cotejo",
+    "Identifica el sujeto paciente",
+    "Un libro *es recibido*.",
+    "Varios libros *son recibidos*.",
+    "Una unidad",
+    "Varias unidades"
+   ],
+   [
+    "El aviso que publicaremos",
+    "En se reciben libros, libros es sujeto paciente y va en plural. Por eso se escribe reciben. Esta construcción se llama pasiva refleja.",
+    "textoMarcado",
+    "Pasiva refleja",
+    "Se *reciben libros* en buen estado.",
+    "El verbo concuerda con el sujeto paciente."
+   ],
+   [
+    "Cambia de aviso",
+    "La biblioteca también orienta a quienes la visitan. Cambia al visitante por a los visitantes. Esta vez el verbo conserva el singular.",
+    "cotejo",
+    "Un servicio para el público",
+    "Se *orienta* al visitante.",
+    "Se *orienta* a los visitantes.",
+    "Una persona",
+    "Varias personas"
+   ],
+   [
+    "El grupo de personas",
+    "En el segundo aviso, a los visitantes indica a quiénes se orienta. Es un complemento directo de persona. La oración es impersonal y el verbo va en singular.",
+    "textoMarcado",
+    "Impersonal con se",
+    "Se orienta *a los visitantes*.",
+    "El grupo destacado es complemento directo."
+   ],
+   [
+    "Dos decisiones justificadas",
+    "Antes de entregar un aviso, sustituye el grupo plural por uno singular. Examina si ese grupo es sujeto o complemento y revisa la concordancia del verbo.",
+    "cotejo",
+    "Dos redacciones correctas",
+    "Se *reciben* libros.",
+    "Se *orienta* a los visitantes.",
+    "Sujeto paciente plural",
+    "Oración impersonal"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 106",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=106"
+   },
+   {
+    "name": "Universidad de Piura · Se impersonal y pasiva refleja",
+    "url": "https://www.udep.edu.pe/castellanoactual/duda-resuelta-se-impersonal-y-pasiva-refleja/"
+   },
+   {
+    "name": "RAE y ASALE · Uso de se",
+    "url": "https://www.rae.es/dpd/se"
+   }
+  ]
+ },
+ {
+  "id": "sec812",
+  "title": "Una coma en el lugar de un verbo",
+  "subjects": [
+   "Comunicación"
+  ],
+  "keys": [
+   "coma elíptica",
+   "elipsis verbal",
+   "recuperar un verbo",
+   "paralelismo",
+   "puntuación",
+   "enumeración"
+  ],
+  "zone": "C",
+  "intro": "Edita un resumen de préstamos para que la segunda parte de la oración conserve el sentido sin repetir el mismo verbo.",
+  "task": "Evita repetir recibió en «La mesa de ciencias recibió ocho visitas y la mesa de arte recibió once». ¿Dónde va la coma?",
+  "answer": "La mesa de ciencias recibió ocho visitas y la mesa de arte, once. El segundo sujeto termina en arte. En la posición de la coma se recupera recibió y junto a once se sobreentiende visitas.",
+  "cover": 3,
+  "frames": [
+   [
+    "Dos piezas de información",
+    "El equipo de la biblioteca anotó dos resultados del día. El aula azul pidió nueve cuentos. El aula verde pidió cinco. Las dos partes comparten una acción.",
+    "cotejo",
+    "Registro de préstamos",
+    "El aula azul *pidió* nueve cuentos.",
+    "El aula verde *pidió* cinco.",
+    "Primer grupo",
+    "Segundo grupo"
+   ],
+   [
+    "Comprueba el paralelismo",
+    "Alinea las piezas de la segunda oración. El aula verde es el sujeto completo. Cinco es la cantidad de cuentos que pidió.",
+    "cadena",
+    2,
+    "Sujeto~El aula verde",
+    "Verbo~pidió",
+    "Cantidad~cinco"
+   ],
+   [
+    "Qué se puede omitir",
+    "Si ya se mencionó el verbo pidió, el lector puede recuperarlo. Elige el punto en que termina el segundo sujeto y comienza la cantidad.",
+    "textoMarcado",
+    "Segunda parte",
+    "El aula verde *pidió* cinco.",
+    "Puedes recuperar el verbo del primer grupo."
+   ],
+   [
+    "La señal que queda",
+    "Reemplazamos el verbo sobreentendido por una coma. La nueva oración mantiene claros los dos grupos y los resultados de cada uno.",
+    "cotejo",
+    "Edición de la segunda parte",
+    "y el aula verde *pidió* cinco.",
+    "y el aula verde*,* cinco.",
+    "Con verbo expreso",
+    "Con elipsis"
+   ],
+   [
+    "Una revisión rápida",
+    "Vuelve a poner el verbo en el lugar de la coma. Al recuperar el sentido original confirmamos que la señal se colocó en el sitio adecuado.",
+    "cotejo",
+    "Comprueba la lectura",
+    "El aula azul pidió *nueve cuentos*",
+    "y el aula verde, *cinco*.",
+    "Primera parte",
+    "Segunda parte"
+   ],
+   [
+    "El verbo sigue escrito",
+    "En una oración sencilla con sujeto y verbo expresos sin incisos, la longitud del sujeto por sí sola nunca exige separarlos con coma.",
+    "textoMarcado",
+    "Otro aviso",
+    "El aula del segundo piso *pidió* cinco libros.",
+    "El verbo está escrito. No hace falta una coma."
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 106",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=106"
+   },
+   {
+    "name": "Universidad de Piura · Coma en el sujeto",
+    "url": "https://www.udep.edu.pe/castellanoactual/coma-en-el-sujeto/"
+   },
+   {
+    "name": "RAE y ASALE · Coma",
+    "url": "https://www.rae.es/dpd/coma"
+   }
+  ]
+ },
+ {
+  "id": "sec813",
+  "title": "Paco Yunque y los indicios de una injusticia",
+  "subjects": [
+   "Comunicación"
+  ],
+  "keys": [
+   "Paco Yunque",
+   "Vallejo",
+   "narración",
+   "personajes",
+   "ironía",
+   "hoja",
+   "premio",
+   "indicios"
+  ],
+  "zone": "C",
+  "intro": "Lee tres momentos del cuento de César Vallejo para comparar lo que sabe el lector con lo que creen las autoridades escolares. Incluye el desenlace.",
+  "task": "Si el director solo hubiera visto el cuaderno original, ¿qué detalle podría haberlo llevado a hacer más preguntas? ¿Bastaba ese indicio para identificar al autor?",
+  "answer": "Una hoja arrancada puede motivar preguntas por el trabajo que falta. Por sí sola esa ausencia admite varias causas. Tendría que escuchar a los estudiantes y contrastar lo ocurrido antes de atribuir la autoría.",
+  "cover": 2,
+  "frames": [
+   [
+    "Una decisión al leer",
+    "Esta explicación incluye el desenlace. Si aún no conoces el cuento, busca Paco Yunque en las lecturas peruanas de Kantu. Luego sigue la ruta de la hoja.",
+    "textoMarcado",
+    "César Vallejo",
+    "¿Quién hizo *el ejercicio* y quién lo presentó?",
+    "Busca qué observa cada personaje."
+   ],
+   [
+    "Presta atención a los cuadernos",
+    "En el aula, Paco se ocupa de su ejercicio. Humberto se distrae dibujando en su cuaderno. Ese contraste importa cuando hay que entregar el trabajo.",
+    "cotejo",
+    "Acciones de los personajes",
+    "Paco Yunque *trabaja en la tarea*.",
+    "Humberto Grieve *se pone a dibujar*.",
+    "Paco",
+    "Humberto"
+   ],
+   [
+    "Una firma altera la información",
+    "El narrador revela que Humberto arrancó la hoja con el ejercicio de Paco y puso su nombre. El trabajo fue elaborado por una persona y entregado por otra.",
+    "cadena",
+    2,
+    "Cuaderno~Paco~autor",
+    "Hoja~Otra firma~Humberto",
+    "Entrega~Profesor~recibe la hoja"
+   ],
+   [
+    "Lo que sabe cada uno",
+    "El profesor recibe un trabajo con una firma. El lector ya sabe cómo llegó esa firma a la hoja. La diferencia de información es clave para interpretar el premio.",
+    "cotejo",
+    "Dos perspectivas",
+    "El trabajo *lleva la firma de Humberto*.",
+    "El trabajo *fue realizado por Paco*.",
+    "Lo que ve el profesor",
+    "Lo que sabe el lector"
+   ],
+   [
+    "La ironía del premio",
+    "Pensemos en la finalidad de reconocer los mejores ejercicios. El premio termina favoreciendo al alumno que se apropió del trabajo de su compañero.",
+    "cotejo",
+    "Propósito y resultado",
+    "La escuela busca *reconocer el esfuerzo*.",
+    "La distinción va a quien *se apropió del trabajo*.",
+    "Lo esperado",
+    "Lo que ocurre"
+   ],
+   [
+    "Justifica tu lectura",
+    "Al explicar el final, reúne dos evidencias. Menciona el cambio de firma y el reconocimiento público. Conecta los hechos para fundamentar tu interpretación.",
+    "cadena",
+    3,
+    "Indicio~La firma",
+    "Resultado~El premio",
+    "Lectura~Injusticia"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 101",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=101"
+   },
+   {
+    "name": "Ministerio de Cultura del Perú · Paco Yunque, edición para leer en castellano",
+    "url": "https://centroderecursos.cultura.pe/sites/default/files/rb/pdf/DLI_Paco%20Yunque%20IMP.pdf#page=38"
+   }
+  ]
+ },
+ {
+  "id": "sec814",
+  "title": "Cómo comparar dos poemas de César Vallejo",
+  "subjects": [
+   "Comunicación"
+  ],
+  "keys": [
+   "Trilce",
+   "Miguel",
+   "voz poética",
+   "ausencia",
+   "poesía",
+   "juego",
+   "comparar poemas",
+   "hogar"
+  ],
+  "zone": "C",
+  "intro": "Compara el juego de las escondidas en «A mi hermano Miguel» con la escena del almuerzo en el poema XXVIII de «Trilce».",
+  "task": "Una lectura propone que ambos poemas presentan solamente dos descripciones de costumbres familiares. ¿Qué detalle de cada escena cuestiona esa idea?",
+  "answer": "En el juego, Miguel deja de responder a la búsqueda como antes. En la mesa falta la invitación de la madre. Los gestos dejan ver una ausencia que transforma el sentido de la costumbre.",
+  "cover": 3,
+  "frames": [
+   [
+    "Dos situaciones cotidianas",
+    "Primero reconoce la acción concreta en cada poema. En uno se evoca un juego entre hermanos. En el otro la voz recuerda el almuerzo y la vida de casa.",
+    "cotejo",
+    "Dos obras del mismo autor",
+    "La voz recuerda un *juego infantil*.",
+    "La voz se sienta a *almorzar*.",
+    "A mi hermano Miguel",
+    "Trilce, poema XXVIII"
+   ],
+   [
+    "La regla del juego",
+    "Al esconderse, los niños esperan que alguien los busque y los encuentre. En el poema, la voz todavía llama a Miguel, aunque ya no puede reencontrarlo como antes.",
+    "cadena",
+    2,
+    "Juego~Ocultarse",
+    "Vínculo~Buscar",
+    "Ausencia~Esperar"
+   ],
+   [
+    "Una voz en la mesa",
+    "En el segundo poema hay comida y se evoca la invitación de la madre. Recordar su voz mientras se come hace más evidente la falta de esa compañía.",
+    "textoMarcado",
+    "Trilce, poema XXVIII",
+    "La mesa conserva el recuerdo *del hogar*.",
+    "Distingue los alimentos y el gesto de ofrecerlos."
+   ],
+   [
+    "El cambio compartido",
+    "Las escenas conservan algo de una costumbre familiar. Cada una se transforma cuando falta quien participaba habitualmente en ella.",
+    "cotejo",
+    "¿Qué presencia se echa de menos?",
+    "En la búsqueda faltan *las respuestas de Miguel*.",
+    "En la mesa falta *la voz de la madre*.",
+    "Juego",
+    "Almuerzo"
+   ],
+   [
+    "La diferencia también importa",
+    "Conserva las diferencias entre ambos poemas. El primer texto vuelve al hermano mediante el juego y el segundo evoca el cuidado familiar al comer.",
+    "cotejo",
+    "Una interpretación con dos evidencias",
+    "La memoria vuelve a un vínculo *entre hermanos*.",
+    "La memoria reconstruye *el cuidado en casa*.",
+    "A mi hermano Miguel",
+    "Trilce, poema XXVIII"
+   ],
+   [
+    "Vuelve a la obra",
+    "Comprueba tu interpretación en la biblioteca de Kantu. Abre Los heraldos negros, parte sesenta y dos. Después lee el poema veintiocho de Trilce y anota una diferencia.",
+    "cards",
+    "Los heraldos negros · 62",
+    "Trilce · XXVIII"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 101",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=101"
+   },
+   {
+    "name": "Casa de la Literatura Peruana · Itinerarios de lectura de César Vallejo",
+    "url": "https://www.casadelaliteratura.gob.pe/itinerarios-lectura-la-escuela-cesar-vallejo/"
+   }
+  ]
+ },
+ {
+  "id": "sec815",
+  "title": "Un péndulo que cruza dos veces por ciclo",
+  "subjects": [
+   "Ciencia y Tecnología"
+  ],
+  "keys": [
+   "péndulo",
+   "periodo",
+   "oscilación",
+   "cruces",
+   "medición",
+   "incertidumbre"
+  ],
+  "zone": "C",
+  "intro": "Observa la dirección del movimiento en cada cruce. El reloj de la simulación avanza más despacio que el tiempo del video para que puedas contar.",
+  "task": "Hay cruces del centro a los 0, 0,6, 1,2, 1,8 y 2,4 segundos, siempre en sentidos alternados. ¿Cuántos periodos completos han pasado y cuánto dura uno?",
+  "answer": "Los pasos por el centro en el mismo sentido ocurren a los 0, 1,2 y 2,4 segundos. Entre ellos se completan dos ciclos. Cada periodo dura 2,4 ÷ 2 = 1,2 segundos.",
+  "cover": 2,
+  "frames": [
+   [
+    "Un cruce como referencia",
+    "Al pasar por el centro hacia la derecha empieza el registro. La flecha del péndulo cambia de sentido en el extremo del recorrido.",
+    "vaiven",
+    1
+   ],
+   [
+    "Medio ciclo",
+    "A los 0,8 segundos regresa al centro en sentido contrario. Está en el mismo lugar, pero su movimiento aún no coincide con el del inicio.",
+    "vaiven",
+    1
+   ],
+   [
+    "El primer ciclo completo",
+    "A los 1,6 segundos cruza de nuevo hacia la derecha. Recuperó la posición y el sentido iniciales. Ese intervalo dura un periodo.",
+    "vaiven",
+    2
+   ],
+   [
+    "De los cruces a los intervalos",
+    "Mira los cinco cruces registrados. Hay cuatro medios ciclos. Solo los cruces a los 0, 1,6 y 3,2 segundos tienen el sentido elegido al inicio.",
+    "vaiven",
+    4
+   ],
+   [
+    "Dos periodos en una medición",
+    "El tiempo entre el primer cruce y el quinto es 3,2 segundos. Dividir entre dos ciclos da 1,6 segundos por ciclo.",
+    "cadena",
+    3,
+    "Tiempo~3,2 s",
+    "Periodos~2",
+    "Cada uno~1,6 s"
+   ],
+   [
+    "¿Cuándo ayuda una serie larga?",
+    "Si se mide el comienzo y el final con el mismo margen de tiempo, dividir ese margen entre varios ciclos lo reduce por ciclo. Revisa siempre el conteo.",
+    "cotejo",
+    "Margen de 0,2 s en cada intervalo medido",
+    "Cronometrar un ciclo deja *0,2 s* por ciclo.",
+    "Cronometrar diez deja *0,02 s* por ciclo.",
+    "Un solo periodo",
+    "Diez periodos juntos"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 181",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=181"
+   },
+   {
+    "name": "PhET · Laboratorio de péndulo",
+    "url": "https://phet.colorado.edu/es/simulations/pendulum-lab"
+   },
+   {
+    "name": "INACAL · Metrología",
+    "url": "https://www.inacal.gob.pe/metrologia"
+   }
+  ]
+ },
+ {
+  "id": "sec816",
+  "title": "Giros y distancias de una rueda",
+  "subjects": [
+   "Ciencia y Tecnología",
+   "Matemática"
+  ],
+  "keys": [
+   "odómetro",
+   "rueda",
+   "rodadura",
+   "diámetro",
+   "circunferencia",
+   "deslizamiento",
+   "vuelta"
+  ],
+  "zone": "C",
+  "intro": "Sigue la marca roja de una rueda que gira sin deslizarse. El punto de partida ayuda a entender por qué contar contactos puede engañarnos.",
+  "task": "Una rueda avanza 24 cm en cada vuelta. Contaste tres contactos de la marca con el piso, incluido el inicial, y después un cuarto de giro. ¿Qué distancia avanzó?",
+  "answer": "Tres contactos, con el inicial, delimitan dos vueltas. Son 48 cm. Un cuarto de vuelta agrega 24 ÷ 4 = 6 cm. En total son 54 cm si rodó sin deslizarse.",
+  "cover": 1,
+  "frames": [
+   [
+    "Una vuelta del borde",
+    "La rueda del ejemplo tiene 24 cm de contorno. Fíjate en la marca roja. Después de un giro completo vuelve a tocar el suelo y el centro avanzó 24 cm.",
+    "rodar",
+    1,
+    24
+   ],
+   [
+    "Cuenta las vueltas",
+    "El primer contacto se marca antes de salir. La rueda todavía no se ha movido. Al terminar el primer giro aparecen dos contactos, el inicial y el final.",
+    "rodar",
+    1,
+    24,
+    "contactos"
+   ],
+   [
+    "Cuatro contactos, tres giros",
+    "Sigue la línea verde. Con cuatro contactos de la referencia roja, incluido el de salida, se completan tres vueltas. Se avanza 3 × 24 = 72 cm.",
+    "rodar",
+    3,
+    24,
+    "contactos"
+   ],
+   [
+    "Una parte de una vuelta",
+    "Medio giro cubre la mitad del contorno. La marca roja queda arriba. Una vuelta y media equivale a 24 cm más 12 cm.",
+    "rodar",
+    "1.5",
+    24
+   ],
+   [
+    "Dos vueltas y media",
+    "Separa los giros completos del medio giro final. Observa dónde queda el centro de la rueda. Los 48 cm de las dos vueltas se convierten en 60 cm.",
+    "rodar",
+    "2.5",
+    24
+   ],
+   [
+    "Una condición importante",
+    "Si el disco se arrastra sin girar, el conteo deja parte del camino sin medir. Comprueba la rueda sobre un segmento conocido antes de usarla en una curva.",
+    "cotejo",
+    "Compara con una regla",
+    "El borde toca el camino *sin patinar*.",
+    "La rueda puede *avanzar sin girar*.",
+    "Rodadura",
+    "Arrastre"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "RAE y ASALE · Odómetro",
+    "url": "https://dle.rae.es/od%C3%B3metro"
+   },
+   {
+    "name": "PhET · Fricción",
+    "url": "https://phet.colorado.edu/es/simulations/friction"
+   }
+  ]
+ },
+ {
+  "id": "sec817",
+  "title": "¿Llovió más o el recipiente es más grande?",
+  "subjects": [
+   "Ciencia y Tecnología",
+   "Matemática"
+  ],
+  "keys": [
+   "lluvia",
+   "precipitación",
+   "milímetros",
+   "Senamhi",
+   "intensidad",
+   "acumulado",
+   "pluviómetro"
+  ],
+  "zone": "C",
+  "intro": "Compara dos áreas de captación y descubre qué pasa al reunir diferentes volúmenes durante la misma lluvia uniforme. Los datos son simulados.",
+  "task": "A las 8 h el acumulado es 2 mm. A las 8 h 30 llega a 7 mm y a las 9 h 30 llega a 15 mm. ¿Qué tramo tuvo mayor intensidad media?",
+  "answer": "En el primer tramo aumentó 5 mm en media hora, a un ritmo medio de 10 mm por hora. El segundo sumó 8 mm en una hora, a 8 mm por hora. La mayor intensidad media corresponde al primero.",
+  "cover": 1,
+  "frames": [
+   [
+    "Un milímetro de precipitación",
+    "El Senamhi explica que un milímetro de lluvia equivale a un litro por metro cuadrado. Imagina que toda el agua queda repartida uniformemente y sin pérdidas.",
+    "aguacero",
+    1,
+    1,
+    2
+   ],
+   [
+    "Igual altura, distinto volumen",
+    "Simulemos 6 mm de lluvia sobre dos superficies. En 2 metros cuadrados se reúnen 12 litros. En 4 se reúnen 24. La altura es de 6 mm en ambas.",
+    "aguacero",
+    6,
+    2,
+    4
+   ],
+   [
+    "La altura por unidad de superficie",
+    "Divide los litros entre los metros cuadrados. Los dos cálculos dan 6 litros por metro cuadrado, equivalentes a 6 mm de precipitación.",
+    "cotejo",
+    "Lluvia uniforme sobre dos superficies",
+    "12 litros entre 2 m² dan *6 L por m²*.",
+    "24 litros entre 4 m² dan *6 L por m²*.",
+    "Superficie menor",
+    "Superficie mayor"
+   ],
+   [
+    "Media hora bajo la lluvia",
+    "En este registro el depósito comienza vacío. En media hora acumula 6 mm. La intensidad media del tramo es 6 entre 0,5, es decir 12 mm por hora.",
+    "lluviaAcumulada",
+    1
+   ],
+   [
+    "El depósito conserva el agua anterior",
+    "A las diez y media marca 15 mm. Ya había 6 mm. En esa hora cayeron 9 mm más. La intensidad media del segundo tramo es de 9 mm por hora.",
+    "lluviaAcumulada",
+    2
+   ],
+   [
+    "Cantidad y ritmo de acumulación",
+    "En el tramo verde se sumaron más milímetros, pero el azul crece más rápido. El total cayó en hora y media. El depósito se leyó sin vaciarlo.",
+    "lluviaAcumulada",
+    3
+   ],
+   [
+    "Una última comprobación",
+    "Se suman los aumentos de cada tramo. Sumar 6 y 15 contaría dos veces los primeros seis milímetros. El acumulado final ya incluye el primer tramo.",
+    "cadena",
+    3,
+    "Inicial~0 mm",
+    "Primer aumento~6 mm",
+    "Segundo aumento~9 mm más~15 mm en total"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   },
+   {
+    "name": "Senamhi · Cómo se mide la lluvia y qué significan los milímetros",
+    "url": "https://www.gob.pe/institucion/senamhi/noticias/1481248-senamhi-conoce-como-se-mide-la-lluvia-y-que-significa-que-caigan-10-20-o-50-milimetros"
+   }
+  ]
+ },
+ {
+  "id": "sec818",
+  "title": "Dos ecos para estimar la distancia entre paredes",
+  "subjects": [
+   "Ciencia y Tecnología"
+  ],
+  "keys": [
+   "eco",
+   "tiempo de vuelo",
+   "pulso",
+   "rapidez del sonido",
+   "onda reflejada"
+  ],
+  "zone": "C",
+  "intro": "En una sala virtual se escucha el retorno de un pulso en dos momentos. Averigua qué distancia recorre el sonido y qué parte corresponde a la separación de cada pared.",
+  "task": "Un nuevo eco demora 0,3 s en regresar al lugar de emisión. Si el sonido viaja a 340 m/s en el modelo, ¿qué distancia separa el punto de emisión de la pared?",
+  "answer": "En 0,3 segundos recorre 340 × 0,3 = 102 m. El trayecto tiene un tramo de ida y otro igual de regreso. La pared se encuentra a 51 m.",
+  "cover": 4,
+  "frames": [
+   [
+    "Una referencia entre dos paredes",
+    "Enviamos un pulso virtual. Las rutas se dibujan en dos renglones para distinguir la ida del regreso. Ambos trayectos terminan en el punto de emisión.",
+    "eco",
+    "ambos"
+   ],
+   [
+    "La pared más cercana",
+    "A los 0,2 s de la simulación llega el primer eco. Con una rapidez de 340 metros por segundo el sonido recorre 68 m en ese tiempo.",
+    "eco",
+    "izquierda"
+   ],
+   [
+    "Separa los dos tramos",
+    "Para encontrar la distancia de ida, divide los 68 metros entre dos. La pared de la izquierda se encuentra a 34 metros del punto de partida.",
+    "cadena",
+    3,
+    "Recorrido total~68 m",
+    "Mitad~68 ÷ 2",
+    "Hasta la pared~34 m"
+   ],
+   [
+    "La pared más alejada",
+    "El segundo eco tarda 0,4 s. A la misma rapidez, el sonido recorre 136 m en ir y volver. La pared derecha queda a 68 m del punto de emisión.",
+    "eco",
+    "derecha"
+   ],
+   [
+    "Dos tiempos desde el mismo origen",
+    "Mira el reloj. El pulso de la derecha llega a su pared cuando el de la izquierda ya regresó. Los 0,4 s se cuentan desde la emisión inicial.",
+    "eco",
+    "ambos"
+   ],
+   [
+    "Calcula el ancho",
+    "En el modelo las paredes están en lados opuestos de una misma recta. Sumamos las dos distancias de ida. El ancho es 34 más 68, igual a 102 metros.",
+    "cadena",
+    3,
+    "Izquierda~34 m",
+    "Derecha~68 m",
+    "Separación~102 m"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 186",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=186"
+   },
+   {
+    "name": "PhET · Ondas de sonido",
+    "url": "https://phet.colorado.edu/es/simulations/sound-waves"
+   },
+   {
+    "name": "OpenStax · Ondas sonoras, lectura de ampliación",
+    "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/17-1-ondas-sonoras"
+   }
+  ]
+ },
+ {
+  "id": "sec819",
+  "title": "¿Basta la energía del día para cubrir la noche?",
+  "subjects": [
+   "Ciencia y Tecnología"
+  ],
+  "keys": [
+   "Intipampa",
+   "Wayra",
+   "potencia",
+   "energía eólica",
+   "almacenamiento",
+   "megavatio hora",
+   "demanda"
+  ],
+  "zone": "C",
+  "intro": "Dos proyectos del sur peruano abren una pregunta sobre generación y consumo a distintas horas. Resuélvela con un registro simulado de una localidad ficticia.",
+  "task": "En otro día, una localidad almacena un excedente de 15 MWh y recupera el 80 %. Esa noche faltan 14 MWh antes de usar la reserva. ¿Alcanza?",
+  "answer": "Puede recuperar 15 × 0,8 = 12 MWh. Si la demanda pendiente era de 14 MWh, quedan 2 MWh por cubrir incluso al utilizar toda la reserva recuperable.",
+  "cover": 3,
+  "frames": [
+   [
+    "Dos casos del sur peruano",
+    "El MINEM informó sobre la ampliación de Intipampa en Moquegua y sobre el complejo que combina viento y sol en Marcona, Ica. Distingue potencia y energía.",
+    "cotejo",
+    "Referencias del MINEM en 2026",
+    "Intipampa aprovecha *energía solar*.",
+    "En Marcona se combinan *viento y sol*.",
+    "Moquegua",
+    "Ica"
+   ],
+   [
+    "Mira las unidades",
+    "Los megavatios miden potencia. Si una fuente entrega 5 megavatios constantes durante dos horas, aporta 10 megavatios hora de energía.",
+    "cadena",
+    3,
+    "Potencia~5 MW",
+    "Tiempo~2 h",
+    "Energía~10 MWh"
+   ],
+   [
+    "Una localidad ficticia",
+    "Ahora usamos datos inventados para aprender. En la mañana se generan 6 MWh solares y 4 eólicos. Juntos cubren los 10 MWh que se necesitan en ese tramo.",
+    "redLocal",
+    1
+   ],
+   [
+    "El excedente de la tarde",
+    "Por la tarde se producen 20 MWh para una demanda de 10. El excedente de 10 MWh podría pasar a un sistema de almacenamiento inicialmente vacío.",
+    "redLocal",
+    2
+   ],
+   [
+    "Cuando se oculta el Sol",
+    "Por la noche, el viento aporta 8 MWh y la demanda es de 18. Faltan 10 MWh. Revisa si el excedente de la tarde puede cubrirlos por completo.",
+    "redLocal",
+    3
+   ],
+   [
+    "La energía que sí se recupera",
+    "En el modelo solo se recupera el 80 % de la energía almacenada. Si ingresaron 10 MWh, se pueden usar 8 MWh de la reserva. Quedan 2 MWh por cubrir.",
+    "cadena",
+    3,
+    "Excedente~10 MWh",
+    "Recuperación~80 %",
+    "Disponible~8 MWh"
+   ],
+   [
+    "La distribución importa",
+    "La generación y la demanda del día suman 38 MWh cada una. La diferencia de horarios y la pérdida al almacenar explican por qué todavía falta energía de noche.",
+    "redLocal",
+    0
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 187",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=187"
+   },
+   {
+    "name": "MINEM · Ampliación de la central solar Intipampa",
+    "url": "https://www.gob.pe/institucion/minem/noticias/1462150-minem-central-solar-expansion-intipampa-fortalece-la-generacion-renovable-en-el-sur-del-pais"
+   },
+   {
+    "name": "MINEM · Generación eólica y solar en Marcona",
+    "url": "https://www.gob.pe/institucion/minem/noticias/1482689-presidenta-keiko-fujimori-pone-en-marcha-el-primer-complejo-hibrido-de-energia-eolica-y-solar-a-gran-escala-del-peru"
+   }
+  ]
+ },
+ {
+  "id": "sec820",
+  "title": "Dos historias en una escala de años",
+  "subjects": [
+   "Ciencias Sociales"
+  ],
+  "keys": [
+   "Pachacútec",
+   "Constantinopla",
+   "siglo XV",
+   "simultaneidad",
+   "línea de tiempo",
+   "antes y después"
+  ],
+  "zone": "C",
+  "intro": "Coloca un acontecimiento sobre un periodo de la historia andina. Compara las fechas y decide qué conclusión se puede sostener.",
+  "task": "¿Qué dato faltaría para argumentar que hubo una relación entre los dos procesos?",
+  "answer": "Haría falta documentar un vínculo, como una ruta de información, y explicar de qué modo influyó. Coincidir en el tiempo solo establece simultaneidad.",
+  "cover": 2,
+  "frames": [
+   [
+    "El periodo que estudiaremos",
+    "Una cronología sitúa el gobierno de Pachacútec aproximadamente entre 1438 y 1471. Otras investigaciones pueden proponer fechas distintas.",
+    "periodo",
+    1438,
+    1471,
+    1453,
+    "Pachacútec · cronología aproximada",
+    "Gobierno inca",
+    1
+   ],
+   [
+    "Un acontecimiento fuera de los Andes",
+    "En el Mediterráneo oriental, los otomanos tomaron Constantinopla en 1453. Sigue la marca roja hasta situar el año dentro del intervalo.",
+    "periodo",
+    1438,
+    1471,
+    1453,
+    "Pachacútec · cronología aproximada",
+    "1453 · Toma de Constantinopla",
+    2
+   ],
+   [
+    "Una línea con la misma escala",
+    "Desde 1438 hasta 1453 transcurren quince años. Para llegar a 1471 faltan otros dieciocho. Comprueba que suman treinta y tres.",
+    "periodo",
+    1438,
+    1471,
+    1453,
+    "Pachacútec · cronología aproximada",
+    "15 + 18 = 33 años",
+    3
+   ],
+   [
+    "Dos lugares, el mismo siglo",
+    "Las fechas permiten decir que estos procesos coincidieron en el tiempo según la cronología elegida. A esta relación la llamamos simultaneidad.",
+    "periodo",
+    1438,
+    1471,
+    1453,
+    "Andes centrales y Mediterráneo oriental",
+    "Simultaneidad en el siglo XV",
+    3
+   ],
+   [
+    "Lo que falta demostrar",
+    "Para defender que un acontecimiento influyó sobre el otro habría que reconstruir la conexión. El gráfico no documenta ningún contacto entre los dos.",
+    "cards",
+    "Cronología",
+    "¿Qué vínculo?",
+    "Evidencia"
+   ],
+   [
+    "Ensaya con un archivo",
+    "Una biblioteca guarda un escrito de 1533 a 1538 y una carta de 1536. La carta coincide con el periodo. ¿Basta para decir que es del mismo autor?",
+    "periodo",
+    1533,
+    1538,
+    1536,
+    "Ejemplo ficticio de dos documentos",
+    "1536 · Carta de autoría pendiente",
+    2
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 47",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=47"
+   },
+   {
+    "name": "Enciclopedia de la Historia del Mundo · Pachacútec",
+    "url": "https://www.worldhistory.org/trans/es/1-12511/pachacutec-inca-yupanqui/"
+   },
+   {
+    "name": "Enciclopedia de la Historia del Mundo · Constantinopla en 1453",
+    "url": "https://www.worldhistory.org/trans/es/2-1180/1453-la-caida-de-constantinopla/"
+   }
+  ]
+ },
+ {
+  "id": "sec821",
+  "title": "Una portada andina para leer con lupa",
+  "subjects": [
+   "Ciencias Sociales"
+  ],
+  "keys": [
+   "Guaman Poma",
+   "Guamán Poma",
+   "Nueva corónica",
+   "dibujo",
+   "cronista",
+   "fuentes históricas"
+  ],
+  "zone": "C",
+  "intro": "Explora dos páginas del manuscrito de Guaman Poma. Distingue el nombre del autor, lo que muestran sus dibujos y el tiempo de su relato.",
+  "task": "¿Por qué ubicar la obra hacia 1615 no permite fechar así todos los acontecimientos que narra?",
+  "answer": "Un cronista puede referirse a sucesos anteriores transmitidos por otros. Hay que identificar cada episodio y contrastarlo con fuentes de su época.",
+  "cover": 1,
+  "frames": [
+   [
+    "Una mirada al conjunto",
+    "Esta es la portada de la Nueva corónica y buen gobierno. El autor integró títulos, escudos y figuras en una sola página. Mira primero cómo se organiza.",
+    "archivo",
+    "p1613",
+    "0.5",
+    "0.5",
+    "1.2",
+    "Nueva corónica",
+    "Escritura~Dibujo",
+    "Felipe Guaman Poma de Ayala"
+   ],
+   [
+    "Busca el nombre",
+    "En la parte superior se lee el título y se reconoce el nombre del autor. La escritura de comienzos del siglo diecisiete presenta formas distintas a las actuales.",
+    "archivo",
+    "p1613",
+    "0.5",
+    "0.16",
+    "2.45",
+    "En la zona superior",
+    "Título de la obra~Nombre del autor",
+    "Felipe Guaman Poma de Ayala"
+   ],
+   [
+    "Una figura y una palabra",
+    "En el lado izquierdo aparece una figura sobre un pedestal. La inscripción alude a la justicia. Proponer el significado de la imagen ya es una interpretación.",
+    "archivo",
+    "p1613",
+    "0.22",
+    "0.43",
+    "4.4",
+    "Un detalle de la portada",
+    "Figura dibujada~Inscripción",
+    "Felipe Guaman Poma de Ayala"
+   ],
+   [
+    "Otra página del mismo libro",
+    "En este dibujo el autor se representa preguntando. Observa las figuras agrupadas y el gesto de la mano que se extiende hacia ellas.",
+    "archivo",
+    "p290",
+    "0.5",
+    "0.38",
+    "1.68",
+    "Una escena de consulta",
+    "Personas reunidas~Un gesto hacia el grupo",
+    "Felipe Guaman Poma de Ayala"
+   ],
+   [
+    "Escribir y recordar",
+    "El manuscrito se terminó hacia 1615. Para contar etapas anteriores el autor podía recoger relatos. Conviene preguntar cómo llegó a saber cada dato.",
+    "archivo",
+    "p290",
+    "0.54",
+    "0.19",
+    "2.45",
+    "Dos tiempos",
+    "Cuándo se escribe~Cuándo ocurrió lo narrado",
+    "Felipe Guaman Poma de Ayala"
+   ],
+   [
+    "Consulta la edición digital",
+    "La Biblioteca Real de Dinamarca conserva el manuscrito. En la edición digital puedes mirar una página y contrastar tu lectura con la transcripción.",
+    "archivo",
+    "p1613",
+    "0.50",
+    "0.84",
+    "2.35",
+    "Del papel a la consulta",
+    "Página digitalizada~Transcripción",
+    "Felipe Guaman Poma de Ayala"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 47",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=47"
+   },
+   {
+    "name": "Biblioteca Real de Dinamarca · Portada del manuscrito",
+    "url": "https://poma.kb.dk/permalink/2006/poma/0/es/image/"
+   },
+   {
+    "name": "Biblioteca Real de Dinamarca · Índice de dibujos",
+    "url": "https://poma.kb.dk/permalink/2006/poma/info/es/drawingindex.htm"
+   },
+   {
+    "name": "Imagen de dominio público · Portada",
+    "url": "https://commons.wikimedia.org/wiki/File:Nuevacoronica.jpg"
+   },
+   {
+    "name": "Imagen de dominio público · Pregunta del autor",
+    "url": "https://commons.wikimedia.org/wiki/File:Felipe_Guam%C3%A1n_Poma_de_Ayala.jpg"
+   }
+  ]
+ },
+ {
+  "id": "sec822",
+  "title": "Qué puede contarnos un quipu",
+  "subjects": [
+   "Ciencias Sociales"
+  ],
+  "keys": [
+   "quipu",
+   "quipus",
+   "nudos",
+   "Pachacamac",
+   "registro",
+   "fuentes históricas"
+  ],
+  "zone": "C",
+  "intro": "Observa una ilustración histórica de un quipu y decide qué información faltaría para identificar lo contado en un registro.",
+  "task": "En un catálogo de práctica se identifica una cuenta de 23. ¿Qué necesitas para sostener que se trata de llamas de una localidad específica?",
+  "answer": "Hay que verificar la interpretación numérica, la procedencia y las evidencias de la unidad contada. Un inventario asociado que coincida en lugar y fecha podría ayudar.",
+  "cover": 1,
+  "frames": [
+   [
+    "Primero, la fuente",
+    "Mira el conjunto. El atlas presenta un dibujo histórico de un quipu. Podemos estudiar cómo su ilustrador representó las cuerdas.",
+    "archivo",
+    "p020",
+    "0.5",
+    "0.5",
+    "1.08",
+    "Un dibujo histórico",
+    "Cuerdas~Nudos",
+    "Ilustración de 1890"
+   ],
+   [
+    "Dónde empieza el registro",
+    "En la zona superior se observa un cordel más grueso y otros que penden de él. Sigue con la vista el recorrido de uno de los cordeles colgantes.",
+    "archivo",
+    "p020",
+    "0.40",
+    "0.16",
+    "2.35",
+    "Sigue una cuerda",
+    "Cordel principal~Cordeles colgantes",
+    "Ilustración de 1890"
+   ],
+   [
+    "Una ampliación",
+    "En numerosos quipus la forma y la posición de los nudos permiten representar cantidades. Para interpretar uno concreto necesitamos estudiar su organización.",
+    "archivo",
+    "p020",
+    "0.40",
+    "0.64",
+    "3.5",
+    "Detalles que importan",
+    "Tipo de nudo~Posición",
+    "Ilustración de 1890"
+   ],
+   [
+    "Un dato de práctica",
+    "Imagina que una ficha distinta identifica veintitrés unidades. Usamos un número ficticio, sin asignarlo al dibujo anterior. ¿Sabemos ya de qué se trata?",
+    "label",
+    "23  ¿unidades de qué?"
+   ],
+   [
+    "Del número a la interpretación",
+    "Podrían ser bienes o personas. Hay que estudiar el contexto del hallazgo, las asociaciones con otros registros y las fuentes de la misma época.",
+    "cards",
+    "Procedencia",
+    "Contexto",
+    "Otros registros"
+   ],
+   [
+    "Un caso para investigar en el Perú",
+    "Abre el material del Museo Pachacamac y busca el quipu del museo. Compara el objeto documentado con el dibujo y anota una diferencia entre ambas fuentes.",
+    "archivo",
+    "p020",
+    "0.61",
+    "0.56",
+    "1.67",
+    "Compara dos fuentes",
+    "Dibujo del atlas~Objeto de museo",
+    "Ilustración de 1890"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 47",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=47"
+   },
+   {
+    "name": "Museo Pachacamac · Aprendo y juego, p. 21",
+    "url": "https://pachacamac.cultura.pe/sites/default/files/material/archivos/Aprendo%20y%20juego%20en%20el%20Museo%20Pachacamac.pdf#page=21"
+   },
+   {
+    "name": "Ilustración de dominio público · Quipu",
+    "url": "https://commons.wikimedia.org/wiki/File:Quipu_MKL_Bd._13_1890_(128905524).jpg"
+   }
+  ]
+ },
+ {
+  "id": "sec823",
+  "title": "Un mapa y dos maneras de mirar el mundo",
+  "subjects": [
+   "Ciencias Sociales"
+  ],
+  "keys": [
+   "Atlas catalán",
+   "Mansa Musa",
+   "oro",
+   "Malí",
+   "portulano",
+   "rumbos",
+   "fuentes históricas"
+  ],
+  "zone": "C",
+  "intro": "Identifica la representación de un gobernante africano y examina las líneas que cruzan el mar en otro detalle del Atlas catalán.",
+  "task": "Si el rey aparece con oro en la mano, ¿qué pregunta económica queda todavía sin responder?",
+  "answer": "La imagen ayuda a estudiar la fama de la riqueza de Malí. Para calcular cuánto oro se comerciaba habría que consultar otros registros con cantidades y fechas.",
+  "cover": 0,
+  "frames": [
+   [
+    "Un gobernante en el mapa",
+    "Hacia 1375, el Atlas catalán incluyó una figura de Mansa Musa, gobernante de Malí. La imagen fue elaborada décadas después de su peregrinación a La Meca.",
+    "archivo",
+    "p1560",
+    "0.5",
+    "0.5",
+    "1.1",
+    "África occidental",
+    "Malí~Mansa Musa",
+    "Atribuido a Abraham Cresques"
+   ],
+   [
+    "Un gesto y un objeto",
+    "Sigue la mano levantada. Observa el objeto circular y su color dorado. Describir una característica visible es el primer paso para sostener una interpretación.",
+    "archivo",
+    "p1560",
+    "0.22",
+    "0.33",
+    "3.35",
+    "Primero observa",
+    "Objeto redondo~Color dorado",
+    "Atribuido a Abraham Cresques"
+   ],
+   [
+    "Los límites de un símbolo",
+    "El objeto puede relacionarse con la fama del oro de Malí. Su tamaño en el dibujo no indica el peso de oro que circulaba por las rutas comerciales.",
+    "archivo",
+    "p1560",
+    "0.54",
+    "0.31",
+    "1.9",
+    "Ahora interpreta",
+    "Indicio de riqueza~¿Cuánto oro circulaba?",
+    "Atribuido a Abraham Cresques"
+   ],
+   [
+    "En otro detalle del atlas",
+    "Cambiemos de zona. Cerca de las costas hay nombres de lugares y numerosas líneas que atraviesan el mar. La representación orienta una lectura diferente.",
+    "archivo",
+    "p1572",
+    "0.5",
+    "0.5",
+    "1.3",
+    "Otro sector del mapa",
+    "Rótulos en la costa~Líneas de rumbo",
+    "Taller de los Cresques"
+   ],
+   [
+    "Líneas que se cruzan",
+    "Las líneas de rumbo ayudan a reconocer direcciones. No prueban que alguien viajara por cada una ni corresponden necesariamente a fronteras políticas.",
+    "archivo",
+    "p1572",
+    "0.39",
+    "0.57",
+    "2.8",
+    "¿Para qué sirven?",
+    "Orientación~No registran cada viaje",
+    "Taller de los Cresques"
+   ],
+   [
+    "Una prueba con dos preguntas",
+    "Vuelve a ambos detalles en el atlas de Kantu. ¿Cuál consultarías para investigar la imagen de un gobernante y cuál para examinar formas de orientación?",
+    "cards",
+    "Propósito",
+    "Detalle visible",
+    "Límite"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 47",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=47"
+   },
+   {
+    "name": "UNESCO · Tombuctú y su historia en Malí",
+    "url": "https://whc.unesco.org/es/list/119"
+   },
+   {
+    "name": "Imagen de dominio público · Mansa Musa en el Atlas catalán",
+    "url": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg"
+   },
+   {
+    "name": "Imagen de dominio público · Líneas y costas del Atlas catalán",
+    "url": "https://commons.wikimedia.org/wiki/File:Senyeres_atlas_de_Cresques.jpg"
+   }
+  ]
+ },
+ {
+  "id": "sec824",
+  "title": "Una parcela en dos escalas",
+  "subjects": [
+   "Ciencias Sociales"
+  ],
+  "keys": [
+   "mapas",
+   "cuadrícula",
+   "escala cartográfica",
+   "calcular áreas",
+   "hectáreas",
+   "planos",
+   "superficie"
+  ],
+  "zone": "C",
+  "intro": "Transforma un rectángulo de un plano en una superficie del terreno. Mira qué cambia al modificar la escala sin cambiar el dibujo.",
+  "task": "El mismo rectángulo de 4 por 3 centímetros se interpreta a escala 1 a 5000. ¿Cuántos metros cuadrados representa?",
+  "answer": "Cada centímetro corresponde a 50 metros. Los lados son 200 y 150 metros. El producto da 30 000 metros cuadrados, que equivalen a tres hectáreas.",
+  "cover": 2,
+  "frames": [
+   [
+    "De centímetros a metros",
+    "En un mapa de práctica a escala uno a diez mil, un centímetro equivale a diez mil centímetros en el terreno. Son cien metros.",
+    "parcela",
+    4,
+    3,
+    100,
+    1
+   ],
+   [
+    "La superficie dibujada",
+    "El terreno rectangular ocupa cuatro centímetros de ancho y tres de alto. Contamos cuatro columnas por tres filas para obtener doce centímetros cuadrados.",
+    "parcela",
+    4,
+    3,
+    100,
+    2
+   ],
+   [
+    "El tamaño de cada cuadrado",
+    "Cada cuadrado del papel mide un centímetro de lado. En el terreno tiene cien metros por lado. Esos diez mil metros cuadrados equivalen a una hectárea.",
+    "parcela",
+    4,
+    3,
+    100,
+    4
+   ],
+   [
+    "Hagámoslo con los dos lados",
+    "El ancho representa cuatrocientos metros y la altura del dibujo representa trescientos metros en el terreno. Al multiplicarlos obtenemos ciento veinte mil metros cuadrados.",
+    "parcela",
+    4,
+    3,
+    100,
+    3
+   ],
+   [
+    "Dos caminos y un resultado",
+    "Doce cuadrados de una hectárea suman doce hectáreas. Coincide con los ciento veinte mil metros cuadrados que calculamos usando los lados.",
+    "label",
+    "12 × 10 000 m² = 120 000 m²"
+   ],
+   [
+    "Cambia la escala, conserva la figura",
+    "En otro mapa, cada centímetro representa cincuenta metros. Los dos lados del terreno se reducen a la mitad y el área queda en la cuarta parte.",
+    "parcela",
+    4,
+    3,
+    50,
+    3
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 53",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=53"
+   },
+   {
+    "name": "Instituto Geográfico Nacional del Perú · Geoportal",
+    "url": "https://www.gob.pe/institucion/ign/pages/9039-acceder-al-geoportal-institucional-del-instituto-geografico-nacional"
+   },
+   {
+    "name": "Instituto Geográfico Nacional de España · Conceptos cartográficos, p. 10",
+    "url": "https://www.ign.es/web/resources/cartografiaEnsenanza/conceptosCarto/descargas/Conceptos_Cartograficos_def.pdf#page=10"
+   }
+  ]
+ },
+ {
+  "id": "sec825",
+  "title": "Lo que se pide y lo que se ofrece en la feria",
+  "subjects": [
+   "Ciencias Sociales"
+  ],
+  "keys": [
+   "oferta y demanda",
+   "feria",
+   "mercado",
+   "equilibrio",
+   "queso",
+   "precio",
+   "Cajamarca"
+  ],
+  "zone": "C",
+  "intro": "Compara los planes de compra y venta de queso a tres precios ficticios. Averigua por qué la misma venta puede esconder situaciones distintas.",
+  "task": "En otra feria se ofrecen 50 unidades y se piden 35 al precio indicado. Si se concretan todas las compras previstas, ¿cuántas quedan sin vender?",
+  "answer": "La oferta supera en 15 a la cantidad demandada. Si se cumplen esos planes se venden 35 y quedan 15 unidades. Es una simulación, no una predicción del precio real.",
+  "cover": 1,
+  "frames": [
+   [
+    "Un modelo de Cajamarca",
+    "Todos ofrecen porciones del mismo peso. A ocho soles por unidad, las familias planean comprar sesenta porciones y los puestos planean ofrecer treinta.",
+    "feria",
+    8,
+    60,
+    30,
+    1
+   ],
+   [
+    "Cuando falta producto",
+    "La línea marca la cantidad menor. A ocho soles podrían venderse treinta porciones. Quedarían treinta pedidos sin atender si los planes se cumplen.",
+    "feria",
+    8,
+    60,
+    30,
+    2
+   ],
+   [
+    "Un precio intermedio",
+    "A diez soles se piden cuarenta y cinco unidades y se ofrecen cuarenta y cinco. A ese precio coinciden los planes de quienes compran y de quienes venden.",
+    "feria",
+    10,
+    45,
+    45,
+    2
+   ],
+   [
+    "Cuando sobra producto",
+    "A doce soles, en este ejemplo se piden treinta porciones y los puestos ofrecen sesenta. Si se atienden todos los pedidos, quedarían treinta porciones sin vender.",
+    "feria",
+    12,
+    30,
+    60,
+    2
+   ],
+   [
+    "La misma venta, resultados diferentes",
+    "Que se hayan vendido treinta porciones no basta para saber si faltó o sobró queso. Compara las dos cantidades planeadas al precio de venta.",
+    "cards",
+    "Ventas",
+    "Pedidos",
+    "Oferta"
+   ],
+   [
+    "Pon a prueba el modelo",
+    "En una segunda feria imaginaria, los puestos ofrecen cincuenta porciones y se piden treinta y cinco. Calcula la diferencia y explica a quién afecta.",
+    "feria",
+    11,
+    35,
+    50,
+    1
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 58",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=58"
+   },
+   {
+    "name": "MIDAGRI · Consulta de precios de alimentos del Perú",
+    "url": "https://www.gob.pe/institucion/midagri/tema/precios-de-alimentos"
+   }
+  ]
+ },
+ {
+  "id": "sec826",
+  "title": "Once ventas para recuperar un lote",
+  "subjects": [
+   "Educación para el Trabajo"
+  ],
+  "keys": [
+   "venta",
+   "inventario",
+   "costo fijo",
+   "gasto",
+   "costo variable",
+   "ingreso",
+   "puesto",
+   "feria",
+   "caja",
+   "precio"
+  ],
+  "zone": "C",
+  "intro": "Sigue un puesto de veinte postales en una feria simulada de Ayacucho. Cuenta ventas, compara cobros y averigua qué ocurre si quedan productos.",
+  "task": "Se gastaron S/ 32 para producir veinte postales. Si el precio fuera de S/ 2 por postal, ¿cuántas ventas serían necesarias? ¿Cuántas quedarían en la mesa?",
+  "answer": "Se necesitan 32 ÷ 2 = 16 ventas. Quedan 20 − 16 = 4 postales. Quince ventas aportarían S/ 30 y todavía faltarían dos soles. Puedes comprobarlo en Mi puesto en la feria.",
+  "cover": 3,
+  "frames": [
+   [
+    "Todo el lote ya está pagado",
+    "Hacer cada postal cuesta un sol en insumos. Son veinte postales. El alquiler del puesto cuesta doce soles. El gasto de la jornada es de treinta y dos soles.",
+    "postales",
+    0,
+    0,
+    0
+   ],
+   [
+    "Cada venta mueve la caja",
+    "Cobramos tres soles por cada postal y venderla no genera otro gasto. Cuando se venden ocho, entran veinticuatro soles. Aún faltan ocho para cubrir el lote.",
+    "postales",
+    0,
+    8,
+    3
+   ],
+   [
+    "Diez ventas dejan un faltante",
+    "Con dos ventas más, el cobro acumulado llega a treinta soles. El gasto se mantiene en treinta y dos. Aún faltan dos soles para recuperarlo.",
+    "postales",
+    8,
+    10,
+    3
+   ],
+   [
+    "Una postal cambia el resultado",
+    "Al vender la undécima postal entran otros tres soles. Once por tres da treinta y tres. Ahora se cubre el gasto y sobra un sol en caja sobre lo desembolsado.",
+    "postales",
+    10,
+    11,
+    3
+   ],
+   [
+    "Quedan postales en el puesto",
+    "Con catorce ventas cobramos cuarenta y dos soles. El saldo a favor es de diez soles. Las seis postales que quedan podrían venderse en otra jornada.",
+    "postales",
+    11,
+    14,
+    3
+   ],
+   [
+    "Cambia el precio y vuelve a calcular",
+    "Simula otro día con el mismo gasto y un precio de dos soles. Diez ventas ya no producen treinta soles. ¿Cuántas harán falta para recuperar el gasto?",
+    "postales",
+    0,
+    10,
+    2
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 199",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=199"
+   },
+   {
+    "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora, página 9",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=9"
+   }
+  ]
+ },
+ {
+  "id": "sec827",
+  "title": "Electricidad en la sede de Ceplan",
+  "subjects": [
+   "Educación para el Trabajo",
+   "Matemática"
+  ],
+  "keys": [
+   "ecoeficiencia",
+   "kWh",
+   "energía",
+   "tabla",
+   "indicador",
+   "lectura de datos",
+   "periodo",
+   "registro"
+  ],
+  "zone": "C",
+  "intro": "Revisa la primera página del reporte de ecoeficiencia de Ceplan del primer semestre de 2024. Separa energía, pagos y datos ausentes.",
+  "task": "En enero se reportan 872 kWh en hora punta y 4564 kWh fuera de punta. ¿Cuál fue el consumo total registrado? ¿Se puede saber el pago con esa suma?",
+  "answer": "Son 872 + 4564 = 5436 kWh. El importe se consulta en otra columna del reporte original. Para enero figura S/ 3408,21. La suma de energía no determina por sí sola el pago.",
+  "cover": 2,
+  "frames": [
+   [
+    "El encabezado nos da las unidades",
+    "Leemos datos de la sede central de Ceplan en 2024. El consumo eléctrico dentro y fuera de la hora punta se mide en kilovatios hora. El pago se expresa en soles.",
+    "consumoCeplan",
+    "unidad"
+   ],
+   [
+    "Dos franjas de abril",
+    "Suma las dos cantidades de energía de abril. A ochocientos noventa y nueve le agregamos cuatro mil quinientos noventa y tres. El total es 5492 kilovatios hora.",
+    "consumoCeplan",
+    "suma"
+   ],
+   [
+    "Repite el cálculo con mayo",
+    "En mayo el consumo de las dos franjas también se suma. Obtenemos 4378 kilovatios hora. El importe de la última columna corresponde al dinero de ese mes.",
+    "consumoCeplan",
+    "mayo"
+   ],
+   [
+    "Compara cantidades de la misma clase",
+    "Resta el total de mayo al de abril. La diferencia es de 1114 kilovatios hora. Esta comparación sola no identifica por qué cambió el consumo.",
+    "consumoCeplan",
+    "diferencia"
+   ],
+   [
+    "El espacio vacío no significa cero",
+    "En las columnas elegidas no aparecen cifras para junio. Incluir un cero inventaría una medición. Hace falta otra fuente para precisar ese consumo.",
+    "consumoCeplan",
+    "falta"
+   ],
+   [
+    "Consulta la fila de enero",
+    "Ahora usa la primera página del reporte para comprobar enero. Suma las dos franjas de energía y luego identifica el importe en soles por separado.",
+    "consumoCeplan",
+    "enero"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 199",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=199"
+   },
+   {
+    "name": "Ceplan · Reporte de ecoeficiencia del primer semestre de 2024, p. 1",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/6757585/5858804-ecoeficiencia-minam-reporte-del-primer-semestre-2024%282%29.pdf?v=1723233370#page=1"
+   }
+  ]
+ },
+ {
+  "id": "sec828",
+  "title": "Un letrero que se pone a prueba",
+  "subjects": [
+   "Educación para el Trabajo"
+  ],
+  "keys": [
+   "prototipo",
+   "letrero",
+   "señal",
+   "prueba",
+   "observación",
+   "accesibilidad",
+   "diseño",
+   "comentario"
+  ],
+  "zone": "C",
+  "intro": "Compara dos versiones de una señal para el canje de separadores en una feria ficticia. El equipo registra qué hacen las personas al verla.",
+  "task": "Una nueva señal se prueba con doce personas y nueve ubican el canje sin ayuda. ¿Mejoró la proporción frente a seis de ocho? ¿Qué más conviene comprobar?",
+  "answer": "9 de 12 y 6 de 8 equivalen a tres cuartos, o 75 %. El número aumentó y la proporción es la misma. Conviene revisar la distancia de lectura y si también comprenden qué entregar.",
+  "cover": 4,
+  "frames": [
+   [
+    "Una tarea que podamos observar",
+    "Una feria ofrece canjear una ficha por un separador. Queremos saber si quienes leen el cartel ubican el lugar de canje sin pedir ayuda.",
+    "letrero",
+    "inicio"
+   ],
+   [
+    "Una primera versión",
+    "En esta simulación, tres personas de ocho encuentran el lugar sin ayuda. Las otras cinco preguntan por dónde ir. Aún no sabemos por qué.",
+    "letrero",
+    "observar"
+   ],
+   [
+    "Un cambio concreto",
+    "El equipo conserva el título. Añade una indicación escrita y una flecha más visible. Es una propuesta que necesita ponerse a prueba.",
+    "letrero",
+    "ajuste"
+   ],
+   [
+    "Observamos a un segundo grupo",
+    "Con la nueva versión, seis de ocho personas ubican el lugar sin ayuda. Dos aún necesitan orientación. Anotamos las dos cantidades.",
+    "letrero",
+    "prueba"
+   ],
+   [
+    "Una diferencia de tres personas",
+    "Comparamos grupos de ocho. Pasamos de tres a seis personas que ubican el lugar. El tamaño de los grupos es pequeño y cambiamos dos detalles a la vez.",
+    "letrero",
+    "contraste"
+   ],
+   [
+    "Qué falta controlar",
+    "Para estudiar el efecto de la flecha podemos mantener idéntico el texto y cambiar solo la flecha. Conservamos la distancia y buscamos grupos comparables.",
+    "letrero",
+    "criterio"
+   ],
+   [
+    "Una segunda tarea",
+    "Llegar al sitio y saber qué entregar son acciones distintas. Diseña una comprobación para cada una. Registra también las dificultades que persisten.",
+    "letrero",
+    "nuevo"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 199",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=199"
+   },
+   {
+    "name": "PCM · Diseño centrado en la ciudadanía, páginas 6 a 9",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10527650/8532150-criterio-2_eje-2-diseno-centrado-en-la-ciudadania.pdf?v=1787930410#page=6"
+   }
+  ]
+ },
+ {
+  "id": "sec829",
+  "title": "Un pasaje y un punto de fuga",
+  "subjects": [
+   "Arte y Cultura"
+  ],
+  "keys": [
+   "perspectiva",
+   "punto de fuga",
+   "profundidad",
+   "pasaje",
+   "baldosas",
+   "horizonte",
+   "dibujar"
+  ],
+  "zone": "C",
+  "intro": "Observa un pasaje imaginario desde la altura de los ojos. Proyecta los bordes y prueba qué ocurre al desplazar el punto de fuga.",
+  "task": "¿Cómo corregirías un dibujo en el que el lado derecho del piso y el izquierdo apuntan a dos alturas diferentes si el pasaje es recto y se ve de frente?",
+  "answer": "Dibujaría el horizonte y elegiría un punto de fuga sobre él. Llevaría los dos bordes que se alejan hacia ese mismo punto y mantendría verticales los lados de las puertas.",
+  "cover": 1,
+  "frames": [
+   [
+    "¿Desde dónde observamos?",
+    "El dibujo representa un pasaje recto y de piso horizontal. Miramos hacia el fondo con la vista nivelada. La línea punteada marca la altura de nuestros ojos.",
+    "pasajeFuga",
+    0
+   ],
+   [
+    "Una dirección compartida",
+    "Prolonga los bordes longitudinales del piso hacia el interior del dibujo. Al ser paralelos en el pasaje, en esta vista convergen en un punto del horizonte.",
+    "pasajeFuga",
+    1
+   ],
+   [
+    "Una distancia, varios tamaños",
+    "Las líneas que cruzan el piso están igualmente separadas en el pasaje. Fíjate cómo en el dibujo se ven cada vez más juntas al acercarse al punto de fuga.",
+    "pasajeFuga",
+    2
+   ],
+   [
+    "Los lados de una puerta",
+    "La línea destacada pertenece al costado de una puerta. Con la mirada nivelada, las verticales permanecen verticales. Revisa cuáles líneas realmente se alejan.",
+    "pasajeFuga",
+    3
+   ],
+   [
+    "Cambia la composición",
+    "Desplaza el punto de fuga a la derecha y traza de nuevo los bordes del pasaje. Aparece una composición asimétrica. La altura del horizonte sigue igual.",
+    "pasajeFuga",
+    4
+   ],
+   [
+    "Prueba con una regla",
+    "Traza un pasaje de frente. Usa una regla para prolongar los dos bordes del suelo. ¿Se encuentran en el mismo punto? Corrige uno y vuelve a revisar el conjunto.",
+    "pasajeFuga",
+    5
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 87",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=87"
+   }
+  ]
+ },
+ {
+  "id": "sec830",
+  "title": "¿Se lee el afiche desde lejos?",
+  "subjects": [
+   "Arte y Cultura"
+  ],
+  "keys": [
+   "afiche",
+   "contraste",
+   "texto",
+   "tono",
+   "claridad",
+   "color",
+   "lectura",
+   "accesibilidad"
+  ],
+  "zone": "C",
+  "intro": "Experimenta con el rótulo de un festival. Observa qué cambia cuando modificas el color de las letras o del fondo.",
+  "task": "Un estudiante quiere mantener el texto verde sobre amarillo, con 3,52 a 1. ¿Qué cambio le sugerirías para superar 4,5 a 1 en su texto pequeño?",
+  "answer": "Conservaría el fondo amarillo y probaría la tinta Noche, que alcanza más de 8 a 1. Otra opción es mantener el verde sobre el fondo Marfil, con más de 5 a 1.",
+  "cover": 1,
+  "frames": [
+   [
+    "Un mismo mensaje en dos carteles",
+    "En los dos carteles el texto rosado sobre marfil apenas se distingue. Para la letra pequeña en pantalla fijamos una meta de contraste de al menos 4,5 a 1.",
+    "tintaAfiche",
+    0
+   ],
+   [
+    "Compara la luminosidad",
+    "El cartel de la derecha tiene tinta oscura sobre el mismo fondo claro. La relación sube de 2,05 a más de 13 a 1. Una barra más larga indica más contraste.",
+    "tintaAfiche",
+    1
+   ],
+   [
+    "Hay más de una solución",
+    "La tinta Noche y la tinta Hoja superan la meta sobre marfil. La pequeña marca vertical señala el mínimo que hemos elegido para leer el texto.",
+    "tintaAfiche",
+    2
+   ],
+   [
+    "El fondo también cuenta",
+    "Mantén el verde en las letras y cambia el fondo a amarillo. En esta combinación, el contraste se queda por debajo de 4,5 a 1. Las letras son las mismas.",
+    "tintaAfiche",
+    3
+   ],
+   [
+    "Conserva el amarillo",
+    "Para mantener el amarillo, ensaya una tinta más oscura. Con Noche el contraste supera la referencia de 7 a 1, recomendada como buena práctica para texto pequeño.",
+    "tintaAfiche",
+    4
+   ],
+   [
+    "De la pantalla al papel",
+    "Configura dos versiones en el taller de afiches. Compara las cifras y busca el tamaño más cómodo. Si vas a imprimirlo, comprueba la lectura en una copia real.",
+    "tintaAfiche",
+    5
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 87",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=87"
+   },
+   {
+    "name": "Estado peruano · Contraste de color en documentos accesibles",
+    "url": "https://guias.servicios.gob.pe/accesibilidad/ofimatica-accesible/contraste"
+   }
+  ]
+ },
+ {
+  "id": "sec831",
+  "title": "¿Quiénes van al teatro en el Perú?",
+  "subjects": [
+   "Arte y Cultura"
+  ],
+  "keys": [
+   "público",
+   "asistencia",
+   "teatro",
+   "acceso",
+   "encuesta",
+   "barreras",
+   "espectáculos"
+  ],
+  "zone": "C",
+  "intro": "Lee tres años de una encuesta nacional y distingue los porcentajes de asistencia de los motivos de quienes no asistieron.",
+  "task": "En 2024 el 24,6 % señaló falta de tiempo entre quienes no asistieron. ¿Significa que ese porcentaje de toda la población de 14 años o más dejó de ir por esa razón?",
+  "answer": "La base de ese gráfico corresponde solo a quienes no asistieron. Para expresar el resultado sobre toda la población habría que conocer cuánto representa ese grupo en el total.",
+  "cover": 2,
+  "frames": [
+   [
+    "Una pregunta y una población",
+    "La encuesta considera a personas de 14 años o más. Este gráfico resume a quienes asistieron al teatro al menos una vez en los últimos doce meses.",
+    "teatroPeru",
+    0
+   ],
+   [
+    "Tres momentos de la encuesta",
+    "En 2019 la asistencia llegó al 9,7 %. En 2021 fue del 2 % y en 2024, del 8,6 %. Elegimos tres años del informe. Cada barra parte de cero.",
+    "teatroPeru",
+    1
+   ],
+   [
+    "Mide la diferencia",
+    "Entre 2021 y 2024 la asistencia pasó de 2 % a 8,6 %. Restamos los porcentajes y obtenemos una diferencia de 6,6 puntos porcentuales.",
+    "teatroPeru",
+    2
+   ],
+   [
+    "¿Se recuperó el nivel de 2019?",
+    "Usa ahora 2019 como referencia. En 2024 la estimación de asistencia seguía 1,1 puntos porcentuales por debajo de la cifra de 2019.",
+    "teatroPeru",
+    3
+   ],
+   [
+    "Cambia el grupo de referencia",
+    "Solo entre quienes no asistieron en 2024, el 50,5 % indicó falta de interés y el 24,6 %, falta de tiempo. Aquí aparecen tres de los motivos reportados.",
+    "teatroPeru",
+    4
+   ],
+   [
+    "Pregunta antes de proponer",
+    "Distingue a la población estudiada del grupo que no fue al teatro. Para planificar una función escolar, consulta además las necesidades de tu propia comunidad.",
+    "teatroPeru",
+    5
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 82",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=82"
+   },
+   {
+    "name": "Ministerio de Cultura · Consumo de teatro en el Perú, pp. 7, 17 y 21",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10380635/8428573-reporte-teatro.pdf?v=1789136152"
+   }
+  ]
+ },
+ {
+  "id": "sec832",
+  "title": "Un turno de pausa en el cruce",
+  "subjects": [
+   "Educación Física"
+  ],
+  "keys": [
+   "turno",
+   "centro",
+   "orientación",
+   "separación",
+   "cruce",
+   "interceptar",
+   "rutas"
+  ],
+  "zone": "C",
+  "intro": "Sigue dos fichas que cruzan el mismo tablero. La regla de esta simulación exige un turno con el centro vacío entre las dos entradas.",
+  "task": "Si Sol pasa por el centro en el turno 6, ¿cuándo podrá entrar Luna como mínimo con la misma regla?",
+  "answer": "Sol ocupa el centro en el 6. El turno 7 queda libre para cumplir la pausa. Luna puede entrar desde el turno 8 si el espacio sigue disponible. Es una regla del tablero.",
+  "cover": 2,
+  "frames": [
+   [
+    "El acuerdo del tablero",
+    "La ficha verde avanza de izquierda a derecha. La azul avanza desde arriba. Debe quedar un turno completo con el centro vacío entre ambos pasos.",
+    "cruceRutas",
+    0,
+    2,
+    5
+   ],
+   [
+    "Detecta el problema",
+    "En este primer plan, Sol entra en el turno tres y Luna en el cuatro. Llegan en momentos distintos, pero el centro no queda libre un turno entre ellas.",
+    "cruceRutas",
+    2,
+    4,
+    4
+   ],
+   [
+    "Prueba otro momento de salida",
+    "Vuelve al tercer turno. Sol ocupa el centro. La ficha Luna ha esperado un turno más al inicio. Todavía le faltan dos casillas para pasar por el centro.",
+    "cruceRutas",
+    1,
+    3,
+    5
+   ],
+   [
+    "Comprueba el turno vacío",
+    "En el cuarto turno la ficha verde ya salió del centro. A la azul le queda una casilla. La marca en el medio muestra el cruce disponible durante la pausa.",
+    "cruceRutas",
+    3,
+    4,
+    5
+   ],
+   [
+    "Verifica las dos rutas",
+    "Luna entra al centro en el quinto turno. Antes de ensayar un juego real, acuerden recorridos y una señal para detenerse si la zona está ocupada.",
+    "cruceRutas",
+    4,
+    6,
+    5
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 65",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=65"
+   }
+  ]
+ },
+ {
+  "id": "sec833",
+  "title": "Dos curvas y un mismo pulso",
+  "subjects": [
+   "Educación Física"
+  ],
+  "keys": [
+   "ronda",
+   "radio",
+   "intervalo",
+   "arco",
+   "ritmo",
+   "curva",
+   "desplazamiento",
+   "orientación"
+  ],
+  "zone": "C",
+  "intro": "Dos fichas recorren medias vueltas en cuatro intervalos. Los puntos oscuros dividen ambos caminos en tramos de igual longitud. Observa qué ocurre con el avance.",
+  "task": "Si en la curva interior se avanzaron tres tramos y las fichas siguen alineadas con el centro, ¿cuántos tramos avanzó la exterior?",
+  "answer": "Avanzó seis tramos. La relación de dos a uno se debe al tamaño de estas curvas. Las fichas completaron tres cuartos de su recorrido al mismo tiempo.",
+  "cover": 2,
+  "frames": [
+   [
+    "Define el punto de referencia",
+    "Las dos fichas empiezan a la izquierda del punto oscuro que marca el centro. Contamos cuatro tramos en el arco interior y ocho en el exterior.",
+    "ronda",
+    0,
+    0
+   ],
+   [
+    "Mira el primer intervalo",
+    "Cuando termina el primer intervalo, la ficha interior completa un tramo. La exterior recorre dos para conservar la alineación con el centro.",
+    "ronda",
+    0,
+    1
+   ],
+   [
+    "Una pausa a mitad de camino",
+    "Al segundo pulso, una ficha lleva dos tramos de cuatro y la otra cuatro de ocho. Cada una ha cubierto la mitad de su propia ruta.",
+    "ronda",
+    1,
+    2
+   ],
+   [
+    "Completa la media vuelta",
+    "Las fichas se mantienen alineadas y llegan juntas. La curva exterior mide el doble que la interior. Con el mismo tiempo, su rapidez media es el doble.",
+    "ronda",
+    2,
+    4
+   ],
+   [
+    "Organiza una ronda accesible",
+    "Traza las dos curvas en papel y usa tapas. Si llevar dos ritmos resulta difícil, una persona marca el pulso y dos compañeras o compañeros mueven las fichas.",
+    "ronda",
+    0,
+    4
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 65",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=65"
+   }
+  ]
+ },
+ {
+  "id": "sec834",
+  "title": "Kiwicha y cañihua en las tablas del Perú",
+  "subjects": [
+   "Educación Física"
+  ],
+  "keys": [
+   "tabla",
+   "hierro",
+   "calcio",
+   "kiwicha",
+   "cañihua",
+   "alimentos",
+   "minerales",
+   "miligramos"
+  ],
+  "zone": "C",
+  "intro": "Consulta dos registros de las tablas peruanas de 2017. Aprende a comparar los mismos 100 gramos de parte comestible sin confundir los distintos nutrientes.",
+  "task": "¿Es correcto concluir que un grano tiene más de todos los minerales porque registra más calcio en la tabla?",
+  "answer": "La kiwicha registra 65 mg más de calcio por 100 g. En cambio, la cañihua parda registra 7,68 mg más de hierro. Para otros minerales hay que consultar cada columna.",
+  "cover": 0,
+  "frames": [
+   [
+    "Una referencia común",
+    "Busca el código A uno para la kiwicha y A once para la cañihua parda. Cada valor corresponde a cien gramos de parte comestible en ese registro.",
+    "granos",
+    "tabla"
+   ],
+   [
+    "La columna de calcio",
+    "Compara doscientos treinta y seis con ciento setenta y uno. Por la misma masa de alimento, la kiwicha registra sesenta y cinco miligramos más de calcio.",
+    "granos",
+    "calcio"
+   ],
+   [
+    "La columna de hierro",
+    "Para el hierro cambia el orden. La cañihua parda registra quince miligramos y la kiwicha siete coma treinta y dos. La diferencia es de siete coma sesenta y ocho.",
+    "granos",
+    "hierro"
+   ],
+   [
+    "Vuelve a los encabezados",
+    "Cada gráfico tiene su propia escala. Para comparar dos granos, lee una sola columna a la vez y conserva tanto la unidad como la cantidad de alimento.",
+    "granos",
+    "tabla"
+   ],
+   [
+    "Hasta dónde llega la comparación",
+    "Estos son datos de composición. Las cantidades que consume o necesita una persona dependen de más factores. Cien gramos es la base de la tabla, no una porción sugerida.",
+    "granos",
+    "tabla"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 70",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=70"
+   },
+   {
+    "name": "INS · Tablas peruanas de composición de alimentos, 2017, pp. 14 y 15",
+    "url": "https://repositorio.ins.gob.pe/bitstreams/2ee9e34b-d816-4f34-8fb9-81ae3b0fd3e5/download#page=14"
+   }
+  ]
+ },
+ {
+  "id": "sec835",
+  "title": "Dos pinturas y una pregunta sobre la escala",
+  "subjects": [
+   "Educación Religiosa",
+   "Arte y Cultura"
+  ],
+  "keys": [
+   "Cusco",
+   "Andahuaylillas",
+   "imagen religiosa",
+   "Cocharcas",
+   "pintura",
+   "patrimonio",
+   "representación",
+   "Santa Rosa",
+   "manto"
+  ],
+  "zone": "C",
+  "intro": "Usa la lupa para distinguir la figura central y las escenas pequeñas en dos pinturas de la escuela cusqueña. Compara el significado de su tamaño.",
+  "task": "¿Podemos usar la altura pintada de las personas para calcular el tamaño real del templo de Cocharcas?",
+  "answer": "Las figuras cumplen funciones distintas en la composición y no siguen una escala común demostrada. Para calcular dimensiones se necesita un plano acotado o una medición del edificio. La escena sí sirve para preguntar por los recorridos representados.",
+  "cover": 1,
+  "frames": [
+   [
+    "La obra completa",
+    "En esta pintura de la Virgen de Cocharcas, un techo de tela llamado baldaquino cubre la imagen. Mira también los dos lados y la parte inferior del cuadro.",
+    "archivo",
+    "p1706",
+    "0.5",
+    "0.5",
+    1,
+    "La Virgen de Cocharcas",
+    "Una imagen central~Escenas alrededor",
+    "Escuela cusqueña · Museo de Brooklyn"
+   ],
+   [
+    "El tamaño de las figuras",
+    "Al acercarnos al lado derecho distinguimos personas pequeñas junto a un edificio. Compara su tamaño con la figura central. ¿Qué parte atrae primero la mirada?",
+    "archivo",
+    "p1706",
+    "0.88",
+    "0.40",
+    "4.7",
+    "Al costado del manto",
+    "Un edificio~Figuras en movimiento",
+    "Escuela cusqueña · Museo de Brooklyn"
+   ],
+   [
+    "Un recorrido entre las escenas",
+    "Abajo se distingue un curso de agua. La pintura reúne en una sola vista caminos, figuras y un paisaje. Para reconstruir un itinerario, necesitaríamos más fuentes.",
+    "archivo",
+    "p1706",
+    "0.49",
+    "0.86",
+    "3.05",
+    "Un detalle en la base",
+    "Camino y agua~Personas y animales",
+    "Escuela cusqueña · Museo de Brooklyn"
+   ],
+   [
+    "Un encuadre diferente",
+    "En otra obra cusqueña, los cortinajes se abren y el manto ocupa casi todo el ancho. El paisaje deja de ocupar el papel que tenía en la primera imagen.",
+    "archivo",
+    "p1723",
+    "0.5",
+    "0.5",
+    1,
+    "Compara los bordes",
+    "Cortinaje abierto~Manto decorado",
+    "Escuela cusqueña · Autoría sin identificar"
+   ],
+   [
+    "Qué observas y qué interpretas",
+    "Señalar las flores es describir. Proponer un significado para su presencia es interpretar. Para sostener esa interpretación, busca una explicación documentada.",
+    "archivo",
+    "p1723",
+    "0.36",
+    "0.72",
+    "3.7",
+    "Primero describe",
+    "Ubicación de las flores~Repetición de formas",
+    "Escuela cusqueña · Autoría sin identificar"
+   ],
+   [
+    "Otra fuente para otra pregunta",
+    "El Ministerio de Cultura documentó la restauración del santuario de Cocharcas, en Apurímac. El cuadro y el informe permiten investigar preguntas distintas.",
+    "archivo",
+    "p1706",
+    "0.5",
+    "0.5",
+    "1.26",
+    "Dos fuentes",
+    "La composición pictórica~El santuario de Apurímac",
+    "Escuela cusqueña · Museo de Brooklyn"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 206",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=206"
+   },
+   {
+    "name": "Ministerio de Cultura · Restauración del santuario de Cocharcas",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/71034-ministra-de-cultura-entrego-restaurado-santuario-de-cocharcas-en-chincheros-apurimac"
+   },
+   {
+    "name": "Escuela cusqueña · Nuestra Señora de Cocharcas, Museo de Brooklyn, dominio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Our_Lady_of_Cocharcas_Under_the_Baldachin_-_overall.jpg"
+   },
+   {
+    "name": "Escuela cusqueña · Pintura con cortinajes, dominio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Cuzque%C3%B1a2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "sec836",
+  "title": "El santuario de Luren después del terremoto",
+  "subjects": [
+   "Educación Religiosa",
+   "Ciencias Sociales"
+  ],
+  "keys": [
+   "Luren",
+   "Ica",
+   "terremoto",
+   "santuario",
+   "reconstrucción",
+   "patrimonio",
+   "fuentes",
+   "cronología"
+  ],
+  "zone": "C",
+  "intro": "Lee una fotografía de Ica y una nota del Ministerio de Cultura. Ordena cuatro momentos y reconoce qué información aporta cada fuente sobre la recuperación del santuario.",
+  "task": "Una visitante ve esta foto de 2019 y afirma que ninguna parte de la torre se dañó en 2007. ¿Qué evidencia falta en su razonamiento?",
+  "answer": "La fotografía registra una etapa posterior. La nota del Ministerio de Cultura informa que en 2007 colapsó la torre del campanario. Hay que contrastar la fecha de cada imagen con el proceso documentado de reconstrucción.",
+  "cover": 0,
+  "frames": [
+   [
+    "Una fotografía de 2019",
+    "Mira la torre central del santuario del Señor de Luren en Ica. Esta fotografía permite describir la fachada en 2019. ¿Bastará para contar lo ocurrido antes?",
+    "archivo",
+    "p1729",
+    "0.5",
+    "0.5",
+    "1.05",
+    "Ica en 2019",
+    "Una torre central~Un espacio abierto",
+    "Eduardo Vera-Palomino"
+   ],
+   [
+    "Dos años de referencia",
+    "En agosto de 2007 un terremoto dañó el templo y cayó la torre del campanario. En junio de 2019 el Ministerio de Cultura informó sobre la inauguración del nuevo santuario.",
+    "archivo",
+    "p1729",
+    "0.51",
+    "0.50",
+    "1.61",
+    "Dos años de referencia",
+    "2007 · Terremoto~2019 · Inauguración",
+    "Eduardo Vera-Palomino"
+   ],
+   [
+    "La revisión del edificio",
+    "Un informe de 2007 recomendó una demolición parcial. La nota de Cultura precisa que se realizó en 2011. Distingue la fecha de la recomendación de la fecha de la intervención.",
+    "periodo",
+    2007,
+    2019,
+    2011,
+    "Santuario del Señor de Luren",
+    "2011 · Demolición parcial",
+    2
+   ],
+   [
+    "Otra decisión sobre el conjunto",
+    "En 2017, el Ministerio de Cultura aceptó una propuesta de la municipalidad para desmontar las partes remanentes por su mal estado de conservación.",
+    "periodo",
+    2007,
+    2019,
+    2017,
+    "Santuario del Señor de Luren",
+    "2017 · Se acepta la propuesta de desmontaje",
+    2
+   ],
+   [
+    "Una comunidad y su patrimonio",
+    "Reconstruir el templo exigió decisiones sobre su estabilidad y su valor histórico. Además del informe técnico, ¿a quién escucharías para conocer el significado de la fiesta?",
+    "archivo",
+    "p1729",
+    "0.51",
+    "0.58",
+    "2.02",
+    "Un edificio y una fiesta",
+    "Documentos sobre la obra~Voces de la comunidad",
+    "Eduardo Vera-Palomino"
+   ],
+   [
+    "Una foto tiene fecha",
+    "El campanario que se ve en esta imagen corresponde al santuario reconstruido. Una foto posterior al terremoto debe interpretarse junto con su fecha y procedencia.",
+    "archivo",
+    "p1729",
+    "0.51",
+    "0.44",
+    "3.05",
+    "El campanario en 2019",
+    "Situar la fecha~Contrastar con el informe",
+    "Eduardo Vera-Palomino"
+   ]
+  ],
+  "grade": 8,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 206",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=206"
+   },
+   {
+    "name": "Ministerio de Cultura · Nota de prensa del 15 de junio de 2019",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/29505-reconstruccion-de-santuario-del-senor-de-luren-en-ica-se-realizo-con-asesoramiento-tecnico-permanente-del-ministerio-de-cultura"
+   },
+   {
+    "name": "Ministerio de Cultura · Festividad del Señor de Luren",
+    "url": "https://www.gob.pe/institucion/cultura/noticias/47667-ministerio-de-cultura-declara-patrimonio-cultural-de-la-nacion-a-la-festividad-del-senor-de-luren"
+   },
+   {
+    "name": "Eduardo Vera-Palomino · Santuario de Luren, Ica, 2019, dominio público",
+    "url": "https://commons.wikimedia.org/wiki/File:Santuario_de_Luren,_2019.jpg"
+   }
+  ]
+ }
+]

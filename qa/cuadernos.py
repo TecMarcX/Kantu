@@ -9,6 +9,23 @@ for meta in (root/'content/peru/talleres').glob('*.json'):
  assert d['pages']==len(pages)
  assert pages.get_toc()==d['toc'],(d['id'], 'toc')
  assert [v[2] for v in d['toc']]==list(range(1,len(pages)+1))
+ if d['id']=='solucsur2023' or d['id'].startswith('soladm'):
+  nombre=d['id'][3:]
+  carpeta=root/'content/peru/claves'
+  filas=(carpeta/(nombre+'.txt')).read_text().splitlines()
+  datos=json.loads((carpeta/'notas.json').read_text())['pub_'+nombre]
+  assert len(filas)==100
+  def unido(texto):return ''.join(texto.split())
+  def pagina(n):
+   parte,pos=divmod(int(n)-1,50)
+   return 2+17*parte+pos//3
+  for fila in filas:
+   n,letra,titulo,explicacion=fila.split('|')
+   hoja=pages[pagina(n)]
+   cuerpo=unido(hoja.get_text())
+   assert unido(titulo) in cuerpo and unido(explicacion) in cuerpo,(d['id'],n)
+   assert all(ref['url'] in {l.get('uri') for l in hoja.get_links()} for ref in datos['referencias'].get(n,[]))
+  assert [l['page'] for l in pages[-1].get_links()]==[pagina(n) for n in datos['observaciones']]
  sw=240
  overview=Image.new('RGB',(4*(sw+4),((len(pages)+3)//4)*345),(234,237,235))
  for i,page in enumerate(pages):

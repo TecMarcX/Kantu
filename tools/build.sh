@@ -23,7 +23,7 @@ b=Path(sys.argv[1])
 mode=os.environ.get('KANTU_TEST','')
 assets=b.parent/'assets'
 assert (assets/'index.html').exists()
-stored={'.jpg','.png','.webp','.mp4','.pdf','.woff2'}
+stored={'.jpg','.png','.webp','.mp4','.pdf','.ogg','.woff2'}
 with zipfile.ZipFile(b/'base.apk','a') as z:
  for f in (b/'dex').glob('*.dex'):z.write(f,f.name,zipfile.ZIP_DEFLATED)
  for f in sorted(assets.rglob('*')):

@@ -17,7 +17,7 @@ try:
  button('Biblioteca')
  page.evaluate("obras.mostrar('readings')")
  screenshot('lecturas')
- page.locator('.mas-bibliotecas button').click()
+ page.locator('.mas-bibliotecas button').filter(has_text='Bibliotecas y repositorios').click()
  assert page.locator('.rutas-lectura .external').count()>=15
  screenshot('bibliotecas')
  page.locator('.rutas-lectura button.list-row').first.click()
@@ -73,7 +73,7 @@ try:
     if(!document.querySelector('.book-reading p')||document.documentElement.scrollWidth>innerWidth+2)mal.push([d.id,parte,'presentación']);
    }
   }
-  for(const d of [...D.school.filter(x=>x.grade>=7&&x.grade<=8),...D.college]){
+  for(const d of [...D.school.filter(x=>x.grade>=7&&x.grade<=11),...D.college]){
    if(!d.readingId)continue;
    abrirRecurso(d.id);
    const enlace=[...document.querySelectorAll('.related button')].find(b=>b.innerText.includes(db.get(d.readingId).title));
@@ -82,6 +82,14 @@ try:
    if(obras.vista().id!==d.readingId)mal.push([d.id,'no abrió']);
    volver();
    if(obras.vista().id!==d.id)mal.push([d.id,'no volvió']);enlaces++;
+   for(const [k,parte]of Object.entries(d.partesLectura||{})){
+    const desde=obras.S.reading[k];
+    const boton=[...document.querySelectorAll('.obra-asociada')].find(b=>b.querySelector('b').innerText===db.get(k).title);
+    if(!boton){mal.push([d.id,k,'sin acceso guiado']);continue}
+    boton.click();
+    if(obras.vista().id!==k||obras.vista().lecturaGuiada!==parte-1||desde!==obras.S.reading[k])mal.push([d.id,k,'parte incorrecta']);
+    volver();
+   }
   }
   return {obras:D.readings.length,n,enlaces,mal}
  }""")

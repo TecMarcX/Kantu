@@ -16,7 +16,7 @@ def ajustar_referencias(temas):
  return referencias_en_espanol(temas)
 
 from pathlib import Path
-from urllib.parse import urlsplit,unquote
+from urllib.parse import urlsplit,unquote,quote
 import json,re
 apoyos=json.loads((Path(__file__).resolve().parents[1]/'content/peru/apoyos_castellano.json').read_text())
 # Las referencias originales de cada autor quedan en los documentos de trabajo.
@@ -33,6 +33,10 @@ def lectura_castellana(fuente):
  return True
 def referencias_en_espanol(temas):
  for tema in temas:
+  # Android y los lectores de PDF tienen que interpretar la misma URI.
+  # Respeta los componentes y secuencias %HH que ya trae cada enlace.
+  for fuente in tema.get('sources',[]):
+   fuente['url']=quote(fuente['url'].strip(),safe=":/?#[]@!$&'()*+,;=%")
   if tema['subject']=='Inglés':continue
   originales=tema.get('sources',[])
   if not originales:continue

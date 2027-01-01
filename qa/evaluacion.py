@@ -21,6 +21,12 @@ def submit():click('form button[type="submit"]')
 try:
  openpage()
  assert page.evaluate("""()=>q.mismoNumero('  3 / 4 ','0,75')&&q.mismoNumero('−4','-4,0')&&!q.mismoNumero('1/0','0')&&!q.mismoNumero(' ','0')&&!q.textMatch({answers:['año']},'ano')&&!q.textMatch({strict:true,answers:['árbol']},'arbol')""")
+ assert page.evaluate("""()=>{
+   const item={zone:'C',subject:'Matemática',grade:10,type:'number',answers:['0,045']};
+   return q.textMatch(item,'4,5 × 10⁻²')&&q.textMatch(item,'45e-3')&&
+    !q.textMatch(item,'4,5e-1')&&!q.textMatch({...item,grade:2},'45e-3')&&
+    q.textMatch({...item,zone:'U',grade:1},'45*10^-3');
+ }""")
  page.evaluate("""()=>{const pool=[...q.questions.values()].filter(e=>e.zone==='C'&&e.grade===1&&e.subject!=='Inglés');q.beginAttempt(['choice','number','word'].map(t=>pool.find(e=>e.type===t).id),'Tres modalidades','C')}""")
  submit()
  assert page.locator('#test-error').inner_text()
@@ -50,6 +56,14 @@ try:
  while page.evaluate('()=>!!q.S.current'):
   response();submit();submit()
  assert page.evaluate('()=>q.S.attempts[0].pct===100&&q.S.done.includes(KD.college[0].id)')
+ if page.evaluate("()=>!!q.questions.get('u435_1')"):
+  page.evaluate("""()=>q.beginAttempt(['u435_1'],'Masa atómica','U','learn',0)""")
+  assert '2,5e3' in page.locator('body').inner_text()
+  page.locator('#write').fill('2,08 × 10¹')
+  submit()
+  assert page.locator('#feedback .right').count()==1
+  submit()
+  assert page.evaluate("()=>q.S.attempts[0].correct===1")
  assert not errors,errors
  print('Aprobadas las modalidades de práctica, cálculo, repaso, guardado, simulacro, tiempo y progreso.')
 finally:

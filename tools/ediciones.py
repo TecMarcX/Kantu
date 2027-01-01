@@ -75,9 +75,19 @@ def lectores():
  return obras
 
 def comprobar_obras(temas,lecturas):
- disponibles={d['id'] for d in lecturas}
+ disponibles={d['id']:d for d in lecturas}
+ por_tema={d['id']:d for d in temas}
  for tema in temas:
   if 'readingId' in tema:assert tema['readingId'] in disponibles,(tema['id'],tema['readingId'])
+ for t in (PERU/'partes_lectura.tsv').read_text().splitlines():
+  if not t.strip():continue
+  identificador,clave,parte=t.split()
+  tema=por_tema[identificador]
+  assert clave==tema.get('readingId') or clave in tema.get('seeAlso',[]),t
+  assert 1<=int(parte)<=disponibles[clave]['partesLibro'],t
+  saltos=tema.setdefault('partesLectura',{})
+  assert clave not in saltos,t
+  saltos[clave]=int(parte)
 
 if __name__=='__main__':
  lista=lectores()

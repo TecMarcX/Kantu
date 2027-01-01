@@ -183,6 +183,32 @@ abstract class KantuActivity extends Activity {
     boolean allowed(String s) {
         return remote(s) || s!=null && s.matches("(?:libros|literatura|fichas|cuadernos|videos|atlas|laminas|archivo)/[A-Za-z0-9_-]{1,82}\\.(?:pdf|mp4|png|jpg)");
     }
+    // El afiche conserva su tamaño al abrir el selector de Android. En el
+    // estado de la actividad solo se guarda el nombre de un archivo privado.
+    private File temporalDeAfiche(String nombre){
+        if(nombre==null||!nombre.matches("afiche-[0-9a-f-]{36}\\.png"))return null;
+        return new File(getCacheDir(),nombre);
+    }
+    void prepararAfiche(String datos){
+        if(datos==null||datos.length()>2000000||!datos.startsWith("iVBORw0KGgo"))return;
+        final File archivo=temporalDeAfiche("afiche-"+java.util.UUID.randomUUID()+".png");
+        if(archivo==null)return;
+        try {
+            byte[] contenido=android.util.Base64.decode(datos,android.util.Base64.DEFAULT);
+            BitmapFactory.Options medida=new BitmapFactory.Options();
+            medida.inJustDecodeBounds=true;
+            BitmapFactory.decodeByteArray(contenido,0,contenido.length,medida);
+            if(medida.outWidth!=1200||medida.outHeight!=1500||!"image/png".equals(medida.outMimeType)){
+                toast("No se pudo preparar el afiche.");return;
+            }
+            try(FileOutputStream salida=new FileOutputStream(archivo)){salida.write(contenido);}
+            runOnUiThread(()->{
+                if(!alive()||exportAsset!=null||exportText!=null){archivo.delete();return;}
+                save(archivo.getName(),null,"Mi afiche de Kantu",".png","image/png");
+                if(exportAsset==null)archivo.delete();
+            });
+        }catch(Exception fallo){archivo.delete();toast("No se pudo preparar el afiche. Revisa el espacio disponible.");}
+    }
     void saveAsset(String name,String title){
         if(!allowed(name))return;
         if(remote(name)&&!kitReady(name)){toast("Espera a que termine la descarga del PDF.");return;}
@@ -213,16 +239,18 @@ abstract class KantuActivity extends Activity {
         final String path=exportAsset, text=exportText;
         final boolean encoded=drawing;drawing=false;
         exportAsset=exportText=null;
-        if(result!=RESULT_OK||data==null||data.getData()==null)return;
+        final File temporal=temporalDeAfiche(path);
+        if(result!=RESULT_OK||data==null||data.getData()==null){if(temporal!=null)temporal.delete();return;}
         Uri uri=data.getData();
-        if(!ContentResolver.SCHEME_CONTENT.equals(uri.getScheme())){toast("Selecciona una carpeta del dispositivo.");return;}
+        if(!ContentResolver.SCHEME_CONTENT.equals(uri.getScheme())){if(temporal!=null)temporal.delete();toast("Selecciona una carpeta del dispositivo.");return;}
         io.execute(()->{
-            try(InputStream in=path==null?new ByteArrayInputStream(encoded?android.util.Base64.decode(text,android.util.Base64.DEFAULT):text.getBytes(StandardCharsets.UTF_8)):remote(path)?new FileInputStream(localKit(path)):getAssets().open(path);
+            try(InputStream in=temporal!=null?new FileInputStream(temporal):path==null?new ByteArrayInputStream(encoded?android.util.Base64.decode(text,android.util.Base64.DEFAULT):text.getBytes(StandardCharsets.UTF_8)):remote(path)?new FileInputStream(localKit(path)):getAssets().open(path);
                 OutputStream out=getContentResolver().openOutputStream(uri,"w")) {
                 if(out==null)throw new IOException();
                 transfer(in,out);
                 toast("Copia guardada");
             }catch(Exception e){toast("No se pudo guardar. Revisa el espacio disponible.");}
+            finally{if(temporal!=null)temporal.delete();}
         });
     }
     static void transfer(InputStream input,OutputStream output) throws IOException{

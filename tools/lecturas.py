@@ -47,6 +47,14 @@ for i,title in enumerate(titles):
  assert len(txt)>800 and 'GUTENBERG' not in txt
  q,guide=guides[i].split('|')
  lect.append(dict(id=f'lecp{i+1:02}',title=title,author='Ricardo Palma',intro='Tradiciones peruanas · Secundaria y universidad. El relato mezcla hechos, invención y valoraciones de su época. Algunos pasajes reflejan violencia o prejuicios históricos.',text=txt,challenge=q,guide=guide,credits='Obra de dominio público. Transcripción de Chuck Greif y el equipo de Distributed Proofreading. Adaptación tipográfica. Guía didáctica de Kantu Perú.',url=url))
+ if i+1==25:
+  # La transcripción base intercala aquí parte del párrafo siguiente sobre Lima.
+  error='no alcanzó al número de doscientos once años, contados desde la fundación de la ciudad por las olas.'
+  cotejo='no alcanzó al número de doscientos el de los que salvaron de perecer arrastrados por las olas.'
+  assert txt.count(error)+txt.count(cotejo)==1
+  if error in txt:
+   lect[-1]['text']=txt.replace(error,cotejo)
+   lect[-1]['credits']+=' Se restituyó el final de la oración sobre los sobrevivientes del Callao según la transcripción de colaboradores de Wikisource en español, https://es.wikisource.org/wiki/Conversi%C3%B3n_de_un_libertino (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/).'
 print('Lecturas',len(lect),'palabras',sum(len(d['text'].split()) for d in lect))
 savej(PERU/'lecturas.json',lect)
 

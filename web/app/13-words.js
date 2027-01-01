@@ -1,7 +1,13 @@
 const vocabulario=D.vocab.reduce((todos,g)=>todos.concat(g.items),[]);
 const palabrasPorId=new Map(vocabulario.map(w=>[w.id,w]));
 function pronunciarIngles(valorActual){
- if(esAndroid){aplicarRitmo();window.Kantu.english(valorActual);return}
+ if(esAndroid){
+  aplicarRitmo();
+  const nombre=(D.locuciones||{})[valorActual];
+  if(S.vozIngles!=='equipo'&&typeof nombre==='string'&&typeof window.Kantu.fraseEnIngles==='function')window.Kantu.fraseEnIngles(nombre,valorActual);
+  else window.Kantu.english(valorActual);
+  return;
+ }
  mensajeCorto('En Android puedes usar una voz en inglés instalada en tu equipo.');
 }
 function vistaPalabras(){
@@ -92,19 +98,19 @@ function vistaPalabras(){
    </div>
    <div class="answers">${opcionesRespuesta.map((o,j)=>crearBoton(`<span class="letter">${String.fromCharCode(65+j)}</span><span>${escapar(lectura?o.en:o.es)}</span>`,()=>optar(o.id),'alt '+(acertado?(o.id===d.id?'correct':o.id===vistaActual.chosen?'wrong':''):''),acertado?'disabled':'')).join('')}</div>
    ${acertado?`<div id="vocab-feedback"><p><b>${vistaActual.chosen===d.id?'¡Muy bien!':'Repasemos esta palabra.'}</b> <span lang="en">${escapar(d.en)}</span> significa «${escapar(d.es)}».</p><div class="row-buttons">${escuchar(d)}${accionSiguiente()}</div></div>`:''}
-   ${!lectura?'<p class="small muted">Necesitas una voz en inglés instalada sin conexión en Android. También puedes practicar con imágenes en Reconocer.</p>':''}`;
+   ${!lectura?`<p class="small muted">${S.vozIngles==='equipo'?'Usas la voz en inglés del equipo.':'Escucha el audio incluido en Kantu.'} También puedes practicar con imágenes en Reconocer.</p>`:''}`;
  }
  return {bar:cabecera,body:encima+superior+contenidoVista+`<p class="fine word-credit">Ilustraciones de Twemoji, CC BY 4.0. Los resultados de vocabulario se conservan aquí.</p>`,cls:'article'};
 }
 function reproductorFrases(d){
  let elementos=D.phrases[d.id];
  if(!elementos||!elementos.length)return '';
- return `<section class="phrase-player"><h2>Escucha y repite</h2><div class="lines">${elementos.map(fraseNormalizada=>crearBoton(`<span class="list-icon">${crearIcono('volume-2',20)}</span><b class="grow" lang="en">${escapar(fraseNormalizada)}</b>`,()=>pronunciarIngles(fraseNormalizada),'list-row',`aria-label="Pronunciar ${escapar(fraseNormalizada)}"`)).join('')}</div><p class="fine">Se usa la voz en inglés instalada en Android.</p></section>`;
+ return `<section class="phrase-player"><h2>Escucha y repite</h2><div class="lines">${elementos.map(fraseNormalizada=>crearBoton(`<span class="list-icon">${crearIcono('volume-2',20)}</span><b class="grow" lang="en">${escapar(fraseNormalizada)}</b>`,()=>pronunciarIngles(fraseNormalizada),'list-row',`aria-label="Pronunciar ${escapar(fraseNormalizada)}"`)).join('')}</div><p class="fine">${S.vozIngles==='equipo'?'Usas la voz en inglés del equipo. Puedes cambiarla en Ajustes.':'Voz sintética de Kantu. Puedes repetir cada frase sin conexión.'}</p>${accesoFrases(d)}${enlaceDictado(d)}</section>`;
 }
 function reproductorOral(d){
  if(!d.audioText)return '';
  return `<section class="oral-box"><div class="line"><b>Practica la escucha</b>
- ${crearBoton(crearIcono('volume-2',19)+'Escuchar audio',()=>leerEnVozAlta(d.audioText),'outline oral-player','aria-pressed="false"')}</div>
+ ${crearBoton(crearIcono('volume-2',19)+'Escuchar audio',()=>leerEnVozAlta(d.audioText,d.escuchaLocal),'outline oral-player','aria-pressed="false"')}</div>
  <details><summary>Leer la transcripción</summary><p>${escapar(d.audioText)}</p></details>
- <small>Usa la voz en español de Android o pide a alguien que lo lea en voz alta.</small>${enlaceDictado(d)}</section>`;
+ <small>${usarPistas(d.escuchaLocal)?'Incluye una voz en español para practicar sin conexión.':'Usa la voz en español de Android o pide a alguien que lo lea en voz alta.'}</small>${enlaceDictado(d)}</section>`;
 }

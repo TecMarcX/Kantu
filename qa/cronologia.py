@@ -89,8 +89,34 @@ try:
         else:button('Elegir otra línea de tiempo')
     page.evaluate("prueba.mostrar('cronologia',{zone:'C',grade:7})")
     assert '4 de 4' in page.locator('#main').inner_text()
+    grados=page.evaluate("""()=>prueba.recorridosHistoricos.map(r=>r[2])""")
+    assert grados.count(8)>=6
+    for g in sorted({valor for valor in grados if valor>=8}):
+        rondas=[i for i,v in enumerate(grados) if v==g]
+        page.evaluate("g=>{prueba.S.grade=g;prueba.S.secondary=g;prueba.irAInicio('home')}",g)
+        click('.course-tile[data-course="Ciencias Sociales"]')
+        click('details.projects summary')
+        page.get_by_role('button',name='Ordena la historia').first.click()
+        assert page.locator('[data-serie]').count()==len(rondas)
+        for j,n in enumerate(rondas):
+            page.set_viewport_size({'width':[320,360,390,728,1024][j%5],'height':810})
+            serie(n)
+            ancho()
+            for i in range(4):marcar(i)
+            button('Comprobar orden')
+            assert page.locator('.tiempo-linea .acierto').count()==4
+            ancho()
+            if n==rondas[-1]:
+                screenshot('tiempo-secundaria-'+str(g-6))
+                button('Siguiente ronda')
+                nombre=page.evaluate('id=>prueba.recorridosHistoricos[id][0]',rondas[0])
+                assert nombre in page.locator('#main').inner_text()
+                page.evaluate('prueba.volver()')
+            else:button('Elegir otra línea de tiempo')
+        page.evaluate("g=>prueba.mostrar('cronologia',{zone:'C',grade:g})",g)
+        assert f'{len(rondas)} de {len(rondas)}' in page.locator('#main').inner_text()
     assert not fallos,fallos
-    print('Diez recorridos, 40 sucesos, secuencia, pista, corrección, regreso de fuente y progreso guardado.')
+    print(len(grados),'recorridos,',4*len(grados),'sucesos, secuencia, pista, corrección, regreso de fuente y progreso guardado.')
 finally:
     browser.close()
     p.stop()

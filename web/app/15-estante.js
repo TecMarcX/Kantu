@@ -64,6 +64,7 @@ function vistaPublicacion(){
  return {bar:barraInterior('Biblioteca del Perú',botonGuardar(d.id)),cls:'article',body:`
  ${crearEtiqueta(d.group,'book-open')}<h1 class="title">${escapar(d.title)}</h1><p class="muted small">${escapar(institucion)}${d.date?' · '+escapar(d.date):''} · ${d.pages} págs.</p>
  ${vistaActual.sourcePage?crearEtiqueta('Página citada '+vistaActual.sourcePage,'bookmark'):''}
+ ${d.id==='pub_tablas25'?enlaceAlimentos(S.zone,S.grade):''}
  ${accesoHoja(d,local)}
  ${accionDocumento(d,vistaActual.sourcePage||0)}
  ${aviso(local?d.pdf?'Este PDF está incluido en la aplicación.':'Descargado. Puedes leerlo sin conexión.':'Se requiere conexión para obtener el archivo desde la institución que lo publicó.',local?'circle-check':'globe')}

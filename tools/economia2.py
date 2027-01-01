@@ -1,6 +1,6 @@
 from autor import Pack,refs
 refs.update(curr=('MINEDU · Personal Social de 2.º · PDF pág. 108','https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-primaria.pdf#page=108'),
- sbs=('SBS · Presupuesto y ahorro','https://www.sbs.gob.pe/usuarios/aprende-con-la-sbs/presupuesto-y-ahorro'),
+ sbs=('Banco de la Nación · Presupuesto y ahorro en la Semana Mundial del Ahorro 2026','https://www.gob.pe/institucion/bn/noticias/1366698-banco-de-la-nacion-inauguro-la-sma-2026-con-consejos-de-finanzas-personales'),
  bcrp=('Banco Central de Reserva del Perú · Preguntas de economía','https://www.bcrp.gob.pe/educacion/preguntas-frecuentes.html'),
  museo=('MUCEN · Museo Central del Banco Central de Reserva','https://mucen.bcrp.gob.pe/'),
  ana=('Autoridad Nacional del Agua','https://www.gob.pe/ana'),

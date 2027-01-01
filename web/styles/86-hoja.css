@@ -1,0 +1,70 @@
+.taller-hoja .title{margin:16px 0 7px;font-size:1.42rem;line-height:1.18}
+.hoja-texto,.hoja-pregunta p,.hoja-guia p,.hoja-guia ul,.hoja-aviso,.hoja-pista{font-size:.97rem;line-height:1.46;margin:0}
+.hoja-texto,.hoja-ayuda{color:var(--muted)}
+.hoja-ayuda{font-size:.86rem;margin:9px 0}
+.hoja-pregunta div{font-size:.84rem;font-weight:700;color:var(--accent);margin:6px 0}
+.hoja-marco{margin:14px 0 9px;border:1px solid var(--mid);border-radius:16px;overflow:hidden}
+.hoja-tabla{width:100%;border-spacing:0;table-layout:fixed;line-height:1.25;font-size:.9rem;font-variant-numeric:tabular-nums}
+.hoja-tabla td,.hoja-tabla th{text-align:center;padding:0;overflow-wrap:anywhere;background:var(--panel)}
+.hoja-tabla td+td,.hoja-tabla th+td,.hoja-tabla thead th{border-left:1px solid var(--line)}
+.hoja-tabla tbody td,.hoja-tabla tbody th{border-top:1px solid var(--line)}
+.hoja-tabla tr>:first-child{width:28px}
+.hoja-tabla tr>:nth-child(2){width:32%}
+.hoja-tabla th,.hoja-tabla thead td{background:var(--shade);color:var(--muted);font-size:.8rem;font-weight:700;height:26px}
+.hoja-tabla .hoja-titulo{font-size:.86rem;line-height:1.23;font-weight:730;padding:8px 3px;background:var(--soft);color:var(--accent)}
+.hoja-tabla input,.hoja-celda{appearance:none;margin:0;border:0;border-radius:0;min-width:0;outline-offset:-3px;height:43px;font-weight:680;font-family:DM,sans-serif;color:var(--ink);display:block;padding:4px;background:var(--panel);width:100%;font-size:1rem;text-align:center}
+.hoja-tabla .referencia{color:var(--accent);background:var(--soft);box-shadow:inset 0 0 0 1px var(--accent)}
+.hoja-tabla input:focus,.hoja-celda:active{outline:3px solid var(--accent)}
+.hoja-cuenta{border:1px solid var(--mid);border-radius:15px;overflow:hidden}
+@media(min-height:520px){
+ .hoja-cuenta{position:sticky;top:calc(var(--bar) + env(safe-area-inset-top,0px) + 2px);z-index:3;background:var(--bg)}
+ .hoja-teclas button,.hoja-combina button{scroll-margin-top:calc(var(--bar) + 108px)}
+}
+.hoja-formula,.hoja-salida{display:flex;align-items:center}
+.hoja-formula label{color:var(--accent);padding:0 9px 0 14px;font-weight:800;font-size:1.16rem}
+#hoja-formula,.hoja-guia code{font:600 1rem/1.45 monospace;letter-spacing:-.02em;color:var(--ink)}
+#hoja-formula{background:transparent;border:0;flex:1;min-width:0;padding:11px 5px;outline-offset:-3px}
+#hoja-formula:focus{outline:2px solid var(--accent);border-radius:10px}
+.hoja-formula .ib{flex:none;margin-right:2px}
+.hoja-salida{justify-content:space-between;flex-wrap:wrap;font-size:.9rem;padding:8px 14px;color:var(--accent);background:var(--soft);font-weight:650}
+#hoja-valor{font-weight:800;font-size:1.08rem;font-variant-numeric:tabular-nums}
+.hoja-teclas{margin:9px 0 12px;display:grid;gap:5px}
+.hoja-teclas>div{display:flex;flex-wrap:wrap;gap:5px}
+.hoja-teclas button{font-weight:700;min-height:40px;color:var(--ink);background:var(--shade);border-radius:11px;font-size:1.08rem;border:1px solid var(--line);padding:4px 6px;flex:1 1 34px}
+.hoja-teclas>div:first-child button{flex:1 1 83px;color:var(--accent);font-size:.81rem;padding:4px}
+.hoja-teclas button:active{background:var(--soft)}
+.hoja-botones{display:grid;grid-template-columns:1fr 1.8fr;gap:10px;margin:11px 0}
+.taller-hoja .fine{font-size:.85rem;line-height:1.5;margin:12px 0}
+.hoja-figura{padding:10px 14px 14px;border-radius:17px;border:1px solid var(--line);margin-bottom:10px}
+.hoja-figura h2{font-size:1.06rem;margin:5px 0 11px}
+.hoja-barras{margin-top:12px}
+.hoja-barra{display:grid;grid-template-columns:5.5em minmax(0,1fr) 2.1em;gap:5px;align-items:center;font-size:.9rem;min-height:34px}
+.hoja-barra b{font-variant-numeric:tabular-nums;text-align:right}
+.hoja-barra i{display:block;width:100%;height:13px;border-left:1px solid var(--mid);background:var(--shade);border-radius:0 10px 10px 0}
+.hoja-barra em{display:block;height:100%;background:var(--accent);border-radius:0 10px 10px 0;transition:width .18s}
+.hoja-barras small{display:block;color:var(--muted);margin:9px 0 0;text-align:right}
+.hoja-aviso,.hoja-pista{padding:13px 15px;border-radius:16px;margin:9px 0 14px;font-weight:550}
+.hoja-pista{background:var(--idea);color:var(--idea-ink)}
+.hoja-aviso.revisa{background:var(--bad-bg);color:var(--bad)}
+.hoja-aviso.acierto{background:var(--good-bg);color:var(--ok)}
+.hoja-guia{margin:10px 0}
+.hoja-guia p,.hoja-guia ul{margin:9px 0 6px}
+.hoja-guia ul{padding-left:1.2em}
+.hoja-guia code{font-size:.94em;overflow-wrap:anywhere;color:var(--accent)}
+.hoja-guia li+li{margin-top:7px}
+@media(max-width:395px){
+ .hoja-teclas>div:last-child button{flex-basis:17%}
+ .hoja-teclas>div:first-child button{flex-basis:30%;font-size:.76rem}
+ .hoja-tabla tr>:first-child{width:22px}
+ .hoja-tabla tr>:nth-child(2){width:34%}
+ .hoja-tabla .hoja-titulo{font-size:.8rem}
+ .hoja-tabla td:nth-child(2){font-size:.83rem}
+}
+@media(prefers-reduced-motion:reduce){.hoja-barra em{transition:none}}
+.hoja-tabla .hoja-celda:disabled{opacity:1}
+.hoja-combina{margin:10px 0;font-size:.93rem}
+.hoja-condicion,.hoja-signos{display:flex;flex-wrap:wrap;gap:6px;margin:7px 0}
+.hoja-condicion button,.hoja-signos button{flex:1 1 auto;min-height:40px;min-width:35px;background:var(--shade);color:var(--accent);border:1px solid var(--line);padding:5px 8px;font-weight:700;border-radius:10px}
+.hoja-condicion button{font-size:.78rem}
+.hoja-signos button{color:var(--ink);font-size:1.1rem}
+.hoja-condicion button:active,.hoja-signos button:active{background:var(--soft)}

@@ -23,12 +23,24 @@ with zipfile.ZipFile(path) as z:
  def asset(name):
   s='assets/'+name
   assert s in files and files[s].file_size>0,name
-  if name.endswith(('.pdf','.mp4')):assert not files[s].compress_type
+  if name.endswith(('.pdf','.mp4','.ogg')):assert not files[s].compress_type
   return s
  for name in ('index.html','app.js','app.css','data.js','art/portadas.png','art/kantu.svg'):asset(name)
  raw=z.read(asset('data.js')).decode()
  data=json.loads(raw.split('window.KD=',1)[1].rstrip(';\n '))
  data=desplegar(data)
+ from locuciones import clave,entradas
+ audios=data['locuciones']
+ if strict:assert set(audios)==set(entradas(data)),'Faltan audios del curso de Inglés'
+ assert len(audios)==len(set(audios.values()))
+ assert set('assets/voces/'+k+'.ogg'for k in audios.values())=={n for n in files if n.startswith('assets/voces/')}
+ for frase,codigo in audios.items():
+  assert codigo==clave(frase),frase
+  sonido=asset('voces/'+codigo+'.ogg')
+  with z.open(sonido) as fuente:
+   cabecera=fuente.read(65)
+   assert cabecera.startswith(b'OggS') and b'vorbis' in cabecera,sonido
+ print('Expresiones y frases con audio local de Inglés',len(audios))
  for i in data.get('indices',[]):assert json.loads(z.read(asset(i)))
  mapped={}
  manifests=json.loads(z.read(asset('descargas.json')))
@@ -37,6 +49,27 @@ with zipfile.ZipFile(path) as z:
   for kind,ids in block.items():
    if kind not in mapped:mapped[kind]={e['id']:e for e in data[kind]}
    for key,props in ids.items():mapped[kind][key].update(props)
+ from voz_castellana import armar
+ indice_voz,textos_voz=armar(data['school'])
+ presentes=set()
+ codigos=set()
+ for tema in data['school']:
+  if 'escuchaLocal' in tema or 'dictadoLocal' in tema:
+   clave_tema=tema['id']
+   pistas=indice_voz[clave_tema]
+   assert tema['escuchaLocal']==pistas['escucha'] and tema['dictadoLocal']==pistas['dictado'],clave_tema
+   presentes.add(clave_tema)
+   codigos.update(pistas['escucha']+pistas['dictado'])
+ if strict:
+  assert presentes==set(indice_voz),'Faltan lecturas o dictados en castellano'
+  assert codigos==set(textos_voz),'Faltan archivos de voz en castellano'
+ assert {'assets/escucha/'+h+'.ogg' for h in codigos}=={n for n in files if n.startswith('assets/escucha/')}
+ for h in codigos:
+  sonido=asset('escucha/'+h+'.ogg')
+  with z.open(sonido) as fuente:
+   cabecera=fuente.read(65)
+   assert cabecera.startswith(b'OggS') and b'vorbis' in cabecera,sonido
+ print('Lecturas y pistas de voz en castellano',len(presentes),len(codigos))
  print('Revisión',path.name,'archivos',len(files),'tamaño',round(path.stat().st_size/1e6,2),'MB')
  ids=set()
  for kind in ('school','college','bank','majors','schools','books','readings','photos','peru','videos','exams','resources','guides','experiments','printed','shelf'):
@@ -49,7 +82,7 @@ with zipfile.ZipFile(path) as z:
    if kind in ('college','school','bank'):
     for a in d.get('sources',[]):check(a['url'])
    if kind in ('college','school'):
-    if kind=='school':assert len(d['extras'])>=2,d['id']
+    if kind=='school' or limite>=8:assert len(d['extras'])>=2,d['id']
     for q in [d['quiz']]+d.get('extras',[]):qacheck(q)
     asset('fichas/'+d['id']+'.pdf')
     asset(d['artInfo']['path'] if 'artInfo' in d else data['map'][d['id']]['path'])
@@ -91,14 +124,16 @@ with zipfile.ZipFile(path) as z:
   for t in data['glosario']:
    assert t['ejemplo'].count('_')==1 and t['palabra'] and t['definicion'],t
    if 'imagen' in t:assert t['imagen'] in imagenes,t['clave']
-  if limite==8:
-   assert {d['grade']for d in data['school']}==set(range(1,9)),'La edición abarca primaria y los dos primeros grados de secundaria'
+  if limite>=8:
+   assert {d['grade']for d in data['school']}==set(range(1,limite+1)),('Grados inesperados en la edición',limite)
    assert all('pdf' in lectura for lectura in data['readings']) and len(data['readings'])>=101
    portales=[url for grupo in data['bibliotecas']for _,_,url in grupo['portales']]
    assert len(set(portales))>=15
    for url in portales:check(url)
    assert all('solutions' in m and len(m['solutions'])==m['length']for m in data['forms'])
-   assert len(data['photos'])>=502
+   assert len(data['photos'])>=530
+   assert len(data['majors'])>=31 and len(set(d['subject']for d in data['college']))>=52
+   assert len(data['college'])>=259
    for clave in ['intro','problem','research','prompt']:
     repetidos=[t[:70]for t,n in Counter(d[clave].strip() for d in data['school']).items() if n>1]
     assert not repetidos,(clave,repetidos[:3])

@@ -85,7 +85,8 @@ function resumenPortada(k,tituloVisible,detalle,accion=''){
  return `<div class="intro-box">${simboloCurso(k,'xl',true)}<div class="grow"><h2>${escapar(tituloVisible)}</h2><p>${escapar(detalle)}</p></div>${accion}</div>`;
 }
 function sugerenciaOficial(){
- return `<div class="lines divide-block">${filaConEnlace('Pruebas y temarios oficiales','Portales de admisión y claves publicadas','file-check',()=>mostrar('exams',{zone:'A'}))}</div>`;
+ return `<div class="lines divide-block">${filaConEnlace('Exámenes para marcar','Práctica con PDF y soluciones paso a paso','clipboard-check',opcionesDeExamen)}
+ ${filaConEnlace('Pruebas y temarios oficiales','Portales de admisión y claves publicadas','file-check',()=>mostrar('exams',{zone:'A'}))}</div>`;
 }
 function vistaInicio(){
  let z=S.zone;
@@ -175,6 +176,7 @@ function detalleCarrera(){
  <p>${escapar(d.description)}</p>
  ${crearBoton(crearIcono(objetivoReto?'circle-check':'graduation-cap',21)+(objetivoReto?'Mi carrera':'Elegir esta carrera'),()=>{S.major=d.id;guardarProgreso();actualizarVista();mensajeCorto('Ruta guardada en Inicio');},objetivoReto?'outline wide':'solid wide',`aria-pressed="${objetivoReto}"`)}
  <p class="fine">Esta ruta es una sugerencia de estudio. Cada universidad define su plan y sus ciclos.</p>
+ ${inicioCarrera(d)}
  ${encabezado('Cursos de la ruta',crearEtiqueta(contar(identificadores.length,'tema')))}
  <div class="lines">${cursos.map(t=>filaCursoSuperior(t,d.id)).join('')}</div>
  ${encabezado('Proyecto de carrera')}${aviso(escapar(d.project),'lightbulb','idea')}
@@ -207,14 +209,23 @@ function filaTema(d,n){
 }
 function recursosDelCurso(g,t,z){
  let especiales=enlaceRepaso(z,g,t);
+ if((z==='C'&&g>=7&&t==='Matemática')||(z==='U'&&['Matemática básica','Cálculo I','Cálculo II'].includes(t)))especiales+=enlaceCurva(z,g);
+ if((z==='C'&&g>=4&&['Ciencia y Tecnología','Educación Física'].includes(t))||
+    (z==='U'&&t==='Nutrición humana'))especiales+=enlaceAlimentos(z,g);
  if(z==='C'&&t!=='Inglés')especiales+=enlaceMeta(g,t);
  if(z==='C'&&(t==='Competencias transversales'||g>=2&&t==='Matemática'))especiales+=enlaceRuta(g);
  if(z==='C'&&g>=4&&(t==='Personal Social'||t==='Ciencias Sociales'||t==='Matemática'))especiales+=enlaceAhorro(g);
+ if(z==='C'&&g>=4&&t==='Arte y Cultura')especiales+=enlaceAfiche(g);
+ if(z==='C'&&g>=7&&t==='Educación para el Trabajo')especiales+=enlacePuesto(g);
+ if((z==='C'&&g>=7&&['Competencias transversales','Educación para el Trabajo','Matemática'].includes(t))||
+    (z==='U'&&['Estadística descriptiva','Costos y presupuestos','Contabilidad general','Matemática financiera'].includes(t)))especiales+=enlaceHoja(z,g);
+ if((z==='C'&&t==='Matemática'&&g>=5)||
+    (z==='U'&&['Estadística descriptiva','Probabilidad','Inferencia estadística','Ciencia de datos','Epidemiología'].includes(t)))especiales+=enlaceDeDatos(z,g);
  if(z==='C'&&g>=4&&(t==='Personal Social'||t==='Ciencias Sociales'))especiales+=enlaceTiempo(g);
  if(z==='C'&&g>=6&&t==='Matemática')especiales+=enlaceDescuentos(g);
  if(z==='C'&&g>=4&&t==='Matemática')especiales+=filaConEnlace('Tiras de fracciones','Compara, suma y resta con tiras de color','ruler',()=>mostrar('strips',{grade:g,zone:'C'}));
  if(z==='C'&&g>=2&&g<=6&&t==='Matemática')especiales+=filaConEnlace('Tablero de canjes','Arma números, agrupa y resta','blocks',()=>mostrar('abacus',{grade:g,zone:'C'}));
- if(z==='C'&&temasDelCurso(z,g,t).some(d=>laminasDelTema(d).length))especiales+=filaConEnlace('Láminas e ilustraciones','Material publicado para este curso','images',()=>mostrar('printed',{subject:t}));
+ if(z==='C'&&temasDelCurso(z,g,t).some(d=>laminasDelTema(d).length))especiales+=filaConEnlace('Láminas e ilustraciones','Material publicado para este curso','images',()=>mostrar('printed',{subject:t,grade:g}));
  if(z==='C'&&(t==='Arte y Cultura'||g<=4&&t==='Matemática'))especiales+=filaConEnlace('Taller de patrones','Pinta, refleja y guarda tu dibujo','palette',()=>mostrar('patterns',{zone:'C'}));
  if(z==='C'&&D.shelf.some(o=>o.zone==='C'&&o.group!=='Currículo y orientación'&&correspondeAlCurso(o,g,t)))especiales+=filaConEnlace('Documentos del Perú','Cuadernos y publicaciones para este curso','book-marked',()=>mostrar('shelf',{filter:'C',subject:t,grade:g}));
  if(z==='C'&&g<=6&&t!=='Inglés')especiales+=glosarioPorCurso(t,g);

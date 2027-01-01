@@ -1,0 +1,48 @@
+.b27-puertas {margin-top:14px}
+.b27-puertas .list-icon {background:var(--soft);color:var(--accent)}
+.b27-cabecera {margin:18px 0 20px}
+.b27-cabecera .title {margin:12px 0 9px;font-size:1.65rem;line-height:1.21}
+.b27-cabecera p {margin:0;line-height:1.56}
+.b27-control {background:var(--shade);padding:5px;border-radius:17px;display:grid;grid-template-columns:1fr 1fr;margin-bottom:16px}
+.b27-control button {min-height:46px;border-radius:13px;font:bold .93rem/1.24 var(--font);padding:9px 5px;text-align:center;color:var(--muted)}
+.b27-control button[aria-pressed=true] {background:var(--accent);color:var(--accent-text)}
+.b27-fechas,.b27-lista,.b27-formulario,.b27-desglose {border:1px solid var(--line);border-radius:20px;overflow:hidden;margin:15px 0;background:var(--panel)}
+.b27-fechas>div,.b27-puntaje {padding:18px 20px;background:var(--soft);color:var(--ink)}
+.b27-fechas>div span,.b27-puntaje>span {display:flex;align-items:center;gap:8px;font-size:.93rem;font-weight:700;color:var(--accent)}
+.b27-fechas>div b {display:block;font:800 1.5rem/1.27 Jakarta,var(--font);padding-top:6px;letter-spacing:-.03em}
+.b27-fechas dl,.b27-desglose dl {margin:0 18px;padding:5px 0}
+.b27-fechas dl div,.b27-desglose dl div {display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;gap:10px;padding:11px 0;font-size:.94rem}
+.b27-fechas dl div+div,.b27-desglose dl div+div {border-top:1px solid var(--line)}
+.b27-fechas dd,.b27-desglose dd {margin:0;text-align:right;color:var(--ink);font-variant-numeric:tabular-nums;font-weight:750}
+.b27-lista {margin-top:24px;padding:18px 16px 0}
+.b27-lista>p {margin:14px 0}
+.b27-lista strong {color:var(--accent)}
+.b27-lista .track {margin-top:10px}
+.b27-tarea {border-top:1px solid var(--line);padding:9px 0}
+.b27-tarea label {display:flex;gap:11px;align-items:flex-start;min-height:46px;cursor:pointer;font-weight:750;line-height:1.35;padding:12px 0 4px}
+.b27-tarea input {appearance:auto;-webkit-appearance:checkbox;width:22px;height:22px;padding:0;margin:1px 0 0;flex:0 0 auto;accent-color:var(--accent)}
+.b27-tarea input:checked+span {color:var(--accent)}
+.b27-tarea p,.b27-ver {margin:4px 0 0 33px}
+.b27-tarea p {font-size:.94rem;color:var(--muted);line-height:1.56}
+.b27-ver {display:inline-flex;align-items:center;text-align:left;gap:7px;color:var(--accent);font-weight:700;font-size:.89rem;padding:8px 0;min-height:44px;max-width:calc(100% - 33px)}
+.b27-formulario {padding:16px}
+.b27-formulario>div {display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:11px}
+.b27-formulario label,.b27-formulario label span {display:block;font-size:.93rem;font-weight:700}
+.b27-formulario label {margin-bottom:13px}
+.b27-formulario select {display:block;appearance:auto;border:1px solid var(--mid);color:var(--ink);background:var(--bg);border-radius:12px;min-height:48px;padding:8px 6px;width:100%;font-size:1rem;font-variant-numeric:tabular-nums;margin-top:5px}
+.b27-opciones {border-top:1px solid var(--line);margin-top:17px}
+.b27-opciones summary {display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--accent);font-weight:750;cursor:pointer;min-height:48px;padding-top:10px}
+.b27-opciones[open] summary svg {transform:rotate(180deg)}
+.b27-opciones .fine {margin:6px 0 14px}
+.b27-puntaje {border-radius:20px;line-height:1.45}
+.b27-puntaje div b {font-size:2.4rem;letter-spacing:-.05em;font-weight:800;line-height:1.55}
+.b27-puntaje .track {margin-top:5px;background:var(--bg)}
+.b27-puntaje p {margin:12px 0 0;font-size:.96rem}
+.b27-desglose h2 {margin:16px 18px 4px;font-size:1.15rem}
+.b27-desglose dl div {grid-template-columns:minmax(0,1fr) auto}
+.b27-desglose dl div:last-child,.b27-desglose dl div:last-child dd {color:var(--accent);font-weight:800}
+.b27-desglose p {margin:2px 18px 19px}
+#b27-suma {margin-bottom:16px}
+@media(max-width:355px){.b27-formulario>div {grid-template-columns:1fr;gap:0}.b27-tarea p,.b27-ver {margin-left:0}.b27-ver{max-width:100%}}
+:root[data-zoom=xl] .b27-formulario>div {grid-template-columns:1fr;gap:0}
+:root[data-zoom=xl] .b27-tarea p,:root[data-zoom=xl] .b27-ver {margin-left:0;max-width:100%}

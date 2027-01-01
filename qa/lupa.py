@@ -58,6 +58,8 @@ try:
   assert page.locator('#compare-B').input_value()==otra
   if foto=='p1206':screenshot('puertas-antiguas')
   if foto=='p1212':screenshot('acropolis')
+  if foto=='p1728':screenshot('comunidades')
+  if foto=='p1706':screenshot('dos-pinturas')
  print('Comparaciones guiadas',len(parejas))
  for width,height in ((320,720),(420,770),(680,452),(865,655)):
   page.set_viewport_size(dict(width=width,height=height))

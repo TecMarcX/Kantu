@@ -1,0 +1,6 @@
+.opciones-videos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin:14px 0}
+.opciones-videos .select-label{margin-top:0}
+.opciones-videos .select{margin-bottom:0}
+.opciones-videos .select select{text-overflow:ellipsis}
+@media(max-width:445px){.opciones-videos{grid-template-columns:minmax(0,1fr)}}
+.ejercicios-video{margin:22px 0}.ejercicios-video>.solid{width:100%;margin-bottom:10px}

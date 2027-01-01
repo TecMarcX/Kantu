@@ -58,9 +58,12 @@ try:
                 if(!document.querySelector('.study')||!document.body.innerText.includes(d.title))fallos.push([d.id,tab]);
                 if(document.documentElement.scrollWidth>innerWidth+2)fallos.push([d.id,'desborde']);
             }
+            if(d.sources.length<2||d.sources.some(t=>/inglés|english/i.test(t.name)))fallos.push([d.id,'fuentes en castellano']);
             superior.S.current=null;
             practicarLeccion(d);
             if(!document.querySelector('.question-text'))fallos.push([d.id,'evaluación']);
+            if(d.testIds.length<3||!d.testIds.some(x=>preguntas.get(x).type==='choice')||
+                !d.testIds.some(x=>preguntas.get(x).type!=='choice'))fallos.push([d.id,'práctica incompleta']);
             for(const clave of d.testIds){
                 const p=preguntas.get(clave);
                 const respuestas=p.type==='choice'?[p.correct]:p.answers;

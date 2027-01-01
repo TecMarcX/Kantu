@@ -23,6 +23,7 @@ function pasosExplicados(etapas){
  return `<ol class="steps">${etapas.map((a,i)=>`<li><span class="num">${i+1}</span><p>${escapar(a)}</p></li>`).join('')}</ol>`;
 }
 function indicacionesTutor(d){
+ if(esTextoDeAdmision(d))return `Entrena mi comprensión de textos para una prueba de admisión en Perú. La habilidad es ${d.habilidad.toLocaleLowerCase('es')}. Lee el siguiente texto de práctica. Primero pregúntame qué evidencia usaría. Espera mi respuesta antes de dar una pista. Contrasta mis inferencias con las palabras exactas del texto y luego plantea otra pregunta del mismo nivel.\n\n${d.textoBase.join('\n\n')}\n\n${d.q}\n${d.options.map((v,i)=>String.fromCharCode(65+i)+') '+v).join('\n')}`;
  return `Actúa como tutor de ${d.subject} para una prueba peruana de admisión. El tema es «${d.topic}». Propón un problema nuevo inspirado en esta pregunta y conserva su nivel de dificultad. Dame una pista por vez y espera mi razonamiento. Al final contrasta las alternativas y justifica la clave. Pregunta de referencia: ${d.q}`;
 }
 function bloqueIA(d,indicaciones='',abierto=false){
@@ -44,6 +45,7 @@ function textoAfinidad(d){
  return normalizar([d.title,d.subject,d.intro,d.grade,d.topic||''].join(' '));
 }
 function puntajeAfinidad(d,elemento){
+ if(elemento.kind==='videos'&&elemento.lessons?.includes(d.id))return 1000-elemento.lessons.indexOf(d.id);
  let a=' '+textoAfinidad(d)+' ',puntaje=0;
  if(elemento.kind==='videos'&&elemento.grade&&d.zone==='C'&&(Math.abs(elemento.grade-d.grade)>1||(elemento.grade<=6)!==(d.grade<=6)))return -1;
  if(elemento.kind==='videos'&&elemento.grade<=6&&d.zone&&d.zone!=='C')return -1;
@@ -76,16 +78,33 @@ function recursosDestacados(d){
  let tiras=d.zone==='C'&&d.grade>=4&&d.subject==='Matemática'&&/fraccion|denominador|numerador|partes iguales/.test(normalizar(d.title+' '+(d.unit||'')))?filaConEnlace('Tiras de fracciones','Pinta, compara y calcula','ruler',()=>mostrar('strips',{grade:d.grade,zone:'C'})):'';
  if(d.zone==='C'&&/chasqui|programo|direccion|recorrido|algoritmo|repeticion|bucle|coordenada|plano cuadriculado/.test(normalizar(d.title))&&['Competencias transversales','Matemática','Personal Social'].includes(d.subject))tiras+=enlaceRuta(d.grade);
  if(d.zone==='C'&&d.grade>=4&&/ahorro|^g05pse|presupuesto|ingresos y gastos/.test(d.id+' '+normalizar(d.title)))tiras+=enlaceAhorro(d.grade);
+ if(d.zone==='C'&&d.grade>=4&&d.subject==='Arte y Cultura'&&/afiche|cartel|tipograf|contraste|volante|anuncio|invitacion|composicion visual|diagramacion/.test(normalizar(d.title)))tiras+=enlaceAfiche(d.grade);
+ if(d.zone==='C'&&d.grade>=7&&d.subject==='Educación para el Trabajo'&&/costo|venta|ingreso|margen|saldo|precio|punto de equilibrio/.test(normalizar(d.title)))tiras+=enlacePuesto(d.grade);
  if(d.zone==='C'&&d.grade>=6&&/porcentaje|por ciento|descuento|cambios sucesivos|nueva base|^g06maq4[1-6]|^g06pse(11|12|24|25)/.test(d.id+' '+normalizar(d.title)))tiras+=enlaceDescuentos(d.grade);
- const obra=d.readingId?db.get(d.readingId):null;
+ if(d.zone==='U'&&d.subject==='Estadística descriptiva'||
+    d.zone==='C'&&d.grade>=5&&d.subject==='Matemática'&&/media aritmetica|promedio|rango|mediana|frecuencias|medidas de tendencia|moda\b|desviacion|cuartil|dispersion de datos/.test(normalizar(d.title))){
+  const ejemplo={u362:'lectura',u369:'entregas',u371:'espera',u372:'pasajes'}[d.id];
+  tiras+=enlaceDeDatos(d.zone,d.grade,ejemplo);
+ }
+ if(d.zone==='C'&&d.grade>=7&&['Competencias transversales','Educación para el Trabajo','Matemática'].includes(d.subject)&&
+    (/^g10trd(?:0[1-9]|1\d|2[0-4])$/.test(d.id)||/hoja de calculo|tabla dinamica|formula de la hoja|rango de celdas|celdas de la hoja|funcion sumar|contar\.si|sumar\.si/.test(normalizar(d.title+' '+d.unit))))
+  tiras+=enlaceHoja(d.zone,d.grade,d.grade>=10?'avanza':'ejemplo');
+ if((d.zone==='U'&&d.subject==='Nutrición humana')||
+    (d.zone==='C'&&d.grade>=4&&['Ciencia y Tecnología','Educación Física','Matemática'].includes(d.subject)&&
+      /nutrien|alimenta|energia y autonomia|porciones de|proteina|fibra diet|hierro y|comestible|lonchera|anemia|quinua/.test(normalizar(d.title+' '+d.unit))))
+   tiras+=enlaceAlimentos(d.zone,d.grade,d.id);
+ const familiaDeFuncion=curvaDelTema(d);
+ if(familiaDeFuncion)tiras+=enlaceCurva(d.zone,d.grade,familiaDeFuncion,d.id);
+ const obra=d.zone!=='A'&&d.readingId?db.get(d.readingId):null;
+ const relacionados=(d.seeAlso||[]).map(id=>db.get(id)).filter(Boolean);
  if(obra){
-  const lugar=ubicacionEnObra(d,obra);
-  tiras=filaConEnlace(obra.title,obra.author+' · '+(lugar?lugar.rotulo:'Leer sin conexión'),'book-open',()=>abrirRecurso(obra.id,lugar?{lecturaGuiada:lugar.n}:{}))+tiras;
+  const lecturas=[obra,...relacionados.filter(v=>v.kind==='readings'&&v.id!==obra.id)];
+  tiras=(lecturas.length>1?encabezado('Compara las lecturas'):'')+lecturas.map(v=>accesoObraDesdeTema(d,v)).join('')+tiras;
  }
  let enlaces=`${tiras}${publicacion?filaConEnlace(publicacion.title,publicacion.org+(d.docPage?' · pág. '+d.docPage:''),'book-marked',()=>abrirRecurso(publicacion.id,{sourcePage:d.docPage||0})):''}
  ${video?filaConEnlace(video.title,'Video sin conexión','circle-play',()=>abrirRecurso(video.id)):''}
  ${foto?filaConEnlace(foto.title,'Atlas escolar','image',()=>abrirRecurso(foto.id)):''}
- ${(d.seeAlso||[]).map(id=>db.get(id)).filter(Boolean).map(v=>filaConEnlace(v.title,v.kind==='photos'?'Atlas escolar':v.org,v.kind==='photos'?'image':'book-marked',()=>abrirRecurso(v.id))).join('')}
+ ${relacionados.filter(v=>!obra||v.kind!=='readings').map(v=>filaConEnlace(v.title,v.kind==='photos'?'Atlas escolar':v.org,v.kind==='photos'?'image':'book-marked',()=>abrirRecurso(v.id))).join('')}
  ${elemento&&d.zone!=='C'?filaConEnlace(elemento.heading||elemento.book.title,elemento.page?elemento.book.title+' · pág. '+elemento.page:'Libro de consulta sin conexión','book-open-text',()=>abrirRecurso(elemento.book.id,{start:elemento.page})):''}
  ${filaConEnlace('Material complementario','Ver más recursos de estudio','library',()=>mostrar('related',{id:d.id,zone:d.zone}))}`;
  return `<div class="lines related">${enlaces}</div>`;
@@ -103,6 +122,17 @@ function vistaRelacionados(){
  ${filaConEnlace('Recursos educativos del Perú','Enlaces a portales de consulta','external-link',()=>mostrar('links',{filter:d.zone}))}</div>
  ${mostrarFuentes(d.sources,true)}`;
  return {bar:barraInterior('Material de estudio'),body:estructura,cls:'article'};
+}
+// Solo se ofrecen pares elegidos para el tema y con una consigna de observación.
+function comparacionDelTema(d){
+ if(!d.photo||!d.seeAlso?.length)return '';
+ const izquierda=db.get(d.photo);
+ if(izquierda?.kind!=='photos')return '';
+ const derecha=d.seeAlso.map(id=>db.get(id)).find(obra=>obra?.kind==='photos'&&obra.id!==d.photo&&fotoAfin(d.photo,obra.id));
+ if(!derecha)return '';
+ const miniaturas=[izquierda,derecha].map(obra=>`<span><img src="${escapar(obra.image)}" alt="${escapar(obra.title)}"></span>`).join('');
+ return crearBoton(`<span class="muestras-tema">${miniaturas}</span><span class="invita-comparar">${crearIcono('images',20)}<b>Comparar las dos imágenes</b>${crearIcono('chevron-right',18)}</span>`,
+   ()=>mostrar('comparePhotos',{id:izquierda.id,second:derecha.id,zone:d.zone}),'comparar-tema');
 }
 function ilustracionLeccion(d){
  const articulo=laminasDelTema(d).find(t=>!!t.path);
@@ -127,7 +157,7 @@ function vistaLeccion(){
    <h1 class="title">${escapar(d.title)}</h1>`;
    if(!resuelto){
      contenidoPrincipal+=`${d.plus?crearEtiqueta('Ampliación con acompañamiento','sparkles'):''}<p class="lead">${escapar(d.intro)}</p>
-      ${reproductorOral(d)}${ilustracionLeccion(d)}${datosEstudio(d)}${d.subject==='Inglés'?reproductorFrases(d):''}${d.sections.map(s=>`<section class="lesson-part"><h2>${escapar(s.title)}</h2><p>${escapar(s.text)}</p></section>`).join('')}
+      ${reproductorOral(d)}${comparacionDelTema(d)}${ilustracionLeccion(d)}${datosEstudio(d)}${d.subject==='Inglés'?reproductorFrases(d):''}${d.sections.map(s=>`<section class="lesson-part"><h2>${escapar(s.title)}</h2><p>${escapar(s.text)}</p></section>`).join('')}
       <div class="example-link">${filaConEnlace('Ejemplo resuelto','Ver el problema y su desarrollo paso a paso','list-checks',()=>{vistaActual.tab='solved';actualizarVista(0)})}</div>
       ${retoInvestigacion(d)}
       ${enlaceEscritura(d)}`;
@@ -146,16 +176,31 @@ function vistaLeccion(){
    ${d.id==='g03arv10'?filaConEnlace('Taller de patrones','Haz tu diseño de 8 por 8','palette',()=>mostrar('patterns',{zone:'C',mode:'free'})):''}
    ${d.grade===3&&d.subject==='Arte y Cultura'&&db.has('papel3')?filaConEnlace('Un valle en tu mesa','18 tarjetas recortables con retos al dorso','scissors',()=>abrirRecurso('papel3')):''}
    ${indicaciones}${bloqueIA(d)}${bloqueApuntes(d)}${competencia}${mostrarFuentes(d.sources)}
-   ${recursosDestacados(d)}
+   ${practicaRelacionada(d)}${recursosDestacados(d)}
    ${botonEstudiado(d)}
    ${siguiente?filaConEnlace('Siguiente tema',siguiente.title,'arrow-right',()=>{registrarVisita(siguiente);mostrar('lesson',{id:siguiente.id,zone:siguiente.zone},true)}):crearBoton('Volver al curso',()=>abrirCurso(d.zone,d.grade,d.subject),'plain wide')}
  </article>`,cls:'article'};
+}
+function practicaRelacionada(d){
+ if(!d.retosAdmision?.length||d.zone==='C'&&d.grade<=6||S.current)return '';
+ const ids=d.retosAdmision;
+ const detalle=contar(ids.length,'pregunta de admisión','preguntas de admisión')+' con solución';
+ return filaConEnlace('Pon a prueba este tema',detalle,'target',()=>iniciarPrueba(ids.slice(),d.title,'A'),'','retos-admision');
+}
+function temasParaRepasar(q){
+ if(!q.repasar?.length)return '';
+ return q.repasar.map(id=>{
+  const t=db.get(id);
+  if(!t)return '';
+  const nivel=t.kind==='school'?nombreGrado(t.grade):'Universidad';
+  return filaConEnlace('Repasar · '+t.title,nivel+' · '+t.subject,'book-open',()=>abrirRecurso(id),'','tema-admision');
+ }).join('');
 }
 function mostrarSolucion(q,verFuentes=true){
  const solucion=q.answers?q.answers[0]:q.options[q.correct];
  return `<div class="solution"><h3>${crearIcono('check-check',20)} Respuesta</h3><p>${escapar(solucion)}</p></div>
  ${q.steps&&q.steps.length?encabezado('Resolución paso a paso')+pasosExplicados(q.steps):''}
- ${q.explanation?`<p class="explanation">${escapar(q.explanation)}</p>`:''}${verFuentes?mostrarFuentes(q.sources):''}`;
+ ${q.explanation?`<p class="explanation">${escapar(q.explanation)}</p>`:''}${verTextoDeSolucion(q)}${temasParaRepasar(q)}${verFuentes?mostrarFuentes(q.sources):''}`;
 }
 function vistaPregunta(){
  let q=db.get(vistaActual.id);
@@ -164,7 +209,7 @@ function vistaPregunta(){
  const dificultad=['','Básico','Intermedio','Avanzado'][q.level];
  return {bar:barraInterior('Ejercicio resuelto',botonGuardar(q.id)),body:`
  <div class="line read-meta">${crearEtiqueta(q.subject)}${crearEtiqueta(dificultad,'chart-no-axes-column','quiet')}</div>
- <h1 class="title small-title">${escapar(q.topic)}</h1><p class="question-text">${escapar(q.q)}</p>
+ <h1 class="title small-title">${escapar(q.topic)}</h1>${bloqueTextoAdmision(q)}<p class="question-text">${escapar(q.q)}</p>
  ${mostrarOpciones(q,alternativa,revisado,n=>{vistaActual.pick=n;registrarRespuesta(q,n,false);guardarProgreso();actualizarVista();explicarRespuesta()})}
  ${revisado?`<div id="feedback">${alternativa!==undefined?marcaCorreccion(alternativa===q.correct):''}${mostrarSolucion(q)}</div>`:crearBoton('Ver solución',()=>{vistaActual.reveal=true;actualizarVista();explicarRespuesta()},'outline wide')}
  ${bloqueIA(q)}${bloqueApuntes(q)}
@@ -175,6 +220,10 @@ function vistaBanco(){
  const t=vistaActual.subject||'',dificultad=vistaActual.level||0;
  const banco=D.bank.filter(q=>(!t||t===q.subject)&&(!dificultad||dificultad===q.level));
  return {bar:barraInterior(t||'Preguntas de admisión'),body:`
+ ${!t||t==='Habilidad verbal'?accesoTextosAdmision():''}
+ ${!t||t==='Literatura'?botonObras():''}
+ ${t==='Aritmética'||t==='Razonamiento matemático'?enlaceDeDatos('A',0):''}
+ ${t==='Álgebra'?enlaceCurva('A',0):''}
  ${selector('Materia',[['','Todas las materias'],...areasPractica.map(a=>[a,a])],t,v=>{vistaActual.subject=v;vistaActual.topic='';vistaActual.take=30;actualizarVista(0)})}
  ${grupoFiltros([[0,'Todos'],[1,'Básico'],[2,'Medio'],[3,'Avanzado']],dificultad,v=>{vistaActual.level=v;vistaActual.take=30;actualizarVista()})}
  ${campoBusqueda('Tema o enunciado')}
@@ -193,7 +242,9 @@ function vistaBanco(){
 function preguntasDelTema(){
  let coleccion=vistaActual.ids.map(id=>db.get(id)).filter(Boolean);
  return {bar:barraInterior(vistaActual.subject),body:`<h1 class="title">${escapar(vistaActual.topic)}</h1>
+ ${bloqueTextoAdmision(coleccion[0],true,false)}
  ${crearBoton(crearIcono('target',19)+'Resolver como práctica',()=>iniciarPrueba(coleccion.map(d=>d.id),vistaActual.topic,'A','learn',0), 'solid wide')}
+ ${esTextoDeAdmision(coleccion[0])?crearBoton(crearIcono('timer',18)+'Simulacro · 8 minutos',()=>iniciarPrueba(coleccion.map(d=>d.id),vistaActual.topic,'A','exam',8),'outline wide tiempo-lectura'):''}
  ${encabezado('Ejercicios')}<div class="lines">${coleccion.map((q,i)=>crearBoton(`<span class="num">${i+1}</span><span class="grow"><b class="question-preview">${escapar(q.q)}</b><small>${['','Básico','Intermedio','Avanzado'][q.level]} · Ver resolución</small></span>${crearIcono('chevron-right',18,'dim')}`,()=>abrirRecurso(q.id),'list-row')).join('')}</div>`,cls:'article'};
 }
 

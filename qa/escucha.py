@@ -29,6 +29,44 @@ try:
  }""")
  assert resultados['tipos']==['falta','tilde','tilde','ok','sobra','ok','cambia'],resultados
  assert not resultados['problemas'] and resultados['cantidad']>100,resultados
+ numeros=page.evaluate("""()=>{
+ const eq=(a,b)=>repetir.compararDictado(a,b).igual;
+ const fallos=[];
+ const casos=[
+ ['Valeria ubica la escena en mil ochocientos veintiuno.','Valeria ubica la escena en 1821.'],
+ ['Pintó el cuadro en mil novecientos cuatro.','Pintó el cuadro en 1904.'],
+ ['Se editó en dos mil veintiséis.','Se editó en 2026.'],
+ ['Veintisiete estudiantes llegaron a las diez.','27 estudiantes llegaron a las 10.'],
+ ['En el año mil novecientos noventa y nueve.','En el año 1999.'],
+ ['Llegaron treinta y una estudiantes.','Llegaron 31 estudiantes.'],
+ ['Nos costó veintiún soles en Cusco.','Nos costó 21 soles en Cusco.'],
+ ['Seis mil trescientos cinco metros.','6 305 metros.'],
+ ['Veintidós mil setecientas cuarenta y dos páginas.','22742 páginas.'],
+ ['Recibió cien lápices y ciento diez hojas.','Recibió 100 lápices y 110 hojas.'],
+ ['Cero en el centro y menos siete a la izquierda.','0 en el centro y −7 a la izquierda.'],
+ ['Doscientas personas.','200 personas.'],
+ ['Diciembre de dos mil.','Diciembre de 2000.'],
+ ['La escuela de mil estudiantes.','La escuela de 1000 estudiantes.']
+ ];
+ for(const [a,b]of casos){
+   if(!eq(a,b)||!eq(b,a)||repetir.compararDictado(a,b,true).igual)fallos.push([a,b]);
+ }
+ const distintos=[
+ ['mil ochocientos veintiuno','1822'],['dos mil veintiséis','2025'],['trescientos','3000'],
+ ['mil novecientos cuatro','19 04'],['ciento','100'],['diez','-10'],['dieciséis','16,5'],
+ ['dos mil veintiséis','dos mil veintiseis'],['dos mil dieciocho','20180'],['veinte y uno','21'],
+ ['una buena noticia','1 buena noticia'],['un reloj','1 reloj'],['Veintiún soles y tres días','veintiuna soles y 3 días'],
+ ['veintidós','2 2'],['mil','100'],['una','uno'],['ciento dos','1002'],['tres','03']
+ ];
+ for(const [a,b]of distintos)if(eq(a,b)||eq(b,a))fallos.push([a,b]);
+ const diferencia=repetir.compararDictado('Fue en mil ochocientos veintiuno en Lima.','Fue en 1822 en Lima.').cambios.filter(t=>t.tipo!=='ok');
+ const tilde=repetir.compararDictado('Firmó en dos mil veintiséis.','Firmo en 2026.').cambios.map(t=>t.tipo);
+ if(tilde.join(',')!=='tilde,ok,ok')fallos.push(tilde);
+ return {fallos,diferencia};
+ }""")
+ assert not numeros['fallos'],numeros
+ assert numeros['diferencia']==[dict(tipo='cambia',original='mil ochocientos veintiuno',respuesta='1822')],numeros
+
  page.evaluate("repetir.abrirRecurso('g03coo01')")
  click('.oral-box .dictar')
  screenshot('escuchar')

@@ -80,7 +80,7 @@ for(let claseRecurso of Object.keys(D.detailFields)){
 }
 function textoAdicional(d){
  if(d.kind==='shelf')return normalizar([d.group,d.org,d.type,d.subjects].join(' '));
- if(d.kind==='school'||d.kind==='college'){
+ if(d.kind==='school'||d.kind==='college'||d.kind==='readings'){
    if(!indiceTexto){
      indiceTexto=Object.create(null);
      for(let rutaArchivo of D.indices)Object.assign(indiceTexto,abrirBloque(rutaArchivo));
@@ -241,9 +241,18 @@ function selectorRitmo(){
   S.ritmoLectura=v;guardarProgreso();actualizarVista();
  },'ritmo-lectura','Velocidad de la voz');
 }
-function leerEnVozAlta(cadena){
+function usarPistas(pistas){
+ return esAndroid&&S.vozEscucha!=='equipo'&&Array.isArray(pistas)&&pistas.length>0&&pistas.length<=30&&
+    typeof window.Kantu.vozCastellana==='function'&&pistas.every(v=>typeof v==='string'&&/^[0-9a-f]{20}$/.test(v));
+}
+function leerEnVozAlta(cadena,pistas){
  if(vozActiva){detenerVoz();return;}
- if(esAndroid){aplicarRitmo();window.Kantu.read(cadena);return;}
+ if(esAndroid){
+  aplicarRitmo();
+  if(usarPistas(pistas))window.Kantu.vozCastellana(pistas.join(','),cadena);
+  else window.Kantu.read(cadena);
+  return;
+ }
  mensajeCorto('La lectura en voz alta está disponible en Android.');
 }
 window.onVoice=(enCurso)=>{

@@ -8,10 +8,29 @@ from collections import Counter
 def run(g,sub,visual=True):
  def captura(nombre):
   if not os.environ.get('KANTU_LOTE'):screenshot(nombre)
- arr=[x for x in datas() if x['zone']=='C' and x['grade']==g and x['subject']==sub]
+ todas=[x for x in datas() if x['zone']=='C']
+ arr=[x for x in todas if x['grade']==g and x['subject']==sub]
  assert len(arr),str((g,sub))+' no figura'
  assert len(set(d['title'] for d in arr))==len(arr),'Títulos repetidos'
  assert len(set(d['id'] for d in arr))==len(arr)
+ if g>=7:
+  for campo in ('intro','problem','research','prompt'):
+   conteo=Counter(t[campo].strip() for t in todas)
+   for tema in arr:
+    assert conteo[tema[campo].strip()]==1,(tema['id'],campo,'repetido')
+  competencias={x['competency']:x['secondary'] for x in json.loads((ROOT/'content/colegio/competencias.json').read_text())}
+  enunciados={}
+  for tema in arr:
+   assert competencias[tema['competency']]==sub,(tema['id'],'competencia')
+   assert len(tema['sections'])>=2 and len(tema['steps'])>=2 and len({fuente['url']for fuente in tema['sources']})>=2,tema['id']
+   preguntas=[tema['quiz']]+tema['extras']
+   clases={p.get('type','choice')for p in preguntas}
+   assert len(preguntas)>=3 and 'choice' in clases and clases&{'word','number'},tema['id']
+   for p in preguntas:
+    clave=p['q'].strip()
+    assert clave not in enunciados,(tema['id'],enunciados.get(clave),clave)
+    enunciados[clave]=tema['id']
+    assert not re.search(r'\b(?:primera|segunda|tercera|última) (?:opción|alternativa)\b',p['explanation'],re.I),(tema['id'],p['explanation'])
  tests=Counter();pages=0;links=0;areas=Counter()
  for i,d in enumerate(arr):
   areas[d.get('unit','Otros')]+=1
@@ -62,7 +81,12 @@ def run(g,sub,visual=True):
     }
     inspect.beginLesson(d);
     if(!document.querySelector('.question-text'))errors.push([d.id,'test']);
-    for(let id of d.testIds){let q=inspect.questions.get(id),a=q.type==='choice'?q.correct:q.answers[0];if(!inspect.textMatch(q,a))errors.push([id,'answer',a]);}
+    for(let id of d.testIds){
+      const q=inspect.questions.get(id),seleccion=q.type==='choice';
+      const claves=seleccion?[q.correct]:q.answers;
+      if(!claves.every(a=>inspect.textMatch(q,a)))errors.push([id,'respuesta o variante',claves]);
+      if(seleccion&&q.options.some((_,i)=>i!==q.correct&&inspect.textMatch(q,i)))errors.push([id,'distractor']);
+    }
     inspect.S.current=null;
    }
    return {errors,n:t.length}

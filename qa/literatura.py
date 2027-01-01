@@ -25,6 +25,16 @@ def verificar():
   assert meta['pdf']=='literatura/'+clave+'.pdf'
   assert meta['suma']==hashlib.sha256(archivo.read_bytes()).hexdigest()
   obra=componer(d.copy())
+  if clave=='lecflorida':
+   grupos=[]
+   for _,titulo in obra['indiceLibro']:
+    if titulo.startswith('LIBRO '):grupos.append([])
+    if titulo.startswith('Capítulo '):
+     grupos[-1].append(titulo.split('. ',1)[0][len('Capítulo '):])
+   assert [len(g) for g in grupos]==[15,30,25,39,16,8,15,22]
+   for grupo in grupos:
+    for n,numero in enumerate(grupo,1):
+     assert numero=='X'*(n//10)+('','I','II','III','IV','V','VI','VII','VIII','IX')[n%10],(n,numero)
   inicio=1+int(len(obra['indiceLibro'])>1)
   caps=meta['toc'][inicio:-1]
   assert len(caps)==len(obra['indiceLibro'])

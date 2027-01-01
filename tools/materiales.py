@@ -20,7 +20,7 @@ INDICE = RAIZ / 'content/materiales.json'
 CARPETAS = {
     'archivo': {'.pdf'}, 'atlas': {'.jpg', '.jpeg', '.png', '.webp'},
     'cuadernos': {'.pdf'}, 'libros': {'.pdf'}, 'laminas': {'.pdf', '.png', '.jpg'},
-    'videos': {'.mp4'}, 'media': {'.png', '.webp', '.jpg'}
+    'videos': {'.mp4'}, 'voces': {'.ogg'}, 'escucha': {'.ogg'}, 'media': {'.png', '.webp', '.jpg'}
 }
 
 def comprobar_nombre(nombre):

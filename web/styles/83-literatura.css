@@ -1,0 +1,23 @@
+.practicas-literarias{display:grid;gap:15px;grid-template-columns:repeat(auto-fit,minmax(min(294px,100%),1fr));margin:10px 0}
+.obra-y-prueba{display:flex;flex-direction:column;align-items:stretch;padding:16px;background:var(--bg);border:1px solid var(--line);border-radius:21px}
+.portada-prueba{display:flex;justify-content:flex-start;align-items:center;gap:17px;text-align:left;padding:0;margin-bottom:auto;width:100%}
+.portada-prueba .cubierta{width:62px}
+.portada-prueba b,.portada-prueba small{display:block}
+.portada-prueba b{font:750 1.12rem/1.25 Jakarta,DM,sans-serif;margin:5px 0}
+.portada-prueba small{font-size:.73rem;font-weight:750;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+.portada-prueba .grow>span,.estado-obra small{color:var(--muted);font-size:.91rem;line-height:1.35}
+.obra-y-prueba .row-buttons{margin:0}
+.obra-y-prueba .row-buttons button{min-height:43px;font-size:.94rem;padding:10px;gap:6px}
+.estado-obra{margin:14px 0 12px}
+.estado-obra small{font-weight:650}
+.pasaje-de-obra,.practica-de-obra{padding:14px 13px;margin:13px 0 16px;border-radius:16px;background:var(--soft);border:0}
+.pasaje-de-obra small,.practica-de-obra small{color:var(--ink)}
+.como-avanzo{font-size:.89rem;line-height:1.5;margin:10px 0 0}
+.como-avanzo summary{color:var(--accent);font-weight:750;cursor:pointer}
+.como-avanzo[open] summary{margin-bottom:7px}
+@media(max-width:360px){.obra-y-prueba{padding:13px}.obra-y-prueba .row-buttons button{font-size:.86rem}.obra-y-prueba .row-buttons svg{display:none}}
+.consulta-de-obra{display:flex;align-items:center;gap:11px;padding:9px 12px;background:var(--soft);border-radius:15px;line-height:1.4}
+.consulta-de-obra .plain{display:flex;gap:5px;align-items:center;flex-shrink:0;padding:8px 0}
+.filtros-lit{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.evidencia-literaria{position:relative;scroll-margin:85px 0;padding:18px 16px;border-inline-start:4px solid var(--accent);background:var(--soft);border-radius:4px 16px 16px 4px}
+.evidencia-literaria>span{color:var(--accent);font:700 .83rem/1.4 var(--font);display:flex;align-items:center;gap:5px;margin-bottom:8px}

@@ -1,0 +1,2499 @@
+[
+ {
+  "id": "sec701",
+  "title": "Temperaturas bajo cero en la recta",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "valor absoluto",
+   "cambio orientado",
+   "cero",
+   "enteros",
+   "temperatura",
+   "desplazamientos",
+   "separación entre dos puntos",
+   "signo"
+  ],
+  "zone": "C",
+  "intro": "Compara el cambio de temperatura y la distancia entre dos marcas en un reporte escolar ficticio de Puno.",
+  "task": "En otra mañana la temperatura pasa de −5 °C a 1 °C. ¿Qué cambio hay? ¿Y si se invierte el orden?",
+  "answer": "La subida es 1 − (−5) = 6 °C. Al invertir los momentos el cambio es −5 − 1 = −6 °C. La distancia entre marcas vale 6 en ambos sentidos.",
+  "cover": 3,
+  "frames": [
+   [
+    "Una escala con referencia",
+    "En un ejemplo de Puno leemos tres grados bajo cero al amanecer. El cero es nuestra referencia y la marca menos tres queda a su izquierda.",
+    "variacion",
+    "-3",
+    "-3",
+    "°C",
+    "estado"
+   ],
+   [
+    "Un primer ascenso",
+    "La temperatura sube tres grados. Avanzamos desde menos tres hacia la derecha hasta el cero. Ya podemos separar la lectura del cambio.",
+    "variacion",
+    "-3",
+    0,
+    "°C"
+   ],
+   [
+    "El segundo tramo",
+    "Desde cero avanzamos dos grados más. La temperatura final es de dos grados sobre cero. Este tramo mide dos unidades.",
+    "variacion",
+    0,
+    2,
+    "°C"
+   ],
+   [
+    "Unimos los tramos",
+    "Desde menos tres hasta dos recorrimos tres unidades para llegar al cero y dos más para continuar. El cambio total es de cinco grados.",
+    "variacion",
+    "-3",
+    2,
+    "°C"
+   ],
+   [
+    "La diferencia con signo",
+    "Resta la lectura inicial a la final. Dos menos un número negativo equivale a sumar su opuesto. El resultado coincide con los dos tramos.",
+    "label",
+    "2 − (−3) = 2 + 3 = 5"
+   ],
+   [
+    "Al caer la tarde",
+    "Supón que la temperatura pasa de dos grados a menos tres. Ahora la flecha apunta a la izquierda. La variación es negativa.",
+    "variacion",
+    2,
+    "-3",
+    "°C"
+   ],
+   [
+    "¿Cuánto separa las marcas?",
+    "El cambio tiene dirección, pero la distancia entre las dos marcas siempre mide cinco unidades. Se obtiene con el valor absoluto de la diferencia.",
+    "variacion",
+    2,
+    "-3",
+    "°C",
+    "distancia"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 151",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=151"
+   }
+  ]
+ },
+ {
+  "id": "sec702",
+  "title": "Una balanza para despejar la incógnita",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "ecuación",
+   "ecuaciones",
+   "incógnita",
+   "despejar",
+   "ecuación equivalente",
+   "igualdad",
+   "grupos a ambos lados",
+   "balanza"
+  ],
+  "zone": "C",
+  "intro": "Averigua qué cantidad guarda cada caja azul sin alterar la igualdad entre los dos lados de una balanza.",
+  "task": "Tres cajas iguales más una unidad equilibran trece unidades. ¿Cuál es el valor de cada caja?",
+  "answer": "Retira una unidad a cada lado. Quedan 3x = 12. Divide ambos lados entre 3 para obtener x = 4. Comprueba que 3 × 4 + 1 = 13.",
+  "cover": 0,
+  "frames": [
+   [
+    "Cajas de la misma masa",
+    "Las cajas azules pesan lo mismo. Cada pieza amarilla pesa una unidad. Los dos lados se equilibran y queremos saber cuánto pesa una caja.",
+    "balanza",
+    2,
+    3,
+    11
+   ],
+   [
+    "Lee la igualdad",
+    "Dos cajas y tres piezas equilibran once piezas. Llamamos equis a la masa de una caja y escribimos lo que vemos a cada lado.",
+    "label",
+    "2x + 3 = 11"
+   ],
+   [
+    "Retira la misma cantidad",
+    "Quitamos tres piezas de cada lado. Las cantidades que se retiran son iguales. Por eso los dos lados siguen teniendo la misma masa.",
+    "balanza",
+    2,
+    3,
+    11,
+    3
+   ],
+   [
+    "Describe lo que queda",
+    "A la izquierda solo quedan dos cajas. A la derecha hay ocho piezas de una unidad. Ahora la igualdad tiene menos términos.",
+    "balanza",
+    2,
+    0,
+    8
+   ],
+   [
+    "Divide los dos lados entre dos",
+    "Si las dos cajas pesan ocho unidades en total, cada caja pesa cuatro. Repartimos ambos lados en dos grupos iguales.",
+    "balanza",
+    1,
+    0,
+    4
+   ],
+   [
+    "Comprueba con el problema original",
+    "Reemplaza cada equis por cuatro. Ocho más tres da once. La solución reproduce la primera igualdad y tiene sentido para la balanza.",
+    "label",
+    "2 × 4 + 3 = 11"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 158",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   }
+  ]
+ },
+ {
+  "id": "sec703",
+  "title": "¿Puntos sueltos o una línea continua?",
+  "subjects": [
+   "Matemática",
+   "Educación para el Trabajo"
+  ],
+  "keys": [
+   "dominio",
+   "rango",
+   "función",
+   "gráfica continua",
+   "proporcional",
+   "pendiente",
+   "paquetes completos",
+   "venta por peso",
+   "recta que atraviesa el origen"
+  ],
+  "zone": "C",
+  "intro": "En una feria escolar, las bolsas enteras y la fruta vendida por kilos generan gráficos parecidos con una diferencia clave.",
+  "task": "Una bolsa cerrada cuesta S/ 5. ¿Tiene sentido registrar una bolsa y media por S/ 7,50 si solo se despachan bolsas completas?",
+  "answer": "El producto 1,5 × 5 es correcto, pero 1,5 queda fuera del dominio permitido. Para bolsas completas se marcan 0, 1, 2 y así sucesivamente.",
+  "cover": 2,
+  "frames": [
+   [
+    "Leemos los ejes",
+    "En la feria, una bolsa de fruta cuesta tres soles. En el eje horizontal ponemos las bolsas completas y en el vertical, el costo en soles.",
+    "pares",
+    3,
+    0,
+    3,
+    "Bolsas",
+    "S/",
+    "puntos"
+   ],
+   [
+    "Una tabla de valores",
+    "Cada bolsa aumenta el costo en tres soles. Cuatro bolsas cuestan doce. El par cuatro y doce se ubica al cruzar esas dos marcas.",
+    "pares",
+    3,
+    0,
+    4,
+    "Bolsas",
+    "S/",
+    "puntos"
+   ],
+   [
+    "La tienda solo vende bolsas enteras",
+    "Si el puesto vende hasta cinco bolsas cerradas, la cantidad de bolsas puede ser cero, uno, dos, tres, cuatro o cinco. Conservamos los puntos separados.",
+    "pares",
+    3,
+    0,
+    5,
+    "Bolsas",
+    "S/",
+    "puntos"
+   ],
+   [
+    "Cambiamos el producto",
+    "En otra mesa se vende fruta suelta a tres soles por kilo. Se puede pesar una fracción de kilo. Los pares intermedios también tienen sentido en el modelo.",
+    "pares",
+    3,
+    0,
+    5,
+    "Kilos",
+    "S/",
+    "linea"
+   ],
+   [
+    "Medio kilo también se paga",
+    "Un kilo y medio cuesta cuatro soles con cincuenta céntimos. Esta combinación se encuentra entre los puntos de uno y dos kilos.",
+    "label",
+    "1,5 × 3 = S/ 4,50"
+   ],
+   [
+    "El precio y la cantidad",
+    "En la venta por peso, la recta pasa por el origen y el costo por kilo es constante. Al duplicar el peso se duplica el costo.",
+    "pares",
+    3,
+    0,
+    4,
+    "Kilos",
+    "S/",
+    "linea"
+   ],
+   [
+    "Un costo de entrega",
+    "Con dos soles fijos por un envío contratado, el costo empieza en dos. La gráfica sigue siendo recta, pero el total ya no es proporcional al peso.",
+    "pares",
+    3,
+    2,
+    4,
+    "Kilos",
+    "S/",
+    "linea"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 158",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=158"
+   }
+  ]
+ },
+ {
+  "id": "sec704",
+  "title": "De los votos a los sectores de un círculo",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "gráfico circular",
+   "sector",
+   "grados",
+   "porcentaje",
+   "ángulo",
+   "votos",
+   "sectores"
+  ],
+  "zone": "C",
+  "intro": "Una clase de veinte estudiantes elige una salida. Transforma su recuento en ángulos y comprueba que las tres partes llenan el círculo.",
+  "task": "En una clase de 30 estudiantes, una opción ocupa 120°. ¿Cuántos votos representa si cada estudiante votó una vez?",
+  "answer": "120° es la tercera parte de 360°. Divide los 30 votos entre tres. La opción recibió 10 votos.",
+  "cover": 4,
+  "frames": [
+   [
+    "Una pregunta con tres opciones",
+    "Cada estudiante eligió un destino. Museo obtuvo diez votos, playa seis y parque cuatro. Sumamos las respuestas para saber qué representa el círculo completo.",
+    "sectores",
+    10,
+    6,
+    4,
+    "Museo",
+    "Playa",
+    "Parque",
+    0
+   ],
+   [
+    "Una media vuelta para el museo",
+    "Diez de veinte es la mitad. La mitad de una vuelta de trescientos sesenta grados mide ciento ochenta grados. Esa es la parte de museo.",
+    "sectores",
+    10,
+    6,
+    4,
+    "Museo",
+    "Playa",
+    "Parque",
+    1
+   ],
+   [
+    "¿Cuánto mide un voto?",
+    "Dividimos los trescientos sesenta grados entre veinte votos. Cada voto ocupa dieciocho grados en el gráfico de esta clase.",
+    "label",
+    "360° ÷ 20 = 18°"
+   ],
+   [
+    "La segunda opción",
+    "Seis votos para playa por dieciocho grados dan ciento ocho grados. Es el treinta por ciento del círculo.",
+    "sectores",
+    10,
+    6,
+    4,
+    "Museo",
+    "Playa",
+    "Parque",
+    2
+   ],
+   [
+    "Cerramos el círculo",
+    "Los cuatro votos para parque ocupan setenta y dos grados. Comprueba que al sumar los tres ángulos recuperas una vuelta completa.",
+    "sectores",
+    10,
+    6,
+    4,
+    "Museo",
+    "Playa",
+    "Parque",
+    3
+   ],
+   [
+    "Un sector permite recuperar un conteo",
+    "Para recuperar los votos de playa, divide ciento ocho entre trescientos sesenta y multiplica por los veinte votos. Se obtienen seis.",
+    "label",
+    "108 ÷ 360 × 20 = 6"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 172",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=172"
+   }
+  ]
+ },
+ {
+  "id": "sec705",
+  "title": "El espejo cambia de sitio",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "reflejar",
+   "espejo",
+   "eje vertical",
+   "reflexión",
+   "coordenadas",
+   "triángulo",
+   "vértice"
+  ],
+  "zone": "C",
+  "intro": "Refleja un triángulo en una cuadrícula y descubre qué cambia cuando desplazas el espejo una unidad.",
+  "task": "Si el eje está en x = 1 y un punto está en (−4, 2), ¿dónde queda su reflejo?",
+  "answer": "La separación horizontal desde −4 hasta 1 es de cinco unidades. Avanza otras cinco hasta 6 y conserva la altura. El punto reflejado es (6, 2).",
+  "cover": 5,
+  "frames": [
+   [
+    "Tres puntos a la izquierda",
+    "Ubica el triángulo de vértices A, B y C. La primera coordenada es horizontal. La segunda señala la altura. La línea roja es el espejo vertical.",
+    "espejo",
+    0,
+    0
+   ],
+   [
+    "La primera pareja",
+    "El punto A está tres unidades a la izquierda del cero. Su reflejo va tres unidades a la derecha sin subir ni bajar.",
+    "espejo",
+    0,
+    1
+   ],
+   [
+    "Dos puntos con la misma altura",
+    "Reflejamos también B. Los dos puntos de la base quedan a la altura uno. Cada pareja está a la misma distancia del espejo.",
+    "espejo",
+    0,
+    2
+   ],
+   [
+    "La figura completa",
+    "El punto C cambia de menos dos a dos en horizontal y sigue en la altura cuatro. El triángulo reflejado conserva longitudes y ángulos.",
+    "espejo",
+    0,
+    3
+   ],
+   [
+    "El eje ahora está en uno",
+    "Desplazamos el espejo. A se encuentra a cuatro unidades del nuevo eje. Avanza cuatro desde uno hacia la derecha y llegarás a cinco.",
+    "espejo",
+    1,
+    1
+   ],
+   [
+    "Compara el resultado",
+    "Con el nuevo eje, cada pareja tiene como punto medio una posición con coordenada horizontal uno. Esto permite revisar los tres reflejos.",
+    "espejo",
+    1,
+    3
+   ],
+   [
+    "Una regla que puedes justificar",
+    "Las coordenadas horizontales de cada pareja suman dos, el doble del valor del eje. Resta la coordenada original de dos y conserva la segunda.",
+    "label",
+    "x′ = 2 − x"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 165",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=165"
+   }
+  ]
+ },
+ {
+  "id": "sec706",
+  "title": "Cuando una lectura mueve el promedio",
+  "subjects": [
+   "Matemática",
+   "Ciencia y Tecnología"
+  ],
+  "keys": [
+   "media",
+   "promedio",
+   "mediana",
+   "valor atípico",
+   "datos ordenados",
+   "lecturas",
+   "medición"
+  ],
+  "zone": "C",
+  "intro": "Cinco tiempos de recorrido cuentan una historia. Compara la media y la mediana antes y después de una demora.",
+  "task": "Otros cinco tiempos son 3, 4, 5, 6 y 22 minutos. ¿Cuánto valen su media y su mediana?",
+  "answer": "Los tiempos suman 40 minutos y la media es 40 ÷ 5 = 8 minutos. El valor central de la lista ordenada es 5 minutos.",
+  "cover": 4,
+  "frames": [
+   [
+    "Cinco recorridos parecidos",
+    "Cinco recorridos por el mismo camino duran cuatro, cinco, cinco, seis y cinco minutos. Las barras muestran el tiempo de cada recorrido. Sumamos veinticinco minutos.",
+    "promedio",
+    "inicio",
+    4,
+    5,
+    5,
+    6,
+    5
+   ],
+   [
+    "La media como reparto",
+    "Reparte ese total en cinco partes iguales. Cada una recibe cinco minutos. La línea punteada muestra la media de los cinco recorridos.",
+    "promedio",
+    "repartir",
+    4,
+    5,
+    5,
+    6,
+    5
+   ],
+   [
+    "El lugar central",
+    "Ordena las duraciones de menor a mayor. La tercera queda entre dos valores a cada lado. La mediana también vale cinco minutos.",
+    "promedio",
+    "centro",
+    4,
+    5,
+    5,
+    6,
+    5
+   ],
+   [
+    "Un cambio en la última salida",
+    "Ahora la quinta salida dura veinte minutos. Sustituimos un cinco por un veinte. El total crece en quince minutos y llega a cuarenta.",
+    "promedio",
+    "inicio",
+    4,
+    5,
+    5,
+    6,
+    20
+   ],
+   [
+    "Una media diferente",
+    "Al repartir cuarenta entre cinco obtenemos ocho minutos. La demora de un solo recorrido subió la media de todo el grupo.",
+    "promedio",
+    "repartir",
+    4,
+    5,
+    5,
+    6,
+    20
+   ],
+   [
+    "¿Qué pasó con la mediana?",
+    "La tercera duración ordenada sigue en cinco. La mediana explica mejor el centro de estos tiempos si queremos describir un recorrido típico.",
+    "promedio",
+    "centro",
+    4,
+    5,
+    5,
+    6,
+    20
+   ],
+   [
+    "Investiga antes de descartar",
+    "Una anotación de campo puede explicar el tiempo largo. Tal vez el grupo se detuvo. Conserva el registro y busca evidencia antes de decidir cómo usarlo.",
+    "cards",
+    "Registro",
+    "Contexto",
+    "Conclusión"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 172",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=172"
+   }
+  ]
+ },
+ {
+  "id": "sec707",
+  "title": "Dos razones que usan el mismo grupo",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "razón",
+   "fracción del total",
+   "reparto proporcional",
+   "razón entre dos grupos",
+   "reconstruir un total",
+   "proporción"
+  ],
+  "zone": "C",
+  "intro": "Compara las fichas de dos colores y averigua por qué la razón de rojas a azules es distinta de la fracción de rojas en la bolsa.",
+  "task": "En otra bolsa hay 25 fichas con razón de rojas a azules de 2 a 3. ¿Cuántas son rojas?",
+  "answer": "Cada grupo tiene 2 + 3 = 5 fichas. En 25 fichas caben cinco grupos. Dos rojas por grupo dan 10 rojas y quedan 15 azules.",
+  "cover": 4,
+  "frames": [
+   [
+    "Dos colores en la misma bolsa",
+    "En una mesa se cuentan seis fichas rojas y nueve azules. No hay fichas de otro color. Empieza por sumar para saber cuántas hay en total.",
+    "cadena",
+    3,
+    "Rojas~6~fichas",
+    "Azules~9~fichas",
+    "Total~15~fichas"
+   ],
+   [
+    "Una razón entre partes",
+    "La razón de rojas a azules compara seis con nueve. Podemos simplificarla dividiendo ambos números entre tres. Obtenemos dos por cada tres.",
+    "label",
+    "6 ÷ 9 = 2 ÷ 3"
+   ],
+   [
+    "Cambia la referencia",
+    "Para saber qué fracción de todas las fichas es roja, la referencia ahora son las quince fichas. Coloca seis sobre quince y simplifica por tres.",
+    "label",
+    "6/15 = 2/5"
+   ],
+   [
+    "Cada grupo de cinco",
+    "De cada cinco fichas, dos son rojas y tres azules. Esta agrupación conserva la razón inicial y también permite ver la parte del total.",
+    "cadena",
+    3,
+    "Rojas~2~partes",
+    "Azules~3~partes",
+    "Total~5~partes"
+   ],
+   [
+    "Llevamos la fracción a cien",
+    "Dos quintos equivalen a cuarenta de cada cien. El grupo de rojas representa el cuarenta por ciento de la bolsa.",
+    "porcentaje",
+    40,
+    15
+   ],
+   [
+    "Volvemos a las cantidades",
+    "Calcula el cuarenta por ciento de quince. Recuperas las seis fichas rojas. Si restas ese valor del total, obtienes nueve azules.",
+    "label",
+    "15 × 0,40 = 6"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 151",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=151"
+   }
+  ]
+ },
+ {
+  "id": "sec708",
+  "title": "El volumen de una pieza irregular",
+  "subjects": [
+   "Ciencia y Tecnología"
+  ],
+  "keys": [
+   "desplazamiento",
+   "volumen",
+   "probeta",
+   "densidad",
+   "masa y volumen",
+   "pieza irregular"
+  ],
+  "zone": "C",
+  "intro": "Lee una probeta virtual antes y después de sumergir una pieza. El cambio de nivel te permitirá calcular su densidad.",
+  "task": "En otra medición, el nivel pasa de 35 a 50 mL y la pieza tiene una masa de 45 g. ¿Cuál es su densidad?",
+  "answer": "Resta los niveles para obtener 15 mL de volumen. La densidad es 45 g ÷ 15 mL = 3 g/mL. El segundo nivel incluye el líquido original.",
+  "cover": 1,
+  "frames": [
+   [
+    "La lectura de partida",
+    "El nivel del agua en esta probeta virtual marca cuarenta mililitros. Cada división pequeña equivale a cinco. Anota la lectura inicial.",
+    "probeta",
+    40,
+    0,
+    0
+   ],
+   [
+    "Un objeto bajo el agua",
+    "Una pieza compacta se sumerge por completo. El agua no se derrama y la pieza no se disuelve. El nuevo nivel es sesenta mililitros.",
+    "probeta",
+    40,
+    20,
+    40
+   ],
+   [
+    "La diferencia revela el volumen",
+    "Los sesenta mililitros incluyen el agua inicial. Al restar cuarenta quedan veinte mililitros desplazados. Ese es el volumen de la pieza.",
+    "label",
+    "60 mL − 40 mL = 20 mL"
+   ],
+   [
+    "La masa es otro dato",
+    "Una balanza indica cuarenta gramos para la pieza seca. Gramos expresan masa y mililitros expresan volumen. Ahora contamos con ambas medidas.",
+    "probeta",
+    40,
+    20,
+    40,
+    "masa"
+   ],
+   [
+    "Masa por cada mililitro",
+    "Divide la masa entre el volumen de la pieza. Cuarenta gramos entre veinte mililitros dan dos gramos por mililitro.",
+    "probeta",
+    40,
+    20,
+    40,
+    "densidad"
+   ],
+   [
+    "Una burbuja altera la lectura",
+    "Si queda una burbuja adherida, también desplaza agua. El volumen atribuido a la pieza sería demasiado grande y la densidad calculada resultaría menor.",
+    "cards",
+    "Burbuja",
+    "Mayor volumen",
+    "Menor densidad"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 186",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=186"
+   }
+  ]
+ },
+ {
+  "id": "sec709",
+  "title": "Una onda en el espacio y en el tiempo",
+  "subjects": [
+   "Ciencia y Tecnología"
+  ],
+  "keys": [
+   "onda",
+   "cresta",
+   "longitud de onda",
+   "periodo",
+   "frecuencia",
+   "rapidez de propagación"
+  ],
+  "zone": "C",
+  "intro": "Compara una foto de una onda con el movimiento de una marca fija. Las distancias se leen en metros y las repeticiones en segundos.",
+  "task": "Una onda tiene longitud de 6 m y cada ciclo dura 3 s. ¿Con qué rapidez se propaga el patrón?",
+  "answer": "Una cresta recorre una longitud de onda durante un periodo. Por eso se divide 6 m entre 3 s y se obtiene 2 m/s.",
+  "cover": 0,
+  "frames": [
+   [
+    "Una foto del perfil",
+    "Imagina que detenemos una onda de una cuerda. Las dos marcas rojas señalan crestas consecutivas. La longitud de onda es la distancia horizontal que las separa.",
+    "onda",
+    4,
+    2,
+    "espacio"
+   ],
+   [
+    "Leemos la escala",
+    "La primera cresta está en la marca cero y la siguiente en cuatro metros. Se repite el mismo estado después de avanzar cuatro metros.",
+    "onda",
+    4,
+    2,
+    "espacio"
+   ],
+   [
+    "Un lugar de observación",
+    "Ahora mira el punto rojo sobre la línea vertical. Sube y baja sin avanzar con la cresta. Tarda dos segundos en regresar al mismo estado de movimiento.",
+    "onda",
+    4,
+    2,
+    "tiempo"
+   ],
+   [
+    "Del periodo a la frecuencia",
+    "Si una oscilación tarda dos segundos, en un segundo se completa medio ciclo en promedio. La frecuencia es medio hercio.",
+    "label",
+    "1 ÷ 2 s = 0,5 Hz"
+   ],
+   [
+    "La rapidez del patrón",
+    "Durante un periodo de dos segundos el perfil avanza una longitud de onda de cuatro metros. La rapidez de propagación es de dos metros por segundo.",
+    "onda",
+    4,
+    2,
+    "rapidez"
+   ],
+   [
+    "Otra onda, el mismo periodo",
+    "Acorta la longitud a dos metros y conserva el periodo de dos segundos. La rapidez del patrón baja a un metro por segundo. La frecuencia sigue igual.",
+    "onda",
+    2,
+    2,
+    "rapidez"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 186",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=186"
+   }
+  ]
+ },
+ {
+  "id": "sec710",
+  "title": "El gráfico de una ida con pausa y regreso",
+  "subjects": [
+   "Ciencia y Tecnología",
+   "Matemática"
+  ],
+  "keys": [
+   "rapidez media",
+   "tiempo de recorrido",
+   "desplazamiento",
+   "posición y tiempo",
+   "pendiente",
+   "regreso",
+   "pausa"
+  ],
+  "zone": "C",
+  "intro": "Una estudiante va desde el aula a una mesa de lectura, espera y vuelve por la misma ruta. Lee lo que cuenta cada tramo del gráfico.",
+  "task": "En el ejemplo, ¿cuánto tiempo transcurre en movimiento y cuál es la rapidez media si se cuenta solo ese tiempo?",
+  "answer": "Los dos recorridos duran tres minutos cada uno. Hay 6 minutos en movimiento. Al dividir 120 m entre 6 min se obtienen 20 m/min.",
+  "cover": 3,
+  "frames": [
+   [
+    "Una referencia para la posición",
+    "Tomamos el aula como origen y medimos el tiempo en minutos. La mesa de lectura queda a sesenta metros siguiendo un pasillo recto.",
+    "recorrido",
+    3
+   ],
+   [
+    "El tramo que sube",
+    "La estudiante llega a la mesa en tres minutos. La posición sube veinte metros por cada minuto. La pendiente de este tramo es positiva.",
+    "recorrido",
+    3
+   ],
+   [
+    "Una pausa también usa tiempo",
+    "Del minuto tres al cinco la posición se mantiene en sesenta metros. La línea resulta horizontal. Pasan dos minutos de espera.",
+    "recorrido",
+    5
+   ],
+   [
+    "El tramo que baja",
+    "Camina de regreso y llega al aula en el minuto ocho. Las posiciones disminuyen. La pendiente negativa describe el sentido del movimiento.",
+    "recorrido",
+    8
+   ],
+   [
+    "Distancia y desplazamiento",
+    "Recorre sesenta metros de ida y sesenta de vuelta. La distancia suma ciento veinte. El desplazamiento es cero porque termina donde empezó.",
+    "cards",
+    "Ida 60 m",
+    "Vuelta 60 m",
+    "Total 120 m"
+   ],
+   [
+    "Rapidez de todo el recorrido",
+    "Para la rapidez media del viaje completo contamos también la pausa. Dividimos ciento veinte metros entre ocho minutos y obtenemos quince metros por minuto.",
+    "label",
+    "120 m ÷ 8 min = 15 m/min"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 186",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=186"
+   }
+  ]
+ },
+ {
+  "id": "sec711",
+  "title": "La energía de una red alimentaria",
+  "subjects": [
+   "Ciencia y Tecnología"
+  ],
+  "keys": [
+   "energía",
+   "nivel trófico",
+   "cadena alimentaria",
+   "red alimentaria",
+   "productor",
+   "consumidor",
+   "flechas"
+  ],
+  "zone": "C",
+  "intro": "Sigue una ruta de energía desde una planta hasta un ave. Los valores son un modelo de práctica y pueden variar entre ecosistemas.",
+  "task": "Si de 800 unidades se transfiere el 15 % y luego el 10 % de lo recibido, ¿cuántas unidades llegan al último nivel?",
+  "answer": "La primera transferencia deja 800 × 0,15 = 120 unidades. La segunda se calcula sobre 120 y deja 12 unidades. Las tasas del ejemplo son supuestos.",
+  "cover": 3,
+  "frames": [
+   [
+    "Las flechas tienen un sentido",
+    "En una ruta de nuestra red, una oruga come hojas y un ave come orugas. La flecha va desde el alimento hasta quien obtiene energía de él.",
+    "cadena",
+    1,
+    "Planta~Hoja~Productor",
+    "Oruga~Consume~la hoja",
+    "Ave~Consume~la oruga"
+   ],
+   [
+    "La base de la comparación",
+    "Asignamos mil unidades de energía a la producción vegetal disponible en un lugar y periodo definidos. Es un ejemplo, no una medición de una especie.",
+    "cards",
+    "Plantas",
+    "1 000 unidades"
+   ],
+   [
+    "La primera transferencia",
+    "Suponemos que el veinte por ciento de esa energía se incorpora al siguiente nivel. Son doscientas unidades en los consumidores primarios.",
+    "porcentaje",
+    20,
+    1000
+   ],
+   [
+    "La segunda transferencia",
+    "Las aves incorporan en este modelo el diez por ciento de lo recibido por las orugas. Esa segunda base es doscientas y el resultado es veinte.",
+    "cadena",
+    3,
+    "Plantas~1 000~unidades",
+    "Orugas~200~unidades",
+    "Aves~20~unidades"
+   ],
+   [
+    "Compara el inicio con el final",
+    "Veinte unidades representan el dos por ciento de las mil iniciales. Multiplicamos las proporciones sucesivas porque cada etapa parte del resultado anterior.",
+    "label",
+    "0,20 × 0,10 = 0,02"
+   ],
+   [
+    "Otras rutas de la energía",
+    "Los organismos usan energía para vivir y parte se disipa como calor. Otra parte queda en restos que aprovechan los descomponedores. Una red tiene muchas rutas.",
+    "cards",
+    "Actividad",
+    "Calor",
+    "Restos"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 186",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=186"
+   }
+  ]
+ },
+ {
+  "id": "sec712",
+  "title": "Medir una sombra sin confundirla con protección UV",
+  "subjects": [
+   "Ciencia y Tecnología",
+   "Matemática"
+  ],
+  "keys": [
+   "índice UV",
+   "sombra",
+   "proyección de sombra",
+   "patio",
+   "plantilla móvil",
+   "radiación ultravioleta",
+   "escala"
+  ],
+  "zone": "C",
+  "intro": "Usa un perfil a escala para comparar sombras en el patio. Luego revisa qué información hace falta para hablar de radiación ultravioleta.",
+  "task": "Una sombra de 60 cm en el patio se representa a escala de uno a veinte. ¿Cuánto mide en el papel? ¿Prueba esa medida que no llega radiación UV?",
+  "answer": "Sesenta centímetros entre veinte dan tres centímetros en el dibujo. La sombra indica dónde se intercepta parte de la luz directa. Puede llegar radiación dispersa o reflejada.",
+  "cover": 1,
+  "frames": [
+   [
+    "Fija el punto de observación",
+    "Un equipo compara en el papel dos posibles lugares de sombra. En el perfil lateral señala la base del objeto y el extremo de la sombra sobre el suelo.",
+    "svg",
+    "g07ctt21"
+   ],
+   [
+    "Una escala compartida",
+    "Para comparar los lugares se reducen todas las medidas en la misma proporción. Un plano que deforma solo un lado puede alterar la decisión del equipo.",
+    "svg",
+    "g07ctt20"
+   ],
+   [
+    "Pasamos una medida al papel",
+    "En una escala de uno a veinte, una distancia real de cien centímetros se dibuja con cinco centímetros. Primero se igualan las unidades.",
+    "label",
+    "100 cm ÷ 20 = 5 cm"
+   ],
+   [
+    "Mueve el modelo",
+    "Prueba las dos ubicaciones con la misma plantilla. Anota si la sombra cubre la zona de espera y deja libre la ruta de paso en el momento representado.",
+    "svg",
+    "g07ctt22"
+   ],
+   [
+    "Lo que falta por saber",
+    "La forma de la sombra cambia con la hora. Un dibujo conserva las condiciones elegidas para el modelo. Una comparación útil revisa varios momentos.",
+    "svg",
+    "g07ctt23"
+   ],
+   [
+    "El índice UV es otra medida",
+    "La sensación de calor y la longitud de una sombra no indican por sí solas el índice UV. Consulta información del Senamhi y las pautas de cuidado de tu colegio.",
+    "svg",
+    "g07ctf28"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 192",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=192"
+   }
+  ]
+ },
+ {
+  "id": "sec713",
+  "title": "Una noticia, dos conteos distintos",
+  "subjects": [
+   "Comunicación"
+  ],
+  "keys": [
+   "noticia",
+   "lectores",
+   "préstamos",
+   "titular",
+   "biblioteca",
+   "cifras",
+   "causa"
+  ],
+  "zone": "C",
+  "intro": "Examina una noticia escolar ficticia de Huancayo. Descubre por qué treinta préstamos adicionales no significan treinta lectores nuevos.",
+  "task": "En otra biblioteca hay 150 préstamos y 95 personas distintas. ¿Podemos afirmar que hubo 55 lectores nuevos? Explica.",
+  "answer": "No. Restar préstamos y personas mezcla dos conteos distintos. Para conocer los lectores nuevos hay que comparar los registros de personas con los de un periodo anterior definido.",
+  "cover": 1,
+  "frames": [
+   [
+    "Empecemos por el dato",
+    "En la última semana de abril, la biblioteca registró noventa préstamos. En la primera de mayo registró ciento veinte. La unidad que se repite es el préstamo.",
+    "cards",
+    "Abril 90",
+    "Mayo 120"
+   ],
+   [
+    "Otro número en el cierre",
+    "El cierre de la noticia dice que en la semana de mayo hubo setenta y cuatro personas distintas. Una misma persona pudo pedir más de un libro.",
+    "svg",
+    "g07col13"
+   ],
+   [
+    "Una resta que sí responde",
+    "Resta al total de préstamos de mayo el de abril. La diferencia es treinta. Esa es la cantidad adicional de préstamos entre las dos semanas.",
+    "label",
+    "120 − 90 = 30 préstamos"
+   ],
+   [
+    "El dato que falta",
+    "Para saber si aumentó el número de lectores necesitamos la cantidad de personas distintas de abril. Para saber quién llegó por primera vez hace falta comparar registros.",
+    "cards",
+    "Personas de abril",
+    "Personas de mayo"
+   ],
+   [
+    "¿Fue por las historietas?",
+    "El rincón de historietas abrió en la misma semana. La coincidencia da una pista para investigar. También pudo influir un trabajo encargado por un docente.",
+    "cards",
+    "Coincidencia",
+    "Otras razones",
+    "Evidencia"
+   ],
+   [
+    "Un titular que respeta la noticia",
+    "Elige un titular que diga qué cambió y deje abiertas las causas. Comprueba que cada número del texto tenga su unidad y su periodo.",
+    "label",
+    "La biblioteca suma 30 préstamos"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 101",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=101"
+   }
+  ]
+ },
+ {
+  "id": "sec714",
+  "title": "Por qué, porque y el porqué",
+  "subjects": [
+   "Comunicación"
+  ],
+  "keys": [
+   "por qué",
+   "porque",
+   "porqué",
+   "preguntar por la causa",
+   "motivo",
+   "preguntas indirectas"
+  ],
+  "zone": "C",
+  "intro": "Una feria cambia de fecha. Sigue la misma noticia en una pregunta, una explicación y una oración que nombra el motivo.",
+  "task": "Corrige «No sabemos porque cambió el lugar, pero conocemos el por qué del nuevo horario».",
+  "answer": "Queda «No sabemos por qué cambió el lugar, pero conocemos el porqué del nuevo horario». Primero hay una pregunta indirecta. Después se nombra el motivo.",
+  "cover": 1,
+  "frames": [
+   [
+    "Preguntar por la razón",
+    "Lee la pregunta. Para pedir una causa se usan dos palabras y la segunda lleva tilde. Puedes comprobarlo sustituyendo la expresión por «por qué motivo».",
+    "label",
+    "¿Por qué cambió la fecha?"
+   ],
+   [
+    "Dar una explicación",
+    "La feria se adelantó porque llovería el viernes. Aquí la palabra une el cambio y su explicación. Se escribe junta y sin tilde.",
+    "cards",
+    "Se adelantó",
+    "porque",
+    "llovería"
+   ],
+   [
+    "Una pregunta sin signos",
+    "En «Preguntó por qué cambiaron la fecha» aparece una pregunta indirecta. Se conserva la tilde aunque ya no haya signos de interrogación.",
+    "label",
+    "Preguntó por qué cambiaron la fecha."
+   ],
+   [
+    "Nombrar el motivo",
+    "En «Entendí el porqué del cambio», la última sílaba de porqué lleva tilde. La palabra funciona como un nombre. Prueba a decir «el motivo».",
+    "cards",
+    "El porqué",
+    "El motivo"
+   ],
+   [
+    "También puede ir en plural",
+    "El sustantivo admite plural. Si escribes «los porqués de la decisión», puedes sustituirlo por «los motivos de la decisión» sin alterar el sentido básico.",
+    "label",
+    "Los porqués de la decisión"
+   ],
+   [
+    "Revisa antes de publicar",
+    "Pregunta por una razón, explica una causa o nombra un motivo. Decidir la función de la expresión ayuda más que buscar solo los signos de pregunta.",
+    "cards",
+    "¿Por qué?",
+    "Porque llueve",
+    "El porqué"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 106",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=106"
+   }
+  ]
+ },
+ {
+  "id": "sec715",
+  "title": "Reformular un desacuerdo sin cambiar su sentido",
+  "subjects": [
+   "Comunicación",
+   "Desarrollo Personal, Ciudadanía y Cívica"
+  ],
+  "keys": [
+   "reformular",
+   "desacuerdo",
+   "acuerdo verificable",
+   "negociación",
+   "objeción",
+   "repregunta",
+   "diálogo"
+  ],
+  "zone": "C",
+  "intro": "Dos equipos necesitan la misma sala. Escucha qué busca cada grupo y convierte una discusión por minutos en una propuesta que se pueda comprobar.",
+  "task": "Un equipo responde que el traslado de materiales toma ocho minutos. ¿Qué harías antes de cerrar el acuerdo?",
+  "answer": "Quedan seis minutos para cambios. El traslado de ocho ya supera ese margen. Preguntaría qué se puede preparar antes y volvería a calcular los turnos junto con ambos equipos.",
+  "cover": 3,
+  "frames": [
+   [
+    "¿Qué cambió?",
+    "Dos equipos contaban con veinte minutos cada uno. La sala solo estará libre durante treinta minutos en total. Resumir el cambio permite iniciar otra conversación.",
+    "cards",
+    "Plan 40 min",
+    "Tiempo real 30 min"
+   ],
+   [
+    "Evita atribuir intenciones",
+    "Un grupo pide tiempo para ordenar materiales. En lugar de decir que intenta quitar tiempo a los demás, verifica qué necesita preparar y dónde puede hacerlo.",
+    "cards",
+    "Escuchar",
+    "Reformular",
+    "Confirmar"
+   ],
+   [
+    "Una comprobación concreta",
+    "Podríamos decir «Entiendo que necesitan preparar la sala antes de presentar. ¿Qué parte pueden adelantar afuera?». La pregunta permite corregir una interpretación.",
+    "label",
+    "¿Qué parte pueden adelantar afuera?"
+   ],
+   [
+    "Pon la propuesta a prueba",
+    "Si cada equipo puede prepararse antes y necesita doce minutos para exponer, las dos presentaciones consumen veinticuatro. Quedan seis minutos para cambios y revisión.",
+    "svg",
+    "g07dpv33"
+   ],
+   [
+    "Da lugar a una objeción",
+    "El margen puede ser insuficiente si hay un traslado difícil. Invita a ambos equipos a revisar los seis minutos y plantea una ruta accesible para participar.",
+    "cards",
+    "Dos turnos",
+    "Un traslado",
+    "Una revisión"
+   ],
+   [
+    "Deja un acuerdo verificable",
+    "Anoten el orden, la duración y quién avisará al terminar cada turno. Si cambia una condición, vuelvan a calcular juntos en lugar de imponer la primera propuesta.",
+    "cards",
+    "Orden",
+    "Duración",
+    "Responsables"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 94",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=94"
+   }
+  ]
+ },
+ {
+  "id": "sec716",
+  "title": "Tú eliges cómo revisar tu texto",
+  "subjects": [
+   "Comunicación"
+  ],
+  "keys": [
+   "tilde diacrítica",
+   "tú",
+   "posesivo",
+   "pronombre",
+   "tilde",
+   "ortografía",
+   "revisión"
+  ],
+  "zone": "C",
+  "intro": "Analiza un aviso para distinguir «tú», que representa a la persona a quien se habla, de «tu», que indica una relación de pertenencia.",
+  "task": "Coloca las tildes necesarias en «Tu traerás tu afiche y tu explicarás el recorrido».",
+  "answer": "La versión corregida es «Tú traerás tu afiche y tú explicarás el recorrido». Las dos apariciones del pronombre llevan tilde. «Tu afiche» lleva el posesivo sin tilde.",
+  "cover": 0,
+  "frames": [
+   [
+    "Las mismas letras",
+    "Lee el aviso «Tú eliges tu libro». Las dos formas comparten letras, pero la primera se pronuncia con acento propio y la segunda se apoya en libro. Vamos a separarlas.",
+    "label",
+    "Tú eliges tu libro."
+   ],
+   [
+    "¿Quién elige?",
+    "La primera palabra señala a la persona que elige. Funciona como pronombre personal y se escribe con tilde. En «tú lees» cumple la misma función.",
+    "cards",
+    "Tú eliges",
+    "Tú lees"
+   ],
+   [
+    "¿De quién es el libro?",
+    "La segunda forma acompaña al nombre libro. Es un posesivo. Puede cambiarse por «mi» si también se cambia el referente. Esta forma se escribe sin tilde.",
+    "cards",
+    "Tu libro",
+    "Mi libro"
+   ],
+   [
+    "Se puede omitir el pronombre",
+    "La oración «Eliges tu libro» conserva la persona que realiza la acción gracias a la forma del verbo. El posesivo sigue acompañando a libro.",
+    "label",
+    "Eliges tu libro."
+   ],
+   [
+    "Comprueba otro aviso",
+    "En «Tu equipo empieza y tú cierras» una forma acompaña a equipo y la otra es quien realiza la segunda acción. Reconocer esas funciones resuelve la duda.",
+    "label",
+    "Tu equipo empieza y tú cierras."
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 106",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=106"
+   }
+  ]
+ },
+ {
+  "id": "sec717",
+  "title": "Caral y las pistas de un recinto sellado",
+  "subjects": [
+   "Ciencias Sociales"
+  ],
+  "keys": [
+   "Caral",
+   "valle de Supe",
+   "recinto",
+   "Arcaico Tardío",
+   "interpretación histórica",
+   "evidencias",
+   "clausura"
+  ],
+  "zone": "C",
+  "intro": "Ubica un espacio de la Ciudad Sagrada de Caral y distingue un hallazgo arqueológico de las conclusiones que podríamos sacar de él.",
+  "task": "Un recorte afirma que lo encontrado en el recinto muestra la dieta diaria de todas las familias. ¿Qué dato buscarías para revisar esa idea?",
+  "answer": "Compararía con restos de preparación y consumo de alimentos en otros espacios residenciales de la misma época. Un depósito preparado para el cierre pudo reunir una selección especial.",
+  "cover": 1,
+  "frames": [
+   [
+    "Del valle a un lugar concreto",
+    "Caral se encuentra en el valle de Supe, en la región Lima. Para leer un informe arqueológico conviene distinguir el valle, el asentamiento y el espacio investigado.",
+    "cards",
+    "Valle de Supe",
+    "Caral",
+    "Recinto"
+   ],
+   [
+    "Un recinto residencial",
+    "La investigación que leeremos trata del recinto seis del sector residencial A. El esquema lo sitúa dentro de ámbitos cada vez mayores. No representa medidas del terreno.",
+    "svg",
+    "g07hsa08"
+   ],
+   [
+    "Qué registró la investigación",
+    "El estudio publicado por la Pontificia Universidad Católica del Perú describe un pequeño espacio sellado con materiales durante la clausura del recinto.",
+    "cards",
+    "Espacio",
+    "Materiales",
+    "Cierre"
+   ],
+   [
+    "Del registro a una interpretación",
+    "Los investigadores relacionan los materiales con alimentos, producción de objetos e ideas rituales. Son interpretaciones que atienden al contexto de la clausura.",
+    "cadena",
+    3,
+    "Hallazgo~¿Qué?~Materiales",
+    "Contexto~¿Dónde?~Recinto 6",
+    "Hipótesis~¿Para qué?~Clausura"
+   ],
+   [
+    "Hasta dónde llega la evidencia",
+    "Sería apresurado suponer que un solo depósito describe las actividades de todo el valle. Para ampliar la conclusión, contrasta con otros hallazgos de la misma época.",
+    "svg",
+    "g07hsa08"
+   ],
+   [
+    "Deja una pregunta abierta",
+    "Elige dos espacios comparables. Anota qué se encontró en cada uno, cómo se documentó y qué otra explicación podría dar cuenta de las diferencias.",
+    "cards",
+    "Compara",
+    "Justifica",
+    "Pregunta"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 47",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=47"
+   },
+   {
+    "name": "Ministerio de Cultura · Ciudad Sagrada de Caral-Supe",
+    "url": "https://patrimoniomundial.cultura.pe/sitiosdelpatrimoniomundial/ciudad-sagrada-de-caral-supe"
+   },
+   {
+    "name": "PUCP · Boletín de Arqueología sobre el enterramiento de un recinto en Caral",
+    "url": "https://revistas.pucp.edu.pe/index.php/boletindearqueologia/es/article/view/2273"
+   }
+  ]
+ },
+ {
+  "id": "sec718",
+  "title": "Del papel a una distancia en el terreno",
+  "subjects": [
+   "Ciencias Sociales",
+   "Matemática"
+  ],
+  "keys": [
+   "escala gráfica",
+   "escala numérica",
+   "tramo",
+   "distancia",
+   "plano",
+   "mapa",
+   "barra de escala"
+  ],
+  "zone": "C",
+  "intro": "Interpreta la escala de un plano y aprende a usar la barra gráfica cuando amplías la imagen en el celular.",
+  "task": "En un plano original a escala de uno a veinticinco mil, un camino tiene dos tramos de 2 cm cada uno. ¿Qué distancia horizontal recorre?",
+  "answer": "En total son 4 cm en el plano. Cada centímetro representa 250 m. Los cuatro corresponden a 1 000 m, es decir 1 km. El recorrido por una pendiente real puede ser mayor.",
+  "cover": 1,
+  "frames": [
+   [
+    "Lee la proporción",
+    "En el plano impreso en su tamaño previsto, un centímetro representa veinticinco mil centímetros en el terreno. La proporción usa la misma unidad en ambos lados.",
+    "label",
+    "1 cm ↔ 25 000 cm"
+   ],
+   [
+    "Convierte a metros",
+    "Cien centímetros forman un metro. Divide veinticinco mil entre cien. Cada centímetro del plano original representa doscientos cincuenta metros horizontales.",
+    "svg",
+    "g07hsg03"
+   ],
+   [
+    "Cuatro centímetros de recorrido",
+    "Un tramo de cuatro centímetros en el plano equivale a cuatro grupos de doscientos cincuenta metros. Esos mil metros son un kilómetro.",
+    "label",
+    "4 × 250 m = 1 000 m"
+   ],
+   [
+    "Una imagen que cambia de tamaño",
+    "Al ampliar un mapa en la pantalla, el centímetro que mides con una regla ya no equivale al del papel original. Observa si la barra se amplía junto con el mapa.",
+    "cards",
+    "Plano original",
+    "Imagen ampliada"
+   ],
+   [
+    "Trabaja con la barra gráfica",
+    "En este otro plano, la mitad de la barra representa doscientos metros. La ruta tiene un tramo de cuatrocientos y otro de trescientos metros. Suma ambos tramos.",
+    "svg",
+    "g07hsg04"
+   ],
+   [
+    "Elige qué distancia comunicar",
+    "Los setecientos metros corresponden a la ruta dibujada. La separación en línea recta entre el inicio y el final de la ruta puede ser distinta.",
+    "label",
+    "400 m + 300 m = 700 m"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 53",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=53"
+   }
+  ]
+ },
+ {
+  "id": "sec719",
+  "title": "Cruzar de una era a otra sin añadir un año",
+  "subjects": [
+   "Ciencias Sociales"
+  ],
+  "keys": [
+   "antes de nuestra era",
+   "año cero",
+   "línea de tiempo",
+   "años",
+   "cronología",
+   "siglo"
+  ],
+  "zone": "C",
+  "intro": "Cuenta intervalos entre el inicio de dos años en el sistema histórico convencional y verifica tu resultado cerca del cambio de era.",
+  "task": "¿Cuánto tiempo pasa desde el inicio del año 5 a. C. hasta el inicio del 3 d. C.?",
+  "answer": "Desde el inicio del año 5 a. C. hasta el inicio del año 1 a. C. pasan cuatro años. El cruce añade uno y de ahí al año 3 d. C. pasan dos. El resultado es 4 + 1 + 2 = 7 años.",
+  "cover": 1,
+  "frames": [
+   [
+    "Años en orden",
+    "Antes de nuestra era, al avanzar en el tiempo los números disminuyen hasta llegar al año uno antes de Cristo. Luego sigue el año uno después de Cristo.",
+    "cards",
+    "2 a. C.",
+    "1 a. C.",
+    "1 d. C.",
+    "2 d. C."
+   ],
+   [
+    "Mira los intervalos",
+    "Contaremos del inicio del año veintisiete antes de Cristo al inicio del catorce después de Cristo. Esta línea ordena marcas sin dibujar a escala los intervalos.",
+    "svg",
+    "g07hsm03"
+   ],
+   [
+    "Primer tramo",
+    "Desde el inicio del veintisiete antes de Cristo hasta el inicio del uno antes de Cristo pasan veintiséis años. Restamos veintisiete menos uno.",
+    "label",
+    "27 − 1 = 26 años"
+   ],
+   [
+    "Un solo paso entre las eras",
+    "Desde el inicio del uno antes de Cristo hasta el inicio del uno después de Cristo pasa un año. En esta convención histórica no se incluye un año cero.",
+    "cards",
+    "1 a. C.",
+    "Un año",
+    "1 d. C."
+   ],
+   [
+    "Completa el recorrido",
+    "Desde el inicio del uno hasta el inicio del catorce después de Cristo pasan trece años. Sumamos los tres intervalos. El resultado es cuarenta años.",
+    "label",
+    "26 + 1 + 13 = 40 años"
+   ],
+   [
+    "Una prueba pequeña",
+    "Comprueba el procedimiento con los inicios de los dos años junto al cambio de era. La suma uno más uno menos uno devuelve el único intervalo transcurrido.",
+    "label",
+    "1 + 1 − 1 = 1 año"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 47",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=47"
+   }
+  ]
+ },
+ {
+  "id": "sec720",
+  "title": "Qué compra el mismo presupuesto",
+  "subjects": [
+   "Ciencias Sociales",
+   "Matemática"
+  ],
+  "keys": [
+   "poder de compra",
+   "precios",
+   "presupuesto",
+   "cantidad de soles",
+   "variación porcentual",
+   "precio por unidad"
+  ],
+  "zone": "C",
+  "intro": "Un salón dispone de un monto fijo para comprar cuadernos. Averigua cómo cambia el número de unidades cuando sube su precio.",
+  "task": "Con S/ 60 y cuadernos de S/ 6, ¿cuántos se pueden comprar? ¿Cuántos si el precio sube a S/ 7,50?",
+  "answer": "Antes alcanzaba para 10. Con el nuevo precio alcanzan 8, porque 8 × S/ 7,50 = S/ 60. La cantidad baja dos cuadernos, un 20 % de los diez iniciales.",
+  "cover": 3,
+  "frames": [
+   [
+    "Un presupuesto para la feria",
+    "En un caso ficticio, el aula reúne cuarenta soles para comprar cuadernos. Al inicio cada uno cuesta cuatro soles. El presupuesto permite comprar diez.",
+    "cadena",
+    3,
+    "Presupuesto~40~soles",
+    "Precio~4~soles",
+    "Compra~10~cuadernos"
+   ],
+   [
+    "Un aumento de un sol",
+    "El cuaderno pasa de cuatro a cinco soles. El aumento de un sol representa una cuarta parte del precio inicial. El precio ha subido veinticinco por ciento.",
+    "label",
+    "1 ÷ 4 × 100 = 25 %"
+   ],
+   [
+    "¿Cuántos alcanzan ahora?",
+    "Dividimos los mismos cuarenta soles entre el nuevo precio de cinco. Ahora alcanzan para comprar ocho cuadernos. El monto de dinero se mantuvo igual.",
+    "cadena",
+    3,
+    "Presupuesto~40~soles",
+    "Precio~5~soles",
+    "Compra~8~cuadernos"
+   ],
+   [
+    "Compara las cantidades",
+    "La compra baja de diez a ocho cuadernos. Perdemos dos de los diez iniciales. En términos relativos esa reducción equivale al veinte por ciento.",
+    "porcentaje",
+    20,
+    10
+   ],
+   [
+    "Dos porcentajes con distinta base",
+    "El precio aumentó veinticinco por ciento y la cantidad comprada se redujo veinte por ciento. Una comparación usa el precio inicial y la otra usa la cantidad inicial.",
+    "cards",
+    "Precio +25 %",
+    "Cantidad −20 %"
+   ],
+   [
+    "Una conclusión acotada",
+    "Este ejemplo trata de un producto específico. Para estudiar los precios que enfrenta una familia se necesita considerar una canasta de bienes y servicios.",
+    "cards",
+    "Un producto",
+    "Una canasta"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 58",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=58"
+   }
+  ]
+ },
+ {
+  "id": "sec721",
+  "title": "Una consulta escolar y dos porcentajes",
+  "subjects": [
+   "Desarrollo Personal, Ciudadanía y Cívica",
+   "Matemática"
+  ],
+  "keys": [
+   "consulta voluntaria",
+   "respuestas",
+   "encuesta",
+   "conclusión",
+   "porcentaje",
+   "participación",
+   "evidencia"
+  ],
+  "zone": "C",
+  "intro": "Distingue el porcentaje de estudiantes que participó del porcentaje de respuestas que apoyó una propuesta en una escuela ficticia de Puno.",
+  "task": "En una consulta de 80 respuestas, 48 apoyan el cambio. El colegio tiene 400 estudiantes. ¿Cuánto representan las respuestas favorables entre participantes y cuánto entre toda la matrícula?",
+  "answer": "Entre participantes, 48 ÷ 80 = 60 %. Sobre la matrícula, 48 ÷ 400 = 12 %. El apoyo de quienes no respondieron sigue siendo desconocido.",
+  "cover": 2,
+  "frames": [
+   [
+    "Una propuesta de mesas compartidas",
+    "El colegio tiene doscientos cuarenta estudiantes. Sesenta responden voluntariamente una consulta. Cuarenta y cinco de las respuestas piden mesas para estudiar en grupo.",
+    "cards",
+    "240 en el colegio",
+    "60 responden",
+    "45 apoyan"
+   ],
+   [
+    "¿Cuántos participaron?",
+    "Si la pregunta es qué parte del colegio respondió, divide sesenta entre doscientos cuarenta. Una de cada cuatro personas respondió. Es el veinticinco por ciento.",
+    "porcentaje",
+    25,
+    240
+   ],
+   [
+    "¿Quiénes apoyan la propuesta?",
+    "Para hablar de la preferencia entre participantes, el total es sesenta. Cuarenta y cinco de sesenta representan el setenta y cinco por ciento de las respuestas.",
+    "svg",
+    "g07dpp14"
+   ],
+   [
+    "El límite de la consulta",
+    "Faltan las opiniones de ciento ochenta personas. Una consulta voluntaria puede atraer especialmente a quienes más usan el servicio. Conviene escuchar también a otros grupos.",
+    "label",
+    "240 − 60 = 180 sin respuesta"
+   ],
+   [
+    "Lleva una propuesta a la asamblea",
+    "Puedes proponer una prueba de las mesas y organizar una segunda consulta en distintos horarios. Comunica las cifras junto con sus denominadores.",
+    "cards",
+    "Probar",
+    "Escuchar",
+    "Revisar"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 40",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=40"
+   }
+  ]
+ },
+ {
+  "id": "sec722",
+  "title": "Una postura que se puede comprobar",
+  "subjects": [
+   "Desarrollo Personal, Ciudadanía y Cívica",
+   "Comunicación"
+  ],
+  "keys": [
+   "postura",
+   "derecho",
+   "evidencia",
+   "objeción",
+   "horario",
+   "asamblea",
+   "propuesta"
+  ],
+  "zone": "C",
+  "intro": "Construye un argumento para que una exposición escolar pueda recibir visitas en ambos turnos. Usa datos y una objeción para mejorar la propuesta.",
+  "task": "Si una persona objeta que no hay quien acompañe la visita de la tarde, ¿qué parte del argumento conviene revisar?",
+  "answer": "La dificultad de acceso sigue documentada. Hay que revisar la viabilidad del segundo horario. Se puede consultar la disponibilidad de acompañamiento y ensayar otro momento autorizado.",
+  "cover": 1,
+  "frames": [
+   [
+    "Empieza por una situación",
+    "Una exposición escolar abre de nueve a once de la mañana. El alumnado de la tarde llega a la una. Las horas de la visita y del segundo turno no coinciden.",
+    "cards",
+    "9 a 11",
+    "Exposición",
+    "13 ingreso"
+   ],
+   [
+    "Propón una medida concreta",
+    "El equipo propone probar durante una semana un segundo horario. La medida busca que ambos turnos tengan una oportunidad de participar en la experiencia cultural.",
+    "svg",
+    "g07dpp13"
+   ],
+   [
+    "Explica la conexión",
+    "Los horarios muestran una barrera. Dar tiempo de visita a la tarde atiende directamente esa barrera. Eso conecta una evidencia con la propuesta.",
+    "cadena",
+    3,
+    "Dato~Horario~de apertura",
+    "Barrera~Turnos~sin cruce",
+    "Medida~Visita~por la tarde"
+   ],
+   [
+    "Recibe la objeción",
+    "Una compañera pregunta si abrir por la tarde exigiría más apoyo del personal. Conviene revisar ese costo antes de afirmar que el plan es viable.",
+    "cards",
+    "Escuchar",
+    "Consultar",
+    "Ajustar"
+   ],
+   [
+    "Cómo comprobar el resultado",
+    "Registra conteos de visitas por turno, sin nombres, durante el periodo de prueba. Compáralos con un periodo similar y pregunta qué barreras se mantienen.",
+    "cards",
+    "Visitas",
+    "Horarios",
+    "Barreras"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 40",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=40"
+   }
+  ]
+ },
+ {
+  "id": "sec723",
+  "title": "¿Avanzamos o ya llegamos a la meta?",
+  "subjects": [
+   "Educación para el Trabajo",
+   "Matemática"
+  ],
+  "keys": [
+   "línea de base",
+   "indicador",
+   "meta",
+   "espera",
+   "tiempo medio",
+   "promedio",
+   "avance"
+  ],
+  "zone": "C",
+  "intro": "Un servicio escolar quiere reducir el tiempo de espera. Compara el inicio, el avance y la meta sin confundir esas tres medidas.",
+  "task": "Si la espera media inicial era 10 minutos, ahora es 7 y la meta es 6, ¿cuánto se avanzó y cuánto falta?",
+  "answer": "La espera se redujo en 10 − 7 = 3 minutos y falta reducirla 7 − 6 = 1 minuto. Ya se logró tres cuartas partes de la reducción buscada.",
+  "cover": 3,
+  "frames": [
+   [
+    "Mide antes del cambio",
+    "Una mesa de préstamo de juegos registra tres esperas antes de reorganizarse. Son siete, ocho y nueve minutos. Los tiempos corresponden a condiciones comparables.",
+    "cards",
+    "7 min",
+    "8 min",
+    "9 min"
+   ],
+   [
+    "El promedio inicial",
+    "Suma los tres tiempos y divide entre tres. La espera media inicial de ocho minutos es la línea de base. El equipo quiere bajar a cinco minutos.",
+    "promedio",
+    "repartir",
+    7,
+    8,
+    9
+   ],
+   [
+    "La segunda medición",
+    "Una semana después se registran seis, cinco y siete minutos. Se mantuvo el mismo punto de inicio y de cierre para medir cada espera. Ahora la media es seis.",
+    "promedio",
+    "repartir",
+    6,
+    5,
+    7
+   ],
+   [
+    "Identifica el avance",
+    "La media bajó de ocho a seis minutos. El equipo redujo dos minutos de espera. El valor actual todavía supera en un minuto la meta de cinco.",
+    "svg",
+    "g07ete03"
+   ],
+   [
+    "Revisa antes de decidir",
+    "Tres observaciones por periodo permiten describir el ensayo. Conviene repetirlo con otros horarios, conservar el mismo criterio y revisar cómo cambia la demanda.",
+    "cards",
+    "Mismo criterio",
+    "Más ensayos",
+    "Decisión"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 199",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=199"
+   }
+  ]
+ },
+ {
+  "id": "sec724",
+  "title": "Un inventario que incluye devoluciones",
+  "subjects": [
+   "Educación para el Trabajo"
+  ],
+  "keys": [
+   "inventario",
+   "entradas",
+   "salidas",
+   "retornos",
+   "devolución",
+   "saldo",
+   "carpetas"
+  ],
+  "zone": "C",
+  "intro": "Reconstruye los movimientos de un fondo de carpetas en una escuela ficticia de Tumbes. Comprueba el resultado con dos conteos que deben coincidir.",
+  "task": "Se tienen 30 carpetas, llegan 5, salen 18 en préstamo y vuelven 7 en buen estado. ¿Cuántas quedan disponibles y cuántas siguen prestadas?",
+  "answer": "La disponibilidad es 30 + 5 − 18 + 7 = 24. Siguen prestadas 18 − 7 = 11. La comprobación da 24 + 11 = 35, el total de carpetas del fondo.",
+  "cover": 3,
+  "frames": [
+   [
+    "El punto de partida",
+    "El fondo tiene dieciocho carpetas disponibles y ninguna prestada. Una entrega añade seis. Desde ese momento hay veinticuatro carpetas en el fondo.",
+    "cadena",
+    3,
+    "Inicio~18~disponibles",
+    "Llegan~6~nuevas",
+    "Saldo~24~disponibles"
+   ],
+   [
+    "Un préstamo cambia la ubicación",
+    "Se prestan doce carpetas. En la mesa quedan doce disponibles. Las prestadas todavía pertenecen al fondo, aunque no podamos ofrecerlas a otra persona por ahora.",
+    "cards",
+    "12 disponibles",
+    "12 en préstamo"
+   ],
+   [
+    "Un retorno no es una nueva compra",
+    "Regresan cinco carpetas que ya se pueden usar. Las sumamos a las doce disponibles y las descontamos de las doce prestadas.",
+    "cards",
+    "12 + 5 = 17",
+    "12 − 5 = 7"
+   ],
+   [
+    "Reúne el recorrido",
+    "El registro de entradas y salidas explica por qué hay diecisiete carpetas disponibles. Las siete restantes siguen en préstamo.",
+    "svg",
+    "g07ett13"
+   ],
+   [
+    "Comprueba con el total",
+    "Diecisiete más siete devuelve las veinticuatro carpetas del fondo. Si el total no coincide, revisa los movimientos antes de volver a contar las devoluciones.",
+    "label",
+    "17 + 7 = 24"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 199",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=199"
+   }
+  ]
+ },
+ {
+  "id": "sec725",
+  "title": "La boca de un cuenco vista desde tres alturas",
+  "subjects": [
+   "Arte y Cultura"
+  ],
+  "keys": [
+   "cuenco",
+   "elipse",
+   "boca circular",
+   "eje",
+   "encaje",
+   "apertura",
+   "vista lateral",
+   "observación"
+  ],
+  "zone": "C",
+  "intro": "Dibuja el borde de un cuenco y decide cuánto abrir la elipse para que se perciba la altura desde la que se observa.",
+  "task": "Mantienes casi el mismo ancho del dibujo, pero ahora quieres mostrar más del interior. ¿Qué modificarías?",
+  "answer": "Aumentaría la altura de la elipse de forma simétrica respecto del eje del cuenco. Luego compararía cuánto se ve del interior sin cambiar de pronto el ancho de la boca.",
+  "cover": 1,
+  "frames": [
+   [
+    "Empieza por una observación",
+    "Imagina un cuenco circular apoyado en una mesa. Observa su borde desde casi la misma altura y luego desde un punto más elevado. El cuenco mantiene su forma.",
+    "cards",
+    "Vista baja",
+    "Vista elevada"
+   ],
+   [
+    "Una abertura cambia en el dibujo",
+    "En esta comparación mantenemos el ancho del dibujo. Desde una vista baja el borde parece una elipse muy estrecha. Desde arriba vemos una abertura mayor.",
+    "svg",
+    "g07arv03"
+   ],
+   [
+    "Localiza el eje",
+    "Traza una línea vertical suave por el centro de la boca. A cada lado marca la misma distancia para ubicar los extremos del ancho de la elipse.",
+    "cards",
+    "Extremo",
+    "Centro",
+    "Extremo"
+   ],
+   [
+    "Compara la altura",
+    "Dibuja tres versiones. Abre cada elipse un poco más que la anterior y conserva el ancho. Suaviza los extremos para evitar que terminen en punta.",
+    "svg",
+    "g07arv03"
+   ],
+   [
+    "Elige una vista",
+    "Para mostrar el interior del cuenco, una vista elevada ofrece más espacio visible. Para destacar el perfil, prueba una vista más baja y compara las dos decisiones.",
+    "cards",
+    "Interior",
+    "Perfil",
+    "Intención"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 87",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=87"
+   }
+  ]
+ },
+ {
+  "id": "sec726",
+  "title": "Una ventana que cambia de escala en el escenario",
+  "subjects": [
+   "Arte y Cultura"
+  ],
+  "keys": [
+   "teatro de objetos",
+   "cambio de escala",
+   "ventana",
+   "público",
+   "objeto",
+   "ensayo",
+   "secuencia"
+  ],
+  "zone": "C",
+  "intro": "Representa una calle con recortes de papel y dirige la atención del público hacia una ventana. Conserva una pista visual durante el cambio de escala.",
+  "task": "¿Cómo comprobarías si el público entendió que el segundo recorte muestra la misma ventana?",
+  "answer": "Muestra la secuencia sin explicar el truco. Pregunta dónde empezó la escena y qué cambió. Si creen que aparece otra casa, refuerza una pista común y ensaya de nuevo.",
+  "cover": 1,
+  "frames": [
+   [
+    "Plantea la escena",
+    "En una mesa hay tres casas de papel. Una tiene una ventana redonda con marco verde. Esa diferencia permite elegir dónde concentrar la mirada.",
+    "cards",
+    "Calle",
+    "Casa",
+    "Ventana"
+   ],
+   [
+    "Del conjunto al detalle",
+    "Un recorte grande presenta la ventana de cerca. Mantener el círculo y el marco verde ayuda a reconocer que seguimos en la misma casa.",
+    "svg",
+    "g07are23"
+   ],
+   [
+    "La transición cuenta algo",
+    "Detén la mano junto a la ventana pequeña. Acerca el recorte grande manteniendo la misma orientación. Da tiempo al público para relacionar las dos formas.",
+    "cards",
+    "Señalar",
+    "Acercar",
+    "Pausar"
+   ],
+   [
+    "Dos lecturas de un mismo ensayo",
+    "Si una persona vio otra casa y otra vio una ampliación, registra ambas interpretaciones. Pregunta cuál fue la señal que cada una usó para decidir.",
+    "cards",
+    "Otra casa",
+    "La misma ventana"
+   ],
+   [
+    "Prueba un solo ajuste",
+    "Conserva los colores y cambia únicamente la duración de la pausa. Compara cómo se entiende la secuencia en los dos ensayos antes de elegir la versión final.",
+    "svg",
+    "g07are23"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 87",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=87"
+   }
+  ]
+ },
+ {
+  "id": "sec727",
+  "title": "¿Cómo cambia el alcance al doblar el codo?",
+  "subjects": [
+   "Educación Física"
+  ],
+  "keys": [
+   "flexión",
+   "codo",
+   "extensión",
+   "brazo",
+   "alcance",
+   "articulación",
+   "mano"
+  ],
+  "zone": "C",
+  "intro": "Usa un modelo de dos segmentos para observar cómo cambia la ubicación de la mano cuando se modifica el ángulo en el codo.",
+  "task": "Si el ángulo del modelo pasa de 120 a 70 grados con el hombro y el codo fijos, ¿qué cambia y qué se mantiene?",
+  "answer": "Disminuye el ángulo y la mano se acerca al hombro. Las longitudes de los segmentos y la posición del codo se mantienen. Son medidas del dibujo y no metas para el cuerpo.",
+  "cover": 1,
+  "frames": [
+   [
+    "Dos segmentos articulados",
+    "El segmento azul une el hombro con el codo. El verde representa el tramo hasta la mano. Mantendremos fijos el hombro y el codo en esta simulación.",
+    "codo",
+    105,
+    105,
+    "Posición inicial"
+   ],
+   [
+    "Al cerrar el ángulo",
+    "El ángulo del dibujo disminuye de ciento cinco a sesenta grados. La mano sigue un arco y se acerca al hombro. Este cambio representa la flexión.",
+    "codo",
+    105,
+    60,
+    "Flexión"
+   ],
+   [
+    "Al abrir el ángulo",
+    "Observa ahora la extensión. El segmento verde gira alrededor del codo y la mano llega más lejos del hombro. Ningún segmento se alarga.",
+    "codo",
+    60,
+    150,
+    "Extensión"
+   ],
+   [
+    "Una comprobación en papel",
+    "Fija dos tiras de cartulina sobre el dibujo del modelo. Deja el tramo azul quieto y gira el verde. Compara dos marcas de la punta con la del hombro.",
+    "svg",
+    "g07efm02"
+   ],
+   [
+    "Un modelo tiene límites",
+    "Las medidas pertenecen al dibujo. En una actividad corporal, acuerda con tu docente una distancia cómoda y adapta el material. También puedes usar solo el modelo.",
+    "codo",
+    70,
+    120,
+    "Comparación"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 65",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=65"
+   }
+  ]
+ },
+ {
+  "id": "sec728",
+  "title": "Dos pases cuando la ruta directa se cierra",
+  "subjects": [
+   "Educación Física"
+  ],
+  "keys": [
+   "apoyo",
+   "fútbol",
+   "pase",
+   "recepción",
+   "amplitud",
+   "línea de pase",
+   "táctica"
+  ],
+  "zone": "C",
+  "intro": "Sigue la pelota amarilla en una cancha vista desde arriba. La cruz marca un paso ocupado. El reto es hacerla llegar de A a C con ayuda de B.",
+  "task": "Si el segundo paso se cierra justo al recibir, ¿qué debe comprobar B antes de continuar?",
+  "answer": "B debe mirar si hay una nueva línea de pase libre y si la otra persona puede recibir. Si las condiciones cambiaron, el equipo puede reorganizarse y volver a ofrecer apoyo.",
+  "cover": 3,
+  "frames": [
+   [
+    "Una ruta corta, pero ocupada",
+    "A quiere pasar la pelota a C. El segmento directo es corto, pero una cruz señala un espacio ocupado. En esta situación conviene buscar otra ruta.",
+    "pase",
+    "directa"
+   ],
+   [
+    "Un apoyo cambia el dibujo",
+    "Observa a B a un lado de la línea ocupada. Si están libres los tramos que van de A a B y de B a C, existe una ruta alternativa con dos pases.",
+    "pase",
+    "apoyo"
+   ],
+   [
+    "El momento de recibir",
+    "A confirma que B está disponible. B recibe y observa de nuevo. Entre el primer pase y la recepción puede cambiar la posición de las otras personas.",
+    "pase",
+    "primero"
+   ],
+   [
+    "Prueba la combinación",
+    "Las dos rutas siguen disponibles en el plano. B recibe y conecta con C. Cada pase necesita una línea libre y una persona lista para recibir.",
+    "pase",
+    "doble"
+   ],
+   [
+    "Una jugada distinta",
+    "Ahora la segunda línea también está ocupada. B revisa sus opciones. El equipo puede mover sus fichas y proponer un nuevo apoyo antes de continuar.",
+    "pase",
+    "revisar"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 75",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=75"
+   },
+   {
+    "name": "MINEDU · Fútbol en los Juegos Escolares 2026",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10036370/73639-orientaciones-especificas-jedpa-20226.pdf#page=24"
+   }
+  ]
+ },
+ {
+  "id": "sec729",
+  "title": "¿Por qué dos proverbios aconsejan cosas distintas?",
+  "subjects": [
+   "Educación Religiosa"
+  ],
+  "keys": [
+   "Proverbios",
+   "sabiduría",
+   "discernimiento",
+   "contexto",
+   "consecuencias",
+   "diálogo"
+  ],
+  "zone": "C",
+  "intro": "Compara los versículos 4 y 5 del capítulo 26 de Proverbios. Examina qué consecuencia quiere evitar cada consejo y aplica la comparación a una conversación escolar.",
+  "task": "En un intercambio aparece una burla acompañada de un dato falso. ¿Cómo podrías tomar en cuenta los dos riesgos?",
+  "answer": "Evitaría devolver la burla y revisaría el dato con una fuente. Una aclaración respetuosa puede corregir el error y a la vez evitar que la conversación se convierta en un intercambio de insultos.",
+  "cover": 3,
+  "frames": [
+   [
+    "Dos indicaciones seguidas",
+    "En el capítulo veintiséis de Proverbios, un versículo desaconseja responder de cierta forma. El siguiente invita a responder. Leer los motivos ayuda a interpretarlos.",
+    "cards",
+    "Versículo 4",
+    "Versículo 5"
+   ],
+   [
+    "Un riesgo al responder",
+    "En el versículo cuatro se plantea el riesgo de terminar imitando la manera de hablar de la otra persona. Piensa en alguien que devuelve una burla con otra.",
+    "cadena",
+    3,
+    "Escucho~una~burla",
+    "Devuelvo~otra~burla",
+    "Riesgo~de~imitar"
+   ],
+   [
+    "Un riesgo al guardar silencio",
+    "El versículo cinco advierte que alguien podría creerse sabio sin serlo. En un ejemplo escolar, el silencio podría dejar un error sin revisar.",
+    "cards",
+    "Afirmación",
+    "Sin revisión",
+    "Falsa seguridad"
+   ],
+   [
+    "Discernir en una situación",
+    "La lectura conjunta invita a examinar los efectos de responder o callar. Distingue lo que dice el texto de la situación de aula que usamos como ejemplo.",
+    "svg",
+    "g07erb04"
+   ],
+   [
+    "Una posibilidad de diálogo",
+    "Si alguien se burla al difundir un dato falso, es posible aclarar el dato sin repetir la ofensa. Explica con tus palabras qué riesgo atiende cada decisión.",
+    "cards",
+    "Cuidar el trato",
+    "Revisar el dato"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 206",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=206"
+   },
+   {
+    "name": "Conferencia Episcopal Española · Proverbios, capítulo 26",
+    "url": "https://www.conferenciaepiscopal.es/biblia/proverbios/#cap26"
+   }
+  ]
+ },
+ {
+  "id": "sec730",
+  "title": "Lo que se ve y lo que imagina Eva",
+  "subjects": [
+   "Castellano como segunda lengua"
+  ],
+  "keys": [
+   "tabla de Sarhua",
+   "observación",
+   "interpretación",
+   "llegada a Lima",
+   "imaginar",
+   "escena",
+   "Evanán"
+  ],
+  "zone": "C",
+  "intro": "Una calle en la obra «Llegada a Lima» de Primitivo Evanán sirve para distinguir una descripción, una interpretación y una idea tomada de una ficha.",
+  "task": "Una compañera dice «Me imagino el ruido de los motores». ¿Cómo contarías su idea sin convertirla en un hecho observado?",
+  "answer": "Diría «Mi compañera se imagina el ruido de los motores al ver los vehículos». La frase conserva quién imagina el sonido y qué indicio visual usó.",
+  "cover": 2,
+  "frames": [
+   [
+    "¿De quién es la obra?",
+    "La Casa de la Literatura Peruana comparte «Llegada a Lima», una tabla de Sarhua de Primitivo Evanán. Al comentar la obra conviene indicar de dónde sale cada idea.",
+    "cards",
+    "Obra",
+    "Autor",
+    "Comentario"
+   ],
+   [
+    "Una descripción",
+    "En la calle representada se ven personas y vehículos. Al decir «En la imagen veo vehículos», la persona identifica una pista que otra puede buscar en la obra.",
+    "cards",
+    "En la imagen",
+    "Veo",
+    "Vehículos"
+   ],
+   [
+    "Un sonido imaginado",
+    "Eva dice que se imagina el sonido de las bocinas. La presencia de vehículos ayuda a comprender su asociación. Otra persona podría imaginar un sonido diferente.",
+    "svg",
+    "g07cso32"
+   ],
+   [
+    "La interpretación de la ficha",
+    "La ficha invita a pensar en la agitación de la ciudad vista por alguien que acaba de llegar. Para atribuir la idea podemos comenzar con «Según la ficha».",
+    "cards",
+    "Según la ficha",
+    "Quien llega",
+    "La ciudad"
+   ],
+   [
+    "Comprueba la atribución",
+    "Usa «se ve» para una pista visible, «Eva imagina» para su propuesta y «según la ficha» para esa lectura. Cambia las pistas y ensaya una descripción tuya.",
+    "svg",
+    "g07cso32"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 113",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=113"
+   },
+   {
+    "name": "Casa de la Literatura Peruana · Llegada a Lima, de Primitivo Evanán",
+    "url": "https://www.casadelaliteratura.gob.pe/wp-content/uploads/2020/09/8_LECTURA_Sarhua.pdf#page=1"
+   },
+   {
+    "name": "Casa de la Literatura Peruana · Ficha de lectura",
+    "url": "https://www.casadelaliteratura.gob.pe/wp-content/uploads/2020/09/8_FICHA_sarhua.pdf#page=2"
+   }
+  ]
+ },
+ {
+  "id": "sec731",
+  "title": "Una corrección que cambia el total",
+  "subjects": [
+   "Competencias transversales"
+  ],
+  "keys": [
+   "celdas",
+   "hoja de cálculo",
+   "intervalo",
+   "suma",
+   "fórmula",
+   "verificar"
+  ],
+  "zone": "C",
+  "intro": "Una biblioteca anota cuántos libros presta en tres días. Sigue el intervalo de la fórmula y observa qué pasa cuando se corrige el registro del martes.",
+  "task": "El registro final lleva 12, 11 y 9. Si los préstamos del miércoles cambian de 9 a 7 y el resto se mantiene, ¿qué total debe aparecer en B5?",
+  "answer": "El total disminuye en 2. La suma actualizada es 12 + 11 + 7 = 30. Si aparece 32, revisa que se editó B4 y que B5 usa el intervalo B2:B4 y se recalcula.",
+  "cover": 2,
+  "frames": [
+   [
+    "Identifica las celdas",
+    "La columna A nombra el día y la B contiene los préstamos. El encabezado ocupa la primera fila. Los datos empiezan en la fila dos y terminan en la cuatro.",
+    "hoja",
+    "datos"
+   ],
+   [
+    "Selecciona el intervalo",
+    "La selección empieza en B dos y llega hasta B cuatro. Incluye tres valores seguidos de la misma columna. Observa que la celda para el total queda fuera.",
+    "hoja",
+    "rango"
+   ],
+   [
+    "Escribe la fórmula",
+    "Con las funciones configuradas en español, escribe en B cinco la fórmula de suma que ves en pantalla. Los dos puntos indican el inicio y el final del intervalo.",
+    "hoja",
+    "formula"
+   ],
+   [
+    "Valida el cálculo",
+    "Comprueba el registro con una suma mental. Doce y ocho forman veinte. Nueve más dan veintinueve. Si tu total es distinto, revisa el intervalo y los valores.",
+    "hoja",
+    "verificar"
+   ],
+   [
+    "Corrige el martes",
+    "Se verifica que el martes hubo once préstamos. Al cambiar B tres de ocho a once, el total aumenta en tres. La fórmula se mantiene y aparecen treinta y dos libros.",
+    "hoja",
+    "cambio"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 217",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=217"
+   }
+  ]
+ },
+ {
+  "id": "sec732",
+  "title": "Un plazo corto y una tarea que depende de otra",
+  "subjects": [
+   "Competencias transversales"
+  ],
+  "keys": [
+   "planificar",
+   "dificultad",
+   "tiempo disponible",
+   "priorizar",
+   "estimación",
+   "plazo"
+  ],
+  "zone": "C",
+  "intro": "Organiza dos encargos antes de una pausa acordada. Uno se entrega mañana y el otro necesita que termines una lectura antes de preparar el afiche.",
+  "task": "Tienes 35 minutos. La revisión para mañana toma 10, la lectura para el afiche 15 y el boceto 20. ¿Qué cabe ahora si dejas 5 minutos de margen?",
+  "answer": "La revisión y la lectura suman 25 minutos. Con el margen de 5 se usan 30. Quedan 5 disponibles y conviene reservar otro bloque de al menos 20 para el boceto.",
+  "cover": 1,
+  "frames": [
+   [
+    "Aclara la meta",
+    "Debes entregar mañana una tabla revisada. El viernes presentarás un afiche a partir de una lectura. Hoy tienes media hora antes de tu pausa.",
+    "cards",
+    "Mañana",
+    "Viernes",
+    "30 min"
+   ],
+   [
+    "Estima por partes",
+    "Revisar la tabla te tomará unos diez minutos. Calculas quince para leer y veinte para elaborar un boceto. El plan completo requiere cuarenta y cinco minutos.",
+    "cadena",
+    2,
+    "Revisar~10~minutos",
+    "Leer~15~minutos",
+    "Boceto~20~minutos"
+   ],
+   [
+    "El orden importa",
+    "Revisa primero la tabla para mañana. Para la segunda tarea, empieza por leer. Las ideas que extraigas sirven para decidir el contenido del afiche.",
+    "cards",
+    "Tabla",
+    "Lectura",
+    "Boceto"
+   ],
+   [
+    "Reserva un margen",
+    "La tabla y la lectura suman veinticinco minutos. Reserva cinco por si surge una dificultad. Anota cuándo tendrás tiempo para el boceto antes del viernes.",
+    "cadena",
+    3,
+    "Tabla~10~minutos",
+    "Lectura~15~minutos",
+    "Margen~5~minutos"
+   ],
+   [
+    "Actualiza tu estimación",
+    "La lectura tomó dieciocho minutos. Con los diez de revisión usaste veintiocho. Anota la diferencia de tres minutos y considera ese dato al programar otra lectura.",
+    "cards",
+    "Estimé 15",
+    "Usé 18",
+    "Ajusto 3"
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 224",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=224"
+   }
+  ]
+ },
+ {
+  "id": "sec733",
+  "title": "Una rutina y lo que ocurre en este momento",
+  "subjects": [
+   "Inglés"
+  ],
+  "keys": [
+   "presente simple",
+   "presente continuo",
+   "rutina",
+   "ahora",
+   "descripción",
+   "acción"
+  ],
+  "zone": "C",
+  "intro": "Compara dos pies de foto en inglés sobre una estudiante de Piura. La forma del verbo y las referencias de tiempo ayudan a distinguir un hábito de una acción en curso.",
+  "task": "¿Qué forma completa el pie de foto «Right now, Ana ___ a map» si queremos decir que Ana está dibujando en este instante?",
+  "answer": "Se completa con «is drawing». La oración «Right now, Ana is drawing a map» presenta una acción en curso. Para un hábito podríamos escribir «Ana draws a map every week».",
+  "cover": 0,
+  "frames": [
+   [
+    "Dos tiempos de observación",
+    "En un taller de dibujo, Ana tiene una rutina semanal. Una fotografía también permite contar qué hace justo ahora. Elige la forma que expresa cada idea.",
+    "cards",
+    "Cada viernes",
+    "Justo ahora"
+   ],
+   [
+    "El hábito semanal",
+    "Lee la oración en pantalla. Ana dibuja mapas todos los viernes. El presente simple describe la rutina y el verbo lleva una ese final al hablar de Ana.",
+    "cards",
+    "Ana",
+    "draws maps",
+    "every Friday."
+   ],
+   [
+    "La acción en curso",
+    "La primera tarjeta indica que hablamos de este momento. Revisa las dos palabras que expresan «está dibujando». La segunda termina en las letras i, ene, ge.",
+    "cards",
+    "Right now,",
+    "Ana",
+    "is drawing",
+    "a map."
+   ],
+   [
+    "Revisa cada pista",
+    "Para el hábito, busca una expresión de frecuencia. Para la escena actual, revisa que estén las dos partes de la forma verbal que expresa la acción en curso.",
+    "cards",
+    "She draws.",
+    "She is drawing."
+   ],
+   [
+    "Haz el cambio",
+    "Prueba con otra acción. Ana lee cada noche. En la foto está leyendo ahora. Identifica la terminación de la primera forma y las dos palabras de la segunda.",
+    "cards",
+    "She reads.",
+    "She is reading."
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 144",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=144"
+   }
+  ]
+ },
+ {
+  "id": "sec734",
+  "title": "Dónde colocar la frecuencia en inglés",
+  "subjects": [
+   "Inglés"
+  ],
+  "keys": [
+   "frecuencia",
+   "siempre",
+   "a veces",
+   "nunca",
+   "adverbio",
+   "posición",
+   "rutina"
+  ],
+  "zone": "C",
+  "intro": "Compara el lugar que ocupa un adverbio de frecuencia al describir una rutina y al indicar cómo suele estar una estudiante.",
+  "task": "Ordena «ready / is / Rosa / always» para decir que Rosa siempre está lista.",
+  "answer": "La oración habitual es «Rosa is always ready». Aquí «always» se coloca después de «is». En «Rosa always checks her bag», el adverbio precede al verbo principal «checks».",
+  "cover": 0,
+  "frames": [
+   [
+    "Una rutina de Rosa",
+    "Rosa revisa su mochila todos los días. A veces va a pie al colegio y nunca deja su cuaderno en casa. Cada acción tiene una frecuencia distinta.",
+    "cards",
+    "Siempre",
+    "A veces",
+    "Nunca"
+   ],
+   [
+    "Observa el verbo principal",
+    "Esta oración cuenta que Rosa siempre revisa su mochila. Mira la posición de la palabra que expresa frecuencia. Aparece entre el nombre y el verbo que indica la acción.",
+    "cards",
+    "Rosa",
+    "always",
+    "checks her bag."
+   ],
+   [
+    "Cambia la frecuencia",
+    "En el segundo ejemplo, Rosa a veces va caminando al colegio. El adverbio ocupa el mismo lugar, antes de la acción de caminar.",
+    "cards",
+    "She",
+    "sometimes",
+    "walks to school."
+   ],
+   [
+    "Cuando describes un estado",
+    "En esta oración decimos que Rosa siempre está lista. El adverbio de frecuencia suele ir después de la forma verbal que expresa ese estado.",
+    "cards",
+    "Rosa",
+    "is",
+    "always",
+    "ready."
+   ],
+   [
+    "Compara antes de escribir",
+    "Para decir que nunca deja su cuaderno en casa, coloca el adverbio delante de la acción. Lee de nuevo la frase y señala la palabra que expresa la frecuencia.",
+    "cards",
+    "She",
+    "never",
+    "leaves her notebook",
+    "at home."
+   ]
+  ],
+  "grade": 7,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 144",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=144"
+   }
+  ]
+ }
+]

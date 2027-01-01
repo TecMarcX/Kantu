@@ -6,6 +6,8 @@ import android.content.res.*;
 import android.graphics.Color;
 import android.os.*;
 import android.net.Uri;
+import android.media.AudioAttributes;
+import android.media.MediaPlayer;
 import android.view.*;
 import android.webkit.*;
 import android.widget.*;
@@ -31,6 +33,7 @@ public final class MainActivity extends KantuActivity {
     String pendingRead;
     String readLang="es";
     private int ritmoLectura=100;
+    private MediaPlayer locucion;
     int readId=0;
     boolean released=false;
 
@@ -208,6 +211,9 @@ public final class MainActivity extends KantuActivity {
             if(pdf==null||pdf.length()>116000||!pdf.startsWith("JVBERi0"))return;
             runOnUiThread(()->save(null,pdf,"Mi avance en Kantu",".pdf","application/pdf"));
         }
+        @JavascriptInterface public void afiche(String png){
+            prepararAfiche(png);
+        }
         @JavascriptInterface public void art(String png){
             if(png==null||png.length()>116000||!png.startsWith("iVBORw0KGgo"))return;
             runOnUiThread(()->save(null,png,"Mi diseño de Kantu",".png","image/png"));
@@ -224,10 +230,75 @@ public final class MainActivity extends KantuActivity {
         @JavascriptInterface public void english(String text){
             if(text!=null&&text.length()<=1000)runOnUiThread(()->{if(foreground){stopVoice();readLang="en";requestRead(text);}});
         }
+        @JavascriptInterface public void fraseEnIngles(String nombre,String texto){
+            if(nombre==null||!nombre.matches("[0-9a-f]{20}")||texto==null||texto.isEmpty()||texto.length()>1000)return;
+            runOnUiThread(()->{
+                if(!foreground||!alive())return;
+                stopVoice();
+                readLang="en";
+                reproducirLocucion("voces",new String[]{nombre},0,texto);
+            });
+        }
+        @JavascriptInterface public void vozCastellana(String codigos,String texto){
+            if(codigos==null||codigos.length()>629||!codigos.matches("[0-9a-f]{20}(,[0-9a-f]{20}){0,29}"))return;
+            if(texto==null||texto.isEmpty()||texto.length()>5000)return;
+            runOnUiThread(()->{
+                if(!foreground||!alive())return;
+                stopVoice();
+                readLang="es";
+                reproducirLocucion("escucha",codigos.split(","),0,texto);
+            });
+        }
         @JavascriptInterface public void stop(){runOnUiThread(()->stopVoice());}
+    }
+    // El nombre identifica un audio cerrado del catálogo. No se interpretan URL.
+    private void soltarLocucion(){
+        MediaPlayer anterior=locucion;
+        locucion=null;
+        if(anterior!=null)anterior.release();
+    }
+    private void usarVozInstalada(MediaPlayer intento,String texto){
+        if(intento!=locucion)return;
+        soltarLocucion();
+        script("if(window.onVoice)onVoice(false)");
+        if(foreground&&alive())requestRead(texto);
+    }
+    private void reproducirLocucion(String carpeta,String[] nombres,int indice,String texto){
+        MediaPlayer pieza=new MediaPlayer();
+        locucion=pieza;
+        try(AssetFileDescriptor archivo=getAssets().openFd(carpeta+"/"+nombres[indice]+".ogg")){
+            pieza.setAudioAttributes(new AudioAttributes.Builder()
+                    .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+                    .setUsage(AudioAttributes.USAGE_MEDIA).build());
+            pieza.setDataSource(archivo.getFileDescriptor(),archivo.getStartOffset(),archivo.getLength());
+            pieza.setOnPreparedListener(lista->{
+                if(lista!=locucion||!foreground||!alive())return;
+                try{
+                    if(ritmoLectura!=100)lista.setPlaybackParams(
+                            lista.getPlaybackParams().setSpeed(ritmoLectura/100f).setPitch(1f));
+                    lista.start();
+                }catch(RuntimeException error){usarVozInstalada(lista,texto);}
+            });
+            pieza.setOnCompletionListener(fin->{
+                if(fin!=locucion)return;
+                soltarLocucion();
+                if(indice+1<nombres.length&&foreground&&alive()){
+                    reproducirLocucion(carpeta,nombres,indice+1,texto);
+                }else{
+                    script("if(window.onVoice)onVoice(false)");
+                }
+            });
+            pieza.setOnErrorListener((intento,codigo,detalle)->{
+                usarVozInstalada(intento,texto);
+                return true;
+            });
+            if(indice==0)script("if(window.onVoice)onVoice(true)");
+            pieza.prepareAsync();
+        }catch(IOException|RuntimeException error){usarVozInstalada(pieza,texto);}
     }
     private void stopVoice(){
         pendingRead=null;readId++;
+        soltarLocucion();
         if(tts!=null&&readyVoice)tts.stop();
         script("if(window.onVoice)onVoice(false)");
     }
@@ -251,8 +322,9 @@ public final class MainActivity extends KantuActivity {
                     pendingRead=null;return;
                 }
             }
-            stopVoice();tts.shutdown();tts=null;
-            toast("Activa una voz sin conexión en los ajustes de lectura de Android.");
+            boolean habiaLectura=pendingRead!=null;
+            pendingRead=null;tts.shutdown();tts=null;
+            if(habiaLectura)toast("Activa una voz sin conexión en los ajustes de lectura de Android.");
         }));
     }
     private void finishRead(String id,boolean error){
@@ -304,6 +376,7 @@ public final class MainActivity extends KantuActivity {
         if(browser!=null){frame.removeView(browser);browser.removeJavascriptInterface("Kantu");browser.destroy();browser=null;}
     }
     @Override public void onDestroy(){
+        soltarLocucion();
         if(tts!=null){tts.stop();tts.shutdown();tts=null;}
         releaseView();super.onDestroy();
     }

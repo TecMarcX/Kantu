@@ -95,7 +95,13 @@ function vistaAjustes(){
  ${encabezado('Lectura en voz alta')}
  ${selectorRitmo()}
  ${esAndroid?crearBoton(crearIcono('volume-2',18)+'Probar la voz',()=>leerEnVozAlta('En la costa, la sierra y la selva del Perú hay muchas formas de aprender.'),'outline wide prueba-ritmo'):''}
- <p class="small">Para escuchar una ficha, activa una voz en español sin conexión en los ajustes de síntesis de voz de Android. La disponibilidad depende del equipo.</p>
+ <p class="small">Para leer en voz alta fichas y libros, Kantu usa una voz en español que tengas instalada sin conexión en Android.</p>
+ ${encabezado('Escucha y dictados en español')}
+ ${selectorSegmentado([['kantu','Kantu'],['equipo','Android']],S.vozEscucha||'kantu',v=>{S.vozEscucha=v;guardarProgreso();actualizarVista()},'','Voz de los dictados en español')}
+ <p class="small">${S.vozEscucha==='equipo'?'Usas la voz en español instalada en el celular. Para volver a los audios incluidos, elige Kantu.':'Las prácticas de escucha y sus dictados incluyen una voz en español. Funcionan sin descargar voces adicionales.'}</p>
+ ${encabezado('Voz del curso de Inglés')}
+ ${selectorSegmentado([['kantu','Kantu'],['equipo','Android']],S.vozIngles||'kantu',v=>{S.vozIngles=v;guardarProgreso();actualizarVista()},'','Voz de Inglés')}
+ <p class="small">${S.vozIngles==='equipo'?'Usa una voz en inglés instalada sin conexión en el equipo. Para volver a los audios incluidos, elige Kantu.':'Las frases y el vocabulario ilustrado usan audios incluidos en la aplicación. Puedes cambiar de voz para escuchar otra pronunciación.'}</p>
  ${encabezado('Datos en este dispositivo')}
  <p class="small">Kantu conserva tu avance, tus favoritos, tus apuntes y tus escritos en el teléfono. Borrar los datos de la aplicación o desinstalarla elimina esta información. Los archivos que guardes aparte seguirán en su carpeta.</p>
  <div class="lines">${filaConEnlace('Exportar mis apuntes','Texto sin formato','notebook-pen',()=>mostrar('notes'))}

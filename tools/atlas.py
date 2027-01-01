@@ -3,6 +3,8 @@ import hashlib
 data={int(v['id'][1:]):v for v in rd(PERU/'creditos_atlas.json')}
 consultas=rd(PERU/'referencias_del_atlas.json',{})
 ref={
+'Deportes':('Instituto Peruano del Deporte','https://www.gob.pe/ipd','Dibuja el espacio de juego y ubica a los participantes. Señala qué puedes observar en la foto y qué regla necesitas verificar en una fuente.'),
+'Ciencia y tecnología':('Concytec · Ciencia en el Perú','https://alicia.concytec.gob.pe/','Dibuja un detalle visible y señala su función o su posible origen. Formula una pregunta que necesite mediciones y nombra la unidad que usarías para responder.'),
 'Historia mundial':('UNESCO · Patrimonio Mundial','https://whc.unesco.org/es/list/','Ubica el lugar en un mapa. Distingue la fecha del resto antiguo y la de su fotografía. Anota qué otra fuente ayudaría a explicar lo que ves.'),
 'Espacio':('IGP · Radio Observatorio de Jicamarca','https://www.igp.gob.pe/observatorios/radio-observatorio-jicamarca/','Dibuja dos rasgos visibles y formula una pregunta que la imagen sola no permita responder. Averigua con qué instrumento se obtuvo y qué se investiga con el radar de Jicamarca en el Perú.'),
 'Patrimonio':('Ministerio de Cultura · Visitas virtuales','https://visitavirtual.cultura.pe/','Traza una vista sencilla del conjunto. Señala un detalle que puedas documentar y formula una hipótesis sobre su función. Busca una fuente para comprobarla.'),

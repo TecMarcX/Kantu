@@ -1,11 +1,17 @@
 // Lecturas completas y antologías peruanas, guardadas por partes en el dispositivo.
 // Se parte del índice original. El salto de una clase conserva la última posición personal.
 function ubicacionEnObra(tema,obra){
- const capitulo={g07coo37:6,g07coo38:0,g07coe34:0,g07col27:0,g07col28:1,g07col29:27,
-  g07col30:1,g07col31:0,g07col32:1,g07col35:0,g07col36:0,g07col37:2}[tema.id];
- if(capitulo===undefined||!obra.indiceLibro[capitulo])return null;
- const [n,rotulo]=obra.indiceLibro[capitulo];
- return {n,rotulo:/^[IVX]+$/.test(rotulo)?'Sección '+rotulo:rotulo};
+ const parte=tema.partesLectura?.[obra.id];
+ if(!parte)return null;
+ const n=parte-1,[inicio,titulo]=tituloDeLectura(obra,n);
+ const seccion=/^[IVX]+$/.test(titulo)?'Sección '+titulo:titulo;
+ const rotulo=obra.partesLibro===1?'Leer sin conexión':obra.indiceLibro.length>1&&inicio===n?seccion:'Parte '+parte;
+ return {n,rotulo};
+}
+function accesoObraDesdeTema(tema,obra){
+ const lugar=ubicacionEnObra(tema,obra);
+ const subtitulo=obra.author+' · '+(lugar?lugar.rotulo:'Leer sin conexión');
+ return filaConEnlace(obra.title,subtitulo,'book-open',()=>abrirRecurso(obra.id,lugar?{lecturaGuiada:lugar.n}:{}),'','obra-asociada');
 }
 function trozoActual(d){
  return Math.min(d.partesLibro-1,Math.max(0,Number(S.reading[d.id])||0));
@@ -82,7 +88,9 @@ function vistaLecturas(){
  <div class="resumen-obras">${crearIcono('book-open',18)} ${contar(D.readings.length,'lectura')} · ${contar(autores.length,'autor','autores')} · Sin conexión</div>
  ${crearBoton(`${portadaPeru(muestra)}<span><small>${ultimo?'Vuelve a tu lectura':'Para empezar'}</small><b>${escapar(muestra.title)}</b>${escapar(muestra.author)}<em>${ultimo?'Continuar · '+avanceObra(muestra):'Leer ahora'} ${crearIcono('arrow-right',17)}</em></span>`,()=>abrirRecurso(muestra.id),'libro-elegido')}
  </div>
- <div class="mas-bibliotecas">${filaConEnlace('Bibliotecas y repositorios','Más libros y estudios sobre el Perú','library',()=>mostrar('bibliotecas',{zone:'C'}))}</div>
+ <div class="mas-bibliotecas">${filaConEnlace('Bibliotecas y repositorios','Más libros y estudios sobre el Perú','library',()=>mostrar('bibliotecas',{zone:'C'}))}
+ ${filaConEnlace('Autores del Perú',contar(retratosDeLecturas.size,'retrato')+' y sus obras en la biblioteca','images',()=>mostrar('autores',{zone:'C'}))}</div>
+ ${botonObras()}
  ${campoBusqueda('Título, autor o género')}
  ${grupoFiltros([['','Todas'],['cortas','Hasta 10 min'],['pendientes','En curso'],['favoritas','Guardadas'],['leidas','Leídas']],r,v=>cambiar('recorrido',v))}
  <div class="criterios-libro"><div>${selector('Género',[['','Todos'],...generos.map(n=>[n,n])],g,v=>cambiar('genero',v),'genero-libro')}</div><div>${selector('Autoría',[['','Todas'],...autores.map(n=>[n,n])],a,v=>cambiar('autor',v),'autor-libro')}</div></div>
@@ -99,10 +107,19 @@ function vistaLecturas(){
 
 function irAParte(d,numero){
  if(!Number.isInteger(numero)||numero<0||numero>=d.partesLibro)return;
- if(vistaActual.name==='indiceObra'){
-  const anterior=historialVistas[historialVistas.length-1];
-  if(anterior?.id===d.id)delete anterior.lecturaGuiada;
- }else delete vistaActual.lecturaGuiada;
+ // La consulta desde una solución o un tema nunca desplaza el marcador personal.
+ const consulta=vistaActual.lecturaGuiada!==undefined;
+ if(consulta){
+  vistaActual.lecturaGuiada=numero;
+  if(vistaActual.name==='indiceObra'){
+   const anterior=historialVistas[historialVistas.length-1];
+   if(anterior?.name==='reading'&&anterior.id===d.id){
+    anterior.lecturaGuiada=numero;anterior.scroll=0;volver();return;
+   }
+   mostrar('reading',{id:d.id,zone:vistaActual.zone,lecturaGuiada:numero},true);return;
+  }
+  actualizarVista(0,true);return;
+ }
  S.reading[d.id]=numero;
  guardarProgreso();
  if(vistaActual.name==='indiceObra'){
@@ -133,6 +150,17 @@ function indiceObra(){
 function vistaLectura(){
  const d=db.get(vistaActual.id),n=vistaActual.lecturaGuiada??trozoActual(d),cantidad=d.partesLibro;
  const texto=textoDeLectura(d,n);
+ const referenciaDePregunta=preguntas.get(vistaActual.ejercicioObra);
+ const parrafoDeApoyo=referenciaDePregunta?.readingId===d.id&&referenciaDePregunta.parteObra===n+1?referenciaDePregunta.parrafoObra:-1;
+ const enfocar=()=>{
+  if(!vistaActual.enfocarPasaje)return;
+  delete vistaActual.enfocarPasaje;
+  const pasaje=$('.evidencia-literaria');
+  if(pasaje){
+   const zona=pasaje.getBoundingClientRect();
+   if(zona.bottom>innerHeight-84)pasaje.scrollIntoView({block:zona.height>innerHeight*.55?'start':'center'});
+  }
+ };
  const [comienzo,titulo]=tituloDeLectura(d,n);
  const posicion=d.indiceLibro.findIndex(par=>par[0]===comienzo);
  const referencia=d.referencias?.[posicion];
@@ -156,13 +184,14 @@ function vistaLectura(){
    ${n?crearBoton(crearIcono('chevron-left',18)+'Anterior',()=>irAParte(d,n-1),'outline wide'):''}
    ${!final?crearBoton('Siguiente'+crearIcono('chevron-right',18),()=>irAParte(d,n+1),'solid wide'):crearBoton(terminado?'Marcar en curso':'Marcar como leído',resuelta,'solid wide')}
   </div>`;
- return {bar:barraInterior(d.author,botonGuardar(d.id)),cls:'article lector-peru',body:`
+ return {bar:barraInterior(d.author,botonGuardar(d.id)),cls:'article lector-peru',after:enfocar,body:`
   ${navegador}
+  ${vistaActual.lecturaGuiada!==undefined?`<div class="consulta-de-obra">${crearBoton(crearIcono('arrow-left',17)+'Volver',volver,'plain')}<small>Lectura de consulta. Se conserva tu marcador.</small></div>`:''}
   <div class="mini-libro">${!n?portadaPeru(d):''}<div><span class="rotulo-obra">${escapar(d.genero)} · ${escapar(d.orientacion)}</span><h1 class="title">${escapar(d.title)}</h1><small>${cantidad>1?'Parte '+(n+1)+' de '+cantidad+' · ':''}${duracionObra(d)} de lectura${terminado?' · Leído':''}</small></div></div>
   ${cantidad>1?muestraProgreso:''}
   ${!n?`<p class="muted small introduccion-obra">${escapar(d.intro)}</p>`:''}
   ${!unico?`<h2 class="rotulo-capitulo">${escapar(titulo)}${n>comienzo?' <small>· Continuación</small>':''}</h2>`:''}
-  <div class="book-reading ${S.tipoLector==='palo'?'letra-simple':''} ${d.genero==='Poesía'||d.genero==='Fábula'?'verso':''}" lang="es-PE">${texto.split('\n\n').filter(Boolean).map(p=>`<p>${escapar(p)}</p>`).join('')}</div>
+  <div class="book-reading ${S.tipoLector==='palo'?'letra-simple':''} ${d.genero==='Poesía'||d.genero==='Fábula'?'verso':''}" lang="es-PE">${texto.split('\n\n').filter(Boolean).map((p,i)=>i===parrafoDeApoyo?`<p class="evidencia-literaria"><span>${crearIcono('search',16)} Pasaje de la solución</span>${escapar(p)}</p>`:`<p>${escapar(p)}</p>`).join('')}</div>
   ${botones}
   ${cantidad>1?`<div class="navega-libro">${cambio()}${n?crearBoton('Volver al inicio',()=>irAParte(d,0),'plain'):''}</div>`:''}
   ${d.pdf?`<div class="edicion-pdf"><p class="fine">Obra completa en PDF · ${d.paginasLibro} páginas · Sin conexión</p>
@@ -171,8 +200,10 @@ function vistaLectura(){
   ${encabezado('Después de leer')}
   ${aviso(escapar(d.challenge),'feather','idea')}
   ${d.guide?`<details class="details"><summary>Guía de lectura${crearIcono('chevron-down',18)}</summary><p>${escapar(d.guide)}</p></details>`:''}
+  ${practicaDeObra(d)}
   ${bloqueApuntes(d)}
   ${bloqueIA(d,'Acompáñame a leer «'+d.title+'», de '+d.author+'. '+(!unico?'Estoy en la sección «'+titulo+'». ':'')+'Trabaja solo con el fragmento que te compartiré. Hazme una pregunta literal, una de inferencia y una crítica. Espera mi respuesta cada vez y pide que señale qué parte del texto me sirve de evidencia. Evita adelantarme el desenlace o inventar citas.')}
+  ${accesoAutor(d.author)}
   ${encabezado('Edición y procedencia')}
   <p class="fine">${escapar(d.credits)}</p>${enlaceExterno('Ver fuente del texto',d.url)}
   ${referencia&&referencia!==d.url?enlaceExterno('Ver fuente de esta sección',referencia):''}

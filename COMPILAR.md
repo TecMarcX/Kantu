@@ -73,3 +73,19 @@ La prueba por curso revisa títulos, claves, PDF, SVG, fuentes y las pantallas d
 - Los guiones están en `content/peru/guiones/`. Después de generar los gráficos puedes convertir los guiones de texto con `python tools/guiones.py` y crear los videos con `node tools/videos.cjs --force`. La edición del contenido multimedia da lugar a un inventario nuevo.
 - `python tools/materiales.py --inventariar` está reservado para preparar un nuevo conjunto revisado de recursos. Si quieres reproducir una versión publicada, conserva el inventario de su etiqueta.
 - `tmp/`, `out/`, `dist/` y `.secrets/` son carpetas locales. Los APK y sus sumas se adjuntan a la versión en GitHub. Las claves de firma y las credenciales permanecen fuera del repositorio.
+
+## Crear audios si cambias las frases del curso de Inglés
+
+El inventario de cada edición ya contiene los audios en `voces/`. Para editar las locuciones, genera primero el catálogo local con `python tools/web.py`. En un entorno Python aparte instala `piper-tts==1.4.2`, `onnxruntime`, `numpy` y `soundfile==0.13.1`. El generador editorial usa el fonetizador de Piper y ejecuta el modelo de Kokoro en CPU.
+
+Guarda [model_quantized.onnx](https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/onnx/model_quantized.onnx), [af_heart.bin](https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/af_heart.bin) y [config.json del modelo original](https://huggingface.co/hexgrad/Kokoro-82M/resolve/main/config.json) en una carpeta de trabajo. Renombra este último archivo a `voz.json`. El script coteja las tres huellas SHA-256 antes de sintetizar.
+
+Ejecuta `python tools/locuciones.py --modelo RUTA_DE_LA_CARPETA` en el entorno de audio. Cada expresión escrita corresponde a una clave estable. El script conserva los audios que ya existen. Al terminar, vuelve al entorno de compilación y ejecuta `python tools/web.py` y `python qa/locuciones.py --completo`. Si se retiran o reemplazan frases, comprueba también que no queden audios sin referencia antes de preparar el inventario.
+
+## Preparar las lecturas y los dictados en castellano
+
+Los audios de práctica en castellano están en `escucha/`. Si cambia el texto de una lectura o el criterio para elegir oraciones, usa el mismo entorno de audio, el modelo y el vocabulario de la sección anterior. Guarda la voz [ef_dora.bin](https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231/voices/ef_dora.bin) en la carpeta del modelo. El motor de edición requiere Node para usar la misma selección de oraciones que la aplicación.
+
+1. En el entorno de compilación, crea el guion con `python tools/voz_castellana.py --guion tmp/guion.json`.
+2. En el entorno de audio, ejecuta `python tools/voz_castellana.py --desde tmp/guion.json --modelo RUTA_DE_LA_CARPETA`. Se omiten las pistas que ya existen. Si retiraste oraciones, aparta de `out/assets/escucha/` las pistas cuyas claves ya no figuren en el guion.
+3. En el entorno de compilación, ejecuta `python tools/voz_castellana.py --publicar`. Esta orden comprueba que estén todas las pistas del guion vigente y actualiza `content/peru/narraciones.json`. Termina con `python tools/web.py`, `python qa/narraciones.py --completo` y `python tools/materiales.py --inventariar`.

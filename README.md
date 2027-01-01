@@ -6,6 +6,10 @@ App para aprender muchas más cosas gratis.
 
 [Descargar Kantu.apk](https://github.com/TecMarcX/Kantu/releases/download/0.0.1%2B3/Kantu.apk) · [Ver la versión 0.0.1](https://github.com/TecMarcX/Kantu/releases/tag/0.0.1%2B3) · [Temas y preguntas por grado](COBERTURA.md) · [Cómo compilar](COMPILAR.md)
 
+**Avance de 5.º de secundaria** · [Prompt para continuar](docs/relevo/Prompt.txt) · [Resumen y pasos de recuperación](docs/relevo/RETOMAR.md) · [Código, borradores y materiales](https://github.com/TecMarcX/Kantu/releases/tag/avance-5to)
+
+El avance está en pausa. Las cifras y capturas de la edición instalable corresponden al APK 0.0.1+3.
+
 <p align="center">
   <img src="docs/colegio.png" width="23%" alt="Inicio de Colegio y selección de grado">
   <img src="docs/actividad.png" width="23%" alt="Actividad interactiva de Matemática">

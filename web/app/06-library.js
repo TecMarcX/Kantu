@@ -26,6 +26,7 @@ function vistaBiblioteca(){
  ${tarjetaBiblioteca('Investigaciones',contar(D.peru.length,'estudio'),'microscope','peru','#297450')}
  </div>
  ${D.experiments.length?encabezado('Aprende haciendo')+filaConEnlace('Laboratorio interactivo','Cambia valores y observa los resultados','flask-conical',()=>mostrar('labs')):''}
+ <div class="lines">${enlaceAlimentos(S.zone,S.grade)}</div>
  ${encabezado('Más herramientas')}
  <div class="lines">
  ${filaConEnlace('Estudiar con IA','Prompts para copiar y adaptar','sparkles',()=>mostrar('ai'))}
@@ -170,6 +171,7 @@ function vistaFoto(){
  ${crearBoton(`<img class="atlas-photo" src="${escapar(d.image)}" alt="${escapar(d.title)}"><span class="view-sheet">${crearIcono('expand',16)} Ampliar</span>`,()=>ampliarFoto(d),'atlas-main')}
  <p class="fine credit">${escapar(autor)} · ${escapar(derechos)} · Wikimedia Commons</p>
  <p class="lead">${escapar(d.intro)}</p>${encabezado('Observa y compara')}<p>${escapar(d.look)}</p>
+ ${accesoAutor(d.title)}
  ${aviso('<b>En tu cuaderno</b><br>'+escapar(d.challenge),'notebook-pen','idea')}
  ${d.sourcePE?enlaceExterno(d.sourcePE.name,d.sourcePE.url):''}
  ${d.consulta?enlaceExterno(d.consulta.name,d.consulta.url):''}
@@ -184,8 +186,42 @@ function siguienteRecurso(d,arreglo){
  let i=arreglo.indexOf(d);
  return i>=0&&i<arreglo.length-1?filaConEnlace('Siguiente',arreglo[i+1].title,'arrow-right',()=>{registrarVisita(arreglo[i+1]);mostrar(vistaActual.name,{id:arreglo[i+1].id,zone:arreglo[i+1].zone||S.zone},true)}):'';
 }
+function grupoDeVideo(d){return d.grade&&d.zone==='C'?'g'+d.grade:d.zone}
+function nivelDeVideo(d){return d.grade&&d.zone==='C'?nombreGrado(d.grade):etiquetaSeccion[d.zone]}
 function vistaVideos(){
- return {bar:barraInterior('Videoclases'),body:`<p class="small muted">Clases sin conexión con texto en pantalla. Toca Voz en el reproductor para escuchar cada paso con la voz en español de tu dispositivo. Los videos guardados fuera de Kantu conservan el texto sin narración.</p>`+grillaRecursos(D.videos,'Buscar un tema','zone',Object.entries(etiquetaSeccion),v=>crearBoton(`<div class="thumbnail"><img loading="lazy" src="${escapar(v.poster)}" alt=""><span>${crearIcono('play',14)}${escapar(v.duration)}</span></div><b>${escapar(v.title)}</b><small>${escapar(etiquetaSeccion[v.zone])}</small>`,()=>abrirRecurso(v.id),'preview-card'))};
+ const nivel=vistaActual.gradoVideo||'',curso=vistaActual.cursoVideo||'';
+ const grados=sinRepetidos(D.videos.map(d=>d.grade&&d.zone==='C'?d.grade:0)).filter(Boolean).sort((a,b)=>a-b);
+ const otros=Object.entries(etiquetaSeccion).filter(([k])=>k!=='C'&&D.videos.some(v=>v.zone===k));
+ const opciones=[['','Todos los niveles'],...grados.map(g=>['g'+g,nombreGrado(g)]),...otros];
+ const candidatas=D.videos.filter(d=>!nivel||grupoDeVideo(d)===nivel);
+ const materias=sinRepetidos(candidatas.flatMap(d=>d.subjects||[])).sort((a,b)=>a.localeCompare(b,'es'));
+ const escogerNivel=v=>{vistaActual.gradoVideo=v;vistaActual.cursoVideo='';vistaActual.take=24;actualizarVista()};
+ const escogerCurso=v=>{vistaActual.cursoVideo=v;vistaActual.take=24;actualizarVista()};
+ const inicio=S.zone==='C'?'g'+S.grade:S.zone;
+ const nivelPersonal=opciones.find(d=>d[0]===inicio);
+ const accionRapida=!nivel&&nivelPersonal?crearBoton(crearIcono('play',16)+' Ver '+escapar(nivelPersonal[1]),()=>escogerNivel(inicio),'chip'):'';
+ return {bar:barraInterior('Videoclases'),body:`<p class="small muted">Clases sin conexión. Toca Voz para escuchar cada paso. La narración solo se oye dentro de Kantu.</p>
+ ${campoBusqueda('Buscar un tema o curso')}
+ <div class="opciones-videos">
+ <div>${selector('Nivel o grado',opciones,nivel,escogerNivel,'grado-video')}</div>
+ <div>${selector('Curso',[['','Todos los cursos'],...materias.map(t=>[t,t])],curso,escogerCurso,'curso-video')}</div>
+ </div>
+ ${accionRapida}
+ ${zonaFiltrada(()=>{
+ const visibles=filtrarPor(candidatas.filter(d=>!curso||d.subjects?.includes(curso)),vistaActual.query,d=>[d.title,d.intro,d.keys,d.subjects,nivelDeVideo(d)].join(' '));
+ if(!visibles.length)return aviso('No hay videos con esos filtros. Prueba otro tema o cambia el curso.','search');
+ return encabezado(contar(visibles.length,'videoclase'))+paginar(visibles,v=>crearBoton(`<div class="thumbnail"><img loading="lazy" src="${escapar(v.poster)}" alt=""><span>${crearIcono('play',14)}${escapar(v.duration)}</span></div><b>${escapar(v.title)}</b><small>${escapar(nivelDeVideo(v))} · ${escapar(curso||(v.subjects||[])[0]||'')}</small>`,()=>abrirRecurso(v.id),'preview-card'),'preview-grid',24);
+ })}`};
+}
+function ejerciciosDelVideo(d){
+ const unidades=(d.lessons||[]).map(id=>db.get(id)).filter(Boolean);
+ if(!unidades.length)return '';
+ const primera=unidades[0];
+ return `<section class="ejercicios-video">
+ ${encabezado('Practica lo aprendido')}
+ ${primera.kind!=='bank'?crearBoton(crearIcono('target',19)+' Resolver '+contar(primera.testIds.length,'ejercicio'),()=>practicarLeccion(primera),'solid wide','data-practica-video="1"'):''}
+ <div class="lines">${unidades.map(t=>filaConEnlace(t.title||t.topic,t.subject,t.kind==='bank'?'target':'book-open',()=>abrirRecurso(t.id))).join('')}</div>
+ </section>`;
 }
 function vistaVideo(){
  const d=db.get(vistaActual.id);
@@ -197,7 +233,8 @@ function vistaVideo(){
  ${pasosExplicados(d.steps)}
  ${d.task?aviso('<b>Prueba tú</b><br>'+escapar(d.task),'lightbulb','idea'):''}
  ${d.answer?`<details class="details"><summary>Comprobar respuesta${crearIcono('chevron-down',18)}</summary><p>${escapar(d.answer)}</p></details>`:''}
- ${mostrarFuentes(d.sources)}${bloqueApuntes(d)}${siguienteRecurso(d,D.videos)}`};
+ ${ejerciciosDelVideo(d)}
+ ${mostrarFuentes(d.sources)}${bloqueApuntes(d)}${siguienteRecurso(d,D.videos.filter(x=>grupoDeVideo(x)===grupoDeVideo(d)))}`};
 }
 function catalogoInvestigaciones(){return {bar:barraInterior('Investiga el Perú'),body:`<p class="muted small">Fichas de análisis con preguntas, datos y enlaces a las publicaciones peruanas originales.</p>`+grillaRecursos(D.peru,'Tema o institución','org')};}
 function vistaInvestigacion(){

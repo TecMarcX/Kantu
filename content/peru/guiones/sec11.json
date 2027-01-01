@@ -1,0 +1,620 @@
+[
+ {
+  "id": "sec1101",
+  "title": "La primera fracción que cabe entre dos marcas",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "fracciones vecinas",
+   "denominador mínimo",
+   "números racionales",
+   "desigualdades",
+   "recta numérica",
+   "fracción intermedia"
+  ],
+  "zone": "C",
+  "intro": "En una faja de papel se necesita una marca entre dos quintos y tres séptimos. Descubre por qué ningún denominador positivo menor que doce sirve.",
+  "task": "Entre un tercio y dos quintos, ¿qué fracción tiene el menor denominador positivo? Prueba también que los denominadores menores no alcanzan.",
+  "answer": "La marca 3/8 sirve porque 1 × 8 < 3 × 3 y 3 × 5 < 2 × 8. Para una marca p/q interior, con q positivo, se cumple 3p − q ≥ 1 y 2q − 5p ≥ 1. Multiplica por 5 y 3 respectivamente. Al sumar, queda q ≥ 8.",
+  "cover": 1,
+  "frames": [
+   [
+    "Dos extremos que no se pueden usar",
+    "Imagina una faja de una unidad. Ampliamos la parte entre las dos marcas. Buscamos una fracción interior que tenga el menor denominador entero positivo.",
+    "fraccionIntermedia",
+    1
+   ],
+   [
+    "Construye una candidata",
+    "Suma los numeradores entre sí y los denominadores entre sí. Obtienes cinco doceavos. Los productos cruzados confirman que cae entre las marcas.",
+    "fraccionIntermedia",
+    2
+   ],
+   [
+    "¿Qué condición cumple cualquier candidata?",
+    "Si el denominador es positivo, podemos multiplicar sin cambiar el sentido de la desigualdad. En cada extremo queda una diferencia entera mayor que cero.",
+    "cotejo",
+    "p y q enteros   ·   q positivo",
+    "2/5 < p/q    ⇒    *5p − 2q > 0*",
+    "p/q < 3/7    ⇒    *3q − 7p > 0*",
+    "Marca de la izquierda",
+    "Marca de la derecha"
+   ],
+   [
+    "Aprovecha que las diferencias son enteras",
+    "Cada diferencia llega al menos a uno. Multiplica la primera por siete y la segunda por cinco. Así aparecen treinta y cinco veces el numerador con signos opuestos.",
+    "cotejo",
+    "Prepara una suma que elimine p",
+    "*35p* − 14q ≥ 7",
+    "15q − *35p* ≥ 5",
+    "Siete veces la primera",
+    "Cinco veces la segunda"
+   ],
+   [
+    "Suma las dos desigualdades",
+    "Los términos con el numerador se cancelan. Quince veces el denominador menos catorce veces el mismo valor deja una sola vez ese denominador.",
+    "textoMarcado",
+    "Suma miembro a miembro",
+    "15q − 14q ≥ *7 + 5*",
+    "Por tanto, q ≥ 12."
+   ],
+   [
+    "Verifica la elección mínima",
+    "La desigualdad descarta todos los denominadores positivos hasta once. La marca que probamos al comienzo confirma que el doce sí se puede alcanzar.",
+    "fraccionIntermedia",
+    3
+   ]
+  ],
+  "grade": 11,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 155",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=155"
+   },
+   {
+    "name": "MINEDU · Fichas de Matemática 5, catálogo ALICIA",
+    "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_c4c25e0b1861172302ae205a3b75ac60"
+   }
+  ]
+ },
+ {
+  "id": "sec1102",
+  "title": "Cuotas que bajan con amortización constante",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "amortización constante",
+   "interés sobre saldo",
+   "cuota",
+   "préstamo",
+   "saldo de capital",
+   "finanzas",
+   "porcentajes"
+  ],
+  "zone": "C",
+  "intro": "Compara el capital devuelto y el interés en un préstamo simulado de S/ 2400 a cuatro meses. La tasa es 2 % mensual sobre el saldo inicial de cada mes.",
+  "task": "Para un préstamo de S/ 1500 a tres meses, con amortización constante y 2 % mensual sobre el saldo, ¿cuál es la segunda cuota? ¿Cuánto se paga de interés en total?",
+  "answer": "El capital devuelto cada mes es 1500 ÷ 3 = S/ 500. Los saldos iniciales son S/ 1500, S/ 1000 y S/ 500. Sus intereses son S/ 30, S/ 20 y S/ 10. La segunda cuota es S/ 520 y los intereses suman S/ 60, sin otros cargos.",
+  "cover": 2,
+  "frames": [
+   [
+    "¿Qué parte de la cuota queda fija?",
+    "Un taller devuelve dos mil cuatrocientos soles de capital en cuatro meses. Divide el préstamo entre cuatro. La parte de capital es seiscientos soles por mes.",
+    "amortizarLote",
+    1
+   ],
+   [
+    "Calcula el primer interés",
+    "El interés mensual es dos por ciento del saldo al inicio del mes. En este ejercicio dejamos fuera seguros y otros cargos. El primer interés es cuarenta y ocho soles.",
+    "cotejo",
+    "Primer mes   ·   Saldo de S/ 2400",
+    "2400 × 0,02 = *48*",
+    "600 + 48 = *648*",
+    "Interés del primer mes en soles",
+    "Cuota del primer mes en soles"
+   ],
+   [
+    "Antes del tercer pago",
+    "Tras dos pagos quedan mil doscientos soles de capital. Calcula el interés sobre esa cantidad y agrégalo al capital que corresponde devolver ese mes.",
+    "amortizarLote",
+    2
+   ],
+   [
+    "Comprueba las dos últimas cuotas",
+    "El tercer pago suma seiscientos veinticuatro soles. Antes del cuarto queda un saldo de seiscientos y el interés final es de doce soles.",
+    "cotejo",
+    "Un saldo menor reduce la parte de interés",
+    "600 + 24 = *624*",
+    "600 + 12 = *612*",
+    "Tercera cuota en soles",
+    "Cuarta cuota en soles"
+   ],
+   [
+    "Suma solo los intereses",
+    "Ahora separa los intereses de cada mes. Disminuyen doce soles por periodo porque el saldo baja seiscientos y la tasa sigue en dos por ciento.",
+    "amortizarLote",
+    3
+   ],
+   [
+    "Controla el total",
+    "El capital más los intereses debe coincidir con la suma de los cuatro pagos. Al comparar una oferta real revisa el cronograma, los gastos y la tasa de costo efectivo anual.",
+    "cotejo",
+    "Dos formas de llegar a S/ 2520",
+    "2400 + *120* = 2520",
+    "648 + 636 + 624 + 612 = *2520*",
+    "Capital más intereses",
+    "Suma de cuotas"
+   ]
+  ],
+  "grade": 11,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 155",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=155"
+   },
+   {
+    "name": "Universidad Nacional del Callao · Material de referencia en ALICIA",
+    "url": "https://alicia.concytec.gob.pe/vufind/Record/UNAC_328212ff65070a9b13698b849a7d6e17"
+   }
+  ]
+ },
+ {
+  "id": "sec1103",
+  "title": "La recta que toca la parábola sin cruzarla",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "tangencia",
+   "recta tangente",
+   "parábola",
+   "mínimo",
+   "completar cuadrados",
+   "parámetro",
+   "punto de contacto"
+  ],
+  "zone": "C",
+  "intro": "Mueve una recta de pendiente tres hasta que tenga un solo punto en común con la parábola. Averigua el valor exacto que hace posible el contacto.",
+  "task": "Si el perfil cambia a y = x²/2 + 3 y la pendiente sigue siendo 3, ¿qué recta será tangente? ¿En qué punto se tocan?",
+  "answer": "Al restar la recta y = 3x + b al perfil queda (x − 3)²/2 − 1,5 − b. Su mínimo vale cero si b = −1,5. La recta y = 3x − 1,5 toca la parábola en x = 3, con altura 7,5.",
+  "cover": 1,
+  "frames": [
+   [
+    "La pendiente se conserva",
+    "Compara la parábola azul con una recta verde que sube tres unidades por cada paso a la derecha. Al inicio la recta pasa por el origen y hay dos cruces.",
+    "rectaTangente",
+    1
+   ],
+   [
+    "Desplaza solo la recta",
+    "Baja la recta sin cambiar su inclinación. Las dos intersecciones se aproximan. Busca la posición en que se reúnen en un solo punto.",
+    "rectaTangente",
+    2
+   ],
+   [
+    "Pasa de largo para comprobar",
+    "Si bajas la recta aún más, ya no queda ningún cruce. Para hallar la frontera exacta calcula la altura de la parábola menos la altura de la recta.",
+    "rectaTangente",
+    3
+   ],
+   [
+    "Haz visible el mínimo",
+    "En la diferencia de alturas aparece un término cuadrático. Completa el cuadrado. La nueva forma separa una parte siempre no negativa y una constante.",
+    "cotejo",
+    "Altura del perfil menos altura de la recta",
+    "x²/2 − 3x + 2 − b",
+    "*(x − 3)²/2* − 2,5 − b",
+    "Expresión inicial",
+    "La misma expresión, reordenada"
+   ],
+   [
+    "Impón un mínimo de cero",
+    "El cuadrado se anula solo en tres. La diferencia mínima vale menos dos coma cinco menos el parámetro. Para que sea cero, el parámetro debe ser menos dos coma cinco.",
+    "textoMarcado",
+    "Una sola coincidencia",
+    "−2,5 − b = 0     ⇒     *b = −2,5*",
+    "La diferencia de alturas queda en (x − 3)²/2."
+   ],
+   [
+    "Comprueba en ambas fórmulas",
+    "Al sustituir tres en cualquiera de las dos expresiones, la altura vale seis coma cinco. Usa el graficador de la ficha y cambia la altura del perfil para explorar otros casos.",
+    "rectaTangente",
+    4
+   ]
+  ],
+  "grade": 11,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 162",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=162"
+   }
+  ]
+ },
+ {
+  "id": "sec1104",
+  "title": "Cuándo dos elevado a n deja atrás al cuadrado",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "crecimiento exponencial",
+   "crecimiento cuadrático",
+   "desigualdades",
+   "razón entre términos",
+   "potencias",
+   "demostración",
+   "sucesiones"
+  ],
+  "zone": "C",
+  "intro": "Compara dos secuencias en etapas enteras positivas. Encuentra la etapa a partir de la cual el crecimiento exponencial conserva la ventaja y justifícalo.",
+  "task": "¿Desde qué entero positivo se cumple 2ⁿ ≥ n² en esa etapa y en todas las siguientes? ¿Qué cambia respecto de la desigualdad estricta?",
+  "answer": "En la etapa 3 se tiene 8 < 9. En 4 se permite el empate 16 = 16. Desde 4 el factor del cuadrado es a lo sumo (5/4)² = 25/16, menor que 2, mientras la potencia se duplica. Por eso el umbral para ≥ es 4 y para > es 5.",
+  "cover": 1,
+  "frames": [
+   [
+    "Un empate que obliga a revisar",
+    "En la segunda etapa se igualan los dos valores. En la tercera el cuadrado toma ventaja y en la cuarta empatan otra vez. ¿Qué ocurre en la quinta?",
+    "crecerDoble",
+    1
+   ],
+   [
+    "Primera etapa tras el segundo empate",
+    "Ahora compara treinta y dos con veinticinco. Dos elevado a cinco va adelante. Para saber si se mantendrá así hace falta estudiar lo que pasa en cualquier paso posterior.",
+    "crecerDoble",
+    2
+   ],
+   [
+    "Ensaya un paso más",
+    "En la sexta etapa obtienes sesenta y cuatro y treinta y seis. Para pasar de una etapa a la siguiente, cada expresión multiplica su valor por un factor.",
+    "crecerDoble",
+    3
+   ],
+   [
+    "Compara factores de crecimiento",
+    "La potencia siempre se duplica. Para el cuadrado, divide el valor siguiente entre el actual y escribe el cociente como el cuadrado de uno más uno entre ene.",
+    "cotejo",
+    "De una etapa positiva a la siguiente",
+    "2ⁿ⁺¹ ÷ 2ⁿ = *2*",
+    "(n + 1)² ÷ n² = *(1 + 1/n)²*",
+    "Factor de la potencia",
+    "Factor del cuadrado"
+   ],
+   [
+    "Encuentra una cota para todos los pasos",
+    "Si la etapa es al menos cinco, uno entre ene es a lo sumo un quinto. El factor del cuadrado no supera uno coma cuarenta y cuatro. El de la potencia vale dos.",
+    "textoMarcado",
+    "Para toda etapa n ≥ 5",
+    "(1 + 1/n)² ≤ *1,44* < 2",
+    "Ambas cantidades se mantienen positivas."
+   ],
+   [
+    "Defiende el menor inicio posible",
+    "En cinco la potencia ya es mayor y su factor es mayor en cada paso siguiente. El empate en cuatro impide comenzar antes si la ventaja debe ser estricta.",
+    "cotejo",
+    "Dos partes de la demostración",
+    "En 5 se cumple *32 > 25*.",
+    "Desde 5 el factor *2 supera a 1,44*.",
+    "La ventaja empieza",
+    "La ventaja se conserva"
+   ]
+  ],
+  "grade": 11,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 162",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=162"
+   }
+  ]
+ },
+ {
+  "id": "sec1105",
+  "title": "Dos marcas junto al borde de un giro",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "geometría analítica",
+   "ecuación de la circunferencia",
+   "Conadis",
+   "espacio de giro",
+   "radio",
+   "distancia al centro",
+   "disco"
+  ],
+  "zone": "C",
+  "intro": "Observa el dibujo del giro en la guía de Conadis. Usa su diámetro como referencia para construir un disco y clasificar dos puntos de un plano escolar ficticio.",
+  "task": "Un punto R se encuentra 21 cm a la derecha y 72 cm arriba del centro. Para un radio de 75 cm, ¿queda dentro, en el borde o fuera? ¿Qué pasaría si la separación vertical fuera de 73 cm?",
+  "answer": "Con 72 cm, la distancia al cuadrado es 21² + 72² = 441 + 5184 = 5625, igual al cuadrado del radio. El punto está en el borde. Con 73 cm, la suma aumenta a 5770 y queda fuera.",
+  "cover": 2,
+  "frames": [
+   [
+    "Del diámetro al radio",
+    "El esquema de Conadis para el giro de ciento ochenta grados señala un diámetro de un metro y medio. En el modelo usaremos centímetros. El radio mide setenta y cinco.",
+    "giroAccesible",
+    1
+   ],
+   [
+    "Ubica el centro del modelo",
+    "En el plano ficticio de Chiclayo, el centro está en ciento veinte y ciento diez. Calcula desplazamientos desde allí. El radio al cuadrado es cinco mil seiscientos veinticinco.",
+    "textoMarcado",
+    "Interior y borde del disco",
+    "(x − 120)² + (y − 110)² *≤ 5625*",
+    "Las coordenadas se expresan en centímetros."
+   ],
+   [
+    "Comprueba la primera marca",
+    "Para llegar a P, avanzas cuarenta y cinco a la derecha y sesenta hacia arriba. La suma de los cuadrados iguala el cuadrado del radio. La marca está en el borde.",
+    "giroAccesible",
+    2
+   ],
+   [
+    "Prueba la segunda marca",
+    "Q se desplaza sesenta y cincuenta centímetros respecto del centro. Aunque los dos desplazamientos son menores que el radio, la distancia resultante lo supera.",
+    "giroAccesible",
+    3
+   ],
+   [
+    "¿Por qué falla comparar cada eje por separado?",
+    "Limitar por separado el avance horizontal y el vertical dibuja un cuadrado. Cerca de sus esquinas hay puntos que salen del disco. Para el giro interesa la distancia al centro.",
+    "cotejo",
+    "El criterio de pertenencia",
+    "Cada diferencia absoluta *≤ 75*.",
+    "La suma de los cuadrados *≤ 5625*.",
+    "Cuadrado envolvente",
+    "Disco de referencia"
+   ],
+   [
+    "Presenta el alcance del cálculo",
+    "Este ejercicio clasifica puntos de un plano. Para revisar un espacio real hay que considerar el recorrido, los obstáculos y el conjunto de condiciones de accesibilidad.",
+    "textoMarcado",
+    "Descubre las otras ilustraciones de la guía",
+    "Compara los giros de *90° y 180°*.",
+    "Observa qué distancia se indica en cada dibujo."
+   ]
+  ],
+  "grade": 11,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 176",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=176"
+   },
+   {
+    "name": "Conadis · Guía gráfica de fiscalización en materia de accesibilidad, pág. 25",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/6942232/5990061-guia-grafica-de-fiscalizacion-en-materia-de-accesibilidad-del-consejo-nacional-para-la-integracion-de-la-persona-con-discapacidad-conadis.pdf?v=1726496538#page=25"
+   }
+  ]
+ },
+ {
+  "id": "sec1106",
+  "title": "Una cinta que da una vuelta a la canasta",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "desarrollo cilíndrico",
+   "hipotenusa",
+   "distancia mínima",
+   "cestería",
+   "Museo de Artes y Tradiciones Populares",
+   "trayectoria",
+   "maqueta"
+  ],
+  "zone": "C",
+  "intro": "A partir de una canasta ilustrada por el museo de la PUCP, diseña una cinta para una maqueta cilíndrica lisa con contorno de 24 cm y altura de 10 cm.",
+  "task": "Un cilindro tiene 30 cm de contorno y 16 cm de alto. Para dar una vuelta completa desde la base hasta la boca se dejan además 3 cm en total para pegar. ¿Cuántos centímetros se requieren como mínimo?",
+  "answer": "En el desarrollo, la diagonal mide √(30² + 16²) = √1156 = 34 cm. La cinta completa requiere 34 + 3 = 37 cm. Los 3 cm son un margen total, así que se suman una sola vez.",
+  "cover": 2,
+  "frames": [
+   [
+    "Del tejido a un modelo geométrico",
+    "La guía de cestería de la PUCP muestra tiras entrelazadas. Imagina una pared cilíndrica lisa y una cinta que asciende una vuelta entre la base y el borde superior.",
+    "cintaCilindro",
+    1
+   ],
+   [
+    "Piensa en el desarrollo plano",
+    "Al abrir la pared lateral a lo largo de una línea vertical y extenderla sin estirarla, se obtiene un rectángulo. Su ancho equivale al contorno de la base.",
+    "cintaCilindro",
+    2
+   ],
+   [
+    "Fija el inicio y el final",
+    "En el desarrollo, la cinta parte de la esquina inferior izquierda y llega a la superior derecha. El tramo más corto entre las dos es la diagonal.",
+    "cintaCilindro",
+    3
+   ],
+   [
+    "Regresa al cilindro",
+    "Cuando se juntan los dos bordes verticales, los extremos quedan sobre una misma vertical y a distintas alturas. El lado posterior de la cinta se indica con trazos separados.",
+    "cintaCilindro",
+    1
+   ],
+   [
+    "Distingue recorrido y margen",
+    "La diagonal mide veintiséis centímetros. Si el diseño pide dos centímetros adicionales en total para pegar la tira, la longitud de corte será veintiocho.",
+    "cotejo",
+    "Plan de corte del ejercicio",
+    "√(24² + 10²) = *26 cm*",
+    "26 + 2 = *28 cm*",
+    "Recorrido ideal",
+    "Cinta con margen"
+   ],
+   [
+    "Diseña una segunda prueba",
+    "Para dar dos vueltas mientras la altura total sigue en diez, coloca dos desarrollos juntos. ¿Por qué duplicar la primera diagonal también duplicaría una altura que se mantiene?",
+    "textoMarcado",
+    "Dos vueltas sobre la misma maqueta",
+    "√(*48²* + 10²) cm",
+    "El avance horizontal cambia y la altura se mantiene."
+   ]
+  ],
+  "grade": 11,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 176",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=176"
+   },
+   {
+    "name": "Museo de Artes y Tradiciones Populares de la PUCP · Cestería, pág. 15",
+    "url": "https://ira.pucp.edu.pe/wp-content/uploads/2025/10/CUADERNOS-DEL-MUSEO-2-CESTERIA.pdf#page=15"
+   }
+  ]
+ },
+ {
+  "id": "sec1107",
+  "title": "Un mismo informe y dos brechas de asistencia",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "asistencia a educación superior",
+   "quintiles",
+   "INEI",
+   "puntos porcentuales",
+   "cuadro 2.9",
+   "lectura crítica",
+   "estadística educativa"
+  ],
+  "zone": "C",
+  "intro": "Compara dos páginas del informe del INEI sobre indicadores de educación de 2015 a 2025. Conserva la procedencia de cada cálculo y la unidad de la diferencia.",
+  "task": "Una compañera quiere usar 52,3 % del cuadro y 15,4 % del comentario para informar la brecha. ¿Cuánto obtendría y qué problema tendría la cita?",
+  "answer": "Obtendría 36,9 puntos porcentuales. Mezclaría dos versiones. Con los valores impresos del cuadro la diferencia es 36,7 y con los del comentario es 36,6. La cifra combinada no reproduce ninguna de esas dos comparaciones.",
+  "cover": 3,
+  "frames": [
+   [
+    "Define la comparación",
+    "Un quintil representa una quinta parte de la población ordenada según el criterio del informe. Vamos a comparar las tasas de asistencia a educación superior en dos quintiles.",
+    "textoMarcado",
+    "Educación superior   ·   Perú   ·   2025",
+    "Tasa del quintil *V* menos tasa del quintil *I*",
+    "Calcularemos una diferencia en puntos porcentuales."
+   ],
+   [
+    "Empieza con el comentario",
+    "El texto de la página cuarenta y cuatro presenta quince coma cuatro y cincuenta y dos por ciento. Al restar las dos tasas obtenemos treinta y seis coma seis puntos.",
+    "informeEducacion",
+    1
+   ],
+   [
+    "Contrasta la columna del cuadro",
+    "En el cuadro 2.9, la columna de 2025 muestra quince coma seis y cincuenta y dos coma tres por ciento. La diferencia da treinta y seis coma siete.",
+    "informeEducacion",
+    2
+   ],
+   [
+    "Conserva ambas versiones",
+    "Las dos brechas difieren en una décima de punto porcentual. Observa que también cambian los valores de partida. El gráfico representa los porcentajes publicados en cada página.",
+    "informeEducacion",
+    3
+   ],
+   [
+    "Deja una pista para quien lee",
+    "Indica el número de cuadro, el año y las tasas que restaste. Así una persona podrá repetir el cálculo de tu informe sin adivinar qué datos elegiste.",
+    "textoMarcado",
+    "Una cita que se puede comprobar",
+    "INEI, cuadro 2.9, 2025.   *52,3 − 15,6 = 36,7*",
+    "Brecha calculada en puntos porcentuales."
+   ],
+   [
+    "Reconoce qué sigue abierto",
+    "Las dos páginas permiten señalar una discrepancia. Para conocer la causa o elegir una corrección oficial tendrías que consultar la base original o una aclaración del INEI.",
+    "cotejo",
+    "Separa la observación de su explicación",
+    "*Difieren* las cifras impresas.",
+    "¿*Por qué* aparecen dos versiones?",
+    "Dato comprobado",
+    "Pregunta pendiente"
+   ]
+  ],
+  "grade": 11,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 169",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=169"
+   },
+   {
+    "name": "INEI · Indicadores de educación según departamentos, 2015–2025, pág. 44",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10475853/8495341-peru-indicadores-de-educacion-segun-departamentos-2015-2025.pdf#page=44"
+   },
+   {
+    "name": "INEI · Indicadores de educación según departamentos, 2015–2025, pág. 45",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/10475853/8495341-peru-indicadores-de-educacion-segun-departamentos-2015-2025.pdf#page=45"
+   }
+  ]
+ },
+ {
+  "id": "sec1108",
+  "title": "Tres monedas y dos coincidencias",
+  "subjects": [
+   "Matemática"
+  ],
+  "keys": [
+   "independencia de eventos",
+   "espacio muestral",
+   "probabilidad condicional",
+   "monedas",
+   "intersección de sucesos",
+   "conteo"
+  ],
+  "zone": "C",
+  "intro": "Imagina tres lanzamientos independientes de una moneda equilibrada. Comprueba si coincidir en los dos primeros cambia la probabilidad de coincidir en los dos últimos.",
+  "task": "Si sabes que el primer resultado fue distinto del segundo, ¿qué probabilidad hay de que el segundo sea igual al tercero? Escribe las secuencias compatibles.",
+  "answer": "Quedan CSC, CSS, SCC y SCS. En CSS y SCC los dos últimos símbolos coinciden. La probabilidad es 2/4 = 1/2. El orden sí importa, porque cada posición corresponde a un lanzamiento distinto.",
+  "cover": 3,
+  "frames": [
+   [
+    "Enumera en orden",
+    "Usamos C para cara y S para sello. Con tres lanzamientos independientes de una moneda equilibrada, las ocho secuencias tienen la misma probabilidad.",
+    "tresMonedas",
+    1
+   ],
+   [
+    "Define la primera condición",
+    "En el evento A, la primera y la segunda moneda muestran el mismo lado. Hay dos comienzos posibles y en cada uno el tercer lanzamiento permite dos resultados.",
+    "tresMonedas",
+    2
+   ],
+   [
+    "Define la segunda condición",
+    "En el evento B coinciden los dos últimos resultados. Encuentra las cuatro secuencias que terminan en dos caras o en dos sellos.",
+    "tresMonedas",
+    3
+   ],
+   [
+    "¿En qué casos ocurren las dos cosas?",
+    "Para que coincidan los dos primeros y también los dos últimos, los tres deben ser iguales. Solo quedan dos secuencias entre las ocho.",
+    "tresMonedas",
+    4
+   ],
+   [
+    "Compara con el producto",
+    "Cada evento por separado tiene probabilidad un medio. El producto de ambas probabilidades vale un cuarto y coincide con la probabilidad de la intersección.",
+    "cotejo",
+    "Criterio de independencia",
+    "P(A) × P(B) = 1/2 × 1/2 = *1/4*",
+    "P(A y B) = 2/8 = *1/4*",
+    "Producto",
+    "Intersección"
+   ],
+   [
+    "Formula una conclusión condicional",
+    "Si te informan que ocurrió A, quedan cuatro secuencias posibles. En dos de ellas ocurre B. La probabilidad de B sigue siendo un medio. En este modelo son independientes.",
+    "cotejo",
+    "Observa qué cambia al recibir información",
+    "P(B) = 4/8 = *1/2*",
+    "P(B dado A) = 2/4 = *1/2*",
+    "Antes de saber el resultado de A",
+    "Después de confirmar A"
+   ]
+  ],
+  "grade": 11,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 169",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=169"
+   }
+  ]
+ }
+]

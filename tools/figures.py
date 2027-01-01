@@ -73,6 +73,441 @@ class SVG:
  def out(self):return '<svg xmlns="http://www.w3.org/2000/svg" width="720" height="344" viewBox="0 0 720 344">'+''.join(self.it)+'</svg>'
 def sizeoffset(sz):return sz*.33
 def math1(d,fig):
+ if fig.startswith('geo11 '):
+  from geometria_secundaria_cinco import geo11
+  return geo11(fig.split()[1])
+ if fig.startswith('datos11 '):
+  from datos_secundaria_cinco import datos_cinco
+  return datos_cinco(fig.split()[1])
+ if fig.startswith('comunidades10 '):
+  from comunidades_secundaria_cuatro import comunidades10
+  return comunidades10(d)
+ if fig.startswith('autonomia10 '):
+  from autonomia_secundaria_cuatro import autonomia10
+  return autonomia10(fig.split()[1])
+ if fig.startswith('regularidad11 '):
+  from regularidad_secundaria_cinco import regularidad11
+  return regularidad11(fig.split()[1])
+ if fig.startswith('digital10 '):
+  from digital_secundaria_cuatro import digital10
+  return digital10(d)
+ if fig.startswith('cantidad11 '):
+  from cantidad_secundaria_cinco import cantidad11
+  return cantidad11(fig.split()[1])
+ if fig.startswith('oralap10 '):
+  from oral_apoyo_secundaria_cuatro import oralap10
+  return oralap10(fig.split()[1])
+ if fig.startswith('apoyo10 '):
+  from lectura_apoyo_secundaria_cuatro import lectura_apoyo_cuatro
+  return lectura_apoyo_cuatro(fig.split()[1])
+ if fig.startswith('escrituraapoyo10 '):
+  from escritura_apoyo_secundaria_cuatro import apoyo10
+  return apoyo10(fig.split()[1])
+ if fig.startswith('biblia10 '):
+  from biblia_secundaria_cuatro import biblia10
+  return biblia10(fig.split()[1])
+ if fig.startswith('dialogo10 '):
+  from dialogo_secundaria_cuatro import dialogo_cuatro
+  return dialogo_cuatro(fig.split()[1])
+ if fig.startswith('servicio10 '):
+  from servicio_secundaria_cuatro import servicio10
+  return servicio10(fig.split()[1])
+ if fig.startswith('motriz10 '):
+  from motricidad_secundaria_cuatro import motriz10
+  return motriz10(fig.split()[1])
+ if fig.startswith('salud10 '):
+  from salud_secundaria_cuatro import salud_cuatro
+  return salud_cuatro(fig.split()[1])
+ if fig.startswith('equipo10 '):
+  from interaccion_secundaria_cuatro import equipo10
+  return equipo10(fig.split()[1])
+ if fig.startswith('aprecia10 '):
+  from apreciacion_secundaria_cuatro import aprecia10
+  return aprecia10(fig.split()[1])
+ if fig.startswith('visual10 '):
+  from visual_secundaria_cuatro import visual10
+  return visual10(fig.split()[1])
+ if fig.startswith('escena10 '):
+  from escena_secundaria_cuatro import escena_cuatro
+  return escena_cuatro(fig.split()[1])
+ if fig.startswith('oralin10 '):
+  from oral_ingles_secundaria_cuatro import oralin10
+  return oralin10(fig.split()[1])
+ if fig.startswith('leer10 '):
+  from lectura_ingles_secundaria_cuatro import lectura_ingles_cuatro
+  return lectura_ingles_cuatro(fig.split()[1])
+ if fig.startswith('escribe10 '):
+  from escritura_ingles_secundaria_cuatro import escribe10
+  return escribe10(fig.split()[1])
+ if fig.startswith('propuesta10 '):
+  from propuesta_secundaria_cuatro import propuesta10
+  return propuesta10(fig.split()[1])
+ if fig.startswith('tecnica10 '):
+  from tecnica_secundaria_cuatro import tecnica_cuatro
+  return tecnica_cuatro(fig.split()[1])
+ if fig.startswith('indicador10 '):
+  from indicadores_secundaria_cuatro import indicador10
+  return indicador10(fig.split()[1])
+ if fig.startswith('caja10 '):
+  from caja_secundaria_cuatro import caja10
+  return caja10(fig)
+ if fig.startswith('identidad10 '):
+  from identidad_secundaria_cuatro import identidad10
+  return identidad10(fig.split()[1])
+ if fig.startswith('convive10 '):
+  from convivencia_secundaria_cuatro import convivencia_cuatro
+  return convivencia_cuatro(fig.split()[1])
+ if fig.startswith('participa10 '):
+  from participacion_secundaria_cuatro import participa10
+  return participa10(fig.split()[1])
+ if fig.startswith('etica10 '):
+  from etica_secundaria_cuatro import etica10
+  return etica10(fig)
+ if fig.startswith('andes10 '):
+  from andes_secundaria_cuatro import andes10
+  return andes10(fig.split()[1])
+ if fig.startswith('mapa10 '):
+  from geografia_secundaria_cuatro import geografia_cuatro
+  return geografia_cuatro(fig.split()[1])
+ if fig.startswith('eco10 '):
+  from economia_secundaria_cuatro import eco10
+  return eco10(fig.split()[1])
+ if fig.startswith('mundo10 '):
+  from mundo_secundaria_cuatro import mundo10
+  return mundo10(fig)
+ if fig.startswith('indaga10 '):
+  from indagacion_secundaria_cuatro import indagacion_cuatro
+  return indagacion_cuatro(fig.split()[1])
+ if fig.startswith('vida10 '):
+  from vida_secundaria_cuatro import vida10
+  return vida10(fig.split()[1])
+ if fig.startswith('fisica10 '):
+  from fisica_secundaria_cuatro import fisica10
+  return fisica10(fig.split()[1])
+ if fig.startswith('tec10 '):
+  from tecnologia_secundaria_cuatro import tec10
+  return tec10(fig)
+ if fig.startswith('oralidad10 '):
+  from oralidad_secundaria_cuatro import oralidad_cuatro
+  return oralidad_cuatro(fig.split()[1])
+ if fig.startswith('lectura10 '):
+  from lectura_secundaria_cuatro import lectura10
+  return lectura10(fig.split()[1])
+ if fig.startswith('redaccion10 '):
+  from redaccion_secundaria_cuatro import redaccion10
+  return redaccion10(fig.split()[1])
+ if fig.startswith('datos10 '):
+  from datos_secundaria_cuatro import datos10
+  return datos10(fig.split()[1])
+ if fig.startswith('regularidad10 '):
+  from regularidad_secundaria_cuatro import regularidad_cuatro
+  return regularidad_cuatro(fig.split()[1])
+ if fig.startswith('geo10 '):
+  from geometria_secundaria_cuatro import geo10
+  return geo10(fig.split()[1])
+ if fig.startswith('cantidad10 '):
+  from cantidad_secundaria_cuatro import cantidad10
+  return cantidad10(fig)
+ if fig.startswith('digital9 '):
+  from digital_secundaria_tres import digital9
+  return digital9(fig.split()[1])
+ if fig.startswith('comunidad9 '):
+  from comunidades_secundaria_tres import comunidades_tres
+  return comunidades_tres(fig.split()[1])
+ if fig.startswith('autonomia9 '):
+  from autonomia_secundaria_tres import autonomia9
+  return autonomia9(fig.split()[1])
+ if fig.startswith('oralap9 '):
+  from oral_apoyo_secundaria_tres import oralap9
+  return oralap9(fig.split()[1])
+ if fig.startswith('apoyo9 '):
+  from lectura_apoyo_secundaria_tres import lectura_apoyo_tres
+  return lectura_apoyo_tres(fig.split()[1])
+ if fig.startswith('escrituraapoyo9 '):
+  from escritura_apoyo_secundaria_tres import escrituraapoyo9
+  return escrituraapoyo9(fig.split()[1])
+ if fig.startswith('biblia9 '):
+  from biblia_secundaria_tres import biblia9
+  return biblia9(fig.split()[1])
+ if fig.startswith('dialogo9 '):
+  from dialogo_secundaria_tres import dialogo_tres
+  return dialogo_tres(fig.split()[1])
+ if fig.startswith('servicio9 '):
+  from servicio_secundaria_tres import servicio9
+  return servicio9(fig.split()[1])
+ if fig.startswith('motriz9 '):
+  from motricidad_secundaria_tres import motriz9
+  return motriz9(fig.split()[1])
+ if fig.startswith('salud9 '):
+  from salud_secundaria_tres import salud_tres
+  return salud_tres(fig.split()[1])
+ if fig.startswith('interaccion9 '):
+  from interaccion_secundaria_tres import interaccion9
+  return interaccion9(fig.split()[1])
+ if fig.startswith('aprecia9 '):
+  from apreciacion_secundaria_tres import aprecia9
+  return aprecia9(fig.split()[1])
+ if fig.startswith('visual9 '):
+  from visual_secundaria_tres import visual9
+  return visual9(fig.split()[1])
+ if fig.startswith('escena9 '):
+  from escena_secundaria_tres import escena_tres
+  return escena_tres(fig.split()[1])
+ if fig.startswith('oralin9 '):
+  from oral_ingles_secundaria_tres import oralin9
+  return oralin9(fig.split()[1])
+ if fig.startswith('leer9 '):
+  from lectura_ingles_secundaria_tres import lectura_ingles_tres
+  return lectura_ingles_tres(fig.split()[1])
+ if fig.startswith('escribe9 '):
+  from escritura_ingles_secundaria_tres import escribe9
+  return escribe9(fig.split()[1])
+ if fig.startswith('propuesta9 '):
+  from propuesta_secundaria_tres import propuesta9
+  return propuesta9(fig.split()[1])
+ if fig.startswith('tecnica9 '):
+  from tecnica_secundaria_tres import tecnica9
+  return tecnica9(fig.split()[1])
+ if fig.startswith('indicador9 '):
+  from indicadores_secundaria_tres import indicador9
+  return indicador9(fig.split()[1])
+ if fig.startswith('caja9 '):
+  from caja_secundaria_tres import caja9
+  return caja9(fig)
+ if fig.startswith('identidad9 '):
+  from identidad_secundaria_tres import identidad9
+  return identidad9(fig.split()[1])
+ if fig.startswith('convive9 '):
+  from convivencia_secundaria_tres import convivencia_tres
+  return convivencia_tres(fig.split()[1])
+ if fig.startswith('participa9 '):
+  from participacion_secundaria_tres import participa9
+  return participa9(fig.split()[1])
+ if fig.startswith('etica9 '):
+  from etica_secundaria_tres import etica9
+  return etica9(fig)
+ if fig.startswith('mundo9 '):
+  from mundo_secundaria_tres import mundo9
+  return mundo9(fig)
+ if fig.startswith('eco9 '):
+  from economia_secundaria_tres import eco9
+  return eco9(fig.split()[1])
+ if fig.startswith('mapa9 '):
+  from geografia_secundaria_tres import geografia_tres
+  return geografia_tres(fig.split()[1])
+ if fig.startswith('andes9 '):
+  from andes_secundaria_tres import andes9
+  return andes9(fig.split()[1])
+ if fig.startswith('tec9 '):
+  from tecnologia_secundaria_tres import tec9
+  return tec9(fig)
+ if fig.startswith('indagacion9 '):
+  from indagacion_secundaria_tres import indagacion_tres
+  return indagacion_tres(fig.split()[1])
+ if fig.startswith('fisica9 '):
+  from fisica_secundaria_tres import fisica9
+  return fisica9(fig.split()[1])
+ if fig.startswith('vida9 '):
+  from vida_secundaria_tres import vida9
+  return vida9(fig.split()[1])
+ if fig.startswith('lectura9 '):
+  from lectura_secundaria_tres import lectura9
+  return lectura9(fig.split()[1])
+ if fig.startswith('oralidad9 '):
+  from oralidad_secundaria_tres import oralidad_tres
+  return oralidad_tres(fig.split()[1])
+ if fig.startswith('redaccion9 '):
+  from redaccion_secundaria_tres import redaccion9
+  return redaccion9(fig.split()[1])
+ if fig.startswith('datos9 '):
+  from datos_secundaria_tres import datos9
+  return datos9(fig.split()[1])
+ if fig.startswith('regularidad9 '):
+  from regularidad_secundaria_tres import regularidad_tres
+  return regularidad_tres(fig.split()[1])
+ if fig.startswith('geometria9 '):
+  from geometria_secundaria_tres import geometria9
+  return geometria9(fig.split()[1])
+ if fig.startswith('cantidad9 '):
+  from cantidad_secundaria_tres import cantidad9
+  return cantidad9(fig)
+ if fig.startswith('digital8 '):
+  from digital_secundaria_dos import digital8
+  return digital8(fig.split()[1])
+ if fig.startswith('comunidades8 '):
+  from comunidades_secundaria_dos import comunidades_dos
+  return comunidades_dos(fig.split()[1])
+ if fig.startswith('autonomia8 '):
+  from autonomia_secundaria_dos import autonomia8
+  return autonomia8(fig.split()[1])
+ if fig.startswith('oralapoyo8 '):
+  from oral_apoyo_secundaria_dos import oralapoyo8
+  return oralapoyo8(fig.split()[1])
+ if fig.startswith('apoyo8 '):
+  from lectura_apoyo_secundaria_dos import lectura_apoyo_dos
+  return lectura_apoyo_dos(fig.split()[1])
+ if fig.startswith('escrituraapoyo8 '):
+  from escritura_apoyo_secundaria_dos import apoyo8
+  return apoyo8(fig.split()[1])
+ if fig.startswith('biblia8 '):
+  from biblia_secundaria_dos import biblia8
+  return biblia8(fig.split()[1])
+ if fig.startswith('dialogo8 '):
+  from dialogo_secundaria_dos import dialogo_dos
+  return dialogo_dos(fig.split()[1])
+ if fig.startswith('servicio8 '):
+  from servicio_secundaria_dos import servicio8
+  return servicio8(fig.split()[1])
+ if fig.startswith('motriz8 '):
+  from motricidad_secundaria_dos import motriz8
+  return motriz8(fig.split()[1])
+ if fig.startswith('salud8 '):
+  from salud_secundaria_dos import salud_dos
+  return salud_dos(fig.split()[1])
+ if fig.startswith('interaccion8 '):
+  from interaccion_secundaria_dos import interaccion8
+  return interaccion8(fig.split()[1])
+ if fig.startswith('aprecia8 '):
+  from apreciacion_secundaria_dos import aprecia8
+  return aprecia8(fig.split()[1])
+ if fig.startswith('visual8 '):
+  from visual_secundaria_dos import visual8
+  return visual8(fig.split()[1])
+ if fig.startswith('escena8 '):
+  from escena_secundaria_dos import escena_dos
+  return escena_dos(fig.split()[1])
+ if fig.startswith('oralin8 '):
+  from oral_ingles_secundaria_dos import oralin8
+  return oralin8(fig.split()[1])
+ if fig.startswith('leer8 '):
+  from lectura_ingles_secundaria_dos import lectura_ingles_dos
+  return lectura_ingles_dos(fig.split()[1])
+ if fig.startswith('escribe8 '):
+  from escritura_ingles_secundaria_dos import escribe8
+  return escribe8(fig.split()[1])
+ if fig.startswith('caja8 '):
+  from caja_secundaria_dos import caja8
+  return caja8(fig)
+ if fig.startswith('propuesta8 '):
+  from propuesta_secundaria_dos import propuesta8
+  return propuesta8(fig.split()[1])
+ if fig.startswith('tecnica8 '):
+  from tecnica_secundaria_dos import tecnica_dos
+  return tecnica_dos(fig.split()[1])
+ if fig.startswith('indicador8 '):
+  from indicadores_secundaria_dos import indicador8
+  return indicador8(fig.split()[1])
+ if fig.startswith('identidad8 '):
+  from identidad_secundaria_dos import identidad8
+  return identidad8(fig.split()[1])
+ if fig.startswith('convive8 '):
+  from convivencia_secundaria_dos import convivencia_dos
+  return convivencia_dos(fig.split()[1])
+ if fig.startswith('participa8 '):
+  from participacion_secundaria_dos import participa8
+  return participa8(fig.split()[1])
+ if fig.startswith('etica8 '):
+  from etica_secundaria_dos import etica8
+  return etica8(fig)
+ if fig.startswith('andes8 '):
+  from andes_secundaria_dos import andes8
+  return andes8(fig.split()[1])
+ if fig.startswith('mapa8 '):
+  from geografia_secundaria_dos import geografia_dos
+  return geografia_dos(fig.split()[1])
+ if fig.startswith('eco8 '):
+  from economia_secundaria_dos import eco8
+  return eco8(fig.split()[1])
+ if fig.startswith('mundo8 '):
+  from mundo_secundaria_dos import mundo8
+  return mundo8(fig)
+ if fig.startswith('vida8 '):
+  from vida_secundaria_dos import vida8
+  return vida8(fig.split()[1])
+ if fig.startswith('indaga8 '):
+  from indagacion_secundaria_dos import indaga_dos
+  return indaga_dos(fig.split()[1])
+ if fig.startswith('fisica8 '):
+  from fisica_secundaria_dos import fisica8
+  return fisica8(fig.split()[1])
+ if fig.startswith('tec8 '):
+  from tecnologia_secundaria_dos import tec8
+  return tec8(fig)
+ if fig.startswith('lectura8 '):
+  from lectura_secundaria_dos import lectura8
+  return lectura8(fig.split()[1])
+ if fig.startswith('redaccion8 '):
+  from redaccion_secundaria_dos import redaccion8
+  return redaccion8(fig.split()[1])
+ if fig.startswith('oralidad8 '):
+  from oralidad_secundaria_dos import oralidad_dos
+  return oralidad_dos(fig.split()[1])
+ if fig.startswith('datos8 '):
+  from datos_secundaria_dos import datos8
+  return datos8(fig.split()[1])
+ if fig.startswith('regularidad8 '):
+  from regularidad_secundaria_dos import regularidad_dos
+  return regularidad_dos(fig.split()[1])
+ if fig.startswith('geometria8 '):
+  from geometria_secundaria_dos import geometria8
+  return geometria8(fig.split()[1])
+ if fig.startswith('cantidad8 '):
+  from cantidad_secundaria_dos import cantidad8
+  return cantidad8(fig)
+ if fig.startswith('digital7 '):
+  from digital_secundaria_uno import digital7
+  return digital7(fig.split()[1])
+ if fig.startswith('ciudadania7 '):
+  from ciudadania_digital_secundaria_uno import ciudadania_digital_uno
+  return ciudadania_digital_uno(fig.split()[1])
+ if fig.startswith('autonomia7 '):
+  from autonomia_secundaria_uno import autonomia7
+  return autonomia7(fig.split()[1])
+ if fig.startswith('oralcs7 '):
+  from oral_castellano_secundaria_uno import oralcs7
+  return oralcs7(fig.split()[1])
+ if fig.startswith('lecturacs7 '):
+  from lectura_castellano_secundaria_uno import lectura_castellano_uno
+  return lectura_castellano_uno(fig.split()[1])
+ if fig.startswith('escribir7 '):
+  from escritura_castellano_secundaria_uno import escribir7
+  return escribir7(fig.split()[1])
+ if fig.startswith('relatos7 '):
+  from relatos_secundaria_uno import relatos7
+  return relatos7(fig.split()[1])
+ if fig.startswith('dialogo7 '):
+  from dialogo_secundaria_uno import dialogo_uno
+  return dialogo_uno(fig.split()[1])
+ if fig.startswith('proyecto7 '):
+  from proyecto_vida_secundaria_uno import proyecto7
+  return proyecto7(fig.split()[1])
+ if fig.startswith('motricidad7 '):
+  from motricidad_secundaria_uno import motricidad7
+  return motricidad7(fig.split()[1])
+ if fig.startswith('salud7 '):
+  from salud_secundaria_uno import salud_uno
+  return salud_uno(fig.split()[1])
+ if fig.startswith('interaccion7 '):
+  from interaccion_secundaria_uno import interaccion7
+  return interaccion7(fig.split()[1])
+ if fig.startswith('mirada7 '):
+  from apreciacion_secundaria_uno import mirada7
+  return mirada7(fig.split()[1])
+ if fig.startswith('escena7 '):
+  from escena_secundaria_uno import escena_uno
+  return escena_uno(fig.split()[1])
+ if fig.startswith('creacion7 '):
+  from creacion_secundaria_uno import creacion7
+  return creacion7(fig.split()[1])
+ if fig.startswith('oral7 '):
+  from oral_ingles_secundaria_uno import oral7
+  return oral7(fig.split()[1])
+ if fig.startswith('leer7 '):
+  from lectura_ingles_secundaria_uno import lectura_ingles_uno
+  return lectura_ingles_uno(fig.split()[1])
+ if fig.startswith('escriturain7 '):
+  from escritura_ingles_secundaria_uno import escriturain7
+  return escriturain7(fig.split()[1])
  if fig.startswith('indicador7 '):
   from indicadores_secundaria_uno import ind7
   return ind7(fig.split()[1])
@@ -741,6 +1176,9 @@ def math1(d,fig):
  return s.out()
 spec={'jm02002':'base 46','jm02003':'base 21','jm02004':'line 35 41 38 40','jm02005':'order 15 41 2','jm02006':'column 45 31 suma','jm02007':'column 28 63 suma','jm02008':'column 81 69 resta','jm02009':'segment 39 13','jm02010':'run 17 9 3','jm02014':'pago 5 6 20','c0101':'fruit 4 3','c0102':'birds','c0103':'pattern','c0104':'shapes','c0105':'star 4 2 Mango Papaya'}
 def schoolart(d):
+ if d.get('graficoSuperior'):
+  from figuras_superior import academico
+  return academico(d['graficoSuperior'])
  fig=d.get('fig',spec.get(d['id']))
  if fig:
   raw=math1(d,fig)

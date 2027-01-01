@@ -1,6 +1,6 @@
 // La coma decimal y el espacio de millares siguen la escritura escolar peruana.
 // Comparamos por productos cruzados para conservar incluso las fracciones periódicas.
-function mismoNumero(entrada,esperado){
+function mismoNumero(entrada,esperado,conPotencias=false){
  function parte(texto){
    let valor=texto.trim();
    const signo=valor.startsWith('-')?-1:1;
@@ -12,6 +12,18 @@ function mismoNumero(entrada,esperado){
  function leer(valor){
    const texto=String(valor).trim().replace(/[−–]/g,'-').replace(/⁄/g,'/');
    if(!texto||texto.length>180)return null;
+   if(conPotencias&&!texto.includes('/')){
+     // Solo se lee un número y su potencia de diez. No se ejecutan expresiones.
+     const larga=texto.replace(/^([+-])10(?=\s*\^|[⁺⁻⁰¹²³⁴⁵⁶⁷⁸⁹])/,(_,signo)=>signo+'1×10').match(/^(?:(.+?)\s*[xX×·*]\s*)?10(?:\s*\^\s*([+-]?\d{1,3})|([⁺⁻]?[⁰¹²³⁴⁵⁶⁷⁸⁹]{1,3}))$/);
+     const corta=texto.match(/^(.+?)[eE]([+-]?\d{1,3})$/);
+     const escrita=larga||corta;
+     if(escrita){
+       const factor=parte(escrita[1]===undefined?'1':escrita[1]);
+       if(!factor)return null;
+       const potencia=Number(escrita[2]||escrita[3].normalize('NFKC').replace('−','-'));
+       return {arriba:factor.cifras,abajo:'1',ceros:potencia-factor.decimales,signo:factor.signo};
+     }
+   }
    const trozos=texto.split('/');
    if(trozos.length>2)return null;
    const a=parte(trozos[0]),b=parte(trozos.length===2?trozos[1]:'1');
@@ -35,10 +47,13 @@ function mismoNumero(entrada,esperado){
  return producto(a.arriba,b.abajo)+'0'.repeat(Math.max(0,diferencia))===producto(b.arriba,a.abajo)+'0'.repeat(Math.max(0,-diferencia));
 }
 
+function permitePotencias(q){
+ return q.zone==='U'||q.zone==='A'||(q.zone==='C'&&q.grade>=9&&['Matemática','Ciencia y Tecnología'].includes(q.subject));
+}
 function coincideRespuesta(q,valorActual){
  if(valorActual===null||valorActual===undefined||String(valorActual).trim()==='')return false;
  if(q.type==='choice')return Number(valorActual)===q.correct;
- if(q.type==='number')return q.answers.some(v=>mismoNumero(valorActual,v));
+ if(q.type==='number')return q.answers.some(v=>mismoNumero(valorActual,v,permitePotencias(q)));
  const f=q.strict?s=>String(s).normalize('NFC').trim().replace(/\s+/g,' '):s=>fraseNormalizada(s).replace(/^[¡¿"“«]+|[,.!?”"»]+$/g,'').trim();
  return q.answers.some(v=>f(valorActual)===f(v));
 }
@@ -86,7 +101,7 @@ function vistaPractica(){
  ${enlaceRepaso(z,z==='C'?S.grade:0)}
  ${filaConEnlace('Reto de cinco preguntas','Una selección breve para tu nivel','zap',()=>iniciarRetoDiario(z,S.grade))}
  ${filaConEnlace('Repasar mis errores',porResolver.length?contar(porResolver.length,'pregunta pendiente','preguntas pendientes'):'Aquí aparecerán los temas que necesiten refuerzo','rotate-ccw',()=>porResolver.length?iniciarPrueba(porResolver.slice(0,30),'Repaso personal',z,'learn',0):mostrar('mistakes',{zone:z,grade:z==='C'?S.grade:0}))}
- ${z==='A'?filaConEnlace('Banco de preguntas',contar(D.bank.length,'pregunta')+' con resolución','book-open-text',()=>mostrar('bank',{zone:'A'}))+filaConEnlace('Exámenes y claves oficiales','Abrir recursos en línea','file-text',()=>mostrar('exams',{zone:'A'})):''}
+ ${z==='A'?accesoTextosAdmision()+filaConEnlace('Banco de preguntas',contar(D.bank.length,'pregunta')+' con resolución','book-open-text',()=>mostrar('bank',{zone:'A'}))+filaConEnlace('Exámenes y claves oficiales','Abrir recursos en línea','file-text',()=>mostrar('exams',{zone:'A'})):''}
  ${z==='C'?filaConEnlace('Taller de matemática','Escribe resultados y comprueba cada paso','calculator',()=>configurarPrueba('C',{subject:'Matemática',format:'number'})):''}
  ${filaConEnlace('Mis pruebas','Consulta resultados y explicaciones','history',()=>mostrar('history'))}</div>
  ${porResolver.length?encabezado('Te sugerimos repasar')+consejoRepaso(preguntas.get(porResolver[0])):''}

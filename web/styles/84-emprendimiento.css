@@ -1,0 +1,51 @@
+.merc{font-variant-numeric:tabular-nums}
+.merc .block-score,.merc-fila{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:3px 8px;line-height:1.38}
+.merc-prod.seg{margin-top:9px;background:none;padding:0;gap:6px}
+.merc-prod.seg button{border:1px solid var(--mid);padding:6px 3px;font-size:.87rem}
+.merc-prod.seg button.picked{background:var(--soft);color:var(--accent);border-color:var(--accent)}
+.merc-tarjeta{background:linear-gradient(118deg,#163e48,#065d54);border-radius:22px;padding:16px 18px;color:#fff;margin:14px 0 0}
+.merc-tarjeta[data-saldo="-1"]{background:linear-gradient(118deg,#273455,#494073)}
+.merc-alto{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.merc-alto span,.merc-totales{color:#f2fbff;font-size:.84rem;font-weight:550}
+.merc-alto h1{color:inherit;font-size:1.09rem;font-weight:700;line-height:1.3;margin:3px 0}
+.merc-alto strong{font:800 1.77rem/1.21 var(--headline);letter-spacing:-.025em;color:#b7ffe6}
+.merc-tarjeta[data-saldo="-1"] strong{color:#ffdb97}
+.merc-dibujo{width:33%;max-width:129px;flex:none;align-self:center;background:#fff2;border-radius:50%}
+.merc-totales,.merc-datos{border-top:1px solid #fff5;margin:14px 0 0;padding-top:11px}
+.merc-totales{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;line-height:1.4}
+.merc-totales b{display:block;color:#fff;font-size:1.08rem}
+.merc-meta{padding:15px 2px;font-size:.85rem}
+.merc-meta b,.merc-mandos b,.merc-cuenta strong,.merc-tabla caption{color:var(--accent)}
+.merc-barra{position:relative;height:11px;border-radius:7px;background:var(--mid);margin:9px 3px 10px}
+.merc-barra i{display:block;background:var(--accent);border-radius:7px;height:100%}
+.merc-barra u{position:absolute;top:-4px;height:19px;margin-left:-2px;width:4px;border-radius:3px;background:var(--ink);box-shadow:0 0 0 2px var(--panel)}
+.merc-meta p{color:var(--muted);margin:0;line-height:1.42;font-size:.94rem}
+.merc-mandos{background:var(--shade);padding:15px 16px 6px;border-radius:18px}
+.merc-mandos label{font-size:.94rem;font-weight:600}
+.merc-mandos input[type=range]{display:block;box-sizing:border-box;width:100%;height:44px;cursor:pointer;accent-color:var(--accent);margin:0 0 6px;padding:0}
+.merc-acciones{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.merc-acciones .solid{flex:1 1 130px}
+.merc-acciones .ghost{border-radius:15px;min-height:46px;border:1px solid var(--mid);padding:8px 15px;font-weight:700}
+.merc-tabla{width:100%;table-layout:fixed;font-size:.89rem;border-collapse:collapse;overflow-wrap:anywhere}
+.merc-tabla th,.merc-tabla td{padding:7px 4px;border-bottom:1px solid var(--line);text-align:right;vertical-align:middle}
+.merc-tabla th:first-child{text-align:left}
+.merc-tabla tr:last-child{font-weight:800;background:var(--soft)}
+.merc-tabla caption{font-size:1.02rem;font-weight:700;text-align:left;padding:8px 0}
+.merc-observacion{font-size:.93rem;line-height:1.48}
+.merc-cuenta{padding:0 0 0 24px}
+.merc-cuenta li{margin:14px 0;font-size:.96rem;line-height:1.54}
+.merc-cuenta b,.merc-cuenta strong{display:block;margin:3px 0}
+.merc .details+.solid{margin-top:16px}
+.merc-datos{font-size:.92rem;display:grid;gap:7px}
+.merc-datos dd{font-weight:750;margin:0;color:#c2ffe7}
+.merc-pregunta{font-size:1.09rem;font-weight:650;line-height:1.46}
+#merc-respuesta{margin:7px 0 15px;width:100%;border:1.5px solid var(--mid);border-radius:14px;padding:12px 14px;background:var(--panel);font-size:1.16rem;color:var(--ink)}
+#merc-respuesta:focus{outline:2px solid var(--accent)}
+@media(max-width:360px){
+ .merc-prod.seg button{font-size:.78rem}
+ .merc-tarjeta{padding:13px}
+ .merc-alto strong{font-size:1.46rem}
+ .merc-totales b{font-size:1rem}
+ .merc-mandos{padding:13px 12px 4px}
+ .merc-tabla{font-size:.77rem}
+}

@@ -17,7 +17,8 @@ for item in d:
   book=item.get('booklet','bed/primaria.pdf')
   limit=vols[book]['pages']
   if item.get('hojas'):assert all(1<=n<=limit for n in item['hojas']) and 'front'not in item and 'back'not in item
-  if 'front' in item:assert item['front']%2==(1 if book in ('bed/primaria.pdf','estante/mapam.pdf') else 0) and item['back']==item['front']+1<=limit
+  if item.get('rotulos'):assert len(item['rotulos'])==len(item['hojas']) and all(item['rotulos'])
+  if 'front' in item:assert item['front']%2==(1 if book in ('bed/primaria.pdf','estante/mapam.pdf','estante/nove17.pdf','estante/indplan.pdf') else 0) and item['back']==item['front']+1<=limit
   else:assert 'back' not in item and 1<=item['page']<=limit
 errors=[]
 page.on('pageerror',lambda e:errors.append(str(e)))
@@ -43,7 +44,28 @@ try:
   assert page.get_by_text(rotulo,exact=True).count()==1,rotulo
  assert page.get_by_text('Abrir reverso').count()==0
  screenshot('recorte-pucp')
- button('Volver');button('Origami');buttonpart('Una lúcuma de papel')
+ button('Volver');buttonpart('La consulta previa en cinco preguntas')
+ assert page.get_by_text('Abrir frente',exact=True).count()==1
+ assert page.get_by_text('Abrir reverso',exact=True).count()==1
+ assert 'cuatro solapas' in page.locator('body').inner_text()
+ assert 'Tarjeta del museo' not in page.locator('body').inner_text()
+ screenshot('desplegable-consulta')
+ button('Volver');buttonpart('Una cuenca de arriba abajo')
+ assert 'Abrir la ficha · pág. 17' in page.locator('body').inner_text()
+ assert page.get_by_text('Abrir reverso').count()==0
+ button('Volver');button('Dos caras');page.locator('.search-input').fill('Indeci');buttonpart('La seguridad empieza en casa')
+ cuerpo=page.locator('body').inner_text()
+ assert 'Abrir frente' in cuerpo and 'Abrir reverso' in cuerpo
+ assert 'Tablero familiar' in cuerpo and 'Tarjeta del museo' not in cuerpo
+ screenshot('tablero-indeci')
+ button('Volver');page.locator('.search-input').fill('');button('Para colorear');page.locator('.search-input').fill('una tarde junto');buttonpart('Una tarde junto al río')
+ cuerpo=page.locator('body').inner_text()
+ assert all(t in cuerpo for t in ('El juego · pág. 2','La pelota · pág. 3','Junto al río · pág. 4','las páginas 2 a 4'))
+ assert 'Abrir reverso' not in cuerpo
+ screenshot('cuida-comunidad')
+ button('Volver');page.locator('.search-input').fill('');button('Ambiente');page.locator('.search-input').fill('Renzo');buttonpart('Renzo y las pasturas de Cajamarca')
+ assert 'Abrir la ficha · pág. 8' in page.locator('body').inner_text()
+ button('Volver');page.locator('.search-input').fill('');button('Origami');buttonpart('Una lúcuma de papel')
  assert page.get_by_text('Abrir la ficha · pág. 19',exact=True).count()==1
  assert page.get_by_text('Abrir la ficha · pág. 20',exact=True).count()==1
  assert page.get_by_text('Abrir reverso').count()==0

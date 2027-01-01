@@ -14,7 +14,7 @@ def words(lesson):
  return ' '.join(dict.fromkeys(k for k in words if len(k)>2 or any(c.isdigit() for c in k)))
 def write_packs(data,out):
  folder=out/'packs';folder.mkdir(exist_ok=True)
- keep={'photos':'id title author intro area image location keys','videos':'id title zone grade subjects keys intro duration poster path','school':'id grade subject title unit plus','college':'id grade subject title unit','bank':'id subject topic q level','readings':'id title intro author url subjects grade area zone genero orientacion palabras partesLibro','shelf':'id title zone type org date subjects group ref size pages url grades pdf'}
+ keep={'photos':'id title author intro area image location keys','videos':'id title zone grade subjects keys intro duration poster path lessons','school':'id grade subject title unit plus','college':'id grade subject title unit','bank':'id subject topic q level','readings':'id title intro author url subjects grade area zone genero orientacion palabras partesLibro pruebaLiteraria','shelf':'id title zone type org date subjects group ref size pages url grades pdf'}
  inventory=[];search=[];keys={};index=defaultdict(dict)
  def put(obj):
   rel='packs/p%04d.json'%len(inventory)
@@ -29,13 +29,19 @@ def write_packs(data,out):
   collection=data[kind];fields=set(keep[kind].split())
   strips=set();parts=defaultdict(list)
   for d in collection:
+   if kind=='readings':
+    # Los títulos de los capítulos se consultan sin abrir el contenido del libro.
+    indice_obra=' '.join(dict.fromkeys(n for _,n in d['indiceLibro'] if n))
+    index['lecturas'][d['id']]=norm(' '.join((d['intro'],d['genero'],indice_obra)))
    if lessons:
     index[d['grade']][d['id']]=words(d)
     d['_tests']=[e.get('type','choice') for e in [d['quiz']]+d.get('extras',[])]
     fields.add('_tests')
-   parts[(d.get('grade'),d.get('subject'))].append(d)
+   grupo=d['id'] if kind=='shelf' and d.get('composicion') else d.get('subject')
+   parts[(d.get('grade'),grupo)].append(d)
   for g,rows in parts.items():
-   stride=25 if lessons else (1 if kind=='readings' else 90)
+   # La tabla del INS viaja sola para no cargar 2228 filas al abrir otros PDF.
+   stride=25 if lessons else (1 if kind=='readings' or rows[0].get('composicion') else 90)
    for i in range(0,len(rows),stride):
     piece=rows[i:i+stride]
     record={}

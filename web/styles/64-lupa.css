@@ -20,3 +20,10 @@
 .atlas-compare .lens-toolbar .reset-lens{font-size:.82rem}
 @media(min-width:650px){.atlas-duo{grid-template-columns:repeat(2,minmax(0,1fr))}.small-view .lens-window{height:43vh}.atlas-compare.inner{max-width:1120px}}
 @media(max-height:440px){.lens-window{height:52vh}.lens-dialog .sheet-head{min-height:42px}.lens-dialog{padding-bottom:4px}}
+.comparar-tema{display:block;overflow:hidden;width:100%;margin:1.1rem 0 1.25rem;padding:0;border:1px solid var(--line);border-radius:17px;background:var(--panel);color:var(--accent);text-align:start}
+.muestras-tema{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;background:var(--panel)}
+.muestras-tema>span{display:flex;justify-content:center;background:var(--shade)}
+.muestras-tema img{display:block;width:100%;height:clamp(118px,39vw,194px);object-fit:contain}
+.invita-comparar{display:flex;align-items:center;gap:10px;padding:13px 14px;background:var(--soft);font-size:.95rem;line-height:1.25}
+.invita-comparar b{flex:1;min-width:0}
+.invita-comparar svg{flex-shrink:0}

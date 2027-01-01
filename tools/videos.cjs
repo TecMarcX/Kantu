@@ -33,7 +33,45 @@ function arrow(x1,y1,x2,y2,c=b,w=6){
  let a=Math.atan2(y2-y1,x2-x1);
  for(let m of [-1,1]){ctx.beginPath();ctx.moveTo(x2,y2);ctx.lineTo(x2-15*Math.cos(a+m*.7),y2-15*Math.sin(a+m*.7));ctx.stroke()}
 }
+const animarSecundaria=require('./videos_secundaria.cjs')({ctx,recta:arrow,bloque:box,circulo:circle,rotulo:text,luz:clamp,entrada:ease,tinta:ink,verde:m,azul:b,rojo:r,ocre:g,violeta:p,blanco:white});
+const animarMovimiento=require('./videos_movimiento.cjs')({ctx,recta:arrow,bloque:box,circulo:circle,rotulo:text,luz:clamp,entrada:ease,tinta:ink,verde:m,azul:b,rojo:r,ocre:g,violeta:p,blanco:white});
+const animarRondas=require('./videos_rondas.cjs')({ctx,recta:arrow,bloque:box,circulo:circle,rotulo:text,luz:clamp,entrada:ease,tinta:ink,verde:m,azul:b,rojo:r,ocre:g,violeta:p,blanco:white});
+const animarTablas=require('./videos_tablas.cjs')({ctx,recta:arrow,bloque:box,circulo:circle,rotulo:text,luz:clamp,entrada:ease,tinta:ink,verde:m,azul:b,rojo:r,ocre:g,violeta:p,blanco:white});
+const animarFeria=require('./videos_feria.cjs')({ctx,recta:arrow,bloque:box,circulo:circle,rotulo:text,luz:clamp,entrada:ease,tinta:ink,verde:m,azul:b,rojo:r,ocre:g,violeta:p,blanco:white});
+const animarArteVisual=require('./videos_arte.cjs')({ctx,recta:arrow,bloque:box,circulo:circle,rotulo:text,luz:clamp,entrada:ease,tinta:ink,verde:m,azul:b,rojo:r,ocre:g,violeta:p,blanco:white});
+const animarLectura=require('./videos_lectura.cjs')({ctx,recta:arrow,bloque:box,circulo:circle,rotulo:text,luz:clamp,entrada:ease,tinta:ink,verde:m,azul:b,rojo:r,ocre:g,violeta:p,blanco:white});
+const animarMatematicaTres=require('./videos_matematica_tres.cjs')({ctx,recta:arrow,bloque:box,circulo:circle,rotulo:text,luz:clamp,entrada:ease,tinta:ink,verde:m,azul:b,rojo:r,ocre:g,violeta:p,blanco:white});
+const animarModelos=require('./videos_modelos.cjs')({ctx,recta:arrow,bloque:box,circulo:circle,rotulo:text,luz:clamp,entrada:ease,tinta:ink,verde:m,azul:b,rojo:r,ocre:g,violeta:p,blanco:white});
+const animarExperimentos=require('./videos_experimentos.cjs')({ctx,recta:arrow,bloque:box,circulo:circle,rotulo:text,luz:clamp,entrada:ease,tinta:ink,verde:m,azul:b,rojo:r,ocre:g,violeta:p,blanco:white});
+const animarCienciaTres=require('./videos_ciencia_tres.cjs')({ctx,recta:arrow,bloque:box,circulo:circle,rotulo:text,luz:clamp,entrada:ease,tinta:ink,verde:m,azul:b,rojo:r,ocre:g,violeta:p,blanco:white});
+const animarMatematicaCuatro=require('./videos_matematica_cuatro.cjs')({ctx,recta:arrow,bloque:box,circulo:circle,rotulo:text,luz:clamp,entrada:ease,tinta:ink,verde:m,azul:b,rojo:r,ocre:g,violeta:p,blanco:white});
+const animarCienciaCuatro=require('./videos_ciencia_cuatro.cjs')({ctx,recta:arrow,bloque:box,circulo:circle,rotulo:text,luz:clamp,entrada:ease,tinta:ink,verde:m,azul:b,rojo:r,ocre:g,violeta:p,blanco:white});
+const animarVariosCuatro=require('./videos_varios_cuatro.cjs')({ctx,recta:arrow,bloque:box,circulo:circle,rotulo:text,luz:clamp,entrada:ease,tinta:ink,verde:m,azul:b,rojo:r,ocre:g,violeta:p,blanco:white});
+const animarMatematicaCinco=require('./videos_matematica_cinco.cjs')({ctx,recta:arrow,bloque:box,circulo:circle,rotulo:text,luz:clamp,entrada:ease,tinta:ink,verde:m,azul:b,rojo:r,ocre:g,violeta:p,blanco:white});
+const animarHistoria=require('./videos_historia.cjs')({ctx,recta:arrow,bloque:box,circulo:circle,rotulo:text,luz:clamp,entrada:ease,tinta:ink,verde:m,azul:b,rojo:r,ocre:g,violeta:p,blanco:white});
+const obrasDeArchivo=new Map(JSON.parse(fs.readFileSync('content/peru/atlas.json','utf8')).map(item=>[item.id,item]));
+function rutaDeArchivo(id){
+ const obra=obrasDeArchivo.get(id);
+ if(!obra||obra.license!=='Public domain'||!/^atlas\/p[0-9]+\.(jpg|png)$/.test(obra.image))throw new Error('Se requiere una obra de dominio público del atlas '+id);
+ return 'out/assets/'+obra.image;
+}
 function digits(args,sec){
+ if(animarMatematicaCinco(args[0],args.slice(1),sec))return;
+ if(animarVariosCuatro(args[0],args.slice(1),sec))return;
+ if(animarCienciaCuatro(args[0],args.slice(1),sec))return;
+ if(animarMatematicaCuatro(args[0],args.slice(1),sec))return;
+ if(animarMovimiento(args[0],args.slice(1),sec))return;
+ if(animarRondas(args[0],args.slice(1),sec))return;
+ if(animarTablas(args[0],args.slice(1),sec))return;
+ if(animarFeria(args[0],args.slice(1),sec))return;
+ if(animarArteVisual(args[0],args.slice(1),sec))return;
+ if(animarLectura(args[0],args.slice(1),sec))return;
+ if(animarMatematicaTres(args[0],args.slice(1),sec))return;
+ if(animarModelos(args[0],args.slice(1),sec))return;
+ if(animarHistoria(args[0],args.slice(1),sec,images))return;
+ if(animarExperimentos(args[0],args.slice(1),sec))return;
+ if(animarCienciaTres(args[0],args.slice(1),sec))return;
+ if(animarSecundaria(args[0],args.slice(1),sec))return;
  let [t,n,k]=args;const start=150;
  if(t==='clock'){
   const min=n+(k-n)*(.5-.5*Math.cos(Math.PI*clamp((sec-.8)/4)));
@@ -488,6 +526,23 @@ const anteriores=new Map((fs.existsSync('content/peru/videos.json')?JSON.parse(f
 function huellaVideo(meta){
  const firma=require('crypto').createHash('sha256');
  firma.update(JSON.stringify([meta.title,meta.intro,meta.frames,meta.cover,FPS,seconds]));
+ if(meta.id.startsWith('sec'))firma.update(fs.readFileSync('tools/videos_secundaria.cjs'));
+ if(meta.frames.some(f=>['codo','pase'].includes(f[2])))firma.update(fs.readFileSync('tools/videos_movimiento.cjs'));
+ if(meta.frames.some(f=>['cruceRutas','ronda','granos'].includes(f[2])))firma.update(fs.readFileSync('tools/videos_rondas.cjs'));
+ if(meta.frames.some(f=>['hoja'].includes(f[2])))firma.update(fs.readFileSync('tools/videos_tablas.cjs'));
+ if(meta.frames.some(f=>['postales','consumoCeplan','letrero'].includes(f[2])))firma.update(fs.readFileSync('tools/videos_feria.cjs'));
+ if(meta.frames.some(f=>['pasajeFuga','tintaAfiche','teatroPeru'].includes(f[2])))firma.update(fs.readFileSync('tools/videos_arte.cjs'));
+ if(meta.frames.some(f=>['cotejo','textoMarcado'].includes(f[2])))firma.update(fs.readFileSync('tools/videos_lectura.cjs'));
+ if(meta.frames.some(f=>['colaDecimal','impuesto','ahorroSimple','medirPoste','lata','crucePrecios','parcelaMaxima','dispersion','sinReposicion'].includes(f[2])))firma.update(fs.readFileSync('tools/videos_matematica_tres.cjs'));
+ if(meta.frames.some(f=>['cotas','potenciaDiez','frecuencias','dados'].includes(f[2])))firma.update(fs.readFileSync('tools/videos_modelos.cjs'));
+ if(meta.frames.some(f=>['rodar','vaiven','aguacero','lluviaAcumulada','eco','redLocal'].includes(f[2])))firma.update(fs.readFileSync('tools/videos_experimentos.cjs'));
+ if(meta.frames.some(f=>['balanzaEscolar','sombraAlero','caudalCentro','llegadas'].includes(f[2])))firma.update(fs.readFileSync('tools/videos_ciencia_tres.cjs'));
+ if(meta.frames.some(f=>['raizMosaico','horarioComun','acumularLotes','pendienteSierra','centroEscala','cuartilesGrupo'].includes(f[2])))firma.update(fs.readFileSync('tools/videos_matematica_cuatro.cjs'));
+ if(meta.frames.some(f=>['vasosPrueba','doblarPapel','calorCiclo','tablaKiwicha','rioRimac','colectorSol'].includes(f[2])))firma.update(fs.readFileSync('tools/videos_ciencia_cuatro.cjs'));
+ if(meta.frames.some(f=>['operacionIgv','margenVenta','moduloArte','canchaPase','tablaDinamica','canales'].includes(f[2])))firma.update(fs.readFileSync('tools/videos_varios_cuatro.cjs'));
+ if(meta.frames.some(f=>['fraccionIntermedia','amortizarLote','rectaTangente','crecerDoble','giroAccesible','cintaCilindro','informeEducacion','tresMonedas'].includes(f[2])))firma.update(fs.readFileSync('tools/videos_matematica_cinco.cjs'));
+ if(meta.frames.some(f=>['periodo','archivo','feria','parcela'].includes(f[2])))firma.update(fs.readFileSync('tools/videos_historia.cjs'));
+ for(const parte of meta.frames)if(parte[2]==='archivo')firma.update(fs.readFileSync(rutaDeArchivo(parte[3])));
  for(const parte of meta.frames)if(parte[2]==='svg')firma.update(fs.readFileSync('out/assets/graficos/'+parte[3]+'.svg'));
  return firma.digest('hex');
 }
@@ -498,6 +553,7 @@ async function gen(meta){
  const coincide=fs.existsSync(historial)?fs.readFileSync(historial,'utf8')===huella:previo&&previo.title===meta.title&&previo.intro===meta.intro&&previo.cover===meta.cover&&JSON.stringify(previo.steps)===JSON.stringify(meta.steps);
  if(coincide&&fs.existsSync(path)&&fs.existsSync(poster)&&!process.argv.includes('--force')&&!(process.argv.includes('--refresh-svg')&&meta.frames.some(f=>f[2]==='svg'))){if(!fs.existsSync(historial))fs.writeFileSync(historial,huella);return;}
  for(const fr of meta.frames){
+  if(fr[2]==='archivo'&&!images[fr[3]])images[fr[3]]=await loadImage(rutaDeArchivo(fr[3]));
   if(fr[2]==='svg'&&!images[fr[3]]){
    if(!/^[a-z0-9]+$/.test(fr[3]))throw new Error(fr[3]);
    const data=cp.execFileSync('inkscape',['out/assets/graficos/'+fr[3]+'.svg','--export-type=png','--export-width=1296','--export-filename=-'],{maxBuffer:10000000});

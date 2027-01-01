@@ -67,7 +67,7 @@ function vistaPrueba(){
     guardarProgreso();
  }
  const enteroInicial=q.type==='number'&&q.zone==='C'&&q.grade<=3&&q.answers.every(valor=>/^\d+$/.test(valor));
- const ayudaNumero=enteroInicial?'Escribe solo el número.':q.zone==='C'&&q.grade<=4?'Usa solo números. Puedes escribir una fracción como 3/4.':'Sin unidades. Usa coma o punto decimal, o una fracción como 3/4. Para los miles, se acepta 12 500 o 12500.';
+ const ayudaNumero=enteroInicial?'Escribe solo el número.':q.zone==='C'&&q.grade<=4?'Usa solo números. Puedes escribir una fracción como 3/4.':permitePotencias(q)?'Sin unidades. Puedes usar 0,25 o 0.25, 3/4, 12 500 o una potencia como 2,5 × 10^3 (2,5e3).':'Sin unidades. Usa coma o punto decimal, o una fracción como 3/4. Para los miles, se acepta 12 500 o 12500.';
  const contenidoVista=campo?`<label for="write" class="select-label">${q.type==='number'?'Escribe el resultado':'Escribe la palabra o frase'}</label>
  <div class="write-row"><input type="text" maxlength="170" id="write" ${enteroInicial?'inputmode="numeric"':''} lang="${q.subject==='Inglés'?'en':'es-PE'}" enterkeyhint="done" autocomplete="off" autocapitalize="none" spellcheck="false" value="${escapar(respuesta)}" placeholder="${q.type==='number'?'Ingresa el número':'Tu respuesta'}" ${completados?'disabled':''} ${accion(e=>asignar(e.target.value),'input')}></div>
  ${q.type==='number'?`<p class="fine">${ayudaNumero}</p>`:q.strict?`<p class="fine">Cuida las tildes y las mayúsculas.</p>`:''}`:
@@ -91,6 +91,7 @@ function vistaPrueba(){
  ${botonIcono('flag',indicador?'Quitar marca':'Marcar para revisar',()=>{a.flags[vigente]=!indicador;guardarProgreso();actualizarVista()},indicador?'favorited':'',`aria-pressed="${indicador}"`)}
  ${botonIcono('layout-grid','Ver preguntas',mostrarPanel)}</div>`;
  const p=`${barraAvance(a.at+1,n,'Pregunta actual')}<div class="line test-context">${crearEtiqueta(q.subject)}<span>${q.type==='number'?'Cálculo':q.type==='word'?'Completar':'Marcar'}</span></div>
+ ${bloqueTextoAdmision(q,!a.at||preguntas.get(a.ids[a.at-1])?.topic!==q.topic)}
  <h1 class="question-text">${escapar(q.q)}</h1>
  <form ${accion(enviarPrueba,'submit')}>${contenidoVista}<div id="test-error" role="alert"></div>
  ${aprender&&!completados&&!a.helps[vigente]&&(q.hint||(q.steps||[]).length>1)?crearBoton(crearIcono('lightbulb',18)+'Dame una pista',()=>{a.helps[vigente]=true;guardarProgreso();actualizarVista()},'plain hint'):''}
@@ -141,6 +142,7 @@ function terminarPrueba(vencido=false){
 function consejoRepaso(q){
  if(!q)return '';
  if(q.lesson)return filaConEnlace(q.topic,q.subject+' · Releer el tema y su ejemplo','book-open',()=>abrirRecurso(q.lesson));
+ if(q.repasar?.length)return temasParaRepasar(q);
  let pares=D.bank.filter(x=>x.subject===q.subject&&x.topic===q.topic&&x.id!==q.id);
  if(pares.length)return filaConEnlace(q.topic,'Prueba otro ejercicio de este tema','rotate-ccw',()=>iniciarPrueba(mezclar(pares).slice(0,3).map(p=>p.id),q.topic,'A'));
  return filaConEnlace(q.topic,'Revisar el problema resuelto','book-open',()=>abrirRecurso(q.id,{reveal:true}));
@@ -178,7 +180,7 @@ function vistaRevision(){
  ${!renglones.length?sinContenido('check-check','No hay preguntas en este grupo'):renglones.map((id,i)=>{
   let q=preguntas.get(id),errores=a.wrong.includes(id),dato=a.answers[id],numeroActual=a.ids.indexOf(id)+1;
   return `<details class="details review" ${i===0?'open':''}><summary>${crearIcono(errores?'circle-x':'circle-check',21,errores?'warn':'good')}<span class="grow">${numeroActual}. ${escapar(q.topic)}</span>${crearIcono('chevron-down',18)}</summary>
-  <p>${escapar(q.q)}</p><p class="your-answer ${errores?'warn':'good'}">Tu respuesta · ${dato===undefined?'En blanco':escapar(q.type==='choice'?q.options[dato]:dato)}</p>
+  ${bloqueTextoAdmision(q,false)}<p>${escapar(q.q)}</p><p class="your-answer ${errores?'warn':'good'}">Tu respuesta · ${dato===undefined?'En blanco':escapar(q.type==='choice'?q.options[dato]:dato)}</p>
   ${mostrarSolucion(q)}
   ${q.lesson?filaConEnlace('Abrir tema',q.subject,'book-open',()=>abrirRecurso(q.lesson)):bloqueIA(q)}</details>`;
  }).join('')}`};

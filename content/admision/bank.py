@@ -30,6 +30,22 @@ QUESTIONS=[]
 COUNT=Counter()
 STEMS=set()
 
+# Una referencia @g08hsa01.3 enlaza la ficha de Colegio y copia su tercera fuente.
+# Una referencia @u005 o @c0712 sin número solo vincula la ficha para el repaso.
+_ficheros={}
+def ficha_de_repaso(codigo):
+    if re.fullmatch('g[0-9]{2}[a-z]+[0-9]{2,3}',codigo):
+        nombre=re.sub('[0-9]+$','',codigo)
+        archivo=ROOT.parent/'peru/series'/(nombre+'.json')
+    elif re.fullmatch('c[0-9]{4}',codigo):
+        archivo=ROOT.parent/'colegio/lessons.json'
+    elif re.fullmatch('u[0-9]{3,4}',codigo):
+        archivo=ROOT.parent/'universidad/lessons.json'
+    else:raise ValueError('Código de repaso desconocido '+codigo)
+    if archivo not in _ficheros:
+        _ficheros[archivo]={d['id']:d for d in json.loads(archivo.read_text())}
+    return _ficheros[archivo][codigo]
+
 def reference(key):
     k,_,page=key.partition(':')
     name,url=SOURCES[k]
@@ -89,9 +105,24 @@ def add(code,level,topic,stem,options,steps,explanation,refs=''):
     assert alternatives[index]==options[0]
     refs=(refs or BACKGROUND[code]).split()
     if SYLLABUS[code].split(':')[0] not in [r.split(':')[0] for r in refs]:refs.append(SYLLABUS[code])
-    sources=[reference(r) for r in dict.fromkeys(refs)]
+    sources=[]
+    repasar=[]
+    for clave in dict.fromkeys(refs):
+        if clave.startswith('@'):
+            tema,_,numero=clave[1:].partition('.')
+            ficha=ficha_de_repaso(tema)
+            if tema not in repasar:repasar.append(tema)
+            if not numero:continue
+            assert numero.isdecimal() and int(numero)>0,clave
+            registro=ficha['sources'][int(numero)-1]
+            fuente=dict(name=registro['name'],url=registro['url'])
+        else:fuente=reference(clave)
+        if fuente['url'] not in [a['url'] for a in sources]:sources.append(fuente)
     QUESTIONS.append(dict(id=ident,subject=SUBJECTS[code],topic=topic,level=level,q=stem,
         options=alternatives,correct=index,steps=steps,explanation=explanation,sources=sources))
+    if repasar:
+        assert len(sources)>=2 and len(repasar)<=3,stem
+        QUESTIONS[-1]['repasar']=repasar
     COUNT[code]+=1
 
 def num(code,level,topic,stem,ans,distractors,steps,explanation,refs='',suffix='',prefix=''):
@@ -99,20 +130,51 @@ def num(code,level,topic,stem,ans,distractors,steps,explanation,refs='',suffix='
 
 def read_set(filename):
     code=None
+    lectura=None
+    obra=None
+    desde_obra=0
+    inicio=0
     for line_no,line in enumerate((ROOT/filename).read_text().splitlines(),1):
         if not line.strip() or line.startswith('#'):continue
+        if line.startswith('!'):
+            if obra:assert len(QUESTIONS)-desde_obra==3,(filename,obra)
+            obra=line[1:]
+            assert code=='W' and re.fullmatch(r'lec[a-z0-9]+',obra) and not lectura
+            desde_obra=len(QUESTIONS)
+            continue
+        if line.startswith('>'):
+            if lectura:assert len(QUESTIONS)-inicio==5,(filename,lectura[0])
+            lectura=line[1:].split('|')
+            assert code=='V' and 3<=len(lectura)<=6 and all(s.strip()==s and s for s in lectura)
+            assert sum(len(s.split()) for s in lectura[1:])>=75,(filename,line_no)
+            inicio=len(QUESTIONS)
+            continue
         if line.startswith('@'):
             code=line[1:].strip()
             assert code in SUBJECTS
             continue
         parts=line.split('|')
+        if obra:
+            numero,separador,pasaje=parts.pop().partition(':')
+            parte=int(numero)
+            assert separador and len(pasaje.strip())>=4,(filename,line_no)
+            assert parte>=1,(filename,line_no)
         assert len(parts)==12,(filename,line_no,parts)
         level,topic,stem,*rest=parts
         options=rest[:5];s1,s2,explanation,refs=rest[5:]
-        try:add(code,int(level),topic,stem,options,s1+'~'+s2,explanation,refs)
+        titulo='Lectura · '+lectura[0] if lectura else topic
+        try:add(code,int(level),titulo,stem,options,s1+'~'+s2,explanation,refs)
         except Exception as e:raise ValueError(f'{filename} línea {line_no}: {line}') from e
+        if lectura:QUESTIONS[-1].update(textoBase=lectura[1:],habilidad=topic)
+        if obra:
+            # Mantener los códigos estables aunque se amplíe el temario general.
+            nro=len(QUESTIONS)-desde_obra
+            QUESTIONS[-1].update(id=f'a_{obra}_{nro}',readingId=obra,parteObra=parte,pasajeObra=pasaje)
+    if obra:assert len(QUESTIONS)-desde_obra==3,(filename,obra)
+    if lectura:assert len(QUESTIONS)-inicio==5,(filename,lectura[0])
 
 def save():
+    assert len(QUESTIONS)==len({item['id'] for item in QUESTIONS})
     data=sorted(QUESTIONS,key=lambda q:q['id'])
     temp=ROOT/'.questions.tmp'
     temp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')

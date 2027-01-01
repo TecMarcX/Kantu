@@ -73,11 +73,44 @@ def modelo_cientifica():
             'options':'ABCDE','points':puntos,'key':''.join(b for a,b in claves),
             'last':29,'fingerprint':obra['sha256'],'renumerar':True}
 
+def general_callao():
+    """Anclas de la edición de julio de 2026. La clave está en otro PDF."""
+    origenes={o['id']:o for o in read(BUNDLES/'peru.json')}
+    id_examen='adm7cd04ae6ac'
+    examen=origenes['pub_'+id_examen]
+    respuestas=origenes['pub_adm8d65fc9b7c']
+    for obra in (examen,respuestas):
+        archivo=CACHE/(obra['id'][4:]+'.pdf')
+        assert sha(archivo)==obra['sha256']
+        with pdf.open(archivo) as doc:
+            assert len(doc)==obra['pages']
+    # Se contrastaron las marcas en negrita en las cuatro páginas de la clave. Diez letras por grupo.
+    clave=('DECBCDABEC' 'DABCBECEAD' 'CBEBABCACE' 'DBDCDACADC' 'AECDCBECAD'
+           'BACDEACEAB' 'DCABEDEBBE' 'DCEADCBECA' 'ABDEBCDBEA' 'CEADCBCEAD')
+    lineas=(SRC/'claves'/(id_examen+'.pos')).read_text().splitlines()
+    medidas=[list(map(int,f.split())) for f in lineas if f.strip() and not f.startswith('#')]
+    ancho,alto=medidas.pop(0)
+    puntos=[]
+    for n,pagina,x,y in medidas:
+        assert n==len(puntos)+1 and 1<pagina<=examen['pages'] and 0<x<ancho and 0<y<alto
+        lectura=21 if n in (86,87) else 0
+        puntos.append([pagina,round(1000*y/alto),lectura,round(1000*x/ancho)])
+    assert len(clave)==len(puntos)==100
+    rotulos=[[1,'Aritmética'],[8,'Álgebra'],[17,'Geometría'],[26,'Trigonometría'],
+             [31,'Física'],[38,'Química'],[45,'Biología'],[51,'Lenguaje'],
+             [56,'Literatura'],[60,'Geografía'],[63,'Economía'],[66,'Historia'],
+             [71,'Lógico matemático'],[81,'Comunicación escrita'],[91,'Comunicación de valores']]
+    return {'doc':examen['id'],'name':'UNAC · 2026-I','group':'Examen general','length':100,
+            'labels':rotulos,'options':'ABCDE','points':puntos,'key':clave,'last':examen['pages'],
+            'fingerprint':examen['sha256'],'claveExterna':respuestas['id'],'descuento':0.25,
+            'minutos':180,'dobleColumna':True,'anchoCompleto':[88]}
+
 def main():
     arr=[official(7,2025,[(31,15),(36,17),(41,19),(46,21),(51,23),(56,25)]),
         official(6,2024,[(31,16),(36,18),(41,20),(46,22),(51,24),(56,26)]),
         official(5,2023,[(31,15),(34,16),(38,18),(41,19),(45,21),(50,23),(54,24),(58,26)])]
     arr.append(modelo_cientifica())
+    arr.append(general_callao())
     write(SRC/'planillas.json',arr)
     print(len(arr),'cuadernillos.', sum(t['length'] for t in arr),'marcas verificadas')
 if __name__=='__main__':main()
