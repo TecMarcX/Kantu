@@ -1,0 +1,1716 @@
+[
+ {
+  "id": "g11hsg01",
+  "subject": "Ciencias Sociales",
+  "grade": 11,
+  "competency": "Gestiona responsablemente el espacio y el ambiente",
+  "unit": "Mapas que se pueden cotejar",
+  "title": "Dos puntos coinciden y el mapa todavía puede fallar",
+  "intro": "Para comparar dos capas digitales se revisan sus sistemas de coordenadas, su escala, la fecha y la posición de referencias estables. Una coincidencia en pocos puntos puede ocultar una diferencia que crece hacia otro sector del mapa.",
+  "sections": [
+   {
+    "title": "Puntos de control repartidos",
+    "text": "Se pueden usar lugares reconocibles y estables que aparezcan en ambas capas, con coordenadas en unidades comparables. Colocarlos en sectores diferentes permite evaluar si un desplazamiento es uniforme o si otra distorsión queda sin explicar."
+   },
+   {
+    "title": "Datos y decisión",
+    "text": "Antes de usar una superposición para reconocer un cambio de uso del suelo, se estima la diferencia residual entre puntos comunes. Si esa diferencia podría producir un cambio aparente del tamaño observado, la interpretación debe esperar una revisión."
+   }
+  ],
+  "problem": "Un ejercicio inspirado en el atlas de Copal Sacha usa coordenadas ficticias en metros, X hacia el este e Y hacia el norte. En A y B una capa aparece 40 m al este de la referencia, sin diferencia norte-sur. En C aparece 50 m al este y 60 m al norte. ¿Qué pasa si corriges toda la capa 40 m hacia el oeste?",
+  "steps": [
+   "Representa A, B y C en una cuadrícula con orientación y unidades escritas.",
+   "Resta 40 m a la diferencia este de cada punto. A y B quedan alineados. C conserva 10 m hacia el este.",
+   "Mantén el componente norte, que no se corrigió. C conserva una diferencia de 60 m hacia el norte."
+  ],
+  "answer": "Una sola traslación alinea A y B, pero C queda con 10 m al este y 60 m al norte. Conviene revisar proyección, escala, calidad de referencias y cobertura antes de comparar el cambio territorial en ese sector.",
+  "quiz": {
+   "q": "¿Qué se aprende al conservar C como punto de comprobación?",
+   "options": [
+    "Una traslación corrige necesariamente la imagen completa.",
+    "La corrección uniforme deja una diferencia en otro sector.",
+    "El desplazamiento norte de C se explica por el signo del eje este."
+   ],
+   "correct": 1,
+   "explanation": "C permite evaluar la corrección fuera de los dos puntos utilizados para elegirla. Una diferencia residual importa aunque los otros dos pares coincidan.",
+   "hint": "Revisa si se corrigieron los dos componentes de C."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos metros al norte queda C tras mover la capa 40 m al oeste?",
+    "answers": [
+     "60"
+    ],
+    "explanation": "Mover la capa al oeste modifica el componente este-oeste. El desplazamiento hacia el norte conserva su valor de 60 m.",
+    "hint": "Usa el eje que no modificó la traslación."
+   },
+   {
+    "q": "¿Qué mejora el cotejo antes de marcar una nueva zona agrícola?",
+    "options": [
+     "Recortar de la comparación la parte donde las capas dejan de coincidir.",
+     "Medir el mismo punto de control varias veces en un único sector.",
+     "Revisar coordenadas y agregar referencias repartidas."
+    ],
+    "correct": 2,
+    "explanation": "Controles distribuidos y metadatos permiten estimar si el ajuste sostiene la interpretación espacial. Recortar el desacuerdo lo deja sin diagnóstico.",
+    "hint": "Busca una acción que permita comprobar la superposición completa.",
+    "type": "choice"
+   }
+  ],
+  "research": "Calca dos puntos de referencia de las páginas 4 y 16 del atlas de Copal Sacha en una cuadrícula de papel. Propón dónde buscar una tercera referencia que permita comprobar la alineación lejos de las primeras.",
+  "diagram": {
+   "title": "Desplazamiento que queda",
+   "items": [
+    {
+     "label": "A y B",
+     "detail": "+40 m este · 0 m norte"
+    },
+    {
+     "label": "C",
+     "detail": "+50 m este · +60 m norte"
+    },
+    {
+     "label": "Tras corregir C",
+     "detail": "+10 m este · +60 m norte"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 55)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=55"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 18 (p. digital 114)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+   },
+   {
+    "name": "PCM · Infraestructura de Datos Espaciales del Perú",
+    "url": "https://www.geoidep.gob.pe/"
+   },
+   {
+    "name": "GeoPerú · Plataforma de información georreferenciada",
+    "url": "https://visor.geoperu.gob.pe/"
+   },
+   {
+    "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (p. digital 4)",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf#page=4"
+   },
+   {
+    "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Atlas del tiempo, agua y clima de Copal Sacha (p. digital 16)",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/8674045/7177170-atlas-copal-sacha%282%29.pdf#page=16"
+   }
+  ],
+  "prompt": "Dibuja un mapa simulado con tres referencias y dos ejes. Pídeme corregir un desplazamiento y distinguir una coincidencia parcial de una alineación suficiente. Trabaja en español peruano para 5.º de secundaria. Haz una pregunta cada vez y pide evidencia antes de corregir mi interpretación.",
+  "iconos": [
+   "🗺️",
+   "📏",
+   "🔎"
+  ],
+  "icono": "📏",
+  "fig": "espacio11 01",
+  "document": "pub_gob7177170",
+  "docPage": 4
+ },
+ {
+  "id": "g11hsg02",
+  "subject": "Ciencias Sociales",
+  "grade": 11,
+  "competency": "Gestiona responsablemente el espacio y el ambiente",
+  "unit": "Mapas que se pueden cotejar",
+  "title": "Una barra gráfica conserva su relación cuando cambia la impresión",
+  "intro": "La escala numérica indica una proporción entre longitudes del mapa y del terreno. Esa proporción depende del tamaño en que se presenta el mapa. Una barra gráfica cambia de tamaño con la imagen y mantiene la distancia que representa si ambas se escalan juntas.",
+  "sections": [
+   {
+    "title": "Una referencia en la misma copia",
+    "text": "Al ampliar o reducir un mapa, una fracción de escala impresa como texto puede quedar desactualizada. Para recuperar la relación se mide la barra de la propia copia y se compara con una distancia en esa misma versión."
+   },
+   {
+    "title": "El tramo que realmente se mide",
+    "text": "Una línea recta entre dos puntos describe separación directa. Una ruta se mide siguiendo sus segmentos. Incluso con una barra correcta, la imagen puede simplificar curvaturas pequeñas o representar un eje distinto de la vereda transitable."
+   }
+  ],
+  "problem": "Un plano ficticio de Cajamarca indica escala original 1:25 000 y una barra de 1 km de 4 cm. Se imprime al 80 % y la barra en la copia mide 3,2 cm. Una ruta dibujada mide 6,4 cm en esa copia. ¿Qué longitud representa y qué cuidarías al comunicarla?",
+  "steps": [
+   "Comprueba que ambas medidas corresponden a la misma copia y unidad de longitud.",
+   "Divide 6,4 entre 3,2 para saber cuántas barras caben en la ruta. Caben dos.",
+   "Multiplica por 1 km por barra y distingue longitud representada y tiempo efectivo de viaje."
+  ],
+  "answer": "La ruta dibujada representa 2 km. La barra recoge la reducción de impresión. El tiempo y las condiciones de acceso se estiman con información de la ruta y del tránsito.",
+  "quiz": {
+   "q": "¿Qué referencia conviene aplicar a la ruta en la copia?",
+   "options": [
+    "La fracción 1:25 000 aplicada sin ajuste a la nueva impresión.",
+    "Una barra de un plano distinto con el mismo nombre de distrito.",
+    "La barra de 1 km medida en la misma copia."
+   ],
+   "correct": 2,
+   "explanation": "La barra se redujo junto con la imagen, de modo que su longitud actual representa la misma distancia. La fracción original depende del tamaño de salida.",
+   "hint": "Elige la referencia vinculada al mismo tamaño de la ruta."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos kilómetros representa el recorrido medido en la copia?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "Los 6,4 cm de ruta equivalen a dos barras de 3,2 cm. Cada barra representa un kilómetro.",
+    "hint": "Divide la longitud de la ruta por la de la barra."
+   },
+   {
+    "q": "¿Qué información adicional permitiría estimar tiempo de viaje?",
+    "options": [
+     "El color de la leyenda con que se representa la ruta impresa.",
+     "Solo el tamaño original de la hoja y el tipo de tinta elegida.",
+     "Pendiente, superficie y velocidad de desplazamiento."
+    ],
+    "correct": 2,
+    "explanation": "El tiempo depende del desplazamiento en condiciones concretas. Una relación de distancia por sí sola no describe esa velocidad.",
+    "hint": "Piensa qué afecta cuánto demora un trayecto con la misma longitud.",
+    "type": "choice"
+   }
+  ],
+  "research": "Reproduce un plano de ejercicio en dos tamaños. Mide su barra y el mismo tramo en las hojas. Debes poder justificar qué relación conserva el resultado.",
+  "diagram": {
+   "title": "Lo que mide cada copia",
+   "items": [
+    {
+     "label": "Original",
+     "detail": "4 cm representan 1 km"
+    },
+    {
+     "label": "Copia",
+     "detail": "3,2 cm representan 1 km"
+    },
+    {
+     "label": "Ruta",
+     "detail": "6,4 cm en la copia"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 55)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=55"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 18 (p. digital 114)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+   },
+   {
+    "name": "PCM · Infraestructura de Datos Espaciales del Perú",
+    "url": "https://www.geoidep.gob.pe/"
+   },
+   {
+    "name": "GeoPerú · Plataforma de información georreferenciada",
+    "url": "https://visor.geoperu.gob.pe/"
+   },
+   {
+    "name": "Ministerio del Ambiente · SINIA · Mapa nacional de ecosistemas del Perú (p. digital 1)",
+    "url": "https://sinia.minam.gob.pe/sites/default/files/sinia/archivos/public/docs/mapa_nacional_de_ecosistemas.pdf#page=1"
+   }
+  ],
+  "prompt": "Genera un caso cartográfico de una impresión reducida con una barra visible. Pídeme comprobar la distancia de un recorrido con los datos de la nueva copia. Trabaja en español peruano para 5.º de secundaria. Haz una pregunta cada vez y pide evidencia antes de corregir mi interpretación.",
+  "iconos": [
+   "🗺️",
+   "📏",
+   "🔎"
+  ],
+  "icono": "📏",
+  "fig": "espacio11 02",
+  "document": "pub_mapaeco",
+  "docPage": 1
+ },
+ {
+  "id": "g11hsg03",
+  "subject": "Ciencias Sociales",
+  "grade": 11,
+  "competency": "Gestiona responsablemente el espacio y el ambiente",
+  "unit": "Territorios y vínculos que cruzan límites",
+  "title": "Dos jurisdicciones pueden compartir un área de servicio",
+  "intro": "El territorio administrativo delimita responsabilidades de gobierno. El área funcional de servicio recoge los desplazamientos que realiza la población. Las dos áreas pueden superponerse de manera distinta porque la conexión depende de rutas, horarios y barreras.",
+  "sections": [
+   {
+    "title": "Leer la red desde cada localidad",
+    "text": "En un mapa de acceso, cada nodo representa un lugar y cada enlace un trayecto con tiempo estimado. La ruta más corta se identifica sumando tiempos. Para evaluar cobertura importa también cuántas personas quedan dentro de un tiempo acordado."
+   },
+   {
+    "title": "Un acuerdo mejora el acceso con responsabilidades claras",
+    "text": "La coordinación entre municipios puede compartir horarios, atención e información sin desplazar por sí sola los límites legales. Una decisión informada revisa las condiciones de acceso de quienes viven en bordes o zonas con pocas conexiones."
+   }
+  ],
+  "problem": "Dos distritos ficticios del valle del Mantaro comparan acceso a centros municipales. Desde Ribera se tarda 50 min al centro propio y 20 al del otro distrito. Desde Ladera se tarda 25 min al propio y 45 al vecino. Ambos centros atienden al mismo tipo de usuario. Si la meta acordada es acceso dentro de 30 min, ¿a qué localidad favorece el convenio?",
+  "steps": [
+   "Traza un nodo para cada localidad y para cada centro. Escribe ambos tiempos en los enlaces correspondientes.",
+   "Busca para cada localidad el acceso de 30 min o menos. Ribera solo lo obtiene en el distrito vecino. Ladera ya lo obtiene en el propio.",
+   "Registra la variación de Ribera, de 50 a 20 min. El convenio requiere revisar capacidad, horarios y responsabilidades antes de aplicarse."
+  ],
+  "answer": "Ribera gana acceso dentro de la meta mediante el centro vecino. Ladera ya lo tenía en el propio. El servicio compartido reduce la distancia temporal de Ribera sin definir otra demarcación.",
+  "quiz": {
+   "q": "¿Qué lectura distingue mejor el efecto del convenio?",
+   "options": [
+    "Mejora el acceso de Ribera manteniendo el límite vigente.",
+    "Cambia la pertenencia de ambas localidades al distrito más cercano.",
+    "Cambia la ubicación de los dos centros a una sola sede compartida."
+   ],
+   "correct": 0,
+   "explanation": "El acuerdo organiza dónde se puede recibir el servicio. La demarcación sigue un proceso legal diferente.",
+   "hint": "Identifica si la medida organiza un servicio o redefine un límite."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos minutos ahorraría Ribera si puede elegir la sede vecina?",
+    "answers": [
+     "30"
+    ],
+    "explanation": "La diferencia entre 50 minutos al centro propio y 20 al vecino es de 30 minutos.",
+    "hint": "Compara los tiempos de una misma localidad."
+   },
+   {
+    "q": "¿Qué dato es importante antes de ampliar la atención del centro vecino?",
+    "options": [
+     "El tamaño total de cada distrito, sin distinguir a sus usuarios.",
+     "La capacidad del centro y los horarios que ofrece.",
+     "La distancia a la sede municipal medida sobre una línea recta."
+    ],
+    "correct": 1,
+    "explanation": "Un servicio cercano puede no ser accesible si se llena o atiende cuando las personas no pueden llegar. La sede debe poder recibir la demanda.",
+    "hint": "Piensa en el acceso una vez que termina el viaje.",
+    "type": "choice"
+   }
+  ],
+  "research": "Haz un mapa ficticio de tres barrios y dos bibliotecas. Señala los barrios que ganarían acceso con un servicio compartido y qué información observarías en época de lluvias.",
+  "diagram": {
+   "title": "Red funcional de servicios",
+   "items": [
+    {
+     "label": "Ribera",
+     "detail": "Propio 50 min · vecino 20 min"
+    },
+    {
+     "label": "Ladera",
+     "detail": "Propio 25 min · vecino 45 min"
+    },
+    {
+     "label": "Acuerdo",
+     "detail": "Meta de acceso de hasta 30 min"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 55)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=55"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 18 (p. digital 114)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+   },
+   {
+    "name": "Congreso del Perú · Ley 27795",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/27795.pdf"
+   },
+   {
+    "name": "GeoPerú · Plataforma de información georreferenciada",
+    "url": "https://visor.geoperu.gob.pe/"
+   }
+  ],
+  "prompt": "Dame una red simple de dos localidades y dos servicios con tiempos de viaje. Pídeme calcular cobertura con y sin un convenio y proponer un indicador de atención. Trabaja en español peruano para 5.º de secundaria. Haz una pregunta cada vez y pide evidencia antes de corregir mi interpretación.",
+  "iconos": [
+   "🗺️",
+   "🌍",
+   "🧭"
+  ],
+  "icono": "🌍",
+  "fig": "espacio11 03"
+ },
+ {
+  "id": "g11hsg04",
+  "subject": "Ciencias Sociales",
+  "grade": 11,
+  "competency": "Gestiona responsablemente el espacio y el ambiente",
+  "unit": "Territorios y vínculos que cruzan límites",
+  "title": "Un nuevo nodo logístico redistribuye tiempos y molestias",
+  "intro": "La conexión de un puerto con el territorio interior reorganiza rutas, empleos y costos. Cambiar el punto de transferencia puede acortar una parte del recorrido y concentrar el ruido o el tránsito en otro sector. Se evalúan ambos efectos y quiénes los reciben.",
+  "sections": [
+   {
+    "title": "Dos itinerarios completos",
+    "text": "Una comparación justa mantiene el origen, el destino y el servicio. Un recorrido por un nodo nuevo debe incluir espera, transferencia y trayecto final. Si solo se compara la distancia de una etapa, se pierde parte del efecto territorial."
+   },
+   {
+    "title": "Actores que comparten un corredor",
+    "text": "Autoridades locales, operadores y vecinos toman decisiones con responsabilidades diferentes. Las necesidades de veredas seguras y horarios de descanso se evalúan junto con la actividad económica. Un mapa de pasos por zona residencial complementa los tiempos de carga."
+   }
+  ],
+  "problem": "Un ejemplo ficticio inspirado en Paita compara dos rutas para el mismo servicio. La ruta 1 requiere 45 min de viaje y 25 min de espera, y registra 9 pasos de vehículos pesados frente a una escuela por hora. La ruta 2 reduce el viaje a 35 min y la espera a 15, pero registra 14 pasos. ¿Qué debe figurar en la decisión?",
+  "steps": [
+   "Suma viaje y espera: 70 min en la ruta 1 y 50 en la 2.",
+   "Compara los pasos frente a la escuela. La ruta 2 tiene cinco más por hora en el escenario.",
+   "Separa la ganancia de tiempo del efecto local. Propón verificar horarios de ingreso, cruces y ruido antes de fijar el recorrido."
+  ],
+  "answer": "La ruta 2 ahorra 20 min en el servicio ficticio y aumenta el tránsito frente a la escuela. La decisión debe reconocer los dos resultados y prever criterios verificables de seguridad y convivencia.",
+  "quiz": {
+   "q": "¿Qué conclusión incluye los dos efectos medidos?",
+   "options": [
+    "La ruta 2 reduce tanto el tiempo de atención como los pasos pesados.",
+    "La ruta 1 reduce tránsito y permite entregar antes la misma carga.",
+    "La ruta 2 gana tiempo y aumenta el tránsito frente a la escuela."
+   ],
+   "correct": 2,
+   "explanation": "El tiempo total baja de 70 a 50 y los pasos suben de 9 a 14. Son dos dimensiones del mismo cambio.",
+   "hint": "Mira el signo del cambio de cada indicador."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos pasos de vehículos pesados más por hora se observan en la ruta 2?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "Catorce menos nueve da una diferencia de cinco pasos en la hora comparada.",
+    "hint": "Resta los conteos de tráfico, sin usar los minutos de viaje."
+   },
+   {
+    "q": "¿Qué mejoraría el diálogo con la escuela antes de decidir la ruta?",
+    "options": [
+     "Estimar solo la distancia lineal entre el puerto y el destino.",
+     "Preguntar únicamente cuánto tiempo ahorra el operador de carga.",
+     "Medir pasos y cruces en horarios escolares."
+    ],
+    "correct": 2,
+    "explanation": "La seguridad de cruces depende de cuándo y por dónde pasa el tránsito. Consultar el horario aporta datos que el tiempo del operador no incluye.",
+    "hint": "Ubica a qué actor afecta el cambio y en qué momento.",
+    "type": "choice"
+   }
+  ],
+  "research": "En un plano ficticio coloca un mercado, una escuela y un nodo de transferencia. Compara dos corredores de servicio con los mismos extremos y describe quién gana tiempo y quién recibe mayor tránsito.",
+  "diagram": {
+   "title": "Dos efectos del corredor",
+   "items": [
+    {
+     "label": "Ruta 1",
+     "detail": "70 min · 9 pasos por hora"
+    },
+    {
+     "label": "Ruta 2",
+     "detail": "50 min · 14 pasos por hora"
+    },
+    {
+     "label": "Decisión",
+     "detail": "Incluir el efecto ante la escuela"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 55)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=55"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 18 (p. digital 114)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+   },
+   {
+    "name": "Congreso del Perú · Ley 31313",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31313-LEY.pdf"
+   },
+   {
+    "name": "GeoPerú · Plataforma de información georreferenciada",
+    "url": "https://visor.geoperu.gob.pe/"
+   }
+  ],
+  "prompt": "Presenta dos recorridos escolares simulados para una carga de un puerto, con tiempos y pasos por una zona residencial. Pídeme evaluar dos efectos y proponer cómo observarlos. Trabaja en español peruano para 5.º de secundaria. Haz una pregunta cada vez y pide evidencia antes de corregir mi interpretación.",
+  "iconos": [
+   "🗺️",
+   "🌍",
+   "🧭"
+  ],
+  "icono": "🌍",
+  "fig": "espacio11 04"
+ },
+ {
+  "id": "g11hsg05",
+  "subject": "Ciencias Sociales",
+  "grade": 11,
+  "competency": "Gestiona responsablemente el espacio y el ambiente",
+  "unit": "Territorios y vínculos que cruzan límites",
+  "title": "El Nilo conecta decisiones de agua en meses distintos",
+  "intro": "Una cuenca atraviesa espacios administrados por actores diferentes. El agua que se almacena o usa aguas arriba puede modificar cuándo llega a otros lugares. Comparar volúmenes totales y calendarios permite reconocer intereses distintos a lo largo del río.",
+  "sections": [
+   {
+    "title": "El mismo total por dos caminos",
+    "text": "Una tabla de dos estaciones puede revelar cambios de disponibilidad aunque el total analizado permanezca. El volumen que sale en temporada seca interesa para usos que requieren continuidad. El que llega en otra época puede resultar más útil para otros fines."
+   },
+   {
+    "title": "Coordinar desde datos compartidos",
+    "text": "Para evaluar un acuerdo se pueden definir puntos de medición, distribución temporal y condiciones de revisión. En la cuenca real del Nilo, las decisiones involucran a varios países y también tienen consecuencias para personas que usan el agua en lugares distintos."
+   }
+  ],
+  "problem": "El museo escolar usa un ejemplo ficticio inspirado en el Nilo. En el escenario A, aguas abajo recibe 70 unidades en la temporada húmeda y 30 en la seca. En B recibe 55 y 45. Un grupo necesita como mínimo 40 en la estación seca. ¿Por qué un total de 100 en ambos casos no resuelve la comparación?",
+  "steps": [
+   "Suma las dos temporadas de A y de B. Ambos escenarios registran 100.",
+   "Compara el dato seco con la necesidad indicada. A queda 10 unidades por debajo y B supera el mínimo por 5.",
+   "Reconoce que se redistribuyen 15 unidades entre temporadas. Pregunta también qué usos dependen de la temporada húmeda."
+  ],
+  "answer": "Para el mínimo seco, B cumple el umbral del ejemplo. Una evaluación regional debe incluir otros usos, el calendario y la verificación de los registros, aunque el total no varíe.",
+  "quiz": {
+   "q": "¿Qué efecto del escenario B se puede sostener con los datos?",
+   "options": [
+    "Cumple necesariamente las necesidades de todos los usuarios del río.",
+    "Cumple el mínimo de temporada seca usado en el caso.",
+    "Aumenta en 15 unidades el total de las dos estaciones."
+   ],
+   "correct": 1,
+   "explanation": "B alcanza 45 unidades en la estación seca, por encima del umbral. El caso no define necesidades de todos los actores.",
+   "hint": "Relaciona la condición de 40 con la estación correspondiente."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas unidades más recibe la estación seca en B respecto de A?",
+    "answers": [
+     "15"
+    ],
+    "explanation": "La diferencia de temporada seca es 45 menos 30. El total se mantiene porque en la estación húmeda baja en la misma cantidad.",
+    "hint": "Compara únicamente las dos cifras de la estación seca."
+   },
+   {
+    "q": "¿Qué mejoraría la evaluación de un acuerdo de cuenca?",
+    "options": [
+     "Usar los volúmenes ficticios del museo como datos reales del Nilo.",
+     "Compartir registros por punto y temporada, y revisarlos.",
+     "Contar solo el total y omitir en qué meses se distribuye."
+    ],
+    "correct": 1,
+    "explanation": "Los registros comunes permiten comparar cómo se cumple el acuerdo para usos que dependen del lugar y del momento.",
+    "hint": "Identifica la dimensión que pierde un volumen sumado.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja un esquema de cuenca con tres puntos de uso, desde aguas arriba hasta aguas abajo. Para un caso inventado, agrega un indicador de temporada que emplearían las tres comunidades.",
+  "diagram": {
+   "title": "Un total, dos calendarios",
+   "items": [
+    {
+     "label": "Escenario A",
+     "detail": "Húmeda 70 · seca 30"
+    },
+    {
+     "label": "Escenario B",
+     "detail": "Húmeda 55 · seca 45"
+    },
+    {
+     "label": "Meta seca",
+     "detail": "Se necesitan al menos 40"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 55)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=55"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 18 (p. digital 114)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+   },
+   {
+    "name": "Iniciativa de la Cuenca del Nilo · Cooperación en la cuenca",
+    "url": "https://nilebasin.org/"
+   },
+   {
+    "name": "Atlas · El Nilo en Asuán · CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:River-Nile-near-Aswan.jpg"
+   }
+  ],
+  "prompt": "Dame dos calendarios simulados de entrega de agua con un mismo total para dos estaciones. Pídeme identificar qué usuarios pueden preferir cada escenario y qué evidencia deberían compartir. Trabaja en español peruano para 5.º de secundaria. Haz una pregunta cada vez y pide evidencia antes de corregir mi interpretación.",
+  "iconos": [
+   "🗺️",
+   "🌍",
+   "🧭"
+  ],
+  "icono": "🌍",
+  "fig": "espacio11 05",
+  "photo": "p1209"
+ },
+ {
+  "id": "g11hsg06",
+  "subject": "Ciencias Sociales",
+  "grade": 11,
+  "competency": "Gestiona responsablemente el espacio y el ambiente",
+  "unit": "Territorios y vínculos que cruzan límites",
+  "title": "En Turkana una línea de agua mueve actividades y recorridos",
+  "intro": "Los Parques Nacionales del Lago Turkana, en Kenia, forman parte del Patrimonio Mundial. La zona ilustra cómo un ambiente lacustre se relaciona con usos pesqueros, movilidad, conservación y decisiones a escala de una cuenca que cruza fronteras.",
+  "sections": [
+   {
+    "title": "Un borde con cambios",
+    "text": "Al variar el nivel de un lago, se desplaza la orilla y puede cambiar la ubicación conveniente de un punto de embarque. Un mapa con límites protegidos y dos fechas de orilla hace visible el cambio. Para explicar qué lo causó se necesita un balance de entradas y salidas."
+   },
+   {
+    "title": "Pruebas sociales distintas",
+    "text": "Entrevistas y registros de viajes pueden mostrar qué personas dejan de acceder a servicios o cuánto más caminan. Un mapa también puede guiar el diálogo entre población, autoridades y gestores del área protegida. Una alternativa viable debe considerar a quienes dependen de la orilla."
+   }
+  ],
+  "problem": "En un croquis ficticio inspirado en Turkana, un punto inicial de embarque queda a 2 km del mercado. Después de cambiar la orilla, se habilita otro punto a 5 km por el camino existente. Un mapa señala al nuevo punto fuera de un área de uso restringido. ¿Qué efecto es observable y qué falta revisar?",
+  "steps": [
+   "Compara la longitud de los trayectos: el nuevo añade 3 km al camino al mercado.",
+   "Verifica que el croquis representa otra orilla y que distingue el área de uso restringido de los recorridos.",
+   "Propón un registro de tiempos, costos y uso de rutas por distintos grupos. Revisa el nivel del lago y sus aportes antes de atribuir el cambio a una causa."
+  ],
+  "answer": "El recorrido de mercado se alarga en el escenario. Cumplir una condición espacial del área protegida no demuestra igual acceso para las familias ni identifica la causa de la variación del lago.",
+  "quiz": {
+   "q": "¿Qué puede afirmarse a partir del croquis?",
+   "options": [
+    "El camino medido al mercado se alarga con el nuevo punto.",
+    "El nivel del lago cambió exclusivamente por una decisión del mercado.",
+    "Todas las familias pueden recorrer la nueva distancia sin inconvenientes."
+   ],
+   "correct": 0,
+   "explanation": "El croquis aporta longitudes y ubicación. Explicar el nivel o el efecto para todas las familias requiere otras fuentes.",
+   "hint": "Identifica qué magnitud se midió en ambos recorridos."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos kilómetros se añaden al trayecto con el cambio de embarque?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "La diferencia es cinco menos dos, igual a tres kilómetros.",
+    "hint": "Resta el tramo anterior al tramo posterior."
+   },
+   {
+    "q": "¿Qué ayudaría a examinar una alternativa que preserve accesibilidad y conservación?",
+    "options": [
+     "Calcular el color principal del área protegida en el nuevo mapa.",
+     "Mapear trayectos, consultar a usuarios y verificar las zonas de uso.",
+     "Deducir el costo de la caminata solo por el cambio del nivel del lago."
+    ],
+    "correct": 1,
+    "explanation": "Una alternativa requiere conocer el desplazamiento cotidiano y las condiciones de conservación, además de escuchar a quienes recorren el espacio.",
+    "hint": "Busca qué información se reúne desde habitantes y gestores.",
+    "type": "choice"
+   }
+  ],
+  "research": "Prepara una leyenda de un croquis ficticio con dos orillas, un mercado y una zona conservada. Escribe qué medida de acceso presentarías en un diálogo con las familias.",
+  "diagram": {
+   "title": "Cambiar de lugar el embarque",
+   "items": [
+    {
+     "label": "Orilla de inicio",
+     "detail": "Mercado a 2 km"
+    },
+    {
+     "label": "Orilla posterior",
+     "detail": "Mercado a 5 km"
+    },
+    {
+     "label": "Efecto",
+     "detail": "El trayecto suma 3 km"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 55)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=55"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 18 (p. digital 114)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+   },
+   {
+    "name": "UNESCO · Parques nacionales del Lago Turkana",
+    "url": "https://whc.unesco.org/es/list/801"
+   }
+  ],
+  "prompt": "Dame un caso de dos ubicaciones de embarque en un lago hipotético en África oriental. Pídeme distinguir el efecto medido en el recorrido de la explicación del cambio de nivel. Trabaja en español peruano para 5.º de secundaria. Haz una pregunta cada vez y pide evidencia antes de corregir mi interpretación.",
+  "iconos": [
+   "🗺️",
+   "🌍",
+   "🧭"
+  ],
+  "icono": "🌍",
+  "fig": "espacio11 06"
+ },
+ {
+  "id": "g11hsg07",
+  "subject": "Ciencias Sociales",
+  "grade": 11,
+  "competency": "Gestiona responsablemente el espacio y el ambiente",
+  "unit": "Territorios y vínculos que cruzan límites",
+  "title": "Qué ubica una base científica en la Antártida",
+  "intro": "El Tratado Antártico protege el uso pacífico y la investigación científica de su ámbito. Sus disposiciones se aplican al sur de los 60° de latitud sur, con la salvedad relativa a los derechos sobre alta mar. La presencia de instalaciones científicas muestra una actividad y una red de cooperación.",
+  "sections": [
+   {
+    "title": "Leer el mapa hacia el polo",
+    "text": "En un mapa con el polo sur al centro, las latitudes más cercanas a 90° S se ubican más cerca de ese centro. La línea de 60° S permite representar el ámbito del tratado como un contorno de referencia, diferente de la ubicación de cada base."
+   },
+   {
+    "title": "Lo que permite concluir el tratado",
+    "text": "El artículo IV mantiene las posiciones sobre reclamaciones y dispone que, mientras esté vigente, no se formulen nuevas reclamaciones ni se amplíen las existentes. El Protocolo sobre Protección del Medio Ambiente agrega reglas ambientales al sistema. Una escala o expedición científica no da por sí sola un título territorial."
+   }
+  ],
+  "problem": "Un mapa polar didáctico lleva dos estaciones ficticias, A a 62° S y B a 57° S, y destaca el paralelo de 60° S. Un boletín afirma que A está al sur del límite y que colocar una base crea una frontera nacional. ¿Qué parte se puede sustentar?",
+  "steps": [
+   "Ubica 60° S y compara los valores de ambas latitudes en el mismo hemisferio.",
+   "Reconoce que 62° S está más cerca del polo sur que 60° S. El punto B queda al norte de ese paralelo.",
+   "Separa la ubicación de la instalación del régimen de las posiciones territoriales en el Tratado. Consulta su artículo IV para la segunda afirmación."
+  ],
+  "answer": "El mapa ubica A dentro del contorno representado. Su instalación científica no constituye por sí sola una nueva frontera ni altera el régimen de reclamaciones previsto por el tratado.",
+  "quiz": {
+   "q": "¿Qué estación cae al sur del paralelo de referencia?",
+   "options": [
+    "A, porque está a 62° S en el mismo hemisferio.",
+    "Las dos, porque ambas tienen latitud sur.",
+    "B, porque su número de grados es menor que 60."
+   ],
+   "correct": 0,
+   "explanation": "En el hemisferio sur, al aumentar la latitud sur se avanza hacia el polo. Tener una S en la coordenada solo indica hemisferio.",
+   "hint": "Compara cada número con 60 dentro del mismo hemisferio."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Qué paralelo marca el contorno del ámbito representado? Escribe solo los grados.",
+    "answers": [
+     "60"
+    ],
+    "explanation": "La referencia es el paralelo de los 60 grados sur, sin perjuicio de la salvedad sobre alta mar del artículo VI.",
+    "hint": "Recupera la cifra de la línea de referencia, no la de una estación."
+   },
+   {
+    "q": "¿Qué conclusión corresponde a una capa de establecimientos científicos?",
+    "options": [
+     "Demuestra qué obras ambientales se autorizaron alrededor de la base.",
+     "Permite ubicar dónde se realiza actividad científica representada.",
+     "Permite decidir los límites de cada país sin consultar tratados."
+    ],
+    "correct": 1,
+    "explanation": "La capa localiza establecimientos, mientras el régimen territorial y ambiental se determina con otras fuentes. La posición sola no muestra una autorización.",
+    "hint": "Identifica qué información contiene exclusivamente esa capa.",
+    "type": "choice"
+   }
+  ],
+  "research": "Calca un esquema polar con los paralelos 60°, 70° y 80° S. Añade una escala ficticia de abastecimiento y una base, y escribe qué tipo de pregunta responde cada capa.",
+  "diagram": {
+   "title": "En torno al polo sur",
+   "items": [
+    {
+     "label": "Referencia",
+     "detail": "Paralelo de 60° S"
+    },
+    {
+     "label": "Estación A",
+     "detail": "62° S · hacia el polo"
+    },
+    {
+     "label": "Estación B",
+     "detail": "57° S · hacia el norte"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 55)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=55"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 18 (p. digital 114)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+   },
+   {
+    "name": "Secretaría del Tratado Antártico · Tratado Antártico, arts. I, II, IV y VI",
+    "url": "https://www.ats.aq/s/antarctictreaty.html"
+   },
+   {
+    "name": "Secretaría del Tratado Antártico · Protocolo sobre Protección del Medio Ambiente",
+    "url": "https://www.ats.aq/s/protocol.html"
+   }
+  ],
+  "prompt": "Dame un mapa polar con dos estaciones y un paralelo de referencia. Pídeme ubicar cada una y evaluar si una afirmación trata una posición geográfica o un efecto jurídico. Trabaja en español peruano para 5.º de secundaria. Haz una pregunta cada vez y pide evidencia antes de corregir mi interpretación.",
+  "iconos": [
+   "🗺️",
+   "🌍",
+   "🧭"
+  ],
+  "icono": "🌍",
+  "fig": "espacio11 07"
+ },
+ {
+  "id": "g11hsg08",
+  "subject": "Ciencias Sociales",
+  "grade": 11,
+  "competency": "Gestiona responsablemente el espacio y el ambiente",
+  "unit": "Problemas ambientales y efectos desiguales",
+  "title": "El beneficio del consumo reutilizable depende de cuántas veces se usa",
+  "intro": "Comparar productos requiere elegir un servicio común y examinar sus etapas. Un bien reutilizable puede tener una carga inicial mayor y una carga menor por uso. La cantidad efectiva de usos modifica el balance.",
+  "sections": [
+   {
+    "title": "Un punto de cruce",
+    "text": "Compara el costo ambiental acumulado de cada alternativa bajo los supuestos del caso. Las cargas iniciales se cuentan una vez. Las cargas que se repiten se multiplican por los servicios realizados. La igualdad indica a partir de dónde cambia el orden de los totales."
+   },
+   {
+    "title": "Una cuenta tiene un alcance",
+    "text": "Si solo se calcula un indicador, como un equivalente de emisiones, no se han medido todos los efectos. El uso de agua, el desecho y el estado de los recipientes requieren registros específicos. En una decisión local también importa quién hace el trabajo de recuperación y lavado."
+   }
+  ],
+  "problem": "Una feria ficticia de Tarapoto calcula un indicador simulado. La alternativa descartable genera 5 unidades por servicio. Una opción reutilizable requiere 80 unidades de carga inicial y 3 por servicio. El equipo afirma que la segunda siempre tiene menor acumulado. ¿Qué muestran 40 y 60 servicios?",
+  "steps": [
+   "Calcula a los 40 servicios: 40 por 5 da 200. Ochenta más 40 por 3 también da 200.",
+   "A los 60 servicios, los totales son 300 y 260. Hay una diferencia de 40 en el indicador simulado.",
+   "Identifica qué condiciones tienen que mantenerse y qué indicador falta. Si se pierde el recipiente temprano, podría no alcanzarse el punto de igualdad."
+  ],
+  "answer": "A los 40 servicios los acumulados se igualan. A los 60, la opción reutilizable obtiene un total menor en el indicador del ejemplo. Para comparar consumo de agua y otros efectos hacen falta evidencias adicionales.",
+  "quiz": {
+   "q": "¿Qué suceso reduciría el beneficio estimado de reutilizar?",
+   "options": [
+    "Reemplazar recipientes antes de completar los usos previstos.",
+    "Mantener el mismo costo por servicio de ambas alternativas.",
+    "Recuperar todos los recipientes para varios servicios adicionales."
+   ],
+   "correct": 0,
+   "explanation": "El reemplazo repite la carga inicial. Si ocurre pronto, el menor costo por servicio tiene menos tiempo para compensarla.",
+   "hint": "Piensa qué carga se contaría de nuevo."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿En cuántos servicios se igualan los acumulados del caso?",
+    "answers": [
+     "40"
+    ],
+    "explanation": "Se igualan cuando 5 veces la cantidad equivale a 80 más 3 veces esa cantidad. La diferencia de 2 por servicio compensa 80 en 40 usos.",
+    "hint": "Divide las 80 unidades iniciales por la diferencia de carga por servicio."
+   },
+   {
+    "q": "¿Qué afirmación conserva el alcance de la comparación?",
+    "options": [
+     "A los 60 servicios baja el indicador del escenario.",
+     "La alternativa reutilizable ahorra agua aunque el caso no mida el lavado.",
+     "El resultado asegura menor impacto en toda etapa y en cualquier feria."
+    ],
+    "correct": 0,
+    "explanation": "La cuenta solo reúne un indicador para un escenario. Para otros efectos o escenarios hace falta información adicional.",
+    "hint": "Distingue el indicador contado y otros impactos.",
+    "type": "choice"
+   }
+  ],
+  "research": "Diseña un registro de usos de una feria escolar ficticia que diferencie recipientes servidos, recuperados y reemplazados. Explica por qué los tres conteos ayudan a evaluar la promesa ambiental.",
+  "diagram": {
+   "title": "Carga acumulada por servicios",
+   "items": [
+    {
+     "label": "40 servicios",
+     "detail": "200 frente a 200"
+    },
+    {
+     "label": "60 servicios",
+     "detail": "300 frente a 260"
+    },
+    {
+     "label": "Condición",
+     "detail": "Importa la cantidad efectiva de usos"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 55)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=55"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 18 (p. digital 114)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+   },
+   {
+    "name": "Indecopi · Guía de publicidad ambiental · Edición en castellano (p. digital 25)",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/8129780/6811037-guia-de-publicidad-ambiental-espanol.pdf?v=1755891974#page=25"
+   },
+   {
+    "name": "Indecopi · Guía de publicidad ambiental · Edición en castellano (p. digital 52)",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/8129780/6811037-guia-de-publicidad-ambiental-espanol.pdf?v=1755891974#page=52"
+   }
+  ],
+  "prompt": "Dame un costo inicial y un costo por uso para dos opciones ficticias de una feria. Pídeme hallar el punto de cruce y anotar qué indicador queda fuera del modelo. Trabaja en español peruano para 5.º de secundaria. Haz una pregunta cada vez y pide evidencia antes de corregir mi interpretación.",
+  "iconos": [
+   "💧",
+   "🚌",
+   "📊"
+  ],
+  "icono": "🚌",
+  "fig": "espacio11 08",
+  "document": "pub_verde25",
+  "docPage": 25
+ },
+ {
+  "id": "g11hsg09",
+  "subject": "Ciencias Sociales",
+  "grade": 11,
+  "competency": "Gestiona responsablemente el espacio y el ambiente",
+  "unit": "Problemas ambientales y efectos desiguales",
+  "title": "Una ruta más rápida en promedio puede demorar a un sector",
+  "intro": "La movilidad urbana comprende el recorrido completo desde la salida hasta el destino. Caminar, esperar y hacer transbordo cuenta tanto como viajar dentro del vehículo. Un promedio resume el conjunto y puede ocultar un efecto concentrado en algunos barrios.",
+  "sections": [
+   {
+    "title": "Pesar el promedio por la población",
+    "text": "Si los grupos tienen tamaños distintos, se multiplica cada tiempo representativo por la cantidad de personas de su grupo y se divide entre el total. La comparación también debe conservar los tiempos de cada sector para mostrar desigualdades."
+   },
+   {
+    "title": "El efecto para quien viaja",
+    "text": "Una reorganización puede ahorrar tiempo a quienes tienen una conexión directa y aumentar la espera a quienes hacen transbordo. Horarios, iluminación y accesibilidad pueden cambiar al mismo tiempo. Incorporarlos mejora el criterio para tomar una decisión."
+   }
+  ],
+  "problem": "Un estudio ficticio en Lima tiene 100 viajes registrados. En Centro, 60 viajes pasan de 38 a 30 min por viaje. En Borde, 40 pasan de 52 a 62 min por el transbordo. ¿Qué cambió en el promedio y qué efecto queda oculto al mostrar solo ese promedio?",
+  "steps": [
+   "Calcula antes: suma 60×38 y 40×52. Divide el total entre 100 para obtener 43,6 min.",
+   "Calcula después: suma 60×30 y 40×62. Divide el total entre 100 para obtener 42,8 min.",
+   "Separa el ahorro de 8 min por viaje en Centro de los 10 min adicionales en Borde. Revisa la fiabilidad del transbordo antes de valorar el cambio."
+  ],
+  "answer": "El promedio baja 0,8 min, a pesar de que en Borde cada viaje representativo se alarga 10 min. Una evaluación del servicio debe mostrar ambos sectores.",
+  "quiz": {
+   "q": "¿Qué conclusión expresa una limitación importante del promedio?",
+   "options": [
+    "No se puede comparar ningún tiempo porque hay dos tamaños de grupo.",
+    "La mejora general puede coexistir con la demora de Borde.",
+    "El tiempo de todos los sectores baja en la misma magnitud."
+   ],
+   "correct": 1,
+   "explanation": "El promedio ponderado baja y el tiempo de Borde sube. El detalle por sector permite ver esa diferencia.",
+   "hint": "Compara el signo de la variación del promedio y el de Borde."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos minutos adicionales demora el viaje representativo de Borde?",
+    "answers": [
+     "10"
+    ],
+    "explanation": "Sesenta y dos menos cincuenta y dos da diez minutos adicionales en Borde.",
+    "hint": "Usa las dos cifras del mismo sector."
+   },
+   {
+    "q": "¿Qué ajuste atendería el problema específico descrito en Borde?",
+    "options": [
+     "Medir solo cuántas personas caben en el vehículo de la primera ruta.",
+     "Contar el kilometraje total sin separar las etapas de viaje.",
+     "Coordinar horarios y recorridos del transbordo."
+    ],
+    "correct": 2,
+    "explanation": "La espera se genera en la conexión. Coordinar ambas etapas aborda de manera directa ese problema.",
+    "hint": "Identifica en qué tramo del recorrido aparece la demora.",
+    "type": "choice"
+   }
+  ],
+  "research": "Arma una planilla ficticia con viajes diurnos y nocturnos para dos recorridos. Calcula un promedio por recorrido y añade una columna que muestre cuánto espera cada sector.",
+  "diagram": {
+   "title": "Efectos desiguales del cambio",
+   "items": [
+    {
+     "label": "Centro",
+     "detail": "60 viajes · 38 a 30 min"
+    },
+    {
+     "label": "Borde",
+     "detail": "40 viajes · 52 a 62 min"
+    },
+    {
+     "label": "Promedio",
+     "detail": "43,6 a 42,8 min"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 55)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=55"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 18 (p. digital 114)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+   },
+   {
+    "name": "ATU · MTC: ATU inicia segunda etapa del carril bus Arequipa con fase educativa a ciclistas y peatones y entrega de permisos vehiculares",
+    "url": "https://www.gob.pe/institucion/atu/noticias/1471143-mtc-atu-inicia-segunda-etapa-del-carril-bus-arequipa-con-fase-educativa-a-ciclistas-y-peatones-y-entrega-de-permisos-vehiculares"
+   },
+   {
+    "name": "Congreso del Perú · Ley 31313",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/31313-LEY.pdf"
+   }
+  ],
+  "prompt": "Dame dos zonas de una ciudad simulada con tiempos antes y después y cantidades distintas de viajes. Pídeme calcular el promedio ponderado y detectar a quién deja fuera esa medida. Trabaja en español peruano para 5.º de secundaria. Haz una pregunta cada vez y pide evidencia antes de corregir mi interpretación.",
+  "iconos": [
+   "💧",
+   "🚌",
+   "📊"
+  ],
+  "icono": "🚌",
+  "fig": "espacio11 09"
+ },
+ {
+  "id": "g11hsg10",
+  "subject": "Ciencias Sociales",
+  "grade": 11,
+  "competency": "Gestiona responsablemente el espacio y el ambiente",
+  "unit": "Problemas ambientales y efectos desiguales",
+  "title": "Respirar mejor y recortar gases requieren indicadores distintos",
+  "intro": "Algunos gases como el dióxido de nitrógeno pueden deteriorar el aire que se respira cerca de fuentes de emisión. Los gases de efecto invernadero se contabilizan para estimar contribuciones al calentamiento. El monitoreo de aire y el inventario del clima plantean preguntas relacionadas y usan medidas distintas.",
+  "sections": [
+   {
+    "title": "Concentración en un sitio",
+    "text": "Una estación mide una concentración durante un periodo, que puede cambiar con el viento, la hora y las fuentes cercanas. El resultado ayuda a caracterizar la exposición en el lugar observado. Otras estaciones y periodos sirven para evaluar alcance y persistencia."
+   },
+   {
+    "title": "Emisiones del servicio",
+    "text": "Un inventario de CO₂ equivalente agrupa emisiones bajo límites definidos. Ayuda a comparar aportes al cambio climático por actividad. Para interpretar calidad del aire cerca de una escuela se necesita otro conjunto de mediciones y condiciones del entorno."
+   }
+  ],
+  "problem": "Una evaluación ficticia de un corredor de Arequipa registra 50 y luego 40 toneladas de CO₂ equivalente para el mismo servicio mensual. Una estación frente a la escuela registra 24 y luego 30 microgramos de dióxido de nitrógeno por metro cúbico en dos jornadas. ¿Qué afirmaciones se pueden sostener?",
+  "steps": [
+   "Calcula la variación del inventario del servicio: de 50 a 40 toneladas, 20 % menos.",
+   "Compara el indicador de aire en sus unidades: sube 6 microgramos por metro cúbico entre las dos jornadas.",
+   "Distingue cambio del inventario y exposición en un punto. Revisa viento, horario y tráfico antes de explicar el cambio local."
+  ],
+  "answer": "El inventario simulado baja 20 % y el indicador de la estación sube en la comparación puntual. Los resultados permiten hacer preguntas climáticas y de calidad de aire diferentes.",
+  "quiz": {
+   "q": "¿Qué registro responde más directamente al aire de la escuela en las jornadas comparadas?",
+   "options": [
+    "La masa total del inventario de todos los viajes del servicio.",
+    "El porcentaje de cambio del inventario multiplicado por los días del mes.",
+    "El dióxido de nitrógeno medido por la estación del lugar."
+   ],
+   "correct": 2,
+   "explanation": "La estación aporta un indicador local y su periodo de medición. El inventario reúne emisiones para contestar otra pregunta.",
+   "hint": "Ubica el dato que corresponde al lugar donde respiran las personas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos microgramos por metro cúbico sube el registro de la estación?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "Treinta menos veinticuatro da seis microgramos por metro cúbico.",
+    "hint": "Resta valores que compartan indicador y unidad."
+   },
+   {
+    "q": "¿Qué ayudaría a atribuir el cambio local a la nueva medida de transporte?",
+    "options": [
+     "Contar emisiones acumuladas sin registrar dónde se midió el aire.",
+     "Solo verificar que el inventario mensual use la unidad correcta.",
+     "Series comparables de horario, meteorología y tráfico."
+    ],
+    "correct": 2,
+    "explanation": "La serie ayuda a distinguir efectos de la medida de cambios de viento, hora u otras fuentes. Dos registros aislados ofrecen una base limitada.",
+    "hint": "Piensa qué variables pueden mover la concentración del mismo gas.",
+    "type": "choice"
+   }
+  ],
+  "research": "Prepara un tablero de seguimiento ficticio para un plan de movilidad. Incluye un campo para unidades de exposición local y otro para emisiones del servicio. Añade las condiciones que harían comparables las observaciones.",
+  "diagram": {
+   "title": "Dos indicadores del corredor",
+   "items": [
+    {
+     "label": "Inventario",
+     "detail": "50 a 40 t de CO2 equivalente"
+    },
+    {
+     "label": "Estación",
+     "detail": "24 a 30 microgramos por metro cúbico"
+    },
+    {
+     "label": "Alcance",
+     "detail": "Emisiones y concentración local"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 55)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=55"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 18 (p. digital 114)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+   },
+   {
+    "name": "Instituto Nacional de Estadística e Informática (INEI) · Estadísticas ambientales · Diciembre de 2026 (p. digital 3)",
+    "url": "https://www.inei.gob.pe/media/MenuRecursivo/boletines/informe-de-estadisticas-ambientales-diciembre-dic2026.pdf#page=3"
+   },
+   {
+    "name": "MINAM · Huella de carbono",
+    "url": "https://huellacarbonoperu.minam.gob.pe/huellaperu/"
+   },
+   {
+    "name": "Ministerio del Ambiente · Heroínas y héroes peruanos contra el cambio climático (p. digital 5)",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/1394209/Historias%20para%20ni%C3%B1as%20y%20ni%C3%B1os%20sobre%20ACC.pdf.pdf?v=1603226948#page=5"
+   }
+  ],
+  "prompt": "Dame dos pares de observaciones hipotéticas de emisiones y aire con unidades diferentes. Pídeme calcular los cambios y plantear qué dato meteorológico me ayudaría a interpretarlos. Trabaja en español peruano para 5.º de secundaria. Haz una pregunta cada vez y pide evidencia antes de corregir mi interpretación.",
+  "iconos": [
+   "💧",
+   "🚌",
+   "📊"
+  ],
+  "icono": "🚌",
+  "fig": "espacio11 10",
+  "document": "pub_ineiamb1226",
+  "docPage": 3
+ },
+ {
+  "id": "g11hsg11",
+  "subject": "Ciencias Sociales",
+  "grade": 11,
+  "competency": "Gestiona responsablemente el espacio y el ambiente",
+  "unit": "Problemas ambientales y efectos desiguales",
+  "title": "Un derrame cambia el litoral y también el acceso a los ingresos",
+  "intro": "Un derrame de petróleo puede afectar ecosistemas, salud y actividades costeras. Su alcance se sigue con registros de observación, fechas y mapas de intervención. Las restricciones temporales también cambian la vida de quienes dependen de pescar, vender o trabajar en la costa.",
+  "sections": [
+   {
+    "title": "Contornos con distinto significado",
+    "text": "Un mapa de contaminante observado representa puntos o zonas con evidencia de un periodo. Una zona de restricción puede ser más amplia por precaución, acceso o incertidumbre. La leyenda debe explicar cuándo se observó, quién publica y qué condición sigue pendiente."
+   },
+   {
+    "title": "Mantener separados los impactos",
+    "text": "Cerrar un punto puede reducir exposición y al mismo tiempo interrumpir ingresos. El seguimiento requiere evidencia ambiental y social. Vincular ambas permite definir prioridades y medidas de apoyo mientras la autoridad competente decide sobre el acceso."
+   }
+  ],
+  "problem": "Un croquis ficticio de una ensenada peruana separa tres tramos. Playa A tiene observación confirmada y se cierra. Playa B está pendiente de observación y se cierra temporalmente. Playa C queda abierta y recibe ventas antes ubicadas en B. Una nota afirma que todo tramo cerrado tiene contaminación ya confirmada. ¿Qué corregirías?",
+  "steps": [
+   "Marca A y B con el símbolo de cierre. Añade una segunda capa para la observación confirmada.",
+   "Comprueba que solo A pertenece a ambas capas. Registra B como observación pendiente, con hora de actualización.",
+   "Incluye el desplazamiento de actividad a C como efecto social que requiere seguimiento. No atribuyas presencia o ausencia de contaminante fuera de los puntos vistos."
+  ],
+  "answer": "El cierre se aplica a A y B por condiciones distintas. La evidencia confirmada se registra solo en A en el periodo del croquis. B sigue pendiente y las ventas de C no demuestran el estado de su agua.",
+  "quiz": {
+   "q": "¿Qué error comete la nota sobre los tramos cerrados?",
+   "options": [
+    "Confunde las ventas de C con la distribución de la pesca previa.",
+    "Toma el cierre como confirmación ambiental.",
+    "Confunde los ingresos de A con el costo de limpieza de B."
+   ],
+   "correct": 1,
+   "explanation": "El cierre es una medida de gestión. En el caso, la observación confirmada solo existe para A. La nota extiende ese dato a B sin respaldo.",
+   "hint": "Compara las dos capas del croquis."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas playas están cerradas en el escenario ficticio?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "El croquis indica cierre en A y B. C queda abierta.",
+    "hint": "Cuenta los tramos por condición de acceso, no por resultado de observación."
+   },
+   {
+    "q": "¿Qué evidencia permite examinar la afectación económica?",
+    "options": [
+     "El color del símbolo de observación confirmada en la leyenda.",
+     "Jornadas sin actividad, ventas e ingresos por tramo.",
+     "La extensión de la zona cerrada usada como único dato de impacto."
+    ],
+    "correct": 1,
+    "explanation": "Los registros económicos muestran el efecto sobre los grupos que dependen del litoral. La extensión cerrada representa otra parte del fenómeno.",
+    "hint": "Identifica una medida del sustento de las personas, además de la condición del litoral.",
+    "type": "choice"
+   }
+  ],
+  "research": "Diseña una leyenda ficticia para diferenciar observación confirmada, zona cerrada y dato pendiente. Agrega un indicador de ingresos o jornadas que se revisaría con quienes viven del litoral.",
+  "diagram": {
+   "title": "Tres tramos y dos capas",
+   "items": [
+    {
+     "label": "Playa A",
+     "detail": "Observación confirmada y cierre"
+    },
+    {
+     "label": "Playa B",
+     "detail": "Sin resultado todavía y cierre"
+    },
+    {
+     "label": "Playa C",
+     "detail": "Abierta · cambio de actividad"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 55)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=55"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 18 (p. digital 114)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+   },
+   {
+    "name": "Congreso de la República · Ley 28611, Ley General del Ambiente (PDF)",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28611.pdf"
+   },
+   {
+    "name": "Ministerio del Ambiente · SINIA · Mapa nacional de ecosistemas del Perú · Memoria descriptiva (p. digital 89)",
+    "url": "https://sinia.minam.gob.pe/sites/default/files/sinia/archivos/public/docs/memoria_mapa_ecosistemas.pdf#page=89"
+   }
+  ],
+  "prompt": "Dame un mapa de costa imaginario con una zona observada y otra cerrada con fines de prevención. Pídeme construir una leyenda y justificar qué dato social faltaría. Trabaja en español peruano para 5.º de secundaria. Haz una pregunta cada vez y pide evidencia antes de corregir mi interpretación.",
+  "iconos": [
+   "💧",
+   "🚌",
+   "📊"
+  ],
+  "icono": "🚌",
+  "fig": "espacio11 11",
+  "document": "pub_memoriaeco",
+  "docPage": 89
+ },
+ {
+  "id": "g11hsg12",
+  "subject": "Ciencias Sociales",
+  "grade": 11,
+  "competency": "Gestiona responsablemente el espacio y el ambiente",
+  "unit": "Problemas ambientales y efectos desiguales",
+  "title": "Un acuerdo de cuenca tiene que hacer visible el faltante",
+  "intro": "Dentro de una cuenca, las decisiones comparten una oferta de agua que varía con la temporada. Los conflictos pueden agravarse si los usos y necesidades del ecosistema se comparan con distintas unidades o si los grupos carecen de acceso a los registros.",
+  "sections": [
+   {
+    "title": "Partir de una misma base",
+    "text": "Para examinar un escenario se define un periodo, se anota cuánta agua llega y se identifica la porción que debe mantenerse para sostener el río en el ejercicio. La suma de pedidos se coteja con lo disponible para los usos estudiados."
+   },
+   {
+    "title": "Un acuerdo que se pueda revisar",
+    "text": "La Ley de Recursos Hídricos ofrece el marco para la gestión integrada del agua en el Perú. Un ejercicio de aula puede representar alternativas de reducción y revisión sin adjudicar derechos reales. La decisión concreta requiere participación, autoridad y datos de la cuenca."
+   }
+  ],
+  "problem": "Una mesa de diálogo ficticia de Cajamarca registra 80 unidades de agua durante una semana. El escenario conserva 12 en el cauce. Los pedidos son 25 para hogares, 38 para riego y 15 para otro uso productivo. ¿Cuánto falta para atender a todos y cómo lo comunicarías sin inventar una prioridad legal?",
+  "steps": [
+   "Resta del total las 12 unidades que quedan en el cauce. Quedan 68 para repartir en el caso.",
+   "Suma 25, 38 y 15. Los pedidos totalizan 78. Compara con las 68 unidades disponibles.",
+   "Expón el faltante de 10 y deja claro qué supuesto define el agua disponible. Presenta alternativas para discusión, con representación y seguimiento."
+  ],
+  "answer": "En el escenario faltan 10 unidades para cubrir todos los pedidos sin reducir la porción del cauce. Un acuerdo debe evaluar alternativas y sus impactos con usuarios y autoridades, dentro del marco aplicable.",
+  "quiz": {
+   "q": "¿Qué resultado debe comunicar primero el acta de la mesa?",
+   "options": [
+    "Queda una reserva para nuevos usos después de cubrir los pedidos.",
+    "Todos los pedidos se cubren sin cambios por tener 80 unidades.",
+    "Hay un faltante con la reserva y los pedidos declarados."
+   ],
+   "correct": 2,
+   "explanation": "La cuenta incluye las 12 unidades del cauce. Comparar 78 con 68 hace evidente que hay una diferencia por resolver.",
+   "hint": "Identifica la cantidad disponible después de mantener el cauce."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas unidades faltan para cubrir los pedidos en el escenario?",
+    "answers": [
+     "10"
+    ],
+    "explanation": "Los pedidos suman 78 y quedan 68 disponibles. La diferencia es de diez unidades.",
+    "hint": "Resta la oferta disponible de los pedidos, ambas con el mismo periodo."
+   },
+   {
+    "q": "¿Qué mejora la posibilidad de revisar el acuerdo?",
+    "options": [
+     "Publicar los supuestos y contrastarlos en el siguiente periodo.",
+     "Repetir el mismo volumen en una época distinta sin volver a medir.",
+     "Repartir solo según la primera solicitud y omitir el cálculo restante."
+    ],
+    "correct": 0,
+    "explanation": "La oferta puede variar, así que la revisión requiere un registro común y comparación con evidencia posterior.",
+    "hint": "Busca qué permitiría comprobar el cumplimiento cuando cambie el caudal.",
+    "type": "choice"
+   }
+  ],
+  "research": "Usa el croquis de la guía de cuencas para dibujar dónde entrarían los pedidos de tres actores inventados. Escribe qué datos compartiría la mesa antes de decidir sobre la siguiente semana.",
+  "diagram": {
+   "title": "Un periodo y un balance común",
+   "items": [
+    {
+     "label": "Oferta total",
+     "detail": "80 · 12 quedan en el cauce"
+    },
+    {
+     "label": "Disponible",
+     "detail": "68 para los usos del ejemplo"
+    },
+    {
+     "label": "Pedidos",
+     "detail": "78 · faltan 10"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 55)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=55"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 18 (p. digital 114)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+   },
+   {
+    "name": "Congreso del Perú · Ley 29338, Ley de Recursos Hídricos",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29338.pdf"
+   },
+   {
+    "name": "Ministerio del Ambiente · Gestión colectiva de cuencas · Guía de juegos económicos (p. digital 17)",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/1706679/Gu%C3%ADa%20de%20acci%C3%B3n%20colectiva.pdf#page=17"
+   },
+   {
+    "name": "Instituto Nacional de Estadística e Informática (INEI) · Estadísticas ambientales · Diciembre de 2026 (p. digital 42)",
+    "url": "https://www.inei.gob.pe/media/MenuRecursivo/boletines/informe-de-estadisticas-ambientales-diciembre-dic2026.pdf#page=42"
+   }
+  ],
+  "prompt": "Plantea un reparto ficticio con un requerimiento de agua en el cauce y tres demandas. Pídeme calcular el faltante y preparar dos preguntas de diálogo que lo hagan verificable. Trabaja en español peruano para 5.º de secundaria. Haz una pregunta cada vez y pide evidencia antes de corregir mi interpretación.",
+  "iconos": [
+   "💧",
+   "🚌",
+   "📊"
+  ],
+  "icono": "🚌",
+  "fig": "espacio11 12",
+  "document": "pub_cuenca21",
+  "docPage": 17
+ },
+ {
+  "id": "g11hsg13",
+  "subject": "Ciencias Sociales",
+  "grade": 11,
+  "competency": "Gestiona responsablemente el espacio y el ambiente",
+  "unit": "Acción climática y gestión del riesgo",
+  "title": "Prevenir un nuevo impacto y atender el que ya ocurrió",
+  "intro": "La Ley General del Ambiente recoge el principio de prevención en su Título Preliminar. Ante una actividad con impactos previsibles, reducir su generación en el lugar de origen es una parte de la gestión. Un impacto ya ocurrido también requiere atención y seguimiento.",
+  "sections": [
+   {
+    "title": "Ubicar las medidas en el tiempo",
+    "text": "Una medida previa actúa sobre una causa o una condición de exposición antes de que ocurra el daño esperado. Controlar un impacto presente y atender sus consecuencias son acciones necesarias con fines distintos. Un plan puede vincularlas con tareas e indicadores propios."
+   },
+   {
+    "title": "Participación con información verificable",
+    "text": "Una comunidad puede contribuir a definir qué efectos deben seguirse y dónde están las personas más afectadas. Para evaluar una medida sirven registros accesibles, fechas claras, responsables y una oportunidad definida para revisar avances."
+   }
+  ],
+  "problem": "Un municipio ficticio de Moquegua evalúa un patio de acopio. Hay polvo visible que llega desde el patio a una vereda y quejas sobre viviendas cercanas. El plan coloca un aviso sobre participación, propone contener el polvo en origen y registra las quejas recibidas. ¿Qué falta para evaluar si la medida preventiva ayuda?",
+  "steps": [
+   "Relaciona el control en origen con la causa que se pretende reducir. Separa ese objetivo del registro de reclamos.",
+   "Define una observación de referencia y otra posterior en puntos y horarios comparables. Identifica quién publica los resultados.",
+   "Incluye una instancia de revisión en que las personas afectadas puedan señalar fallas y la autoridad valore acciones adicionales."
+  ],
+  "answer": "La propuesta debe fijar mediciones o registros comparables del polvo y del uso de la vereda, además de plazos y un responsable. El aviso y los reclamos informan el proceso sin mostrar por sí solos si el impacto disminuyó.",
+  "quiz": {
+   "q": "¿Qué medida actúa sobre la causa antes de afectar más la vereda?",
+   "options": [
+    "Cambiar la fecha en que se publica la memoria municipal.",
+    "Contar los reclamos vecinales como único control previsto.",
+    "Contener el polvo donde se genera y verificar el resultado."
+   ],
+   "correct": 2,
+   "explanation": "El control en origen busca disminuir la salida del polvo. Los reclamos aportan evidencia social pero no reducen por sí solos la emisión.",
+   "hint": "Identifica qué medida modifica la generación o dispersión inicial."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "¿Qué principio de la Ley General del Ambiente guía la acción ante impactos previsibles?",
+    "answers": [
+     "prevención",
+     "principio de prevención"
+    ],
+    "explanation": "La prevención busca evitar o reducir impactos antes de que se produzcan o se agraven. La gestión también atiende los impactos ya observados.",
+    "hint": "Recupera el principio mencionado en la definición."
+   },
+   {
+    "q": "¿Qué evidencia facilitaría una participación informada?",
+    "options": [
+     "Un compromiso general de revisar el problema cuando haya tiempo.",
+     "Registros fechados y comparables de cada lugar.",
+     "Una estimación que deja fuera el momento y el lugar del registro."
+    ],
+    "correct": 1,
+    "explanation": "Con registros comparables las personas pueden examinar qué cambió y hacer preguntas que el plan debe contestar.",
+    "hint": "Busca qué hace posible contrastar el resultado.",
+    "type": "choice"
+   }
+  ],
+  "research": "Escribe una hoja de observación para un consejo ficticio con una causa, una medida previa y un indicador de seguimiento. Agrega cómo se comunicaría la respuesta a las familias del caso.",
+  "diagram": {
+   "title": "De la causa al seguimiento",
+   "items": [
+    {
+     "label": "Causa",
+     "detail": "El polvo sale del patio"
+    },
+    {
+     "label": "Medida",
+     "detail": "Controlarlo en su origen"
+    },
+    {
+     "label": "Verificación",
+     "detail": "Comparar registros e informar"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 55)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=55"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 18 (p. digital 114)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+   },
+   {
+    "name": "Congreso de la República · Ley 28611, Ley General del Ambiente (PDF)",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/28611.pdf"
+   },
+   {
+    "name": "Indecopi · Guía de publicidad ambiental · Edición en castellano (p. digital 16)",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/8129780/6811037-guia-de-publicidad-ambiental-espanol.pdf?v=1755891974#page=16"
+   }
+  ],
+  "prompt": "Dame un problema ambiental de aula con una causa prevenible y un efecto ya observado. Pídeme vincular medidas, responsables y verificación sin confundir una promesa con un resultado. Trabaja en español peruano para 5.º de secundaria. Haz una pregunta cada vez y pide evidencia antes de corregir mi interpretación.",
+  "iconos": [
+   "🌱",
+   "📋",
+   "🤝"
+  ],
+  "icono": "📋",
+  "fig": "espacio11 13",
+  "document": "pub_verde25",
+  "docPage": 16
+ },
+ {
+  "id": "g11hsg14",
+  "subject": "Ciencias Sociales",
+  "grade": 11,
+  "competency": "Gestiona responsablemente el espacio y el ambiente",
+  "unit": "Acción climática y gestión del riesgo",
+  "title": "Un plan climático local necesita dos metas observables",
+  "intro": "La Ley Marco sobre Cambio Climático del Perú orienta medidas de adaptación y mitigación. El Acuerdo de París trata compromisos de reducción de emisiones y fortalecimiento de la adaptación. Una medida local puede aportar a esas metas si define un resultado verificable.",
+  "sections": [
+   {
+    "title": "Dos líneas con sus unidades",
+    "text": "Una intervención que baja emisiones se puede seguir con energía por servicio y un factor de conversión definido. Una que limita los efectos del calor puede seguir temperatura, tiempo de exposición y acceso a lugares protegidos. Conviene evitar sumar indicadores con unidades distintas."
+   },
+   {
+    "title": "Quiénes ganan capacidad de respuesta",
+    "text": "La adaptación considera qué personas están más expuestas y cuáles tienen menos opciones. Una mejora del promedio de temperatura en un local no garantiza acceso de todos los grupos. La revisión compara condiciones y registra quién usa cada alternativa."
+   }
+  ],
+  "problem": "Un centro vecinal ficticio de Ica organiza un servicio semanal. Después de ajustar la iluminación, la electricidad baja de 500 a 425 kWh por el mismo servicio. En las jornadas calurosas, dotar de sombra al patio reduce 18 a 11 horas-persona de exposición directa para el grupo observado. ¿Cómo prepararías dos indicadores?",
+  "steps": [
+   "Mantén la misma cantidad de servicio y calcula el cambio eléctrico: 75 kWh menos, o 15 % respecto de 500.",
+   "Registra la exposición observada en horas-persona: baja en siete en el grupo y los días descritos.",
+   "Vincula el primer cambio con mitigación, usando el factor de emisiones correspondiente, y el segundo con adaptación. Registra cobertura de quienes usan la sombra."
+  ],
+  "answer": "El indicador eléctrico sirve para estimar emisiones evitadas si se conoce su factor. El indicador de exposición mide una respuesta al calor. Ambos tienen su propia referencia, unidad y alcance.",
+  "quiz": {
+   "q": "¿Qué dato hace falta para convertir el ahorro eléctrico en emisiones evitadas?",
+   "options": [
+    "El número de personas que hicieron uso de la sombra ese día.",
+    "La longitud del área de circulación dentro del patio.",
+    "El factor de emisión de la electricidad del periodo."
+   ],
+   "correct": 2,
+   "explanation": "Los kilovatios hora miden consumo eléctrico. El factor permite estimar su equivalente de emisiones bajo un criterio establecido.",
+   "hint": "Identifica cómo se pasa entre dos unidades distintas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas horas-persona menos de exposición registra el grupo observado?",
+    "answers": [
+     "7"
+    ],
+    "explanation": "Dieciocho menos once da siete en el indicador de exposición. No es una medida de electricidad.",
+    "hint": "Resta las dos cifras con la unidad del patio."
+   },
+   {
+    "q": "¿Qué ayudaría a evaluar si la adaptación llega a quienes más la necesitan?",
+    "options": [
+     "El uso de la sombra por horarios y grupos con distinta exposición.",
+     "La suma de los kilovatios hora y horas-persona antes de la mejora.",
+     "Solo el color previsto para publicar el gráfico de temperatura."
+    ],
+    "correct": 0,
+    "explanation": "El desglose permite comparar si quienes tienen mayor exposición acceden de hecho al espacio. Una sola suma perdería esa información.",
+    "hint": "Considera qué personas pueden llegar y en qué horario.",
+    "type": "choice"
+   }
+  ],
+  "research": "Prepara una hoja de metas para una semana de una biblioteca imaginaria. Define quién registra electricidad y exposición y cómo se pueden verificar las cifras con usuarios de distintos horarios.",
+  "diagram": {
+   "title": "Dos metas climáticas y dos unidades",
+   "items": [
+    {
+     "label": "Electricidad",
+     "detail": "500 a 425 kWh por servicio"
+    },
+    {
+     "label": "Exposición",
+     "detail": "18 a 11 horas-persona"
+    },
+    {
+     "label": "Seguimiento",
+     "detail": "Separar efecto climático y acceso"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 55)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=55"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 18 (p. digital 114)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+   },
+   {
+    "name": "Congreso del Perú · Ley 30754 · pág. digital 4",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Normas_Legales/30754-LEY.pdf#page=4"
+   },
+   {
+    "name": "Naciones Unidas · Acuerdo de París, arts. 4 y 7",
+    "url": "https://unfccc.int/sites/default/files/spanish_paris_agreement.pdf"
+   },
+   {
+    "name": "Ministerio del Ambiente · Heroínas y héroes peruanos contra el cambio climático (p. digital 6)",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/1394209/Historias%20para%20ni%C3%B1as%20y%20ni%C3%B1os%20sobre%20ACC.pdf.pdf?v=1603226948#page=6"
+   },
+   {
+    "name": "Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi) · Boletín Climático Nacional · Noviembre de 2026 (p. digital 4)",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/11140308/8945739-02215sena-161.pdf?v=1797455546#page=4"
+   }
+  ],
+  "prompt": "Presenta dos acciones climáticas ficticias con sus datos antes y después. Pídeme separar mitigación y adaptación y proponer cómo medir cobertura de quienes más se exponen. Trabaja en español peruano para 5.º de secundaria. Haz una pregunta cada vez y pide evidencia antes de corregir mi interpretación.",
+  "iconos": [
+   "🌱",
+   "📋",
+   "🤝"
+  ],
+  "icono": "📋",
+  "fig": "espacio11 14",
+  "document": "pub_clima20",
+  "docPage": 6
+ },
+ {
+  "id": "g11hsg15",
+  "subject": "Ciencias Sociales",
+  "grade": 11,
+  "competency": "Gestiona responsablemente el espacio y el ambiente",
+  "unit": "Acción climática y gestión del riesgo",
+  "title": "Un plano escolar de emergencia se comprueba con rutas accesibles",
+  "intro": "Un plan escolar de gestión del riesgo distingue el peligro, las personas expuestas, sus necesidades y la respuesta organizada. Un plano representa rutas y zonas relevantes. Se comprueba con simulacros acordados y revisión del entorno, según las pautas de la escuela y sus autoridades.",
+  "sections": [
+   {
+    "title": "Ver si la alternativa funciona",
+    "text": "Una ruta trazada en papel puede interrumpirse por un punto bajo o ser difícil de usar para quien requiere una superficie continua. Comparar dos trayectos exige revisar la condición de cada tramo en el escenario definido, además de su longitud."
+   },
+   {
+    "title": "Organizar la preparación",
+    "text": "Los horarios y responsables, el acceso a información audible, visual y comprensible y la participación de las familias son parte del plan. Se pueden registrar tiempos y obstáculos por grupos sin divulgar datos identificables de estudiantes."
+   }
+  ],
+  "problem": "En un simulacro de papel para un colegio ficticio de Huánuco, la ruta A mide 90 m y atraviesa un patio bajo que se cierra en el escenario de lluvias. La ruta B mide 130 m y tiene un cruce señalizado, pero su tramo final necesita revisión de accesibilidad. ¿Cómo mejorarías el plano y el plan?",
+  "steps": [
+   "Tacha A para el escenario del ejercicio. Su menor longitud no elimina el tramo cerrado.",
+   "Marca B como alternativa a validar, con revisión del tramo final y del cruce señalizado bajo coordinación escolar.",
+   "Añade al plano puntos de decisión, responsables y comunicación accesible. Registra el resultado del simulacro y la revisión física posterior."
+  ],
+  "answer": "El plan debe reconocer cuándo queda inhabilitada A y qué necesita verificar en B antes de darla por válida. Un croquis para lluvia con responsables y evidencias de accesibilidad es más útil que un trazo único.",
+  "quiz": {
+   "q": "¿Qué debe registrarse sobre B antes de declararla apta?",
+   "options": [
+    "El número de colores que se usará al publicar la leyenda.",
+    "El cruce y la accesibilidad hasta el final del trayecto.",
+    "Solo que en el mapa su longitud supera a la ruta A."
+   ],
+   "correct": 1,
+   "explanation": "La longitud no permite saber si se puede usar toda la ruta. Revisar los puntos críticos ayuda a comprobar si funciona.",
+   "hint": "Identifica cuál condición de B quedó pendiente."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos metros más mide B respecto de A en el plano?",
+    "answers": [
+     "40"
+    ],
+    "explanation": "La diferencia de longitudes es 130 menos 90, igual a 40 metros.",
+    "hint": "Compara únicamente las longitudes representadas."
+   },
+   {
+    "q": "¿Qué criterio permite mejorar la preparación para estudiantes con distintas necesidades?",
+    "options": [
+     "Entregar un único plano escrito sin comprobar quién puede leerlo.",
+     "Definir la salida solo por el tiempo de las personas más rápidas.",
+     "Incluir avisos comprensibles y verificar apoyos en el simulacro."
+    ],
+    "correct": 2,
+    "explanation": "Los avisos y apoyos deben servir a quienes tienen distintas formas de acceso y comunicación. El simulacro da evidencia para ajustar el plan.",
+    "hint": "Piensa qué personas podrían quedar sin recibir el aviso.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja un recinto ficticio y una ruta alternativa si un tramo se cierra. Prepara una lista breve de comprobación para un simulacro acordado con responsables de la escuela.",
+  "diagram": {
+   "title": "Rutas del ejercicio escolar",
+   "items": [
+    {
+     "label": "Ruta A",
+     "detail": "90 m · tramo cerrado por lluvia"
+    },
+    {
+     "label": "Ruta B",
+     "detail": "130 m · accesibilidad por validar"
+    },
+    {
+     "label": "Plan",
+     "detail": "Responsables, aviso y comprobación"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 55)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=55"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 18 (p. digital 114)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+   },
+   {
+    "name": "Congreso del Perú · Ley 29664 · pág. digital 3",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29664.pdf#page=3"
+   },
+   {
+    "name": "CENEPRED · Sistema de Información para la Gestión del Riesgo de Desastres",
+    "url": "https://sigrid.cenepred.gob.pe/sigridv3/"
+   },
+   {
+    "name": "INDECI · Plan Familiar de Emergencia",
+    "url": "https://www.gob.pe/institucion/indeci/informes-publicaciones/1324278-plan-familiar-de-emergencia-aprendiendo-el-i-u-e-a-o-de-una-familia-preparada"
+   }
+  ],
+  "prompt": "Dame dos rutas escolares simuladas, una corta interrumpida y otra que debe validarse. Pídeme proponer un plano con leyenda y mejoras accesibles para el plan. Trabaja en español peruano para 5.º de secundaria. Haz una pregunta cada vez y pide evidencia antes de corregir mi interpretación.",
+  "iconos": [
+   "🌱",
+   "📋",
+   "🤝"
+  ],
+  "icono": "📋",
+  "fig": "espacio11 15"
+ },
+ {
+  "id": "g11hsg16",
+  "subject": "Ciencias Sociales",
+  "grade": 11,
+  "competency": "Gestiona responsablemente el espacio y el ambiente",
+  "unit": "Acción climática y gestión del riesgo",
+  "title": "Un plan comunal se puede revisar con un presupuesto y responsabilidades",
+  "intro": "Mejorar un plan de riesgo exige vincular las causas, el presupuesto y la continuidad de los servicios. Las alternativas se comparan según quiénes se benefician, quién las sostiene y cómo se comprobará su funcionamiento entre temporadas.",
+  "sections": [
+   {
+    "title": "Costos que se repiten",
+    "text": "Una acción puede ser barata al instalar y costosa al mantener. Una cuenta del primer año debe considerar ambos tipos de gasto y dar a conocer las obligaciones futuras. La evaluación también incluye qué comunidades podrían quedar al margen del aviso o de la respuesta."
+   },
+   {
+    "title": "Gobernanza y cultura local",
+    "text": "Acordar responsables, participación y formas de comunicación en las lenguas que usa la comunidad mejora la capacidad de sostener un plan. Las actas y simulacros permiten revisar qué se implementó y qué barreras persisten, además de las cifras de gasto."
+   }
+  ],
+  "problem": "Un distrito ficticio de Apurímac dispone de 14 mil soles para el primer año. Plan A cuesta 11 mil al instalar y 5 mil en mantenimiento. Plan B cuesta 8 mil al instalar y 4 mil al mantener. Incluye señalización en castellano y quechua y reuniones con anexos. ¿Cómo presentarías la comparación sin asumir que B ya resolvió el riesgo?",
+  "steps": [
+   "Suma instalación y mantenimiento: A cuesta 16 mil y B 12 mil en el primer año.",
+   "Relaciona esas cifras con el techo de 14 mil. B deja 2 mil y A lo supera por 2 mil.",
+   "Revisa qué riesgos concretos trata cada plan y qué evidencia se registrará sobre su alcance. Asigna responsables y una fecha para evaluar si el aviso llega a anexos."
+  ],
+  "answer": "B cabe en el presupuesto declarado y plantea acciones de inclusión. Para decidir hay que contrastar cobertura, sostenibilidad y resultados con residentes y autoridades, sin confundir menor costo con menor riesgo comprobado.",
+  "quiz": {
+   "q": "¿Qué conclusión permite el presupuesto por sí solo?",
+   "options": [
+    "B entra en el límite del primer año y A lo supera.",
+    "B garantiza mejor comunicación por tener menor costo total.",
+    "A protege a más personas por requerir un gasto mayor."
+   ],
+   "correct": 0,
+   "explanation": "Las cifras permiten evaluar factibilidad financiera. Afirmar cobertura o mejor comunicación requiere comprobar la implementación y sus efectos.",
+   "hint": "Compara cada total con el límite y deja aparte su resultado social."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos miles de soles quedan libres con el plan B el primer año?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "El techo es 14 mil y el plan B suma 12 mil. Dos mil quedan sin asignar en el escenario.",
+    "hint": "Resta el costo completo al presupuesto disponible."
+   },
+   {
+    "q": "¿Qué señal permitiría saber si la mejora llegó a los anexos?",
+    "options": [
+     "Un gasto menor al de A como única evidencia aceptada de alcance.",
+     "Cobertura del simulacro y comentarios en las lenguas locales.",
+     "Una reunión de inicio en la capital sin seguimiento posterior."
+    ],
+    "correct": 1,
+    "explanation": "Un registro de cobertura y comentarios del simulacro permite verificar quién recibió y entendió el aviso. Es un resultado diferente de gastar lo previsto.",
+    "hint": "Busca evidencia de los lugares y personas que el plan pretende incluir.",
+    "type": "choice"
+   }
+  ],
+  "research": "Arma una matriz ficticia con costo inicial, mantenimiento, participación y evidencia de resultado. Añade quién informa cada dato y cómo decidirías cuándo revisar el plan.",
+  "diagram": {
+   "title": "Un presupuesto y responsabilidades",
+   "items": [
+    {
+     "label": "Plan A",
+     "detail": "11 + 5 = 16 mil soles"
+    },
+    {
+     "label": "Plan B",
+     "detail": "8 + 4 = 12 mil soles"
+    },
+    {
+     "label": "Techo",
+     "detail": "14 mil soles el primer año"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 55)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=55"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 18 (p. digital 114)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=114"
+   },
+   {
+    "name": "Congreso del Perú · Ley 29664 · pág. digital 3",
+    "url": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/29664.pdf#page=3"
+   },
+   {
+    "name": "CENEPRED · Sistema de Información para la Gestión del Riesgo de Desastres",
+    "url": "https://sigrid.cenepred.gob.pe/sigridv3/"
+   },
+   {
+    "name": "INDECI · Plan Familiar de Emergencia",
+    "url": "https://www.gob.pe/institucion/indeci/informes-publicaciones/1324278-plan-familiar-de-emergencia-aprendiendo-el-i-u-e-a-o-de-una-familia-preparada"
+   }
+  ],
+  "prompt": "Presenta dos planes comunales simulados con costos de instalación y mantenimiento y diferentes formas de participación. Pídeme escoger qué alternativa cabe en el presupuesto y precisar cómo comprobar su cobertura. Trabaja en español peruano para 5.º de secundaria. Haz una pregunta cada vez y pide evidencia antes de corregir mi interpretación.",
+  "iconos": [
+   "🌱",
+   "📋",
+   "🤝"
+  ],
+  "icono": "📋",
+  "fig": "espacio11 16"
+ }
+]

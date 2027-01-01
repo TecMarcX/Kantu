@@ -1,0 +1,1750 @@
+[
+  {
+    "id": "g11hse01",
+    "grade": 11,
+    "subject": "Ciencias Sociales",
+    "competency": "Gestiona responsablemente los recursos económicos",
+    "unit": "Cooperación, bloques y comercio mundial",
+    "title": "Una cooperación puede repartir el riesgo sin pagar toda la obra",
+    "intro": "Una central de asociaciones de Cusco quiere mejorar el almacenamiento de productos de varias comunidades. Para comparar propuestas hay que distinguir conocimientos, dinero para construir y compromisos sobre quién asumiría pérdidas. Los organismos financieros internacionales y las entidades de cooperación pueden aportar recursos de formas distintas.",
+    "sections": [
+      {
+        "title": "Diferenciar el apoyo y la obligación",
+        "text": "La asistencia técnica puede financiar un estudio o aportar conocimiento. Un préstamo entrega recursos que deben devolverse de acuerdo con el contrato. Una garantía parcial cubre una fracción del riesgo bajo condiciones acordadas. Al firmarla no se entrega al proyecto el máximo garantizado como ingreso disponible."
+      },
+      {
+        "title": "Identificar a qué agente corresponde cada papel",
+        "text": "En el Perú pueden participar organismos multilaterales de desarrollo como el BID y CAF, entidades del Estado, intermediarios financieros y organizaciones que usan el servicio. Conviene registrar quién aporta cada recurso, qué condiciones lo acompañan y quién responde por la operación futura. Un apoyo externo abre posibilidades y también exige evaluar costos, obligaciones y resultados verificables para el Perú."
+      }
+    ],
+    "problem": "Caso simulado. Una institución de cooperación financia un estudio de S/ 30 000 con un aporte no reembolsable que se usa solo para ese estudio. Un banco presta S/ 300 000 para un centro de almacenamiento. Una garantía cubre el 40 % de una pérdida verificada elegible, hasta S/ 120 000. Supón una pérdida elegible de S/ 80 000. ¿Cuánto cubriría y cuánto recibió realmente el proyecto para construcción?",
+    "steps": [
+      "Distingue el presupuesto para el estudio de los usos del préstamo. Se recibieron S/ 300 000 para construir y S/ 30 000 para el estudio.",
+      "Multiplica la pérdida elegible por 0,40. Resultan S/ 32 000, dentro del tope de S/ 120 000.",
+      "Separa el monto cubierto de la obligación del préstamo. La garantía protege frente a una pérdida bajo las condiciones dadas. No aumenta el dinero de construcción."
+    ],
+    "answer": "La garantía cubriría S/ 32 000 en el supuesto. El dinero recibido para la obra fue S/ 300 000. Para valorar el proyecto faltan las condiciones de devolución, mantenimiento y uso del centro.",
+    "research": "Dibuja una red de participantes de un proyecto ficticio de almacenamiento. Distingue quién realiza la asistencia, quién presta, quién usa las instalaciones y quién debería informar resultados en el tiempo.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame tres apoyos ficticios para un proyecto peruano, uno de formación, uno de crédito y otro de garantía parcial. Hazme separar fondos recibidos, obligaciones y coberturas. Pregunta qué resultado verificaría un beneficio público. Usa datos simulados y fuentes oficiales. No pidas información personal ni sugieras productos reales. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué registro evita sumar el mismo apoyo como financiamiento y como cobertura?",
+      "options": [
+        "Separar el desembolso del préstamo del máximo que podría cubrir la garantía.",
+        "Registrar el desembolso como si se hubiera devuelto el mismo día.",
+        "Contar el límite completo de la garantía como dinero recibido por la central."
+      ],
+      "correct": 0,
+      "type": "choice",
+      "hint": "Identifica qué monto depende de que exista una pérdida elegible.",
+      "explanation": "El desembolso entra a la obra. La garantía puede cubrir un riesgo según sus condiciones y no suma el tope al dinero disponible."
+    },
+    "extras": [
+      {
+        "q": "¿Cuánto cubre el 40 % de una pérdida elegible de S/ 80 000 si su tope es S/ 120 000? Escribe el número de soles.",
+        "type": "number",
+        "answers": [
+          "32000"
+        ],
+        "hint": "Calcula el porcentaje y compáralo con el límite de la garantía.",
+        "explanation": "El 40 % de 80 000 son 32 000 soles. No se alcanza el tope, así que se conserva ese valor."
+      },
+      {
+        "q": "¿Qué dato resulta más útil para evaluar el beneficio directo del almacén después de construirlo?",
+        "options": [
+          "Cuántos nombres de organismos aparecen en el encabezado del acuerdo.",
+          "El valor máximo de la cobertura aunque no se conozca el uso del almacén.",
+          "Cuánto producto se conservó y qué costo tuvo operar el centro durante la campaña."
+        ],
+        "correct": 2,
+        "type": "choice",
+        "hint": "Piensa en una consecuencia para los productores y un costo de operación.",
+        "explanation": "La conservación observada y su costo ayudan a valorar el servicio. El instrumento financiero aislado no mide esa prestación."
+      }
+    ],
+    "diagram": {
+      "title": "Tres apoyos con papeles diferentes",
+      "items": [
+        {
+          "label": "Estudio",
+          "detail": "S/ 30 000 para asistencia."
+        },
+        {
+          "label": "Préstamo",
+          "detail": "S/ 300 000 para construcción."
+        },
+        {
+          "label": "Garantía",
+          "detail": "S/ 32 000 de cobertura en el supuesto."
+        }
+      ]
+    },
+    "iconos": [
+      "🤝",
+      "📋",
+      "🏗️"
+    ],
+    "fig": "economia11 01",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 19",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=119"
+      },
+      {
+        "name": "MINEDU · Gestión responsable de recursos económicos, 5.º de secundaria (p. digital 60)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=60"
+      },
+      {
+        "name": "COFIDE · Participación de CAF en el capital y la gobernanza (2024)",
+        "url": "https://www.gob.pe/institucion/cofide/noticias/1001076-cofide-anuncia-fortalecimiento-institucional-con-participacion-de-caf-y-otras-instituciones-financieras-en-su-capital-y-gobernanza"
+      },
+      {
+        "name": "MEF · Financiamiento del desarrollo sostenible (2026)",
+        "url": "https://www.gob.pe/institucion/mef/noticias/1481828-mef-compartio-en-la-ocde-experiencia-peruana-sobre-financiamiento-de-desarrollo-sostenible"
+      }
+    ]
+  },
+  {
+    "id": "g11hse02",
+    "grade": 11,
+    "subject": "Ciencias Sociales",
+    "competency": "Gestiona responsablemente los recursos económicos",
+    "unit": "Cooperación, bloques y comercio mundial",
+    "title": "Distintas formas de integración, distintos efectos en el intercambio",
+    "intro": "Las economías pueden acordar reducir barreras en ciertos intercambios, coordinar procedimientos y compartir infraestructura. El Perú participa en la Comunidad Andina y en la Alianza del Pacífico, y tiene un acuerdo de complementación económica con el Mercosur. Cada relación tiene su propio alcance.",
+    "sections": [
+      {
+        "title": "Separar trato comercial y facilitación",
+        "text": "Un acuerdo puede establecer condiciones para una preferencia. Se consulta la norma aplicable al producto, al destino y a la operación. La facilitación busca reducir obstáculos como trámites duplicados y demoras previsibles. Puede mejorar el intercambio aunque el arancel del ejemplo se mantenga."
+      },
+      {
+        "title": "Reconocer que los arreglos se superponen",
+        "text": "Una unión aduanera, como la de la Unión Europea, aplica un arancel común frente a terceros. Un foro de cooperación como APEC facilita el trabajo entre economías del Pacífico y sus compromisos por sí solos no crean una preferencia arancelaria. Cada arreglo tiene instrumentos propios. Al comparar dos circuitos, discrimina qué se logra por un acuerdo, por coordinación entre autoridades y por capacidad logística del exportador."
+      }
+    ],
+    "problem": "Caso simulado. Una asociación de Huánuco tiene dos rutas autorizadas con el mismo arancel para una muestra. En A el transporte cuesta S/ 180 y dos verificaciones demoran dos días cada una antes de salir. En B cuesta S/ 235. Una coordinación elimina la segunda verificación y la única revisión demora un día. El plazo previo al despacho es de dos días como máximo. ¿Qué ruta sirve y qué explica la diferencia?",
+    "steps": [
+      "Suma las demoras de A. Son cuatro días, por encima del máximo previo al despacho.",
+      "B requiere un día, dentro del plazo. Su transporte cuesta S/ 55 más que el de A.",
+      "Identifica que cambió el procedimiento de verificación. Como el caso mantiene igual el arancel, no atribuyas el menor tiempo a una rebaja tributaria."
+    ],
+    "answer": "B es la opción que respeta el plazo. La mejora se explica por la facilitación del trámite. Una recomendación real requeriría además confirmar condiciones del producto, costos y resultados en tiempo de traslado.",
+    "research": "Elige dos acuerdos peruanos del portal de Mincetur. Anota qué temas coordinan y busca por separado una regla de trato comercial y una medida de facilitación. Usa el texto del acuerdo para explicar su alcance.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame dos rutas simuladas con distintos costos, esperas y un mismo arancel. Pídeme identificar la restricción que decide y qué política de integración podría modificar el obstáculo. Usa datos simulados y fuentes oficiales. No pidas información personal ni sugieras productos reales. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué resultado del caso proviene de simplificar verificaciones?",
+      "options": [
+        "El arancel de B vale menos porque el transporte tiene otro precio.",
+        "Se puede iniciar el despacho de B antes, aunque el arancel siga igual.",
+        "Todas las exportaciones futuras usan el mismo trato sin revisar el producto."
+      ],
+      "correct": 1,
+      "type": "choice",
+      "hint": "Identifica qué dato cambió al eliminar una revisión.",
+      "explanation": "Quitar un paso reduce la demora previa. El caso mantiene el arancel y no permite extenderse a otras mercancías."
+    },
+    "extras": [
+      {
+        "q": "¿Cuántos soles más cuesta el transporte de B si A cuesta 180 y B 235? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "55"
+        ],
+        "hint": "Calcula la diferencia de los dos costos en la misma moneda.",
+        "explanation": "Doscientos treinta y cinco menos ciento ochenta son cincuenta y cinco soles."
+      },
+      {
+        "q": "¿Cuál conclusión se sostiene al saber que Perú tiene un acuerdo con otro bloque?",
+        "options": [
+          "El tratamiento aplicable se verifica según el acuerdo y la operación concreta.",
+          "Toda preferencia de cualquier otro bloque se transfiere a esa relación.",
+          "El costo de transporte queda fijado automáticamente por la pertenencia al bloque."
+        ],
+        "correct": 0,
+        "type": "choice",
+        "hint": "Distingue la existencia de un instrumento de sus cláusulas para un caso.",
+        "explanation": "Los acuerdos tienen ámbitos y condiciones definidos. La mera existencia de un acuerdo no establece el trato concreto."
+      }
+    ],
+    "diagram": {
+      "title": "Menos demora sin variar el arancel",
+      "items": [
+        {
+          "label": "Ruta A",
+          "detail": "4 días y S/ 180 de transporte."
+        },
+        {
+          "label": "Ruta B",
+          "detail": "1 día y S/ 235 de transporte."
+        },
+        {
+          "label": "Plazo máximo",
+          "detail": "2 días antes del despacho."
+        }
+      ]
+    },
+    "iconos": [
+      "🌐",
+      "🛤️",
+      "📦"
+    ],
+    "fig": "economia11 02",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 19",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=119"
+      },
+      {
+        "name": "MINEDU · Gestión responsable de recursos económicos, 5.º de secundaria (p. digital 60)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=60"
+      },
+      {
+        "name": "Mincetur · Perú y la Comunidad Andina",
+        "url": "https://www.acuerdoscomerciales.gob.pe/En_Vigencia/Comunidad_Andina/inicio.html"
+      },
+      {
+        "name": "Mincetur · Perú y la Alianza del Pacífico",
+        "url": "https://www.acuerdoscomerciales.gob.pe/En_Vigencia/Alianza_Pacifico/inicio.html"
+      },
+      {
+        "name": "Mincetur · Acuerdo de complementación económica con el Mercosur",
+        "url": "https://www.acuerdoscomerciales.gob.pe/En_Vigencia/Mercosur/inicio.html"
+      },
+      {
+        "name": "Indecopi · Cooperación de APEC y guías sobre conocimientos colectivos",
+        "url": "https://www.gob.pe/institucion/indecopi/noticias/913417-apec-2024-indecopi-presenta-guias-en-quechua-aymara-ashaninka-y-awajun-para-proteger-conocimientos-colectivos-de-pueblos-indigenas"
+      },
+      {
+        "name": "Mincetur · Comisión para la Facilitación del Comercio Exterior (2026)",
+        "url": "https://www.gob.pe/institucion/mincetur/noticias/1492247-mincetur-lidero-la-tercera-sesion-de-la-comision-multisectorial-para-la-facilitacion-del-comercio-exterior-del-2026"
+      }
+    ]
+  },
+  {
+    "id": "g11hse03",
+    "grade": 11,
+    "subject": "Ciencias Sociales",
+    "competency": "Gestiona responsablemente los recursos económicos",
+    "unit": "Cooperación, bloques y comercio mundial",
+    "title": "Una exportación y el valor nuevo en cada etapa",
+    "intro": "Una cooperativa, un taller de procesamiento y un importador participan en una cadena de exportación. Si se suman los precios de venta de todas las etapas, el precio del insumo reaparece varias veces. Mirar el valor agregado ayuda a distinguir cuánto se generó en cada lugar.",
+    "sections": [
+      {
+        "title": "Restar los consumos intermedios",
+        "text": "El valor agregado de una etapa es el valor de su producción menos el costo de los bienes y servicios intermedios consumidos al producirla. En una cadena simple, una venta anterior que se usa como insumo se resta en la etapa siguiente. Se mantienen los salarios y el excedente como componentes posibles del nuevo valor."
+      },
+      {
+        "title": "Definir el alcance antes de comparar",
+        "text": "El valor bruto exportado refleja el valor total de la venta al exterior. Puede incluir insumos importados y aportes peruanos de varias actividades. Una cifra grande de exportación no revela por sí sola qué participación local tiene la cadena, ni cómo se distribuye ese valor entre quienes trabajan o invierten."
+      }
+    ],
+    "problem": "Caso simulado. Una cooperativa de Ayacucho vende insumos por S/ 40 y en este modelo no incurre en consumos intermedios. Un taller peruano usa esos insumos y agrega envases importados que cuestan S/ 20. Exporta el lote por S/ 100. Esos son todos los consumos intermedios del modelo. ¿Cuánto valor agrega cada etapa peruana?",
+    "steps": [
+      "Como la cooperativa no compra insumos intermedios en el modelo, su aporte es S/ 40.",
+      "El taller resta el insumo local de S/ 40 y el envase importado de S/ 20 al valor de salida de S/ 100. Agrega S/ 40.",
+      "Suma ambos aportes peruanos, S/ 80. Revisa que al incorporar los S/ 20 del insumo importado se llegue al valor bruto de S/ 100."
+    ],
+    "answer": "Las dos etapas agregan S/ 40 cada una y el aporte peruano suma S/ 80. Los S/ 100 de exportación incluyen el insumo importado. Aún faltan datos para conocer remuneraciones o ganancias de cada participante.",
+    "research": "Simula un producto con una etapa agrícola, otra de empaque y un servicio de transporte. Indica qué se consume en cada etapa, evita duplicar ventas intermedias y distingue contribuciones locales de importadas.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame una cadena de tres etapas de un producto peruano con un insumo importado. Pídeme calcular valor agregado y señalar qué habría que medir antes de afirmar que subió el ingreso de los trabajadores. Usa datos simulados y fuentes oficiales. No pidas información personal ni sugieras productos reales. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "Si el taller compra por S/ 40 a la cooperativa, ¿por qué se resta esa compra al calcular su propio valor agregado?",
+      "options": [
+        "Porque es un insumo intermedio cuyo valor ya se incorporó en la etapa anterior.",
+        "Porque el monto exportado se registra siempre sin considerar costos.",
+        "Porque toda compra peruana equivale a una pérdida definitiva del país."
+      ],
+      "correct": 0,
+      "type": "choice",
+      "hint": "Sigue qué valor entró al taller antes de que este realice su trabajo.",
+      "explanation": "La resta permite medir cuánto nuevo valor generó el taller. El valor de la cooperativa se registra en la parte de la cadena que lo produjo."
+    },
+    "extras": [
+      {
+        "q": "Si se exporta por S/ 150 y el único insumo importado cuesta S/ 25, ¿cuál es el valor agregado nacional con las simplificaciones del caso? Escribe los soles.",
+        "type": "number",
+        "answers": [
+          "125"
+        ],
+        "hint": "Resta el aporte importado del valor total.",
+        "explanation": "Ciento cincuenta menos veinticinco son ciento veinticinco soles de aporte nacional en ese modelo."
+      },
+      {
+        "q": "¿Qué información adicional se necesita para saber quién se benefició de un aumento exportador?",
+        "options": [
+          "Solo el total bruto de exportación en la segunda campaña.",
+          "Cómo cambiaron salarios, ganancias y otros ingresos de quienes participan.",
+          "El número de países mencionados en el resumen del pedido."
+        ],
+        "correct": 1,
+        "type": "choice",
+        "hint": "Distingue el volumen de la operación de cómo se reparte lo generado.",
+        "explanation": "El valor exportado no permite determinar la distribución del ingreso entre agentes sin datos adicionales."
+      }
+    ],
+    "diagram": {
+      "title": "La cadena agrega valor por etapas",
+      "items": [
+        {
+          "label": "Cooperativa",
+          "detail": "S/ 40 de valor añadido."
+        },
+        {
+          "label": "Taller peruano",
+          "detail": "S/ 40 después de restar insumos."
+        },
+        {
+          "label": "Envase importado",
+          "detail": "S/ 20 dentro de una exportación de S/ 100."
+        }
+      ]
+    },
+    "iconos": [
+      "📦",
+      "🧮",
+      "🔗"
+    ],
+    "fig": "economia11 03",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 19",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=119"
+      },
+      {
+        "name": "MINEDU · Gestión responsable de recursos económicos, 5.º de secundaria (p. digital 60)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=60"
+      },
+      {
+        "name": "Instituto Nacional de Estadística e Informática · Producto bruto interno por departamentos, 2007–2025 (PDF del estante) · pág. digital 23",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/11190136/8981124-peru-producto-bruto-interno-por-departamentos-2007-2025.pdf?v=1798494824#page=23"
+      },
+      {
+        "name": "Mincetur · Perú y la Alianza del Pacífico",
+        "url": "https://www.acuerdoscomerciales.gob.pe/En_Vigencia/Alianza_Pacifico/inicio.html"
+      }
+    ]
+  },
+  {
+    "id": "g11hse04",
+    "grade": 11,
+    "subject": "Ciencias Sociales",
+    "competency": "Gestiona responsablemente los recursos económicos",
+    "unit": "Cooperación, bloques y comercio mundial",
+    "title": "Cumplir estándares tiene un costo fijo y puede abrir mercados",
+    "intro": "Una asociación peruana evalúa vender lotes a dos compradores. Uno pide una verificación documentada de calidad que serviría para varias entregas. Su precio unitario es mayor, pero si se concreta una sola entrega podría no alcanzar para cubrir el costo de acceso.",
+    "sections": [
+      {
+        "title": "Comparar precio neto y volumen firme",
+        "text": "Resta el costo variable adicional a la diferencia de precios por unidad. Luego compara el margen acumulado con el costo fijo de verificación. Usa la cantidad que el comprador se comprometió a recibir en condiciones comparables. Una intención de compra no da la misma seguridad que un pedido confirmado."
+      },
+      {
+        "title": "Evaluar acceso, calidad y oportunidad",
+        "text": "Cumplir un estándar verificable puede reducir rechazos o permitir una relación comercial estable. También puede excluir temporalmente a quienes no pueden costear el requisito. Las pruebas compartidas, la capacitación o la cooperación pueden reducir ese obstáculo si conservan la calidad y las verificaciones necesarias."
+      }
+    ],
+    "problem": "Caso simulado. Un comprador de artesanías ofrece S/ 5 más por pieza respecto de una opción de igual calidad y plazo. Para atenderlo se incurre en S/ 1 adicional por pieza y una sola verificación de S/ 2 400 para la campaña. Hay un pedido firme de 450 piezas y una posibilidad de 250 más. ¿Qué volumen cubriría el costo fijo y cómo evaluarías los dos escenarios?",
+    "steps": [
+      "Resta S/ 1 adicional por pieza a los S/ 5 de mayor ingreso. Quedan S/ 4 por pieza para cubrir la verificación.",
+      "Divide 2 400 entre 4. Hacen falta 600 piezas para llegar al equilibrio incremental.",
+      "Con 450 piezas se obtienen S/ 1 800 adicionales, faltan S/ 600. Con 700 se obtienen S/ 2 800, que superan por S/ 400 el costo fijo."
+    ],
+    "answer": "Solo el escenario de 700 piezas arroja un saldo incremental favorable y contiene una cantidad todavía incierta. El grupo puede evaluar un compromiso de volumen o una verificación compartida antes de sostener la propuesta.",
+    "research": "Diseña dos escenarios para un taller ficticio con requisitos de acceso diferentes. Identifica qué pasa al compartir un costo fijo sin eliminar controles y qué sucede si baja el volumen confirmado.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Simula un pedido local y uno internacional con diferencia de precio, costo unitario adicional y control de calidad compartido. Pídeme calcular el punto de equilibrio y defender una decisión ante un volumen incierto. Usa datos simulados y fuentes oficiales. No pidas información personal ni sugieras productos reales. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué cantidad es la más sólida para evaluar un costo fijo que se pagará por adelantado?",
+      "options": [
+        "La cantidad comprometida en las condiciones del caso, con un escenario aparte para pedidos posibles.",
+        "El promedio de las ventas de todos los productos de la feria, aunque sean otras líneas.",
+        "La mayor cantidad mencionada sumando todas las conversaciones sin compromiso."
+      ],
+      "correct": 0,
+      "type": "choice",
+      "hint": "Distingue la evidencia de un pedido de la posibilidad comercial.",
+      "explanation": "El pedido confirmado permite valorar qué parte del costo se cubriría en un escenario con respaldo. Las opciones futuras deben mantenerse identificadas."
+    },
+    "extras": [
+      {
+        "q": "Si el margen incremental neto es S/ 4 por unidad y el costo fijo S/ 2 400, ¿qué número de piezas llega al equilibrio? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "600"
+        ],
+        "hint": "Divide el costo fijo por lo que aporta una pieza.",
+        "explanation": "Dos mil cuatrocientos entre cuatro da seiscientas piezas."
+      },
+      {
+        "q": "¿Cuál mejora puede reducir la barrera sin renunciar a la calidad pedida?",
+        "options": [
+          "Eliminar el costo variable de la comparación aunque el taller sí lo pague.",
+          "Compartir la verificación con otros productores si se conserva su validez para los lotes.",
+          "Cambiar la etiqueta para que el comprador crea que la prueba se hizo."
+        ],
+        "correct": 1,
+        "type": "choice",
+        "hint": "Busca una reducción efectiva que mantenga la condición verificada.",
+        "explanation": "Una verificación conjunta puede repartir un costo si el procedimiento y el comprador la aceptan para los lotes."
+      }
+    ],
+    "diagram": {
+      "title": "El volumen firme condiciona la decisión",
+      "items": [
+        {
+          "label": "Aporte por pieza",
+          "detail": "S/ 5 de diferencia menos S/ 1 variable."
+        },
+        {
+          "label": "Punto de equilibrio",
+          "detail": "600 piezas con el aporte de S/ 4."
+        },
+        {
+          "label": "Pedido firme",
+          "detail": "450 piezas, por debajo del equilibrio."
+        }
+      ]
+    },
+    "iconos": [
+      "🧮",
+      "📋",
+      "🚢"
+    ],
+    "fig": "economia11 04",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 19",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=119"
+      },
+      {
+        "name": "MINEDU · Gestión responsable de recursos económicos, 5.º de secundaria (p. digital 60)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=60"
+      },
+      {
+        "name": "Mincetur · Ruta Productiva Exportadora",
+        "url": "https://www.gob.pe/institucion/mincetur/noticias/1490488-mincetur-organizaciones-de-productores-y-mipymes-ya-pueden-postular-a-la-ruta-productiva-exportadora"
+      },
+      {
+        "name": "Mincetur · Comisión para la Facilitación del Comercio Exterior (2026)",
+        "url": "https://www.gob.pe/institucion/mincetur/noticias/1492247-mincetur-lidero-la-tercera-sesion-de-la-comision-multisectorial-para-la-facilitacion-del-comercio-exterior-del-2026"
+      }
+    ]
+  },
+  {
+    "id": "g11hse05",
+    "grade": 11,
+    "subject": "Ciencias Sociales",
+    "competency": "Gestiona responsablemente los recursos económicos",
+    "unit": "Riesgos externos y respuestas de política",
+    "title": "Un saldo en dólares no resuelve una falta de soles hoy",
+    "intro": "Un taller exportador de Junín cobra una parte de sus ventas en dólares y paga en esa moneda algunos insumos. El saldo de dólares puede ser favorable al final del mes. Aun así, una obligación temprana puede requerir soles antes de recibir el cobro pactado.",
+    "sections": [
+      {
+        "title": "Separar monto neto y calendario",
+        "text": "Convierte cobros y pagos con el tipo de cambio de la fecha considerada. Si son simultáneos y usan la misma cotización, se puede calcular sobre el monto neto. Si vencen en fechas distintas, un saldo futuro no reemplaza la capacidad para cumplir un pago hoy."
+      },
+      {
+        "title": "Probar escenarios de exposición",
+        "text": "Una subida del precio del dólar en soles aumenta el valor en soles de un cobro en dólares y el costo de un pago en esa moneda. El efecto neto depende de cuánto se cobra, cuánto se paga y cuándo ocurre cada conversión. Antes de decidir, compara calendarios y revisa qué supuestos se mantienen."
+      }
+    ],
+    "problem": "Caso simulado. El taller paga US$ 2 000 el día 10 y cobra US$ 3 500 el día 25. Tiene S/ 7 500 disponibles el día 10. En A ambas conversiones ocurren a S/ 3,60 por dólar. En B ambas ocurren a S/ 3,90. Ignora otras transacciones y comisiones. ¿Qué sucede con el saldo de la operación y la capacidad para pagar el día 10?",
+    "steps": [
+      "Calcula los pagos. A necesita S/ 7 200 y deja S/ 300 de la disponibilidad inicial. B necesita S/ 7 800 y le faltan S/ 300 ese día.",
+      "Calcula el neto de la operación si los pagos y cobros llegan a realizarse. Son US$ 1 500, equivalentes a S/ 5 400 en A y S/ 5 850 en B.",
+      "Contrasta las dos medidas. B tiene mayor saldo neto expresado en soles y, con el dinero disponible, no cubre el pago anterior al cobro."
+    ],
+    "answer": "El resultado neto sube S/ 450 en B, pero aparece un faltante de S/ 300 el día 10. Al evaluar el proyecto, el plazo y moneda de cada compromiso son tan importantes como el saldo final.",
+    "research": "Construye una tabla con dos pagos y un cobro en moneda extranjera en fechas distintas. Señala qué fecha concentra el riesgo y qué cambio de calendario podría examinar el equipo ficticio.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame un calendario simulado de cobros y pagos de comercio exterior. Pídeme convertir cada monto y comparar el efecto en el saldo final y en un pago anterior al ingreso. Usa datos simulados y fuentes oficiales. No pidas información personal ni sugieras productos reales. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué indica mejor si se puede pagar una obligación que vence antes del cobro de exportación?",
+      "options": [
+        "El tipo de cambio promediado entre las fechas del primer y último pago.",
+        "La suma anual de las exportaciones sin indicar cuándo se cobran.",
+        "Los recursos disponibles convertidos a la moneda exigida en la fecha de vencimiento."
+      ],
+      "correct": 2,
+      "type": "choice",
+      "hint": "Fija primero el momento exacto de la obligación.",
+      "explanation": "El pago depende de liquidez disponible en su fecha. El total del periodo puede ocultar un faltante temporal."
+    },
+    "extras": [
+      {
+        "q": "En el escenario B, ¿cuántos soles faltan al vencer un pago de US$ 2 000 si la cotización es S/ 3,90 y hay S/ 7 500? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "300"
+        ],
+        "hint": "Convierte primero el monto en dólares y resta la disponibilidad.",
+        "explanation": "Dos mil por 3,90 dan 7 800 soles. La disponibilidad es 7 500, así que faltan 300."
+      },
+      {
+        "q": "Si una asociación es compradora neta de dólares para fechas coincidentes, ¿qué efecto directo tendría que el dólar cueste más soles en esas fechas?",
+        "options": [
+          "Aumentaría el costo en soles del monto neto que debe comprar.",
+          "Se mantendría el costo en soles para cualquier monto neto.",
+          "Disminuiría el costo en soles porque cada dólar entrega más soles al cobrarse."
+        ],
+        "correct": 0,
+        "type": "choice",
+        "hint": "Distingue si el agente tiene que adquirir dólares o recibirlos.",
+        "explanation": "Quien compra un saldo de dólares necesita pagar más soles por cada unidad de moneda extranjera."
+      }
+    ],
+    "diagram": {
+      "title": "El saldo no sustituye la disponibilidad",
+      "items": [
+        {
+          "label": "Pago en B",
+          "detail": "S/ 7 800 el día 10."
+        },
+        {
+          "label": "Disponibilidad inicial",
+          "detail": "S/ 7 500, faltan S/ 300."
+        },
+        {
+          "label": "Neto si se realizan ambos flujos",
+          "detail": "S/ 5 850 en el escenario B."
+        }
+      ]
+    },
+    "iconos": [
+      "💱",
+      "📅",
+      "📦"
+    ],
+    "fig": "economia11 05",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 19",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=119"
+      },
+      {
+        "name": "MINEDU · Gestión responsable de recursos económicos, 5.º de secundaria (p. digital 60)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=60"
+      },
+      {
+        "name": "BCRPData · Tipo de Cambio Nominal Promedio (S/ por US$) · PN01246PM",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PN01246PM/html/2025-1/2026-11"
+      }
+    ]
+  },
+  {
+    "id": "g11hse06",
+    "grade": 11,
+    "subject": "Ciencias Sociales",
+    "competency": "Gestiona responsablemente los recursos económicos",
+    "unit": "Riesgos externos y respuestas de política",
+    "title": "Los precios de exportar e importar se mueven en proporciones distintas",
+    "intro": "En el comercio internacional, lo que pueden comprar los ingresos por exportaciones depende también del precio de las importaciones. Un país puede recibir más por un volumen exportado y perder capacidad de compra respecto del conjunto de importaciones si sus precios crecen más.",
+    "sections": [
+      {
+        "title": "Comparar índices con la misma base",
+        "text": "Un índice de relación de intercambio puede expresarse como el índice de precios de exportación dividido entre el índice de precios de importación, multiplicado por cien. Si ambos parten de 100, una caída del resultado indica que el precio relativo de las exportaciones se deterioró respecto de esa base."
+      },
+      {
+        "title": "Separar precios, volúmenes y decisiones",
+        "text": "La relación de intercambio compara precios relativos. El saldo comercial incorpora además cantidades y operaciones realizadas. Para discutir un riesgo para el Perú, identifica qué insumos se vuelven relativamente caros y qué alternativas podrían reducir la exposición, como otra fuente verificada o un uso más eficiente del recurso."
+      }
+    ],
+    "problem": "Caso simulado. El índice de precios de exportación sube de 100 a 110. El índice de importación pasa de 100 a 125. Ambos usan la misma base. Una asociación peruana observa que subió el precio de lo que vende, pero también el de una máquina importada necesaria. ¿Qué señala la relación de intercambio de las canastas del ejemplo?",
+    "steps": [
+      "Divide 110 entre 125 para comparar los precios relativos. El cociente es 0,88.",
+      "Multiplica por 100 y obtén un índice de 88. Frente a la base de 100, el cociente se reduce 12 %.",
+      "Distingue el indicador de precios del saldo comercial. Falta saber cuántas unidades se vendieron y compraron, y la máquina concreta puede variar de otra forma."
+    ],
+    "answer": "El índice baja a 88 pese al encarecimiento de las exportaciones. La canasta exportada compra relativamente menos de la canasta importada en el modelo. El resultado orienta un análisis de exposición, no demuestra por sí solo que el país exportó menos.",
+    "research": "Construye dos escenarios de comercio con índices simulados. Compara precios relativos y luego cambia solo los volúmenes. Explica cómo pueden variar de manera distinta la relación de intercambio y el saldo.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame índices ficticios con base igual para exportaciones e importaciones. Hazme calcular la relación y reconocer qué cantidades, costos y precios concretos necesitaría antes de decidir una compra pública. Usa datos simulados y fuentes oficiales. No pidas información personal ni sugieras productos reales. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Cuándo mejora la relación de intercambio respecto de la base 100 si ambos índices se miden del mismo modo?",
+      "options": [
+        "Cuando los precios de importación suben más, y ambos índices iniciaron en cien.",
+        "Cuando se exportan más toneladas, aunque no cambie la proporción de precios.",
+        "Cuando los precios de exportación suben proporcionalmente más que los precios de importación."
+      ],
+      "correct": 2,
+      "type": "choice",
+      "hint": "El indicador divide dos precios relativos, no dos volúmenes.",
+      "explanation": "Si el numerador crece proporcionalmente más, el cociente de los índices aumenta."
+    },
+    "extras": [
+      {
+        "q": "Con índice exportador de 110 e importador de 125, ¿cuánto vale la relación de intercambio en base 100? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "88"
+        ],
+        "hint": "Divide 110 entre 125 y multiplica por cien.",
+        "explanation": "El cociente 0,88 se expresa como un índice de 88 respecto de la base."
+      },
+      {
+        "q": "¿Qué decisión se puede fundamentar mejor al observar el encarecimiento relativo de un grupo de insumos?",
+        "options": [
+          "Estudiar fuentes verificadas y comparar costos de sustitución o reducción de uso.",
+          "Cancelar todas las compras externas aunque todavía se necesite el insumo.",
+          "Declarar que todo exportador vendió menos sin mirar sus contratos."
+        ],
+        "correct": 0,
+        "type": "choice",
+        "hint": "Busca una respuesta que examina una exposición concreta.",
+        "explanation": "Revisar alternativas permite valorar factibilidad y riesgos. El indicador agregado no ordena una sustitución automática."
+      }
+    ],
+    "diagram": {
+      "title": "Suben ambos precios y cae su cociente",
+      "items": [
+        {
+          "label": "Exportación",
+          "detail": "Índice 110."
+        },
+        {
+          "label": "Importación",
+          "detail": "Índice 125."
+        },
+        {
+          "label": "Relación de intercambio",
+          "detail": "Índice 88, base inicial 100."
+        }
+      ]
+    },
+    "iconos": [
+      "📈",
+      "📦",
+      "⚖️"
+    ],
+    "fig": "economia11 06",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 19",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=119"
+      },
+      {
+        "name": "MINEDU · Gestión responsable de recursos económicos, 5.º de secundaria (p. digital 60)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=60"
+      },
+      {
+        "name": "BCRPData · Balanza Comercial en millones de dólares, valores FOB · PM40036BA",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/anuales/resultados/PM40036BA/html"
+      },
+      {
+        "name": "BCRPData · Tipo de Cambio Nominal Promedio (S/ por US$) · PN01246PM",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PN01246PM/html/2025-1/2026-11"
+      }
+    ]
+  },
+  {
+    "id": "g11hse07",
+    "grade": 11,
+    "subject": "Ciencias Sociales",
+    "competency": "Gestiona responsablemente los recursos económicos",
+    "unit": "Riesgos externos y respuestas de política",
+    "title": "Responder a un alza de precios exige diagnosticar su origen",
+    "intro": "Un aumento del costo de transporte puede encarecer ciertos alimentos. Otra situación es que los precios suban en muchos sectores durante varios meses. Ambos cambios pueden elevar un índice, pero plantean preguntas distintas sobre cuánto durará la presión y cómo respondería la actividad económica.",
+    "sections": [
+      {
+        "title": "Leer la política monetaria como un mecanismo",
+        "text": "El Banco Central de Reserva del Perú tiene la finalidad de preservar la estabilidad monetaria. Su tasa de referencia influye en condiciones financieras y en decisiones de gasto y ahorro con rezagos. El cambio de la referencia no fija automáticamente cada tasa de préstamo y no reabre una ruta de transporte interrumpida."
+      },
+      {
+        "title": "Separar las contribuciones y la persistencia",
+        "text": "Para una canasta simplificada de dos grupos, pondera cada variación por el peso del grupo. Interesa si el aumento se concentra o se extiende, si cambian las expectativas sobre el futuro y cómo llega a otros precios. Para reducir un obstáculo de transporte, también se evalúan acciones de oferta y logística de las autoridades competentes."
+      }
+    ],
+    "problem": "Caso simulado. En un periodo, los alimentos tienen peso 20 % y suben 8 %. Los demás rubros pesan 80 % y suben 2 %. El alza alimentaria siguió a una interrupción de rutas. ¿Cuánto aporta cada grupo a la variación del índice simulado y qué datos se necesitan antes de concluir que la presión persistirá?",
+    "steps": [
+      "Multiplica el 8 % de variación del grupo por su peso de 0,20. El aporte al índice es de 1,6 puntos.",
+      "Multiplica 0,80 por 2. El grupo restante también aporta 1,6 puntos. La variación ponderada suma 3,2 % en el modelo.",
+      "Investiga meses siguientes, amplitud del aumento, disponibilidad de alimentos y expectativas. Dos grupos de un periodo no bastan para atribuir una presión persistente a mayor demanda."
+    ],
+    "answer": "Los aportes al índice son iguales aunque los dos grupos tuvieron variaciones distintas. Hay una pista sobre la oferta de alimentos. Para evaluar una respuesta monetaria se debe observar si los aumentos se vuelven generales y persistentes.",
+    "research": "Construye dos canastas simuladas con igual inflación total. En una concentra el aumento en un producto y en la otra reparte el aumento. Explica qué evidencia adicional buscarías en cada caso.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame un aumento simulado de precios en un grupo con peso conocido. Pídeme calcular su contribución, reconocer una posible causa y proponer qué datos ayudarían a distinguir un episodio transitorio de uno persistente. Usa datos simulados y fuentes oficiales. No pidas información personal ni sugieras productos reales. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué afirmación describe una limitación de subir la tasa de referencia si una vía quedó bloqueada?",
+      "options": [
+        "Puede influir en condiciones financieras, pero no repone físicamente la oferta interrumpida.",
+        "Financia directamente el arreglo de la vía por decisión del BCRP.",
+        "Obliga a que todos los comercios reduzcan por igual sus precios antes del siguiente día."
+      ],
+      "correct": 0,
+      "type": "choice",
+      "hint": "Separa un mecanismo de crédito de reparar una carretera.",
+      "explanation": "La política monetaria actúa por condiciones financieras y otros canales. Resolver un problema físico corresponde a otras medidas."
+    },
+    "extras": [
+      {
+        "q": "Una categoría pesa 25 % de una canasta simulada y sus precios suben 12 %. ¿Cuántos puntos porcentuales aporta al índice ponderado? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "3"
+        ],
+        "hint": "Multiplica la variación de la categoría por su peso decimal.",
+        "explanation": "El aporte es 12 × 0,25 = 3 puntos porcentuales."
+      },
+      {
+        "q": "¿Qué seguimiento ayuda a investigar si la subida se está generalizando?",
+        "options": [
+          "Sustituir la serie mensual por el monto total de un préstamo familiar.",
+          "Comparar variaciones de varios rubros y expectativas durante los meses siguientes.",
+          "Mirar solo si el precio de un mismo alimento supera al de ayer."
+        ],
+        "correct": 1,
+        "type": "choice",
+        "hint": "Busca un conjunto de datos capaz de mostrar persistencia y amplitud.",
+        "explanation": "Varios rubros y periodos muestran si el alza se propaga. Una observación puntual no caracteriza la economía."
+      }
+    ],
+    "diagram": {
+      "title": "Dos aportes de la misma magnitud",
+      "items": [
+        {
+          "label": "Alimentos",
+          "detail": "0,20 × 8 = 1,6 puntos porcentuales."
+        },
+        {
+          "label": "Otros rubros",
+          "detail": "0,80 × 2 = 1,6 puntos porcentuales."
+        },
+        {
+          "label": "Total simulado",
+          "detail": "3,2 %, con persistencia aún por evaluar."
+        }
+      ]
+    },
+    "iconos": [
+      "📈",
+      "🛒",
+      "🧭"
+    ],
+    "fig": "economia11 07",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 19",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=119"
+      },
+      {
+        "name": "MINEDU · Gestión responsable de recursos económicos, 5.º de secundaria (p. digital 60)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=60"
+      },
+      {
+        "name": "MINJUSDH · Constitución Política del Perú, edición de agosto de 2025 (PDF) · pág. digital 68",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8775223/7255126-vigesima-constitucion-2025-08-25.pdf?v=1759507534#page=68"
+      },
+      {
+        "name": "BCRPData · Tasa de referencia de la política monetaria · PD04722MM",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PD04722MM/html"
+      },
+      {
+        "name": "BCRPData · Series mensuales de inflación",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/inflacion"
+      }
+    ]
+  },
+  {
+    "id": "g11hse08",
+    "grade": 11,
+    "subject": "Ciencias Sociales",
+    "competency": "Gestiona responsablemente los recursos económicos",
+    "unit": "Riesgos externos y respuestas de política",
+    "title": "Un ingreso de una sola vez cambia el margen fiscal del año",
+    "intro": "Un gobierno regional espera un ingreso extraordinario durante un año. Ya debe financiar servicios que se pagan todos los ejercicios. La política fiscal organiza decisiones sobre ingresos, gasto y financiamiento público y debe considerar el tiempo en que se mantienen sus compromisos.",
+    "sections": [
+      {
+        "title": "Distinguir recursos temporales y permanentes",
+        "text": "Un ingreso extraordinario permite atender un gasto puntual si el presupuesto y sus condiciones lo permiten. Si se usa para instalar un gasto recurrente, hay que calcular cómo se financiará cuando el ingreso desaparezca. Aun una obra puntual puede generar gastos de mantenimiento en años sucesivos."
+      },
+      {
+        "title": "Examinar efectos y restricciones fiscales",
+        "text": "Una medida de estabilización puede proteger población o servicios afectados por un choque, pero su costo y duración importan. Registra el margen que queda después de los compromisos y prueba un año posterior. No trates un excedente de caja del primer año como prueba de sostenibilidad."
+      }
+    ],
+    "problem": "Caso simulado. Una región dispone de S/ 150 millones recurrentes, con S/ 144 millones ya comprometidos cada año. Este año recibe S/ 20 millones extraordinarios que puede usar para una medida permitida. A cuesta S/ 18 millones cada año. B cuesta S/ 18 millones una vez y requiere S/ 2 millones de mantenimiento anual desde el año siguiente. ¿Qué ocurre el próximo año con cada opción?",
+    "steps": [
+      "Resta 144 de 150. El margen recurrente es S/ 6 millones. Este año los S/ 20 millones extraordinarios permiten cubrir un pago inicial de S/ 18 millones en cualquiera de las opciones.",
+      "En A al año siguiente la obligación nueva sigue siendo S/ 18 millones. Con el margen de 6, quedarían S/ 12 millones sin cubrir.",
+      "B deja una obligación de mantenimiento de S/ 2 millones que cabe en el margen recurrente, con S/ 4 millones restantes en el modelo."
+    ],
+    "answer": "B es compatible con las cifras de los dos años simulados. Para optar por ella aún hace falta justificar resultados, prioridad pública y que los supuestos de ingreso y mantenimiento se sostengan.",
+    "research": "Crea un caso fiscal simplificado con un ingreso por única vez y una nueva prestación recurrente. Calcula el margen para tres años y registra qué dato de mantenimiento modificaría la evaluación.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame ingresos ordinarios, un ingreso extraordinario y dos programas ficticios. Pídeme revisar su costo de varios años y explicar cuál riesgo de financiamiento nos muestra cada escenario. Usa datos simulados y fuentes oficiales. No pidas información personal ni sugieras productos reales. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Cuál dato debe examinarse antes de sostener que una obra de un solo año es financiable a futuro?",
+      "options": [
+        "La fecha del acto inicial de presentación del proyecto sin otros datos.",
+        "Solo el monto total disponible el año en que se construye.",
+        "El gasto de operación y mantenimiento que habrá que cubrir después de terminarla."
+      ],
+      "correct": 2,
+      "type": "choice",
+      "hint": "Considera qué desembolso aparece cuando la obra ya está en uso.",
+      "explanation": "Los gastos de mantenimiento pueden seguir cuando el ingreso extraordinario se acabe."
+    },
+    "extras": [
+      {
+        "q": "¿Cuántos millones de soles faltarían con un margen anual de 6 y un compromiso nuevo de 18 por año cuando termina el ingreso extraordinario? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "12"
+        ],
+        "hint": "Resta el margen de los gastos que quedan por financiar.",
+        "explanation": "Dieciocho menos seis son doce millones que no cubre el margen recurrente."
+      },
+      {
+        "q": "¿Qué ejemplo corresponde a una decisión de política fiscal?",
+        "options": [
+          "Fijar la tasa de referencia del BCRP para influir en el crédito.",
+          "Asignar gasto público temporal para recuperar un servicio interrumpido.",
+          "Emitir un hecho de importancia de una empresa inscrita en el mercado de valores."
+        ],
+        "correct": 1,
+        "type": "choice",
+        "hint": "Identifica qué decisión modifica el uso de recursos públicos en el presupuesto.",
+        "explanation": "Una asignación de gasto forma parte de la política fiscal. La tasa de referencia es un instrumento monetario."
+      }
+    ],
+    "diagram": {
+      "title": "El ingreso dura un año y los gastos pueden seguir",
+      "items": [
+        {
+          "label": "Margen recurrente",
+          "detail": "S/ 6 millones cada año."
+        },
+        {
+          "label": "Opción A",
+          "detail": "S/ 12 millones sin cubrir desde el segundo año."
+        },
+        {
+          "label": "Opción B",
+          "detail": "Mantenimiento de S/ 2 millones por año."
+        }
+      ]
+    },
+    "iconos": [
+      "🏛️",
+      "📅",
+      "🧮"
+    ],
+    "fig": "economia11 08",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 19",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=119"
+      },
+      {
+        "name": "MINEDU · Gestión responsable de recursos económicos, 5.º de secundaria (p. digital 60)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=60"
+      },
+      {
+        "name": "MEF · Guía del proyecto de presupuesto 2027 (p. digital 11)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10886350/8776869-guia-de-orientacion-al-ciudadano-del-proyecto-de-ley-del-presupuesto-publico-2027.pdf#page=11"
+      },
+      {
+        "name": "MEF · Estrategia de protección financiera ante desastres (2026)",
+        "url": "https://www.gob.pe/institucion/mef/noticias/1475567-mef-presenta-estrategia-para-fortalecer-la-capacidad-financiera-del-pais-frente-a-desastres"
+      }
+    ]
+  },
+  {
+    "id": "g11hse09",
+    "grade": 11,
+    "subject": "Ciencias Sociales",
+    "competency": "Gestiona responsablemente los recursos económicos",
+    "unit": "Supervisión, contratos y protección del consumidor",
+    "title": "Verificar qué actividad está autorizada en el sistema financiero",
+    "intro": "En el Perú hay autoridades con competencias distintas. La Superintendencia de Banca, Seguros y AFP supervisa las actividades y entidades de sus ámbitos, como la banca y los seguros. La Superintendencia del Mercado de Valores se ocupa del ámbito del mercado de valores. Una marca comercial no permite deducir qué autoridad corresponde.",
+    "sections": [
+      {
+        "title": "Distinguir regulación, supervisión y autorización",
+        "text": "La regulación establece obligaciones. La supervisión vigila su cumplimiento en los ámbitos que corresponden a cada entidad pública. Una autorización ampara determinadas actividades bajo condiciones. Verifica la denominación exacta del proveedor, la actividad ofrecida y el registro pertinente, sin dar por asegurado un resultado financiero."
+      },
+      {
+        "title": "Separar el producto del canal",
+        "text": "Una institución puede aparecer en un anuncio de un tercero sin que haya aprobado esa oferta. Un fondo ofrecido al público y un depósito bancario no se evalúan buscando las mismas características. La consulta empieza por identificar la operación y sigue con fuentes oficiales y condiciones escritas."
+      }
+    ],
+    "problem": "Caso simulado. Una cooperativa de productores recibe tres anuncios. A ofrece un depósito de una entidad que figura en una lista oficial del ámbito de SBS para la actividad anunciada. B ofrece participaciones de un fondo al público y no se ha cotejado su registro ante la SMV. C usa una marca parecida a A, con una razón social distinta. ¿Qué verificaciones corresponden y cuántas ofertas tienen evidencia suficiente de autorización del proveedor para esa actividad en este punto?",
+    "steps": [
+      "En A hay una coincidencia de nombre y actividad en una fuente pertinente. Aún se deben revisar el canal y las condiciones del producto.",
+      "En B corresponde consultar la información de ofertas y participantes del mercado bajo el alcance de la SMV. Sin cotejo queda pendiente.",
+      "En C, no transfieras la autorización de A a otra razón social. Solo A tiene en el supuesto evidencia sobre autorización del proveedor para lo anunciado."
+    ],
+    "answer": "Una de las tres ofertas pasó el cotejo preliminar de autorización de actividad. Ese resultado no equivale a validar la publicidad ni a eliminar el riesgo económico.",
+    "research": "Dibuja un cuadro con una entidad, su actividad y una evidencia institucional distinta. Inventa una segunda marca de nombre parecido y explica qué dato impide trasladar la autorización de una a otra.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame tres anuncios hipotéticos, cada uno con datos incompletos. Pídeme identificar el tipo de operación y los registros que consultaría antes de decidir si tiene respaldo oficial. Usa datos simulados y fuentes oficiales. No pidas información personal ni sugieras productos reales. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué relación puede confirmar de manera inicial que un registro respalda a un proveedor para una operación?",
+      "options": [
+        "La oferta aparece cerca de anuncios de una entidad con nombre similar.",
+        "Coinciden su identidad oficial y la actividad específica que la autoridad reconoce.",
+        "El vendedor usa un símbolo del país y anuncia que su producto es seguro."
+      ],
+      "correct": 1,
+      "type": "choice",
+      "hint": "Compara quién ofrece el producto con el alcance de la autorización.",
+      "explanation": "La coincidencia de identidad y actividad une el registro a la operación. Un nombre parecido no transfiere una autorización."
+    },
+    "extras": [
+      {
+        "q": "En el caso hay tres anuncios y solo uno tiene cotejados proveedor y actividad. ¿Cuántos quedan sin ese cotejo? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "2"
+        ],
+        "hint": "Resta de los tres anuncios el que pasó el control.",
+        "explanation": "Tres menos uno son dos ofertas que aún requieren verificación."
+      },
+      {
+        "q": "¿Qué pregunta corresponde a una operación ofrecida como participación en un fondo al público?",
+        "options": [
+          "¿Qué tasa de referencia del BCRP transfiere validez a la publicidad del fondo?",
+          "¿Cuántos años tiene la razón social de otra entidad que hace depósitos?",
+          "¿Qué información oficial de la SMV identifica a la entidad y al tipo de oferta?"
+        ],
+        "correct": 2,
+        "type": "choice",
+        "hint": "Identifica la autoridad vinculada a la operación descrita.",
+        "explanation": "La información de la SMV es pertinente para ofertas del ámbito del mercado de valores. No se valida un fondo mediante una tasa de política monetaria."
+      }
+    ],
+    "diagram": {
+      "title": "Actividad e identidad en el registro",
+      "items": [
+        {
+          "label": "Anuncio A",
+          "detail": "Entidad y actividad cotejadas."
+        },
+        {
+          "label": "Anuncio B",
+          "detail": "Falta verificar la oferta del fondo."
+        },
+        {
+          "label": "Anuncio C",
+          "detail": "La razón social difiere de la marca conocida."
+        }
+      ]
+    },
+    "iconos": [
+      "🏛️",
+      "📋",
+      "🔍"
+    ],
+    "fig": "economia11 09",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 19",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=119"
+      },
+      {
+        "name": "MINEDU · Gestión responsable de recursos económicos, 5.º de secundaria (p. digital 60)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=60"
+      },
+      {
+        "name": "SBS · Información institucional",
+        "url": "https://www.gob.pe/institucion/sbs/institucional"
+      },
+      {
+        "name": "SMV · Portal institucional del Estado peruano",
+        "url": "https://www.gob.pe/institucion/smv/institucional"
+      },
+      {
+        "name": "SMV · Advertencia sobre una supuesta autorización de gestoras de fondos",
+        "url": "https://www.gob.pe/institucion/smv/noticias/1435879-smv-advierte-sobre-afirmaciones-relacionadas-con-una-presunta-autorizacion-de-gestoras-de-fondos-de-inversion-privados"
+      }
+    ]
+  },
+  {
+    "id": "g11hse10",
+    "grade": 11,
+    "subject": "Ciencias Sociales",
+    "competency": "Gestiona responsablemente los recursos económicos",
+    "unit": "Supervisión, contratos y protección del consumidor",
+    "title": "Comparar el costo y el calendario de un crédito informado",
+    "intro": "Dos ofertas de crédito simulado entregan el mismo monto neto. Una cuesta menos al sumar los pagos, aunque exige más caja al inicio. Para decidir en la práctica escolar se necesita conocer tanto el costo como cuándo corresponde pagar y qué partes componen cada cuota.",
+    "sections": [
+      {
+        "title": "Usar información en la misma base",
+        "text": "La tasa de costo efectivo anual, TCEA, expresa de manera anualizada el costo bajo las condiciones informadas, con los conceptos que corresponden al crédito. Una suma de cuotas muestra soles pagados. Para comparar, confirma el importe neto, seguros o cargos aplicables y fechas. La TCEA no dice por sí sola si una cuota cabe en el flujo de caja de un mes."
+      },
+      {
+        "title": "Contrastar con una restricción",
+        "text": "El costo total y la viabilidad del calendario son criterios diferentes. Una propuesta de menor suma puede quedar fuera si una cuota vence sin fondos suficientes. En un ejercicio, establece márgenes por periodo y evalúa el efecto de una demora de ingresos antes de escoger una alternativa."
+      }
+    ],
+    "problem": "Caso simulado. A y B entregan S/ 900 netos y requieren pagar en los próximos tres meses. A cobra tres cuotas completas de S/ 320. B cobra S/ 300, S/ 300 y S/ 378. En esta simulación no hay otros cargos. El máximo disponible es S/ 315 en cada uno de los dos primeros meses y S/ 390 en el tercero. ¿Qué opción respeta el calendario y qué diferencia de costo tiene?",
+    "steps": [
+      "Suma los pagos de A y B. A exige S/ 960 y B S/ 978, una diferencia de S/ 18.",
+      "Revisa las fechas. A supera el límite de S/ 315 en los dos primeros meses. las cuotas de B caben en cada máximo fijado, con S/ 15, S/ 15 y S/ 12 de margen.",
+      "Separa la comparación en soles de la tasa anualizada. Para una decisión informada, pide la hoja resumen con costo, cargos y calendario, y prueba qué pasaría si un ingreso se retrasa."
+    ],
+    "answer": "B cumple los límites simulados y cuesta S/ 18 más que A en total. El criterio que decide es la disponibilidad por mes. El ejemplo no supone que ese margen sea suficiente ante gastos imprevistos.",
+    "research": "Simula dos calendarios de crédito con igual importe recibido. Compara costos, identifica el mes con menor margen y enuncia qué información pedirías cuando no estén claros el seguro y otras condiciones.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame dos ofertas ficticias con la misma cantidad neta entregada y fechas distintas de pago. Hazme separar costo total, tasa anualizada y límites de caja, sin elegir un producto real. Usa datos simulados y fuentes oficiales. No pidas información personal ni sugieras productos reales. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué documento completo se necesita antes de contrastar dos ofertas con la misma cuota anunciada?",
+      "options": [
+        "La suma de los ahorros del vendedor, aunque no detalle cargos.",
+        "Solo el nombre de la tasa de interés y el primer mes de vigencia.",
+        "Los costos aplicables, la tasa anualizada y el calendario para el mismo monto neto."
+      ],
+      "correct": 2,
+      "type": "choice",
+      "hint": "Distingue un dato publicitario de las condiciones íntegras.",
+      "explanation": "Una cuota igual puede pertenecer a créditos con duración, cargos y costos efectivos distintos."
+    },
+    "extras": [
+      {
+        "q": "¿Cuántos soles más suman los pagos de B si son S/ 300, S/ 300 y S/ 378, frente a tres pagos de S/ 320 de A? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "18"
+        ],
+        "hint": "Suma cada calendario y resta el total menor del mayor.",
+        "explanation": "B suma 978 y A 960. La diferencia es 18 soles."
+      },
+      {
+        "q": "¿Por qué una oferta con menor costo total puede no cumplir en el primer mes?",
+        "options": [
+          "Su primera cuota puede exceder el monto disponible en la fecha fijada.",
+          "La tasa anualizada fija el mismo importe de caja para todas las personas.",
+          "El costo total siempre define cuánto dinero se recibe en cada mes."
+        ],
+        "correct": 0,
+        "type": "choice",
+        "hint": "Compara la cuota del mes con el tope de ese mes.",
+        "explanation": "El pago se cumple por fecha. Una suma favorable no evita un faltante en un vencimiento temprano."
+      }
+    ],
+    "diagram": {
+      "title": "Calendario y costo responden preguntas distintas",
+      "items": [
+        {
+          "label": "A",
+          "detail": "S/ 960 en total, excede el margen inicial."
+        },
+        {
+          "label": "B",
+          "detail": "S/ 978 en total, cumple los tres límites."
+        },
+        {
+          "label": "Diferencia",
+          "detail": "S/ 18 de costo total en el caso."
+        }
+      ]
+    },
+    "iconos": [
+      "💳",
+      "📅",
+      "🧮"
+    ],
+    "fig": "economia11 10",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 19",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=119"
+      },
+      {
+        "name": "MINEDU · Gestión responsable de recursos económicos, 5.º de secundaria (p. digital 60)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=60"
+      },
+      {
+        "name": "Indecopi · Código del Consumidor, información en servicios financieros (p. digital 40)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/4265044/Co%CC%81digo%20de%20Proteccio%CC%81n%20y%20Defensa%20del%20Consumidor%20-%202023%20%281%29.pdf.pdf?v=1678981494#page=40"
+      },
+      {
+        "name": "SBS · Información institucional",
+        "url": "https://www.gob.pe/institucion/sbs/institucional"
+      }
+    ]
+  },
+  {
+    "id": "g11hse11",
+    "grade": 11,
+    "subject": "Ciencias Sociales",
+    "competency": "Gestiona responsablemente los recursos económicos",
+    "unit": "Supervisión, contratos y protección del consumidor",
+    "title": "Conciliar un cargo repetido antes de reclamar",
+    "intro": "En una compra virtual para un proyecto escolar, un estado de cuenta muestra operaciones confirmadas y otra que sigue pendiente. El derecho a recibir información clara ayuda a separar lo que se cobró, lo que se reversó y lo que todavía debe consultarse con el proveedor.",
+    "sections": [
+      {
+        "title": "Reconstruir el resultado con documentos",
+        "text": "Compara el comprobante del pedido con los movimientos confirmados y sus referencias. Un reverso asentado del mismo monto puede compensar un cargo duplicado. Una autorización pendiente no se trata como un cargo confirmado hasta que se esclarezca su estado. Conserva el resumen del pedido y la evidencia pertinente sin divulgar datos de tarjetas ni claves."
+      },
+      {
+        "title": "Precisar el pedido al proveedor",
+        "text": "Si persiste una diferencia, indica qué operación identificaste, qué monto esperabas y qué ajuste o aclaración solicitas. Usa canales de atención verificados. Según el producto y la cuestión, las rutas de protección del consumidor y supervisión pueden cumplir funciones distintas."
+      }
+    ],
+    "problem": "Caso simulado. Un pedido escolar cuesta S/ 120. Aparecen dos cargos confirmados de S/ 120 con la referencia del mismo pedido y un reverso confirmado de S/ 120 identificado para uno de ellos. También aparece S/ 15 pendiente asociado a otra referencia que nadie reconoce. ¿Qué está confirmado y qué corresponde aclarar?",
+    "steps": [
+      "Suma los dos cargos del pedido, S/ 240. Resta el reverso confirmado de S/ 120 que corresponde a uno. Queda un neto confirmado de S/ 120.",
+      "Contrasta ese neto con el comprobante. No queda diferencia confirmada en ese pedido.",
+      "Mantén separada la operación pendiente de otra referencia. Consulta su origen por un canal oficial y registra si se confirma antes de actualizar el reclamo."
+    ],
+    "answer": "El pedido original tiene un neto confirmado de S/ 120, igual al comprobante. Falta aclarar la operación pendiente de S/ 15 sin atribuirla automáticamente al mismo pedido.",
+    "research": "Inventa dos pedidos sin datos personales y cinco movimientos ficticios. Asocia cada reverso a su cargo por referencia y redacta un pedido de aclaración que especifique solo los movimientos necesarios.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame un comprobante ficticio, dos cargos confirmados, un reverso y una operación pendiente. Pídeme separar referencias, obtener el neto y formular la consulta con cuidado de la información personal. Usa datos simulados y fuentes oficiales. No pidas información personal ni sugieras productos reales. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué hace falta para asociar un reverso a un pedido específico?",
+      "options": [
+        "Coincidencia con cualquier monto parecido aunque la referencia difiera.",
+        "Coherencia entre la referencia del cargo, el reverso y el comprobante.",
+        "Una captura de otra cuenta donde aparezca el mismo comercio."
+      ],
+      "correct": 1,
+      "type": "choice",
+      "hint": "Comprueba qué datos vinculan el movimiento con la operación.",
+      "explanation": "El reverso compensa el cargo que el registro vincula con el pedido. Un monto igual por sí solo no asegura esa relación."
+    },
+    "extras": [
+      {
+        "q": "Dos cargos de S/ 120 van al mismo pedido y uno se reversa por S/ 120. ¿Cuántos soles quedan confirmados para ese pedido? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "120"
+        ],
+        "hint": "Resta el reverso al total de cargos del pedido.",
+        "explanation": "Doscientos cuarenta menos ciento veinte son ciento veinte soles."
+      },
+      {
+        "q": "¿Qué debería indicar un pedido de aclaración sobre los S/ 15 del caso?",
+        "options": [
+          "La referencia pendiente, su monto y una consulta por su origen y estado.",
+          "Una orden de devolverlo junto con los dos cargos originales aunque uno ya se reversó.",
+          "El número completo de la tarjeta y la clave para demostrar la identidad ante cualquier canal."
+        ],
+        "correct": 0,
+        "type": "choice",
+        "hint": "Conserva la información necesaria para identificar la consulta sin entregar credenciales.",
+        "explanation": "La referencia y el estado permiten ubicar el movimiento. Ese movimiento sigue pendiente de aclaración."
+      }
+    ],
+    "diagram": {
+      "title": "El cargo repetido y el reverso se concilian",
+      "items": [
+        {
+          "label": "Confirmado",
+          "detail": "Dos cargos por S/ 120."
+        },
+        {
+          "label": "Ajuste",
+          "detail": "Un reverso de S/ 120."
+        },
+        {
+          "label": "Consulta separada",
+          "detail": "S/ 15 pendientes con otra referencia."
+        }
+      ]
+    },
+    "iconos": [
+      "🧾",
+      "💳",
+      "🔎"
+    ],
+    "fig": "economia11 11",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 19",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=119"
+      },
+      {
+        "name": "MINEDU · Gestión responsable de recursos económicos, 5.º de secundaria (p. digital 60)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=60"
+      },
+      {
+        "name": "Indecopi · Código del Consumidor, servicios financieros (p. digital 39)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/4265044/Co%CC%81digo%20de%20Proteccio%CC%81n%20y%20Defensa%20del%20Consumidor%20-%202023%20%281%29.pdf.pdf?v=1678981494#page=39"
+      },
+      {
+        "name": "Indecopi · Reclamo en banca, seguros y AFP",
+        "url": "https://consumidor.gob.pe/presenta-tu-reclamo-banca-seguros-y-afp/"
+      }
+    ]
+  },
+  {
+    "id": "g11hse12",
+    "grade": 11,
+    "subject": "Ciencias Sociales",
+    "competency": "Gestiona responsablemente los recursos económicos",
+    "unit": "Supervisión, contratos y protección del consumidor",
+    "title": "Una promesa de rendimiento requiere comprobar su respaldo",
+    "intro": "En un chat comercial puede circular una oferta de ganancias con un plazo muy corto. Pedir una transferencia inmediata o usar sellos de apariencia oficial no demuestra que la oferta esté autorizada. La prevención comienza por detenerse, consultar fuentes públicas y no entregar dinero ni datos ante una solicitud dudosa.",
+    "sections": [
+      {
+        "title": "Distinguir el indicio del hallazgo oficial",
+        "text": "Una oferta inusualmente alta o que omite quién responde amerita atención. Un indicio no prueba por sí solo un delito. Si la oferta consiste en captar dinero del público para una actividad que requiere autorización, la autoridad debe poder verificarla. Identifica qué ofrece y quién figura como responsable. Usa canales oficiales independientes de la publicidad para formular una consulta."
+      },
+      {
+        "title": "Contrastar la promesa y sus condiciones",
+        "text": "La diferencia entre lo ofrecido y lo entregado permite entender la magnitud de una promesa, aunque no prueba que se pueda cumplir. Pide información clara sobre riesgos, plazos y quién respalda la operación. Si la autorización y condiciones permanecen sin respaldo, evita la operación y evalúa informar por vías oficiales."
+      }
+    ],
+    "problem": "Caso simulado. Un mensaje promete entregar S/ 1 200 al término de seis meses si se entregan S/ 1 000 al inicio. Usa un sello recortado y exige respuesta ese día. No identifica razón social ni actividad autorizada. ¿Qué rendimiento implica la promesa y qué harías en la situación?",
+    "steps": [
+      "Resta el supuesto monto entregado al comienzo al cobro final anunciado. La diferencia prometida es S/ 200.",
+      "Divide 200 entre 1 000. La promesa equivale a 20 % en seis meses, sin convertir un anuncio en un rendimiento real.",
+      "Suspende cualquier pago, no compartas información personal y contrasta con canales oficiales. Si no se identifica al proveedor, deja constancia del mensaje sin difundir datos de personas."
+    ],
+    "answer": "La promesa equivale a 20 % durante el plazo anunciado, pero la identidad y autorización no están acreditadas. La decisión preventiva se basa en esa falta de respaldo y en el riesgo de la presión por actuar.",
+    "research": "Escribe una lista de verificación para una oferta ficticia sin incluir datos de cuentas ni sugerir formas de realizar cobros. Señala cómo distinguir un aviso preventivo de una resolución de la autoridad.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame un mensaje ficticio que anuncie un monto y un plazo sin identificar bien al oferente. Pídeme calcular lo anunciado y describir una verificación segura sin transferir dinero o entregar información. Usa datos simulados y fuentes oficiales. No pidas información personal ni sugieras productos reales. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Cuál reacción protege frente a la oferta presentada?",
+      "options": [
+        "Transferir un monto reducido para saber si el anuncio dice la verdad.",
+        "Tomar como respaldo suficiente que se vea un sello recortado en la captura.",
+        "Posponer la operación y verificar al proveedor por canales oficiales independientes."
+      ],
+      "correct": 2,
+      "type": "choice",
+      "hint": "Mira qué respuesta evita asumir un riesgo antes de confirmar la identidad.",
+      "explanation": "La verificación independiente permite buscar evidencia sin exponer dinero ni datos durante la consulta."
+    },
+    "extras": [
+      {
+        "q": "Si el mensaje ofrece S/ 1 200 a cambio de S/ 1 000, ¿qué porcentaje representa la diferencia respecto del monto inicial? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "20"
+        ],
+        "hint": "Calcula la diferencia y compárala con el desembolso anunciado.",
+        "explanation": "La diferencia de 200 sobre 1 000 equivale a 0,2, o 20 % durante el plazo ficticio."
+      },
+      {
+        "q": "¿Qué conclusión es válida cuando se reúne una alerta y los datos aún no son verificables?",
+        "options": [
+          "Se ha establecido un delito definitivo por el porcentaje anunciado.",
+          "Hay razones para abstenerse de operar y consultar a la autoridad competente.",
+          "El resultado anunciado queda garantizado si aparecen varios comentarios favorables."
+        ],
+        "correct": 1,
+        "type": "choice",
+        "hint": "Distingue una decisión preventiva de una determinación oficial.",
+        "explanation": "La falta de respaldo orienta una decisión prudente y una consulta. Las responsabilidades se determinan con evidencia y procedimientos."
+      }
+    ],
+    "diagram": {
+      "title": "Verificar antes de entregar recursos",
+      "items": [
+        {
+          "label": "Promesa",
+          "detail": "S/ 200 más sobre S/ 1 000 en seis meses."
+        },
+        {
+          "label": "Evidencia faltante",
+          "detail": "Razón social y actividad autorizada."
+        },
+        {
+          "label": "Acción prudente",
+          "detail": "Evitar el pago y consultar fuentes oficiales."
+        }
+      ]
+    },
+    "iconos": [
+      "🔎",
+      "📱",
+      "⚠️"
+    ],
+    "fig": "economia11 12",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 19",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=119"
+      },
+      {
+        "name": "MINEDU · Gestión responsable de recursos económicos, 5.º de secundaria (p. digital 60)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=60"
+      },
+      {
+        "name": "SMV · Advertencia sobre una supuesta autorización de gestoras de fondos",
+        "url": "https://www.gob.pe/institucion/smv/noticias/1435879-smv-advierte-sobre-afirmaciones-relacionadas-con-una-presunta-autorizacion-de-gestoras-de-fondos-de-inversion-privados"
+      },
+      {
+        "name": "SBS · Información institucional",
+        "url": "https://www.gob.pe/institucion/sbs/institucional"
+      }
+    ]
+  },
+  {
+    "id": "g11hse13",
+    "grade": 11,
+    "subject": "Ciencias Sociales",
+    "competency": "Gestiona responsablemente los recursos económicos",
+    "unit": "Responsabilidad económica, ambiente y previsión",
+    "title": "Medir la formalización sin borrar los derechos laborales",
+    "intro": "Una feria vecinal busca que los negocios registren sus operaciones y que quienes trabajan cuenten con las protecciones que corresponden. Cada dimensión requiere datos propios. Documentar ventas no demuestra por sí solo que se cumplan las obligaciones laborales.",
+    "sections": [
+      {
+        "title": "Identificar dimensiones de la informalidad",
+        "text": "La informalidad puede examinar características de la unidad productiva y de la relación de trabajo. Una actividad lícita puede realizarse de manera informal si incumple obligaciones de registro o protección que le corresponden. Esto se distingue de comerciar bienes de procedencia ilícita. Se verifica qué deber y autoridad corresponden a cada caso y se evita estigmatizar a las personas."
+      },
+      {
+        "title": "Comparar un plan de apoyo y su seguimiento",
+        "text": "Capacitación, trámites accesibles y fiscalización pueden contribuir a mejorar prácticas distintas. Define indicadores con sus propios denominadores, como negocios que documentan ventas y trabajadores con protección verificada. No sumes porcentajes de poblaciones diferentes para obtener una tasa común."
+      }
+    ],
+    "problem": "Caso simulado. En una feria de Apurímac hay 20 puestos y 16 personas contratadas por distintos puestos. Antes de un plan, 11 puestos documentan sus ventas y 8 trabajadores tienen protección laboral verificada. Después son 16 puestos y 10 trabajadores. ¿Qué cambió y qué sigue pendiente?",
+    "steps": [
+      "Calcula el indicador de puestos. Pasa de 11/20 = 55 % a 16/20 = 80 %, un avance de 25 puntos porcentuales.",
+      "Calcula el indicador laboral, de 8/16 = 50 % a 10/16 = 62,5 %, un avance de 12,5 puntos porcentuales.",
+      "Mantén separados los grupos. Quedan cuatro puestos sin documentación comprobada y seis trabajadores sin verificación de protección en este caso."
+    ],
+    "answer": "Mejoraron los dos indicadores, con más avance medido en documentación de ventas. Falta verificar las condiciones de trabajo de seis personas y las prácticas tributarias que correspondan a cuatro puestos. El cuadro por sí solo no establece una infracción individual.",
+    "research": "Propón dos medidas para un mercado ficticio, una sobre registro tributario y otra sobre protección laboral. Define cómo medirías cada resultado con datos agregados y qué apoyo necesitarían los puestos.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame estadísticas simuladas de puestos y personas contratadas. Pídeme comparar porcentajes sin confundir los denominadores y proponer un seguimiento preventivo basado en derechos. Usa datos simulados y fuentes oficiales. No pidas información personal ni sugieras productos reales. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué comparación conserva las dos dimensiones del caso?",
+      "options": [
+        "Porcentaje de puestos con ventas documentadas y porcentaje de trabajadores con protección comprobada.",
+        "Porcentaje promedio de puestos y personas como si fueran el mismo conjunto.",
+        "Suma de todos los respaldos sin contar cuántos sujetos había en cada dimensión."
+      ],
+      "correct": 0,
+      "type": "choice",
+      "hint": "Pregunta a quién se refiere cada indicador.",
+      "explanation": "Las dos medidas describen poblaciones distintas. Separarlas permite saber qué tarea sigue pendiente en cada ámbito."
+    },
+    "extras": [
+      {
+        "q": "Si el registro de ventas pasa de 55 % a 80 % de los puestos, ¿cuántos puntos porcentuales aumenta? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "25"
+        ],
+        "hint": "Calcula la diferencia de los porcentajes.",
+        "explanation": "Ochenta menos cincuenta y cinco da veinticinco puntos porcentuales."
+      },
+      {
+        "q": "¿Qué respuesta aborda un problema de protección laboral detectado sin estigmatizar los negocios?",
+        "options": [
+          "Tomar el resultado agregado como condena individual para quienes no figuran en el registro.",
+          "Excluir automáticamente a todo trabajador de una feria que tenga trámites pendientes.",
+          "Verificar qué obligaciones son aplicables, facilitar orientación y hacer seguimiento a la corrección."
+        ],
+        "correct": 2,
+        "type": "choice",
+        "hint": "Separa la prevención y el control del señalamiento sin evidencia.",
+        "explanation": "Identificar la obligación y verificar la mejora permite proteger derechos con evidencia de cada caso."
+      }
+    ],
+    "diagram": {
+      "title": "Distintos denominadores para dos avances",
+      "items": [
+        {
+          "label": "Puestos",
+          "detail": "De 55 % a 80 %, sobre veinte puestos."
+        },
+        {
+          "label": "Trabajadores",
+          "detail": "De 50 % a 62,5 %, sobre dieciséis."
+        },
+        {
+          "label": "Seguimiento",
+          "detail": "Cuatro puestos y seis personas pendientes de verificar."
+        }
+      ]
+    },
+    "iconos": [
+      "🧾",
+      "👥",
+      "📋"
+    ],
+    "fig": "economia11 13",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 19",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=119"
+      },
+      {
+        "name": "MINEDU · Gestión responsable de recursos económicos, 5.º de secundaria (p. digital 60)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=60"
+      },
+      {
+        "name": "Sunafil · Empleo formal y microempresas en Arequipa (2026)",
+        "url": "https://www.gob.pe/institucion/sunafil/noticias/1459770-gobierno-fortalece-en-arequipa-a-las-microempresas-y-amplia-las-oportunidades-de-empleo-formal"
+      },
+      {
+        "name": "SUNAT · Código Tributario, obligaciones de los administrados",
+        "url": "https://www.sunat.gob.pe/legislacion/codigo/libro2/titulo4.htm"
+      }
+    ]
+  },
+  {
+    "id": "g11hse14",
+    "grade": 11,
+    "subject": "Ciencias Sociales",
+    "competency": "Gestiona responsablemente los recursos económicos",
+    "unit": "Responsabilidad económica, ambiente y previsión",
+    "title": "Comparar costos al incluir lo que paga la comunidad",
+    "intro": "Un grupo escolar analiza compras para una feria simulada. Dos proveedores ofrecen el mismo servicio. Uno cobra menos, pero el mayor volumen de residuos exigiría más limpieza colectiva. La evaluación debe distinguir el precio que paga el comprador del costo que otras personas soportarían.",
+    "sections": [
+      {
+        "title": "Valorar impactos con la misma prestación",
+        "text": "Un costo trasladado a terceros es una externalidad si no queda incorporado en el precio de la operación. Compara escenarios para la misma cantidad y calidad de servicio. Explica cómo se estimó el costo comunitario y qué quedaría fuera, como pérdida de biodiversidad o efectos laborales no medidos."
+      },
+      {
+        "title": "Reconocer condiciones que deben cumplirse",
+        "text": "Una suma monetaria ayuda a comparar entre ofertas que respetan exigencias básicas. Si un proveedor vulnera un requisito legal, ambiental o laboral, un menor precio no resuelve ese incumplimiento. Una compra responsable define condiciones verificables y luego compara costos y beneficios entre las alternativas admitidas."
+      }
+    ],
+    "problem": "Caso simulado. Dos proveedores cumplen los requisitos del ejemplo y ofrecen el mismo servicio para 120 asistentes. A cobra S/ 80 por persona y se estima un costo comunitario de limpieza de S/ 1 800. B cobra S/ 86 y el costo estimado es S/ 400. No se monetizan otros efectos. ¿Cuál tiene menor costo combinado y en cuánto?",
+    "steps": [
+      "Calcula el pago privado. A cobra 120 × 80 = S/ 9 600 y B cobra 120 × 86 = S/ 10 320.",
+      "Agrega el costo comunitario estimado. A llega a S/ 11 400 y B a S/ 10 720.",
+      "Resta 10 720 de 11 400. B cuesta S/ 680 menos según la estimación. La diferencia depende de mantener los costos externos del escenario."
+    ],
+    "answer": "B tiene un mayor precio privado y un menor costo combinado en la comparación. Si el ahorro comunitario estimado bajara a menos de S/ 720, ya no compensaría el mayor precio de B bajo este único criterio.",
+    "research": "Inventa dos opciones de compra con el mismo servicio. Expón quién asumiría la limpieza adicional y prueba cómo cambia la recomendación al variar esa estimación. Añade un requisito que deba verificarse antes de comparar precios.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame costos privados y comunitarios de dos servicios simulados. Pídeme sumar, expresar un umbral de decisión y señalar un efecto ambiental o de derechos que requiera evidencia aparte. Usa datos simulados y fuentes oficiales. No pidas información personal ni sugieras productos reales. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué permite que dos costos comunitarios se comparen en este ejercicio?",
+      "options": [
+        "Se suman todos los efectos ambientales aunque no se sepa qué mide cada dato.",
+        "Se estiman para el mismo número de asistentes y la misma prestación básica.",
+        "Se usa el costo de 120 participantes para A y de 60 para B sin ajustar."
+      ],
+      "correct": 1,
+      "type": "choice",
+      "hint": "Comprueba si se está evaluando la misma cantidad de servicio.",
+      "explanation": "La comparación de costos necesita un alcance común y transparencia sobre la medición."
+    },
+    "extras": [
+      {
+        "q": "Si A suma S/ 11 400 y B S/ 10 720, ¿cuántos soles menos cuesta B en el escenario estimado? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "680"
+        ],
+        "hint": "Resta el costo combinado de B al de A.",
+        "explanation": "La diferencia es 11 400 − 10 720 = 680 soles."
+      },
+      {
+        "q": "¿Qué ahorro comunitario de B igualaría el mayor precio privado de S/ 720, si todo lo demás permanece fijo?",
+        "options": [
+          "S/ 1 800.",
+          "S/ 720.",
+          "S/ 400."
+        ],
+        "correct": 1,
+        "type": "choice",
+        "hint": "Busca el punto donde el costo adicional y el ahorro se compensan.",
+        "explanation": "Con S/ 720 de ahorro y el mismo sobrecosto, ambos totales coincidirían. El dato de S/ 400 aislado es un costo, no la diferencia."
+      }
+    ],
+    "diagram": {
+      "title": "Los dos costos cambian la comparación",
+      "items": [
+        {
+          "label": "A",
+          "detail": "S/ 9 600 privados + S/ 1 800 comunitarios."
+        },
+        {
+          "label": "B",
+          "detail": "S/ 10 320 privados + S/ 400 comunitarios."
+        },
+        {
+          "label": "Diferencia",
+          "detail": "S/ 680 menos en B bajo el supuesto."
+        }
+      ]
+    },
+    "iconos": [
+      "🌱",
+      "🧮",
+      "⚖️"
+    ],
+    "fig": "economia11 14",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 19",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=119"
+      },
+      {
+        "name": "MINEDU · Gestión responsable de recursos económicos, 5.º de secundaria (p. digital 60)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=60"
+      },
+      {
+        "name": "OEFA · Gestión de residuos en Yarinacocha (2026)",
+        "url": "https://www.gob.pe/institucion/oefa/noticias/1487098-ucayali-oefa-capacita-a-negocios-y-comercios-en-manejo-de-residuos-y-aguas-residuales-para-proteger-la-laguna-de-yarinacocha"
+      },
+      {
+        "name": "Produce · Modelo circular en manufactura y comercio (2026) · pág. digital 49",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10762511/8698722-anexo-r-m-n-00349-2026-produce.pdf?v=1791557804#page=49"
+      }
+    ]
+  },
+  {
+    "id": "g11hse15",
+    "grade": 11,
+    "subject": "Ciencias Sociales",
+    "competency": "Gestiona responsablemente los recursos económicos",
+    "unit": "Responsabilidad económica, ambiente y previsión",
+    "title": "Conciliar el registro de ventas antes de declarar",
+    "intro": "El presupuesto público necesita recursos y la ciudadanía puede pedir cuentas por su uso. En la práctica de un negocio, cumplir las obligaciones que corresponden incluye documentar las operaciones y conservar un registro fiable. Un registro con errores puede inducir tanto a omitir una venta como a contarla dos veces.",
+    "sections": [
+      {
+        "title": "Rastrear comprobantes y movimientos",
+        "text": "Conciliar es contrastar registros de una misma operación y explicar las diferencias. Un pago dividido en efectivo y por transferencia puede corresponder a una sola venta. Revisa referencias y el estado de anulaciones con evidencia. La cifra reconciliada de ventas del ejercicio no determina por sí sola un impuesto real."
+      },
+      {
+        "title": "Relacionar el deber y el control público",
+        "text": "Los ingresos tributarios contribuyen a financiar servicios y otros fines públicos. Cumplimiento tributario y control del gasto son tareas complementarias. El ciudadano puede pedir comprobantes y revisar información presupuestal sin atribuir una contribución individual a una obra específica, salvo que las reglas y registros lo establezcan."
+      }
+    ],
+    "problem": "Caso simulado. Un taller escolar registra tres comprobantes válidos de S/ 180, S/ 120 y S/ 50. El pago del primero se hizo en dos partes, S/ 100 por transferencia y S/ 80 en efectivo. También hay un registro de S/ 40 anulado con respaldo, sin operación vigente. ¿Cuánto suman las ventas comprobadas y qué error habría si se contara la transferencia como otra venta?",
+    "steps": [
+      "Suma las tres ventas válidas. Son S/ 350. El registro anulado queda identificado con su respaldo, fuera de esa suma.",
+      "Los S/ 100 registrados como transferencia ya forman parte de la venta por S/ 180, junto a los S/ 80 en efectivo.",
+      "Si se agregara la transferencia como una venta nueva, el total subiría de modo incorrecto a S/ 450. Conserva la correspondencia entre comprobante y medios de pago."
+    ],
+    "answer": "Las ventas comprobadas suman S/ 350. Contar otra vez la transferencia agregaría S/ 100 duplicados. El ejercicio enseña la conciliación y no calcula un impuesto aplicable a un negocio real.",
+    "research": "Representa cinco operaciones de una feria ficticia con claves de comprobante y medios de pago. Introduce una anulación respaldada y un pago dividido. Explica cómo seguirías el rastro sin usar datos personales.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame un registro ficticio con comprobantes, partes de pago y una anulación. Pídeme reconstruir el total de ventas y distinguir ese total de los datos necesarios para aplicar obligaciones tributarias reales. Usa datos simulados y fuentes oficiales. No pidas información personal ni sugieras productos reales. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "Si una compra se paga con S/ 70 por transferencia y S/ 30 en efectivo y tiene un comprobante de S/ 100, ¿cómo se registra en el total?",
+      "options": [
+        "Como una sola venta por S/ 100 vinculada a dos medios de pago.",
+        "Como dos ventas de S/ 100 al repetirse el importe por cada canal.",
+        "Como una venta de S/ 70 porque solo se considera el medio electrónico."
+      ],
+      "correct": 0,
+      "type": "choice",
+      "hint": "Distingue la operación económica de cómo se pagó.",
+      "explanation": "La venta es única. Dos pagos parciales que la cubren deben quedar asociados al mismo comprobante."
+    },
+    "extras": [
+      {
+        "q": "¿A cuánto ascienden tres ventas válidas de S/ 180, S/ 120 y S/ 50? Escribe los soles.",
+        "type": "number",
+        "answers": [
+          "350"
+        ],
+        "hint": "Suma solo los importes válidos de las operaciones.",
+        "explanation": "Ciento ochenta más ciento veinte más cincuenta da trescientos cincuenta soles."
+      },
+      {
+        "q": "¿Qué evidencia justifica excluir el importe de S/ 40 en el caso?",
+        "options": [
+          "Que el importe es bajo comparado con las otras ventas.",
+          "Que el pago no aparece en una transferencia y podría haber sido en efectivo.",
+          "El respaldo de que la operación se anuló y ya no está vigente en el ejercicio."
+        ],
+        "correct": 2,
+        "type": "choice",
+        "hint": "Observa qué información cambia el estado de la operación.",
+        "explanation": "Un importe se excluye en el modelo porque se encuentra respaldada su anulación. El tamaño o el medio de pago no lo establecen."
+      }
+    ],
+    "diagram": {
+      "title": "Se concilian ventas y medios de pago",
+      "items": [
+        {
+          "label": "Ventas válidas",
+          "detail": "S/ 180 + S/ 120 + S/ 50."
+        },
+        {
+          "label": "Pago dividido",
+          "detail": "S/ 100 + S/ 80 de la primera venta."
+        },
+        {
+          "label": "Total comprobado",
+          "detail": "S/ 350 sin duplicar el pago."
+        }
+      ]
+    },
+    "iconos": [
+      "🧾",
+      "🧮",
+      "🏛️"
+    ],
+    "fig": "economia11 15",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 19",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=119"
+      },
+      {
+        "name": "MINEDU · Gestión responsable de recursos económicos, 5.º de secundaria (p. digital 60)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=60"
+      },
+      {
+        "name": "SUNAT · Código Tributario, obligaciones de los administrados",
+        "url": "https://www.sunat.gob.pe/legislacion/codigo/libro2/titulo4.htm"
+      },
+      {
+        "name": "SUNAT · Boleta, factura y recibo por honorarios (p. digital 2)",
+        "url": "https://cultura.sunat.gob.pe/sites/default/files/Quedocumentos.pdf#page=2"
+      },
+      {
+        "name": "MEF · Guía del proyecto de presupuesto 2027 (p. digital 11)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10886350/8776869-guia-de-orientacion-al-ciudadano-del-proyecto-de-ley-del-presupuesto-publico-2027.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "id": "g11hse16",
+    "grade": 11,
+    "subject": "Ciencias Sociales",
+    "competency": "Gestiona responsablemente los recursos económicos",
+    "unit": "Responsabilidad económica, ambiente y previsión",
+    "title": "Prever gastos con soles que compren lo mismo",
+    "intro": "En una simulación de previsión, una persona espera un ingreso mensual fijo al dejar de trabajar. Una cantidad futura en soles se entiende mejor si se compara con cuánto costará su canasta básica en ese momento. Una interrupción de ingresos o una variación de precios puede cambiar la capacidad de cubrirla.",
+    "sections": [
+      {
+        "title": "Separar el valor nominal del poder de compra",
+        "text": "El monto nominal se expresa en los soles del momento en que se cobra. Para compararlo con soles de hoy, divide por el factor de cambio de precios que se supone para el periodo. Si un índice sube de 100 a 120, el factor es 1,20. El resultado señala qué valor del momento inicial tiene el monto futuro en ese escenario."
+      },
+      {
+        "title": "Evaluar continuidad y condiciones previsionales",
+        "text": "Una simulación responsable explicita sus supuestos de precios y de continuidad del ingreso antes de comparar alternativas. En un caso real corresponde consultar las normas y el registro de aportes vigente. Un saldo único, un ingreso mensual y un beneficio condicionado a requisitos cumplen papeles distintos en una previsión."
+      }
+    ],
+    "problem": "Caso simulado. En una proyección, se cobrarían S/ 960 mensuales nominales cuando el índice de la canasta pase de 100 a 120. La canasta cuesta S/ 770 al mes en el momento inicial. Supón que conserva los mismos bienes y pesos. ¿Cuánto valen los S/ 960 en soles de hoy y cuál sería el margen futuro para la canasta?",
+    "steps": [
+      "Divide 960 entre 1,20. Son S/ 800 en poder de compra del momento inicial.",
+      "Calcula el costo futuro de la canasta, 770 × 1,20 = S/ 924.",
+      "Compara cifras de una misma fecha. El margen futuro es 960 − 924 = S/ 36 nominales, equivalente a S/ 30 de hoy."
+    ],
+    "answer": "El ingreso simulado cubre la canasta proyectada y deja un margen de S/ 36 en soles futuros. Con otros precios, gastos o interrupciones podría no alcanzar. La proyección no determina un beneficio previsional real.",
+    "research": "Simula dos trayectorias de precios para la misma canasta y el mismo ingreso futuro. Compara el margen en soles de la misma fecha y anota qué información oficial se consultaría para evaluar continuidad del ingreso.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame un ingreso previsional ficticio y una inflación acumulada supuesta para una canasta. Pídeme expresar todo en la misma moneda temporal y probar qué pasa si cambian los gastos o el ingreso se retrasa. Usa datos simulados y fuentes oficiales. No pidas información personal ni sugieras productos reales. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué operación convierte S/ 960 futuros a soles de hoy si el índice de precios pasó de 100 a 120?",
+      "options": [
+        "Restar 120 directamente al ingreso nominal.",
+        "Dividir 960 entre 1,20.",
+        "Multiplicar 960 por 1,20."
+      ],
+      "correct": 1,
+      "type": "choice",
+      "hint": "El índice mayor indica que cada sol futuro cubre una fracción menor de la misma canasta.",
+      "explanation": "Dividir por el factor de precios expresa el monto futuro en el poder de compra del momento inicial."
+    },
+    "extras": [
+      {
+        "q": "¿Cuántos soles de hoy equivalen a S/ 960 nominales futuros si el factor de precios es 1,20? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "800"
+        ],
+        "hint": "Divide el monto nominal por el factor de precios.",
+        "explanation": "Novecientos sesenta entre uno coma veinte equivalen a ochocientos soles de poder de compra inicial."
+      },
+      {
+        "q": "¿Qué supuesto debe revisarse antes de confiar en que se mantendrá el margen del caso?",
+        "options": [
+          "Que el número nominal permanezca escrito con tres cifras en la tabla.",
+          "Que el índice de la canasta sea idéntico para todos los hogares y en toda fecha.",
+          "La continuidad del ingreso y el precio de la canasta durante el periodo proyectado."
+        ],
+        "correct": 2,
+        "type": "choice",
+        "hint": "Pregunta qué cambió entre el presente y el momento proyectado.",
+        "explanation": "El margen depende tanto del ingreso que se percibe como del costo efectivo de la canasta. Una simulación puede cambiar al variar ambos."
+      }
+    ],
+    "diagram": {
+      "title": "Compara valores de una misma fecha",
+      "items": [
+        {
+          "label": "Ingreso futuro",
+          "detail": "S/ 960 al mes."
+        },
+        {
+          "label": "Canasta futura",
+          "detail": "S/ 924 con el factor 1,20."
+        },
+        {
+          "label": "Margen",
+          "detail": "S/ 36 futuros o S/ 30 de hoy."
+        }
+      ]
+    },
+    "iconos": [
+      "📅",
+      "🛒",
+      "📊"
+    ],
+    "fig": "economia11 16",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 19",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=119"
+      },
+      {
+        "name": "MINEDU · Gestión responsable de recursos económicos, 5.º de secundaria (p. digital 60)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=60"
+      },
+      {
+        "name": "ONP · Consultar los aportes declarados",
+        "url": "https://www.gob.pe/550-revisar-tus-aportes-declarados-en-la-onp"
+      },
+      {
+        "name": "BCRPData · Series mensuales de inflación",
+        "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/inflacion"
+      }
+    ]
+  }
+]
