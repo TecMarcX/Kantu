@@ -1,0 +1,2576 @@
+[
+ {
+  "id": "g11ctv01",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Información genética y evidencia",
+  "title": "Un código común permite leer y deja abierta la expresión",
+  "intro": "El código genético relaciona tripletes del ARN con aminoácidos o señales de término. Su amplia conservación explica que células de especies muy distintas puedan interpretar una misma instrucción de traducción. Una lectura compatible representa solo una parte de la expresión.",
+  "sections": [
+   {
+    "title": "Correspondencias y contexto",
+    "text": "Un modelo de aula puede representar tres tripletes por símbolos sin usar secuencias reales. Si dos tablas asignan los mismos significados, predicen la misma cadena cuando se leen los símbolos en igual orden y en el mismo marco."
+   },
+   {
+    "title": "De la lectura al rasgo",
+    "text": "Para que un fragmento de ADN contribuya a un carácter, en la célula tienen que producirse un mensaje y un producto funcional en un contexto adecuado. Una tabla de correspondencias no informa cuántos mensajes se producen ni dónde se usan. Hay excepciones al código estándar, por ejemplo en algunas mitocondrias."
+   }
+  ],
+  "problem": "En una feria de Huancayo dos tablas simuladas asignan △ a «pieza verde», ○ a «pieza azul» y □ a «fin». La tarjeta dice △ ○ △ □. Una ficha afirma que una planta que pudiera leerla produciría siempre un tejido verde. Distingue lo que puede predecirse de lo que queda por demostrar.",
+  "steps": [
+   "Compara ambas tablas: los significados coinciden para las tres marcas.",
+   "Recorre la tarjeta de izquierda a derecha y detente al encontrar □.",
+   "Distingue el orden de las tres piezas del color de un tejido completo. En una célula real importan otros pasos y niveles."
+  ],
+  "answer": "Las dos tablas predicen verde, azul, verde y fin cuando se lee la tarjeta. El modelo no prueba que se produzca ese mensaje, que el producto funcione ni que un tejido cambie de color.",
+  "quiz": {
+   "q": "¿Qué apoya que dos células puedan traducir la misma instrucción?",
+   "options": [
+    "Comparten todas las señales que controlan cuándo se lee el mensaje.",
+    "Producen los mismos tejidos durante su desarrollo.",
+    "Comparten las correspondencias del código aplicables al mensaje."
+   ],
+   "correct": 2,
+   "explanation": "Las correspondencias definen qué significa cada triplete dentro de la traducción. La regulación y el desarrollo son otras condiciones.",
+   "hint": "Identifica qué parte del caso representan las tablas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas piezas representa △ ○ △ □ si □ indica fin?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "Se agregan tres piezas, una por cada figura anterior a □. La marca de cierre cumple otra función.",
+    "hint": "Cuenta las marcas que se traducen como piezas."
+   },
+   {
+    "q": "¿Qué registro adicional apoyaría que la tarjeta se está expresando como producto en una célula del modelo?",
+    "options": [
+     "Un registro del producto que resulta de leer la instrucción.",
+     "Un registro de que la tarjeta aparece en un catálogo de especies.",
+     "Un segundo dibujo de la tarjeta con las figuras ampliadas."
+    ],
+    "correct": 0,
+    "explanation": "La expresión se sostiene con evidencia de mensaje o de producto según la pregunta. La mera disponibilidad de una instrucción no demuestra que se leyó.",
+    "hint": "Busca un resultado de la lectura, además de la presencia de la tarjeta.",
+    "type": "choice"
+   }
+  ],
+  "research": "Diseña dos tarjetas simbólicas con una misma regla de lectura. Haz que una se lea en las dos tablas y otra use una marca sin equivalente. Explica qué conclusión admite cada una.",
+  "diagram": {
+   "title": "Lectura compatible y expresión",
+   "items": [
+    {
+     "label": "Código",
+     "detail": "Relaciona marcas y piezas"
+    },
+    {
+     "label": "Mensaje",
+     "detail": "Tiene orden y un punto de cierre"
+    },
+    {
+     "label": "Rasgo",
+     "detail": "Requiere producto funcional en contexto"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "NHGRI · Código genético",
+    "url": "https://www.genome.gov/es/genetics-glossary/Codigo-genetico"
+   },
+   {
+    "name": "MedlinePlus · ¿Cómo los genes dirigen la producción de proteínas?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/comofuncionangenes/produciendoproteina/"
+   }
+  ],
+  "prompt": "Usa figuras geométricas y piezas imaginarias para simular dos tablas de interpretación con una diferencia. Pídeme distinguir cuándo se obtiene la misma cadena y qué faltaría para observar un rasgo. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🧬",
+   "🔎",
+   "🌱"
+  ],
+  "icono": "🔎",
+  "fig": "vida11 01"
+ },
+ {
+  "id": "g11ctv02",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Información genética y evidencia",
+  "title": "Cuando el árbol de una región de ADN difiere del árbol de las especies",
+  "intro": "La herencia vertical reparte información entre antepasados y descendientes. En ciertos casos observados en la naturaleza, material genético puede pasar entre linajes. Una comparación entre muchas regiones permite plantear esa hipótesis y distinguirla de la historia de una sola coincidencia.",
+  "sections": [
+   {
+    "title": "Qué compara cada árbol",
+    "text": "Un árbol de especies resume relaciones sostenidas por muchas evidencias independientes. El árbol de una región del ADN sigue solo la historia de esa región. Pueden diferir porque las regiones tienen historias distintas o porque los datos son insuficientes."
+   },
+   {
+    "title": "Una hipótesis que exige evidencia",
+    "text": "Si una región extensa se parece más a la de un linaje distante que a la de los parientes cercanos, se justifica investigar un origen diferente. La presencia estable en varias generaciones y la comparación con regiones vecinas ayudan a evaluar explicaciones rivales."
+   }
+  ],
+  "problem": "Un museo escolar de La Merced usa tres linajes ficticios A, B y C. De 40 regiones comparadas, 39 relacionan más estrechamente a A y B. La región restante en A se parece más a C y se registra en tres generaciones de A. ¿Qué conclusión provisional es razonable?",
+  "steps": [
+   "Separa la relación general, basada en 39 regiones, del resultado excepcional.",
+   "Comprueba que el fragmento está documentado en más de una generación de A.",
+   "Propón contrastar la hipótesis de un origen distinto con más regiones y archivos de procedencia. Una coincidencia no decide la dirección ni la fecha."
+  ],
+  "answer": "A y B conservan el mayor respaldo como parientes cercanos en este modelo. La región excepcional admite investigar transferencia natural u otra historia de ese fragmento. Los datos no resuelven por sí solos su origen.",
+  "quiz": {
+   "q": "¿Qué dato respalda con más fuerza el parentesco general entre A y B?",
+   "options": [
+    "La mayor semejanza entre A y C en una región particular.",
+    "La relación repetida en muchas regiones independientes.",
+    "La presencia de una región de A en tres generaciones."
+   ],
+   "correct": 1,
+   "explanation": "Para el parentesco general importa la concordancia de regiones distintas. Las otras observaciones se refieren a la historia del fragmento excepcional.",
+   "hint": "Distingue el alcance de los dos conjuntos de evidencia."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿En cuántas de las 40 regiones no se agrupa primero a A con B?",
+    "answers": [
+     "1"
+    ],
+    "explanation": "Si 39 regiones apoyan esa agrupación, 40 menos 39 deja una región discordante. Su historia requiere análisis propio.",
+    "hint": "Resta las regiones concordantes del total."
+   },
+   {
+    "q": "¿Qué observación reforzaría que la señal excepcional sea estable en A?",
+    "options": [
+     "Una nueva ilustración en que los tres linajes tengan el mismo tamaño.",
+     "Otra coincidencia breve entre fragmentos de plantas de origen incierto.",
+     "Registros independientes que la ubiquen en la misma región de A."
+    ],
+    "correct": 2,
+    "explanation": "La confirmación independiente de la misma ubicación reduce la duda sobre el dato inicial. Todavía se debe explicar la historia de la región.",
+    "hint": "Prioriza verificar el hallazgo específico antes de interpretarlo.",
+    "type": "choice"
+   }
+  ],
+  "research": "Traza con papel dos árboles, uno que resuma las especies y otro que siga una sola región. Señala dos observaciones adicionales que podrían descartar que se trate de una coincidencia aparente.",
+  "diagram": {
+   "title": "Dos historias que pueden discrepar",
+   "items": [
+    {
+     "label": "Relación general",
+     "detail": "39 regiones agrupan A y B"
+    },
+    {
+     "label": "Excepción",
+     "detail": "Una región de A se parece más a C"
+    },
+    {
+     "label": "Conclusión",
+     "detail": "Investigar el origen de la región"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "NHGRI · Evolución",
+    "url": "https://www.genome.gov/es/genetics-glossary/Evolucion"
+   },
+   {
+    "name": "UNAM · Genéticas",
+    "url": "https://portalacademico.cch.unam.mx/alumno/biologia2/unidad1/evidenciasevolucion/geneticas"
+   },
+   {
+    "name": "NHGRI · Código genético",
+    "url": "https://www.genome.gov/es/genetics-glossary/Codigo-genetico"
+   }
+  ],
+  "prompt": "Compara dos árboles ficticios, uno con cuarenta registros y otro con una región que discrepa. Pídeme proponer dos explicaciones y un dato independiente para contrastarlas. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🧬",
+   "🔎",
+   "🌱"
+  ],
+  "icono": "🔎",
+  "fig": "vida11 02"
+ },
+ {
+  "id": "g11ctv03",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Información genética y evidencia",
+  "title": "Presencia, producto y carácter son tres afirmaciones comprobables",
+  "intro": "Una prueba de presencia identifica si hay una región de información en el registro. Una segunda prueba puede informar si se produjo un mensaje o un producto. Un tercer conjunto de observaciones examina el carácter visible y su relación con los demás datos.",
+  "sections": [
+   {
+    "title": "Qué se observó",
+    "text": "Un fragmento registrado puede estar presente sin que la célula lo exprese en la etapa observada. La ausencia de una señal estimada como producto también puede depender del momento de observación o de los límites de la medición."
+   },
+   {
+    "title": "Qué explica el rasgo",
+    "text": "Ver un producto y un carácter juntos es un comienzo. Un grupo comparable que no presenta el producto y un registro claro de las condiciones permiten valorar explicaciones alternativas, como la luz o la etapa del desarrollo."
+   }
+  ],
+  "problem": "En un expediente simulado para una exposición en Tambopata se registra lo siguiente. Planta A: fragmento, producto y pigmento. Planta B: fragmento, sin producto registrado y sin pigmento registrado. Planta C: sin fragmento, con pigmento de otro color. ¿Qué titular sería más preciso?",
+  "steps": [
+   "Registra por separado las evidencias de cada planta. A y B comparten presencia del fragmento.",
+   "Compara los productos y pigmentos observados en A y B. C muestra que puede haber pigmentos por otras vías.",
+   "Evita convertir la coincidencia en A en una prueba de que cualquier presencia origina pigmento."
+  ],
+  "answer": "En A coinciden la región, un producto y un pigmento. En B solo quedó registrada la región. Un titular preciso debe separar esos niveles y precisar qué pigmento está en discusión.",
+  "quiz": {
+   "q": "¿Qué comparación refuta que la presencia registrada garantice pigmento en este conjunto?",
+   "options": [
+    "B y C se observaron en lugares distintos del jardín de la feria.",
+    "A y C forman exactamente el mismo pigmento, según el expediente.",
+    "A y B comparten presencia y difieren en pigmento registrado."
+   ],
+   "correct": 2,
+   "explanation": "La planta B tiene registro del fragmento sin el pigmento observado en A. Esa diferencia obliga a distinguir los niveles.",
+   "hint": "Busca dos casos con el mismo dato de presencia."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "¿Qué planta muestra pigmento de otro color sin el fragmento registrado? Escribe su letra.",
+    "answers": [
+     "C",
+     "planta C"
+    ],
+    "explanation": "C tiene un pigmento distinto sin el fragmento del caso. Hay más de una vía capaz de producir color.",
+    "hint": "Separa la presencia de un pigmento y su identidad."
+   },
+   {
+    "q": "¿Qué mejoraría una comparación entre A y B?",
+    "options": [
+     "Comparar A y B en la misma etapa y el mismo entorno.",
+     "Usar el color del producto de C como sustituto de los datos de B.",
+     "Comparar la altura de A y B con la altura de especies de otro valle."
+    ],
+    "correct": 0,
+    "explanation": "La comparación requiere etapas y condiciones comparables. El color de otra planta no completa un registro que falta.",
+    "hint": "Identifica qué factores podrían cambiar las observaciones aunque el fragmento coincida.",
+    "type": "choice"
+   }
+  ],
+  "research": "Escribe un pie de cuadro con tres columnas, hallazgo de ADN, hallazgo de producto y rasgo. Añade una nota para una casilla con señal por debajo del límite de lectura.",
+  "diagram": {
+   "title": "Tres niveles del expediente",
+   "items": [
+    {
+     "label": "A",
+     "detail": "Región, producto y pigmento"
+    },
+    {
+     "label": "B",
+     "detail": "Región registrada por sí sola"
+    },
+    {
+     "label": "C",
+     "detail": "Pigmento distinto por otra vía"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "NHGRI · Expresión génica",
+    "url": "https://www.genome.gov/es/genetics-glossary/Expresion-genica"
+   },
+   {
+    "name": "NHGRI · Regulación génica",
+    "url": "https://www.genome.gov/es/genetics-glossary/Regulacion-genica"
+   },
+   {
+    "name": "MedlinePlus · ¿Cómo los genes dirigen la producción de proteínas?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/comofuncionangenes/produciendoproteina/"
+   }
+  ],
+  "prompt": "Construye tres casos imaginarios con presencia de información, producto y rasgo combinados de formas diferentes. Pídeme evaluar qué conclusión admite cada nivel del registro. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🧬",
+   "🔎",
+   "🌱"
+  ],
+  "icono": "🔎",
+  "fig": "vida11 03"
+ },
+ {
+  "id": "g11ctv04",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Información genética y evidencia",
+  "title": "Dos mapas de un rasgo entre ambientes",
+  "intro": "La interacción entre información genética y ambiente aparece cuando dos grupos responden de manera distinta al mismo cambio ambiental. Se puede representar como dos trayectorias. Una comparación de diferencias, y no de un punto aislado, permite interpretar el patrón.",
+  "sections": [
+   {
+    "title": "Dos contrastes",
+    "text": "Compara a cada grupo consigo mismo al variar el ambiente. Después compara el tamaño de los cambios. En una gráfica, las curvas de ambos grupos pueden acercarse, separarse o cruzarse entre condiciones."
+   },
+   {
+    "title": "Lo que se puede afirmar",
+    "text": "La trayectoria describe la respuesta bajo las condiciones registradas. Aun con cambios claros, una gráfica de este tipo queda limitada a los ambientes y grupos del estudio. No identifica por sí sola un gen, su regulación ni un mecanismo exacto."
+   }
+  ],
+  "problem": "Un cuadro de un museo agrícola de Ayacucho contiene alturas promedio ficticias en dos ambientes. Grupo A: 18 cm y 26 cm. Grupo B: 22 cm y 23 cm. Un visitante afirma que B siempre crece más porque en el primer ambiente mide 22 cm. Evalúa la afirmación.",
+  "steps": [
+   "Compara A y B en el primer ambiente: B supera a A por 4 cm.",
+   "En el segundo ambiente A supera a B por 3 cm. Entre ambos ambientes A aumenta 8 cm y B aumenta 1 cm.",
+   "Contrasta el orden de alturas y la magnitud de la respuesta. Restringe la conclusión a los dos ambientes del cuadro."
+  ],
+  "answer": "El orden se invierte y las respuestas difieren. B está más alto en el primer ambiente registrado y A en el segundo. El cuadro no sostiene la afirmación de que B crezca más siempre.",
+  "quiz": {
+   "q": "¿Cuál de los grupos tiene mayor diferencia de altura entre los dos ambientes?",
+   "options": [
+    "El grupo B, porque parte de una altura de 22 cm.",
+    "El grupo A, con una variación de 8 cm.",
+    "Ambos varían por igual si se ordenan por la primera altura."
+   ],
+   "correct": 1,
+   "explanation": "La respuesta de A es 26 menos 18. La de B es 23 menos 22. Se comparan las diferencias dentro de cada grupo.",
+   "hint": "Compara primero a cada grupo consigo mismo."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos centímetros separan A y B en el segundo ambiente?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "La diferencia final es 26 menos 23, igual a 3 cm.",
+    "hint": "Usa los dos promedios del mismo ambiente."
+   },
+   {
+    "q": "¿Qué conclusión queda pendiente aunque el orden de los dos grupos se invierta?",
+    "options": [
+     "Si A mide más que B en el segundo ambiente del cuadro.",
+     "Si el cambio registrado en A supera al cambio observado en B.",
+     "Qué factor ambiental causa la diferencia de respuesta."
+    ],
+    "correct": 2,
+    "explanation": "La tabla permite leer relaciones cuantitativas. Atribuirlas a una causa concreta requiere definir el ambiente, sus factores y otras evidencias.",
+    "hint": "Distingue una relación observada de una explicación causal.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja un gráfico con dos trayectorias que se crucen. Redacta una oración limitada a los ambientes mostrados y una pregunta sobre un tercer ambiente.",
+  "diagram": {
+   "title": "Altura promedio en dos ambientes",
+   "items": [
+    {
+     "label": "Ambiente 1",
+     "detail": "A 18 cm · B 22 cm"
+    },
+    {
+     "label": "Ambiente 2",
+     "detail": "A 26 cm · B 23 cm"
+    },
+    {
+     "label": "Cambio",
+     "detail": "A aumenta 8 cm · B aumenta 1 cm"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "NHGRI · Interacción genes-ambiente",
+    "url": "https://www.genome.gov/es/genetics-glossary/Interaccion-genes-ambiente"
+   },
+   {
+    "name": "NHGRI · Expresión génica",
+    "url": "https://www.genome.gov/es/genetics-glossary/Expresion-genica"
+   },
+   {
+    "name": "NHGRI · Regulación génica",
+    "url": "https://www.genome.gov/es/genetics-glossary/Regulacion-genica"
+   }
+  ],
+  "prompt": "Dame dos pares de promedios ficticios cuya clasificación cambie según el entorno. Pídeme calcular las diferencias y corregir un titular que generalice a todos los ambientes. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🧬",
+   "🔎",
+   "🌱"
+  ],
+  "icono": "🔎",
+  "fig": "vida11 04"
+ },
+ {
+  "id": "g11ctv05",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Información genética y evidencia",
+  "title": "Una variante puede afectar la cantidad o la función de un producto",
+  "intro": "Las variantes del ADN pueden influir de formas distintas en el funcionamiento celular. Algunas cambian características de un producto. Otras modifican cuándo o cuánto se produce. Muchas variantes no tienen un efecto perjudicial detectable.",
+  "sections": [
+   {
+    "title": "Qué mide cada dato",
+    "text": "Con mediciones ficticias podemos separar abundancia y actividad por unidad de producto. La abundancia informa cuánto producto se observa. La actividad por unidad describe qué puede hacer cada porción en condiciones comparables."
+   },
+   {
+    "title": "Dos resultados con una cifra parecida",
+    "text": "La actividad total combina cuánta proteína hay con el rendimiento por unidad. Un rendimiento total reducido puede aparecer por menos producto o por un producto de actividad menor. Para atribuir la diferencia al ADN hace falta cotejar variantes y otras explicaciones."
+   }
+  ],
+  "problem": "Una ficha de museo de ciencias de Lima compara tres modelos de células. R tiene 20 unidades de proteína y actividad 5 por unidad. S tiene 10 unidades y actividad 5 por unidad. T tiene 20 unidades y actividad 2,5 por unidad. ¿Cómo se explican los valores totales de S y T?",
+  "steps": [
+   "Calcula el total de R multiplicando 20 por 5: 100 unidades de actividad.",
+   "En S calcula 10 por 5. En T calcula 20 por 2,5. Los dos resultados son 50.",
+   "Contrasta los factores: S tiene menos proteína y T conserva la cantidad con menor actividad individual."
+  ],
+  "answer": "S y T tienen la misma actividad total de 50 en el modelo. Los datos apuntan a explicaciones funcionales diferentes y, por sí solos, no atribuyen las diferencias a una variante del ADN.",
+  "quiz": {
+   "q": "¿Qué evidencia diferencia mejor S de T?",
+   "options": [
+    "La identificación de R como referencia en las dos comparaciones.",
+    "La cantidad de proteína y su actividad por unidad.",
+    "El valor de actividad total de S comparado con el total de T."
+   ],
+   "correct": 1,
+   "explanation": "Los totales coinciden. Los dos factores observados por separado distinguen dónde se origina cada diferencia.",
+   "hint": "Separa los valores que se multiplican."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas unidades de actividad total registra T en el modelo?",
+    "answers": [
+     "50"
+    ],
+    "explanation": "Veinte unidades de proteína por 2,5 de actividad individual producen 50 en el modelo.",
+    "hint": "Multiplica los factores que corresponden al modelo T."
+   },
+   {
+    "q": "¿Qué precaución debe tener un folleto de salud al usar este modelo?",
+    "options": [
+     "Aplicar los umbrales del cuadro a cualquier persona de la población.",
+     "Tratar como idénticos los casos si su producto tiene igual abundancia.",
+     "Evitar asignar una enfermedad a cualquier variante registrada."
+    ],
+    "correct": 2,
+    "explanation": "La clasificación clínica requiere evidencia independiente y contexto. El caso de aula permite distinguir mecanismos, sin establecer diagnósticos.",
+    "hint": "Recuerda para qué sirven los valores inventados.",
+    "type": "choice"
+   }
+  ],
+  "research": "Inventa dos pares de números que den la misma actividad total. Construye una flecha diferente para cada par y explica qué mediciones distinguirían los dos casos.",
+  "diagram": {
+   "title": "Factores de la actividad total",
+   "items": [
+    {
+     "label": "Referencia",
+     "detail": "20 × 5 = 100"
+    },
+    {
+     "label": "Modelo S",
+     "detail": "10 × 5 = 50"
+    },
+    {
+     "label": "Modelo T",
+     "detail": "20 × 2,5 = 50"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "NHGRI · Regulación génica",
+    "url": "https://www.genome.gov/es/genetics-glossary/Regulacion-genica"
+   },
+   {
+    "name": "MedlinePlus · ¿Qué son las proteínas y qué es lo que hacen?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/comofuncionangenes/proteina/"
+   },
+   {
+    "name": "MedlinePlus · ¿Qué es una variante genética y cómo ocurren las variantes?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/variantesytrastornos/genvariante/"
+   },
+   {
+    "name": "MedlinePlus · ¿Todas las variantes genéticas afectan la salud y el desarrollo?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/variantesytrastornos/variantesneutral/"
+   }
+  ],
+  "prompt": "Dame tres filas con abundancia y actividad por unidad de un producto imaginario. Pídeme detectar dos causas distintas que puedan generar el mismo total. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🧬",
+   "🔎",
+   "🌱"
+  ],
+  "icono": "🔎",
+  "fig": "vida11 05"
+ },
+ {
+  "id": "g11ctv06",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Información genética y evidencia",
+  "title": "Cuando la relación entre proteína y síntoma necesita otra medición",
+  "intro": "Las proteínas participan en reacciones, transporte y señales. Algunas condiciones genéticas afectan la función de un gen o su regulación. Comprender el vínculo con una manifestación requiere distinguir los datos sobre el ADN, el funcionamiento celular y la evidencia de salud.",
+  "sections": [
+   {
+    "title": "Una cadena explicativa",
+    "text": "Un registro de menor actividad de una enzima puede ayudar a explicar por qué se acumula una sustancia que normalmente transforma. Conviene observar también la disponibilidad de esa sustancia y las rutas alternativas que podrían intervenir."
+   },
+   {
+    "title": "Indicios y explicaciones rivales",
+    "text": "Una medida elevada puede tener más de un origen. Si el material de partida aumenta, una cantidad elevada puede coexistir con actividad esperada. La comparación entre mecanismos respalda explicaciones y marca lo que falta comprobar."
+   }
+  ],
+  "problem": "Una ficha ficticia en Piura muestra el nivel de una sustancia imaginaria y la actividad que la transforma. Caso P: nivel 16, actividad 4. Caso Q: nivel 16, actividad 9. Referencia del modelo: nivel 7, actividad 9. ¿Por qué el mismo nivel de la sustancia no sostiene una misma explicación?",
+  "steps": [
+   "Compara ambos niveles con la referencia: P y Q superan 7 por 9 unidades.",
+   "Contrasta las actividades de P y Q con 9. Solo P presenta una actividad menor en este cuadro.",
+   "Propón contrastar otras causas del nivel alto en Q. Ninguno de los registros basta para establecer qué variante del ADN intervino."
+  ],
+  "answer": "En P la actividad baja es un indicio compatible con menor transformación. En Q la actividad se mantiene en el valor de referencia y se requieren otros datos. Los dos casos tienen el mismo nivel por explicar.",
+  "quiz": {
+   "q": "¿Qué observación concuerda mejor con una transformación reducida en P?",
+   "options": [
+    "P muestra menor actividad que la referencia del modelo.",
+    "P y Q tienen un mismo nivel de la sustancia acumulada.",
+    "Q conserva la actividad de referencia del cuadro."
+   ],
+   "correct": 0,
+   "explanation": "La actividad de P es la medida relacionada con la transformación en el modelo. El nivel elevado por sí solo es compatible con causas distintas.",
+   "hint": "Busca el dato que describe directamente la transformación."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas unidades de actividad separan P y Q?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "Q tiene 9 y P tiene 4 unidades. La diferencia es 5.",
+    "hint": "Compara los valores de actividad, no los niveles acumulados."
+   },
+   {
+    "q": "¿Qué afirmación requeriría evidencia de otro nivel?",
+    "options": [
+     "Que una variante particular del ADN explica la diferencia en P.",
+     "Que P muestra menos actividad que el caso Q de la ficha.",
+     "Que los dos casos presentan la misma cantidad de la sustancia."
+    ],
+    "correct": 0,
+    "explanation": "El cuadro no informa la variante ni su efecto causal. La asociación con un cambio concreto exige datos adicionales.",
+    "hint": "Distingue lo medido de lo que todavía es una hipótesis.",
+    "type": "choice"
+   }
+  ],
+  "research": "Arma un mapa hipotético de dos caminos hacia un mismo resultado celular. Identifica una medición que ayudaría a decidir qué camino tiene más respaldo.",
+  "diagram": {
+   "title": "Dos trayectorias hacia un mismo nivel",
+   "items": [
+    {
+     "label": "Referencia",
+     "detail": "Nivel 7 · actividad 9"
+    },
+    {
+     "label": "Caso P",
+     "detail": "Nivel 16 · actividad 4"
+    },
+    {
+     "label": "Caso Q",
+     "detail": "Nivel 16 · actividad 9"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MedlinePlus · ¿Qué son las proteínas y qué es lo que hacen?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/comofuncionangenes/proteina/"
+   },
+   {
+    "name": "MedlinePlus · ¿Todas las variantes genéticas afectan la salud y el desarrollo?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/variantesytrastornos/variantesneutral/"
+   },
+   {
+    "name": "MedlinePlus · ¿Cómo los genes dirigen la producción de proteínas?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/comofuncionangenes/produciendoproteina/"
+   }
+  ],
+  "prompt": "Presenta dos resultados ficticios similares y dos mediciones intermedias distintas. Pídeme construir explicaciones rivales y especificar qué dato debe buscarse para separarlas. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🧬",
+   "🔎",
+   "🌱"
+  ],
+  "icono": "🔎",
+  "fig": "vida11 06"
+ },
+ {
+  "id": "g11ctv07",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Herencia, salud y decisiones",
+  "title": "Cambiar el grupo comparado cambia una probabilidad",
+  "intro": "En un modelo recesivo de dos copias, ser portador y manifestar el carácter son categorías distintas. Si ya se sabe que una descendencia no manifiesta el carácter, se debe calcular la probabilidad dentro de los resultados que siguen siendo posibles.",
+  "sections": [
+   {
+    "title": "Una condición recorta el espacio",
+    "text": "Para dos progenitores portadores Aa y Aa, el cuadro de posibilidades contiene AA, Aa, aA y aa, de igual probabilidad en el modelo. Excluir aa cuando el rasgo recesivo está ausente deja tres resultados equiprobables con dos portadores."
+   },
+   {
+    "title": "Supuestos a la vista",
+    "text": "La cuenta supone segregación simple, penetrancia completa del carácter aa y ausencia de otros factores. Las letras representan copias de un gen imaginario. El modelo ayuda a razonar con información parcial y no predice por sí solo la salud de una persona."
+   }
+  ],
+  "problem": "En un panel sobre herencia en Cusco aparecen cuatro tarjetas equiprobables para un carácter inventado. AA y Aa no muestran el carácter. aA representa el mismo tipo que Aa y tampoco lo muestra. aa sí lo muestra. Se retira la tarjeta aa por una observación conocida. ¿Qué fracción de las restantes identifica portadores?",
+  "steps": [
+   "Escribe las cuatro tarjetas y marca cuáles muestran el carácter. En este modelo solo aa lo muestra.",
+   "Retira aa porque se conoce su ausencia. Quedan AA, Aa y aA.",
+   "Cuenta Aa y aA dentro del conjunto compatible. Hay dos de tres."
+  ],
+  "answer": "La probabilidad condicional de ser portador es 2/3. Si se ignorara la observación, el grupo de referencia sería de cuatro y la fracción de portadores sería 1/2.",
+  "quiz": {
+   "q": "¿Por qué 1/2 deja de ser la respuesta al conocer el dato?",
+   "options": [
+    "El dato cambia el conjunto de resultados comparables.",
+    "El dato modifica qué copia transmitieron los progenitores.",
+    "Dos tarjetas de portador pasan a representar un caso en vez de dos."
+   ],
+   "correct": 0,
+   "explanation": "La información no cambia la transmisión. Cambia el denominador al excluir el resultado incompatible con lo observado.",
+   "hint": "Vuelve a contar las tarjetas que pueden quedar."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuál es la probabilidad condicional de ser portador? Escribe la fracción.",
+    "answers": [
+     "2/3"
+    ],
+    "explanation": "Una vez descartada aa, dos de las tres combinaciones equiprobables disponibles son portadoras.",
+    "hint": "Cuenta casos favorables y compatibles por separado."
+   },
+   {
+    "q": "¿Qué supuesto permite descartar aa con ese dato en el modelo?",
+    "options": [
+     "Las cuatro tarjetas se registran en momentos del año diferentes.",
+     "Todas las combinaciones con A tienen dos copias distintas.",
+     "Todas las combinaciones aa manifiestan el carácter observado."
+    ],
+    "correct": 2,
+    "explanation": "Si aa pudiera no manifestar el carácter, su ausencia no bastaría para excluir esa combinación. Esa condición forma parte del modelo.",
+    "hint": "Identifica qué permite pasar del rasgo al conjunto de copias.",
+    "type": "choice"
+   }
+  ],
+  "research": "Compara un cuadro antes y después de retirar un resultado incompatible. Dibuja el nuevo denominador y explica qué cambió en la evidencia, sin usar información de una familia real.",
+  "diagram": {
+   "title": "Condicionar la probabilidad",
+   "items": [
+    {
+     "label": "Punto de partida",
+     "detail": "AA · Aa · aA · aa"
+    },
+    {
+     "label": "Dato observado",
+     "detail": "El carácter recesivo está ausente"
+    },
+    {
+     "label": "Restantes",
+     "detail": "2 portadores entre 3 casos"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "NHGRI · Portador",
+    "url": "https://www.genome.gov/es/genetics-glossary/Portador"
+   },
+   {
+    "name": "MedlinePlus · Patrones hereditarios",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/herencia/patroneshereditarios/"
+   },
+   {
+    "name": "MedlinePlus · ¿Qué información pueden entregar las estadísticas sobre una afección genética?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/variantesytrastornos/estadisticas/"
+   }
+  ],
+  "prompt": "Usa tarjetas imaginarias para plantear una probabilidad con información adicional. Pídeme recortar el conjunto de casos compatibles y volver a contar. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🧬",
+   "📊",
+   "💬"
+  ],
+  "icono": "📊",
+  "fig": "vida11 07"
+ },
+ {
+  "id": "g11ctv08",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Herencia, salud y decisiones",
+  "title": "Cuántas personas muestran un rasgo y cuánto se manifiesta",
+  "intro": "La penetrancia expresa qué proporción de quienes tienen una variante manifiesta un rasgo definido, dentro de un contexto de observación. La expresividad describe el grado o forma de la manifestación entre quienes sí la presentan.",
+  "sections": [
+   {
+    "title": "Dos denominadores diferentes",
+    "text": "Para estimar penetrancia, el denominador incluye a todas las personas del grupo con la variante registrada. Para comparar expresividad se describen las manifestaciones con un criterio común entre las personas que las presentan."
+   },
+   {
+    "title": "La edad y la definición importan",
+    "text": "Un resultado puede cambiar si se revisa a otro grupo de edad o se adopta una definición diferente del rasgo. Las estimaciones se interpretan con el tamaño del grupo, la forma de seleccionarlo y el criterio usado para contar casos."
+   }
+  ],
+  "problem": "En una revista escolar una tabla ficticia muestra dos grupos con la misma variante. En A, 12 de 40 muestran un rasgo definido y 3 de esas 12 lo muestran con intensidad alta. En B, 6 de 20 cumplen el mismo criterio y 3 de esas 6 lo muestran con intensidad alta. ¿Qué coincide y qué difiere?",
+  "steps": [
+   "Halla la fracción de personas con el rasgo dentro de cada grupo con la variante: 12/40 y 6/20.",
+   "Halla la fracción de expresiones altas entre quienes muestran el rasgo: 3/12 y 3/6.",
+   "Compara los porcentajes con sus denominadores y evita aplicarlos fuera de la muestra."
+  ],
+  "answer": "Ambas estimaciones de penetrancia son de 30 %. Entre quienes manifiestan el rasgo, la proporción de intensidad alta es de 25 % en A y 50 % en B.",
+  "quiz": {
+   "q": "¿Qué permite estimar la penetrancia en el grupo A?",
+   "options": [
+    "La comparación de casos altos con el total de integrantes de B.",
+    "Doce casos entre las cuarenta personas con la variante.",
+    "Los tres casos altos entre las doce personas con manifestación."
+   ],
+   "correct": 1,
+   "explanation": "La penetrancia usa los manifestantes como numerador y el grupo con la variante como denominador.",
+   "hint": "Identifica quiénes integran el denominador para presencia."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Qué porcentaje de B muestra un rasgo de intensidad alta entre quienes lo manifiestan? Escribe solo el número.",
+    "answers": [
+     "50"
+    ],
+    "explanation": "Tres de seis equivale a 1/2. La pregunta se restringe a quienes manifiestan el rasgo.",
+    "hint": "Usa seis como denominador en esta comparación."
+   },
+   {
+    "q": "¿Qué dato ayudaría a decidir si es justo comparar A y B?",
+    "options": [
+     "La edad y el criterio de medida de cada grupo.",
+     "El nombre que dio el editor a cada tipo de manifestación.",
+     "El orden alfabético de quienes contestaron en cada grupo."
+    ],
+    "correct": 0,
+    "explanation": "El criterio y el momento de observación afectan la detección. La comparación necesita condiciones semejantes o ajustes explícitos.",
+    "hint": "Busca una condición que pueda cambiar la proporción registrada.",
+    "type": "choice"
+   }
+  ],
+  "research": "Crea un cuadro de dos grupos inventados con penetrancia distinta y con la misma proporción de manifestaciones altas. Comprueba los dos porcentajes y señala qué información debe protegerse en datos reales.",
+  "diagram": {
+   "title": "Dos preguntas sobre un rasgo",
+   "items": [
+    {
+     "label": "Grupo A",
+     "detail": "12/40 con rasgo · 3/12 altas"
+    },
+    {
+     "label": "Grupo B",
+     "detail": "6/20 con rasgo · 3/6 altas"
+    },
+    {
+     "label": "Lectura",
+     "detail": "Presencia y grado tienen bases distintas"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MedlinePlus · ¿Qué significa tener una predisposición genética a una enfermedad?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/variantesytrastornos/predisposicion/"
+   },
+   {
+    "name": "MedlinePlus · ¿Qué información pueden entregar las estadísticas sobre una afección genética?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/variantesytrastornos/estadisticas/"
+   },
+   {
+    "name": "MedlinePlus · ¿Qué es una variante genética y cómo ocurren las variantes?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/variantesytrastornos/genvariante/"
+   }
+  ],
+  "prompt": "Dame conteos ficticios de presencia y grado de un rasgo. Pídeme hallar el denominador adecuado para cada pregunta y redactar una conclusión acotada. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🧬",
+   "📊",
+   "💬"
+  ],
+  "icono": "📊",
+  "fig": "vida11 08"
+ },
+ {
+  "id": "g11ctv09",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Herencia, salud y decisiones",
+  "title": "Lo que dos tejidos permiten saber sobre una variante",
+  "intro": "El mosaicismo implica que en un mismo individuo hay poblaciones celulares con información genética distinta originadas a partir de un solo cigoto. Una variante aparecida en una línea celular puede observarse en algunas células y faltar en otras.",
+  "sections": [
+   {
+    "title": "Un mapa de descendencia celular",
+    "text": "Cuando una célula se divide, las descendientes pueden conservar características que ella tenía. Si una variante aparece después de iniciarse el desarrollo, su distribución depende de qué poblaciones proceden de esa célula, así como de la detección disponible."
+   },
+   {
+    "title": "Los límites de una muestra",
+    "text": "Que la variante no se observe en un grupo pequeño de células no demuestra que esté ausente de todo el tejido. El tipo de células, el número de observaciones y la incertidumbre de lectura son relevantes al interpretar el resultado."
+   }
+  ],
+  "problem": "En una infografía de una escuela de Moyobamba se representan dos tejidos ficticios de un mismo individuo. En A, 4 de 12 células se marcan con una variante. En B, se observan 12 células y ninguna tiene la marca. ¿Hasta dónde respaldan los datos la hipótesis de mosaicismo?",
+  "steps": [
+   "Distingue las células marcadas de las no marcadas dentro de A. El esquema contiene los dos grupos.",
+   "Compara B con A. El resultado de B corresponde a 12 observaciones, con el mismo código de lectura.",
+   "Señala que la distribución desigual es compatible con poblaciones celulares diferentes y que falta observar otras células y tejidos."
+  ],
+  "answer": "El modelo respalda la posibilidad de mosaicismo por la mezcla de células en A. B no muestra la variante en las 12 células observadas. El registro no prueba ausencia de la variante en todo B ni predice herencia.",
+  "quiz": {
+   "q": "¿Qué apoya la interpretación de mosaicismo en este esquema?",
+   "options": [
+    "Cada célula observada conserva exactamente la misma información.",
+    "Coexisten células con y sin la variante dentro del individuo.",
+    "La marca cambia cada vez que se observa una misma célula."
+   ],
+   "correct": 1,
+   "explanation": "La coexistencia de poblaciones con información distinta es compatible con mosaicismo. El dibujo no muestra cambios repetidos de una célula.",
+   "hint": "Compara grupos de células dentro del mismo individuo."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas células de A carecen de la marca en la muestra?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "Doce observadas menos cuatro marcadas deja ocho sin la marca en A.",
+    "hint": "Conserva el total del tejido A."
+   },
+   {
+    "q": "¿Qué afirmación queda sin respaldo en el esquema?",
+    "options": [
+     "La variante falta en todas las células de B.",
+     "Entre las células observadas de A hay algunas con la marca.",
+     "En las doce células observadas de B faltan marcas registradas."
+    ],
+    "correct": 0,
+    "explanation": "La muestra de B cubre doce células y no permite una deducción universal para las que faltan observar.",
+    "hint": "Distingue toda la población y la parte examinada.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja un árbol de descendencia celular con una marca aparecida después de una división. Sombrea a sus descendientes y explica cómo se vería un recuadro que observe una sola rama.",
+  "diagram": {
+   "title": "Distribución en una muestra",
+   "items": [
+    {
+     "label": "Tejido A",
+     "detail": "4 marcadas de 12"
+    },
+    {
+     "label": "Tejido B",
+     "detail": "0 marcadas de 12"
+    },
+    {
+     "label": "Alcance",
+     "detail": "Solo las células observadas"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "NHGRI · Mosaicismo",
+    "url": "https://www.genome.gov/es/genetics-glossary/Mosaicism"
+   },
+   {
+    "name": "MedlinePlus · ¿Qué es una variante genética y cómo ocurren las variantes?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/variantesytrastornos/genvariante/"
+   },
+   {
+    "name": "MedlinePlus · ¿Todas las variantes genéticas afectan la salud y el desarrollo?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/variantesytrastornos/variantesneutral/"
+   }
+  ],
+  "prompt": "Crea un árbol ficticio de cuatro ramas celulares y un patrón desigual de marcas. Pídeme distinguir ausencia en una muestra y ausencia en todo el organismo. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🧬",
+   "📊",
+   "💬"
+  ],
+  "icono": "📊",
+  "fig": "vida11 09"
+ },
+ {
+  "id": "g11ctv10",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Herencia, salud y decisiones",
+  "title": "Un riesgo relativo pide su diferencia en puntos porcentuales",
+  "intro": "Un riesgo relativo compara proporciones por división. Una diferencia absoluta las compara por resta. Juntas ayudan a interpretar un hallazgo, especialmente cuando una cifra grande de riesgo relativo parte de una frecuencia baja.",
+  "sections": [
+   {
+    "title": "Proporciones en contexto",
+    "text": "Expresar los resultados por cien personas simplifica la comparación cuando los grupos tienen tamaños similares. Tres veces la proporción inicial describe una razón. Seis casos adicionales por cien describe la diferencia en el mismo marco."
+   },
+   {
+    "title": "Asociación y comunicación",
+    "text": "Las diferencias pueden estar influidas por criterios de selección, entorno u otros factores. Para presentar una variante como explicación se necesita evidencia adicional. Un folleto puede indicar tamaño de los grupos y alcance de la observación sin hablar en nombre de cualquier individuo."
+   }
+  ],
+  "problem": "Una feria en Ica usa una tabla ficticia. En un grupo de 100 personas hay 3 con el rasgo observado. En otro grupo de 100 con una variante registrada hay 9 con el rasgo. Un titular dice «aumentó 300 puntos porcentuales». ¿Cómo corregirías esa afirmación?",
+  "steps": [
+   "Calcula las proporciones con la misma base: 3 % y 9 %.",
+   "Divide 9 entre 3 para obtener un riesgo relativo de 3 entre las proporciones del modelo.",
+   "Resta 9 menos 3 para hallar la diferencia de 6 puntos porcentuales. Evita asignar causalidad a la variante con los datos mostrados."
+  ],
+  "answer": "En la tabla, la proporción del segundo grupo triplica a la del primero y la diferencia es de 6 puntos porcentuales. Ninguna cifra constituye un diagnóstico ni demuestra por sí sola una causa.",
+  "quiz": {
+   "q": "¿Cuál de estos enunciados expresa la diferencia absoluta?",
+   "options": [
+    "La proporción del segundo grupo es tres veces la del primero.",
+    "La segunda supera a la primera por 6 puntos porcentuales.",
+    "La segunda población alcanza el triple de tamaño de la primera."
+   ],
+   "correct": 1,
+   "explanation": "Los puntos porcentuales resultan de restar las dos proporciones. La razón de 3 proviene de dividirlas.",
+   "hint": "Decide si la pregunta exige restar o dividir."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuál es la razón entre 9 % y 3 %? Escribe solo el número.",
+    "answers": [
+     "3"
+    ],
+    "explanation": "Al dividir 9 por 3 el resultado es 3. La razón no lleva unidad.",
+    "hint": "Compara por cociente y conserva la misma escala."
+   },
+   {
+    "q": "¿Qué medida ayuda a evaluar otra causa de la diferencia?",
+    "options": [
+     "Multiplicar ambas tasas por 100 para cambiar la manera de escribirlas.",
+     "Contrastar edad, entorno y seguimiento entre los grupos.",
+     "Calcular una segunda vez el cociente con los mismos dos números."
+    ],
+    "correct": 1,
+    "explanation": "Revisar condiciones de comparación ayuda a reconocer explicaciones alternativas. Reexpresar los mismos resultados no añade evidencia causal.",
+    "hint": "Busca información adicional sobre cómo se formaron los grupos.",
+    "type": "choice"
+   }
+  ],
+  "research": "Compara dos afiches ficticios con el mismo riesgo relativo y diferencias absolutas distintas. Escoge qué cifras incluir para que se vea el resultado completo.",
+  "diagram": {
+   "title": "Dos escalas de un mismo contraste",
+   "items": [
+    {
+     "label": "Grupo base",
+     "detail": "3 de cada 100"
+    },
+    {
+     "label": "Grupo observado",
+     "detail": "9 de cada 100"
+    },
+    {
+     "label": "Interpretación",
+     "detail": "3 veces · 6 puntos porcentuales"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MedlinePlus · ¿Qué significa tener una predisposición genética a una enfermedad?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/variantesytrastornos/predisposicion/"
+   },
+   {
+    "name": "MedlinePlus · ¿Qué información pueden entregar las estadísticas sobre una afección genética?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/variantesytrastornos/estadisticas/"
+   },
+   {
+    "name": "NHGRI · Interacción genes-ambiente",
+    "url": "https://www.genome.gov/es/genetics-glossary/Interaccion-genes-ambiente"
+   }
+  ],
+  "prompt": "Dame dos tablas inventadas con proporciones bajas. Pídeme calcular razón y diferencia, y señalar si un mensaje del afiche confunde ambas. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🧬",
+   "📊",
+   "💬"
+  ],
+  "icono": "📊",
+  "fig": "vida11 10"
+ },
+ {
+  "id": "g11ctv11",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Herencia, salud y decisiones",
+  "title": "El valor de un archivo genético depende de sus reglas de uso",
+  "intro": "Un archivo que relaciona variedades y procedencia puede apoyar la conservación. Los datos descriptivos, las fotografías de las personas y los nombres de predios tienen alcances distintos. Conviene definir qué se registra, quién accede y quién decide sobre usos posteriores.",
+  "sections": [
+   {
+    "title": "Niveles de acceso",
+    "text": "Un mapa regional público puede describir rangos de cultivo sin identificar parcelas particulares. Ubicaciones exactas o nombres pueden requerir acceso limitado. La necesidad de un dato se evalúa según el objetivo y las posibles consecuencias de divulgarlo."
+   },
+   {
+    "title": "Consentimiento y beneficios",
+    "text": "Informar sobre el propósito, el plazo y los destinatarios permite que la participación sea libre y comprensible. La publicación puede acordar revisión comunitaria y formas de uso compartido, incluyendo reconocimiento y beneficios. No hace falta divulgar datos personales para mostrar patrones agrupados."
+   }
+  ],
+  "problem": "Una feria de Apurímac propone documentar papas de diez parcelas ficticias. La comunidad quiere mostrar la presencia por piso altitudinal. Una empresa solicita nombres y coordenadas exactas para otro propósito. ¿Qué decisión puede atender la feria y dar a la comunidad capacidad de decidir?",
+  "steps": [
+   "Separa el objetivo aprobado, describir presencia por rangos, del pedido de identificar productores.",
+   "Selecciona datos agrupados por piso para la feria. Revisa si algún grupo muy pequeño podría revelar una parcela.",
+   "Ante el nuevo propósito exige evaluación separada y acuerdo de las personas o grupos pertinentes. Define quién administra acceso y condiciones."
+  ],
+  "answer": "La feria puede publicar un mapa agregado y acordado. El pedido de nombres y coordenadas plantea un uso diferente cuya evaluación debe quedar en manos de quienes autorizan los datos.",
+  "quiz": {
+   "q": "¿Qué publicación responde al propósito inicial con menor exposición?",
+   "options": [
+    "Un mapa con nombres de quienes cultivan en cada parcela.",
+    "Una lista de coordenadas y fotografías con los rostros visibles.",
+    "Un cuadro por franjas altitudinales con datos agregados."
+   ],
+   "correct": 2,
+   "explanation": "El cuadro permite observar distribución por piso sin indicar productores. Aun así, conviene revisar si una categoría muy pequeña identifica indirectamente a alguien.",
+   "hint": "Busca el dato mínimo que permite contestar la pregunta de la feria."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "¿Qué se requiere antes de ampliar la finalidad del archivo y usar datos identificables? Escribe una palabra.",
+    "answers": [
+     "autorización",
+     "consentimiento"
+    ],
+    "explanation": "La finalidad nueva se evalúa y se autoriza de forma separada. Participar en una actividad no implica aceptar usos distintos.",
+    "hint": "Piensa en una decisión informada de quienes aportan los datos."
+   },
+   {
+    "q": "¿Qué dato permitiría verificar mejor un beneficio compartido?",
+    "options": [
+     "El número de fotografías tomadas durante la primera visita.",
+     "Una promesa general de que toda publicación beneficia a la región.",
+     "Un acuerdo con responsables y resultados revisables."
+    ],
+    "correct": 2,
+    "explanation": "Un beneficio verificable requiere definir quién recibe qué y cómo se comprobará. La promesa por sí sola no documenta cumplimiento.",
+    "hint": "Identifica qué pasarías de una frase a un compromiso observable.",
+    "type": "choice"
+   }
+  ],
+  "research": "Escribe una regla de tres oraciones para un archivo de aula sin nombres reales. Indica propósito, acceso y qué harías si alguien pide reutilizar información.",
+  "diagram": {
+   "title": "Gobernanza de un registro",
+   "items": [
+    {
+     "label": "Finalidad",
+     "detail": "Describir presencia por pisos"
+    },
+    {
+     "label": "Datos públicos",
+     "detail": "Rangos agrupados y acordados"
+    },
+    {
+     "label": "Otros usos",
+     "detail": "Evaluación y autorización separadas"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "Autoridad Nacional de Protección de Datos Personales · Protección de datos personales durante las clases escolares (p. digital 1)",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/9669280/7913680-proteccion-de-datos-personales-durante-las-clases-escolares.pdf?v=1774284905#page=1"
+   },
+   {
+    "name": "MINAM · Diversidad del maíz en el Perú",
+    "url": "https://bioseguridad.minam.gob.pe/normatividad/implementacion/lineas-de-base/linea-de-base-del-maiz/"
+   },
+   {
+    "name": "MedlinePlus · ¿Qué es una variante genética y cómo ocurren las variantes?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/variantesytrastornos/genvariante/"
+   }
+  ],
+  "prompt": "Plantea una mesa de diálogo ficticia entre familias agricultoras, municipio y estudiantes. Pídeme justificar qué datos al nivel de región son suficientes y cómo se negociaría otro uso. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🧬",
+   "📊",
+   "💬"
+  ],
+  "icono": "📊",
+  "fig": "vida11 11",
+  "document": "pub_datos26",
+  "docPage": 1,
+  "photo": "p098"
+ },
+ {
+  "id": "g11ctv12",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Herencia, salud y decisiones",
+  "title": "Evaluar una afirmación de biotecnología con tres evidencias",
+  "intro": "Algunas tecnologías permiten que información de un organismo se exprese en otro. La compatibilidad del código explica una posibilidad a nivel de traducción. Un juicio sobre el propósito, el efecto de un carácter y sus consecuencias exige más evidencias, observadas en el entorno pertinente.",
+  "sections": [
+   {
+    "title": "Del carácter al beneficio",
+    "text": "Un informe de aula puede distinguir si se produjo el carácter descrito y si el resultado aporta el beneficio prometido. Un cambio visible no demuestra por sí solo que haya un beneficio, ni permite generalizarlo a todos los ambientes."
+   },
+   {
+    "title": "Una decisión con incertidumbre",
+    "text": "Una evaluación educativa puede comparar efectos en predios, diversidad local y acceso al beneficio, además de pedir quién asumiría responsabilidades. Las personas agricultoras y vecinas pueden incorporar preguntas que un resultado de laboratorio deja abiertas."
+   }
+  ],
+  "problem": "En Cajamarca un comité ficticio revisa una afirmación de que un carácter de un cultivo haría más estable la disponibilidad de alimento. Un documento describe el carácter, otro compara disponibilidad en dos estaciones de una sola localidad y falta un estudio sobre efectos en variedades locales. ¿Qué conclusión es razonable?",
+  "steps": [
+   "Identifica qué acredita el primer documento: una descripción del carácter.",
+   "Interpreta el segundo según su alcance. Cubre dos estaciones y una sola localidad.",
+   "Señala la información que falta para un juicio sobre diversidad, distribución de beneficios y otros ambientes. Distingue qué inquietud pertenece a cada actor."
+  ],
+  "answer": "Hay evidencia de carácter descrito y una observación local acotada. Para sustentar una decisión más amplia se necesitan datos comparables de otros lugares y claridad sobre implicancias sociales y ambientales.",
+  "quiz": {
+   "q": "¿Qué informe sirve más directamente para examinar el beneficio de disponibilidad?",
+   "options": [
+    "El que describe qué significa el carácter a nivel de la célula.",
+    "El que solo enumera nombres de variedades cultivadas en el país.",
+    "El que compara la disponibilidad en dos estaciones."
+   ],
+   "correct": 2,
+   "explanation": "La afirmación de beneficio habla de disponibilidad, por eso se necesita una medida de ese resultado. Aun así, el alcance del ejemplo sigue siendo local.",
+   "hint": "Relaciónalo con lo que se quiere evaluar."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas localidades cubre la comparación de disponibilidad del caso?",
+    "answers": [
+     "1"
+    ],
+    "explanation": "El informe compara dos estaciones dentro de una sola localidad. Las estaciones no aumentan el número de localidades.",
+    "hint": "Busca la unidad geográfica estudiada."
+   },
+   {
+    "q": "¿Qué pregunta corresponde mejor a las implicancias sociales de la decisión?",
+    "options": [
+     "¿Qué número de estaciones se estudió en la comparación inicial?",
+     "¿Quiénes reciben el beneficio y participan en la consulta?",
+     "¿Qué carácter se observa a nivel celular y cuándo se registra?"
+    ],
+    "correct": 1,
+    "explanation": "El reparto del acceso y la participación requieren deliberación sobre las condiciones sociales. Los otros datos describen la evidencia que llega al comité.",
+    "hint": "Pon atención a los actores y a cómo se distribuyen las consecuencias.",
+    "type": "choice"
+   }
+  ],
+  "research": "Escribe una resolución de un consejo escolar ficticio en que indiques evidencia disponible, incertidumbre y dos preguntas para abrir una consulta. Evita prometer una mejora que el informe no midió.",
+  "diagram": {
+   "title": "Tres niveles de evidencia",
+   "items": [
+    {
+     "label": "Carácter",
+     "detail": "El informe lo describe"
+    },
+    {
+     "label": "Resultado",
+     "detail": "Una localidad y dos estaciones"
+    },
+    {
+     "label": "Decisión",
+     "detail": "Aún faltan efectos y otras voces"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "NHGRI · Código genético",
+    "url": "https://www.genome.gov/es/genetics-glossary/Codigo-genetico"
+   },
+   {
+    "name": "NHGRI · Expresión génica",
+    "url": "https://www.genome.gov/es/genetics-glossary/Expresion-genica"
+   },
+   {
+    "name": "MINAM · Diversidad del maíz en el Perú",
+    "url": "https://bioseguridad.minam.gob.pe/normatividad/implementacion/lineas-de-base/linea-de-base-del-maiz/"
+   }
+  ],
+  "prompt": "Formula un debate escolar sobre una promesa de beneficio de un cultivo hipotético. Pídeme separar expresión, resultado agronómico y efectos sociales y ambientales. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🧬",
+   "📊",
+   "💬"
+  ],
+  "icono": "📊",
+  "fig": "vida11 12"
+ },
+ {
+  "id": "g11ctv13",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Cómo cambian y se separan las poblaciones",
+  "title": "La variante que sobrevive más puede aportar menos descendencia",
+  "intro": "La selección natural cambia la representación de características heredables entre generaciones cuando sus portadores dejan distinta cantidad de descendencia. La supervivencia es uno de los componentes. La reproducción posterior también influye y puede cambiar qué variante aporta más al futuro.",
+  "sections": [
+   {
+    "title": "Dos etapas en una cuenta",
+    "text": "Primero se calcula cuántos individuos llegan a reproducirse. Luego se considera el promedio de descendientes por reproductor. Comparar solo supervivientes puede ocultar una diferencia de reproducción que actúa en sentido contrario."
+   },
+   {
+    "title": "El ambiente da contexto",
+    "text": "Una ventaja en cierta etapa puede depender del ambiente y no mantenerse en otro momento. Una tabla sin repetición ofrece una proyección para los supuestos usados. Para estudiar una población, hace falta verificar la herencia del carácter y observar más generaciones."
+   }
+  ],
+  "problem": "En un modelo de plantas de una quebrada de Áncash empiezan 24 con variante A y 24 con B. Sobreviven 20 de A y 12 de B. Cada planta A sobreviviente contribuye en promedio 1 descendiente con su variante y cada B contribuye 3. Para simplificar, el modelo solo cuenta descendientes con esas variantes. ¿Qué variante aumenta su participación en la generación siguiente?",
+  "steps": [
+   "Calcula que A aporta 20 por 1, o 20 descendientes, y B aporta 12 por 3, o 36.",
+   "Compara esos aportes con una generación inicial de 24 y 24. B pasa de 24/48 a 36/56.",
+   "Identifica que A presenta mejor supervivencia pero menor aporte esperado a la siguiente generación."
+  ],
+  "answer": "B aumenta de 50 % a cerca de 64 % de la descendencia proyectada. La diferencia de reproducción compensa su menor supervivencia en el modelo.",
+  "quiz": {
+   "q": "¿Por qué no basta comparar 20 y 12 para anticipar la generación siguiente?",
+   "options": [
+    "Los supervivientes pueden dejar distintos números de descendientes.",
+    "Los dos grupos tuvieron el mismo tamaño al comienzo del modelo.",
+    "Los descendientes ya se registraron como supervivientes en la primera etapa."
+   ],
+   "correct": 0,
+   "explanation": "Veinte y doce son conteos de supervivientes. Todavía falta incluir el promedio de descendientes de cada variante.",
+   "hint": "Busca el factor que se multiplica por cada conteo."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos descendientes aporta B en esta proyección?",
+    "answers": [
+     "36"
+    ],
+    "explanation": "Doce supervivientes por tres descendientes por superviviente dan 36.",
+    "hint": "Multiplica la cantidad de B que sobrevive por su aporte promedio."
+   },
+   {
+    "q": "¿Qué dato daría más respaldo a una interpretación por selección natural?",
+    "options": [
+     "Que el ambiente cambia sin alterar el rendimiento en la reproducción.",
+     "Que los dos grupos se distinguen por un nombre en el cuadro.",
+     "Que la diferencia de aporte se repite y el carácter se hereda."
+    ],
+    "correct": 2,
+    "explanation": "Además de una diferencia de reproducción, la selección requiere que haya variación heredable. La repetición ayuda a evaluar si el efecto es consistente.",
+    "hint": "Vincula el proceso de selección con dos generaciones.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja un flujo donde los dos grupos cambien de proporción al pasar de supervivientes a descendientes. Cambia una cifra de modo que terminen con un mismo número de descendientes.",
+  "diagram": {
+   "title": "Dos componentes de la selección",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "24 A · 24 B"
+    },
+    {
+     "label": "Supervivientes",
+     "detail": "20 A · 12 B"
+    },
+    {
+     "label": "Descendientes",
+     "detail": "20 A · 36 B"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "NHGRI · Evolución",
+    "url": "https://www.genome.gov/es/genetics-glossary/Evolucion"
+   },
+   {
+    "name": "MedlinePlus · ¿Cómo se involucran las variantes genéticas en la evolución?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/variantesytrastornos/evolucion/"
+   }
+  ],
+  "prompt": "Dame una tabla simulada con supervivencia y descendencia de dos variantes. Pídeme identificar cuándo una ventaja inicial cambia de orden al considerar las dos etapas. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🌱",
+   "📈",
+   "🔎"
+  ],
+  "icono": "📈",
+  "fig": "vida11 13"
+ },
+ {
+  "id": "g11ctv14",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Cómo cambian y se separan las poblaciones",
+  "title": "La dirección de un cambio se juzga con réplicas",
+  "intro": "La deriva genética describe el cambio aleatorio de frecuencias entre generaciones. Un cambio en una sola población puede parecer dirigido. Comparar varias poblaciones con condiciones similares ayuda a examinar si hay una dirección frecuente compatible con selección.",
+  "sections": [
+   {
+    "title": "El valor de repetir",
+    "text": "Una serie de réplicas debe partir de condiciones comparables y mantener separados sus resultados. Si se juntan poblaciones antes de mirar su variación, una tendencia promedio puede esconder trayectorias opuestas."
+   },
+   {
+    "title": "Apoyo y alternativas",
+    "text": "Un patrón repetido en un ambiente definido es una pista a favor de un efecto asociado al ambiente. Para reforzar una explicación selectiva se examinan también las diferencias de reproducción y la herencia del carácter."
+   }
+  ],
+  "problem": "Un simulador para una feria de Tacna replica cuatro poblaciones pequeñas bajo dos escenarios. Cambios de frecuencia de una variante en puntos porcentuales: en R aparecen +12, −9, +5 y −8. En S aparecen +9, +11, +7 y +8. ¿Cuál escenario muestra más coherencia en la dirección y qué sigue sin comprobarse?",
+  "steps": [
+   "Marca el signo de cada resultado. R presenta dos subidas y dos bajadas. S completa cuatro subidas.",
+   "Compara el patrón por separado. R muestra direcciones opuestas y S una dirección común en esta tanda.",
+   "Pregunta qué evidencias permiten conectar una ventaja reproductiva heredable con la dirección observada."
+  ],
+  "answer": "S presenta la dirección más consistente. El patrón justifica estudiar selección, pero no basta para atribuir las cuatro subidas a diferencias de reproducción en lugar de otras causas.",
+  "quiz": {
+   "q": "¿Qué observación es compatible con deriva en las poblaciones pequeñas de R?",
+   "options": [
+    "Poblaciones comparables cambian en direcciones diferentes.",
+    "Las cuatro réplicas de R aumentan por el mismo número de puntos.",
+    "Las dos series parten de poblaciones sin ninguna variación posible."
+   ],
+   "correct": 0,
+   "explanation": "Si los cambios dependen en parte del azar, las poblaciones pequeñas pueden tomar direcciones distintas. El patrón orienta la hipótesis y no la prueba por sí solo.",
+   "hint": "Busca si todas las flechas apuntarían al mismo lado."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas réplicas de S aumentan en la tabla?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "Los cuatro valores de S son positivos. Se cuenta la dirección del cambio en cada réplica.",
+    "hint": "Cuenta los signos positivos en la serie S."
+   },
+   {
+    "q": "¿Qué dato adicional apoyaría una explicación por selección en S?",
+    "options": [
+     "Más descendientes que heredan la variante en S.",
+     "El número de réplicas que muestran un cambio pequeño en la serie R.",
+     "El promedio de todos los cambios si se mezclan las dos series en un grupo."
+    ],
+    "correct": 0,
+    "explanation": "Una ventaja reproductiva heredable permite conectar el patrón de frecuencias con un mecanismo selectivo. El promedio combinado pierde el contraste entre escenarios.",
+    "hint": "Identifica qué necesita pasar de una generación a la siguiente.",
+    "type": "choice"
+   }
+  ],
+  "research": "Inventen cuatro resultados por ambiente para un simulador en papel. Distingan magnitud y dirección de cada cambio y expliquen qué falta medir para identificar la causa.",
+  "diagram": {
+   "title": "Dirección entre réplicas",
+   "items": [
+    {
+     "label": "Escenario R",
+     "detail": "Sube, baja, sube, baja"
+    },
+    {
+     "label": "Escenario S",
+     "detail": "Sube en las cuatro réplicas"
+    },
+    {
+     "label": "Alcance",
+     "detail": "La causa aún requiere evidencia"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "NHGRI · Deriva genética",
+    "url": "https://www.genome.gov/es/genetics-glossary/Deriva-genetica"
+   },
+   {
+    "name": "NHGRI · Evolución",
+    "url": "https://www.genome.gov/es/genetics-glossary/Evolucion"
+   }
+  ],
+  "prompt": "Dame dos series ficticias de cuatro réplicas con subidas y bajadas. Pídeme comparar cuál favorece la hipótesis de efecto consistente y proponer una explicación rival. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🌱",
+   "📈",
+   "🔎"
+  ],
+  "icono": "📈",
+  "fig": "vida11 14"
+ },
+ {
+  "id": "g11ctv15",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Cómo cambian y se separan las poblaciones",
+  "title": "Coincidir en el mapa no asegura coincidir en el tiempo",
+  "intro": "El aislamiento reproductivo puede aumentar aunque dos poblaciones compartan un lugar. Si los periodos de reproducción coinciden solo en parte, hay menos momentos de contacto posible. El solapamiento temporal permite calcular una oportunidad, que luego se contrasta con lo que ocurre.",
+  "sections": [
+   {
+    "title": "Ventana compartida",
+    "text": "En un calendario con días numerados, compara el inicio más tardío y el cierre más temprano. Si el cierre queda antes del inicio, no hay solapamiento. Si ambos extremos cuentan, se suma uno al restar los números."
+   },
+   {
+    "title": "Del calendario al intercambio",
+    "text": "El solapamiento describe una condición favorable para que haya cruces. También importan los polinizadores, la compatibilidad y las distancias cortas. Una fotografía de una visita a una flor puede inspirar la pregunta, aunque no establece fecundación ni flujo de genes."
+   }
+  ],
+  "problem": "El calendario simulado de una quebrada de Amazonas indica que las plantas A florecen del día 1 al 6 y las plantas B del 5 al 10. Se cuentan los días inicial y final. ¿Durante cuántos días pueden coincidir y qué comprobarías antes de afirmar que hay intercambio?",
+  "steps": [
+   "Escribe los dos intervalos como dos filas y marca su intersección.",
+   "Identifica el inicio más tardío, 5, y el cierre más temprano, 6. Cuenta 6 menos 5 más 1.",
+   "Reconoce que dos días compartidos permiten coincidencia. Examina registros de transporte de polen y descendencia compatible para evaluar el intercambio."
+  ],
+  "answer": "Las ventanas coinciden durante dos días, los días 5 y 6. La coincidencia temporal deja posible el contacto sin establecer que se hayan producido cruces.",
+  "quiz": {
+   "q": "¿Cuál es una deducción válida a partir del calendario?",
+   "options": [
+    "Las plantas de cualquier día compartido siempre se fecundan entre sí.",
+    "Hay oportunidad de contacto durante parte de los periodos.",
+    "La presencia de flores el día 6 confirma ascendencia común reciente."
+   ],
+   "correct": 1,
+   "explanation": "La intersección permite plantear una oportunidad. Para afirmar fecundación u origen hay que observar otras evidencias.",
+   "hint": "Cuida la diferencia entre posibilidad y resultado."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos días quedan compartidos en la tabla?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "Comparten los días 5 y 6. Ambos se incluyen en el conteo solicitado.",
+    "hint": "Cuenta los extremos de la intersección."
+   },
+   {
+    "q": "¿Qué observación aportaría evidencia más directa de intercambio entre poblaciones?",
+    "options": [
+     "Una planta que comienza a florecer el primer día del mes.",
+     "Descendencia con respaldo de ascendencia de ambos grupos.",
+     "Una fotografía donde se distinguen dos flores de un solo grupo."
+    ],
+    "correct": 1,
+    "explanation": "La descendencia vinculada a ambos grupos aporta evidencia de contribución reproductiva compartida. Las fotos y fechas muestran condiciones de contacto.",
+    "hint": "Busca un resultado que conecte a las dos poblaciones en una generación nueva.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja dos calendarios ficticios con el mismo total de días de floración y distinto solapamiento. Explica qué sabrías por la intersección y qué requeriría evidencia de descendencia.",
+  "diagram": {
+   "title": "Ventanas de floración simuladas",
+   "items": [
+    {
+     "label": "Plantas A",
+     "detail": "Días 1 a 6"
+    },
+    {
+     "label": "Plantas B",
+     "detail": "Días 5 a 10"
+    },
+    {
+     "label": "Coincidencia",
+     "detail": "Solo los días 5 y 6"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "Ministerio del Ambiente del Perú · Sin polinizadores no hay vida (p. digital 5)",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/8894684/7332009-bd-polinizadores_final_web.pdf#page=5"
+   },
+   {
+    "name": "Conabio · ¿Qué son las especies?",
+    "url": "https://www.biodiversidad.gob.mx/especies/queson"
+   }
+  ],
+  "prompt": "Usa calendarios simulados y pide que calcule la intersección incluyendo ambos extremos. Después pídeme un dato que distinga oportunidad de contacto e intercambio comprobado. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🌱",
+   "📈",
+   "🔎"
+  ],
+  "icono": "📈",
+  "fig": "vida11 15",
+  "document": "pub_gob7332009",
+  "docPage": 5,
+  "photo": "p081"
+ },
+ {
+  "id": "g11ctv16",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Cómo cambian y se separan las poblaciones",
+  "title": "Una respuesta al ambiente no demuestra cambio entre generaciones",
+  "intro": "La plasticidad permite que un mismo organismo muestre rasgos distintos bajo condiciones diferentes. La evolución se observa al cambiar la composición heredable de una población entre generaciones. Las dos respuestas pueden actuar a la vez y requieren diseños de observación distintos.",
+  "sections": [
+   {
+    "title": "Medir al mismo individuo",
+    "text": "Si observamos a las mismas plantas durante un cambio estacional, seguiremos los cambios de cada una. Un ajuste que se revierte al variar las condiciones apoya una interpretación plástica para ese rasgo registrado."
+   },
+   {
+    "title": "Medir a la población",
+    "text": "La frecuencia de una característica heredable depende de cuántos individuos la presentan en relación con la población observada. Para atribuir cambios a evolución, debemos separar el efecto de nuevos individuos y el efecto del ambiente sobre los mismos individuos."
+   }
+  ],
+  "problem": "En un caso simulado inspirado en las lomas de Lima, las mismas diez plantas muestran en promedio 2 hojas nuevas en un intervalo seco, 6 en uno húmedo y 2 en otro seco de igual duración. Un visitante dice que la población evolucionó a tener más hojas. ¿Qué falta para sostenerlo?",
+  "steps": [
+   "Identifica que se midió a las mismas plantas durante tres intervalos comparables de duración.",
+   "Compara la subida en el periodo húmedo y el retorno al promedio bajo en el periodo seco.",
+   "Pide registros de otras generaciones y de características que puedan heredarse para evaluar un cambio evolutivo."
+  ],
+  "answer": "El registro concuerda con una respuesta de las mismas plantas a condiciones cambiantes. Una explicación de evolución de la población requeriría otros datos entre generaciones.",
+  "quiz": {
+   "q": "¿Qué dato apoya que observamos una respuesta reversible?",
+   "options": [
+    "Se midieron distintas plantas en cada uno de los intervalos.",
+    "Las mismas plantas vuelven al promedio de dos al secarse el ambiente.",
+    "Se añadió una nueva generación a la muestra en el segundo periodo."
+   ],
+   "correct": 1,
+   "explanation": "El retorno al valor inicial corresponde a las mismas plantas. Eso es compatible con un cambio individual asociado al entorno.",
+   "hint": "Identifica qué se mantuvo en la muestra."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántas hojas nuevas adicionales, en promedio, se observan en el periodo húmedo respecto al seco inicial?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "El promedio sube de dos a seis hojas. La diferencia es cuatro.",
+    "hint": "Resta los promedios de los dos intervalos."
+   },
+   {
+    "q": "¿Qué registro permitiría plantear cambio evolutivo con más fundamento?",
+    "options": [
+     "El número de plantas que se trasladaron a otra parte de la misma loma.",
+     "Frecuencias de un rasgo heredable en varias generaciones comparables.",
+     "Una foto nítida de las plantas en la semana más húmeda del año."
+    ],
+    "correct": 1,
+    "explanation": "Para examinar evolución necesitamos seguir una característica heredable y su frecuencia entre generaciones.",
+    "hint": "Busca un registro que distinga individuos y generaciones.",
+    "type": "choice"
+   }
+  ],
+  "research": "Traza dos líneas, una con la respuesta de las mismas plantas y otra con la frecuencia de una variante en generaciones imaginarias. En cada eje horizontal identifica qué unidad de tiempo tiene sentido.",
+  "diagram": {
+   "title": "Mismas plantas en tres intervalos",
+   "items": [
+    {
+     "label": "Seco inicial",
+     "detail": "2 hojas nuevas en promedio"
+    },
+    {
+     "label": "Húmedo",
+     "detail": "6 hojas nuevas en promedio"
+    },
+    {
+     "label": "Seco final",
+     "detail": "2 hojas nuevas en promedio"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "NHGRI · Interacción genes-ambiente",
+    "url": "https://www.genome.gov/es/genetics-glossary/Interaccion-genes-ambiente"
+   },
+   {
+    "name": "NHGRI · Evolución",
+    "url": "https://www.genome.gov/es/genetics-glossary/Evolucion"
+   },
+   {
+    "name": "MedlinePlus · ¿Cómo se involucran las variantes genéticas en la evolución?",
+    "url": "https://medlineplus.gov/spanish/genetica/entender/variantesytrastornos/evolucion/"
+   }
+  ],
+  "prompt": "Crea un caso ficticio donde un cambio estacional reversible coincida con un cambio generacional de frecuencia. Pídeme asignar evidencia a cada explicación. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🌱",
+   "📈",
+   "🔎"
+  ],
+  "icono": "📈",
+  "fig": "vida11 16"
+ },
+ {
+  "id": "g11ctv17",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Cómo cambian y se separan las poblaciones",
+  "title": "Una semejanza útil puede aparecer en ramas diferentes",
+  "intro": "La convergencia ocurre cuando linajes distintos adquieren rasgos parecidos de manera independiente. La similitud funcional orienta una pregunta sobre el ambiente. Para inferir parentesco conviene buscar varias evidencias independientes de ascendencia compartida.",
+  "sections": [
+   {
+    "title": "Dos planos de comparación",
+    "text": "Un rasgo similar relacionado con el desplazamiento puede resultar útil en ambientes semejantes. Comparar los detalles de su estructura y su historia puede mostrar que surgió de maneras diferentes en cada rama."
+   },
+   {
+    "title": "Parentesco con incertidumbre",
+    "text": "Un árbol puede resumir observaciones que se sostienen unas a otras, como características anatómicas y otras evidencias de herencia. Cuando un rasgo contradice la mayoría, el análisis considera convergencia, pérdida de un rasgo anterior y errores de registro."
+   }
+  ],
+  "problem": "En una lámina didáctica de una cuenca ficticia de San Martín, las especies A y C poseen extremidades anchas que ayudan a moverse sobre barro. Un conjunto distinto de evidencias ubica a A y B en ramas hermanas y describe un origen diferente para la forma ancha de C. ¿Cómo explicarías la semejanza entre A y C?",
+  "steps": [
+   "Separa la forma útil en el barro de las evidencias de parentesco que agrupan A con B.",
+   "Contrasta el origen registrado de la forma en A y C. La explicación indicada es que apareció en ramas distintas.",
+   "Vincula esa aparición independiente con una función común sin afirmar que el ambiente produzca siempre la misma forma."
+  ],
+  "answer": "La semejanza funcional entre A y C es compatible con convergencia. La relación cercana entre A y B se apoya en otros rasgos y sigue siendo la que respalda el conjunto de datos.",
+  "quiz": {
+   "q": "¿Qué dato apoya más la convergencia en el caso?",
+   "options": [
+    "Las especies se ordenaron por tamaño antes de dibujar el árbol.",
+    "A y C viven en ambientes donde traería utilidad una forma ancha.",
+    "El rasgo parecido tiene orígenes diferentes en A y en C."
+   ],
+   "correct": 2,
+   "explanation": "El origen independiente diferencia la convergencia de una semejanza recibida de un ancestro cercano. El parecido funcional aporta contexto.",
+   "hint": "Relaciona la forma con su historia."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "¿Cómo se llama la evolución independiente de rasgos similares en ramas distintas?",
+    "answers": [
+     "convergencia",
+     "convergencia evolutiva",
+     "evolución convergente"
+    ],
+    "explanation": "La convergencia describe similitudes surgidas independientemente, en este caso con una función parecida.",
+    "hint": "Busca el nombre del patrón que el caso está poniendo a prueba."
+   },
+   {
+    "q": "¿Qué nueva observación obligaría a revisar la hipótesis de origen independiente?",
+    "options": [
+     "Un ejemplar de A que vive al lado de una planta del mismo bosque.",
+     "La misma estructura se confirma en un ancestro común.",
+     "Fotografías de A y C con posiciones parecidas sobre el suelo."
+    ],
+    "correct": 1,
+    "explanation": "Un ancestro con esa estructura plantea la posibilidad de herencia y pérdida posterior. Se necesitaría comparar las dos explicaciones.",
+    "hint": "Piensa qué dato cambiaría cuándo y en qué rama surgió el rasgo.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja un árbol de tres ramas y coloca un mismo símbolo de función en dos ramas no hermanas. Añade una observación por la que revisarías ese dibujo.",
+  "diagram": {
+   "title": "Rasgo frecuente en dos ramas",
+   "items": [
+    {
+     "label": "A y B",
+     "detail": "El conjunto de evidencias las aproxima"
+    },
+    {
+     "label": "A y C",
+     "detail": "Comparten forma útil en el barro"
+    },
+    {
+     "label": "Lectura",
+     "detail": "El origen del rasgo se contrasta"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "NHGRI · Evolución",
+    "url": "https://www.genome.gov/es/genetics-glossary/Evolucion"
+   },
+   {
+    "name": "UNAM · Genéticas",
+    "url": "https://portalacademico.cch.unam.mx/alumno/biologia2/unidad1/evidenciasevolucion/geneticas"
+   },
+   {
+    "name": "Conabio · ¿Qué son las especies?",
+    "url": "https://www.biodiversidad.gob.mx/especies/queson"
+   }
+  ],
+  "prompt": "Propón tres linajes imaginarios con un rasgo funcional parecido y otras evidencias de parentesco. Pídeme representar una hipótesis de convergencia sin convertirla en certeza automática. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🌱",
+   "📈",
+   "🔎"
+  ],
+  "icono": "📈",
+  "fig": "vida11 17"
+ },
+ {
+  "id": "g11ctv18",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Cómo cambian y se separan las poblaciones",
+  "title": "Un hallazgo fósil se compara con el esfuerzo de búsqueda",
+  "intro": "Un conjunto fósil es una muestra del pasado. Su composición depende de los organismos que vivieron, de la preservación y de dónde se buscó. La ausencia en una búsqueda acotada no equivale a ausencia en el ecosistema de origen.",
+  "sections": [
+   {
+    "title": "Cuántos hallazgos por unidad",
+    "text": "Si dos equipos revisan cantidades distintas de sedimento o de superficie, una tasa por unidad permite comparar el esfuerzo. Para interpretarla, también se debe revisar que los estratos, las técnicas de observación y las condiciones de preservación sean comparables."
+   },
+   {
+    "title": "Qué puede explicar la diferencia",
+    "text": "Un mayor número de hallazgos por unidad puede reflejar más restos preservados, mejor visibilidad o una historia distinta. Un contexto sedimentario documentado ayuda a decidir qué explicaciones merecen una prueba adicional."
+   }
+  ],
+  "problem": "Una tarjeta del museo sobre Ocucaje usa datos inventados. En el sector A, se revisan cuatro cuadrículas iguales y se registran ocho restos. En B, se revisa una cuadrícula y se registran tres. Un letrero declara que A conservaba más restos por cuadrícula. ¿Qué revisión harías?",
+  "steps": [
+   "Divide ocho restos entre cuatro cuadrículas para obtener una tasa de 2 en A.",
+   "Divide tres entre una para obtener una tasa de 3 en B.",
+   "Compara conteos y tasas. Recuerda que una cuadrícula en B da una estimación limitada y que faltan datos sobre preservación."
+  ],
+  "answer": "A tiene mayor conteo total en el recorrido. B muestra mayor tasa observada por cuadrícula en estos datos. Para inferir una diferencia estable hacen falta más observaciones comparables.",
+  "quiz": {
+   "q": "¿Qué conclusión se ajusta mejor a los números simulados?",
+   "options": [
+    "Ambos sectores se examinaron con un esfuerzo del mismo tamaño.",
+    "B tiene más hallazgos por cuadrícula observada que A.",
+    "A conserva una tasa de ocho restos en cada cuadrícula."
+   ],
+   "correct": 1,
+   "explanation": "A presenta 2 por cuadrícula y B 3 por cuadrícula. El total de A es mayor porque también se revisaron más unidades.",
+   "hint": "Divide cada total por sus propias cuadrículas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos restos por cuadrícula se registran en A?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "Ocho restos en cuatro cuadrículas producen una tasa de dos por cuadrícula.",
+    "hint": "Normaliza el conteo por la cantidad de cuadrículas."
+   },
+   {
+    "q": "¿Qué límite debe acompañar la comparación de las dos tasas?",
+    "options": [
+     "Como las tasas son distintas, todos los fósiles tienen edades diferentes.",
+     "Los dos sectores tuvieron exactamente la misma cantidad de hallazgos.",
+     "B se examinó en una sola cuadrícula y falta comparar preservación."
+    ],
+    "correct": 2,
+    "explanation": "Una muestra breve y posibles condiciones de preservación distintas limitan el alcance de la tasa. Se requiere más contexto para hablar del depósito original.",
+    "hint": "Piensa qué rasgo del muestreo afecta la estimación.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja cuadrículas ficticias en papel y prueba dos repartos de hallazgos con el mismo conteo total y distinta densidad. Identifica un factor que afectaría su posibilidad de detectarse.",
+  "diagram": {
+   "title": "Conteos que necesitan una base común",
+   "items": [
+    {
+     "label": "Sector A",
+     "detail": "8 restos en 4 cuadrículas"
+    },
+    {
+     "label": "Sector B",
+     "detail": "3 restos en 1 cuadrícula"
+    },
+    {
+     "label": "Comparación",
+     "detail": "2 frente a 3 por cuadrícula"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "Ingemmet · Delfines de la Formación Pisco, Ocucaje (ALICIA)",
+    "url": "https://alicia.concytec.gob.pe/vufind/Record/INGEMMET_5873cf805ad17be26f3282aec2a449cb"
+   },
+   {
+    "name": "NHGRI · Evolución",
+    "url": "https://www.genome.gov/es/genetics-glossary/Evolucion"
+   }
+  ],
+  "prompt": "Dame dos conteos de fósiles simulados con distinto esfuerzo. Pídeme calcular la tasa y explicar cómo la preservación podría alterar el resultado. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "🌱",
+   "📈",
+   "🔎"
+  ],
+  "icono": "📈",
+  "fig": "vida11 18"
+ },
+ {
+  "id": "g11ctv19",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Sostenibilidad y decisiones con evidencia",
+  "title": "Menos oxígeno disuelto puede tener dos causas simultáneas",
+  "intro": "El oxígeno disuelto depende de cuánto entra al agua y cuánto se consume. El aumento de temperatura puede reducir la cantidad de oxígeno que puede contener el agua. La transformación de materia orgánica también puede aumentar el consumo de oxígeno.",
+  "sections": [
+   {
+    "title": "Controles para comparar",
+    "text": "Una comparación de dos lugares que difieren a la vez en temperatura y en carga orgánica no separa los efectos. Para examinar cada factor se comparan lugares o periodos con una condición común y se registra la otra."
+   },
+   {
+    "title": "Una medida que no informa todo",
+    "text": "Los miligramos por litro indican concentración de oxígeno. Si se compara con la saturación esperada a la temperatura y salinidad del lugar, se puede evaluar cuánto falta respecto de esa referencia. Otros indicadores ayudan a explicar la causa."
+   }
+  ],
+  "problem": "En una ficha simulada del Rímac se reportan tres sectores. A: agua a 16 °C, carga orgánica baja, oxígeno 9 mg/L. B: agua a 24 °C, carga baja, oxígeno 7 mg/L. C: agua a 24 °C, carga alta, oxígeno 4 mg/L. ¿Qué comparación permite discutir dos factores en lugar de atribuir todo a la temperatura?",
+  "steps": [
+   "Compara A y B, que tienen carga baja. El oxígeno difiere en 2 mg/L y cambia la temperatura.",
+   "Compara B y C, con igual temperatura registrada. El oxígeno difiere en 3 mg/L y cambia la carga.",
+   "Reconoce dos asociaciones en el modelo. Identifica otras condiciones que podrían variar, como el flujo o la aireación."
+  ],
+  "answer": "A y B ayudan a examinar temperatura. B y C muestran que a la misma temperatura el oxígeno aún baja cuando la carga es mayor. Hacen falta más datos para establecer la contribución de cada factor.",
+  "quiz": {
+   "q": "¿Qué par permite examinar la carga orgánica manteniendo igual la temperatura?",
+   "options": [
+    "B y C, ambos a 24 °C.",
+    "A y C, con dos estados diferentes.",
+    "A y B, ambos con carga baja."
+   ],
+   "correct": 0,
+   "explanation": "B y C tienen la misma temperatura observada. Sus valores de carga y oxígeno difieren.",
+   "hint": "Busca un par con termómetro comparable."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos mg/L separan B y C? Escribe solo el número.",
+    "answers": [
+     "3"
+    ],
+    "explanation": "La diferencia se calcula como 7 menos 4, que da 3 mg/L.",
+    "hint": "Usa las dos concentraciones a 24 °C."
+   },
+   {
+    "q": "¿Qué otro dato sería útil para contrastar los resultados?",
+    "options": [
+     "El flujo y la aireación en cada sector durante la observación.",
+     "El número de dibujos que se incluyó en la ficha de aula.",
+     "El nombre administrativo que figura en la portada del informe."
+    ],
+    "correct": 0,
+    "explanation": "El movimiento del agua y el intercambio con el aire influyen en su oxigenación. Ayudan a examinar explicaciones adicionales.",
+    "hint": "Piensa en cómo entra oxígeno al agua.",
+    "type": "choice"
+   }
+  ],
+  "research": "Arma un cuadro ficticio de cuatro sectores con dos temperaturas y dos descripciones de carga orgánica. Marca los pares que separan cada factor y qué buscarías en un informe oficial.",
+  "diagram": {
+   "title": "Dos factores de un indicador",
+   "items": [
+    {
+     "label": "A",
+     "detail": "16 °C · carga baja · 9 mg/L"
+    },
+    {
+     "label": "B",
+     "detail": "24 °C · carga baja · 7 mg/L"
+    },
+    {
+     "label": "C",
+     "detail": "24 °C · carga alta · 4 mg/L"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "Instituto Nacional de Estadística e Informática (INEI) · Estadísticas ambientales · Diciembre de 2026 (p. digital 32)",
+    "url": "https://www.inei.gob.pe/media/MenuRecursivo/boletines/informe-de-estadisticas-ambientales-diciembre-dic2026.pdf#page=32"
+   },
+   {
+    "name": "Ministerio del Ambiente · SINIA · Mapa nacional de ecosistemas del Perú · Memoria descriptiva (p. digital 91)",
+    "url": "https://sinia.minam.gob.pe/sites/default/files/sinia/archivos/public/docs/memoria_mapa_ecosistemas.pdf#page=91"
+   }
+  ],
+  "prompt": "Dame tres registros ambientales simulados para que compare pares con una condición constante. Pídeme justificar qué factor examino sin atribuir una causa con un solo dato. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "💧",
+   "🌿",
+   "📊"
+  ],
+  "icono": "🌿",
+  "fig": "vida11 19",
+  "document": "pub_ineiamb1226",
+  "docPage": 32
+ },
+ {
+  "id": "g11ctv20",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Sostenibilidad y decisiones con evidencia",
+  "title": "Dos registros de turbiedad pueden corresponder a problemas distintos",
+  "intro": "La turbiedad describe cuánto dispersan la luz las partículas suspendidas. Un registro alto puede acompañar arrastre de sedimentos u otros cambios. La potabilidad requiere evaluar además indicadores específicos y estándares por las entidades competentes.",
+  "sections": [
+   {
+    "title": "Cruzar registros de la cuenca",
+    "text": "Un gráfico junto a datos de lluvia puede apoyar la hipótesis de que hubo arrastre a un tramo de río. Igual turbiedad en días con condiciones distintas invita a buscar otras explicaciones. Los puntos deben ser comparables por hora, lugar y método."
+   },
+   {
+    "title": "Una lectura precisa",
+    "text": "La cifra de turbiedad tiene su unidad propia. A partir de ella se puede comparar claridad relativa y detectar cambios en una estación. Para interpretar calidad sanitaria del agua, es necesaria evidencia complementaria."
+   }
+  ],
+  "problem": "Una muestra ficticia para leer el gráfico del Rímac indica 32 unidades de turbiedad después de lluvia en el tramo A y 32 unidades tras varios días secos en B. En A el caudal aumentó respecto a la semana anterior. En B no hay dato de caudal. ¿Qué afirmación admite el cuadro?",
+  "steps": [
+   "Compara las cifras de turbiedad: ambos sitios tienen el mismo valor en el cuadro.",
+   "Contrasta las condiciones y distingue caudal sin dato de caudal estable. El aumento de caudal y la lluvia solo constan en A.",
+   "Plantea arrastre como hipótesis para A y pide registros adicionales para valorar el origen de la turbiedad y la calidad del agua."
+  ],
+  "answer": "Los registros son iguales en el indicador, pero las condiciones documentadas difieren. Un dato faltante no se vuelve cero y la turbiedad sola no determina potabilidad ni causa.",
+  "quiz": {
+   "q": "¿Cómo conviene consignar el caudal de B al comparar los tramos?",
+   "options": [
+    "Como igual a A porque se observó la misma turbiedad.",
+    "Como dato faltante que se debe recuperar.",
+    "Como cero porque el informe no presenta ninguna cifra."
+   ],
+   "correct": 1,
+   "explanation": "El reporte no permite deducir un caudal. Registrarlo como faltante evita una conclusión basada en un valor inventado.",
+   "hint": "Separa la ausencia de dato de una medida."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "¿Qué indicador se reporta con el número 32 en ambos tramos?",
+    "answers": [
+     "turbiedad",
+     "la turbiedad",
+     "turbidez"
+    ],
+    "explanation": "El valor corresponde a turbiedad. La presencia de partículas y el caudal se estudian con medidas diferentes.",
+    "hint": "Lee el título de la medida en la primera oración del caso."
+   },
+   {
+    "q": "¿Qué conclusión queda sin respaldo aunque ambas cifras sean iguales?",
+    "options": [
+     "Que el cuadro registre en A un aumento de caudal tras la lluvia.",
+     "Que la turbiedad observada de A y B coincida en el caso de práctica.",
+     "Que ambos tramos tengan agua potable y un mismo tipo de partículas."
+    ],
+    "correct": 2,
+    "explanation": "La coincidencia de turbiedad no aporta los análisis necesarios de potabilidad ni identifica las partículas. Se requieren datos propios para cada afirmación.",
+    "hint": "Ubica cuáles pruebas no figuran en la tabla.",
+    "type": "choice"
+   }
+  ],
+  "research": "Lee la descripción del cuadro 14 de Estadísticas ambientales del INEI y redacta una pregunta que precise estación, fecha e indicador. Señala cómo anotarías un dato ausente.",
+  "diagram": {
+   "title": "Igual turbiedad, datos distintos",
+   "items": [
+    {
+     "label": "Tramo A",
+     "detail": "32 unidades · lluvia y caudal mayor"
+    },
+    {
+     "label": "Tramo B",
+     "detail": "32 unidades · caudal sin registrar"
+    },
+    {
+     "label": "Conclusión",
+     "detail": "El indicador tiene un alcance limitado"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "Instituto Nacional de Estadística e Informática (INEI) · Estadísticas ambientales · Diciembre de 2026 (p. digital 32)",
+    "url": "https://www.inei.gob.pe/media/MenuRecursivo/boletines/informe-de-estadisticas-ambientales-diciembre-dic2026.pdf#page=32"
+   }
+  ],
+  "prompt": "Crea dos registros ficticios de agua con turbiedad igual y otras condiciones que cambien. Pídeme diferenciar una medición, una coincidencia y un dato que falta. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "💧",
+   "🌿",
+   "📊"
+  ],
+  "icono": "🌿",
+  "fig": "vida11 20",
+  "document": "pub_ineiamb1226",
+  "docPage": 32
+ },
+ {
+  "id": "g11ctv21",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Sostenibilidad y decisiones con evidencia",
+  "title": "El manglar cambia con la mezcla y con el tiempo",
+  "intro": "En un estuario se encuentran agua de río y agua marina. La salinidad cambia con la cantidad relativa de cada aporte, la evaporación y el régimen de mareas. Las especies del manglar responden a esos cambios durante periodos distintos.",
+  "sections": [
+   {
+    "title": "Un balance con supuestos",
+    "text": "En un modelo de mezcla, los gramos de sales de cada aporte se suman. Si el volumen total permanece como suma de los volúmenes iniciales, dividir la masa total entre el volumen da una concentración aproximada de la mezcla."
+   },
+   {
+    "title": "Qué complementa una lectura",
+    "text": "La salinidad de una hora y un sitio no describe la exposición del ecosistema durante todo un día. Registros con distintas mareas, condiciones de río y temporadas muestran cuánto y con qué frecuencia cambia esa exposición."
+   }
+  ],
+  "problem": "En el panel de una feria de Tumbes se simulan 8 L de agua de río con 0 g/L de sales y 2 L de agua marina con 35 g/L. El volumen total es 10 L y los aportes se mezclan por completo. ¿Cuál es la concentración final y qué alcance tiene?",
+  "steps": [
+   "Calcula las sales del agua marina: 2 L por 35 g/L deja 70 g.",
+   "Añade el aporte del río, 8 por 0, y conserva el volumen final supuesto de 10 L.",
+   "Divide 70 g entre 10 L. Relaciona el valor con la situación específica del modelo de mezcla."
+  ],
+  "answer": "La concentración calculada es 7 g/L. Representa esa proporción de aportes en un único estado teórico. La dinámica real requiere observaciones temporales y espaciales.",
+  "quiz": {
+   "q": "¿Qué cantidad se conserva al combinar los aportes en el modelo?",
+   "options": [
+    "La fracción marina durante cualquier marea.",
+    "La masa total de sales de los dos volúmenes.",
+    "La concentración de sales de cada aporte por separado."
+   ],
+   "correct": 1,
+   "explanation": "La masa total resulta de sumar los gramos aportados por ambas aguas. La mezcla modifica su concentración.",
+   "hint": "Separa la cantidad de sales de la proporción por litro."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos gramos por litro de sales tiene la mezcla del caso?",
+    "answers": [
+     "7"
+    ],
+    "explanation": "El cociente de 70 gramos por 10 litros es 7 g/L.",
+    "hint": "Divide por el volumen final completo."
+   },
+   {
+    "q": "¿Qué registro serviría para valorar la exposición de las especies al cambio de salinidad?",
+    "options": [
+     "Una medición aislada en un lugar y en una marea representada.",
+     "Registros de salinidad en distintas mareas y sectores.",
+     "Un inventario con los nombres de los ríos de la costa peruana."
+    ],
+    "correct": 1,
+    "explanation": "Las mediciones repetidas permiten examinar el rango y la frecuencia de los cambios. Un único punto no representa el conjunto del manglar.",
+    "hint": "Busca una evidencia espacial y temporal.",
+    "type": "choice"
+   }
+  ],
+  "research": "Dibuja dos escenarios ficticios de mezcla con igual volumen total y diferente aporte marino. Calcula sus concentraciones y decide qué observarías para saber cuál se parece a una marea de la mañana.",
+  "diagram": {
+   "title": "Balance de sal en la mezcla",
+   "items": [
+    {
+     "label": "Río",
+     "detail": "8 L y 0 g de sales"
+    },
+    {
+     "label": "Mar",
+     "detail": "2 L y 70 g de sales"
+    },
+    {
+     "label": "Mezcla",
+     "detail": "70 g en 10 L · 7 g/L"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "Ministerio del Ambiente · SINIA · Mapa nacional de ecosistemas del Perú · Memoria descriptiva (p. digital 82)",
+    "url": "https://sinia.minam.gob.pe/sites/default/files/sinia/archivos/public/docs/memoria_mapa_ecosistemas.pdf#page=82"
+   },
+   {
+    "name": "Ministerio del Ambiente · SINIA · Mapa nacional de ecosistemas del Perú (p. digital 1)",
+    "url": "https://sinia.minam.gob.pe/sites/default/files/sinia/archivos/public/docs/mapa_nacional_de_ecosistemas.pdf#page=1"
+   }
+  ],
+  "prompt": "Dame dos mezclas en papel de agua con distinta salinidad. Pídeme conservar la cantidad de sales y vincular el cálculo con el alcance de una observación en un estuario. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "💧",
+   "🌿",
+   "📊"
+  ],
+  "icono": "🌿",
+  "fig": "vida11 21",
+  "document": "pub_memoriaeco",
+  "docPage": 82,
+  "photo": "p059"
+ },
+ {
+  "id": "g11ctv22",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Sostenibilidad y decisiones con evidencia",
+  "title": "Un bofedal puede subir su almacenamiento aunque baje la lluvia",
+  "intro": "El agua de un ecosistema se reparte entre aportes, salidas y almacenamiento. El balance explica cómo se puede acumular agua en un periodo con menos lluvia si también cambian otras entradas o si las salidas disminuyen.",
+  "sections": [
+   {
+    "title": "Sumar y restar flujos",
+    "text": "El cambio estimado de almacenamiento es la suma de entradas menos la suma de salidas para un periodo común. Una lluvia mensual y un caudal diario deben convertirse a magnitudes comparables antes de incorporarlos a la misma cuenta."
+   },
+   {
+    "title": "Relacionar el balance con decisiones",
+    "text": "Proteger la función de un bofedal exige mirar los flujos y el estado de su vegetación. Un balance favorable durante un mes aporta evidencia sobre el almacenamiento total, con límites para juzgar distribución del agua o conservación en la estación seca."
+   }
+  ],
+  "problem": "En un modelo de dos meses de un bofedal de Puno se expresan volúmenes en miles de litros. Mes 1: lluvia 30, aporte de arriba 12, flujo de salida 34, evaporación 6. Mes 2: lluvia 22, aporte de arriba 12, flujo de salida 20, evaporación 7. ¿En cuál aumenta más el almacenamiento y por qué?",
+  "steps": [
+   "Suma las entradas del primer mes, 42, y las salidas, 40. El cambio es +2.",
+   "En el segundo mes las entradas suman 34 y las salidas 27. El cambio es +7.",
+   "Compara los balances. La menor salida del segundo mes supera el descenso de las entradas y el aumento de evaporación."
+  ],
+  "answer": "El almacenamiento aumenta más en el segundo mes, en 7 mil litros frente a 2 mil en el primero. La reducción de la salida hace que el balance sea mayor aun con menos lluvia.",
+  "quiz": {
+   "q": "¿Qué diferencia de los dos meses explica mejor el mayor saldo del mes 2?",
+   "options": [
+    "La lluvia del segundo mes aporta por sí sola más agua.",
+    "Las entradas permanecen iguales en los dos meses.",
+    "La salida total disminuye más que las entradas totales."
+   ],
+   "correct": 2,
+   "explanation": "Las entradas bajan de 42 a 34. Las salidas bajan de 40 a 27, una reducción mayor. El saldo aumenta.",
+   "hint": "Compara cuánto disminuye cada total."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Cuántos miles de litros se agregan al almacenamiento en el mes 2?",
+    "answers": [
+     "7"
+    ],
+    "explanation": "Llegan 34 mil litros y salen 27 mil. Su diferencia es 7 mil litros.",
+    "hint": "Resta los flujos de salida a la suma de aportes."
+   },
+   {
+    "q": "¿Qué información ayudaría a evaluar una medida de conservación del bofedal?",
+    "options": [
+     "Balances en varias estaciones y cambios en la humedad y vegetación.",
+     "Un promedio de lluvia mensual sin describir las salidas de agua.",
+     "Una medición del caudal sin unidades y sin intervalo de observación."
+    ],
+    "correct": 0,
+    "explanation": "Un seguimiento con indicadores de flujos y del estado ecológico permite juzgar la medida a lo largo de estaciones diferentes.",
+    "hint": "Elige datos sobre más de una función del ecosistema.",
+    "type": "choice"
+   }
+  ],
+  "research": "Una comunidad ficticia recibe dos informes que solo muestran precipitación. Prepara un cuadro con los datos de entrada y salida que necesitaría para juzgar cambios en el agua almacenada.",
+  "diagram": {
+   "title": "Entradas y salidas del bofedal",
+   "items": [
+    {
+     "label": "Mes 1",
+     "detail": "42 entran · 40 salen"
+    },
+    {
+     "label": "Mes 2",
+     "detail": "34 entran · 27 salen"
+    },
+    {
+     "label": "Saldo",
+     "detail": "+2 frente a +7 mil L"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "Ministerio del Ambiente · SINIA · Mapa nacional de ecosistemas del Perú · Memoria descriptiva (p. digital 73)",
+    "url": "https://sinia.minam.gob.pe/sites/default/files/sinia/archivos/public/docs/memoria_mapa_ecosistemas.pdf#page=73"
+   },
+   {
+    "name": "Instituto Nacional de Estadística e Informática (INEI) · Estadísticas ambientales · Diciembre de 2026 (p. digital 42)",
+    "url": "https://www.inei.gob.pe/media/MenuRecursivo/boletines/informe-de-estadisticas-ambientales-diciembre-dic2026.pdf#page=42"
+   }
+  ],
+  "prompt": "Dame un balance hídrico simulado con menos lluvia y un aumento de almacenamiento. Pídeme calcular ambas diferencias y proponer qué revisarías durante otra estación. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "💧",
+   "🌿",
+   "📊"
+  ],
+  "icono": "🌿",
+  "fig": "vida11 22",
+  "document": "pub_memoriaeco",
+  "docPage": 73,
+  "photo": "p551"
+ },
+ {
+  "id": "g11ctv23",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Sostenibilidad y decisiones con evidencia",
+  "title": "El pH marino se interpreta en una escala logarítmica",
+  "intro": "El pH se expresa en una escala logarítmica. Al bajar una unidad, la actividad de iones hidrógeno se multiplica por diez. Una reducción pequeña escrita en unidades de pH puede representar una diferencia química apreciable.",
+  "sections": [
+   {
+    "title": "Comparar dos registros",
+    "text": "Para una caída de 0,3 unidades, el factor es aproximadamente 10 elevado a 0,3, cerca de dos. Esa comparación resume la actividad de los iones. El registro todavía puede estar en valores mayores que siete."
+   },
+   {
+    "title": "Qué observar en el mar",
+    "text": "El intercambio de dióxido de carbono influye en el sistema de carbonatos, que ayuda a regular el pH. En la costa también importan la circulación, la temperatura y los procesos biológicos. La respuesta de una especie requiere sus propias evidencias."
+   }
+  ],
+  "problem": "Una muestra escolar ficticia inspirada en la costa de Ilo tiene dos registros comparables de pH, 8,1 y 7,8. Usa 10 elevado a 0,3 ≈ 2. ¿Cómo compararías la actividad de iones hidrógeno y qué evitarías concluir sobre la anchoveta?",
+  "steps": [
+   "Calcula la caída: 8,1 menos 7,8 da 0,3 unidades de pH.",
+   "Aplica el factor dado: al bajar 0,3, la actividad de iones hidrógeno se aproxima al doble.",
+   "Reconoce que dos registros de pH no informan por sí solos el resultado en alimentación o reproducción de una población de peces."
+  ],
+  "answer": "El segundo registro representa aproximadamente el doble de actividad de iones hidrógeno. En esta muestra hace falta información de los peces, del alimento y del entorno para explicar un cambio de población.",
+  "quiz": {
+   "q": "¿Qué explica que la comparación de pH no sea una resta de concentraciones?",
+   "options": [
+    "El número de peces observados fija la unidad de la escala.",
+    "La acidez de todas las aguas se mide con un conteo de especies.",
+    "El pH cambia por una escala de potencias de diez."
+   ],
+   "correct": 2,
+   "explanation": "La resta en pH da un exponente. Al convertirlo a un factor se compara la actividad de iones.",
+   "hint": "Recuerda qué representa el 10 elevado a 0,3."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Qué factor aproximado describe la actividad de iones hidrógeno en el segundo registro respecto al primero? Escribe solo el número.",
+    "answers": [
+     "2"
+    ],
+    "explanation": "Una caída de 0,3 equivale, en el valor redondeado del caso, a un factor cercano a dos.",
+    "hint": "Usa la potencia de diez proporcionada."
+   },
+   {
+    "q": "¿Qué otra observación aporta evidencia sobre efectos en la anchoveta?",
+    "options": [
+     "La proporción de páginas que el informe dedica a describir el color del mar.",
+     "Una lista de especies ordenadas por el nombre común usado en la cartilla.",
+     "Observaciones comparables de los peces y su entorno."
+    ],
+    "correct": 2,
+    "explanation": "Para examinar efectos biológicos necesitamos observaciones de las poblaciones y otros factores ambientales. El pH es solo una parte de la evidencia.",
+    "hint": "Elige un dato que mida algo en los peces o su población.",
+    "type": "choice"
+   }
+  ],
+  "research": "Revisa la cartilla del IMARPE sobre recursos pesqueros. Imagina qué indicador químico compararías con un indicador de población y cómo los anotarías en dos escalas diferentes.",
+  "diagram": {
+   "title": "Lectura química de dos registros",
+   "items": [
+    {
+     "label": "Referencia",
+     "detail": "pH 8,1"
+    },
+    {
+     "label": "Registro comparado",
+     "detail": "pH 7,8 · caída 0,3"
+    },
+    {
+     "label": "Factor",
+     "detail": "Actividad de iones cerca del doble"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "Instituto del Mar del Perú · IMARPE · Los recursos pesqueros del Perú (p. digital 3)",
+    "url": "https://www.imarpe.gob.pe/wp-content/uploads/2025/04/Coloreo-recursos-pesqueros-del-Peru.pdf#page=3"
+   },
+   {
+    "name": "Ministerio del Ambiente · SINIA · Mapa nacional de ecosistemas del Perú · Memoria descriptiva (p. digital 82)",
+    "url": "https://sinia.minam.gob.pe/sites/default/files/sinia/archivos/public/docs/memoria_mapa_ecosistemas.pdf#page=82"
+   }
+  ],
+  "prompt": "Dame dos lecturas ficticias de pH del mar con una potencia de diez dada. Pídeme interpretar qué representa esa razón y cuál sería otra evidencia para hablar de peces. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "💧",
+   "🌿",
+   "📊"
+  ],
+  "icono": "🌿",
+  "fig": "vida11 23",
+  "document": "pub_mar56",
+  "docPage": 3
+ },
+ {
+  "id": "g11ctv24",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Sostenibilidad y decisiones con evidencia",
+  "title": "Conservar un indicador exige fijar el límite de la cuenta",
+  "intro": "Una reducción de emisiones se compara con un periodo de referencia y con el mismo servicio prestado. El límite del cálculo define qué etapas cuentan. Al trasladar una actividad fuera del predio, algunas emisiones pueden cambiar de sitio.",
+  "sections": [
+   {
+    "title": "De la etapa a todo el servicio",
+    "text": "Para comparar dos escenarios de un servicio, conviene sumar las etapas que se repiten en ambos casos, como consumo en el local y transporte externo. Un registro claro indica unidades y cantidad de servicio utilizado en la comparación."
+   },
+   {
+    "title": "Mitigación y adaptación",
+    "text": "Reducir emisiones del servicio contribuye a la mitigación. Tomar medidas para mantener el servicio ante olas de calor o desabastecimiento aporta adaptación. Las dos acciones pueden combinarse y sus resultados requieren indicadores propios."
+   }
+  ],
+  "problem": "Un comité escolar ficticio de Chiclayo compara dos maneras de prestar el mismo servicio durante una semana. La referencia registra 40 unidades de emisiones equivalentes en el local. La propuesta muestra 32 en el local y 6 adicionales por traslado. También incluye un espacio de sombra. ¿Qué reportarías?",
+  "steps": [
+   "Conserva el servicio semanal como base de comparación. Suma las dos etapas de la propuesta para obtener 38.",
+   "Resta 38 de 40. La reducción estimada es 2 unidades, o 5 % usando como base 40.",
+   "Distingue la reducción de emisiones del beneficio esperado de la sombra. Para evaluar la sombra, registra temperatura y uso en los días de calor."
+  ],
+  "answer": "El balance de las etapas registradas estima 5 % menos emisiones. La sombra es una medida para afrontar el calor cuyo efecto debe evaluarse con otros indicadores.",
+  "quiz": {
+   "q": "¿Qué cambio se perdería si el informe solo registra el local?",
+   "options": [
+    "Las seis unidades de emisiones adicionales por traslado.",
+    "La diferencia entre el calor de dos días de la semana.",
+    "La cifra inicial de 40 unidades registrada en el mismo local."
+   ],
+   "correct": 0,
+   "explanation": "El límite restringido al local omite una etapa nueva del mismo servicio. Por eso el total de la propuesta debe incluir los traslados.",
+   "hint": "Identifica qué etapa salió de los límites del local."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "¿Qué porcentaje de reducción estima el balance completo? Escribe solo el número.",
+    "answers": [
+     "5"
+    ],
+    "explanation": "Pasar de 40 a 38 reduce 2 unidades. Dos sobre cuarenta equivale a 5 %.",
+    "hint": "Usa las 40 unidades iniciales como base del porcentaje."
+   },
+   {
+    "q": "¿Qué medición ayudaría a evaluar la adaptación al calor?",
+    "options": [
+     "Solo las emisiones equivalentes de los traslados externos.",
+     "El número de etapas que se sumaron en la huella del local.",
+     "Temperatura y uso del espacio sombreado en días de calor."
+    ],
+    "correct": 2,
+    "explanation": "La sombra busca reducir exposición al calor y sostener el uso del espacio. Los datos de temperatura y uso evalúan ese propósito.",
+    "hint": "Selecciona un dato del efecto esperado de la sombra.",
+    "type": "choice"
+   }
+  ],
+  "research": "Diseña una ficha de seguimiento para un acuerdo ambiental ficticio. Escribe un indicador de mitigación y uno de adaptación, una referencia inicial para cada uno y quién podrá revisar los resultados.",
+  "diagram": {
+   "title": "El servicio y sus etapas",
+   "items": [
+    {
+     "label": "Referencia",
+     "detail": "40 unidades en el local"
+    },
+    {
+     "label": "Propuesta",
+     "detail": "32 en local + 6 en traslados"
+    },
+    {
+     "label": "Balance",
+     "detail": "38 unidades · reducción del 5 %"
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "Minedu · Programa curricular de Secundaria, desempeño de 5.º (p. digital 189)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "Minedu · Currículo Nacional, competencia 21 (p. digital 127)",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "Indecopi · Guía de publicidad ambiental · Edición en castellano (p. digital 25)",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/8129780/6811037-guia-de-publicidad-ambiental-espanol.pdf?v=1755891974#page=25"
+   },
+   {
+    "name": "Ministerio del Ambiente · Heroínas y héroes peruanos contra el cambio climático (p. digital 6)",
+    "url": "https://cdn.www.gob.pe/uploads/document/file/1394209/Historias%20para%20ni%C3%B1as%20y%20ni%C3%B1os%20sobre%20ACC.pdf.pdf?v=1603226948#page=6"
+   }
+  ],
+  "prompt": "Dame un caso de un servicio ficticio con emisiones dentro y fuera de su local, más una respuesta al calor. Pídeme elegir límites, calcular el cambio y proponer un indicador de adaptación. Guíame en español peruano para 5.º de secundaria. Pregunta una cosa a la vez y espera mi explicación antes de darme una pista.",
+  "iconos": [
+   "💧",
+   "🌿",
+   "📊"
+  ],
+  "icono": "🌿",
+  "fig": "vida11 24",
+  "document": "pub_verde25",
+  "docPage": 25
+ }
+]

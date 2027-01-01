@@ -4243,6 +4243,77 @@
   ]
  },
  {
+  "id": "sec1112",
+  "title": "La pendiente del flujo explica la tensión inducida",
+  "subjects": [
+   "Ciencia y Tecnología"
+  ],
+  "keys": [
+   "Faraday",
+   "flujo magnético",
+   "inducción",
+   "tensión",
+   "pendiente"
+  ],
+  "zone": "C",
+  "intro": "Compara dos cambios de flujo en la misma bobina virtual. La duración de cada cambio permite anticipar la tensión media.",
+  "task": "Una bobina de cuarenta vueltas enlaza una variación de cuatro miliwebers por vuelta. La variación toma 0,2 s. ¿Cuál es la magnitud media de la tensión inducida?",
+  "answer": "La variación por vuelta es 0,004 Wb. Cuarenta vueltas enlazan 0,16 Wb de variación. Al dividir ese valor entre 0,2 s resulta 0,8 V de magnitud media.",
+  "cover": 2,
+  "grade": 11,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   }
+  ],
+  "path": "videos/sec1112.mp4",
+  "poster": "media/sec1112.png",
+  "duration": "0:35",
+  "steps": [
+   "Compara el valor inicial de dos miliwebers con el final de siete. La diferencia es cinco miliwebers por vuelta. Convertimos a cero coma cero cero cinco webers.",
+   "La bobina enlaza el mismo cambio por vuelta cuarenta veces. La variación total enlazada es cero coma dos webers.",
+   "Si el cambio toma cero coma dos segundos la magnitud media es un voltio. Si toma cero coma cuatro segundos, la magnitud se reduce a medio voltio.",
+   "La tensión con signo requiere elegir una orientación para la espira. El sentido inducido se deduce del aumento o disminución del flujo en esa referencia.",
+   "Imagina ahora que el flujo se mantiene fijo durante un segundo. Calcula su variación y predice la magnitud inducida antes de probarlo en la simulación."
+  ]
+ },
+ {
+  "id": "sec1113",
+  "title": "Probar el diseño en cada condición",
+  "subjects": [
+   "Ciencia y Tecnología"
+  ],
+  "keys": [
+   "confiabilidad",
+   "pruebas repetidas",
+   "prototipo",
+   "criterio de aceptación"
+  ],
+  "zone": "C",
+  "intro": "Evalúa dos protecciones de una réplica de papel con ensayos simulados de traslado. El total de aciertos puede ocultar un problema.",
+  "task": "En plano un diseño consigue 10 de 10 ensayos conformes. En inclinación logra 8 de 10. Se exige al menos 9 en cada condición. ¿Qué resultado comunica el equipo?",
+  "answer": "El diseño llega al umbral en plano y queda un ensayo conforme por debajo en inclinación. Conviene investigar esa condición, aplicar un ajuste y probar ambos escenarios otra vez.",
+  "cover": 2,
+  "grade": 11,
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Secundaria, pág. 194",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=194"
+   }
+  ],
+  "path": "videos/sec1113.mp4",
+  "poster": "media/sec1113.png",
+  "duration": "0:35",
+  "steps": [
+   "La prueba exige al menos nueve ensayos conformes de diez en cada una de dos condiciones. Usa la misma definición de resultado conforme para comparar ambos diseños.",
+   "En plano los diseños logran diez y nueve aciertos. En inclinación logran ocho y nueve. Anota cada condición por separado antes de sumar.",
+   "Los dos diseños logran dieciocho aciertos de veinte, pero solo B alcanza nueve en las dos condiciones. El total pierde la información que importa para esta meta.",
+   "Busca qué parte se desplazó y en qué dirección. Registra el fallo con una marca en el modelo. Esa evidencia permite proponer un ajuste que se pueda volver a probar.",
+   "Conserva el criterio y repite ambos conjuntos. Compara cada resultado con el anterior y registra toda mejora o retroceso para justificar una decisión."
+  ]
+ },
+ {
   "id": "sec701",
   "title": "Temperaturas bajo cero en la recta",
   "subjects": [

@@ -576,7 +576,7 @@ def visual8(codigo):
     elif n == 38:
         for i, x in enumerate(trio):
             ventana(x, '#f3f6fc')
-            d.box(x-19, 65, 102, 102, 'none', azul, 8)
+            d.box(x-19, 65, 102, 102, c='none', r=8, l=azul, lw=3)
             a = (x-63, x-19, x+32)[i]
             d.dot(a, 116, 25, oro, madera, 2)
             if i == 1:

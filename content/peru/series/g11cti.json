@@ -1,0 +1,2934 @@
+[
+  {
+    "id": "g11cti01",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Preguntas e hipótesis contrastables",
+    "title": "Preguntar cuánto demora un frente de agua en cruzar una marca",
+    "intro": "En un caso simulado de un taller escolar de Arequipa, una estudiante dice que el papel A «jala más agua». Convierte la observación en una pregunta que indique qué propiedad comparará y cómo se reconocerá el resultado.",
+    "sections": [
+      {
+        "title": "Del enunciado amplio a un observable",
+        "text": "El avance de agua por los poros del papel puede desplazar un frente húmedo visible. Su altura en un tiempo fijo y la masa de agua absorbida son resultados diferentes. Para estudiar rapidez de avance, define un umbral, el punto donde empieza el cronómetro y la regla para reconocer que el frente lo cruzó."
+      },
+      {
+        "title": "Una predicción con condiciones",
+        "text": "Si el tipo de papel influye en el avance, podría cambiar el tiempo que tarda en alcanzar una línea a 30 mm. Para contrastarlo, usa tiras del mismo ancho y longitud, inmersión igual, agua limpia y una escala fija. «Comprobar que A es mejor» no describe qué dato se mediría ni qué resultado sería evidencia en contra."
+      }
+    ],
+    "problem": "En pruebas simuladas, A cruzó la marca a los 24, 26 y 25 s. B cruzó a los 36, 35 y 40 s. Formula la pregunta, compara los tiempos centrales y delimita lo que puedes afirmar.",
+    "steps": [
+      "Pregunta cómo cambia el tiempo hasta 30 mm al cambiar el papel, manteniendo el mismo ancho y nivel de inmersión.",
+      "Ordena cada terna. Las medianas son 25 s en A y 36 s en B. En estas tiras, A alcanzó la marca 11 s antes en la comparación de medianas.",
+      "Limita la conclusión a la altura y el procedimiento del ensayo. Si interesa cuánta agua retuvo cada tira, plantea otra pregunta y mide masa."
+    ],
+    "answer": "En este ensayo, el tipo A llegó antes a 30 mm. Los tiempos describen el avance del frente hasta esa marca.",
+    "research": "Propón una regla para un frente inclinado, por ejemplo que la parte central llegue a la marca. Explica cómo registrarías una tira que no alcanza la marca al terminar el tiempo de observación.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame dos posibles significados de «absorbe más rápido». Pídeme escoger uno, precisar una medición y anticipar un resultado que contradeciría mi hipótesis. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué pregunta coincide con el dato usado por el equipo?",
+      "options": [
+        "¿Cuánta agua conserva cada papel al retirarlo dos minutos después?",
+        "¿Cómo cambia el tiempo que tarda el frente en llegar a 30 mm al cambiar el papel?",
+        "¿Cuál de los papeles pierde menos resistencia después de mojarse?"
+      ],
+      "correct": 1,
+      "hint": "Fíjate en qué controla el inicio y el final del cronometraje.",
+      "explanation": "La medida del caso es el tiempo hasta una marca, con distancia fija. Las otras propiedades requieren datos adicionales."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos segundos separan las medianas de 25 s y 36 s?",
+        "answers": [
+          "11"
+        ],
+        "hint": "Resta las dos medidas centrales en segundos.",
+        "explanation": "36 − 25 equivale a 11 s."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué regla permite incorporar una tira que todavía está por debajo de la marca a los 60 s?",
+        "options": [
+          "Registrarla como «sin cruce hasta 60 s», junto con la altura que se alcanzó.",
+          "Asignarle 60 s de cruce para agregarla a la mediana sin avisar.",
+          "Eliminarla y reiniciar la cuenta de observaciones del mismo tipo de papel."
+        ],
+        "correct": 0,
+        "hint": "El tiempo de cruce sigue abierto después de la última observación.",
+        "explanation": "Anotar el límite conserva lo observado. Un cruce a los 60 s sería un dato distinto."
+      }
+    ],
+    "icono": "💧",
+    "iconos": [
+      "📄",
+      "📏",
+      "⏱️"
+    ],
+    "diagram": {
+      "title": "Qué observar en cada tira",
+      "items": [
+        {
+          "label": "Variable",
+          "detail": "Tipo de papel"
+        },
+        {
+          "label": "Respuesta",
+          "detail": "Tiempo hasta 30 mm"
+        },
+        {
+          "label": "Control",
+          "detail": "Ancho e inmersión iguales"
+        }
+      ]
+    },
+    "fig": "indagacion11 01",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 16",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=16"
+      },
+      {
+        "name": "INEI · Glosario básico de términos estadísticos · pág. digital 32",
+        "url": "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib0900/Libro.pdf#page=32"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 16
+  },
+  {
+    "id": "g11cti02",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Preguntas e hipótesis contrastables",
+    "title": "Definir qué significa detectar más aves en una plaza",
+    "intro": "En una observación simulada de dos plazas de Tacna, hay más detecciones junto a los árboles. Las visitas a esa plaza ocurrieron más temprano. Examina qué mide el recuento y cómo delimitar una comparación que permita contrastar la explicación.",
+    "sections": [
+      {
+        "title": "De la observación a una pregunta comparable",
+        "text": "Una detección es un avistamiento registrado bajo una regla común. Una misma ave puede aparecer en más de una visita. El total de detecciones depende de cuántos minutos se observó, de la visibilidad y de la actividad de las aves. El objetivo puede comparar detecciones por visita sin estimar todavía cuántos individuos habitan en cada plaza."
+      },
+      {
+        "title": "Cambiar una explicación a la vez al comparar",
+        "text": "Si la presencia de árboles y el horario cambian juntos, ambas condiciones pueden explicar el contraste. Programa observaciones de igual duración en ambas plazas, en las mismas franjas y desde puntos definidos. Anota viento y obstáculos visuales. El estudio seguirá siendo observacional, porque el equipo compara lugares ya existentes."
+      }
+    ],
+    "problem": "Se hicieron seis visitas de 15 minutos a la plaza arbolada y tres a la otra. Se registraron 30 y 18 detecciones. Compara el recuento por visita y diseña una observación que evalúe mejor la hipótesis.",
+    "steps": [
+      "Calcula 30/6 y 18/3. Las tasas observadas son cinco y seis detecciones por periodo de 15 minutos.",
+      "Reconoce qué cambió al expresarlas por visita. Agrupar todo el conteo favorecía a la plaza observada en más ocasiones.",
+      "Repite el mismo número de visitas por franja, en horarios equivalentes. Describe la visibilidad para interpretar la diferencia y evita atribuirla directamente al arbolado."
+    ],
+    "answer": "Las tasas observadas fueron 5 y 6 detecciones por visita. Para examinar el papel del arbolado se necesitan comparaciones con horarios, esfuerzo y visibilidad comparables.",
+    "research": "Arma una hoja ficticia con punto de observación, hora, duración, viento y detecciones. Propón cómo registrar dos avistamientos que podrían corresponder al mismo individuo sin acercarte ni seguir al animal.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Presenta dos lugares con distinto número de visitas y horas. Pídeme transformar el recuento en una tasa e identificar qué variables aún limitan la interpretación. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué conclusión se apoya en el diseño del caso?",
+      "options": [
+        "Las detecciones por visita fueron distintas y la comparación todavía puede estar afectada por el horario.",
+        "El arbolado redujo la presencia de aves porque allí hubo menos detecciones por visita.",
+        "El reparto de visitas demuestra que ambas plazas contienen la misma población de aves."
+      ],
+      "correct": 0,
+      "hint": "Distingue comparar los registros de explicar qué produjo la diferencia.",
+      "explanation": "La tasa normaliza el tiempo observado. La hora y la detectabilidad aún pueden explicar parte del contraste."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se registraran 28 detecciones en siete visitas iguales, ¿cuántas detecciones por visita se obtendrían en promedio?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Divide el recuento entre las visitas.",
+        "explanation": "28 dividido entre 7 da 4."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué observación ayudaría a detectar un efecto del horario sobre los registros?",
+        "options": [
+          "Ampliar solo el tiempo de observación en la plaza arbolada.",
+          "Aumentar el número de puntos solo en la plaza donde es más fácil reconocer aves.",
+          "Comparar, en cada plaza, visitas de igual duración realizadas temprano y más tarde."
+        ],
+        "correct": 2,
+        "hint": "Para estudiar horas, conviene que cada lugar aporte datos en las dos franjas.",
+        "explanation": "Repetir ambas franjas dentro de cada plaza permite observar cambios de detección según la hora."
+      }
+    ],
+    "icono": "🌳",
+    "iconos": [
+      "👀",
+      "🐦",
+      "📋"
+    ],
+    "diagram": {
+      "title": "Del conteo a la observación comparable",
+      "items": [
+        {
+          "label": "Esfuerzo",
+          "detail": "Minutos y número de visitas"
+        },
+        {
+          "label": "Registro",
+          "detail": "Detecciones por visita"
+        },
+        {
+          "label": "Contexto",
+          "detail": "Hora y visibilidad"
+        }
+      ]
+    },
+    "fig": "indagacion11 02",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 16",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=16"
+      },
+      {
+        "name": "INEI · Glosario básico de términos estadísticos · pág. digital 32",
+        "url": "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib0900/Libro.pdf#page=32"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 16
+  },
+  {
+    "id": "g11cti03",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Preguntas e hipótesis contrastables",
+    "title": "Separar el contacto con la mesa del intercambio por los lados",
+    "intro": "En un ensayo simulado en Juliaca, un vaso pierde menos temperatura cuando descansa sobre corcho. El primer equipo atribuye el resultado al contacto con la mesa. El otro recuerda que el vaso con corcho llevaba también una funda lateral.",
+    "sections": [
+      {
+        "title": "Mecanismos que llevan a predicciones distintas",
+        "text": "El calor pasa del agua más templada al entorno más frío por distintas rutas. Una base que conduce poco puede reducir el intercambio por contacto con la mesa. Una funda cambia el intercambio por los lados. Si ambos elementos cambian a la vez, el resultado de una sola comparación admite las dos explicaciones."
+      },
+      {
+        "title": "Observar la pérdida durante el mismo plazo",
+        "text": "Mide la diferencia entre temperaturas inicial y final con igual volumen de agua templada, recipientes iguales y un intervalo fijo. Comprueba que las temperaturas iniciales coincidan dentro del margen elegido. El vaso sin corcho ni funda sirve de referencia para separar cada modificación y comparar los dos cambios por separado."
+      }
+    ],
+    "problem": "En el caso simulado, tres vasos empezaron a 24 °C. Tras 12 minutos, el vaso de referencia marcó 19 °C, el que tenía solo corcho 20 °C y el que llevaba solo funda 22 °C. ¿Qué indican esas comparaciones y qué ensayo falta?",
+    "steps": [
+      "Calcula las pérdidas para un inicio común. Son 5 °C, 4 °C y 2 °C, respectivamente.",
+      "Usa el vaso de referencia para comparar las pérdidas evitadas de 1 °C con corcho y 3 °C con funda. Cada cambio se observa dejando igual el otro elemento.",
+      "Falta probar ambas modificaciones juntas con réplicas independientes. Aún no sabemos si sus efectos se sumarían en esa combinación."
+    ],
+    "answer": "Los dos cambios redujeron la pérdida en estas observaciones. La funda sola produjo una diferencia mayor. Falta medir la combinación y repetir los ensayos.",
+    "research": "Dibuja el plan de cuatro vasos para probar todos los estados de base y funda. Propón cómo volver a medir si una lectura inicial se aleja del rango aceptado.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Construye dos hipótesis sobre cómo se intercambia calor en un vaso. Pídeme una predicción para un grupo con solo base y otra para un grupo con solo funda. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué grupo permite estudiar el efecto de la funda cuando el vaso no tiene corcho?",
+      "options": [
+        "Un vaso con corcho y funda, comparado con otro sin ninguno de los dos.",
+        "Dos vasos con funda y corcho, observados durante plazos diferentes.",
+        "Un vaso con funda y base común, comparado con otro sin funda y de base común."
+      ],
+      "correct": 2,
+      "hint": "Encuentra una pareja que cambie únicamente la funda.",
+      "explanation": "Con una misma base, la diferencia entre ambos grupos puede compararse respecto de la funda."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿En cuántos grados Celsius redujo la funda sola la pérdida respecto de la referencia del ensayo simulado?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Compara cuánto perdió cada vaso entre las dos lecturas.",
+        "explanation": "La referencia perdió 5 °C y el vaso con solo funda perdió 2 °C. La diferencia es 3 °C."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué mejora comprueba mejor si la pérdida con ambas modificaciones es aditiva?",
+        "options": [
+          "Medir la cuarta combinación con las mismas condiciones y contrastarla con la predicción hecha a partir de los ensayos separados.",
+          "Sumar los dos beneficios iniciales y reportar esa suma como resultado observado.",
+          "Cambiar a un vaso de otro tamaño para que quepan fácilmente las dos modificaciones."
+        ],
+        "correct": 0,
+        "hint": "Una combinación necesita datos propios antes de evaluar el efecto conjunto.",
+        "explanation": "Medir ambas modificaciones con control comparable permite contrastar la predicción de suma."
+      }
+    ],
+    "icono": "🌡️",
+    "iconos": [
+      "🧊",
+      "🪵",
+      "👀"
+    ],
+    "diagram": {
+      "title": "Predicciones sobre la pérdida de calor",
+      "items": [
+        {
+          "label": "Base",
+          "detail": "Intercambio con la mesa"
+        },
+        {
+          "label": "Funda",
+          "detail": "Intercambio por los lados"
+        },
+        {
+          "label": "Referencia",
+          "detail": "Vaso sin modificaciones"
+        }
+      ]
+    },
+    "fig": "indagacion11 03",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 16",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=16"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 49",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=49"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 16
+  },
+  {
+    "id": "g11cti04",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Preguntas e hipótesis contrastables",
+    "title": "Fijar el cambio mínimo que servirá para decidir",
+    "intro": "En una biblioteca escolar simulada de Huancayo se prueban dos apoyos para nivelar una bandeja. Antes de medir, el grupo acuerda qué variación de altura le importa y con qué resolución puede comprobarla.",
+    "sections": [
+      {
+        "title": "Efecto observado y criterio de decisión",
+        "text": "Un resultado puede mostrar una mejora pequeña y todavía quedar debajo del cambio considerado útil. El criterio debe derivarse de la tarea. Por ejemplo, que las tarjetas no se deslicen cuando existe cierto desnivel. Escríbelo antes de examinar las mediciones para evitar ajustar la meta al resultado que guste más."
+      },
+      {
+        "title": "Comparar con una referencia y su margen",
+        "text": "La altura de la parte baja con apoyo se compara con la altura que se obtiene en la misma bandeja sin apoyo. Si cada lectura tiene un margen de ±0,5 mm, una resta puede variar hasta 1 mm alrededor de lo calculado en un análisis conservador. La mejora relevante se juzga considerando ese intervalo."
+      }
+    ],
+    "problem": "La altura de referencia es 4 mm. Con el apoyo A se miden 9 mm y con B se miden 12 mm. El criterio es demostrar una mejora de al menos 6 mm. Cada lectura tiene margen ±0,5 mm. ¿Cuál supera el criterio en todo su intervalo?",
+    "steps": [
+      "Resta la referencia. La mejora central de A es 5 mm y la de B es 8 mm.",
+      "Asigna a cada diferencia un margen de ±1 mm, suma conservadora de los dos márgenes. Los intervalos son de 4 a 6 mm y de 7 a 9 mm.",
+      "Compara los límites inferiores con 6 mm. Solo el límite inferior de B queda por encima del criterio. A podría alcanzarlo en el extremo superior."
+    ],
+    "answer": "Según el criterio acordado y el margen de estas lecturas simuladas, el apoyo B logra la mejora requerida.",
+    "research": "Imagina que la biblioteca fija un criterio más exigente tras observar el uso cotidiano. Explícalo como nueva pregunta, decide cómo medirlo en otro ensayo y conserva el primer criterio en el informe.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame dos candidatos con diferencias centrales positivas. Pídeme aplicar una mejora mínima acordada y justificar qué ocurre si el intervalo atraviesa el umbral. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué justifica definir de antemano un cambio mínimo importante?",
+      "options": [
+        "Garantiza que el instrumento tenga resolución suficiente para el cambio esperado.",
+        "Relaciona el resultado con una necesidad y evita mover el criterio después de observar los datos.",
+        "Reduce por sí mismo el margen físico de cada lectura del instrumento."
+      ],
+      "correct": 1,
+      "hint": "Piensa en la decisión del equipo antes de calcular diferencias.",
+      "explanation": "El criterio se fija por utilidad y se declara antes. La calidad de la medición se comprueba aparte."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Para una mejora central de 8 mm con margen conservador de ±1 mm, ¿cuál es el límite inferior en milímetros?",
+        "answers": [
+          "7"
+        ],
+        "hint": "Resta el margen al valor central.",
+        "explanation": "8 − 1 equivale a 7 mm."
+      },
+      {
+        "type": "choice",
+        "q": "Si un intervalo de mejora va de 5 a 7 mm y el criterio es al menos 6 mm, ¿qué conclusión corresponde?",
+        "options": [
+          "La medida es compatible con alcanzar el criterio y con quedar por debajo.",
+          "La mejora alcanza el criterio en todos los casos porque su extremo superior es 7 mm.",
+          "El criterio se incumple con certeza porque el límite inferior es de 5 mm."
+        ],
+        "correct": 0,
+        "hint": "Compara los dos extremos con el criterio.",
+        "explanation": "Hay valores compatibles a ambos lados del umbral. El dato no permite resolverlo de manera concluyente."
+      }
+    ],
+    "icono": "🧩",
+    "iconos": [
+      "⚖️",
+      "📏",
+      "📋"
+    ],
+    "diagram": {
+      "title": "Diferencia y criterio",
+      "items": [
+        {
+          "label": "Referencia",
+          "detail": "Altura sin apoyo"
+        },
+        {
+          "label": "Intervalo",
+          "detail": "Cambio con margen"
+        },
+        {
+          "label": "Decisión",
+          "detail": "Mejora de 6 mm o más"
+        }
+      ]
+    },
+    "fig": "indagacion11 04",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 16",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=16"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 49",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=49"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 16
+  },
+  {
+    "id": "g11cti05",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Preguntas e hipótesis contrastables",
+    "title": "Una predicción para cada combinación de grano y agitación",
+    "intro": "En un caso simulado de aula se compara cuánto tarda el azúcar en dejar de verse en agua. Se estudian dos tamaños de grano y dos condiciones de agitación. El equipo quiere saber si mover el agua reduce el tiempo por igual con granos finos y gruesos.",
+    "sections": [
+      {
+        "title": "Dos causas que se pueden combinar",
+        "text": "Una misma masa de granos más finos suele tener más superficie expuesta al agua. La agitación renueva el agua en contacto con los granos. Si los dos cambios actúan a la vez, hace falta probar las cuatro combinaciones para observar si el beneficio de agitar cambia con el tamaño del grano."
+      },
+      {
+        "title": "Una diferencia dentro de cada tamaño",
+        "text": "Para comparar la reducción debida a agitar, se resta el tiempo con agitación al tiempo en reposo para cada tamaño. Esto requiere mantener masa de azúcar, volumen y temperatura del agua, además de definir qué observación pone fin al cronometraje. La comparación se debe repetir, porque la visibilidad de los últimos granos puede variar."
+      }
+    ],
+    "problem": "Los tiempos centrales simulados fueron 60 y 38 s para grano grueso en reposo y con agitación. Para grano fino, 42 y 27 s. ¿Agitar redujo el tiempo por igual en los dos tamaños?",
+    "steps": [
+      "Al restar 38 s de 60 s para el tamaño grueso, quedan 22 s.",
+      "Para el tamaño fino obtienes 15 s al restar 27 s de 42 s. La diferencia entre reducciones es 7 s, en el mismo sentido de comparación.",
+      "Concluye sobre los tiempos del ensayo y plantea un cotejo con réplicas. Para sostener que los efectos difieren de manera reproducible hacen falta márgenes de medición."
+    ],
+    "answer": "En los datos simulados, agitar redujo el tiempo en ambos tamaños y el cambio fue 7 s mayor con grano grueso.",
+    "research": "Redacta un plan para que las cuatro pruebas tengan el mismo inicio, volumen y criterio de desaparición. Propón cómo describir la agitación para que otra mesa pueda repetirla.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame una tabla de tiempos con dos factores. Pídeme leer qué se mantuvo constante al estimar cada efecto y qué patrón indicaría que el efecto de un factor cambia con el otro. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Cuál es la comparación que estima el efecto de agitar para el grano fino?",
+      "options": [
+        "Entre grano grueso en reposo y grano fino en reposo.",
+        "Entre grano fino en reposo y grano fino con agitación.",
+        "Entre grano grueso agitado y grano fino en reposo."
+      ],
+      "correct": 1,
+      "hint": "Al comparar la agitación, el tamaño debe permanecer fijo.",
+      "explanation": "La pareja de granos finos cambia la agitación y mantiene el tamaño."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos segundos más se redujo el tiempo con el grano grueso que con el fino?",
+        "answers": [
+          "7"
+        ],
+        "hint": "Resta las dos reducciones por separado.",
+        "explanation": "22 − 15 da 7 s."
+      },
+      {
+        "type": "choice",
+        "q": "¿Por qué importa medir de nuevo la combinación de grano fino con agitación?",
+        "options": [
+          "Porque repetir una combinación asigna automáticamente el mismo margen a las otras.",
+          "Porque su incertidumbre afecta la estimación del beneficio de agitar el grano fino.",
+          "Porque las cuatro combinaciones dejan de compararse si una de ellas se mide otra vez."
+        ],
+        "correct": 1,
+        "hint": "El efecto dentro de un tamaño depende de dos estimaciones.",
+        "explanation": "La repetición permite examinar la variación de la celda y el margen de su comparación. Conviene repetir también el resto."
+      }
+    ],
+    "icono": "🥄",
+    "iconos": [
+      "💧",
+      "⏱️",
+      "🧮"
+    ],
+    "diagram": {
+      "title": "Cuándo cambia el efecto de agitar",
+      "items": [
+        {
+          "label": "Grano grueso",
+          "detail": "Reducción de 22 s"
+        },
+        {
+          "label": "Grano fino",
+          "detail": "Reducción de 15 s"
+        },
+        {
+          "label": "Comparación",
+          "detail": "Diferencia de 7 s"
+        }
+      ]
+    },
+    "fig": "indagacion11 05",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 16",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=16"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 49",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=49"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 16,
+    "table": {
+      "caption": "Tiempos simulados en segundos",
+      "headers": [
+        "Tamaño",
+        "Reposo",
+        "Agitación"
+      ],
+      "rows": [
+        [
+          "Grueso",
+          "60",
+          "38"
+        ],
+        [
+          "Fino",
+          "42",
+          "27"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g11cti06",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Diseño que separa explicaciones",
+    "title": "Contar muestras independientes y lecturas repetidas",
+    "intro": "En una prueba simulada sobre la luz que atraviesa dos tipos de malla, una mesa registra cuatro lecturas por recorte. Examina qué se repite al volver a leer el mismo recorte y qué se repite al tomar otro.",
+    "sections": [
+      {
+        "title": "Unidad que recibe la condición",
+        "text": "La unidad experimental es el objeto al que se asigna de manera independiente la condición del ensayo. Si se compara un tipo de malla con otro, cada recorte nuevo de procedencia independiente puede aportar una unidad. Repetir lecturas del mismo recorte ayuda a observar variación de medición, pero esas lecturas comparten la misma muestra."
+      },
+      {
+        "title": "Dos fuentes de variación que conviene separar",
+        "text": "Primero calcula el promedio de las lecturas de cada recorte. Luego compara la variación entre recortes del mismo tipo y entre tipos. Con iluminación constante, ubica la malla a igual distancia de una lámpara de baja potencia y conserva la medida de referencia sin malla en cada serie."
+      }
+    ],
+    "problem": "Se prueban tres recortes por tipo y se hacen cuatro lecturas en cada uno. Una integrante dice que consiguió 12 muestras de cada malla. ¿Cómo organizarías los datos para comprobar su afirmación?",
+    "steps": [
+      "Identifica la condición que se aplica al recorte. Dentro de cada tipo hay tres recortes, cada uno con cuatro lecturas.",
+      "Crea un código por recorte y anota cada lectura debajo de él. Calcula tres resúmenes por tipo y registra aparte la variación en cada recorte.",
+      "Si los recortes proceden de una sola pieza por tipo, declara ese origen común. Para generalizar a otros lotes, incorpora piezas de procedencia independiente."
+    ],
+    "answer": "Cada tipo tiene tres recortes y doce lecturas. El informe debe indicar también si los recortes comparten una pieza de origen.",
+    "research": "Prepara una tabla ficticia con lote, recorte y lectura. Propón dónde invertir el tiempo de una segunda sesión si las lecturas de un recorte coinciden y los recortes difieren mucho.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame varios valores con códigos de lote y de recorte. Pídeme explicar qué se está repitiendo, cuál sería una muestra independiente y por qué. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué dato aclara mejor qué tan independientes fueron los recortes?",
+      "options": [
+        "Si se obtuvieron de piezas o lotes independientes de cada tipo de malla.",
+        "Si se encendió la misma lámpara al promediar las lecturas de cada recorte.",
+        "Si las cuatro lecturas de un recorte aparecen con fecha en el cuaderno."
+      ],
+      "correct": 0,
+      "hint": "La independencia depende del origen de las muestras y de cómo reciben la condición.",
+      "explanation": "El registro de procedencia permite distinguir recortes de un mismo material de recortes de piezas independientes."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se estudian dos tipos, con tres recortes por tipo y cuatro lecturas por recorte, ¿cuántas lecturas se registran en total?",
+        "answers": [
+          "24"
+        ],
+        "hint": "Multiplica número de tipos, recortes por tipo y lecturas por recorte.",
+        "explanation": "2 × 3 × 4 da 24 lecturas."
+      },
+      {
+        "type": "choice",
+        "q": "Si las lecturas de un recorte coinciden y hay diferencias grandes entre recortes, ¿qué muestra conviene ampliar primero para comparar tipos?",
+        "options": [
+          "Lecturas seguidas en el recorte que quedó más cerca del promedio.",
+          "Recortes de otras piezas de cada tipo obtenidos con el mismo criterio.",
+          "Mediciones adicionales de la lámpara después de retirar todos los recortes."
+        ],
+        "correct": 1,
+        "hint": "Identifica dónde se observó la variación grande.",
+        "explanation": "En el caso, la variación domina entre recortes. Más procedencias permiten evaluar la consistencia de la comparación."
+      }
+    ],
+    "icono": "🌤️",
+    "iconos": [
+      "📄",
+      "🔍",
+      "📊"
+    ],
+    "diagram": {
+      "title": "Cómo organizar el registro",
+      "items": [
+        {
+          "label": "Tipo",
+          "detail": "Condición comparada"
+        },
+        {
+          "label": "Recorte",
+          "detail": "Unidad medida"
+        },
+        {
+          "label": "Lectura",
+          "detail": "Repetición del instrumento"
+        }
+      ]
+    },
+    "fig": "indagacion11 06",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 17",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=17"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 49",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=49"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 17
+  },
+  {
+    "id": "g11cti07",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Diseño que separa explicaciones",
+    "title": "Comprobar cuánto cambia el papel en una prueba en blanco",
+    "intro": "Un aula ensaya con tinta lavable y agua limpia si una mancha se extiende sobre papel. En el registro simulado aparece un borde oscuro incluso en un círculo al que se añadió agua sin tinta. Es necesario separar el cambio del soporte de la señal atribuida al colorante.",
+    "sections": [
+      {
+        "title": "Para qué sirve una prueba en blanco",
+        "text": "Una prueba en blanco pasa por los mismos pasos y materiales del ensayo, excepto por el componente que se quiere detectar. En este caso, el agua puede cambiar temporalmente el aspecto del papel. Medir el círculo con agua sola ayuda a reconocer el fondo que también estaría presente al abrir una mancha con tinta."
+      },
+      {
+        "title": "Qué se puede corregir a partir del blanco",
+        "text": "Mantén el volumen de la gota, la iluminación y el tiempo de espera. Si el instrumento devuelve una señal en una escala que se puede restar y se comprueba que el fondo es aditivo, se puede estimar cuánto añade el colorante. Si el fondo cambia con la superficie, cada tipo de papel requiere su propio blanco."
+      }
+    ],
+    "problem": "Las lecturas simuladas en una escala aditiva fueron 18 con tinta y 7 con agua para A. Para B, 20 con tinta y 11 con agua. ¿Cuál mostró la señal corregida más alta?",
+    "steps": [
+      "Resta el blanco de su papel. En A obtienes 11 unidades al restar 7 de 18.",
+      "En B obtienes 9 unidades al restar 11 de 20. El fondo más alto elevaba la lectura total de B.",
+      "Compara 11 con 9 y describe las condiciones de la resta. Repite las mediciones antes de afirmar que la diferencia se mantiene."
+    ],
+    "answer": "El papel A mostró una señal corregida de 11 unidades y B una de 9. La diferencia depende de haber usado blancos del mismo tipo de papel.",
+    "research": "Plantea un blanco para comparar cambios de color con dos tipos de soporte. Indica qué componente retirarías, qué condiciones conservarías y cómo registrarías un caso que se sale de la escala.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame datos de dos ensayos y dos blancos. Pídeme asociar cada blanco con su muestra, explicar cuándo cabe la resta y enunciar una comprobación pendiente. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué montaje es un blanco pertinente para la medición con tinta en papel A?",
+      "options": [
+        "Papel A con tinta y agua, medido con una lámpara más cercana.",
+        "Papel A con el mismo volumen de agua sin tinta, medido al mismo tiempo.",
+        "Papel B con agua sin tinta, incluso si el fondo se ve distinto."
+      ],
+      "correct": 1,
+      "hint": "La comparación debe conservar el mismo soporte y retirar el colorante.",
+      "explanation": "El blanco de A permite estimar el cambio de fondo en ese papel."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En la escala aditiva del caso, ¿cuántas unidades separan las señales corregidas 11 y 9?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Compara las lecturas después de la corrección.",
+        "explanation": "11 − 9 da 2 unidades."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué observación pondría en duda aplicar el mismo blanco a todos los papeles?",
+        "options": [
+          "Las dos manchas con tinta conservan el mismo color a simple vista.",
+          "Las gotas de agua se preparan con la misma jeringa graduada sin aguja.",
+          "El agua sola genera señales distintas según el tipo de papel, aun con volumen y tiempo iguales."
+        ],
+        "correct": 2,
+        "hint": "El blanco representa un fondo que puede depender del material.",
+        "explanation": "Si el fondo cambia con el soporte, conviene medirlo por separado para cada tipo."
+      }
+    ],
+    "icono": "🖍️",
+    "iconos": [
+      "📄",
+      "💧",
+      "🔍"
+    ],
+    "diagram": {
+      "title": "Cómo interpretar la señal corregida",
+      "items": [
+        {
+          "label": "Ensayo",
+          "detail": "Señal del sistema"
+        },
+        {
+          "label": "Blanco",
+          "detail": "Respuesta sin tinta"
+        },
+        {
+          "label": "Resta",
+          "detail": "Estimación de la contribución"
+        }
+      ]
+    },
+    "fig": "indagacion11 07",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 17",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=17"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 49",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=49"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 17
+  },
+  {
+    "id": "g11cti08",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Diseño que separa explicaciones",
+    "title": "Leer una huella con etiquetas que no revelen el tratamiento",
+    "intro": "En una prueba simulada, una mesa decide si un apoyo ancho deja una huella menor en una lámina de espuma. Los bordes son difusos. Quien lee las imágenes sabe qué apoyo dejó cada marca y espera encontrar una diferencia.",
+    "sections": [
+      {
+        "title": "Cómo evitar decidir el borde por expectativa",
+        "text": "Cuando la frontera de una huella es difusa, el criterio de lectura puede moverse sin que nadie lo advierta. Define una regla usando la escala y el límite de contraste. Pide que quien mide reciba fotos codificadas sin indicación del tratamiento. Conserva la clave y la regla para revisar el resultado al final."
+      },
+      {
+        "title": "Separar montaje y observación",
+        "text": "Una persona prepara las muestras con carga igual y fotografía cada hoja con escala en el mismo plano. Otra recibe los códigos mezclados, sigue la regla de lectura y registra casos ambiguos. La codificación reduce una fuente de juicio. Todavía se necesita controlar iluminación, distancia y resolución de las imágenes."
+      }
+    ],
+    "problem": "Dos lectoras miden una misma foto codificada y obtienen 14 y 17 mm. La diferencia esperada entre tratamientos era de 2 mm. ¿Qué decisión tomarías antes de revelar los códigos?",
+    "steps": [
+      "Compara las dos lecturas. La separación de 3 mm es mayor que el cambio que interesa detectar.",
+      "Revisa qué borde tomó cada persona. Aclara el criterio sobre una imagen de entrenamiento y vuelve a medir las fotos codificadas.",
+      "Registra la primera medición y la revisada. Evalúa si el desacuerdo entre personas se reduce antes de interpretar el efecto."
+    ],
+    "answer": "La codificación es útil y el desacuerdo del caso requiere aclarar la regla de lectura antes de comparar tratamientos.",
+    "research": "Diseña códigos para seis fotos ficticias y un formulario sin claves visibles. Describe dónde guardarías la correspondencia y en qué momento sería pertinente abrirla.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Simula dos mediciones distintas de una misma imagen. Pídeme distinguir qué mejora depende de codificar y qué mejora depende de haber definido una regla para el borde. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué cambio atiende directamente la influencia de la expectativa de quien mide?",
+      "options": [
+        "Cambiar la distancia de la cámara según el apoyo que se acaba de usar.",
+        "Asignar códigos mezclados y ocultar el tratamiento durante la lectura.",
+        "Mostrar las fotos de todos los tratamientos agrupadas en orden de tamaño esperado."
+      ],
+      "correct": 1,
+      "hint": "La persona evaluadora no necesita conocer la condición para aplicar la regla.",
+      "explanation": "Una lectura codificada desacopla la expectativa sobre el tratamiento de la decisión sobre el borde."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En una foto que recibió lecturas de 14 y 17 mm, ¿de cuántos milímetros fue el desacuerdo absoluto?",
+        "answers": [
+          "3"
+        ],
+        "hint": "Resta la lectura menor de la mayor.",
+        "explanation": "17 − 14 = 3 mm."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué evidencia permitiría saber si la nueva regla redujo el desacuerdo de lectura?",
+        "options": [
+          "El número de plantillas de código que se repartieron en el aula.",
+          "La diferencia entre dos lecturas independientes de las mismas fotos, antes y después de aclarar la regla.",
+          "La comparación de las dos huellas más claras tomadas en ensayos diferentes."
+        ],
+        "correct": 1,
+        "hint": "Mantén la misma fotografía al evaluar cuánto varía su lectura.",
+        "explanation": "Dos mediciones por foto permiten comparar la concordancia antes y después del cambio de regla."
+      }
+    ],
+    "icono": "📸",
+    "iconos": [
+      "🔖",
+      "📐",
+      "👀"
+    ],
+    "diagram": {
+      "title": "Cómo registrar las huellas",
+      "items": [
+        {
+          "label": "Montaje",
+          "detail": "Carga y cámara fijas"
+        },
+        {
+          "label": "Lectura",
+          "detail": "Código y regla de borde"
+        },
+        {
+          "label": "Revisión",
+          "detail": "Abrir la clave al final"
+        }
+      ]
+    },
+    "fig": "indagacion11 08",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 17",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=17"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 49",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=49"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 17
+  },
+  {
+    "id": "g11cti09",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Diseño que separa explicaciones",
+    "title": "Medir flotación con un límite de prueba establecido",
+    "intro": "En una prueba simulada, dos bandejas flotan en agua de poca profundidad. Se quiere comparar qué carga toleran antes de que el borde quede muy cerca del agua. El equipo reserva tiempo y define una regla de parada para evitar que la prueba termine en un derrame.",
+    "sections": [
+      {
+        "title": "Elegir una medida antes del ensayo",
+        "text": "El borde libre es la distancia vertical entre la superficie del agua y el borde de la bandeja. Medirlo a un lado y al otro permite detectar una inclinación. El equipo registra el menor de ambos valores y detiene la carga si baja de 5 mm. Usa pesas livianas, un recipiente poco profundo y una mesa estable. Seca cualquier salpicadura antes de seguir."
+      },
+      {
+        "title": "Qué se puede concluir sin rebasar el límite",
+        "text": "El intervalo queda delimitado por el último paso de carga que cumplió la condición y el primero que quedó por debajo. La bandeja inicial sin carga sirve como referencia para evaluar cuánto disminuye el borde libre. Distribuye las pesas de la misma forma y espera el mismo tiempo hasta leer la regla."
+      }
+    ],
+    "problem": "En el modelo A, el borde libre fue 7 mm a 30 g y 4 mm a 40 g. La meta es identificar qué carga permite mantener por lo menos 5 mm. ¿Qué puede reportar la mesa y cómo acotaría el intervalo?",
+    "steps": [
+      "Identifica el último escalón que cumple. A 30 g se observan 7 mm.",
+      "Comprueba el primer escalón que queda debajo del criterio. A 40 g hay 4 mm, así que se detiene la serie y se descargan las pesas.",
+      "Si la relación es decreciente en ese tramo, el cruce se encuentra por encima de 30 g y como máximo en 40 g. Repite con un nuevo ensayo y escalones menores dentro de ese tramo."
+    ],
+    "answer": "La última carga probada que cumplió fue 30 g. Entre 30 y 40 g se puede acotar mejor el umbral en un segundo ensayo.",
+    "research": "Prepara un plan de diez minutos con dos minutos para verificar el montaje, una serie breve y tiempo para dejar seca la mesa. Describe qué harías si la bandeja se inclina antes del límite.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame medidas del borde libre con cargas sucesivas. Pídeme decidir en qué punto detener la prueba y argumentar cómo un paso de carga más pequeño acotaría el resultado. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué medida permite decidir con la regla planteada?",
+      "options": [
+        "La menor distancia vertical del agua al borde de cada bandeja.",
+        "La distancia entre el fondo del recipiente y las pesas de la bandeja.",
+        "La altura promedio medida desde la mesa hasta el borde de la bandeja."
+      ],
+      "correct": 0,
+      "hint": "La prueba se detiene al acercarse cualquiera de los lados al agua.",
+      "explanation": "El borde libre más pequeño informa si hay un lado que se acercó al límite."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos gramos separan el último paso aceptado de 30 g y el primer paso por debajo del límite de 40 g?",
+        "answers": [
+          "10"
+        ],
+        "hint": "Resta las cargas vecinas en la serie.",
+        "explanation": "40 − 30 da 10 g."
+      },
+      {
+        "type": "choice",
+        "q": "Si una bandeja se ladea a los 20 g y un borde libre baja de 5 mm, ¿cómo debe quedar el registro?",
+        "options": [
+          "La prueba se completó hasta 40 g porque el lado contrario conservó el borde libre.",
+          "Se detuvo la prueba en 20 g, con una inclinación observada y un borde bajo el límite.",
+          "El dato de 20 g se anuló y se registró como si todavía no se hubiera añadido peso."
+        ],
+        "correct": 1,
+        "hint": "Aplica la regla a la distancia más pequeña.",
+        "explanation": "La inclinación es un resultado registrado. El ensayo se detiene aunque el otro lado tenga más margen."
+      }
+    ],
+    "icono": "🛶",
+    "iconos": [
+      "⚖️",
+      "📏",
+      "📝"
+    ],
+    "diagram": {
+      "title": "Límite de una prueba segura",
+      "items": [
+        {
+          "label": "30 g",
+          "detail": "Margen observado de 7 mm"
+        },
+        {
+          "label": "40 g",
+          "detail": "Margen observado de 4 mm"
+        },
+        {
+          "label": "Réplica",
+          "detail": "Escalones más finos"
+        }
+      ]
+    },
+    "fig": "indagacion11 09",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 17",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=17"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 49",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=49"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 17
+  },
+  {
+    "id": "g11cti10",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Diseño que separa explicaciones",
+    "title": "Reconocer cuándo el sensor deja de distinguir dos señales",
+    "intro": "En un ensayo simulado con imágenes de aula, dos superficies reflectantes aparecen con el máximo valor de brillo. La mesa quiere saber si reflejan igual o si el sensor llegó a su límite. La prueba se hace con luz de escritorio y fotos de tarjetas, sin incluir personas.",
+    "sections": [
+      {
+        "title": "Probar el instrumento en el rango de interés",
+        "text": "Un sensor puede entregar el mismo máximo cuando recibe intensidades distintas. La igualdad de sus lecturas no permite comparar esas intensidades. Usa tres tarjetas de referencia y un ajuste fijo para observar si cada patrón produce una lectura distinguible. Mantén geometría e iluminación al pasar a las muestras."
+      },
+      {
+        "title": "Ajustar y documentar la exposición",
+        "text": "Reducir la exposición puede devolver las lecturas al tramo útil del instrumento. Conviene volver a medir las referencias y las muestras bajo el nuevo ajuste. Conserva las lecturas anteriores con la marca «valor máximo». Su cercanía al techo informa una limitación. Promediar ambos ajustes como una sola escala oculta ese cambio."
+      }
+    ],
+    "problem": "Un sensor entrega valores de 0 a 255. En el primer ajuste, las tarjetas clara, muy clara y más clara dan 220, 255 y 255. Con una exposición menor dan 146, 178 y 196. ¿Qué cambio verificas?",
+    "steps": [
+      "Identifica que las dos tarjetas más claras estaban en el valor máximo del instrumento.",
+      "Con el nuevo ajuste, las tres tarjetas producen lecturas distintas y alejadas del máximo. La separación entre las dos últimas es de 18 unidades en esa escala.",
+      "Repite las fotos de las muestras con el nuevo ajuste y registra la exposición. La diferencia de la escala corregida todavía requiere estimar variabilidad."
+    ],
+    "answer": "El nuevo ajuste distinguió las dos tarjetas claras en el rango probado y permite volver a medir las muestras sin el empate que generaba la saturación.",
+    "research": "Diseña una comprobación de una cámara con tarjetas oscuras, medias y claras. Indica cómo detectarías un límite en la parte oscura de la escala y conservarías el ajuste usado en cada captura.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame una serie de intensidades conocidas y las lecturas de un instrumento. Pídeme localizar los empates en los extremos y elegir una corrección verificable. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Cómo se debe interpretar que dos tarjetas produzcan 255 en el primer ajuste?",
+      "options": [
+        "Ambas alcanzaron el techo de lectura y su comparación requiere otro ajuste.",
+        "Ambas reflejaron exactamente la misma energía en el primer ensayo.",
+        "El brillo más alto fue 255 unidades físicas equivalentes en las dos muestras."
+      ],
+      "correct": 0,
+      "hint": "El instrumento no entrega valores por encima de 255.",
+      "explanation": "El mismo máximo puede corresponder a intensidades distintas. Hace falta una lectura en el tramo útil."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con las nuevas lecturas 178 y 196, ¿cuántas unidades de la escala separan a las dos últimas tarjetas?",
+        "answers": [
+          "18"
+        ],
+        "hint": "Resta la lectura menor de la mayor.",
+        "explanation": "196 − 178 da 18 unidades."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué dato permite reproducir la nueva comparación en otra mesa?",
+        "options": [
+          "Las tarjetas, la posición de la cámara, la iluminación y el ajuste utilizado.",
+          "El valor máximo del sensor sin indicar cómo se tomaron las fotos.",
+          "Solo la imagen final, sin una tarjeta de referencia en las mismas condiciones."
+        ],
+        "correct": 0,
+        "hint": "Piensa en qué condiciones cambian los valores de brillo.",
+        "explanation": "La geometría, la luz y el ajuste deben quedar registrados junto a las referencias y los datos."
+      }
+    ],
+    "icono": "📷",
+    "iconos": [
+      "🎚️",
+      "⚪",
+      "📋"
+    ],
+    "diagram": {
+      "title": "Cómo recuperar una comparación útil",
+      "items": [
+        {
+          "label": "Referencia",
+          "detail": "Tarjetas de brillo distinto"
+        },
+        {
+          "label": "Señal",
+          "detail": "Dos lecturas llegaron a 255"
+        },
+        {
+          "label": "Ajuste",
+          "detail": "Medir otra vez con menor exposición"
+        }
+      ]
+    },
+    "fig": "indagacion11 10",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 17",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=17"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 17
+  },
+  {
+    "id": "g11cti11",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Datos, registros e incertidumbre",
+    "title": "Medir una figura en una fotografía con escala en el mismo plano",
+    "intro": "En un montaje simulado, el equipo mide el ancho de una marca en una lámina plana. Una foto tiene la regla junto a la marca y otra tiene la regla más cerca de la cámara. Examina cuál de las medidas en píxeles se puede pasar a milímetros.",
+    "sections": [
+      {
+        "title": "Proporción que depende del plano",
+        "text": "Una cámara suele representar con más píxeles un objeto que se acerca al lente. La proporción entre milímetros y píxeles se puede aplicar a la marca cuando la regla está en el mismo plano y la imagen se toma de frente. Si la cámara se inclina o si la regla tiene otra distancia, la proporción puede dejar de ser representativa."
+      },
+      {
+        "title": "Corregir sin alterar el registro",
+        "text": "Fotografía nuevamente las marcas con la regla plana al lado. Conserva la toma inicial y anota que su escala estaba desplazada. Para observar la dispersión de la técnica, repite la medida del borde en otra foto válida o pide a otra persona aplicar el mismo criterio de lectura. Indica el margen que reconoces en la conversión."
+      }
+    ],
+    "problem": "En la foto válida, 20 mm en la regla ocupan 80 píxeles y la marca ocupa 116 píxeles. En otra toma, la regla elevada ocupa 100 píxeles. Calcula el ancho válido y explica qué cálculo rechazarías.",
+    "steps": [
+      "Calcula que hay 80/20 = 4 píxeles por milímetro en el plano de la marca.",
+      "Divide 116 entre 4. La marca mide 29 mm con la escala válida.",
+      "La segunda regla produce 5 píxeles por milímetro en otro plano. Usar ese valor sobre un ancho medido en la primera foto mezclaría dos geometrías."
+    ],
+    "answer": "El ancho convertido con la escala del mismo plano es 29 mm. Para asignar un margen se requieren lecturas repetidas con ese montaje.",
+    "research": "Dibuja una cámara vista de lado, una lámina y dos reglas colocadas a distintas alturas. Predice qué ocurriría en la conversión si usas la escala de la regla más cercana.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame tres medidas en píxeles y dos fotos con reglas situadas a alturas distintas. Pídeme hallar la conversión válida y justificar por qué la medición original se conserva. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué foto permite convertir el ancho con una regla común?",
+      "options": [
+        "La foto en que la regla aparece más larga porque se elevó hacia la cámara.",
+        "La foto tomada de lado que incluye la marca al centro y la regla de canto.",
+        "La foto frontal con la regla y la marca sobre la misma lámina plana."
+      ],
+      "correct": 2,
+      "hint": "El objeto y la escala deben compartir la geometría de proyección.",
+      "explanation": "Al estar en el mismo plano y fotografiadas de frente, regla y marca se representan con la misma proporción en la aproximación del ejercicio."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos milímetros representan 64 píxeles con la escala válida de 4 píxeles por milímetro?",
+        "answers": [
+          "16"
+        ],
+        "hint": "Divide píxeles entre píxeles por milímetro.",
+        "explanation": "64/4 equivale a 16 mm."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué mejora reduce el error de perspectiva sin alterar el tamaño real de la marca?",
+        "options": [
+          "Cambiar la unidad de la regla de milímetros a centímetros para leer números menores.",
+          "Aplicar en todas las fotos la escala obtenida en la primera, aunque cambie la distancia.",
+          "Colocar la cámara de frente y volver a tomar la foto con la regla plana junto a la marca."
+        ],
+        "correct": 2,
+        "hint": "La causa está en la posición relativa de cámara, escala y objeto.",
+        "explanation": "Una toma alineada con escala en el mismo plano aborda la causa de la diferencia."
+      }
+    ],
+    "icono": "📸",
+    "iconos": [
+      "📏",
+      "⬜",
+      "🔍"
+    ],
+    "diagram": {
+      "title": "Conversión de la foto válida",
+      "items": [
+        {
+          "label": "Regla",
+          "detail": "20 mm ocupan 80 píxeles"
+        },
+        {
+          "label": "Marca",
+          "detail": "116 píxeles"
+        },
+        {
+          "label": "Ancho",
+          "detail": "29 mm"
+        }
+      ]
+    },
+    "fig": "indagacion11 11",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 17",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=17"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 17
+  },
+  {
+    "id": "g11cti12",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Datos, registros e incertidumbre",
+    "title": "Anotar cómo cayó cada lámina junto con su tiempo",
+    "intro": "Dos láminas de papel de igual forma se dejan caer desde poca altura en un aula simulada. Algunas giran y otras caen de plano. El tiempo de caída y la descripción del movimiento pueden aportar evidencias diferentes sobre el aire y la posición de salida.",
+    "sections": [
+      {
+        "title": "Completar la medida con una observación",
+        "text": "Al caer una lámina, el aire ejerce resistencia que puede variar con su orientación. Antes del ensayo, define categorías observables, por ejemplo «gira una vuelta completa» y «sin vuelta completa». Registra la categoría y el tiempo de la misma caída. Si una observación queda entre dos categorías, anota qué se vio."
+      },
+      {
+        "title": "Mantener la serie y la trazabilidad",
+        "text": "Usa láminas del mismo tamaño y la misma altura de salida. Registra si la lámina tocó una pared, recibió un impulso o quedó fuera de vista. Una incidencia se marca junto al dato, en vez de borrarla después. Representa el tiempo de cada intento con un punto y usa símbolos para distinguir las categorías."
+      }
+    ],
+    "problem": "Los cuatro tiempos simulados fueron 0,8 s y 1,0 s sin vuelta completa, 1,4 s y 1,2 s con vuelta completa. El intento de 1,4 s rozó una pared. ¿Qué conviene reportar y repetir?",
+    "steps": [
+      "Mantén el vínculo de cada tiempo con la categoría. Antes de filtrar, los dos intentos con giro duran más que los dos sin giro.",
+      "Anota el contacto y calcula el contraste con y sin ese ensayo. El giro de 1,2 s todavía es más lento que los dos sin giro, pero queda un solo intento con giro y sin contacto.",
+      "Repite con una zona despejada y la misma altura. Formula otra prueba si quieres variar deliberadamente la orientación inicial."
+    ],
+    "answer": "Los registros sugieren tiempos más largos al girar en este conjunto. El contacto y la escasez de repeticiones obligan a estudiar mejor la relación.",
+    "research": "Propón símbolos para giro, sin giro e incidencia. Escribe cómo dibujarías una gráfica de puntos que conserve los cuatro ensayos, incluido el que rozó la pared.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame cinco registros de una caída con una nota cualitativa por intento. Pídeme elegir una representación en que se puedan recuperar las observaciones y reconocer cuándo una observación necesita repetirse. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué conviene mantener junto a cada tiempo al analizar la caída?",
+      "options": [
+        "El tipo de movimiento observado y cualquier incidencia del mismo intento.",
+        "La categoría que corresponde a la mayoría de las láminas de toda la serie.",
+        "El número de la prueba sin el registro de contacto, para comparar solo los tiempos."
+      ],
+      "correct": 0,
+      "hint": "Necesitas reconocer si dos tiempos corresponden a movimientos comparables.",
+      "explanation": "Vincular tiempo, categoría e incidencia permite analizar patrones y evaluar casos atípicos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos décimos de segundo separan 1,2 s del mayor tiempo sin giro, 1,0 s?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Resta ambos tiempos y pasa la diferencia a décimos.",
+        "explanation": "1,2 − 1,0 da 0,2 s, o dos décimos."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué pregunta puede orientar un ensayo posterior para evaluar la causa?",
+        "options": [
+          "¿Cuántos registros se pueden separar en dos categorías después de borrar los casos con giro?",
+          "¿Quién del equipo tiene la impresión de que el giro explica todos los tiempos?",
+          "¿Cómo cambia el tiempo si se modifica la orientación de salida manteniendo la misma altura y el mismo papel?"
+        ],
+        "correct": 2,
+        "hint": "Una prueba causal debe variar una condición que se pueda controlar.",
+        "explanation": "Manipular la orientación bajo condiciones comunes permite estudiar si afecta el movimiento observado."
+      }
+    ],
+    "icono": "📄",
+    "iconos": [
+      "🍃",
+      "⏱️",
+      "📝"
+    ],
+    "diagram": {
+      "title": "Qué se conserva por caída",
+      "items": [
+        {
+          "label": "Dato",
+          "detail": "Tiempo en segundos"
+        },
+        {
+          "label": "Observación",
+          "detail": "Giro o ausencia de giro"
+        },
+        {
+          "label": "Incidencia",
+          "detail": "Roce con la pared"
+        }
+      ]
+    },
+    "fig": "indagacion11 12",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 17",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=17"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 50",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=50"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 17,
+    "table": {
+      "caption": "Registro simulado de cuatro caídas",
+      "headers": [
+        "Tiempo (s)",
+        "Movimiento",
+        "Incidencia"
+      ],
+      "rows": [
+        [
+          "0,8",
+          "Sin vuelta",
+          "Ninguna"
+        ],
+        [
+          "1,0",
+          "Sin vuelta",
+          "Ninguna"
+        ],
+        [
+          "1,4",
+          "Con vuelta",
+          "Roce"
+        ],
+        [
+          "1,2",
+          "Con vuelta",
+          "Ninguna"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g11cti13",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Datos, registros e incertidumbre",
+    "title": "Dar el mismo peso a cada pieza probada",
+    "intro": "En una serie simulada se compara cuánto se flexionan dos piezas de un mismo material bajo igual carga. En una pieza se hicieron más lecturas porque el equipo tenía tiempo. Decide qué promedio responde al objetivo de describir una pieza típica de las dos medidas.",
+    "sections": [
+      {
+        "title": "Promedios que responden a unidades distintas",
+        "text": "Una media de todas las lecturas da más peso a la pieza que se midió más veces. Si el objetivo es dar el mismo peso a cada pieza, calcula primero su media y luego promedia esas medias. El registro debe conservar cuántas lecturas se hicieron en cada pieza y si hay datos faltantes por una falla."
+      },
+      {
+        "title": "Examinar la dispersión antes de reunir",
+        "text": "Las lecturas dentro de una pieza pueden variar por la posición de la regla o por el tiempo que estuvo puesta la carga. Las medias de piezas distintas también pueden separar diferencias reales de fabricación. Calcula los resúmenes con la misma carga, usa una pauta de lectura común y representa las lecturas agrupadas por pieza."
+      }
+    ],
+    "problem": "En tres lecturas A dio 4, 5 y 6 mm. En una sola lectura B dio 9 mm. Calcula dos promedios y explica cuál daría igual influencia a ambas piezas.",
+    "steps": [
+      "Resume cada pieza. Para A la media es 5 mm y para B la única lectura es 9 mm.",
+      "Al promediar las dos estimaciones con igual peso, obtienes (5 + 9)/2 = 7 mm. Si reúnes las cuatro lecturas, el promedio es (4 + 5 + 6 + 9)/4 = 6 mm.",
+      "Indica que la media de B es menos precisa por tener una sola lectura. En la próxima serie, programa el mismo número de lecturas y conserva el código de la pieza."
+    ],
+    "answer": "El promedio con igual peso por pieza es 7 mm. El promedio de todas las lecturas es 6 mm y da mayor peso a A.",
+    "research": "Diseña un gráfico de puntos para dos grupos de piezas. Anota junto a cada grupo su media y el número de lecturas. Explica qué cambiaría si cada grupo tuviera igual cantidad.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame un conjunto de lecturas con distinto número de mediciones por pieza. Pídeme elegir el cálculo según el objetivo y distinguir precaución sobre el peso y sobre el margen de cada media. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué cálculo da igual peso a cada pieza de las dos probadas?",
+      "options": [
+        "Promediar todas las lecturas en un único grupo sin usar el código.",
+        "Completar las lecturas de B copiando dos de las observaciones de A.",
+        "Promediar la estimación de A y la estimación de B tras resumir cada pieza."
+      ],
+      "correct": 2,
+      "hint": "Fíjate en qué unidades deben contar igual en la conclusión.",
+      "explanation": "Cada pieza recibe un peso igual cuando participa con una estimación. Más lecturas de A no le dan mayor peso en ese resumen."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuál es la media en milímetros si se juntan las cuatro lecturas 4, 5, 6 y 9?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Suma las cuatro lecturas y divide entre 4.",
+        "explanation": "24 dividido entre 4 da 6 mm."
+      },
+      {
+        "type": "choice",
+        "q": "Si ambas piezas tuvieran tres lecturas válidas, ¿qué se esperaría de las dos formas de promedio?",
+        "options": [
+          "Diferirían por más porque cada pieza tendría más observaciones.",
+          "Coincidirían porque cada pieza aportaría el mismo número de lecturas.",
+          "Coincidirían solo si las seis lecturas se tomaran a la misma hora."
+        ],
+        "correct": 1,
+        "hint": "Con grupos del mismo tamaño, el peso por lectura distribuye por igual el peso entre piezas.",
+        "explanation": "El promedio de medias y la media de todas las lecturas coinciden al tener grupos del mismo tamaño."
+      }
+    ],
+    "icono": "📐",
+    "iconos": [
+      "📋",
+      "🔢",
+      "📊"
+    ],
+    "diagram": {
+      "title": "Dos promedios con los mismos datos",
+      "items": [
+        {
+          "label": "Pieza A",
+          "detail": "Media de 5 mm"
+        },
+        {
+          "label": "Pieza B",
+          "detail": "Lectura de 9 mm"
+        },
+        {
+          "label": "Igual peso",
+          "detail": "Media de 7 mm"
+        }
+      ]
+    },
+    "fig": "indagacion11 13",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 17",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=17"
+      },
+      {
+        "name": "INEI · Glosario básico de términos estadísticos · pág. digital 42",
+        "url": "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib0900/Libro.pdf#page=42"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 17
+  },
+  {
+    "id": "g11cti14",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Datos, registros e incertidumbre",
+    "title": "Guardar una lectura menor que el límite visible",
+    "intro": "En una prueba simulada se observa cuánto se desplaza un apoyo que recibe una carga liviana. Con la escala disponible, el equipo puede distinguir desplazamientos de 0,4 mm o mayores. Dos apoyos muestran un desplazamiento demasiado pequeño para asignarle una cifra exacta.",
+    "sections": [
+      {
+        "title": "El límite pertenece al método de medición",
+        "text": "Registrar «menor que 0,4 mm» conserva un intervalo de valores posibles. En este problema los desplazamientos son no negativos, así que el rango va de cero hasta antes de 0,4 mm. Sustituirlo por cero exacto supone que no hubo movimiento, y sustituirlo por 0,4 mm supone que llegó al límite."
+      },
+      {
+        "title": "Calcular una banda para el promedio",
+        "text": "Para obtener un límite inferior, usa el menor valor posible para cada registro. Para acotar por arriba, usa los límites superiores y recuerda cuáles no se incluyen. Este cálculo evalúa la restricción de visibilidad. Un análisis de medición completo también consideraría la imprecisión de los valores que sí fueron legibles."
+      }
+    ],
+    "problem": "Los cuatro registros simulados fueron dos «menor que 0,4 mm», 0,8 mm y 1,2 mm. Toma los dos valores legibles como fijos para el ejercicio. Acota el promedio en milímetros.",
+    "steps": [
+      "Para el límite inferior puedes considerar 0 y 0 en los registros pequeños. La suma es (0,8 + 1,2) = 2,0 mm.",
+      "Para el límite superior, cada valor pequeño es menor que 0,4 mm. La suma es menor que 0,8 + 1,2 + 0,4 + 0,4 = 2,8 mm.",
+      "Divide las dos sumas entre cuatro. El promedio pertenece desde 0,5 inclusive hasta 0,7 sin incluir este extremo."
+    ],
+    "answer": "Con los supuestos del caso, el promedio es al menos 0,5 mm y menor que 0,7 mm.",
+    "research": "Inventa una serie de cinco medidas con dos valores por debajo del límite. Representa esos registros como intervalos y explica cuándo sería útil buscar un instrumento más fino.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame una serie con ceros exactos y valores por debajo de un límite. Pídeme cuidar esa diferencia al resumir y explicar cuánto puede variar la media. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué registro conserva la información cuando solo se sabe que el desplazamiento es menor al límite?",
+      "options": [
+        "Un cero con tres decimales para mantener uniforme el número de cifras.",
+        "La ausencia del código de la muestra para que el promedio ignore el dato.",
+        "Un valor indicado como menor que 0,4 mm, con duración y condiciones de la lectura."
+      ],
+      "correct": 2,
+      "hint": "Se observó un intervalo posible, no un único valor.",
+      "explanation": "La desigualdad expresa qué puede distinguir el método sin inventar una cifra."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuál es el límite inferior de la media de las cuatro observaciones, en milímetros?",
+        "answers": [
+          "0.5"
+        ],
+        "hint": "Usa cero como extremo inferior de los dos registros pequeños y conserva los otros.",
+        "explanation": "(0 + 0 + 0,8 + 1,2)/4 da 0,5 mm."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué mejora ayuda a resolver con más precisión cuánto se movieron los apoyos pequeños?",
+        "options": [
+          "Repetir las mediciones con menor límite de detección y verificar la referencia de la escala.",
+          "Asignar a todas las lecturas pequeñas el valor de 0,4 mm en el mismo instrumento.",
+          "Aumentar el número de registros de los apoyos con desplazamiento ya legible."
+        ],
+        "correct": 0,
+        "hint": "Hace falta producir información más fina sobre las lecturas que quedaron como intervalos.",
+        "explanation": "Un método que distingue desplazamientos menores puede acotar esos registros con mayor precisión."
+      }
+    ],
+    "icono": "📏",
+    "iconos": [
+      "👁️",
+      "🔢",
+      "📋"
+    ],
+    "diagram": {
+      "title": "Cómo se resume un dato pequeño",
+      "items": [
+        {
+          "label": "Mínimo compatible",
+          "detail": "Cero"
+        },
+        {
+          "label": "Umbral",
+          "detail": "Menor que 0,4 mm"
+        },
+        {
+          "label": "Informe",
+          "detail": "Intervalo para la media"
+        }
+      ]
+    },
+    "fig": "indagacion11 14",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 17",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=17"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 17
+  },
+  {
+    "id": "g11cti15",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Datos, registros e incertidumbre",
+    "title": "Propagar el margen de volumen y tiempo al estimar un caudal",
+    "intro": "En un caso simulado de laboratorio escolar, un flujo de agua se recoge durante un intervalo y se mide su volumen. Para comparar dos resultados, el equipo debe tener en cuenta el margen de ambos instrumentos, incluso si el cálculo de la calculadora muestra muchos decimales.",
+    "sections": [
+      {
+        "title": "Una razón y dos márgenes",
+        "text": "El caudal promedio en el intervalo es volumen dividido entre tiempo. En el rango positivo del caso, un mayor volumen eleva el cociente y un mayor tiempo lo reduce. Si las combinaciones extremas de ambos intervalos se consideran posibles, esos cambios permiten construir una banda conservadora para el cociente."
+      },
+      {
+        "title": "Identificar el extremo con sentido físico",
+        "text": "El mínimo se calcula con el volumen compatible más pequeño y el tiempo compatible más grande. El máximo usa la pareja inversa. El intervalo obtenido no asigna probabilidades ni describe cómo varió el caudal dentro del intervalo. Registra volumen, tiempo, sus márgenes y los supuestos en la misma fila."
+      }
+    ],
+    "problem": "Se estiman 120 ± 8 mL y 20 ± 4 s en la serie simulada. Calcula el caudal central y acota el que resulta de combinar ambos intervalos.",
+    "steps": [
+      "Con las cifras centrales, 120/20 da 6 mL/s.",
+      "Para el mínimo usa 112 mL y 24 s. Se obtiene 112/24 = 14/3 mL/s, aproximadamente 4,67 mL/s.",
+      "Para el máximo usa 128 mL y 16 s. El cociente es 8 mL/s. Comunica el intervalo y el valor central sin atribuir a la medición cifras exactas adicionales."
+    ],
+    "answer": "El caudal central es de 6 mL/s. Con los márgenes y supuestos del problema, el intervalo conservador exacto se extiende de 14/3 a 8 mL/s.",
+    "research": "En una tabla ficticia, acota el caudal cuando solo mejora el cronometraje y cuando solo mejora la medida de volumen. Compara qué cambio estrecha más la banda.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame una cantidad y un tiempo con incertidumbre. Pídeme justificar con un ejemplo qué extremos combinar y expresar el alcance como un intervalo sin convertirlo en probabilidad. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Cuál es la combinación para estimar el caudal compatible más bajo?",
+      "options": [
+        "El menor volumen dividido entre el menor tiempo compatible.",
+        "El menor volumen dividido entre el mayor tiempo compatible.",
+        "El mayor volumen dividido entre el mayor tiempo compatible."
+      ],
+      "correct": 1,
+      "hint": "El caudal aumenta con el numerador y disminuye con el denominador positivo.",
+      "explanation": "La pareja de volumen bajo y tiempo alto da la menor razón al combinar los extremos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Qué caudal máximo, en mililitros por segundo, resulta de dividir 128 mL entre 16 s?",
+        "answers": [
+          "8"
+        ],
+        "hint": "Usa el volumen mayor y el tiempo menor.",
+        "explanation": "128/16 equivale a 8 mL/s."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué afirmación respeta el alcance de ese intervalo?",
+        "options": [
+          "Acota el promedio del intervalo bajo los márgenes y supuestos dados.",
+          "Garantiza que el flujo se mantuvo siempre entre esos valores a cada segundo.",
+          "Describe qué proporción de muestras tendría exactamente 6 mL/s."
+        ],
+        "correct": 0,
+        "hint": "La medida se obtuvo acumulando durante un tiempo.",
+        "explanation": "Un cociente de volumen total y tiempo total informa el promedio. No describe la evolución instantánea."
+      }
+    ],
+    "icono": "💧",
+    "iconos": [
+      "🧮",
+      "⏱️",
+      "📏"
+    ],
+    "diagram": {
+      "title": "Intervalo de una razón positiva",
+      "items": [
+        {
+          "label": "Volumen",
+          "detail": "112 a 128 mL"
+        },
+        {
+          "label": "Tiempo",
+          "detail": "16 a 24 s"
+        },
+        {
+          "label": "Caudal compatible",
+          "detail": "14/3 a 8 mL/s"
+        }
+      ]
+    },
+    "fig": "indagacion11 15",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 17",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=17"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 17
+  },
+  {
+    "id": "g11cti16",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Tendencias y conclusiones",
+    "title": "Comparar marcas por área observada",
+    "intro": "En fotografías simuladas de dos esponjas se cuentan aberturas visibles. Una foto cubre más área que la otra. El equipo quiere comparar la cantidad de aberturas por unidad de superficie y discutir qué puede inferir con esa medida.",
+    "sections": [
+      {
+        "title": "Densidad en un plano observado",
+        "text": "El recuento de aberturas depende tanto del material como del área examinada. Divide el número por el área de cada región para compararlas en una unidad común. Si hay orificios en el borde, usa una regla consistente de inclusión, por ejemplo incluir dos bordes definidos y excluir los opuestos."
+      },
+      {
+        "title": "Vínculo con el fenómeno y sus límites",
+        "text": "Una foto describe aberturas de la superficie. Para inferir qué tan fácilmente pasa el agua por el interior, haría falta observar conexiones, tamaños y condiciones del flujo. Repite las fotos en zonas distintas, conserva el aumento y el método de conteo, y distingue una hipótesis sobre el flujo de lo que se midió."
+      }
+    ],
+    "problem": "La imagen A registra 36 aberturas en 18 cm² y B registra 60 en 40 cm². ¿Cuál muestra mayor densidad de aberturas y qué podrías predecir para un área común de 20 cm²?",
+    "steps": [
+      "Divide 36 entre 18 y 60 entre 40. Se obtienen 2 y 1,5 aberturas por centímetro cuadrado, respectivamente.",
+      "Para 20 cm², y suponiendo densidad uniforme en el rango observado, los recuentos esperados son 40 y 30.",
+      "Expresa que la predicción es aproximada y describe la superficie de las imágenes. Una prueba de paso de agua debe medir otro resultado."
+    ],
+    "answer": "A muestra mayor densidad superficial en estas fotos. La predicción de 40 frente a 30 aberturas supone que se mantiene la densidad al cambiar el área.",
+    "research": "Traza dos cuadrículas del mismo tamaño sobre una imagen ficticia con zonas densas y dispersas. Registra cómo cambian los resultados al moverlas sin cambiar su área.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame recuentos de aberturas con áreas diferentes. Pídeme resolver la comparación por área y proponer una pregunta que evalúe una explicación sobre el interior de la muestra. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué hace comparables los dos recuentos del ejercicio?",
+      "options": [
+        "Compararlos como cantidades absolutas porque las fotos se tomaron en la misma sesión.",
+        "Restar el tamaño de la fotografía a su número de aberturas antes de comparar.",
+        "Expresarlos por la misma unidad de superficie con una regla común de conteo."
+      ],
+      "correct": 2,
+      "hint": "La magnitud del campo observado afecta el número de aberturas.",
+      "explanation": "El cociente por superficie normaliza las áreas y permite comparar densidades de observación."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con una densidad de 1,5 aberturas por cm², ¿cuántas aberturas se esperan en 20 cm² bajo el modelo uniforme?",
+        "answers": [
+          "30"
+        ],
+        "hint": "Multiplica la densidad por el área elegida.",
+        "explanation": "1,5 × 20 da 30 aberturas esperadas."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué comprobación estudia directamente una hipótesis sobre el paso de agua?",
+        "options": [
+          "Medir volumen por unidad de tiempo para ambas muestras con igual espesor y nivel inicial.",
+          "Contar de nuevo solo la región que mostró mayor densidad de aberturas.",
+          "Usar una foto de mayor resolución para reconocer aberturas antes ocultas."
+        ],
+        "correct": 0,
+        "hint": "La nueva pregunta pide una medida del flujo.",
+        "explanation": "Una comparación con condiciones de flujo controladas responde a la hipótesis. Las fotos describen la superficie."
+      }
+    ],
+    "icono": "🧽",
+    "iconos": [
+      "🔲",
+      "👀",
+      "📊"
+    ],
+    "diagram": {
+      "title": "De la foto al indicador",
+      "items": [
+        {
+          "label": "Área A",
+          "detail": "36 en 18 cm²"
+        },
+        {
+          "label": "Área B",
+          "detail": "60 en 40 cm²"
+        },
+        {
+          "label": "Densidad",
+          "detail": "2 y 1,5 por cm²"
+        }
+      ]
+    },
+    "fig": "indagacion11 16",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 50",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=50"
+      },
+      {
+        "name": "INEI · Glosario básico de términos estadísticos · pág. digital 32",
+        "url": "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib0900/Libro.pdf#page=32"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 50
+  },
+  {
+    "id": "g11cti17",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Tendencias y conclusiones",
+    "title": "Entender por qué se cruzan dos curvas de volumen acumulado",
+    "intro": "En un filtro de aula simulado, dos medios dejan pasar agua hacia recipientes graduados. Uno acumula más al principio y el otro termina con un volumen mayor. Lee las diferencias por intervalo antes de afirmar cuál de los dos deja pasar más agua.",
+    "sections": [
+      {
+        "title": "Volumen acumulado y cambio por tramo",
+        "text": "Una curva acumulada indica cuánto se recolectó hasta cada instante. La diferencia entre dos puntos de una curva informa cuánto se añadió en ese intervalo. Si los intervalos tienen igual duración, las diferencias se pueden comparar como cantidad por tramo. Si duran distinto, divide cada incremento entre su tiempo."
+      },
+      {
+        "title": "La hipótesis debe indicar el plazo",
+        "text": "En un ensayo de filtración pueden cambiar el nivel de agua de entrada y el estado del medio. Un mayor volumen a los dos minutos no garantiza la misma ventaja a los seis. Para explicar una diferencia por el material, hay que mantener condiciones comparables y revisar si empieza a comportarse de otro modo durante la prueba."
+      }
+    ],
+    "problem": "A los minutos 2, 4 y 6, A acumuló 50, 65 y 72 mL. B acumuló 30, 63 y 97 mL. Ambos parten de cero. Compara la evolución y formula una conclusión acotada.",
+    "steps": [
+      "En el primer tramo, A añadió 50 mL y B 30 mL. La ventaja inicial de A es de 20 mL.",
+      "De los minutos 2 a 4 se añadieron 15 mL en A y 33 mL en B. De 4 a 6 se añadieron 7 y 34 mL respectivamente.",
+      "Al minuto 6, B lleva 25 mL más. El cruce ocurrió entre 4 y 6 minutos según estas lecturas, sin fijar un instante exacto."
+    ],
+    "answer": "A acumuló más al comienzo y B acumuló más al minuto 6. El mayor incremento cambió de medio después del primer tramo observado.",
+    "research": "Dibuja la serie acumulada con los puntos observados. Sobre la misma hoja, arma una tabla de incrementos por cada dos minutos y explica por qué responden a dos preguntas.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame dos series acumuladas donde el orden final cambie. Pídeme calcular incrementos, ubicar entre qué observaciones cambia el orden e indicar qué mecanismo aún necesita medición. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Por qué es impreciso decir que el medio B dejó pasar más agua en todo el ensayo?",
+      "options": [
+        "En los dos primeros minutos B acumuló menos que A.",
+        "Al minuto 6, B no logró superar lo que acumuló A.",
+        "El agua que pasó por ambos medios se mantuvo constante desde el inicio."
+      ],
+      "correct": 0,
+      "hint": "Compara el primer intervalo antes de revisar el resultado final.",
+      "explanation": "Al minuto 2, B lleva 30 mL y A 50 mL. El orden se revierte en una etapa posterior."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "De los minutos 4 a 6, ¿cuántos mililitros se añadieron al recipiente de B?",
+        "answers": [
+          "34"
+        ],
+        "hint": "Calcula el acumulado del minuto 6 menos el del minuto 4.",
+        "explanation": "97 − 63 da 34 mL."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué medida adicional ayudaría a explicar por qué cambió la ventaja durante el ensayo?",
+        "options": [
+          "La cantidad final de agua en B repetida con más decimales, sin información de su entrada.",
+          "El número de recipientes disponibles en el estante de materiales.",
+          "El nivel del agua de entrada registrado en ambos montajes durante cada intervalo."
+        ],
+        "correct": 2,
+        "hint": "Una condición que cambia durante la prueba podría afectar los incrementos.",
+        "explanation": "El nivel de entrada influye en el flujo. Su registro permite examinar si las comparaciones se mantuvieron equivalentes."
+      }
+    ],
+    "icono": "💧",
+    "iconos": [
+      "📈",
+      "⏱️",
+      "🔍"
+    ],
+    "diagram": {
+      "title": "Incrementos según el plazo",
+      "items": [
+        {
+          "label": "De 0 a 2 min",
+          "detail": "A gana 50 y B, 30 mL"
+        },
+        {
+          "label": "De 2 a 4 min",
+          "detail": "A gana 15 y B, 33 mL"
+        },
+        {
+          "label": "De 4 a 6 min",
+          "detail": "A gana 7 y B, 34 mL"
+        }
+      ]
+    },
+    "fig": "indagacion11 17",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 50",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=50"
+      },
+      {
+        "name": "INEI · Glosario básico de términos estadísticos · pág. digital 42",
+        "url": "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib0900/Libro.pdf#page=42"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 50,
+    "table": {
+      "caption": "Volumen simulado acumulado",
+      "headers": [
+        "Tiempo (min)",
+        "A (mL)",
+        "B (mL)"
+      ],
+      "rows": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "50",
+          "30"
+        ],
+        [
+          "4",
+          "65",
+          "63"
+        ],
+        [
+          "6",
+          "72",
+          "97"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g11cti18",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Tendencias y conclusiones",
+    "title": "Distinguir el sentido del efecto de su utilidad práctica",
+    "intro": "En un ensayo simulado, una superficie de apoyo parece reducir el desplazamiento horizontal de una pieza. El equipo había definido una reducción útil de 4 mm. Obtiene un intervalo que permite reconocer un efecto de un mismo signo, aunque incluye valores pequeños.",
+    "sections": [
+      {
+        "title": "Qué pregunta responde un intervalo",
+        "text": "Para estudiar el sentido de un cambio, compara su intervalo con cero. Una banda que queda por encima de cero es compatible con una reducción positiva en todo su rango, bajo los supuestos del cálculo. Para decidir si es suficiente en la tarea, se compara con el umbral de utilidad acordado."
+      },
+      {
+        "title": "Mantener el sentido de la hipótesis",
+        "text": "Si el equipo predijo una disminución de al menos 4 mm, cualquier valor positivo todavía es insuficiente para decidir. Precisa si tu margen se basa en la resolución del instrumento o en la variación entre réplicas. Un intervalo de medición no se convierte por sí solo en una evaluación probabilística de todas las piezas."
+      }
+    ],
+    "problem": "Dos equipos estiman para la reducción de desplazamiento una banda de 2 a 5 mm en el primer montaje y de 4,3 a 6,2 mm en el segundo. ¿Qué conclusión sobre utilidad sostiene cada una al aplicar 4 mm como criterio?",
+    "steps": [
+      "Identifica que las dos bandas quedan por encima de cero. En ambas, la reducción es positiva bajo los supuestos del ensayo.",
+      "La primera banda contiene valores entre 2 y 4 mm y valores de 4 a 5 mm. El criterio puede cumplirse o no con esos datos.",
+      "La segunda banda empieza en 4,3 mm. La reducción alcanza el criterio en todo el intervalo de ese montaje."
+    ],
+    "answer": "El primer montaje muestra una reducción compatible con utilidades distintas. El segundo alcanza el umbral de 4 mm en toda la banda estimada.",
+    "research": "Dibuja tres intervalos contra dos marcas, cero y el umbral. Escribe una frase para cada intervalo sobre sentido, utilidad y comprobaciones pendientes.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame dos bandas para una diferencia y un umbral definido antes del ensayo. Pídeme evaluar el sentido del efecto y dar una conclusión separada sobre la utilidad. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué lectura corresponde a la banda de 2 a 5 mm y al criterio de 4 mm?",
+      "options": [
+        "La reducción es cero porque la banda incluye valores que no alcanzan el criterio.",
+        "La utilidad está demostrada porque el límite superior pasa de 4 mm.",
+        "Hay una reducción positiva y la utilidad definida todavía es incierta."
+      ],
+      "correct": 2,
+      "hint": "Aplica dos comparaciones, una con cero y otra con el criterio.",
+      "explanation": "La banda queda por encima de cero y cruza el umbral de 4 mm. La dirección queda respaldada dentro del rango, pero no la utilidad para todo el rango."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos milímetros separan el límite inferior de 4,3 mm y el criterio de 4 mm?",
+        "answers": [
+          "0.3"
+        ],
+        "hint": "Resta el criterio del límite inferior.",
+        "explanation": "4,3 − 4,0 = 0,3 mm."
+      },
+      {
+        "type": "choice",
+        "q": "Si la banda se estrecha hasta quedar entre 3,2 y 3,8 mm, ¿qué se puede afirmar?",
+        "options": [
+          "La reducción supera el criterio si se reúnen los extremos de la banda.",
+          "Los datos ya no permiten conocer el sentido del cambio respecto de cero.",
+          "Hay reducción y toda la banda queda por debajo de la utilidad definida."
+        ],
+        "correct": 2,
+        "hint": "Los dos límites son positivos y se pueden comparar con 4 mm.",
+        "explanation": "La reducción se mantiene positiva, pero su máximo es menor que 4 mm."
+      }
+    ],
+    "icono": "📏",
+    "iconos": [
+      "🎯",
+      "📊",
+      "🔍"
+    ],
+    "diagram": {
+      "title": "Referencias para dos juicios",
+      "items": [
+        {
+          "label": "Cero",
+          "detail": "Define el sentido del cambio"
+        },
+        {
+          "label": "4 mm",
+          "detail": "Define la utilidad"
+        },
+        {
+          "label": "Banda",
+          "detail": "Compara ambos extremos"
+        }
+      ]
+    },
+    "fig": "indagacion11 18",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 50",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=50"
+      },
+      {
+        "name": "INACAL · Metrología",
+        "url": "https://www.inacal.gob.pe/metrologia"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 50
+  },
+  {
+    "id": "g11cti19",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Tendencias y conclusiones",
+    "title": "Reservar un dato para diferenciar dos modelos de atenuación",
+    "intro": "En un experimento simulado con una lámpara de baja potencia, un sensor registra 100 unidades sin lámina y 80 con una lámina translúcida. El equipo discute si cada lámina resta una cantidad igual o deja pasar la misma proporción de luz.",
+    "sections": [
+      {
+        "title": "Dos explicaciones compatibles con dos observaciones",
+        "text": "Con cero y una lámina, los dos modelos concuerdan. En el primero, se pierden 20 unidades con cada lámina. En el segundo, cada lámina deja pasar el 80 % de la intensidad que le llega. La diferencia aparece al predecir qué debe ocurrir al añadir una segunda capa."
+      },
+      {
+        "title": "Planear una comprobación con datos reservados",
+        "text": "Enuncia las dos predicciones antes de medir la segunda capa. Conserva distancia, iluminación de fondo y ajuste del sensor. Comprueba que el rango del instrumento distingue la separación entre predicciones. Después compara el dato reservado con ambos modelos y señala hasta dónde se probó la relación."
+      }
+    ],
+    "problem": "Tras medir dos láminas con el mismo ajuste, el equipo simulado registra 64 ± 1 unidades. ¿Qué modelo concuerda con esa observación? ¿Se puede extender a muchas láminas?",
+    "steps": [
+      "Calcula la predicción de pérdida fija. Después de dos capas quedarían 100 − 20 − 20 = 60 unidades.",
+      "Calcula la predicción proporcional. Con la segunda capa resultan 100 × 0,8 × 0,8 = 64 unidades.",
+      "Compara con 63 a 65 unidades. El valor de 64 queda dentro y el de 60 fuera. Limitamos la conclusión al montaje y hasta dos capas probadas."
+    ],
+    "answer": "La observación reservada concuerda con la transmisión proporcional en el rango probado. Para extenderla a más capas, se requiere un nuevo contraste.",
+    "research": "Diseña una prueba para tres láminas. Escribe lo que predeciría cada modelo y cómo comprobarías que el sensor aún opera en un rango en que puede distinguir ambas predicciones.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame dos modelos que coincidan en dos observaciones. Pídeme elegir una tercera condición que los distinga y conservarla para evaluar las predicciones. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué hace útil la medición con dos láminas?",
+      "options": [
+        "Las dos predicciones se ajustaron de nuevo con el dato para hacerlas coincidir.",
+        "Un modelo queda demostrado porque produce una cifra con menos decimales.",
+        "Los modelos predicen valores diferentes en esa condición y se pueden comparar con un dato nuevo."
+      ],
+      "correct": 2,
+      "hint": "Dos medidas iniciales permiten los dos modelos. Busca una predicción distinta.",
+      "explanation": "En la tercera condición, 60 y 64 unidades se pueden contrastar con la observación reservada."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si se mantiene la transmisión del 80 % por lámina, ¿cuántas unidades predice el modelo al poner una tercera lámina sobre las dos que dejan pasar 64?",
+        "answers": [
+          "51.2"
+        ],
+        "hint": "Multiplica las 64 unidades por 0,8.",
+        "explanation": "64 × 0,8 da 51,2 unidades."
+      },
+      {
+        "type": "choice",
+        "q": "Si la lectura reservada hubiera sido 62 ± 3 unidades, ¿qué conclusión correspondería?",
+        "options": [
+          "El modelo proporcional quedaría confirmado porque 64 es el número mayor.",
+          "El modelo de pérdida fija quedaría demostrado por estar debajo del valor central.",
+          "El intervalo sería compatible con las dos predicciones y faltaría una prueba más precisa."
+        ],
+        "correct": 2,
+        "hint": "Compara el intervalo de 59 a 65 con 60 y 64.",
+        "explanation": "Ambas predicciones quedan dentro de la banda observada. Esa medición no las distingue."
+      }
+    ],
+    "icono": "🔦",
+    "iconos": [
+      "📊",
+      "📄",
+      "🎯"
+    ],
+    "diagram": {
+      "title": "Cómo diferenciar los modelos",
+      "items": [
+        {
+          "label": "Primera capa",
+          "detail": "Ambos dan 80"
+        },
+        {
+          "label": "Pérdida fija",
+          "detail": "Dos capas dan 60"
+        },
+        {
+          "label": "Proporción fija",
+          "detail": "Dos capas dan 64"
+        }
+      ]
+    },
+    "fig": "indagacion11 19",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 50",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=50"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 17",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=17"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 50
+  },
+  {
+    "id": "g11cti20",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Tendencias y conclusiones",
+    "title": "Evaluar un criterio de detección con casos de referencia",
+    "intro": "En una inspección simulada de láminas reutilizables, una revisión visual marca si aparece una rajadura. Para evaluar su desempeño se dispone de casos con rajadura confirmada y casos sin ella. Hay interés en reconocer rajaduras y evitar avisos incorrectos.",
+    "sections": [
+      {
+        "title": "Dos porcentajes con denominadores diferentes",
+        "text": "La proporción de detecciones correctas se calcula entre las muestras que sí tienen la condición. La proporción de avisos incorrectos se calcula entre las que no la tienen. Juntar ambos recuentos en una sola proporción puede ocultar un criterio que funciona bien en uno de esos grupos y falla en el otro."
+      },
+      {
+        "title": "Cómo comparar ajustes de umbral",
+        "text": "Bajar el nivel de señal necesario para alertar puede aumentar el número de rajaduras detectadas. También puede aumentar las marcas sobre superficies sanas. Prueba ambos ajustes sobre los mismos casos codificados y usa un método de referencia para establecer el estado de cada lámina antes de evaluar la lectura."
+      }
+    ],
+    "problem": "En el ajuste A se detectan 32 de 40 láminas con rajadura y aparecen 4 avisos entre 20 láminas sin rajadura. En B se detectan 36 de 40 y hay 8 avisos entre 20 sin rajadura. Compara ambos resultados.",
+    "steps": [
+      "Para A, 32/40 equivale al 80 % de detecciones y 4/20 al 20 % de avisos en el grupo sin rajadura.",
+      "Para B, 36/40 equivale al 90 % de detecciones y 8/20 al 40 % de avisos en el grupo sin rajadura.",
+      "B detecta más casos con rajadura y aumenta los avisos en láminas sanas. La selección del umbral depende de para qué se inspeccionarán las láminas y de qué comprobación posterior existe."
+    ],
+    "answer": "El ajuste B aumentó la detección en 10 puntos porcentuales y los avisos incorrectos en 20. El informe debe mostrar las dos comparaciones.",
+    "research": "Diseña una cuadrícula de cuatro casillas con condición real y decisión visual. Completa los recuentos de A y B, incluyendo las rajaduras que pasaron sin aviso.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame dos métodos que mejoren un indicador y empeoren otro. Pídeme recuperar el denominador de cada porcentaje antes de argumentar qué método elegir para una prueba de clasificación. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué indicador se calcula dividiendo 8 entre 20 en el ajuste B?",
+      "options": [
+        "La proporción de avisos entre las láminas sin rajadura.",
+        "La proporción de rajaduras detectadas entre todas las láminas con rajadura.",
+        "La proporción de láminas sanas correctamente descartadas entre todas las inspeccionadas."
+      ],
+      "correct": 0,
+      "hint": "Primero identifica qué grupo corresponde a las veinte láminas.",
+      "explanation": "Las veinte no tenían rajadura. Ocho avisos en ese grupo representan un 40 % de avisos incorrectos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con B se detectaron 36 rajaduras de 40. ¿Cuántas láminas con rajadura quedaron sin aviso?",
+        "answers": [
+          "4"
+        ],
+        "hint": "Resta las detecciones de los casos positivos de referencia.",
+        "explanation": "40 − 36 da 4 láminas."
+      },
+      {
+        "type": "choice",
+        "q": "¿Por qué el estado de referencia se establece antes de evaluar los avisos?",
+        "options": [
+          "Asegura que todas las láminas tengan una marca de inspección positiva.",
+          "Permite juzgar la eficacia del método comparando con una evidencia independiente.",
+          "Sirve para ajustar, después de medir, el número de rajaduras al número de avisos."
+        ],
+        "correct": 1,
+        "hint": "La verificación del estado real cumple una función diferente de la señal del método.",
+        "explanation": "Un estado determinado de manera independiente permite reconocer aciertos y errores de clasificación."
+      }
+    ],
+    "icono": "🏷️",
+    "iconos": [
+      "🔍",
+      "📊",
+      "🧮"
+    ],
+    "diagram": {
+      "title": "Dos efectos de cambiar el umbral",
+      "items": [
+        {
+          "label": "Detecciones",
+          "detail": "80 % a 90 %"
+        },
+        {
+          "label": "Avisos incorrectos",
+          "detail": "20 % a 40 %"
+        },
+        {
+          "label": "Decisión",
+          "detail": "Considerar ambos errores"
+        }
+      ]
+    },
+    "fig": "indagacion11 20",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 50",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=50"
+      },
+      {
+        "name": "INEI · Glosario básico de términos estadísticos · pág. digital 32",
+        "url": "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib0900/Libro.pdf#page=32"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 50,
+    "table": {
+      "caption": "Inspección simulada con dos ajustes",
+      "headers": [
+        "Ajuste",
+        "Con rajadura, de 40",
+        "Avisos sin rajadura, de 20"
+      ],
+      "rows": [
+        [
+          "A",
+          "32",
+          "4"
+        ],
+        [
+          "B",
+          "36",
+          "8"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "g11cti21",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Comunicación y réplica",
+    "title": "Encontrar el detalle del procedimiento que permite una réplica",
+    "intro": "En una prueba simulada se compara cuánto tarda en asentarse una suspensión de partículas inertes en agua. Dos aulas usan recipientes parecidos y obtienen tiempos diferentes. El objetivo es reconstruir el procedimiento con suficiente detalle para examinar esa diferencia.",
+    "sections": [
+      {
+        "title": "Una réplica requiere condiciones explícitas",
+        "text": "La concentración de partículas, la altura del líquido y la manera de iniciar el reposo pueden cambiar el tiempo que tarda en aclarar la parte superior. Documenta volumen, altura y forma de agitar. Define «se aclare» mediante una marca de contraste, una altura y una regla para decidir qué lectura cuenta."
+      },
+      {
+        "title": "Usar la discrepancia para aprender",
+        "text": "Cuando los grupos tienen resultados distintos, compara los protocolos y las lecturas de control antes de atribuir el desacuerdo al fenómeno. Un nuevo ensayo compartido puede variar solo la condición que se sospecha. Si se dispone de una medida con margen, informa valores, alcance y detalles de ambas mediciones para cotejarlas."
+      }
+    ],
+    "problem": "Un aula registra 96 ± 3 s. La otra reporta 104 ± 3 s. La primera puso 5 cm de mezcla en el recipiente y la segunda 8 cm. ¿Qué revisión del informe y qué nuevo ensayo convienen?",
+    "steps": [
+      "Forma las bandas de medición. La primera va de 93 a 99 s y la segunda de 101 a 107 s. Los rangos no coinciden bajo sus supuestos.",
+      "Indica que cambiaron las alturas. El desacuerdo todavía no permite asignar la causa porque también puede haber diferencias en la mezcla o la lectura.",
+      "Prueba 5 y 8 cm con recipientes equivalentes, la misma preparación y la misma regla de contraste en ambos equipos. Publica el registro de volúmenes y tiempos."
+    ],
+    "answer": "Hay una discrepancia entre las series. La altura diferente es una hipótesis que se puede probar con un protocolo compartido.",
+    "research": "Elabora una ficha de transferencia para una mesa que no vio el montaje. Pide que reproduzca en un dibujo la altura, la ubicación de la marca, el momento inicial y el criterio final.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame dos resúmenes de una prueba que difieran en su procedimiento. Pídeme reconocer qué datos permiten cotejarlos y proponer un ensayo que cambie una sola condición. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Cuál detalle sirve mejor para estudiar si el procedimiento explica la discrepancia?",
+      "options": [
+        "La fecha de entrega de los informes y los títulos de los trabajos de aula.",
+        "El promedio entre los tiempos sin recuperar cómo se midió ninguno.",
+        "La altura de mezcla, la forma de agitar y el criterio de contraste usados en cada recipiente."
+      ],
+      "correct": 2,
+      "hint": "Busca condiciones que puedan cambiar el tiempo observado.",
+      "explanation": "Altura, agitación y lectura tienen una relación directa con la determinación del tiempo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos segundos separan el extremo superior de 99 s y el extremo inferior de 101 s?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Compara los extremos más próximos de las bandas.",
+        "explanation": "101 − 99 da una brecha de 2 s."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué evidencia fortalecería que la altura explica parte de la diferencia?",
+        "options": [
+          "Que un grupo reproduzca su resultado original sin documentar la altura usada.",
+          "Que las aulas acuerden un promedio común de sus dos series antes de repetir.",
+          "Que niveles de 5 y 8 cm produzcan tiempos distintos en réplicas con agitación y lectura comunes."
+        ],
+        "correct": 2,
+        "hint": "El ensayo debe cambiar la altura conservando las otras condiciones.",
+        "explanation": "Esa comparación aporta evidencia sobre la altura. Si las condiciones cambian juntas, la explicación queda abierta."
+      }
+    ],
+    "icono": "📋",
+    "iconos": [
+      "🧪",
+      "📏",
+      "🤝"
+    ],
+    "diagram": {
+      "title": "Información para una réplica",
+      "items": [
+        {
+          "label": "Preparación",
+          "detail": "Mezcla y altura"
+        },
+        {
+          "label": "Lectura",
+          "detail": "Contraste y tiempo"
+        },
+        {
+          "label": "Cotejo",
+          "detail": "Repetir el mismo protocolo"
+        }
+      ]
+    },
+    "fig": "indagacion11 21",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 50",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=50"
+      },
+      {
+        "name": "INACAL · Comparaciones y ensayos de aptitud",
+        "url": "https://www.inacal.gob.pe/metrologia/categoria/comparaciones-y-ensayos-de-aptitud"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 50
+  },
+  {
+    "id": "g11cti22",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Comunicación y réplica",
+    "title": "Mostrar qué pasa al conservar y al separar una lectura con falla",
+    "intro": "En un informe simulado de reducción de ruido de fondo bajo dos condiciones, una lectura quedó registrada después de un aviso del instrumento. La diferencia de esa réplica tiene signo contrario al resto. El informe debe permitir revisar el resultado con sus incidencias.",
+    "sections": [
+      {
+        "title": "Conservar el dato y la razón de su estado",
+        "text": "Un dato puede quedar marcado por una falla del instrumento, por ejemplo si se movió el sensor y quedó apuntando a otro lugar. Registra cuándo se advirtió la falla y qué regla del protocolo se incumplió. Un resultado extremo por sí solo no acredita falla. Conserva el dato bruto y la decisión que tomaste."
+      },
+      {
+        "title": "Análisis con dos alcances",
+        "text": "Un resumen de todos los registros muestra qué se obtuvo inicialmente. Otro resumen puede restringirse a mediciones que cumplieron el protocolo. Si ambos llevan a interpretaciones diferentes, indícalo y programa una repetición que reemplace la evidencia faltante. El objetivo del cotejo es hacer visible cuánto depende la conclusión de la selección."
+      }
+    ],
+    "problem": "Las diferencias simuladas fueron 3,0, 3,2, 2,8 y −5,0 unidades. En el cuarto caso se registró el desplazamiento del sensor antes de abrir la tabla. ¿Cómo presentarías la comparación?",
+    "steps": [
+      "Al sumar los cuatro registros y dividir entre cuatro obtienes (3,0 + 3,2 + 2,8 − 5,0)/4 = 1,0 unidad.",
+      "En los tres intentos con sensor en posición, la media es 9,0/3 = 3,0 unidades. Indica qué registro quedó separado y por qué.",
+      "Muestra el cambio entre resúmenes y repite el cuarto intento con sensor sujeto. La comprobación de posición se mantiene para cualquier resultado."
+    ],
+    "answer": "La media total fue 1,0 unidad y la de mediciones ajustadas al protocolo fue 3,0. La diferencia entre resúmenes hace necesario documentar y repetir el ensayo marcado.",
+    "research": "Representa en una tabla las cuatro lecturas con una columna para incidencias. Escribe un pie que permita interpretar ambos promedios sin ocultar por qué difieren.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame cinco registros y una incidencia documentada antes del análisis. Pídeme sostener qué dato conviene separar, cuál conservar con una marca y cómo mostrar que la conclusión depende de una decisión. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué justifica marcar la cuarta réplica de manera diferente?",
+      "options": [
+        "Hay una evidencia registrada de que el sensor cambió de posición y dejó de cumplir el protocolo.",
+        "Su signo es diferente y el equipo quiere comunicar un efecto uniforme.",
+        "Su valor altera la media esperada al comenzar la investigación."
+      ],
+      "correct": 0,
+      "hint": "Busca una causa observada en el procedimiento, independiente del valor que salió.",
+      "explanation": "El registro del movimiento del sensor proporciona un fundamento que se puede auditar."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿En cuántas unidades se distinguen 3,0 y 1,0, las medias de los dos resúmenes?",
+        "answers": [
+          "2"
+        ],
+        "hint": "Resta los dos resultados.",
+        "explanation": "3,0 − 1,0 da 2,0 unidades."
+      },
+      {
+        "type": "choice",
+        "q": "Si el sensor no registrara falla y el último dato siguiera siendo −5,0, ¿qué convendría?",
+        "options": [
+          "Quitar el dato por tener el signo contrario a los otros tres.",
+          "Conservar el resultado, revisar el montaje y buscar evidencia antes de decidir una separación.",
+          "Modificar el dato para reflejar la diferencia que espera el equipo."
+        ],
+        "correct": 1,
+        "hint": "El criterio de separación debe tener fundamento independiente de la preferencia por un resultado.",
+        "explanation": "Un extremo puede ser variación real. La revisión del protocolo permite investigar su origen."
+      }
+    ],
+    "icono": "🧾",
+    "iconos": [
+      "🔍",
+      "📊",
+      "⚖️"
+    ],
+    "diagram": {
+      "title": "Qué debe mostrarse en el informe",
+      "items": [
+        {
+          "label": "Serie completa",
+          "detail": "Media de 1,0"
+        },
+        {
+          "label": "Serie según protocolo",
+          "detail": "Media de 3,0"
+        },
+        {
+          "label": "Incidencia",
+          "detail": "Posición del sensor"
+        }
+      ]
+    },
+    "fig": "indagacion11 22",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 50",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=50"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 49",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=49"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 50
+  },
+  {
+    "id": "g11cti23",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Comunicación y réplica",
+    "title": "Sustentar una conclusión con un control y su margen",
+    "intro": "Un informe simulado estudia cuánto rebota una pelota blanda desde la misma altura sobre dos superficies. El grupo quiere sostener qué efecto observó y qué aspectos del montaje permiten atribuirlo a la superficie en esas condiciones.",
+    "sections": [
+      {
+        "title": "Vincular el mecanismo con el registro",
+        "text": "Una superficie flexible puede deformarse al recibir la pelota y disipar parte de la energía del impacto. Medir la altura del primer rebote permite comparar las dos condiciones. Para esa interpretación, usa la misma pelota, altura y forma de soltarla. La superficie firme de referencia permite contrastar el cambio."
+      },
+      {
+        "title": "Qué debe recorrer la conclusión",
+        "text": "El informe identifica pregunta, hipótesis, procedimiento, controles, datos y alcance. Expresa el resultado junto a su margen y explica qué cambio se atribuye a las condiciones probadas. Incluye si hubo incidencias y conserva los datos de cada rebote para que otra mesa pueda revisar la interpretación."
+      }
+    ],
+    "problem": "Se soltó una pelota blanda desde 60 cm. En la referencia firme, el rebote medio fue 42 ± 1 cm. En espuma fue 31 ± 1 cm. ¿Qué conclusión y qué límite incluirías?",
+    "steps": [
+      "Calcula la diferencia de rebote. Con cifras centrales es 42 − 31 = 11 cm.",
+      "Para un margen conservador suma 1 + 1 cm. La diferencia queda entre 9 y 13 cm, en el mismo sentido del contraste.",
+      "Vincula el resultado con la hipótesis de disipación bajo ese montaje. Limita la conclusión a la pelota, altura y superficies probadas y evita extrapolar a toda espuma."
+    ],
+    "answer": "En el montaje simulado, el primer rebote sobre espuma fue entre 9 y 13 cm menor bajo los márgenes indicados. La comparación respalda la predicción para ese caso.",
+    "research": "Resume el resultado como informe de una página y como exposición de treinta segundos. Conserva en ambas el objeto, las condiciones, la diferencia y una comprobación para otra mesa.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame dos series de rebotes y una hipótesis previa. Pídeme defender una conclusión con un control, una estimación con margen y la información que otra mesa necesita para replicarla. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué frase de cierre conserva una condición importante del estudio?",
+      "options": [
+        "Toda pelota rebotará menos sobre cualquier espuma a cualquier altura de caída.",
+        "Con la misma pelota y caída de 60 cm, el rebote fue menor sobre espuma dentro de los márgenes estudiados.",
+        "La espuma disipó exactamente 11 cm de energía en todas las repeticiones."
+      ],
+      "correct": 1,
+      "hint": "La altura de rebote es la medida. Distingue qué alcance se puede sostener con el montaje.",
+      "explanation": "La conclusión nombra la condición inicial, el resultado y el margen del caso. Los centímetros miden distancia, no energía."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuál es el límite inferior de la diferencia de rebote en centímetros?",
+        "answers": [
+          "9"
+        ],
+        "hint": "Usa la menor altura compatible de la referencia y la mayor de la espuma.",
+        "explanation": "41 − 32 da 9 cm."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué material ayudaría a otra mesa a comprobar el procedimiento?",
+        "options": [
+          "La tabla de cada rebote, el dibujo del montaje y la regla usada para reconocer altura máxima.",
+          "Solo una foto de la pelota al final de la sesión y el promedio ya calculado.",
+          "Un título con el tipo de espuma y la conclusión general del equipo."
+        ],
+        "correct": 0,
+        "hint": "Para reproducir la prueba se debe recuperar cómo se soltó y cómo se midió.",
+        "explanation": "Las condiciones detalladas y los datos por rebote permiten repetir y revisar el resultado."
+      }
+    ],
+    "icono": "🏀",
+    "iconos": [
+      "📏",
+      "📋",
+      "🎙️"
+    ],
+    "diagram": {
+      "title": "Con qué se sustenta la conclusión",
+      "items": [
+        {
+          "label": "Control",
+          "detail": "Misma pelota y altura"
+        },
+        {
+          "label": "Contraste",
+          "detail": "Rebote sobre dos superficies"
+        },
+        {
+          "label": "Alcance",
+          "detail": "Diferencia de 9 a 13 cm"
+        }
+      ]
+    },
+    "fig": "indagacion11 23",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 50",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=50"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 49",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=49"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 50
+  },
+  {
+    "id": "g11cti24",
+    "grade": 11,
+    "subject": "Ciencia y Tecnología",
+    "competency": "Indaga mediante métodos científicos para construir sus conocimientos",
+    "unit": "Comunicación y réplica",
+    "title": "Abrir una nueva indagación cuando cambiaron dos condiciones",
+    "intro": "En un taller simulado se comparan placas de arcilla húmeda sobre dos soportes. Las que reposan sobre rejilla se curvan menos, pero también se colocaron lejos de una corriente de aire. El resultado orienta una nueva pregunta sobre el secado.",
+    "sections": [
+      {
+        "title": "Una conclusión que reconoce una alternativa",
+        "text": "Si el soporte y el movimiento del aire cambian juntos, la diferencia se puede asociar al montaje completo. Las placas pueden deformarse si pierden agua de manera desigual. Una rejilla afecta el contacto y la ventilación de una cara. También importa la circulación de aire alrededor de la pieza."
+      },
+      {
+        "title": "Diseñar una nueva observación contrastable",
+        "text": "Cruza dos soportes, liso y rejilla, con dos condiciones de aire, sin corriente y con ventilación suave. Mantén dimensiones, humedad inicial y tiempo de secado, con réplicas de la misma preparación. Define la curvatura como la máxima separación entre la placa que reposó y una regla recta, medida tras el mismo plazo."
+      }
+    ],
+    "problem": "El primer ensayo dio 3 mm de separación sobre rejilla sin corriente y 9 mm sobre soporte liso con corriente. ¿Qué comparación añadirías si solo pudieras probar primero una tercera condición?",
+    "steps": [
+      "Conserva la evidencia disponible. La diferencia de 6 mm corresponde a un cambio conjunto de soporte y aire.",
+      "Agrega rejilla con corriente o soporte liso sin corriente. Cada opción permite comparar una pareja que mantiene uno de los factores y cambia el otro.",
+      "Planifica una cuarta condición y réplicas para distinguir los dos efectos en distintos niveles. Mantén el tiempo de observación y el criterio de medida."
+    ],
+    "answer": "La tercera condición puede separar una diferencia dentro de un montaje comparable. Las cuatro combinaciones permitirán estudiar si coinciden los efectos en ambos niveles.",
+    "research": "Dibuja una cuadrícula de dos por dos para las placas. Pinta las celdas que ya aportaron registros y señala qué pregunta responde el contraste entre cada par que comparte fila o columna.",
+    "prompt": "Practico indagación de Ciencia y Tecnología en 5.º de secundaria del Perú. Dame un resultado en que cambien dos condiciones a la vez. Pídeme escribir una conclusión que identifique esa limitación y desarrollar el ensayo que responde la pregunta siguiente. Haz una pregunta por turno y pide que justifique mi decisión con el caso.",
+    "quiz": {
+      "q": "¿Qué comparación nueva permite investigar el efecto del soporte con aire sin corriente?",
+      "options": [
+        "Rejilla sin corriente frente a soporte liso con corriente.",
+        "Rejilla sin corriente frente a soporte liso sin corriente.",
+        "Rejilla con corriente frente a rejilla sin corriente."
+      ],
+      "correct": 1,
+      "hint": "Fija el aire al comparar dos niveles de soporte.",
+      "explanation": "La primera pareja conserva el estado del aire y cambia solo el soporte."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos milímetros separan las mediciones iniciales de 3 y 9 mm?",
+        "answers": [
+          "6"
+        ],
+        "hint": "Resta la menor de la mayor. Las dos condiciones cambiaron.",
+        "explanation": "9 − 3 equivale a 6 mm de diferencia de curvatura."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué dato ayudaría a examinar si la pérdida de agua es desigual entre caras cuando empieza la deformación?",
+        "options": [
+          "El número total de placas aceptado por el equipo antes de preparar la arcilla.",
+          "Mediciones de humedad en las dos caras y de la curvatura de cada placa a tiempos iguales.",
+          "Una foto final sin escala que muestre las cuatro mesas de preparación."
+        ],
+        "correct": 1,
+        "hint": "Hace falta distinguir cómo cambia la humedad en las dos caras durante el mismo periodo del estudio.",
+        "explanation": "Las mediciones separadas por cara permiten contrastar el patrón de secado de ambas superficies y relacionarlo con la curvatura."
+      }
+    ],
+    "icono": "🧱",
+    "iconos": [
+      "💧",
+      "💨",
+      "📐"
+    ],
+    "diagram": {
+      "title": "De un ensayo a la siguiente pregunta",
+      "items": [
+        {
+          "label": "Rejilla sin corriente",
+          "detail": "3 mm observados"
+        },
+        {
+          "label": "Liso con corriente",
+          "detail": "9 mm observados"
+        },
+        {
+          "label": "Siguiente prueba",
+          "detail": "Cambiar una condición"
+        }
+      ]
+    },
+    "fig": "indagacion11 24",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "MINEDU · Currículo Nacional · Indaga · pág. digital 122",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Feria Escolar de Ciencia y Tecnología Eureka 2026",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/8264053-bases-eureka-2026"
+      },
+      {
+        "name": "MINEDU · Portal del Currículo Nacional (actualizado en 2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/106784-curriculo-nacional-de-la-educacion-basica"
+      },
+      {
+        "name": "MINEDU · Indagación científica en 5.º de secundaria · pág. digital 183",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=183"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 50",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=50"
+      },
+      {
+        "name": "MINEDU · Bases Eureka 2026 · pág. digital 16",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10152563/8264053-bases-y-cronograma.pdf?v=1781299863#page=16"
+      }
+    ],
+    "document": "pub_gob8264053",
+    "docPage": 50
+  }
+]

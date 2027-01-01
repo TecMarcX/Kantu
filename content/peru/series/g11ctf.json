@@ -1,0 +1,2529 @@
+[
+ {
+  "id": "g11ctf01",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Fuerza, equilibrio y máquinas simples",
+  "title": "El carrito se mueve aunque la fuerza total sea cero",
+  "intro": "Un carrito de feria puede recorrer varios metros con rapidez constante. Para entender lo que ocurre, separa la velocidad observada del cambio de velocidad que causarían las fuerzas.",
+  "sections": [
+   {
+    "title": "Fuerzas sobre el mismo objeto",
+    "text": "El empuje y el rozamiento actúan sobre el carrito y apuntan en sentidos opuestos. Sus componentes horizontales se suman con signo. En la vertical, la mesa sostiene el peso."
+   },
+   {
+    "title": "Qué informa una resultante nula",
+    "text": "La primera ley de Newton relaciona fuerza total nula con velocidad constante en un marco de referencia inercial. Un cuerpo puede conservar tanto el reposo como un movimiento rectilíneo uniforme."
+   }
+  ],
+  "problem": "En una simulación de un almacén en Paita, un carrito avanza hacia la derecha a 1,2 m/s. El empuje horizontal y el rozamiento tienen magnitud 18 N. ¿Qué distancia recorre en 5 s y qué sucede si cesa el empuje mientras aún se mueve?",
+  "steps": [
+   "Toma la derecha como positiva. Suma 18 N y −18 N para hallar la fuerza horizontal.",
+   "Con aceleración cero, multiplica la rapidez inicial por los 5 s.",
+   "Si cesa el empuje y sigue actuando rozamiento, la resultante apunta a la izquierda. La rapidez disminuye mientras el carrito continúa hacia la derecha."
+  ],
+  "answer": "Recorre 6 m en 5 s. Tras retirar el empuje, su velocidad cambia por la fuerza de rozamiento.",
+  "quiz": {
+   "q": "Un bloque se desplaza al este a rapidez constante sobre una guía recta. ¿Qué afirma ese dato sobre las fuerzas que recibe?",
+   "options": [
+    "Su suma vectorial es cero.",
+    "El peso deja de actuar al comenzar el avance.",
+    "La fuerza de avance supera a la resistencia."
+   ],
+   "correct": 0,
+   "explanation": "Velocidad constante implica aceleración cero. Varias fuerzas pueden seguir actuando.",
+   "type": "choice",
+   "hint": "La aceleración depende del cambio de la velocidad completa."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una resistencia de 14 N apunta al sur. ¿Qué fuerza hacia el norte la equilibra? Escribe la magnitud en newtons.",
+    "answers": [
+     "14"
+    ],
+    "explanation": "Las componentes deben sumar cero, así que la magnitud hacia el norte también es 14 N.",
+    "hint": "Compara las dos componentes sobre el mismo eje."
+   },
+   {
+    "q": "Una plataforma lleva rapidez constante y gira en una curva. ¿Está en equilibrio traslacional?",
+    "options": [
+     "Sí, porque el valor de la rapidez permanece fijo.",
+     "No, porque cambia la dirección de su velocidad.",
+     "Sí, porque el cambio de dirección es perpendicular al peso."
+    ],
+    "correct": 1,
+    "explanation": "Al cambiar la dirección, hay aceleración y resulta una fuerza no nula.",
+    "type": "choice",
+    "hint": "La velocidad incluye dirección y sentido."
+   }
+  ],
+  "research": "Marca cinco posiciones a intervalos iguales sobre una recta y sobre una curva. Construye un argumento sobre la velocidad y la fuerza total para cada registro.",
+  "diagram": {
+   "title": "Movimiento sin aceleración",
+   "items": [
+    {
+     "label": "Carrito",
+     "detail": "Se desplaza a 1,2 m/s."
+    },
+    {
+     "label": "Empuje",
+     "detail": "+18 N mientras se sostiene."
+    },
+    {
+     "label": "Rozamiento",
+     "detail": "−18 N hacia la izquierda."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Primera ley de Newton",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58296/index.cnxml"
+   }
+  ],
+  "prompt": "Dame una bitácora de una plataforma en dos tramos. Pídeme distinguir dónde la rapidez se mantiene y dónde la velocidad se mantiene.",
+  "iconos": [
+   "🛒",
+   "➡️",
+   "⬅️"
+  ]
+ },
+ {
+  "id": "g11ctf02",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Fuerza, equilibrio y máquinas simples",
+  "title": "La resultante se calcula antes de dividir entre la masa",
+  "intro": "Que una plataforma avance hacia un lado revela su velocidad en ese instante. La resultante indica hacia dónde empieza a cambiar esa velocidad y cuánto cambia por unidad de tiempo.",
+  "sections": [
+   {
+    "title": "Un eje con sentido elegido",
+    "text": "En una pista horizontal, escribe con signo cada fuerza paralela a la pista. Las fuerzas perpendiculares que se equilibran se tratan por separado."
+   },
+   {
+    "title": "La masa regula la respuesta",
+    "text": "Una misma fuerza total produce menor aceleración cuando la masa es mayor. Para usar F = ma en cada eje, trabaja en newtons, kilogramos y segundos."
+   }
+  ],
+  "problem": "Una plataforma virtual de 4 kg recibe 10 N hacia la derecha y 2 N hacia la izquierda. En el instante inicial se mueve hacia la izquierda a 3 m/s. Halla su velocidad 1 s después si ambas fuerzas permanecen constantes.",
+  "steps": [
+   "Suma las componentes con signo para obtener +8 N.",
+   "Divide 8 N entre 4 kg. La aceleración es +2 m/s².",
+   "Suma el cambio de +2 m/s a la velocidad inicial de −3 m/s. Interpreta el signo final."
+  ],
+  "answer": "La velocidad final es −1 m/s. Todavía va a la izquierda, con menor rapidez.",
+  "quiz": {
+   "q": "Dos carros reciben 12 N de fuerza resultante. El A tiene 3 kg y el B 6 kg. ¿Cómo se comparan sus aceleraciones?",
+   "options": [
+    "La del B es el doble de la del A.",
+    "Son iguales porque la resultante coincide.",
+    "La del A es el doble de la del B."
+   ],
+   "correct": 2,
+   "explanation": "Las aceleraciones son 4 m/s² y 2 m/s² respectivamente.",
+   "type": "choice",
+   "hint": "Aplica la segunda ley a cada masa."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un cuerpo de 5 kg recibe una resultante de 15 N. ¿Cuál es la magnitud de su aceleración, en m/s²?",
+    "answers": [
+     "3"
+    ],
+    "explanation": "15 ÷ 5 = 3 m/s².",
+    "hint": "Despeja a en F = ma."
+   },
+   {
+    "q": "Un trineo virtual tiene velocidad hacia el este y aceleración hacia el oeste sobre una línea recta. ¿Qué le sucede al comienzo?",
+    "options": [
+     "Reduce su rapidez mientras aún se mueve al este.",
+     "Mantiene la rapidez y gira hacia el sur.",
+     "Pasa de inmediato a moverse hacia el oeste."
+    ],
+    "correct": 0,
+    "explanation": "La aceleración va restando velocidad hacia el este. Hace falta tiempo para que llegue a cero y luego invierta el sentido.",
+    "type": "choice",
+    "hint": "Separa el cambio de velocidad de la velocidad que ya tenía."
+   }
+  ],
+  "research": "Dibuja una secuencia para un portaobjetos de laboratorio virtual al que se aplica la misma fuerza mientras viaja primero a favor y luego en contra de ella.",
+  "diagram": {
+   "title": "Signos en la pista",
+   "items": [
+    {
+     "label": "Velocidad inicial",
+     "detail": "−3 m/s."
+    },
+    {
+     "label": "Aceleración",
+     "detail": "+2 m/s²."
+    },
+    {
+     "label": "Velocidad al segundo",
+     "detail": "−1 m/s."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Fuerza neta, masa y aceleración",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58297/index.cnxml"
+   }
+  ],
+  "prompt": "Propón una aceleración a partir de fuerzas con signos opuestos. Déjame predecir dónde termina la plataforma tras dos intervalos iguales.",
+  "iconos": [
+   "⬅️",
+   "➡️",
+   "🧭"
+  ]
+ },
+ {
+  "id": "g11ctf03",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Fuerza, equilibrio y máquinas simples",
+  "title": "Dos apoyos que sostienen una viga con cargas distintas",
+  "intro": "Una viga de exposición puede quedar nivelada aunque un apoyo soporte mayor fuerza. La posición de cada carga determina cuánto contribuye a hacerla girar.",
+  "sections": [
+   {
+    "title": "Momento de una fuerza",
+    "text": "El momento respecto de un punto se obtiene al multiplicar la fuerza por la distancia perpendicular entre el punto y su línea de acción. Los giros horario y antihorario tienen signos opuestos."
+   },
+   {
+    "title": "Dos condiciones juntas",
+    "text": "La suma de fuerzas determina la traslación. En equilibrio estático también debe ser cero la suma de momentos. Elegir el punto de giro en un apoyo permite dejar su propia reacción fuera de esa segunda suma."
+   }
+  ],
+  "problem": "Una repisa ideal de 2,4 m descansa en un apoyo en cada extremo. En la maqueta digital le colocan cargas de 60 N a 0,6 m y 100 N a 1,8 m del extremo izquierdo. Desprecia el peso de la repisa y calcula las dos reacciones.",
+  "steps": [
+   "Toma momentos respecto al apoyo izquierdo. Las cargas aportan 36 y 180 N·m en el mismo sentido.",
+   "La reacción derecha compensa con brazo de 2,4 m. Resuelve 2,4 R = 216 para obtener 90 N.",
+   "Suma las fuerzas verticales. El apoyo izquierdo aporta 160 − 90 = 70 N."
+  ],
+  "answer": "El apoyo derecho ejerce 90 N y el izquierdo 70 N. Sus fuerzas suman 160 N y los momentos se compensan.",
+  "quiz": {
+   "q": "Una tabla ideal tiene apoyos separados 2 m. Una carga de 120 N está a 0,5 m del extremo izquierdo y otra de 60 N a 1,5 m. ¿Cuánto reacciona el apoyo derecho?",
+   "options": [
+    "90 N.",
+    "75 N.",
+    "105 N."
+   ],
+   "correct": 1,
+   "explanation": "La suma de momentos de las cargas es 120 × 0,5 + 60 × 1,5 = 150 N·m. Divídela entre los 2 m del brazo.",
+   "type": "choice",
+   "hint": "Toma momentos respecto al apoyo izquierdo."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una fuerza de 40 N se aplica perpendicularmente a 0,5 m del eje. ¿Cuál es la magnitud del momento en N·m?",
+    "answers": [
+     "20"
+    ],
+    "explanation": "40 × 0,5 = 20 N·m.",
+    "hint": "El brazo perpendicular ya está expresado en metros."
+   },
+   {
+    "q": "Acercas una carga al apoyo derecho de una repisa ideal, sin cambiar su peso. ¿Qué ocurre con la reacción derecha?",
+    "options": [
+     "Disminuye porque se reduce el brazo respecto del apoyo derecho.",
+     "Permanece fija porque el peso total es el mismo.",
+     "Aumenta porque crece el momento de la carga respecto del apoyo izquierdo."
+    ],
+    "correct": 2,
+    "explanation": "Con el brazo del apoyo derecho fijo, un mayor momento de la carga exige mayor reacción derecha.",
+    "type": "choice",
+    "hint": "Evalúa los momentos sobre el apoyo contrario."
+   }
+  ],
+  "research": "Traza una repisa de papel a escala. Elige dos posiciones diferentes para la misma carga y predice cómo se reparten las reacciones en cada caso.",
+  "diagram": {
+   "title": "Equilibrio de momentos",
+   "items": [
+    {
+     "label": "Distancia",
+     "detail": "Mide desde el apoyo izquierdo."
+    },
+    {
+     "label": "Cargas",
+     "detail": "Producen un giro horario."
+    },
+    {
+     "label": "Reacción derecha",
+     "detail": "Equilibra 216 N·m."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Condiciones de equilibrio estático",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58340/index.cnxml"
+   }
+  ],
+  "prompt": "Simula una repisa con tres marcadores de carga. Pídeme despejar una reacción y demostrar que también se cumple el equilibrio de fuerzas.",
+  "iconos": [
+   "📏",
+   "⬇️",
+   "⬆️"
+  ],
+  "fig": "fisica11 viga"
+ },
+ {
+  "id": "g11ctf04",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Fuerza, equilibrio y máquinas simples",
+  "title": "El trabajo de una rampa incluye la energía que se disipa",
+  "intro": "Una rampa reduce la fuerza requerida para subir una carga al aumentar el recorrido. Cuando hay rozamiento, parte del trabajo aplicado se transfiere al entorno como energía térmica.",
+  "sections": [
+   {
+    "title": "Trabajo a lo largo del recorrido",
+    "text": "Si una fuerza constante actúa paralela al desplazamiento, su trabajo es el producto de la fuerza por la distancia. El aumento de energía potencial gravitatoria es el peso por la altura ganada."
+   },
+   {
+    "title": "Qué se conserva en la comparación",
+    "text": "Al comparar rampas que levantan la misma carga hasta una altura fija, el aumento de energía potencial coincide. El rozamiento y el recorrido cambian el trabajo aplicado y, con él, el rendimiento."
+   }
+  ],
+  "problem": "En un almacén simulado se sube una carga de peso 240 N por una rampa de 3 m hasta 0,75 m de altura. Se mide una fuerza paralela de 72 N a rapidez constante. ¿Qué trabajo se aplica, qué energía se disipa y cuál es la eficiencia?",
+  "steps": [
+   "Multiplica 72 N por 3 m para hallar 216 J de trabajo aplicado.",
+   "Calcula 240 N × 0,75 m = 180 J de aumento de energía potencial. Como la rapidez no cambia, tampoco cambia la energía cinética.",
+   "Resta 180 J a 216 J para hallar la energía disipada. Divide 180 entre 216 para estimar la eficiencia."
+  ],
+  "answer": "Se aplican 216 J, se disipan 36 J y la eficiencia es aproximadamente 83,3 %.",
+  "quiz": {
+   "q": "Dos rampas ideales llegan a la misma altura. Una tiene el doble del recorrido de la otra. Se eleva la misma carga a rapidez constante. ¿Qué trabajo aplicado requiere cada una?",
+   "options": [
+    "La rampa corta requiere la mitad del trabajo por su menor recorrido.",
+    "El mismo trabajo, porque el aumento de energía potencial es igual.",
+    "La rampa larga requiere la mitad del trabajo por su menor fuerza."
+   ],
+   "correct": 1,
+   "explanation": "La rampa larga intercambia fuerza por recorrido. Ambas suministran el mismo aumento de energía potencial.",
+   "type": "choice",
+   "hint": "En un modelo ideal se compensan fuerza y recorrido."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una carga de 180 N termina 0,6 m más arriba. ¿Cuál es el aumento de energía potencial en joules?",
+    "answers": [
+     "108"
+    ],
+    "explanation": "180 × 0,6 = 108 J.",
+    "hint": "Usa la altura ganada y el peso."
+   },
+   {
+    "q": "Un ascenso empieza y termina a la misma rapidez. Se aplican 250 J y la carga gana 200 J de energía potencial. ¿Qué explica la diferencia?",
+    "options": [
+     "La fuerza aplicada tuvo que ser 50 N.",
+     "La energía cinética aumenta en 50 J.",
+     "Se transfieren 50 J a otras formas de energía, por ejemplo al entorno por rozamiento."
+    ],
+    "correct": 2,
+    "explanation": "No cambia la energía cinética. Los 50 J restantes deben aparecer como otra transferencia energética.",
+    "type": "choice",
+    "hint": "Piensa en energía y evita cambiar la unidad de J a N."
+   }
+  ],
+  "research": "Compara dos propuestas de rampa en un plano del patio. Estima la fuerza ideal y plantea cómo medirías una diferencia real de rendimiento sin levantar una carga pesada.",
+  "diagram": {
+   "title": "Balance de la rampa",
+   "items": [
+    {
+     "label": "Trayecto",
+     "detail": "216 J ingresan por el empuje."
+    },
+    {
+     "label": "Altura",
+     "detail": "180 J quedan como energía potencial."
+    },
+    {
+     "label": "Rozamiento",
+     "detail": "36 J pasan a otras formas de energía."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Relación entre el trabajo neto y la energía cinética",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58309/index.cnxml"
+   }
+  ],
+  "prompt": "Dame dos rampas con alturas, recorridos y fuerzas medidas. Pídeme justificar cuál tiene mayor eficiencia aunque requiera mayor fuerza.",
+  "iconos": [
+   "📏",
+   "⬆️",
+   "🌡️"
+  ]
+ },
+ {
+  "id": "g11ctf05",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Fuerza, equilibrio y máquinas simples",
+  "title": "Una polea intercambia fuerza por distancia y tiempo",
+  "intro": "Un sistema de poleas puede repartir el peso entre tramos de una cuerda. La fuerza necesaria disminuye a cambio de recoger más cuerda y el tiempo de la maniobra determina la potencia.",
+  "sections": [
+   {
+    "title": "El modelo ideal de dos tramos",
+    "text": "Al elevar una carga despacio mediante una polea móvil con dos tramos de apoyo, cada tramo aporta la mitad del peso si el sistema es ideal. Para subir la carga una distancia, se recogen dos veces esa distancia de cuerda."
+   },
+   {
+    "title": "Potencia útil y potencia suministrada",
+    "text": "Divide el trabajo entre el tiempo para hallar la potencia media. El trabajo útil es el aumento de energía potencial y el trabajo suministrado se calcula con la fuerza aplicada sobre la cuerda."
+   }
+  ],
+  "problem": "Una animación eleva 0,4 m una carga de 80 N que cuelga de una polea móvil idealizada. Al medir el modelo con rozamiento, la fuerza que recoge cuerda es 44 N. La maniobra dura 4 s. Calcula la potencia útil y la suministrada.",
+  "steps": [
+   "Calcula el recorrido de la cuerda. Dos tramos se acortan 0,4 m cada uno, así que se recogen 0,8 m.",
+   "Halla el trabajo útil. 80 N × 0,4 m = 32 J. El trabajo suministrado es 44 N × 0,8 m = 35,2 J.",
+   "Divide cada trabajo entre los 4 s. Compara las dos potencias en watts."
+  ],
+  "answer": "La potencia útil es 8 W y se suministran 8,8 W. La diferencia corresponde a pérdidas durante la maniobra.",
+  "quiz": {
+   "q": "Una polea ideal sostiene una carga de 60 N con dos tramos. ¿Qué longitud de cuerda se recoge para elevarla 0,5 m?",
+   "options": [
+    "0,5 m.",
+    "0,25 m.",
+    "1 m."
+   ],
+   "correct": 2,
+   "explanation": "Los dos tramos se acortan 0,5 m cada uno, así que la cuerda recogida suma 1 m.",
+   "type": "choice",
+   "hint": "Cada tramo que sostiene la carga se acorta al elevarla."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un modelo realiza 24 J de trabajo útil en 3 s. ¿Qué potencia útil media tiene en watts?",
+    "answers": [
+     "8"
+    ],
+    "explanation": "24 ÷ 3 = 8 W.",
+    "hint": "Un watt equivale a un joule por segundo."
+   },
+   {
+    "q": "Dos equipos completan el mismo ascenso con igual trabajo útil. El B demora el doble. ¿Cómo resulta su potencia útil media?",
+    "options": [
+     "Es el doble de la del A.",
+     "Es la mitad de la del A.",
+     "Es la misma que la del A."
+    ],
+    "correct": 1,
+    "explanation": "Con trabajo fijo, duplicar el tiempo reduce a la mitad la potencia media.",
+    "type": "choice",
+    "hint": "El trabajo útil se reparte entre más segundos en B."
+   }
+  ],
+  "research": "Dibuja dos montajes virtuales, uno con un tramo portante y otro con dos. Registra fuerza ideal y cuerda recogida para una misma elevación.",
+  "diagram": {
+   "title": "Mediciones de la polea",
+   "items": [
+    {
+     "label": "Cuerda recogida",
+     "detail": "0,8 m para subir 0,4 m."
+    },
+    {
+     "label": "Trabajo útil",
+     "detail": "32 J en la carga elevada."
+    },
+    {
+     "label": "Tiempo",
+     "detail": "4 s para todo el ascenso."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Condiciones de equilibrio estático",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58340/index.cnxml"
+   },
+   {
+    "name": "OpenStax · Trabajo por unidad de tiempo",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58310/index.cnxml"
+   }
+  ],
+  "prompt": "Plantea tres maniobras virtuales con diferentes tiempos y pérdidas. Pídeme comparar potencia suministrada, potencia útil y trabajo total por separado.",
+  "iconos": [
+   "📏",
+   "⬆️",
+   "⏱️"
+  ]
+ },
+ {
+  "id": "g11ctf06",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Movimientos simultáneos y oscilaciones",
+  "title": "Una caída conserva el avance horizontal en el modelo",
+  "intro": "En una animación una bolita sale de una mesa horizontal. Su posición en cada cuadro combina un avance horizontal uniforme y una caída acelerada, si se desprecia la resistencia del aire.",
+  "sections": [
+   {
+    "title": "Un reloj para ambos ejes",
+    "text": "Las ecuaciones de los dos ejes comparten el mismo tiempo. En horizontal, con fuerza total nula, la velocidad permanece constante. En vertical actúa la gravedad."
+   },
+   {
+    "title": "Qué determina la duración",
+    "text": "Si el borde está a una altura h y la velocidad vertical inicial es cero, se cumple h = gt²/2. Una mayor velocidad horizontal aumenta el alcance con el mismo tiempo de caída."
+   }
+  ],
+  "problem": "Una esfera virtual sale del borde de una mesa de 1,25 m de altura con rapidez horizontal de 2,4 m/s. Usa g = 10 m/s² y desprecia el aire. ¿Cuándo llega al piso y a qué distancia del borde?",
+  "steps": [
+   "En vertical, sustituye la altura en 1,25 = 5t². Despeja t² = 0,25 s².",
+   "Toma la raíz positiva para hallar 0,5 s de caída.",
+   "En horizontal se mantiene 2,4 m/s. Multiplica por 0,5 s para obtener la distancia."
+  ],
+  "answer": "Llega al piso en 0,5 s y avanza 1,2 m desde la vertical del borde.",
+  "quiz": {
+   "q": "Dos esferas salen horizontalmente de la misma mesa al mismo tiempo. Una tiene el doble de velocidad horizontal. ¿Qué predice el modelo sin aire?",
+   "options": [
+    "La más rápida demora el doble porque su trayectoria es más larga.",
+    "Caen al mismo tiempo y la más rápida recorre el doble en horizontal.",
+    "La más rápida tarda la mitad y llega al mismo punto."
+   ],
+   "correct": 1,
+   "explanation": "La ecuación vertical fija un mismo tiempo. Con ese tiempo, el desplazamiento horizontal es proporcional a la velocidad horizontal.",
+   "type": "choice",
+   "hint": "Las condiciones iniciales verticales son iguales."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En un modelo, una bolita viaja horizontalmente a 3 m/s durante 0,4 s. ¿Cuántos metros avanza en ese eje?",
+    "answers": [
+     "1,2"
+    ],
+    "explanation": "3 × 0,4 = 1,2 m.",
+    "hint": "Multiplica la componente horizontal de la velocidad por el tiempo."
+   },
+   {
+    "q": "En una secuencia de fotos separadas por tiempos iguales, ¿qué patrón esperarías en el modelo sin aire?",
+    "options": [
+     "Pasos horizontales menores y caídas verticales iguales.",
+     "Pasos iguales en horizontal y en vertical.",
+     "Pasos horizontales iguales y caídas verticales cada vez mayores."
+    ],
+    "correct": 2,
+    "explanation": "Cada intervalo horizontal suma lo mismo. En la caída la gravedad aumenta la rapidez vertical.",
+    "type": "choice",
+    "hint": "En un eje la velocidad es constante y en el otro aumenta su magnitud."
+   }
+  ],
+  "research": "Traza cuatro posiciones a intervalos iguales para una caída dibujada. Haz una tabla para cada eje e identifica qué diferencias se mantienen y cuáles crecen.",
+  "diagram": {
+   "title": "Dos componentes, un tiempo",
+   "items": [
+    {
+     "label": "Horizontal",
+     "detail": "v constante de 2,4 m/s."
+    },
+    {
+     "label": "Vertical",
+     "detail": "h = 5t² con g = 10 m/s²."
+    },
+    {
+     "label": "Encuentro con el piso",
+     "detail": "t = 0,5 s."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Componentes del movimiento bajo gravedad",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58291/index.cnxml"
+   }
+  ],
+  "prompt": "Prepara dos recorridos digitales desde bordes de distintas alturas. Pídeme variar una sola condición y separar el tiempo de caída del alcance.",
+  "iconos": [
+   "➡️",
+   "⬇️",
+   "⏱️"
+  ],
+  "fig": "fisica11 trayectoria"
+ },
+ {
+  "id": "g11ctf07",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Movimientos simultáneos y oscilaciones",
+  "title": "La corriente desvía la ruta que marca un móvil",
+  "intro": "Una misma lancha virtual puede avanzar perpendicular al cauce respecto del agua y, al mismo tiempo, desplazarse río abajo respecto de la orilla. Elegir el marco de referencia aclara las dos lecturas.",
+  "sections": [
+   {
+    "title": "Velocidades que se suman",
+    "text": "La velocidad respecto de la orilla se obtiene sumando la velocidad del móvil respecto del agua y la del agua respecto de la orilla. Para corrientes perpendiculares, conserva ambas componentes."
+   },
+   {
+    "title": "Tiempo y desplazamiento lateral",
+    "text": "El tiempo para cruzar se determina con el ancho y la componente perpendicular al cauce. La deriva se calcula con la componente paralela al cauce durante ese mismo tiempo."
+   }
+  ],
+  "problem": "Una simulación inspirada en un río amazónico mide 60 m entre orillas. El móvil avanza a 3 m/s perpendicular al cauce respecto del agua. La corriente es de 0,8 m/s. Estima el tiempo y la deriva desde el punto que queda directamente enfrente.",
+  "steps": [
+   "Divide los 60 m de ancho entre 3 m/s. El cruce toma 20 s.",
+   "Durante esos 20 s, la corriente aporta 0,8 m por segundo río abajo.",
+   "Multiplica 0,8 m/s por 20 s y marca el punto de llegada en una cuadrícula."
+  ],
+  "answer": "El cruce dura 20 s. El móvil llega 16 m río abajo respecto del punto que queda enfrente.",
+  "quiz": {
+   "q": "Se repite la simulación con ancho y rumbo iguales, y con corriente más rápida. ¿Qué cambia?",
+   "options": [
+    "El tiempo de cruce se conserva y la deriva aumenta.",
+    "El tiempo disminuye y la deriva se conserva.",
+    "La deriva disminuye por una mayor rapidez de la corriente."
+   ],
+   "correct": 0,
+   "explanation": "La velocidad perpendicular no cambió. La corriente mayor suma más desplazamiento río abajo en el mismo tiempo.",
+   "type": "choice",
+   "hint": "Distingue la dirección que aporta al cruce de la que aporta a la deriva."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "La componente del cruce es 2 m/s y la separación entre orillas 48 m. ¿Cuánto dura el cruce en segundos?",
+    "answers": [
+     "24"
+    ],
+    "explanation": "48 ÷ 2 = 24 s.",
+    "hint": "Usa la componente perpendicular a las orillas."
+   },
+   {
+    "q": "¿Qué rumbo relativo al agua permitiría compensar una corriente hacia el sur en un modelo de cruce al este?",
+    "options": [
+     "Uno dirigido solo al norte.",
+     "Uno con componente hacia el norte y componente hacia el este.",
+     "Uno con componente hacia el sur y componente hacia el este."
+    ],
+    "correct": 1,
+    "explanation": "Una componente hacia el norte puede compensar la corriente sur. Al mantener componente este, se sigue avanzando hacia la otra orilla.",
+    "type": "choice",
+    "hint": "La componente paralela al cauce debe cancelar la corriente."
+   }
+  ],
+  "research": "Dibuja tres flechas en una cuadrícula para un móvil en una cinta transportadora virtual. Indica el marco de referencia de cada velocidad y explica la resultante.",
+  "diagram": {
+   "title": "Trayectoria vista desde la orilla",
+   "items": [
+    {
+     "label": "Corriente",
+     "detail": "0,8 m/s río abajo."
+    },
+    {
+     "label": "Cruce",
+     "detail": "3 m/s hacia la otra orilla."
+    },
+    {
+     "label": "Llegada",
+     "detail": "16 m de deriva en 20 s."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Vectores de posición y velocidad",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58289/index.cnxml"
+   }
+  ],
+  "prompt": "Dame un canal virtual y dos rumbos respecto al agua. Pídeme decidir cuál llega más cerca del punto opuesto usando ambas componentes.",
+  "iconos": [
+   "🌊",
+   "➡️",
+   "📍"
+  ]
+ },
+ {
+  "id": "g11ctf08",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Movimientos simultáneos y oscilaciones",
+  "title": "El periodo se mide entre dos estados equivalentes",
+  "intro": "La sombra de un oscilador ideal cruza el centro dos veces por ciclo. Si solo anotas la posición, puedes confundir la mitad de un ciclo con el regreso al mismo estado.",
+  "sections": [
+   {
+    "title": "Posición y sentido de movimiento",
+    "text": "Una curva de posición en el tiempo dice dónde está el objeto y, por su pendiente, en qué sentido se mueve. Cruces por el mismo punto con pendientes opuestas son estados diferentes."
+   },
+   {
+    "title": "Cuartos de ciclo",
+    "text": "Desde un extremo hasta el equilibrio transcurre un cuarto de periodo en un movimiento armónico simple. El extremo opuesto se alcanza a la mitad del periodo. La frecuencia es el número de ciclos por segundo."
+   }
+  ],
+  "problem": "En un simulador, una masa parte desde su extremo positivo. Cruza por primera vez el equilibrio a los 0,4 s y alcanza el extremo negativo a los 0,8 s. Determina su periodo y su frecuencia.",
+  "steps": [
+   "Reconoce que extremo a equilibrio equivale a un cuarto de ciclo. Multiplica 0,4 s por 4.",
+   "Comprueba con el extremo opuesto. 0,8 s es la mitad de 1,6 s.",
+   "Invierte el periodo para hallar 1 ÷ 1,6 = 0,625 ciclos por segundo."
+  ],
+  "answer": "El periodo es 1,6 s y la frecuencia es 0,625 Hz.",
+  "quiz": {
+   "q": "¿Qué pareja de marcas mide un periodo completo en el gráfico de posición contra tiempo?",
+   "options": [
+    "Un máximo y el mínimo siguiente.",
+    "Dos cruces consecutivos por cero con pendiente opuesta.",
+    "Dos máximos consecutivos de la posición."
+   ],
+   "correct": 2,
+   "explanation": "Dos máximos consecutivos delimitan un ciclo completo. Los otros pares están separados por medio periodo.",
+   "type": "choice",
+   "hint": "Busca el regreso a igual posición y sentido del ciclo."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En una simulación se completan 5 ciclos en 10 s. ¿Cuál es la frecuencia en hertz?",
+    "answers": [
+     "0,5"
+    ],
+    "explanation": "5 ÷ 10 = 0,5 Hz.",
+    "hint": "Cuenta ciclos divididos entre el intervalo observado."
+   },
+   {
+    "q": "Una masa cruza el equilibrio hacia la derecha a t = 4 s. ¿Qué movimiento tiene en el cruce siguiente por el mismo punto?",
+    "options": [
+     "Está quieta en el equilibrio.",
+     "Va hacia la izquierda.",
+     "Va hacia la derecha."
+    ],
+    "correct": 1,
+    "explanation": "Tras alcanzar el extremo derecho, regresa hacia la izquierda. Completa solo medio ciclo entre esos cruces.",
+    "type": "choice",
+    "hint": "Recuerda que llega a un extremo entre los dos cruces."
+   }
+  ],
+  "research": "Marca amplitud, dos periodos y cuatro cruces en un gráfico de una oscilación creada en papel cuadriculado. Señala en qué cruces coincide el estado.",
+  "diagram": {
+   "title": "Un ciclo observado",
+   "items": [
+    {
+     "label": "Salida",
+     "detail": "Extremo positivo en t = 0."
+    },
+    {
+     "label": "Primer cruce",
+     "detail": "En t = 0,4 s pasa hacia x negativo."
+    },
+    {
+     "label": "Regreso",
+     "detail": "Otro máximo en t = 1,6 s."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Movimiento armónico simple",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58361/index.cnxml"
+   }
+  ],
+  "prompt": "Invéntame un registro de tiempos de un oscilador con observaciones parciales. Ayúdame a usar los sentidos de movimiento para recuperar su periodo.",
+  "iconos": [
+   "📈",
+   "↘️",
+   "↩️"
+  ],
+  "fig": "fisica11 oscilacion"
+ },
+ {
+  "id": "g11ctf09",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Movimientos simultáneos y oscilaciones",
+  "title": "La energía se reparte de manera desigual a media amplitud",
+  "intro": "En un oscilador ideal, llegar a la mitad del desplazamiento máximo no significa haber almacenado la mitad de la energía en el resorte. La energía potencial crece con el cuadrado del desplazamiento.",
+  "sections": [
+   {
+    "title": "Energía almacenada",
+    "text": "Para un resorte ideal, la energía elástica es kx²/2. En un extremo x = A o x = −A, la rapidez es cero y la energía mecánica queda almacenada como energía elástica."
+   },
+   {
+    "title": "Energía en tránsito",
+    "text": "En el equilibrio el resorte queda en su longitud de referencia y la energía cinética es máxima. Entre el centro y un extremo, la suma de ambas energías se conserva si se desprecia el rozamiento."
+   }
+  ],
+  "problem": "Un oscilador virtual de constante k = 50 N/m tiene amplitud 0,12 m. Halla las energías elástica y cinética al pasar por x = 0,06 m.",
+  "steps": [
+   "Calcula la energía mecánica desde el extremo. 50 × 0,12² ÷ 2 = 0,36 J.",
+   "Evalúa la energía elástica en el punto solicitado. 50 × 0,06² ÷ 2 = 0,09 J.",
+   "Resta 0,09 J de la energía total. La diferencia es la energía cinética."
+  ],
+  "answer": "Se almacenan 0,09 J en el resorte y quedan 0,27 J de energía cinética.",
+  "quiz": {
+   "q": "Un resorte ideal oscila con amplitud A. ¿Qué fracción de su energía mecánica es elástica cuando x = A/3?",
+   "options": [
+    "Dos tercios.",
+    "Un tercio.",
+    "Un noveno."
+   ],
+   "correct": 2,
+   "explanation": "Al dividir k(A/3)²/2 entre kA²/2 queda (1/3)² = 1/9.",
+   "type": "choice",
+   "hint": "La energía elástica depende de x al cuadrado."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "La energía total es 0,6 J y en un punto la energía elástica vale 0,15 J. ¿Cuánta energía cinética hay en joules?",
+    "answers": [
+     "0,45"
+    ],
+    "explanation": "0,60 − 0,15 = 0,45 J.",
+    "hint": "Resta la parte elástica de la energía total."
+   },
+   {
+    "q": "Sin rozamiento, se comparan x = +0,04 m y x = −0,04 m. ¿Qué magnitudes coinciden?",
+    "options": [
+     "La elástica cambia de signo y la cinética permanece.",
+     "La elástica es igual, pero la cinética siempre es mayor en el lado positivo.",
+     "Las energías elástica y cinética coinciden en ambos puntos."
+    ],
+    "correct": 2,
+    "explanation": "Al cuadrar, los desplazamientos tienen el mismo valor. Con energía total fija, coincide también la energía cinética.",
+    "type": "choice",
+    "hint": "La expresión de energía elástica usa el cuadrado de x."
+   }
+  ],
+  "research": "Haz un gráfico de barras para cinco posiciones de un oscilador ideal. Construye una explicación de por qué la altura conjunta de las dos barras permanece fija.",
+  "diagram": {
+   "title": "Energía del modelo",
+   "items": [
+    {
+     "label": "En el extremo",
+     "detail": "E elástica = 0,36 J."
+    },
+    {
+     "label": "A media amplitud",
+     "detail": "E elástica = 0,09 J."
+    },
+    {
+     "label": "Energía cinética",
+     "detail": "0,27 J en ese punto."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Energía del oscilador armónico",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58362/index.cnxml"
+   }
+  ],
+  "prompt": "Guíame para detectar un error en un gráfico que reparte por mitades la energía de un oscilador cuando está a media amplitud.",
+  "iconos": [
+   "🧱",
+   "📍",
+   "🏃"
+  ]
+ },
+ {
+  "id": "g11ctf10",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Movimientos simultáneos y oscilaciones",
+  "title": "Una onda se mide con una foto y con un reloj",
+  "intro": "Una foto de una onda en una cuerda muestra distancias entre puntos que vibran de forma equivalente. Un registro fijo en el tiempo permite medir cuánto demora un ciclo. Las dos observaciones juntas determinan la rapidez de propagación.",
+  "sections": [
+   {
+    "title": "Distancia de una repetición",
+    "text": "La longitud de onda es la separación entre crestas consecutivas o entre otros puntos consecutivos con la misma fase. De cresta a valle vecino hay media longitud de onda."
+   },
+   {
+    "title": "Tiempo de una repetición",
+    "text": "El periodo es el intervalo entre dos crestas que pasan por un punto fijo. En un periodo, el patrón avanza una longitud de onda. Por eso la rapidez vale la longitud de onda dividida entre el periodo."
+   }
+  ],
+  "problem": "En un modelo de cuerda, dos crestas consecutivas distan 1,8 m. Al fijar la vista en un punto, pasan crestas cada 0,5 s. Calcula la rapidez de propagación y la frecuencia.",
+  "steps": [
+   "Mide la separación espacial entre crestas. La longitud de onda es 1,8 m.",
+   "Lee el registro temporal. El periodo es 0,5 s, por tanto la frecuencia es 1 ÷ 0,5 = 2 Hz.",
+   "Divide los 1,8 m que avanza la onda por los 0,5 s de un ciclo."
+  ],
+  "answer": "La onda se propaga a 3,6 m/s y su frecuencia es 2 Hz.",
+  "quiz": {
+   "q": "En una foto, de una cresta al valle más cercano hay 0,4 m. ¿Cuál es la longitud de onda?",
+   "options": [
+    "0,8 m.",
+    "0,4 m.",
+    "0,2 m."
+   ],
+   "correct": 0,
+   "explanation": "Cresta a valle representa medio ciclo espacial. Una longitud de onda completa mide el doble.",
+   "type": "choice",
+   "hint": "Busca la distancia entre dos puntos del mismo estado de vibración."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una onda recorre 3 m durante un periodo de 0,6 s. ¿Cuál es su rapidez en m/s?",
+    "answers": [
+     "5"
+    ],
+    "explanation": "3 ÷ 0,6 = 5 m/s.",
+    "hint": "Divide la longitud de onda entre el periodo."
+   },
+   {
+    "q": "¿Qué movimiento realiza una marca pintada en una cuerda con onda transversal ideal?",
+    "options": [
+     "Acompaña siempre a la cresta hacia el extremo de la cuerda.",
+     "Se desplaza longitudinalmente a la rapidez de la onda.",
+     "Oscila transversalmente alrededor de su posición de equilibrio."
+    ],
+    "correct": 2,
+    "explanation": "La marca vibra en el lugar de la cuerda. Lo que viaja es la perturbación.",
+    "type": "choice",
+    "hint": "Separa el movimiento de la marca del avance del patrón."
+   }
+  ],
+  "research": "Usa un dibujo espacial y un registro temporal para dos ondas virtuales. Busca un par con longitud de onda distinta y la misma rapidez.",
+  "diagram": {
+   "title": "Escalas de una onda",
+   "items": [
+    {
+     "label": "Longitud",
+     "detail": "1,8 m entre crestas."
+    },
+    {
+     "label": "Periodo",
+     "detail": "0,5 s en un punto."
+    },
+    {
+     "label": "Rapidez",
+     "detail": "3,6 m/s del patrón."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Ondas viajeras y su descripción",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58369/index.cnxml"
+   }
+  ],
+  "prompt": "Propón un caso donde un alumno lea el periodo en la foto de una onda. Guíame para identificar la medida que sí puede obtener allí.",
+  "iconos": [
+   "📏",
+   "⏱️",
+   "➡️"
+  ],
+  "fig": "fisica11 onda"
+ },
+ {
+  "id": "g11ctf11",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Ondas, propagación y señales",
+  "title": "La diferencia de recorridos cambia la suma de vibraciones",
+  "intro": "Dos fuentes iguales que vibran en fase pueden producir vibraciones más intensas en unos lugares y casi nulas en otros. La diferencia de distancias recorridas determina cómo llegan sus ciclos.",
+  "sections": [
+   {
+    "title": "Superponer desplazamientos",
+    "text": "En un modelo lineal, el desplazamiento conjunto en un lugar resulta de sumar los desplazamientos que produciría cada onda allí. Dos crestas al mismo tiempo se refuerzan y una cresta junto a un valle iguales se compensan."
+   },
+   {
+    "title": "Relacionar recorrido y fase",
+    "text": "Para fuentes coherentes en fase, una diferencia de un número entero de longitudes de onda conserva la fase. Media longitud de onda adicional hace que las contribuciones lleguen en oposición."
+   }
+  ],
+  "problem": "Dos fuentes virtuales en fase emiten ondas de longitud 0,8 m. En A, sus recorridos son 2,4 m y 3,2 m. En B, son 2,4 m y 2,8 m. Si las amplitudes de llegada son iguales, compara la suma en los dos puntos.",
+  "steps": [
+   "Resta los recorridos en A. La diferencia de 0,8 m es una longitud de onda entera.",
+   "En B, la diferencia es 0,4 m, media longitud de onda.",
+   "Relaciona ambos cocientes con el estado de vibración. En A llegan en fase y en B en oposición."
+  ],
+  "answer": "En A se refuerzan. En B se compensan en el modelo ideal de amplitudes iguales.",
+  "quiz": {
+   "q": "Dos ondas en oposición desplazan un punto +3 mm y −3 mm en un mismo instante. ¿Cuál es el desplazamiento resultante?",
+   "options": [
+    "3 mm.",
+    "0 mm.",
+    "6 mm."
+   ],
+   "correct": 1,
+   "explanation": "Las dos contribuciones tienen igual magnitud y signos opuestos, así que su suma es cero.",
+   "type": "choice",
+   "hint": "Suma desplazamientos con su signo."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una longitud de onda es de 60 cm. ¿Cuántos centímetros mide la primera diferencia de recorrido que produce oposición entre fuentes en fase?",
+    "answers": [
+     "30"
+    ],
+    "explanation": "60 ÷ 2 = 30 cm.",
+    "hint": "Busca la mitad de una longitud de onda."
+   },
+   {
+    "q": "La diferencia de recorridos es de 1,5 longitudes de onda para dos fuentes en fase. ¿Qué tipo de superposición se obtiene con amplitudes iguales?",
+    "options": [
+     "Cancelación por oposición de fase.",
+     "Alternancia sin patrón porque se conocieron las distancias.",
+     "Refuerzo por coincidencia de fase."
+    ],
+    "correct": 0,
+    "explanation": "Una longitud entera mantiene la fase. La mitad extra la invierte.",
+    "type": "choice",
+    "hint": "Separa una longitud entera de la media adicional."
+   }
+  ],
+  "research": "Marca las zonas de refuerzo y cancelación sobre dos familias de ondas dibujadas en hojas transparentes. Explica por qué el patrón se desplaza al variar la longitud de onda.",
+  "diagram": {
+   "title": "Superposición y recorrido",
+   "items": [
+    {
+     "label": "Fuentes",
+     "detail": "Emiten con longitud de 0,8 m."
+    },
+    {
+     "label": "Punto A",
+     "detail": "Diferencia de 0,8 m y refuerzo."
+    },
+    {
+     "label": "Punto B",
+     "detail": "Diferencia de 0,4 m y cancelación."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Superposición de ondas",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58372/index.cnxml"
+   }
+  ],
+  "prompt": "Muéstrame tres puntos en una superficie virtual y las distancias a dos fuentes. Pídeme justificar el patrón observado antes de ofrecer la respuesta.",
+  "iconos": [
+   "〰️",
+   "➕",
+   "➖"
+  ]
+ },
+ {
+  "id": "g11ctf12",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Ondas, propagación y señales",
+  "title": "Un eco mide un viaje de ida y vuelta",
+  "intro": "Una señal acústica puede ayudar a estimar qué tan lejos se encuentra una pared tras reflejarse en ella. El tiempo que marca el reloj incluye el recorrido entre el emisor y la pared y el regreso.",
+  "sections": [
+   {
+    "title": "El instante de referencia",
+    "text": "Para medir el eco, empieza cuando sale el pulso y termina cuando vuelve. El recorrido acumulado es velocidad del sonido por tiempo total."
+   },
+   {
+    "title": "Qué limita la medición",
+    "text": "La rapidez del sonido depende del medio y, en el aire, de su temperatura. Una pared oblicua puede desviar el pulso. Dos ecos también pueden corresponder a dos superficies distintas."
+   }
+  ],
+  "problem": "En una simulación de un auditorio, un pulso vuelve al sitio de emisión en 0,24 s. Supón rapidez del sonido de 340 m/s y reflexión directa. ¿Cuál es la distancia a la superficie?",
+  "steps": [
+   "Multiplica 340 m/s por 0,24 s para hallar 81,6 m de recorrido total.",
+   "Dibuja la ida y el retorno como tramos de igual longitud.",
+   "Divide 81,6 m entre dos para estimar la distancia recta a la superficie."
+  ],
+  "answer": "La pared está a 40,8 m en el modelo de reflexión directa.",
+  "quiz": {
+   "q": "Se detectan ecos a 0,10 s y a 0,16 s con la misma rapidez del sonido. ¿Cuál indica una superficie más lejana en el modelo?",
+   "options": [
+    "Ambos a igual distancia por ser del mismo pulso.",
+    "El eco de 0,16 s.",
+    "El eco de 0,10 s."
+   ],
+   "correct": 1,
+   "explanation": "Con la misma velocidad y trayecto directo, un mayor tiempo implica mayor distancia.",
+   "type": "choice",
+   "hint": "El tiempo total aumenta con la distancia."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "El pulso de ida y retorno recorre 68 m en total. ¿A cuántos metros del emisor queda la superficie?",
+    "answers": [
+     "34"
+    ],
+    "explanation": "68 ÷ 2 = 34 m.",
+    "hint": "El recorrido total contiene dos tramos iguales."
+   },
+   {
+    "q": "¿Qué suposición habría que comprobar si la distancia obtenida con eco difiere al comparar un día frío con uno cálido?",
+    "options": [
+     "La posición de los ejes coordenados elegidos.",
+     "La relación entre el periodo de la fuente y su volumen.",
+     "El valor de la rapidez del sonido usado para cada temperatura."
+    ],
+    "correct": 2,
+    "explanation": "Usar la misma rapidez en ambas condiciones puede sesgar la estimación sin que se haya movido la pared.",
+    "type": "choice",
+    "hint": "El sonido se propaga en aire y el aire puede cambiar de temperatura."
+   }
+  ],
+  "research": "Bosqueja un recinto virtual con dos superficies. Predice el orden de los ecos y dibuja el trayecto completo que correspondería a cada uno.",
+  "diagram": {
+   "title": "Tiempo del eco",
+   "items": [
+    {
+     "label": "Emisión",
+     "detail": "El reloj empieza al salir el pulso."
+    },
+    {
+     "label": "Reflexión",
+     "detail": "El pulso cambia de sentido en la pared."
+    },
+    {
+     "label": "Retorno",
+     "detail": "0,24 s mide ambos tramos."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Ondas viajeras y su descripción",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58369/index.cnxml"
+   }
+  ],
+  "prompt": "Simula dos ecos con la primera reflexión confusa. Pídeme dibujar los recorridos y comparar las distancias sin confundir tiempo total con tiempo de ida.",
+  "iconos": [
+   "🔊",
+   "🧱",
+   "⏱️"
+  ]
+ },
+ {
+  "id": "g11ctf13",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Ondas, propagación y señales",
+  "title": "Del ritmo de una onda electromagnética a su longitud",
+  "intro": "La luz visible pertenece a una familia de ondas que pueden viajar en el vacío. En ese medio, una mayor frecuencia corresponde a menor separación entre estados equivalentes del campo.",
+  "sections": [
+   {
+    "title": "Un mismo valor de la rapidez",
+    "text": "En el vacío, la luz visible y las ondas de radio se propagan aproximadamente a 3 × 10⁸ m/s. El espectro ordena las ondas electromagnéticas por frecuencia o por longitud de onda."
+   },
+   {
+    "title": "De metros a nanómetros",
+    "text": "Un nanómetro equivale a una milmillonésima de metro. El paso de metros a nanómetros permite expresar tamaños de longitudes de onda visibles sin una fila larga de ceros."
+   }
+  ],
+  "problem": "Un espectrómetro virtual distingue radiación con frecuencia de 6 × 10¹⁴ Hz. Calcula su longitud de onda en el vacío y compárala con la de otra señal de 3 × 10¹⁴ Hz.",
+  "steps": [
+   "Divide la rapidez de la luz entre la frecuencia. 3 × 10⁸ ÷ (6 × 10¹⁴) = 5 × 10⁻⁷ m.",
+   "Multiplica el valor en metros por 10⁹ para obtener 500 nm.",
+   "La segunda señal tiene la mitad de frecuencia. A la misma rapidez su longitud de onda es el doble, 1.000 nm."
+  ],
+  "answer": "La primera señal tiene 500 nm de longitud de onda. La segunda alcanza 1.000 nm.",
+  "quiz": {
+   "q": "Dos ondas electromagnéticas se propagan en el vacío. La onda P tiene el triple de frecuencia que Q. ¿Cómo se compara su longitud de onda?",
+   "options": [
+    "La de P es tres veces la de Q.",
+    "Las dos son iguales por propagarse en el vacío.",
+    "La de P es un tercio de la de Q."
+   ],
+   "correct": 2,
+   "explanation": "Con rapidez constante, al triplicar la frecuencia se divide entre tres la longitud de onda.",
+   "type": "choice",
+   "hint": "Mantén fija la rapidez en la ecuación c = λf."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Expresa 0,0000007 m en nanómetros. Escribe solo la cantidad.",
+    "answers": [
+     "700"
+    ],
+    "explanation": "7 × 10⁻⁷ m equivalen a 7 × 10² nm, es decir 700 nm.",
+    "hint": "Multiplica el número de metros por mil millones."
+   },
+   {
+    "q": "¿Qué distingue a la luz del sonido idealizado de una campana en una cámara sin aire?",
+    "options": [
+     "Ambos requieren aire para que exista una onda.",
+     "El sonido cruza el vacío si tiene la misma frecuencia que la luz.",
+     "La luz puede cruzar el vacío, mientras el sonido requiere materia que vibre."
+    ],
+    "correct": 2,
+    "explanation": "La luz involucra campos electromagnéticos. El sonido en el aire requiere un medio material y cambios de presión.",
+    "type": "choice",
+    "hint": "Identifica qué propiedad oscila en cada caso."
+   }
+  ],
+  "research": "Arma una tabla de dos señales de radio y dos frecuencias ópticas simuladas. Ordena sus longitudes de onda sin redondearlas antes de comparar.",
+  "diagram": {
+   "title": "Comparación en el vacío",
+   "items": [
+    {
+     "label": "Rapidez",
+     "detail": "3 × 10⁸ m/s para las dos señales."
+    },
+    {
+     "label": "Frecuencia alta",
+     "detail": "6 × 10¹⁴ Hz y 500 nm."
+    },
+    {
+     "label": "Frecuencia menor",
+     "detail": "3 × 10¹⁴ Hz y 1.000 nm."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Ondas electromagnéticas planas",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58498/index.cnxml"
+   },
+   {
+    "name": "OpenStax · Espectros en astronomía",
+    "url": "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59793/index.cnxml"
+   }
+  ],
+  "prompt": "Haz que calcule una longitud de onda en metros y luego en nanómetros. Comprueba mi orden de magnitud con otra señal de frecuencia conocida.",
+  "iconos": [
+   "⚡",
+   "⏱️",
+   "📏"
+  ]
+ },
+ {
+  "id": "g11ctf14",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Ondas, propagación y señales",
+  "title": "Cuando cambia el medio, la frecuencia encaja a ambos lados",
+  "intro": "Una onda que incide sobre la superficie quieta de un medio distinto puede pasar a propagarse con otra rapidez. La fuente sigue marcando el ritmo, así que la distancia entre crestas cambia.",
+  "sections": [
+   {
+    "title": "Continuidad en la frontera",
+    "text": "Las oscilaciones llegan a la frontera con la frecuencia de la fuente. Si la frontera y los medios permanecen en reposo, las oscilaciones transmitidas tienen esa misma frecuencia."
+   },
+   {
+    "title": "Longitud y dirección",
+    "text": "Si la onda desacelera y mantiene su frecuencia, su longitud de onda disminuye. Cuando llega oblicuamente a una frontera donde disminuye la rapidez, el rayo transmitido se acerca a la normal."
+   }
+  ],
+  "problem": "Un rayo de frecuencia 5 × 10¹⁴ Hz pasa del aire a un bloque ideal. Usa 3 × 10⁸ m/s para el aire y 2 × 10⁸ m/s para el bloque. Calcula ambas longitudes en nanómetros e interpreta el cambio.",
+  "steps": [
+   "Divide 3 × 10⁸ entre 5 × 10¹⁴ para obtener 6 × 10⁻⁷ m, o 600 nm.",
+   "Divide 2 × 10⁸ entre la misma frecuencia. Obtienes 4 × 10⁻⁷ m, o 400 nm.",
+   "Interpreta el cociente 400/600. La longitud se reduce a dos tercios mientras el ritmo temporal sigue igual."
+  ],
+  "answer": "La longitud de onda es 600 nm en aire y 400 nm en el bloque. La frecuencia continúa en 5 × 10¹⁴ Hz.",
+  "quiz": {
+   "q": "Una fuente estable ilumina una lámina inmóvil. La rapidez en la lámina es la mitad de la del aire. ¿Qué ocurre con el periodo?",
+   "options": [
+    "Se reduce a la mitad con la longitud.",
+    "Se conserva porque la frecuencia de la fuente sigue igual.",
+    "Se duplica al reducirse la rapidez."
+   ],
+   "correct": 1,
+   "explanation": "La frontera transmite el ritmo de la fuente. Cambian la rapidez y la longitud espacial, no el tiempo de un ciclo.",
+   "type": "choice",
+   "hint": "El periodo se determina con el ritmo de oscilación."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una onda mide 45 cm en un medio. Pasa a otro donde su rapidez a la misma frecuencia es un tercio de la inicial. ¿Cuál es la longitud en centímetros?",
+    "answers": [
+     "15"
+    ],
+    "explanation": "45 ÷ 3 = 15 cm.",
+    "hint": "Compara las velocidades en v = λf sin cambiar f."
+   },
+   {
+    "q": "En el modelo anterior, ¿qué ocurriría con la dirección al entrar justo por la normal?",
+    "options": [
+     "Gira hacia un lado por el cambio de longitud de onda.",
+     "Regresa en sentido opuesto como única onda posible.",
+     "Mantendría su dirección aunque cambie la rapidez."
+    ],
+    "correct": 2,
+    "explanation": "La onda transmitida sigue la normal. Puede haber reflexión a la vez, pero la transmisión no se desvía lateralmente.",
+    "type": "choice",
+    "hint": "A incidencia normal la dirección ya está sobre la línea de referencia."
+   }
+  ],
+  "research": "Representa frentes de onda a ambos lados de una línea oblicua. Usa intervalos de tiempo iguales y justifica dónde las crestas se agrupan.",
+  "diagram": {
+   "title": "Cruce entre medios",
+   "items": [
+    {
+     "label": "Fuente",
+     "detail": "5 × 10¹⁴ oscilaciones por segundo."
+    },
+    {
+     "label": "Aire",
+     "detail": "600 nm entre crestas."
+    },
+    {
+     "label": "Bloque",
+     "detail": "400 nm entre crestas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Comportamiento de la luz",
+    "url": "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59792/index.cnxml"
+   },
+   {
+    "name": "OpenStax · Ondas electromagnéticas planas",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58498/index.cnxml"
+   }
+  ],
+  "prompt": "Dame dos registros de ondas en una frontera quieta con un valor mal anotado. Pídeme encontrarlo mediante la continuidad de frecuencia.",
+  "iconos": [
+   "💡",
+   "🌫️",
+   "🧊"
+  ]
+ },
+ {
+  "id": "g11ctf15",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Flujo e inducción electromagnética",
+  "title": "La inclinación modifica el flujo por la espira",
+  "intro": "Las líneas de un campo magnético pueden atravesar una espira de frente o correr casi paralelas a su superficie. Una misma área en un mismo campo enlaza distinto flujo según su orientación.",
+  "sections": [
+   {
+    "title": "El ángulo se mide desde la normal",
+    "text": "Dibuja una flecha perpendicular a la superficie. El ángulo entre el campo uniforme y esa flecha determina el flujo. Si el campo apunta justo a lo largo de la normal, atraviesa la espira de frente."
+   },
+   {
+    "title": "Área proyectada y unidades",
+    "text": "Para campo uniforme, Φ = BA cos θ. El flujo se mide en webers. El signo depende de la normal que se elige y su magnitud puede variar aunque el campo conserve su intensidad."
+   }
+  ],
+  "problem": "Una espira de área 0,04 m² está en un campo uniforme de 0,2 T. La normal elegida forma 60° con el campo. Compara el flujo con la situación en que el campo apunta a lo largo de la normal.",
+  "steps": [
+   "Multiplica 0,2 T por 0,04 m² y obtén 0,008 Wb cuando θ = 0°.",
+   "Para 60°, usa cos 60° = 0,5. Multiplica 0,008 Wb por 0,5.",
+   "Expresa ambos valores en miliwebers para compararlos con claridad."
+  ],
+  "answer": "El flujo es 4 mWb a 60°, la mitad de los 8 mWb con el campo a lo largo de la normal.",
+  "quiz": {
+   "q": "¿Qué orientación hace nulo el flujo de un campo uniforme por una espira plana?",
+   "options": [
+    "El campo apunta a lo largo de la normal.",
+    "El campo va paralelo al plano de la espira.",
+    "El campo forma 30° con la normal."
+   ],
+   "correct": 1,
+   "explanation": "En el primer caso, el campo forma 90° con la normal. El coseno de 90° es cero.",
+   "type": "choice",
+   "hint": "Compara los ángulos con la perpendicular a la espira."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Si B × A vale 12 mWb y cos θ vale 0,5, ¿cuánto flujo hay en miliwebers?",
+    "answers": [
+     "6"
+    ],
+    "explanation": "El área proyectada es la mitad de la original, por tanto 12 × 0,5 = 6 mWb.",
+    "hint": "Multiplica el valor de campo por área por el coseno."
+   },
+   {
+    "q": "Se invierte la normal elegida mientras la espira y el campo quedan inmóviles. ¿Qué le ocurre al flujo calculado?",
+    "options": [
+     "Cambia de signo y conserva la magnitud.",
+     "Duplica su magnitud porque se alinean dos normales.",
+     "Se vuelve cero porque la espira no gira."
+    ],
+    "correct": 0,
+    "explanation": "La orientación física queda igual. Se invierte el sentido de referencia para medir el flujo.",
+    "type": "choice",
+    "hint": "El signo del flujo depende de qué lado tomas como positivo."
+   }
+  ],
+  "research": "Dibuja tres orientaciones de una tarjeta en un campo simulado. Representa la normal en cada caso y ordena los flujos por magnitud.",
+  "diagram": {
+   "title": "Flujo y orientación",
+   "items": [
+    {
+     "label": "Campo uniforme",
+     "detail": "B = 0,2 T."
+    },
+    {
+     "label": "Área de la espira",
+     "detail": "A = 0,04 m²."
+    },
+    {
+     "label": "Normal inclinada",
+     "detail": "A 60° atraviesan 4 mWb."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Flujo y ley de Faraday",
+    "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/13-1-ley-de-faraday"
+   },
+   {
+    "name": "OpenStax · Edición fuente de la ley de Faraday",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58472/index.cnxml"
+   }
+  ],
+  "prompt": "Hazme comparar dos espiras de áreas distintas e inclinaciones diferentes. Pídeme establecer cuál enlaza mayor flujo antes de calcular.",
+  "iconos": [
+   "🧲",
+   "⬜",
+   "📐"
+  ],
+  "fig": "fisica11 flujo"
+ },
+ {
+  "id": "g11ctf16",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Flujo e inducción electromagnética",
+  "title": "Una misma variación de flujo produce mayor tensión en menos tiempo",
+  "intro": "El flujo enlazado por una bobina puede cambiar cuando se mueve un imán o cuando gira la bobina. La inducción depende de cuánto cambia ese flujo en cada intervalo.",
+  "sections": [
+   {
+    "title": "Ley de Faraday en un intervalo",
+    "text": "Si cada una de las N vueltas enlaza el mismo flujo, multiplica la magnitud del cambio por N y divide entre la duración del intervalo. Convierte miliwebers en webers para obtener voltios."
+   },
+   {
+    "title": "Tensión y corriente son mediciones distintas",
+    "text": "Una bobina puede mostrar tensión inducida con sus extremos abiertos. Para que circule una corriente sostenida en el circuito, hace falta un camino conductor cerrado."
+   }
+  ],
+  "problem": "En el simulador, 40 vueltas experimentan un cambio de flujo por vuelta de 2 mWb a 7 mWb en 0,2 s. Calcula la fuerza electromotriz media y predice qué cambia si la misma variación toma 0,4 s.",
+  "steps": [
+   "Resta los flujos. ΔΦ = 5 mWb = 0,005 Wb por vuelta.",
+   "Multiplica por 40 y divide entre 0,2 s. La magnitud media es 1 V.",
+   "Con la misma variación total en 0,4 s, el cociente se reduce a la mitad."
+  ],
+  "answer": "La fuerza electromotriz media es 1 V en el primer caso y 0,5 V en el segundo.",
+  "quiz": {
+   "q": "Una bobina y su campo permanecen inmóviles. El flujo por vuelta es grande y constante. ¿Cuál es la fuerza electromotriz inducida del modelo?",
+   "options": [
+    "Grande, porque el flujo enlazado es grande.",
+    "Cero, porque el flujo no cambia.",
+    "Cada vez mayor, porque se acumula flujo con el tiempo."
+   ],
+   "correct": 1,
+   "explanation": "Un flujo constante, por grande que sea, tiene ΔΦ = 0.",
+   "type": "choice",
+   "hint": "La ley usa la variación de flujo por unidad de tiempo."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Veinte vueltas enlazan un cambio de 0,003 Wb por vuelta en 0,1 s. ¿Qué magnitud media se induce, en voltios?",
+    "answers": [
+     "0,6"
+    ],
+    "explanation": "20 × 0,003 ÷ 0,1 = 0,6 V.",
+    "hint": "Multiplica las veinte vueltas antes de dividir entre el tiempo."
+   },
+   {
+    "q": "La gráfica de flujo tiene dos subidas de igual altura. La segunda ocupa un intervalo horizontal más corto. ¿Cuándo es mayor la magnitud de la tensión media?",
+    "options": [
+     "En ambas coincide porque terminan al mismo nivel.",
+     "En la segunda subida.",
+     "En la primera subida."
+    ],
+    "correct": 1,
+    "explanation": "Con el mismo cambio de flujo, el tramo más breve tiene mayor pendiente y mayor tensión media.",
+    "type": "choice",
+    "hint": "Compara las pendientes de ambos tramos."
+   }
+  ],
+  "research": "Construye una gráfica de flujo en tres tramos, uno horizontal y dos inclinados. Ordena las magnitudes de tensión inducida y explica qué ocurre en el tramo plano.",
+  "diagram": {
+   "title": "Medida por vuelta",
+   "items": [
+    {
+     "label": "Cambio de flujo",
+     "detail": "5 mWb por vuelta."
+    },
+    {
+     "label": "Bobina",
+     "detail": "40 vueltas enlazan el cambio."
+    },
+    {
+     "label": "Tiempo",
+     "detail": "0,2 s produce 1 V de magnitud media."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Flujo y ley de Faraday",
+    "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/13-1-ley-de-faraday"
+   },
+   {
+    "name": "OpenStax · Edición fuente de la ley de Faraday",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58472/index.cnxml"
+   }
+  ],
+  "prompt": "Preséntame una tabla de flujo con intervalos desiguales. Pídeme comparar las pendientes y convertir correctamente los miliwebers.",
+  "iconos": [
+   "🧲",
+   "🔁",
+   "⏱️"
+  ]
+ },
+ {
+  "id": "g11ctf17",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Flujo e inducción electromagnética",
+  "title": "El sentido inducido se opone al cambio del flujo",
+  "intro": "La ley de Lenz permite decidir el sentido de la respuesta de una espira cerrada. Primero se pregunta cómo cambia el flujo externo y luego qué campo inducido se opone a ese cambio.",
+  "sections": [
+   {
+    "title": "Cuando el campo externo aumenta",
+    "text": "Si el campo externo atraviesa la espira hacia arriba con magnitud creciente, el campo inducido apunta hacia abajo. La oposición se refiere al incremento del flujo."
+   },
+   {
+    "title": "Cuando el campo externo disminuye",
+    "text": "Si el campo externo sigue hacia arriba, pero empieza a debilitarse, el campo inducido apunta hacia arriba y compensa parte de la disminución. El mismo campo externo puede producir respuestas de distinto signo según su evolución."
+   }
+  ],
+  "problem": "En una maqueta virtual, el flujo externo positivo sube de 2 a 4 mWb y luego baja de 4 a 1 mWb. El lado positivo apunta hacia el observador. ¿Cómo se orienta el campo inducido en cada tramo?",
+  "steps": [
+   "En el primer tramo el campo externo hacia el observador se hace mayor. Para oponerse al incremento, el inducido se aleja del observador.",
+   "En el segundo tramo el flujo positivo disminuye. Para oponerse a esa disminución, el inducido apunta hacia el observador.",
+   "Si se necesita decidir el giro, usa la regla de la mano derecha sobre el campo inducido, manteniendo el mismo punto de vista."
+  ],
+  "answer": "El campo inducido se aleja del observador en la subida y se dirige hacia él en la bajada.",
+  "quiz": {
+   "q": "El flujo externo apunta hacia abajo y su magnitud va disminuyendo. ¿Hacia dónde apunta el campo inducido en una espira cerrada?",
+   "options": [
+    "Hacia arriba, porque debe oponerse siempre al campo externo.",
+    "Hacia abajo, para compensar la disminución de ese flujo.",
+    "No hay campo inducido mientras el externo mantenga su sentido."
+   ],
+   "correct": 1,
+   "explanation": "Al debilitarse un flujo hacia abajo, la corriente inducida genera un campo hacia abajo.",
+   "type": "choice",
+   "hint": "La regla responde al cambio, incluso si el campo conserva su orientación."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "Visto desde arriba, el campo inducido apunta hacia el observador. ¿En qué sentido gira la corriente? Escribe un adjetivo para nombrar el giro.",
+    "answers": [
+     "antihorario",
+     "antihoraria"
+    ],
+    "explanation": "Los dedos curvados giran en sentido antihorario cuando el campo apunta hacia el observador.",
+    "hint": "Apunta el pulgar de la mano derecha hacia ti y observa el giro de los otros dedos."
+   },
+   {
+    "q": "El flujo pasa por cero en un instante y continúa cambiando rápidamente. ¿Qué anuncia eso sobre la tensión inducida?",
+    "options": [
+     "Tiene que ser cero porque el flujo vale cero.",
+     "Puede ser distinta de cero porque lo decisivo es la pendiente.",
+     "Deja de tener signo por cruzar la gráfica horizontal."
+    ],
+    "correct": 1,
+    "explanation": "La fuerza electromotriz responde a la variación temporal. El valor instantáneo nulo del flujo no la anula.",
+    "type": "choice",
+    "hint": "Compara el valor de la gráfica con su inclinación."
+   }
+  ],
+  "research": "Dibuja una gráfica de flujo que suba, se mantenga y baje. Indica el sentido del campo inducido en los intervalos usando la misma referencia.",
+  "diagram": {
+   "title": "Respuesta al cambio",
+   "items": [
+    {
+     "label": "Flujo aumenta",
+     "detail": "El campo inducido se opone al incremento."
+    },
+    {
+     "label": "Flujo constante",
+     "detail": "No se induce tensión por ese tramo."
+    },
+    {
+     "label": "Flujo disminuye",
+     "detail": "El inducido compensa parte de la caída."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Sentido de la inducción",
+    "url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/13-2-ley-de-lenz"
+   },
+   {
+    "name": "OpenStax · Edición fuente de la ley de Faraday",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58472/index.cnxml"
+   }
+  ],
+  "prompt": "En una bobina virtual, dame un campo que apunte siempre al este, pero varíe en intensidad. Pídeme deducir cómo cambia el sentido inducido.",
+  "iconos": [
+   "⬆️",
+   "➖",
+   "⬇️"
+  ]
+ },
+ {
+  "id": "g11ctf18",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Flujo e inducción electromagnética",
+  "title": "Una señal que pulsa puede conservar un solo sentido",
+  "intro": "La forma de una gráfica permite distinguir la corriente alterna de una corriente de un solo sentido. Un valor que sube y baja puede seguir siendo del mismo signo en todo el registro.",
+  "sections": [
+   {
+    "title": "Medir con una referencia fija",
+    "text": "El signo de la corriente indica el sentido respecto de la flecha escogida para medirla. Una corriente alterna cambia periódicamente de signo. Una señal que se mantiene positiva puede cambiar de magnitud sin invertir el sentido."
+   },
+   {
+    "title": "Qué representa una rectificación",
+    "text": "En una gráfica ideal de rectificación de onda completa, la parte negativa pasa al lado positivo. Los picos de magnitud se conservan en el modelo, pero el signo ya no cambia. Una salida con pulsos no equivale a una línea constante."
+   }
+  ],
+  "problem": "Una gráfica simulada registra dos intervalos positivos y dos negativos, con picos de +3 A y −3 A. Después de aplicar el valor absoluto a toda la señal, ¿qué cambia en el sentido y en la magnitud máxima?",
+  "steps": [
+   "Identifica qué signo corresponde a cada sentido de corriente en la gráfica original.",
+   "Al aplicar el valor absoluto, los intervalos negativos pasan a positivos y los ceros se conservan.",
+   "Compara los picos como magnitudes. Antes de la transformación ya tenían magnitud de 3 A."
+  ],
+  "answer": "La corriente rectificada queda de un solo sentido y con picos de 3 A. Su magnitud sigue siendo variable.",
+  "quiz": {
+   "q": "¿Cuál de estos registros alterna de sentido durante un ciclo?",
+   "options": [
+    "+2 A, 0 A, +2 A, 0 A.",
+    "+2 A, +1 A, +2 A, +1 A.",
+    "+2 A, 0 A, −2 A, 0 A."
+   ],
+   "correct": 2,
+   "explanation": "El primer registro contiene valores positivos y negativos, así que registra ambas direcciones.",
+   "type": "choice",
+   "hint": "Que una corriente llegue a cero no implica que aparezca el signo contrario."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Una muestra de corriente vale −4 A. En el modelo de valor absoluto, ¿cuál es el nuevo valor sin signo negativo, en amperios?",
+    "answers": [
+     "4"
+    ],
+    "explanation": "El módulo de −4 A es 4 A.",
+    "hint": "Aplica el valor absoluto al número medido."
+   },
+   {
+    "q": "¿Qué operación gráfica distingue la señal rectificada de una señal estable de 3 A?",
+    "options": [
+     "Comprobar si la magnitud disminuye entre picos.",
+     "Verificar que los picos alcancen 3 A.",
+     "Comprobar si alguna lectura es mayor que 0 A."
+    ],
+    "correct": 0,
+    "explanation": "La señal rectificada varía y puede llegar a cero. La estable conserva el mismo valor en todo el intervalo.",
+    "type": "choice",
+    "hint": "Las dos señales pueden coincidir en los picos aunque difieran entre ellos."
+   }
+  ],
+  "research": "Toma una gráfica simulada con máximos y mínimos asimétricos. Construye su valor absoluto y marca los tramos que cambiaron de signo.",
+  "diagram": {
+   "title": "Lecturas con signo",
+   "items": [
+    {
+     "label": "Antes",
+     "detail": "La gráfica alterna de signo."
+    },
+    {
+     "label": "Después",
+     "detail": "Los tramos quedan de un solo lado."
+    },
+    {
+     "label": "Picos",
+     "detail": "Su magnitud sigue siendo 3 A."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Edición fuente de la ley de Faraday",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58472/index.cnxml"
+   },
+   {
+    "name": "OpenStax · Ondas electromagnéticas planas",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58498/index.cnxml"
+   }
+  ],
+  "prompt": "Genera una lista de muestras con signos, ceros y picos distintos. Hazme clasificarla y explicar qué se conserva al rectificarla en pantalla.",
+  "iconos": [
+   "↔️",
+   "⬆️",
+   "📈"
+  ],
+  "fig": "fisica11 rectificar"
+ },
+ {
+  "id": "g11ctf19",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Materia, energía y origen de los elementos",
+  "title": "Un sistema conserva energía aunque cambie la masa en reposo de sus productos",
+  "intro": "Algunas transformaciones liberan energía porque los productos tienen menor masa en reposo total que los componentes iniciales. Para el balance hay que considerar también la energía que sale como radiación o movimiento.",
+  "sections": [
+   {
+    "title": "El balance masa y energía",
+    "text": "La relación E = mc² expresa la energía asociada a la masa en reposo. Si la diferencia de masa en reposo es positiva entre el inicio y los productos, la energía correspondiente puede aparecer en otras formas."
+   },
+   {
+    "title": "Qué mide el ejemplo",
+    "text": "Un cálculo con masa equivalente permite estimar una energía sin describir cómo realizar una transformación. En un sistema cerrado se contabilizan todas las formas de energía que quedan o atraviesan la frontera elegida."
+   }
+  ],
+  "problem": "En una simulación de balance, los productos tienen juntos 2 × 10⁻¹³ kg menos de masa en reposo que los componentes iniciales. Usa c = 3 × 10⁸ m/s y calcula la energía equivalente.",
+  "steps": [
+   "Eleva al cuadrado 3 × 10⁸ para obtener 9 × 10¹⁶ m²/s².",
+   "Multiplica por 2 × 10⁻¹³ kg. El coeficiente da 18 y el exponente total es 3.",
+   "Escribe el resultado como 18.000 J. Explica que la energía puede contabilizarse como movimiento o radiación según el modelo."
+  ],
+  "answer": "La diferencia de masa en reposo equivale a 18.000 J. El balance incluye esa energía además de la masa en reposo de los productos.",
+  "quiz": {
+   "q": "En una transformación ideal se mide la energía que escapa y también se pesan solo los productos que quedan. ¿Cómo se contrasta la conservación?",
+   "options": [
+    "Se calcula solo la energía de los productos y se descarta la medida de masa.",
+    "Se comprueba que los productos materiales pesan exactamente lo mismo aunque haya salido energía.",
+    "Se compara la disminución de masa en reposo con la energía que salió, al incluir todas las transferencias."
+   ],
+   "correct": 2,
+   "explanation": "La energía equivalente se reparte en distintas formas. Un balance completo debe incluir la transferencia registrada hacia el entorno.",
+   "type": "choice",
+   "hint": "Define qué contiene el sistema que estás contabilizando."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Si una diferencia de masa equivale a 900 J, otra el doble de grande bajo el mismo modelo equivale a cuántos joules?",
+    "answers": [
+     "1800"
+    ],
+    "explanation": "La relación E = Δmc² es proporcional a Δm. El doble de 900 J es 1.800 J.",
+    "hint": "La rapidez de la luz es la misma en las dos comparaciones."
+   },
+   {
+    "q": "¿Por qué una diferencia de masa muy pequeña puede corresponder a una energía considerable?",
+    "options": [
+     "Porque el factor c² tiene un valor numérico muy grande en unidades del SI.",
+     "Porque la rapidez de la luz aumenta al reducirse la masa.",
+     "Porque el resultado crece con el cuadrado de la diferencia de masa."
+    ],
+    "correct": 0,
+    "explanation": "La diferencia de masa se multiplica de manera lineal. El factor constante c² explica la escala del resultado.",
+    "type": "choice",
+    "hint": "Fíjate en cuál de las dos magnitudes se eleva al cuadrado."
+   }
+  ],
+  "research": "Dibuja una frontera para una transformación simulada y usa flechas distintas para la energía almacenada y la energía que sale. Justifica cómo compararías sus balances.",
+  "diagram": {
+   "title": "Balance de masa y energía",
+   "items": [
+    {
+     "label": "Inicio",
+     "detail": "Masa en reposo de los componentes."
+    },
+    {
+     "label": "Productos",
+     "detail": "2 × 10⁻¹³ kg menos en el modelo."
+    },
+    {
+     "label": "Energía",
+     "detail": "Equivalente de 18.000 J."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Energía de enlace nuclear",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58608/index.cnxml"
+   }
+  ],
+  "prompt": "Dame un ejemplo de energía equivalente a una masa muy pequeña. Pídeme primero estimar el exponente y luego verificar que mis unidades sean joules.",
+  "iconos": [
+   "⚖️",
+   "📉",
+   "⚡"
+  ]
+ },
+ {
+  "id": "g11ctf20",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Materia, energía y origen de los elementos",
+  "title": "Unión y división de núcleos en dos modelos",
+  "intro": "En las estrellas, la formación de núcleos más ligados a partir de núcleos ligeros aporta energía. La división de ciertos núcleos pesados en otros de masa intermedia también puede producir un aumento de la energía de enlace total.",
+  "sections": [
+   {
+    "title": "Leer el cambio de estructura",
+    "text": "En la fusión se unen núcleos ligeros y en la fisión se divide un núcleo pesado. El balance cuenta todos los productos pertinentes, incluida cualquier partícula que salga."
+   },
+   {
+    "title": "Comparar estados ligados",
+    "text": "Si el conjunto final tiene mayor energía de enlace, se requiere más energía para separar sus nucleones. El conjunto final tiene entonces menor masa en reposo total que el conjunto inicial, si se cuentan todos los productos."
+   }
+  ],
+  "problem": "En una tabla de modelos, A muestra dos núcleos ligeros que terminan en un núcleo más ligado. B muestra un núcleo pesado que termina en dos fragmentos más ligados y otras partículas. En cada caso la masa en reposo final total es menor. Clasifica los casos y explica dónde aparece la diferencia.",
+  "steps": [
+   "Observa cuántos núcleos grandes entran y salen. A une núcleos ligeros, mientras B divide uno pesado.",
+   "Incluye las partículas señaladas en el balance de B. Interpreta el dato de menor masa en reposo para el conjunto de productos.",
+   "Usa E = Δmc² para relacionar la diferencia con energía transferida como movimiento o radiación, sin confundirla con desaparición de energía."
+  ],
+  "answer": "A representa fusión y B representa fisión. En los dos modelos, la disminución de masa en reposo equivale a energía transferida.",
+  "quiz": {
+   "q": "¿Qué dato distingue una fusión estelar de una división nuclear en una tabla de estados?",
+   "options": [
+    "Si núcleos ligeros se unen o si un núcleo grande se divide.",
+    "Si la masa en reposo de los productos cambia.",
+    "Si hay alguna energía transferida al entorno."
+   ],
+   "correct": 0,
+   "explanation": "La distinción viene de la estructura antes y después. Un cambio energético aparece en ambos.",
+   "type": "choice",
+   "hint": "Los dos procesos pueden involucrar cambios de energía de enlace."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "Completa con una palabra. En las estrellas, la unión de núcleos ligeros es un ejemplo de ___.",
+    "answers": [
+     "fusión"
+    ],
+    "explanation": "Se unen núcleos ligeros para formar un producto nuclear más ligado.",
+    "hint": "Identifica qué les ocurre a los núcleos de entrada."
+   },
+   {
+    "q": "Un estudiante excluye las partículas emitidas del balance de un modelo de fisión. ¿Qué corrección necesita?",
+    "options": [
+     "Contar solo la energía que quedó en el recipiente del modelo.",
+     "Contar solo el fragmento más grande porque domina la masa.",
+     "Contabilizarlas junto con todos los fragmentos y la energía que salió."
+    ],
+    "correct": 2,
+    "explanation": "Omitir partículas o energía que abandonan el sistema hace incompleta la comparación entre el inicio y los productos.",
+    "type": "choice",
+    "hint": "El límite del balance debe abarcar todas las salidas relevantes."
+   }
+  ],
+  "research": "Compara dos dibujos simplificados de núcleos antes y después en una tabla. Señala qué evidencias permiten distinguir unión y división sin usar el color.",
+  "diagram": {
+   "title": "Cambios en los núcleos",
+   "items": [
+    {
+     "label": "Unión",
+     "detail": "Núcleos ligeros forman productos más ligados."
+    },
+    {
+     "label": "División",
+     "detail": "Un núcleo pesado da fragmentos más ligados."
+    },
+    {
+     "label": "Balance",
+     "detail": "Considera todas las partículas y energías."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Energía de enlace nuclear",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58608/index.cnxml"
+   },
+   {
+    "name": "OpenStax · Fusión nuclear en las estrellas",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58613/index.cnxml"
+   }
+  ],
+  "prompt": "Muéstrame dos esquemas conceptuales de cambios nucleares. Pídeme identificar el proceso, el límite del balance y la forma de energía que se contabiliza.",
+  "iconos": [
+   "⭐",
+   "🔍",
+   "⚖️"
+  ]
+ },
+ {
+  "id": "g11ctf21",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Materia, energía y origen de los elementos",
+  "title": "Un beneficio de la radiación se evalúa junto con su exposición",
+  "intro": "La radiación ionizante permite obtener imágenes, tratar determinados problemas de salud o controlar algunos organismos en procesos industriales regulados. Su capacidad de interactuar con la materia explica tanto los beneficios como los riesgos.",
+  "sections": [
+   {
+    "title": "Evidencia para un beneficio",
+    "text": "Un servicio autorizado compara si una técnica consigue el propósito previsto, por ejemplo una imagen que cambia la decisión clínica. Un resultado útil para un propósito puede ser innecesario en otro caso."
+   },
+   {
+    "title": "Evidencia para un riesgo",
+    "text": "Evalúa quién puede quedar expuesto, qué vigilancia existe y qué alternativas tiene el mismo propósito. Una ficha escolar puede comparar registros de centros autorizados sin determinar tratamientos ni indicar cómo manipular una fuente."
+   }
+  ],
+  "problem": "En un escenario simulado, dos servicios obtienen imágenes útiles para 18 de 20 casos similares. El servicio B registra menor exposición en la comparación, con igual control de calidad y para los mismos casos. ¿Qué conclusión permite y qué condición habría que comprobar antes de generalizarla?",
+  "steps": [
+   "Compara la proporción de imágenes útiles. Ambos obtienen 18/20 = 0,9 en la muestra.",
+   "Examina si la diferencia de exposición se midió con el mismo criterio. El enunciado indica que se mantuvo el control de calidad.",
+   "Limita la comparación a esos casos. Otros pacientes o finalidades pueden cambiar los requisitos de imagen y la decisión corresponde al personal autorizado."
+  ],
+  "answer": "En la muestra comparada, B consigue la misma proporción de resultados útiles con menor exposición. Hacen falta datos pertinentes para juzgar otros escenarios.",
+  "quiz": {
+   "q": "En el debate sobre una técnica de conservación de alimentos autorizada, ¿qué comparación sustenta mejor una decisión?",
+   "options": [
+    "Inferir la seguridad solo a partir del nombre de la técnica.",
+    "Probar si las etiquetas son llamativas y extrapolarlo a la seguridad.",
+    "Medir la conservación lograda y revisar exposición, controles y alternativas en condiciones comparables."
+   ],
+   "correct": 2,
+   "explanation": "La pertinencia depende del beneficio y de cómo se vigilan los riesgos, con comparaciones de condiciones equivalentes.",
+   "type": "choice",
+   "hint": "Distingue un resultado medido de una característica de presentación."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un registro simulado tiene 45 resultados útiles de 50. ¿Qué porcentaje representa? Escribe el número sin signo.",
+    "answers": [
+     "90"
+    ],
+    "explanation": "45 ÷ 50 = 0,9, que equivale al 90 %.",
+    "hint": "Divide útiles entre total y multiplica por 100."
+   },
+   {
+    "q": "Una comunicación escolar afirma que una técnica es segura para cualquier uso porque funcionó en un laboratorio autorizado. ¿Qué falta para sostener esa generalización?",
+    "options": [
+     "Evidencia sobre condiciones de uso específicas, exposición y controles.",
+     "Cambiar la denominación técnica por un nombre más corto.",
+     "Añadir más ejemplos del mismo ensayo sin describir sus condiciones."
+    ],
+    "correct": 0,
+    "explanation": "Un resultado en condiciones controladas sustenta esas condiciones. Para extenderlo debe comprobarse la situación nueva.",
+    "type": "choice",
+    "hint": "La evaluación de riesgo depende de cómo y para qué se emplea una técnica."
+   }
+  ],
+  "research": "Arma una tabla para comparar dos tecnologías simuladas que cumplen un objetivo. Separa eficacia, población expuesta, limitaciones y autoridad responsable.",
+  "diagram": {
+   "title": "Beneficio y control",
+   "items": [
+    {
+     "label": "Resultado útil",
+     "detail": "18 de 20 casos en ambos servicios."
+    },
+    {
+     "label": "Comparación",
+     "detail": "Misma finalidad y control de calidad."
+    },
+    {
+     "label": "Exposición",
+     "detail": "Menor en B durante la comparación."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Aplicaciones médicas y efectos de la radiación",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58614/index.cnxml"
+   }
+  ],
+  "prompt": "Plantea una decisión de servicio público sobre dos técnicas sin recomendaciones médicas. Hazme pedir datos de beneficio y de exposición antes de elegir.",
+  "iconos": [
+   "📈",
+   "🗂️",
+   "🛡️"
+  ]
+ },
+ {
+  "id": "g11ctf22",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Materia, energía y origen de los elementos",
+  "title": "Los primeros núcleos dejaron proporciones que se pueden contrastar",
+  "intro": "El universo temprano se expandió y se enfrió. En una etapa en que ya podían quedar ligados protones y neutrones, se formaron núcleos ligeros, sobre todo de hidrógeno y helio.",
+  "sections": [
+   {
+    "title": "Formación de núcleos y formación de átomos",
+    "text": "En los primeros minutos se pudieron formar núcleos ligeros. Mucho después, al enfriarse más el universo, los electrones pudieron quedar ligados a núcleos para formar átomos neutros. Son dos acontecimientos separados."
+   },
+   {
+    "title": "Comparar predicciones con medidas",
+    "text": "La proporción de helio en gas con poco procesamiento estelar aporta evidencia sobre la etapa temprana. La radiación cósmica de fondo aporta otra evidencia, relacionada con el momento en que la luz pudo propagarse con mayor libertad."
+   }
+  ],
+  "problem": "Como aproximación didáctica, toma 75 unidades de masa de hidrógeno y 25 de helio en una muestra modelo. Cada núcleo de helio tiene aproximadamente cuatro veces la masa de uno de hidrógeno. ¿En qué proporción están los números de núcleos?",
+  "steps": [
+   "Usa la masa de un núcleo de hidrógeno como una unidad. Las 75 unidades equivalen a 75 núcleos en la escala del modelo.",
+   "Divide las 25 unidades de helio entre 4 para obtener 6,25 núcleos en la misma escala proporcional.",
+   "Divide 75 entre 6,25. La proporción por número queda cerca de 12 a 1."
+  ],
+  "answer": "Hay aproximadamente doce núcleos de hidrógeno por cada uno de helio. Una comparación por masa usa otra escala.",
+  "quiz": {
+   "q": "¿Por qué 25 % de helio en masa no implica 25 % de núcleos de helio?",
+   "options": [
+    "Porque los núcleos de helio ocupan menos espacio en el gas.",
+    "Porque cada núcleo de helio aporta más masa que uno de hidrógeno.",
+    "Porque el número de átomos depende de la forma del recipiente."
+   ],
+   "correct": 1,
+   "explanation": "Con menos núcleos de helio se puede reunir una proporción importante de masa.",
+   "type": "choice",
+   "hint": "Separa contar unidades de pesar sus masas."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "En una muestra modelo, 48 unidades de masa se deben a núcleos de helio. Cada núcleo cuenta como 4 unidades. ¿Cuántos núcleos representa?",
+    "answers": [
+     "12"
+    ],
+    "explanation": "48 ÷ 4 = 12 núcleos en el modelo.",
+    "hint": "Divide la masa total del helio entre las unidades por núcleo."
+   },
+   {
+    "q": "¿Cuál distingue de forma adecuada la formación temprana de núcleos y la liberación de la radiación de fondo?",
+    "options": [
+     "Ambas ocurrieron en el mismo instante que el nacimiento de la Tierra.",
+     "La radiación de fondo es una colección de átomos de helio expulsados.",
+     "Se refieren a etapas diferentes del enfriamiento y aportan evidencias complementarias."
+    ],
+    "correct": 2,
+    "explanation": "Los núcleos ligeros se forman antes. Más tarde, la aparición de átomos neutros ayuda a que la radiación se propague libremente.",
+    "type": "choice",
+    "hint": "Sigue la diferencia entre ligar núcleos y ligar electrones a esos núcleos."
+   }
+  ],
+  "research": "Prepara una tabla con dos columnas para abundancias por masa y por número. Explica cómo comprobarías que un texto de divulgación declara qué columna está usando.",
+  "diagram": {
+   "title": "Proporciones tempranas",
+   "items": [
+    {
+     "label": "Por masa",
+     "detail": "75 unidades de H y 25 de He."
+    },
+    {
+     "label": "Por núcleo",
+     "detail": "He aporta unas 4 unidades."
+    },
+    {
+     "label": "Por número",
+     "detail": "Relación cercana a 12 a 1."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Un modelo del universo temprano",
+    "url": "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59977/index.cnxml"
+   },
+   {
+    "name": "OpenStax · Radiación cósmica de fondo",
+    "url": "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59979/index.cnxml"
+   }
+  ],
+  "prompt": "Hazme calcular una razón entre núcleos a partir de masas aproximadas. Luego pídeme explicar por qué ese cálculo complementa la evidencia de la radiación cósmica.",
+  "iconos": [
+   "⚖️",
+   "🔢",
+   "📊"
+  ]
+ },
+ {
+  "id": "g11ctf23",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Materia, energía y origen de los elementos",
+  "title": "La gravedad y la presión marcan etapas de una estrella",
+  "intro": "La gravedad hace que las nubes de gas se contraigan. En el interior de una estrella, el gradiente de presión puede oponerse a esa contracción. La fusión contribuye a mantener la temperatura durante etapas de su vida.",
+  "sections": [
+   {
+    "title": "Una condición de equilibrio",
+    "text": "Una zona interior puede mantenerse estable cuando la tendencia a contraerse por gravedad se compensa con la presión que cambia hacia fuera. Para que las capas exteriores no colapsen, importa cómo varía la presión con la profundidad."
+   },
+   {
+    "title": "Por qué cambia una estrella",
+    "text": "La composición del núcleo cambia al transcurrir las reacciones. Según su masa inicial, una estrella puede alcanzar etapas en las que forma carbono, oxígeno u otros núcleos. Ninguna secuencia simple describe por igual a todas las estrellas."
+   }
+  ],
+  "problem": "En un modelo de evolución se comparan dos fases de una estrella. La primera convierte hidrógeno en helio en el núcleo. La segunda forma carbono en el núcleo a partir de helio, después de una etapa de contracción y calentamiento. Explica qué cambió y qué evidencia ayudaría a situar otra estrella en una fase.",
+  "steps": [
+   "Identifica los núcleos que participan en cada fase y el producto predominante del ejemplo.",
+   "Relaciona la fase posterior con el cambio de composición y condiciones del núcleo. El modelo no supone que todas las estrellas lleguen a todas las fases.",
+   "Para comparar con otra estrella, considera datos de luminosidad, temperatura superficial y composición del espectro junto con un modelo evolutivo."
+  ],
+  "answer": "Cambió la reacción que predomina en el núcleo. Las mediciones de luz y un modelo ayudan a inferir la fase, aun cuando el núcleo no se pueda observar directamente.",
+  "quiz": {
+   "q": "Una estrella estable conserva un tamaño aproximadamente constante durante una etapa. ¿Qué relación física resulta compatible con ese dato?",
+   "options": [
+    "El gradiente de presión sostiene las capas frente a la gravedad.",
+    "La presión exterior es la misma que la del núcleo.",
+    "La gravedad dejó de actuar al iniciarse la fusión."
+   ],
+   "correct": 0,
+   "explanation": "El equilibrio requiere presión que varía con la profundidad para compensar la gravedad.",
+   "type": "choice",
+   "hint": "Considera las fuerzas que tenderían a comprimir cada capa."
+  },
+  "extras": [
+   {
+    "type": "word",
+    "q": "¿Qué elemento forma el caso del modelo al pasar a la fase en que se fusiona helio? Escribe su nombre.",
+    "answers": [
+     "carbono"
+    ],
+    "explanation": "La fase indicada forma carbono en el núcleo a partir de helio.",
+    "hint": "Observa el producto que aparece en la segunda fase del ejemplo."
+   },
+   {
+    "q": "Dos estrellas tienen luminosidad similar y temperaturas superficiales distintas. ¿Qué conclusión editorial es más cuidadosa?",
+    "options": [
+     "Hace falta combinar varias observaciones y modelos para comparar sus fases.",
+     "Tienen necesariamente igual edad porque emiten igual energía por segundo.",
+     "La más fría debe contener menos helio en todos sus niveles."
+    ],
+    "correct": 0,
+    "explanation": "Distintas combinaciones de tamaño, temperatura y masa producen luminosidades comparables. El diagnóstico usa varias evidencias.",
+    "type": "choice",
+    "hint": "Una sola propiedad observada no identifica de manera única la estructura interna."
+   }
+  ],
+  "research": "Examina dos registros estelares simulados con temperatura y luminosidad. Decide qué conclusión se sostiene y qué observación adicional pedirías.",
+  "diagram": {
+   "title": "Cambios de una estrella",
+   "items": [
+    {
+     "label": "Contracción",
+     "detail": "La gravedad concentra el gas."
+    },
+    {
+     "label": "Etapa estable",
+     "detail": "El gradiente de presión sostiene las capas."
+    },
+    {
+     "label": "Evidencia",
+     "detail": "Observaciones y modelos ubican las fases."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Evolución de las estrellas y formación de elementos",
+    "url": "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59928/index.cnxml"
+   },
+   {
+    "name": "OpenStax · Fusión nuclear en las estrellas",
+    "url": "https://github.com/openstax/osbooks-university-physics-bundle/blob/12ebc76dc68a2026b8f6a7b876234d438568836d/modules/m58613/index.cnxml"
+   }
+  ],
+  "prompt": "Hazme interpretar una estrella con datos parciales y justifica por qué conocer solo un color tiene límites al estimar su fase.",
+  "iconos": [
+   "☁️",
+   "⭐",
+   "🔎"
+  ]
+ },
+ {
+  "id": "g11ctf24",
+  "subject": "Ciencia y Tecnología",
+  "grade": 11,
+  "competency": "Explica el mundo físico basándose en conocimientos sobre los seres vivos, materia y energía, biodiversidad, Tierra y universo",
+  "unit": "Materia, energía y origen de los elementos",
+  "title": "Las líneas de un espectro cuentan parte de la historia de los elementos",
+  "intro": "Los espectros muestran patrones de longitudes de onda que permiten inferir qué elementos están presentes en una fuente. Comparar esas huellas con modelos ayuda a explicar de dónde proceden los materiales que formaron planetas.",
+  "sections": [
+   {
+    "title": "Evidencia de composición",
+    "text": "Las líneas se comparan con patrones medidos en laboratorio. Una coincidencia aislada puede solaparse con líneas de otro elemento. Varias coincidencias en un patrón fortalecen la identificación."
+   },
+   {
+    "title": "Evidencia de formación",
+    "text": "Las estrellas fabrican distintos núcleos durante su evolución. Expulsiones estelares y otros fenómenos pueden dispersar o producir elementos pesados. La Tierra incorporó materiales que ya habían pasado por varias generaciones estelares."
+   }
+  ],
+  "problem": "En un espectro ficticio corregido por desplazamiento, aparecen líneas de 410, 434 y 486 nm. El patrón A contiene las tres. El patrón B coincide solo en 486 nm y tiene otras dos líneas que el instrumento habría podido detectar, pero no aparecen. ¿Qué interpretación es más sólida?",
+  "steps": [
+   "Compara el conjunto de líneas y no solo la línea de 486 nm. A coincide en los tres valores.",
+   "Revisa las líneas predichas por B. En el escenario, el instrumento debería detectarlas si B explicara por sí solo la señal registrada.",
+   "Concluye cuál patrón explica mejor esos datos y señala que todavía podría haber otros componentes con líneas débiles."
+  ],
+  "answer": "Los datos favorecen el patrón A. El registro aporta evidencia de composición y puede requerir otras mediciones para detectar componentes menos visibles.",
+  "quiz": {
+   "q": "Una línea coincide a la vez con dos patrones de laboratorio. ¿Qué harías para distinguirlos?",
+   "options": [
+    "Asignarla al elemento con nombre más conocido.",
+    "Comparar otras líneas de ambos patrones que el instrumento pueda resolver.",
+    "Elegir el patrón que tiene la selección de colores más extensa."
+   ],
+   "correct": 1,
+   "explanation": "Las coincidencias adicionales permiten distinguir patrones. Una sola línea compartida no decide.",
+   "type": "choice",
+   "hint": "Busca medidas que predigan resultados diferentes para cada explicación."
+  },
+  "extras": [
+   {
+    "type": "number",
+    "q": "Un espectrómetro muestra líneas a 436 y 488 nm. El patrón de control las sitúa a 434 y 486 nm. ¿Cuántos nanómetros debes restar a cada medida para corregir el desplazamiento uniforme?",
+    "answers": [
+     "2"
+    ],
+    "explanation": "436 − 434 = 2 nm y 488 − 486 = 2 nm. Se restan 2 nm a ambas lecturas.",
+    "hint": "Calcula la diferencia entre cada lectura y su valor de control."
+   },
+   {
+    "q": "¿Qué observación conectaría la evolución de una estrella con el enriquecimiento del espacio cercano?",
+    "options": [
+     "Líneas de elementos identificadas en material expulsado por la estrella.",
+     "La hora local a la que se tomó una fotografía.",
+     "El dato de que la estrella forma una figura conocida en el cielo."
+    ],
+    "correct": 0,
+    "explanation": "El espectro del material expulsado permite cotejar qué elementos llegaron al espacio que rodea la estrella.",
+    "type": "choice",
+    "hint": "Busca una observación sobre la composición de materia que sale de la estrella."
+   }
+  ],
+  "research": "Lee un conjunto de líneas de dos objetos celestes ficticios. Decide qué composición se puede explicar con el patrón disponible y qué medición adicional ayudaría.",
+  "diagram": {
+   "title": "De la luz a los materiales",
+   "items": [
+    {
+     "label": "Líneas medidas",
+     "detail": "Tres longitudes de onda en la simulación."
+    },
+    {
+     "label": "Patrón de laboratorio",
+     "detail": "Coincidencias múltiples fortalecen la inferencia."
+    },
+    {
+     "label": "Historia estelar",
+     "detail": "El material enriquecido llega al gas de nuevas estrellas."
+    }
+   ]
+  },
+  "sources": [
+   {
+    "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+    "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+   },
+   {
+    "name": "Currículo Nacional · Referencia de aprendizaje 21",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=127"
+   },
+   {
+    "name": "MINEDU · Programa Curricular de Secundaria, pág. digital 189",
+    "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=189"
+   },
+   {
+    "name": "OpenStax · Espectros en astronomía",
+    "url": "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59793/index.cnxml"
+   },
+   {
+    "name": "OpenStax · Evolución de las estrellas y formación de elementos",
+    "url": "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59928/index.cnxml"
+   },
+   {
+    "name": "OpenStax · Evidencia observacional de supernovas",
+    "url": "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59934/index.cnxml"
+   }
+  ],
+  "prompt": "Prepárame un espectro con dos líneas que se solapan y otras que permiten comparar. Pídeme argumentar qué patrón explica más observaciones.",
+  "iconos": [
+   "🌈",
+   "🔬",
+   "🌌"
+  ]
+ }
+]
