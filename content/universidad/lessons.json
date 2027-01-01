@@ -91437,5 +91437,2518 @@
         }
       ]
     }
+  },
+  {
+    "id": "u1013",
+    "grade": 5,
+    "subject": "Ciencia de datos",
+    "title": "Escalamiento por extremos sin contaminar la evaluación",
+    "intro": "Si un modelo compara distancias, una variable medida en miles puede dominar a otra medida en décimas. El escalamiento por extremos usa una referencia común que debe aprenderse en el conjunto de ajuste.",
+    "sections": [
+      {
+        "title": "Transformación",
+        "text": "Para mínimo m y máximo M de entrenamiento con M mayor que m, transforma x en (x − m)/(M − m). El mínimo pasa a cero y el máximo a uno. Si ambos coinciden, la variable es constante en ese conjunto y la fórmula no se puede aplicar directamente."
+      },
+      {
+        "title": "Datos posteriores",
+        "text": "Guarda m y M para transformar validación y prueba. Una lectura posterior puede dar un valor mayor que uno o menor que cero. Investiga su origen antes de decidir si debe recortarse. Recalcular extremos por lote cambia el significado de la escala."
+      }
+    ],
+    "problem": "Los tiempos de descarga de un repositorio simulado varían entre 20 y 60 s durante el ajuste. En validación aparecen tiempos de 30 y 70 s. ¿Cómo se transforman?",
+    "steps": [
+      "Usa el intervalo aprendido de 60 − 20 = 40 s. Para 30 s calcula (30 − 20)/40 = 0,25.",
+      "Conserva los mismos extremos para 70 s. La razón (70 − 20)/40 da 1,25."
+    ],
+    "answer": "Los valores son 0,25 y 1,25. El segundo excede el máximo observado durante el ajuste.",
+    "research": "Diseña tres lotes ficticios y transforma el mismo valor con una escala fija y con una escala recalculada en cada lote. Explica la diferencia.",
+    "prompt": "Dame un conjunto de entrenamiento y muestras nuevas, incluida una fuera del intervalo original. Espera que elija los parámetros antes de mostrar las transformaciones.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué datos deben determinar los extremos para evaluar un modelo sin anticipar las muestras de prueba?",
+      "options": [
+        "La unión de entrenamiento y prueba",
+        "Los datos de entrenamiento",
+        "Cada grupo de prueba por separado"
+      ],
+      "correct": 1,
+      "hint": "Pregunta qué información estaba disponible durante el ajuste.",
+      "explanation": "Los extremos estimados con entrenamiento pueden aplicarse a muestras nuevas. Usar los de prueba anticipa información de su distribución."
+    },
+    "sources": [
+      {
+        "name": "Google · Aprendizaje automático · Normalización de datos numéricos",
+        "url": "https://developers.google.com/machine-learning/crash-course/numerical-data/normalization?hl=es-419"
+      },
+      {
+        "name": "Google · Aprendizaje automático · División de conjuntos de datos",
+        "url": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets?hl=es-419"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "Los extremos de ajuste son 10 y 50. ¿Qué valor escalado corresponde a 40?",
+        "answers": [
+          "0,75",
+          "0.75",
+          "3/4"
+        ],
+        "explanation": "La diferencia de 30 se divide entre 40. El resultado es tres cuartos.",
+        "hint": "Resta el mínimo al dato y divide entre la amplitud de ajuste."
+      },
+      {
+        "type": "choice",
+        "q": "Una variable toma el valor 12 en todas las filas de entrenamiento. ¿Qué ocurre al aplicar directamente la fórmula?",
+        "options": [
+          "La escala produce siempre uno",
+          "El denominador vale cero",
+          "Cada registro recibe una posición diferente"
+        ],
+        "correct": 1,
+        "hint": "Compara el máximo con el mínimo.",
+        "explanation": "La amplitud de una variable constante es cero. Debe tratarse con una regla explícita, por ejemplo excluirla del cálculo de distancias."
+      }
+    ],
+    "diagram": {
+      "title": "Escalamiento por extremos sin contaminar la evaluación",
+      "items": [
+        {
+          "label": "Entrenamiento",
+          "detail": "Extremos de 20 y 60 s"
+        },
+        {
+          "label": "Validación",
+          "detail": "30 s se convierte en 0,25"
+        },
+        {
+          "label": "Fuera del intervalo",
+          "detail": "70 s se convierte en 1,25"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1014",
+    "grade": 5,
+    "subject": "Ciencia de datos",
+    "title": "Categorías nominales y vocabulario de entrada",
+    "intro": "Una categoría nominal identifica un grupo sin imponer jerarquía. Convertir nombres en enteros consecutivos puede introducir distancias arbitrarias para un modelo que interpreta esos enteros como cantidades.",
+    "sections": [
+      {
+        "title": "Indicadores binarios",
+        "text": "En una codificación de una sola categoría activa se reserva una columna por valor admitido. En cada fila se escribe uno en la columna correspondiente y cero en las demás. El orden de columnas se fija durante el ajuste."
+      },
+      {
+        "title": "Valores nuevos",
+        "text": "Una posición adicional puede representar valores que no pertenecen al vocabulario conocido. Si una ausencia tiene un significado distinto, asígnale otra posición o una regla específica. Documenta el tratamiento para que el mismo dato produzca siempre el mismo vector."
+      }
+    ],
+    "problem": "Un catálogo simulado distingue libro, mapa y revista, en ese orden. Reserva después una posición para otros formatos y otra para dato ausente. Codifica revista, afiche y una ficha sin formato registrado.",
+    "steps": [
+      "El vector tiene cinco posiciones. Revista activa la tercera y produce (0, 0, 1, 0, 0).",
+      "Afiche tiene un valor conocido por quien registra la ficha pero ajeno al vocabulario. Activa la cuarta posición. La ausencia activa la quinta."
+    ],
+    "answer": "Los tres registros se distinguen sin imponer un orden numérico entre sus formatos.",
+    "research": "Escribe una tabla de indicadores para cuatro materiales de aula, incluyendo una categoría nueva y un registro sin dato. Verifica la suma por fila.",
+    "prompt": "Propón un vocabulario breve de categorías sin jerarquía y dos observaciones difíciles de codificar. Pide que justifique cuándo usar una posición para otros y cuándo registrar ausencia.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué problema puede introducir codificar costa, sierra y selva como 1, 2 y 3 en una distancia numérica?",
+      "options": [
+        "Una columna binaria por región",
+        "Una equivalencia exacta entre todas las distancias",
+        "Una separación artificial entre regiones"
+      ],
+      "correct": 2,
+      "hint": "Compara la distancia de 1 a 2 con la de 1 a 3.",
+      "explanation": "Las etiquetas numéricas hacen parecer que dos regiones están al doble de distancia que otras sin base en el significado de la categoría."
+    },
+    "sources": [
+      {
+        "name": "Google · Aprendizaje automático · Vocabulario y codificación de categorías",
+        "url": "https://developers.google.com/machine-learning/crash-course/categorical-data/one-hot-encoding?hl=es-419"
+      },
+      {
+        "name": "IBM · Ingeniería de características",
+        "url": "https://www.ibm.com/es-es/think/topics/feature-engineering"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "Hay siete categorías admitidas y se reservan dos columnas distintas para otros valores y ausencias. ¿Cuántas columnas usa la codificación completa?",
+        "answers": [
+          "9"
+        ],
+        "explanation": "Las siete posiciones originales más dos adicionales forman nueve columnas.",
+        "hint": "Suma las posiciones de categorías y las especiales."
+      },
+      {
+        "type": "choice",
+        "q": "Durante la evaluación se reordenan las columnas de indicadores sin ajustar el modelo. ¿Qué riesgo aparece?",
+        "options": [
+          "La cantidad de filas se duplica",
+          "Todas las categorías se vuelven ausencias",
+          "Un peso aprendido se aplica a otra categoría"
+        ],
+        "correct": 2,
+        "hint": "Relaciona la posición de cada columna con su significado original.",
+        "explanation": "El modelo conserva los pesos en el orden aprendido. Permutar solo las entradas cambia la categoría asociada a cada peso."
+      }
+    ],
+    "diagram": {
+      "title": "Categorías nominales y vocabulario de entrada",
+      "items": [
+        {
+          "label": "Vocabulario",
+          "detail": "Libro, mapa y revista ocupan las tres primeras posiciones"
+        },
+        {
+          "label": "Otro formato",
+          "detail": "Afiche activa la cuarta posición"
+        },
+        {
+          "label": "Ausencia",
+          "detail": "La falta de dato activa la quinta posición"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1015",
+    "grade": 5,
+    "subject": "Ciencia de datos",
+    "title": "Interacciones entre atributos de un modelo",
+    "intro": "Una interacción permite expresar que el efecto de una variable cambia según el valor de otra. Es útil cuando sumar efectos independientes deja un patrón sistemático sin representar.",
+    "sections": [
+      {
+        "title": "Dos indicadores",
+        "text": "Sean A y B variables que valen cero o uno. El producto AB vale uno únicamente cuando ambas están activas. Ese producto puede incorporarse como otra columna del conjunto de datos."
+      },
+      {
+        "title": "Contraste de diferencias",
+        "text": "En la predicción b + aA + cB + dAB, activar A añade a cuando B vale cero y añade a + d cuando B vale uno. El coeficiente d mide el cambio entre esos dos efectos dentro del modelo, sin demostrar causalidad."
+      }
+    ],
+    "problem": "Para una feria simulada, A indica sábado y B indica exposición temporal. Se predicen visitas con 40 + 12A + 8B + 10AB. ¿Cuánto cambia la predicción al pasar de otro día a sábado con y sin exposición?",
+    "steps": [
+      "Sin exposición, B vale cero. La predicción pasa de 40 a 52, un incremento de 12.",
+      "Con exposición, B vale uno. La predicción pasa de 48 a 70, un incremento de 22. Compara 22 con 12."
+    ],
+    "answer": "El aumento asociado al sábado es 10 visitas mayor cuando hay exposición, según el modelo simulado.",
+    "research": "Construye una tabla de cuatro combinaciones para un modelo con interacción negativa. Identifica cuándo disminuye el efecto de activar el primer atributo.",
+    "prompt": "Dame cuatro predicciones para dos indicadores binarios. Espera que calcule dos diferencias y deduzca el coeficiente de interacción. Pídeme separar predicción y causalidad.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Cuándo vale uno la columna AB formada por dos indicadores binarios?",
+      "options": [
+        "Al activarse A y B juntos",
+        "Al activarse cualquiera, incluso uno solo",
+        "Al coincidir ambos en cero"
+      ],
+      "correct": 0,
+      "hint": "Multiplica los valores como enteros.",
+      "explanation": "Solo el producto 1 × 1 resulta uno. Una entrada cero anula el producto."
+    },
+    "sources": [
+      {
+        "name": "Google · Aprendizaje automático · Combinaciones de atributos",
+        "url": "https://developers.google.com/machine-learning/crash-course/categorical-data/feature-crosses?hl=es-419"
+      },
+      {
+        "name": "IBM · Ingeniería de características",
+        "url": "https://www.ibm.com/es-es/think/topics/feature-engineering"
+      },
+      {
+        "name": "Google · Aprendizaje automático · Regresión lineal",
+        "url": "https://developers.google.com/machine-learning/crash-course/linear-regression?hl=es-419"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "Activar A suma 6 cuando B vale cero y suma 15 cuando B vale uno. ¿Cuánto vale el coeficiente d de AB?",
+        "answers": [
+          "9"
+        ],
+        "explanation": "La diferencia entre 15 y 6 es 9. Esa cantidad se añade al efecto de A cuando B está activo.",
+        "hint": "Resta el efecto inicial al efecto con B activo."
+      },
+      {
+        "type": "choice",
+        "q": "En el modelo 20 + 4A + 7B − 3AB, ¿qué cambio produce activar A si B ya vale uno?",
+        "options": [
+          "Aumenta en 1",
+          "Aumenta en 4",
+          "Disminuye en 3"
+        ],
+        "correct": 0,
+        "hint": "Conserva B fijo y compara los dos valores posibles de A.",
+        "explanation": "El aporte directo de A es 4 y la interacción descuenta 3. La diferencia neta es una unidad."
+      }
+    ],
+    "diagram": {
+      "title": "Interacciones entre atributos de un modelo",
+      "items": [
+        {
+          "label": "Sin exposición",
+          "detail": "De 40 a 52 visitas previstas"
+        },
+        {
+          "label": "Con exposición",
+          "detail": "De 48 a 70 visitas previstas"
+        },
+        {
+          "label": "Interacción",
+          "detail": "El cambio pasa de 12 a 22 visitas"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1016",
+    "grade": 5,
+    "subject": "Ciencia de datos",
+    "title": "Pérdida cuadrática y errores concentrados",
+    "intro": "Dos modelos pueden tener el mismo error absoluto promedio y diferir en la frecuencia de errores grandes. Elevar cada residuo al cuadrado da más peso a los desvíos de mayor magnitud.",
+    "sections": [
+      {
+        "title": "Residuos",
+        "text": "Define el residuo como observado menos predicho. El error cuadrático medio, ECM, es la suma de los cuadrados de esos residuos dividida entre la cantidad de predicciones evaluadas. Usa el mismo conjunto para los dos modelos."
+      },
+      {
+        "title": "Volver a la unidad original",
+        "text": "La raíz del ECM se expresa en la unidad de la respuesta. Si se miden minutos, el ECM se expresa en minutos cuadrados y su raíz en minutos. La raíz conserva el orden entre modelos evaluados por ECM."
+      }
+    ],
+    "problem": "Dos pronósticos simulados de tiempos de espera producen residuos en minutos. A tiene 0, 0, 0 y 8. B tiene 2, −2, 2 y −2. ¿Qué modelo favorece la raíz del ECM?",
+    "steps": [
+      "Las magnitudes suman 8 en ambos casos. Para A, el único error no nulo aporta 64 al total cuadrático. Divide entre cuatro y extrae la raíz de 16.",
+      "Para B, los cuatro residuos aportan 4 cada uno. El ECM es 16/4 = 4 y su raíz vale 2."
+    ],
+    "answer": "La raíz del ECM favorece a B con 2 minutos frente a 4 de A, aunque ambos tienen error absoluto medio de 2 minutos.",
+    "research": "Crea dos series de cinco residuos con igual suma de magnitudes y diferente concentración. Decide qué métrica usarías si los retrasos grandes fueran especialmente costosos.",
+    "prompt": "Dame residuos de dos modelos simulados y deja que anticipe cuál tendrá mayor pérdida cuadrática. Pide que compruebe mi respuesta y que interprete las unidades.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué aporte hace un residuo de −6 al total de cuadrados?",
+      "options": [
+        "6",
+        "−36",
+        "36"
+      ],
+      "correct": 2,
+      "hint": "Multiplica el residuo por sí mismo.",
+      "explanation": "El cuadrado de un número negativo es positivo. El error conserva magnitud y pierde el signo en esta suma."
+    },
+    "sources": [
+      {
+        "name": "Google · Regresión lineal · Funciones de pérdida",
+        "url": "https://developers.google.com/machine-learning/crash-course/linear-regression/loss?hl=es-419"
+      },
+      {
+        "name": "IBM · Regresión lineal",
+        "url": "https://www.ibm.com/es-es/think/topics/linear-regression"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "Cuatro residuos son 3, −3, 3 y −3. ¿Cuál es su error cuadrático medio?",
+        "answers": [
+          "9"
+        ],
+        "explanation": "Los cuatro cuadrados valen 9. El promedio de esos cuatro valores también es 9.",
+        "hint": "Calcula cada cuadrado antes de promediar."
+      },
+      {
+        "type": "choice",
+        "q": "Si una distancia se predice en kilómetros, ¿en qué unidad se interpreta la raíz del ECM?",
+        "options": [
+          "Porcentaje necesariamente",
+          "Kilómetros",
+          "Kilómetros cuadrados"
+        ],
+        "correct": 1,
+        "hint": "Sigue la unidad al elevar al cuadrado y al extraer raíz.",
+        "explanation": "La pérdida cuadrática usa kilómetros cuadrados y su raíz recupera kilómetros."
+      }
+    ],
+    "diagram": {
+      "title": "Pérdida cuadrática y errores concentrados",
+      "items": [
+        {
+          "label": "Modelo A",
+          "detail": "Un error de 8 minutos y tres ceros"
+        },
+        {
+          "label": "Modelo B",
+          "detail": "Cuatro errores de magnitud 2 minutos"
+        },
+        {
+          "label": "Raíz del ECM",
+          "detail": "4 minutos para A y 2 minutos para B"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1017",
+    "grade": 5,
+    "subject": "Ciencia de datos",
+    "title": "Un paso del descenso de gradiente",
+    "intro": "Entrenar por descenso de gradiente consiste en modificar parámetros para reducir una pérdida. En una dimensión, la derivada local orienta el cambio y la tasa de aprendizaje regula su tamaño.",
+    "sections": [
+      {
+        "title": "Actualizar un parámetro",
+        "text": "Si w es el valor actual, g la derivada de la pérdida y α una tasa positiva, el siguiente valor es w − αg. Una derivada negativa produce un aumento de w. La actualización usa la derivada en el punto de partida."
+      },
+      {
+        "title": "Comprobar la pérdida",
+        "text": "Para la pérdida de práctica L(w) = (w − 3)², la derivada es 2(w − 3). Una tasa muy grande puede cruzar el mínimo y aumentar la pérdida. Evalúa L después de cada paso para comprobar el efecto."
+      }
+    ],
+    "problem": "En una simulación se parte de w = 1 con L(w) = (w − 3)². Compara un paso con α = 0,25 y otro desde el mismo inicio con α = 1,5.",
+    "steps": [
+      "En w = 1 la derivada es −4 y la pérdida inicial vale 4. Con tasa 0,25, el parámetro pasa a 1 − 0,25 × (−4) = 2 y la pérdida baja a 1.",
+      "Con tasa 1,5 desde w = 1, el parámetro salta a 7. La pérdida sube a (7 − 3)² = 16."
+    ],
+    "answer": "La tasa menor se acerca al mínimo en este paso. La mayor lo sobrepasa y termina más lejos.",
+    "research": "Dibuja la parábola y registra tres pasos sucesivos desde w = 5 con tasa 0,25. Comprueba si se reduce la distancia al mínimo.",
+    "prompt": "Elige una función cuadrática sencilla y una tasa de aprendizaje. Pídeme calcular la derivada en el punto actual, actualizar el parámetro y comprobar la pérdida antes de repetir.",
+    "quiz": {
+      "type": "choice",
+      "q": "Si la derivada es positiva y la tasa también, ¿cómo cambia w en un paso de descenso?",
+      "options": [
+        "Disminuye",
+        "Permanece igual",
+        "Aumenta"
+      ],
+      "correct": 0,
+      "hint": "Identifica qué signo tiene la cantidad que se resta.",
+      "explanation": "El producto de dos cantidades positivas es positivo. Restarlo disminuye el parámetro."
+    },
+    "sources": [
+      {
+        "name": "Google · Regresión lineal · Descenso de gradientes",
+        "url": "https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent?hl=es-419"
+      },
+      {
+        "name": "Google · Regresión lineal · Hiperparámetros",
+        "url": "https://developers.google.com/machine-learning/crash-course/linear-regression/hyperparameters?hl=es-419"
+      },
+      {
+        "name": "Google · Regresión lineal · Funciones de pérdida",
+        "url": "https://developers.google.com/machine-learning/crash-course/linear-regression/loss?hl=es-419"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con w = 5, derivada g = 4 y tasa α = 0,5, ¿cuál es el siguiente valor de w?",
+        "answers": [
+          "3"
+        ],
+        "explanation": "La actualización da 5 − 0,5 × 4 = 3.",
+        "hint": "Multiplica la tasa por la derivada y resta ese producto."
+      },
+      {
+        "type": "choice",
+        "q": "Un paso cruza el mínimo de una parábola y la pérdida aumenta. ¿Qué comparación ayuda a estudiar el problema?",
+        "options": [
+          "Concluir que cualquier paso aumenta la pérdida",
+          "Cambiar a la vez los datos y la función de pérdida",
+          "Probar una tasa menor desde el mismo punto"
+        ],
+        "correct": 2,
+        "hint": "Aísla el tamaño de actualización de las demás condiciones.",
+        "explanation": "Mantener el punto inicial y la función permite evaluar si el salto excesivo se debía al tamaño de la tasa."
+      }
+    ],
+    "diagram": {
+      "title": "Un paso del descenso de gradiente",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "w = 1 con derivada −4 y pérdida 4"
+        },
+        {
+          "label": "Tasa 0,25",
+          "detail": "w pasa a 2 y la pérdida baja a 1"
+        },
+        {
+          "label": "Tasa 1,5",
+          "detail": "w pasa a 7 y la pérdida sube a 16"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1018",
+    "grade": 5,
+    "subject": "Ciencia de datos",
+    "title": "Regularización cuadrática de los coeficientes",
+    "intro": "La regularización L2 añade al ajuste un costo asociado a coeficientes grandes. Puede reducir la sensibilidad a variaciones de la muestra, aunque una penalización excesiva puede ocultar patrones útiles.",
+    "sections": [
+      {
+        "title": "Objetivo penalizado",
+        "text": "En esta convención se minimiza J = ECM + λΣw². Suma los cuadrados de los pesos indicados y multiplica por λ, que es no negativo. El término independiente queda fuera de la penalización en este ejercicio."
+      },
+      {
+        "title": "Elección de intensidad",
+        "text": "Compara candidatos en escalas compatibles. Si una característica cambia de unidad, su peso puede variar sin que cambie la predicción. Escala con parámetros de entrenamiento y elige λ según la validación, reservando la prueba final."
+      }
+    ],
+    "problem": "Dos ajustes simulados usan los mismos atributos escalados. A tiene ECM de entrenamiento 4 y pesos 3 y 4. B tiene ECM 6 y pesos 1 y 2. ¿Cuál minimiza J entre ambos para λ = 0,2?",
+    "steps": [
+      "Para A suma 3² + 4² = 25. La penalización vale 5 y J resulta 4 + 5 = 9.",
+      "Para B suma 1² + 2² = 5. La penalización vale 1 y J resulta 6 + 1 = 7."
+    ],
+    "answer": "B tiene menor objetivo penalizado. Se requiere validación aparte para comparar el desempeño con datos nuevos.",
+    "research": "Repite el cálculo con λ igual a cero y a 0,1. Describe si cambia el orden de los dos candidatos o si se produce un empate.",
+    "prompt": "Dame dos combinaciones de pesos y errores de entrenamiento. Espera que determine el valor de λ para el cual empatan y pregúntame cómo evaluaría la generalización.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué ocurre con el objetivo indicado si λ vale cero?",
+      "options": [
+        "Se anula toda la pérdida",
+        "Coincide con el ECM",
+        "Todos los pesos se vuelven cero"
+      ],
+      "correct": 1,
+      "hint": "Observa cuál de los dos términos contiene λ.",
+      "explanation": "Con λ igual a cero desaparece únicamente el término de penalización y permanece el error cuadrático."
+    },
+    "sources": [
+      {
+        "name": "Google · Aprendizaje automático · Regularización L2",
+        "url": "https://developers.google.com/machine-learning/crash-course/overfitting/regularization?hl=es-419"
+      },
+      {
+        "name": "IBM · Regularización",
+        "url": "https://www.ibm.com/es-es/think/topics/regularization"
+      },
+      {
+        "name": "Google · Aprendizaje automático · Normalización de datos numéricos",
+        "url": "https://developers.google.com/machine-learning/crash-course/numerical-data/normalization?hl=es-419"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "Para pesos −2 y 4 con λ = 0,5, ¿cuánto se añade al ECM como penalización?",
+        "answers": [
+          "10"
+        ],
+        "explanation": "La suma de cuadrados es 4 + 16 = 20. Multiplicar por 0,5 añade 10.",
+        "hint": "Eleva cada peso al cuadrado antes de sumarlos."
+      },
+      {
+        "type": "choice",
+        "q": "¿Por qué conviene revisar las escalas antes de penalizar los coeficientes?",
+        "options": [
+          "Cambiar unidades puede alterar el tamaño del peso sin alterar la predicción",
+          "La penalización solo admite pesos positivos",
+          "Todas las variables deben tener el mismo significado"
+        ],
+        "correct": 0,
+        "hint": "Piensa en expresar la misma longitud en metros o centímetros.",
+        "explanation": "Al multiplicar una variable por cien, un peso cien veces menor conserva su aporte. La penalización depende de ese tamaño."
+      }
+    ],
+    "diagram": {
+      "title": "Regularización cuadrática de los coeficientes",
+      "items": [
+        {
+          "label": "Candidato A",
+          "detail": "ECM 4 y suma de cuadrados 25"
+        },
+        {
+          "label": "Candidato B",
+          "detail": "ECM 6 y suma de cuadrados 5"
+        },
+        {
+          "label": "Con λ = 0,2",
+          "detail": "Los objetivos son 9 y 7 respectivamente"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1019",
+    "grade": 5,
+    "subject": "Ciencia de datos",
+    "title": "De un puntaje lineal a una probabilidad logística",
+    "intro": "La regresión logística binaria convierte un puntaje real en una probabilidad estimada entre cero y uno. Decidir una clase exige además una regla de umbral.",
+    "sections": [
+      {
+        "title": "Función sigmoidea",
+        "text": "Para puntaje z, la probabilidad es p = 1/(1 + exp(−z)). Aquí exp representa la función exponencial de base e. Si z vale cero, p vale 0,5. Al aumentar z también aumenta p, pero la relación es curva."
+      },
+      {
+        "title": "Decisión",
+        "text": "Fija una regla explícita para los empates. En esta ficha se asigna la clase positiva cuando p es mayor o igual al umbral. Cambiar el umbral altera la decisión sin modificar la probabilidad calculada."
+      }
+    ],
+    "problem": "En un catálogo simulado se estima si una ficha necesita revisión de formato. Su puntaje z cumple exp(−z) = 0,25. Compara la decisión con umbrales 0,75 y 0,85.",
+    "steps": [
+      "Calcula p = 1/(1 + 0,25) = 1/1,25 = 0,8.",
+      "La probabilidad alcanza 0,75 y queda por debajo de 0,85. Aplica la misma regla en las dos comparaciones."
+    ],
+    "answer": "La ficha se selecciona con umbral 0,75 y se excluye con 0,85. La estimación permanece en 0,8.",
+    "research": "Prepara una tabla con exp(−z) igual a 4, 1 y 0,25. Calcula las probabilidades y compara decisiones para dos umbrales distintos.",
+    "prompt": "Dame los valores exponenciales de tres puntajes simulados. Pídeme obtener las probabilidades sin calculadora y justificar qué ocurre si una coincide con el umbral.",
+    "quiz": {
+      "type": "choice",
+      "q": "Si z = 0 y exp(0) = 1, ¿qué probabilidad estima la sigmoidea?",
+      "options": [
+        "0,5",
+        "1",
+        "0"
+      ],
+      "correct": 0,
+      "hint": "Sustituye el valor de la exponencial en el denominador.",
+      "explanation": "La expresión se vuelve 1/(1 + 1), que equivale a la mitad."
+    },
+    "sources": [
+      {
+        "name": "Google · Regresión logística · Función sigmoidea",
+        "url": "https://developers.google.com/machine-learning/crash-course/logistic-regression/sigmoid-function?hl=es-419"
+      },
+      {
+        "name": "IBM · Regresión logística",
+        "url": "https://www.ibm.com/es-es/think/topics/logistic-regression"
+      },
+      {
+        "name": "Google · Clasificación · Umbrales y matriz de confusión",
+        "url": "https://developers.google.com/machine-learning/crash-course/classification/thresholding?hl=es-419"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "Para un puntaje con exp(−z) = 3, ¿qué probabilidad estima el modelo expresada en porcentaje?",
+        "answers": [
+          "25"
+        ],
+        "explanation": "La probabilidad es 1/(1 + 3) = 0,25, equivalente a 25 %.",
+        "hint": "Calcula la fracción y luego multiplica por cien."
+      },
+      {
+        "type": "choice",
+        "q": "Se conserva el modelo y se eleva el umbral de 0,6 a 0,8. ¿Qué ocurre con una estimación de 0,7?",
+        "options": [
+          "Pasa de negativa a positiva",
+          "La probabilidad aumenta a 0,8",
+          "Pasa de positiva a negativa"
+        ],
+        "correct": 2,
+        "hint": "Compara el valor fijo con cada frontera.",
+        "explanation": "El valor 0,7 alcanza la primera frontera y queda debajo de la segunda. El puntaje del modelo no cambió."
+      }
+    ],
+    "diagram": {
+      "title": "De un puntaje lineal a una probabilidad logística",
+      "items": [
+        {
+          "label": "Puntaje",
+          "detail": "La exponencial de −z vale 0,25"
+        },
+        {
+          "label": "Sigmoidea",
+          "detail": "La probabilidad estimada es 0,8"
+        },
+        {
+          "label": "Decisión",
+          "detail": "Supera 0,75 y queda por debajo de 0,85"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1020",
+    "grade": 5,
+    "subject": "Ciencia de datos",
+    "title": "Área bajo la curva ROC por comparación de pares",
+    "intro": "El área bajo la curva ROC, abreviada AUC, resume qué tan bien ordena un clasificador binario los ejemplos positivos por encima de los negativos al variar el umbral.",
+    "sections": [
+      {
+        "title": "Pares comparables",
+        "text": "Forma todos los pares con un ejemplo positivo real y uno negativo real. Con P positivos y N negativos hay P × N pares. Se requiere por lo menos un ejemplo de cada clase para este cálculo."
+      },
+      {
+        "title": "Puntaje por par",
+        "text": "Si un puntaje mayor indica mayor afinidad con la clase positiva, asigna un punto cuando el positivo supera al negativo y medio punto cuando empatan. Divide el total entre los pares. Este resultado mide ordenamiento y por sí solo no garantiza probabilidades bien calibradas."
+      }
+    ],
+    "problem": "En un catálogo simulado, dos fichas de la categoría buscada reciben puntajes 0,9 y 0,4. Dos de otra categoría reciben 0,4 y 0,2. Calcula el AUC.",
+    "steps": [
+      "La ficha positiva con 0,9 supera a los dos negativos y aporta dos puntos.",
+      "La positiva con 0,4 empata con una negativa y supera a la otra. Aporta 1,5 puntos. Divide 3,5 entre los cuatro pares."
+    ],
+    "answer": "El AUC es 0,875. Un empate aporta la mitad de una comparación favorable.",
+    "research": "Dibuja una matriz de tres positivos por dos negativos. Completa sus seis celdas con uno, medio o cero y verifica cómo afecta un solo cambio de orden.",
+    "prompt": "Dame pocos puntajes simulados de ambas clases, incluido un empate. Espera que cuente los pares y luego pídeme explicar por qué el área no fija un umbral de uso.",
+    "quiz": {
+      "type": "choice",
+      "q": "Una muestra tiene tres positivos y cuatro negativos. ¿Cuántos pares entre clases se comparan?",
+      "options": [
+        "21",
+        "7",
+        "12"
+      ],
+      "correct": 2,
+      "hint": "Cada positivo se enfrenta a todos los negativos.",
+      "explanation": "Los tres positivos generan cuatro pares cada uno, de modo que el total es 3 × 4."
+    },
+    "sources": [
+      {
+        "name": "Google · Clasificación · Curvas ROC y área bajo la curva",
+        "url": "https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc?hl=es-419"
+      },
+      {
+        "name": "Google · Clasificación · Umbrales y matriz de confusión",
+        "url": "https://developers.google.com/machine-learning/crash-course/classification/thresholding?hl=es-419"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "Los positivos obtienen 9 y 5 puntos. Los negativos obtienen 7 y 2. ¿Cuál es el AUC expresado en porcentaje?",
+        "answers": [
+          "75"
+        ],
+        "explanation": "El 9 gana dos comparaciones y el 5 gana una. Tres de cuatro equivalen a 75 %.",
+        "hint": "Cuenta cuántos negativos supera cada positivo y divide entre cuatro pares."
+      },
+      {
+        "type": "choice",
+        "q": "Si todos los ejemplos de ambas clases reciben exactamente el mismo puntaje, ¿qué AUC se obtiene?",
+        "options": [
+          "0,5",
+          "0",
+          "1"
+        ],
+        "correct": 0,
+        "hint": "Evalúa la aportación de cada empate.",
+        "explanation": "Todos los pares aportan medio punto. El promedio es 0,5 con cualquier cantidad positiva de ejemplos de ambas clases."
+      }
+    ],
+    "diagram": {
+      "title": "Área bajo la curva ROC por comparación de pares",
+      "items": [
+        {
+          "label": "Pares",
+          "detail": "2 positivos por 2 negativos"
+        },
+        {
+          "label": "Comparaciones",
+          "detail": "Tres victorias y un empate"
+        },
+        {
+          "label": "AUC",
+          "detail": "3,5 puntos entre 4 pares dan 0,875"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1021",
+    "grade": 5,
+    "subject": "Ciencia de datos",
+    "title": "Divisiones de un árbol e impureza de Gini",
+    "intro": "Un árbol de clasificación separa ejemplos mediante reglas. Para elegir una división se puede medir cuánto disminuye la mezcla de clases dentro de los grupos resultantes.",
+    "sections": [
+      {
+        "title": "Impureza binaria",
+        "text": "Si p es la proporción de positivos de un nodo, su impureza de Gini es 2p(1 − p). Vale cero en un nodo puro y alcanza 0,5 cuando ambas clases tienen igual frecuencia."
+      },
+      {
+        "title": "Mejora ponderada",
+        "text": "Calcula la impureza de cada hijo y multiplícala por su fracción de observaciones respecto del nodo padre. Resta la suma ponderada a la impureza inicial. Favorece una mayor reducción al comparar reglas sobre el mismo nodo."
+      }
+    ],
+    "problem": "Un nodo simulado contiene cuatro etiquetas A y cuatro B. Una regla genera un hijo con tres A y una B, y otro con una A y tres B. Calcula la reducción de impureza.",
+    "steps": [
+      "En el padre p = 0,5 y la impureza vale 0,5. Las proporciones de A en los hijos son 0,75 y 0,25.",
+      "Cada hijo tiene impureza 2 × 0,75 × 0,25 = 0,375. Con pesos de un medio la suma ponderada es 0,375."
+    ],
+    "answer": "La reducción es 0,5 − 0,375 = 0,125. Sigue habiendo mezcla en ambos hijos.",
+    "research": "Compara esta división con separar dos etiquetas A en un hijo puro y dejar las otras seis observaciones en el segundo hijo. Usa los tamaños reales como pesos.",
+    "prompt": "Proporciona dos divisiones posibles de un mismo nodo con clases de fichas escolares. Pídeme verificar primero los totales y después calcular la mejora ponderada de cada regla.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué composición tiene impureza de Gini igual a cero?",
+      "options": [
+        "Cinco A y una B",
+        "Seis A y ninguna B",
+        "Tres A y tres B"
+      ],
+      "correct": 1,
+      "hint": "Sustituye la proporción de A en 2p(1 − p).",
+      "explanation": "Un nodo de una sola clase tiene p igual a uno o a cero. En ambos casos el producto se anula."
+    },
+    "sources": [
+      {
+        "name": "IBM · Árboles de decisión",
+        "url": "https://www.ibm.com/es-es/think/topics/decision-trees"
+      },
+      {
+        "name": "Google · Bosques de decisión · División para clasificación binaria",
+        "url": "https://developers.google.com/machine-learning/decision-forests/binary-classification?hl=es-419"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "En un nodo binario, la proporción positiva es 0,2. ¿Cuánto vale la impureza de Gini?",
+        "answers": [
+          "0,32",
+          "0.32"
+        ],
+        "explanation": "La expresión 2 × 0,2 × 0,8 da 0,32.",
+        "hint": "Calcula el complemento de 0,2 antes de multiplicar."
+      },
+      {
+        "type": "choice",
+        "q": "Una regla deja dos ejemplos en un hijo y ocho en otro. ¿Qué pesos deben usarse para sus impurezas, respectivamente?",
+        "options": [
+          "0,8 y 0,2",
+          "0,2 y 0,8",
+          "0,5 y 0,5"
+        ],
+        "correct": 1,
+        "hint": "Divide el tamaño de cada hijo entre el tamaño del padre.",
+        "explanation": "El primer hijo reúne dos de diez y el segundo ocho de diez. Una media simple daría demasiado peso al grupo pequeño."
+      }
+    ],
+    "diagram": {
+      "title": "Divisiones de un árbol e impureza de Gini",
+      "items": [
+        {
+          "label": "Nodo inicial",
+          "detail": "Cuatro A y cuatro B tienen impureza 0,5"
+        },
+        {
+          "label": "Dos hijos",
+          "detail": "Cada grupo de cuatro tiene impureza 0,375"
+        },
+        {
+          "label": "Reducción",
+          "detail": "0,125 de mejora ponderada"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1022",
+    "grade": 5,
+    "subject": "Ciencia de datos",
+    "title": "Clasificación por vecinos cercanos",
+    "intro": "El método de los k vecinos más próximos clasifica una observación nueva a partir de ejemplos etiquetados cercanos. La elección de distancia y escala define qué significa cercanía.",
+    "sections": [
+      {
+        "title": "Distancia en dos variables",
+        "text": "Para comparar un punto con otro, resta sus coordenadas respectivas, eleva cada diferencia al cuadrado y suma. La distancia euclidiana es la raíz de esa suma. Para ordenar vecinos basta comparar las sumas antes de extraer la raíz."
+      },
+      {
+        "title": "Votación",
+        "text": "Selecciona los k ejemplos de menor distancia y cuenta sus etiquetas. Aquí cada vecino pesa lo mismo. Conviene definir un criterio de empate y usar escalas compatibles para evitar que una variable domine por su unidad."
+      }
+    ],
+    "problem": "Una pieza simulada se representa por el punto (2, 2). Las referencias son A en (2, 3), B en (4, 2), B en (2, 5) y A en (6, 2). ¿Qué clases se asignan con k = 1 y k = 3?",
+    "steps": [
+      "Los cuadrados de las distancias son 1, 4, 9 y 16. La etiqueta más próxima es A.",
+      "Los tres ejemplos más cercanos tienen etiquetas A, B y B. En la votación sin ponderar gana B por dos votos contra uno."
+    ],
+    "answer": "Con un vecino se predice A. Con tres vecinos se predice B para el mismo punto.",
+    "research": "Ubica las cinco piezas en un plano y cambia la escala de una coordenada en todos los puntos. Comprueba si cambia el orden de las distancias.",
+    "prompt": "Propón cuatro referencias con dos etiquetas y una observación nueva. Pídeme justificar el orden de distancias, emitir votos y explicar qué hacer si hay empate en la frontera.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Por qué se pueden ordenar distancias euclidianas sin extraer las raíces?",
+      "options": [
+        "La raíz conserva el orden de valores no negativos",
+        "La raíz siempre vale uno",
+        "Los puntos comparten necesariamente una coordenada"
+      ],
+      "correct": 0,
+      "hint": "Compara la raíz de dos números positivos ordenados.",
+      "explanation": "La raíz cuadrada es creciente en los valores no negativos, así que el vecino más cercano sigue siendo el mismo."
+    },
+    "sources": [
+      {
+        "name": "IBM · Algoritmo de k vecinos más próximos",
+        "url": "https://www.ibm.com/es-es/think/topics/knn"
+      },
+      {
+        "name": "Google · Aprendizaje automático · Normalización de datos numéricos",
+        "url": "https://developers.google.com/machine-learning/crash-course/numerical-data/normalization?hl=es-419"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Qué distancia euclidiana hay entre (1, 2) y (4, 6)?",
+        "answers": [
+          "5"
+        ],
+        "explanation": "Las diferencias son 3 y 4. La raíz de 9 + 16 es 5.",
+        "hint": "Calcula las diferencias entre coordenadas y suma sus cuadrados."
+      },
+      {
+        "type": "choice",
+        "q": "Con k = 5 se observan etiquetas A, B, A, B y B en orden de cercanía. ¿Qué predice la votación sin ponderar?",
+        "options": [
+          "Empate por haber dos clases",
+          "A por ser la más próxima",
+          "B por tres votos"
+        ],
+        "correct": 2,
+        "hint": "Cada uno de los cinco vecinos emite un solo voto.",
+        "explanation": "Tres votos para B superan los dos de A. El orden interno de los cinco no cambia la mayoría."
+      }
+    ],
+    "diagram": {
+      "title": "Clasificación por vecinos cercanos",
+      "items": [
+        {
+          "label": "Punto nuevo",
+          "detail": "Coordenadas (2, 2)"
+        },
+        {
+          "label": "Distancias",
+          "detail": "1, 2, 3 y 4 para A, B, B y A"
+        },
+        {
+          "label": "Votos",
+          "detail": "A gana con k = 1 y B gana con k = 3"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1023",
+    "grade": 5,
+    "subject": "Ciencia de datos",
+    "title": "Una iteración de agrupamiento por k medias",
+    "intro": "El método de k medias organiza observaciones sin etiquetas previas. Alterna entre asignar cada punto al centro más cercano y recalcular esos centros con los miembros de cada grupo.",
+    "sections": [
+      {
+        "title": "Asignación simultánea",
+        "text": "Fija los centros durante toda la ronda de asignación. Con una sola variable, compara distancias absolutas. Si hay empates, usa una regla previamente definida para hacer reproducible el cálculo."
+      },
+      {
+        "title": "Actualización",
+        "text": "Sustituye cada centro por el promedio de sus puntos asignados. En varias dimensiones promedia cada coordenada por separado. Repite hasta estabilizar las asignaciones o cumplir el criterio de parada. Diferentes centros iniciales pueden producir distintos resultados."
+      }
+    ],
+    "problem": "Las duraciones simuladas de seis actividades son 2, 4, 6, 12, 14 y 16 minutos. Usa dos centros iniciales de 2 y 16 minutos. ¿Qué ocurre tras una ronda?",
+    "steps": [
+      "El punto medio entre centros es 9. Las tres primeras duraciones quedan más cerca de 2 y las restantes más cerca de 16.",
+      "Recalcula los centros como (2 + 4 + 6)/3 = 4 y (12 + 14 + 16)/3 = 14. El nuevo punto medio sigue en 9."
+    ],
+    "answer": "Los centros pasan a 4 y 14 minutos. Otra asignación mantendría los mismos grupos.",
+    "research": "Repite una ronda con centros iniciales 2 y 6. Si hay empate, elige el centro menor. Contrasta las asignaciones con el primer caso.",
+    "prompt": "Simula un agrupamiento de tiempos de lectura sin etiquetas previas. Pide que complete la ronda de asignación antes de calcular promedios y que compruebe la siguiente ronda.",
+    "quiz": {
+      "type": "choice",
+      "q": "Con centros en 3 y 11, ¿a qué centro se asigna el valor 6?",
+      "options": [
+        "Al de 11",
+        "Al de 3",
+        "A ambos por empate"
+      ],
+      "correct": 1,
+      "hint": "Compara la distancia a cada centro sin moverlos aún.",
+      "explanation": "Desde 6 hay tres unidades hasta 3 y cinco hasta 11. La primera distancia es menor."
+    },
+    "sources": [
+      {
+        "name": "IBM · Agrupación de medias k",
+        "url": "https://www.ibm.com/es-es/think/topics/k-means-clustering"
+      },
+      {
+        "name": "Google · Agrupamiento · Ventajas y desventajas de las k medias",
+        "url": "https://developers.google.com/machine-learning/clustering/kmeans/advantages-disadvantages?hl=es-419"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un grupo contiene 4, 6, 10 y 12. ¿Qué centro obtiene al actualizar por k medias?",
+        "answers": [
+          "8"
+        ],
+        "explanation": "La suma es 32. Dividirla entre cuatro da el centro 8.",
+        "hint": "Suma las cuatro observaciones y divide entre su cantidad."
+      },
+      {
+        "type": "choice",
+        "q": "¿Por qué registrar los centros iniciales de un experimento?",
+        "options": [
+          "Pueden modificar las asignaciones finales",
+          "Impiden que existan grupos de distinto tamaño",
+          "Determinan etiquetas verdaderas ya observadas"
+        ],
+        "correct": 0,
+        "hint": "Piensa qué ocurre durante la primera ronda de asignación.",
+        "explanation": "Los centros iniciales definen las primeras fronteras. Dos comienzos pueden llevar a agrupaciones estables diferentes."
+      }
+    ],
+    "diagram": {
+      "title": "Una iteración de agrupamiento por k medias",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "Centros de 2 y 16 minutos"
+        },
+        {
+          "label": "Asignación",
+          "detail": "Dos grupos de tres separados por 9 minutos"
+        },
+        {
+          "label": "Actualización",
+          "detail": "Los promedios pasan a 4 y 14 minutos"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1024",
+    "grade": 5,
+    "subject": "Ciencia de datos",
+    "title": "Representar textos mediante una bolsa de palabras",
+    "intro": "Una bolsa de palabras convierte cada documento en un vector de frecuencias. Permite comparar contenidos con un vocabulario común, aunque se pierde el orden de los términos.",
+    "sections": [
+      {
+        "title": "Vocabulario fijo",
+        "text": "Define qué cuenta como palabra, cómo se tratan mayúsculas y signos, y qué términos se conservan. Asigna una posición a cada término del vocabulario de entrenamiento y mantén ese orden para los documentos posteriores."
+      },
+      {
+        "title": "Dos conteos distintos",
+        "text": "La frecuencia en un documento cuenta apariciones del término. La frecuencia documental cuenta cuántos documentos contienen ese término al menos una vez. Repetirlo dentro de un solo documento afecta al primer conteo, pero sigue aportando una sola unidad al segundo."
+      }
+    ],
+    "problem": "En un archivo simulado aparecen «sol y mar», «mar mar azul» y «sol azul». Usa el vocabulario ordenado (sol, mar, azul), ignora términos externos y compara los dos conteos de mar.",
+    "steps": [
+      "Los vectores son (1, 1, 0), (0, 2, 1) y (1, 0, 1). La palabra y queda fuera del vocabulario.",
+      "Suma la segunda posición para obtener 1 + 2 + 0 = 3 apariciones. Cuenta después los vectores cuya segunda posición es positiva."
+    ],
+    "answer": "Mar aparece tres veces en total y está presente en dos documentos.",
+    "research": "Escribe dos frases con las mismas palabras y distinto orden que cambien de sentido. Compara sus vectores y explica qué información faltaría para distinguirlas.",
+    "prompt": "Dame tres títulos breves inventados y un vocabulario fijo. Espera mis vectores y plantea una pregunta que distinga frecuencia total de frecuencia documental.",
+    "quiz": {
+      "type": "choice",
+      "q": "Con vocabulario (río, nube, sol), ¿qué representa «sol río sol»?",
+      "options": [
+        "(2, 1, 0)",
+        "(1, 1, 1)",
+        "(1, 0, 2)"
+      ],
+      "correct": 2,
+      "hint": "Cuenta por posiciones del vocabulario, independientemente del orden de lectura.",
+      "explanation": "Río aparece una vez, nube ninguna y sol dos veces. Cada posición conserva ese término."
+    },
+    "sources": [
+      {
+        "name": "IBM · Bolsa de palabras",
+        "url": "https://www.ibm.com/es-es/think/topics/bag-of-words"
+      },
+      {
+        "name": "IBM · Minería de texto",
+        "url": "https://www.ibm.com/es-es/think/topics/text-mining"
+      },
+      {
+        "name": "Google · Aprendizaje automático · Vocabulario y codificación de categorías",
+        "url": "https://developers.google.com/machine-learning/crash-course/categorical-data/one-hot-encoding?hl=es-419"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un término aparece 3, 0, 1, 4 y 0 veces en cinco documentos. ¿Cuál es su frecuencia documental?",
+        "answers": [
+          "3"
+        ],
+        "explanation": "Solo los documentos primero, tercero y cuarto contienen el término, aunque las apariciones suman ocho.",
+        "hint": "Cuenta documentos con frecuencia estrictamente positiva."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué limitación muestra comparar «el gato mira al ave» y «el ave mira al gato» mediante conteos de palabras?",
+        "options": [
+          "Los documentos tienen longitudes distintas",
+          "Se pierde quién realiza la acción",
+          "Cambian todas las frecuencias"
+        ],
+        "correct": 1,
+        "hint": "Comprueba el número de apariciones de cada palabra.",
+        "explanation": "Las dos frases tienen las mismas palabras con iguales conteos. La inversión de papeles depende del orden que esta representación descarta."
+      }
+    ],
+    "diagram": {
+      "title": "Representar textos mediante una bolsa de palabras",
+      "items": [
+        {
+          "label": "Vocabulario",
+          "detail": "Sol, mar y azul en posiciones fijas"
+        },
+        {
+          "label": "Conteo de mar",
+          "detail": "Una, dos y cero apariciones"
+        },
+        {
+          "label": "Presencia",
+          "detail": "Dos de los tres documentos contienen mar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1025",
+    "grade": 5,
+    "subject": "Ciencia de datos",
+    "title": "Similitud del coseno en un catálogo",
+    "intro": "La similitud del coseno compara la dirección de dos vectores no nulos. En un catálogo puede medir el parecido de perfiles de contenido aunque tengan diferentes cantidades totales de términos.",
+    "sections": [
+      {
+        "title": "Producto y longitud",
+        "text": "Multiplica componentes correspondientes y suma los productos. Divide ese producto escalar entre el producto de las dos longitudes euclidianas. La longitud de un vector es la raíz de la suma de sus componentes al cuadrado."
+      },
+      {
+        "title": "Interpretación",
+        "text": "Con frecuencias no negativas, el resultado va de cero a uno. Vale uno para direcciones idénticas y cero cuando no hay posiciones positivas compartidas. Un vector de longitud cero requiere otra regla porque la división no está definida."
+      }
+    ],
+    "problem": "Una consulta simulada usa el vector (3, 4). Dos fichas se representan como A = (6, 8) y B = (0, 5). ¿Cuál es más similar por coseno?",
+    "steps": [
+      "Las longitudes son 5 para la consulta, 10 para A y 5 para B. El producto con A es 18 + 32 = 50. Divide entre 5 × 10.",
+      "El producto con B es 20. Al dividir entre 5 × 5 resulta 0,8. Compara ambas razones."
+    ],
+    "answer": "A alcanza similitud 1 porque duplica la consulta componente a componente. B alcanza 0,8.",
+    "research": "Añade un tercer término al vocabulario y crea dos fichas con la misma longitud pero diferente similitud respecto de una consulta. Comprueba los productos.",
+    "prompt": "Muéstrame dos candidatos con conteos no negativos y una consulta. Pídeme calcular las longitudes antes de comparar y añade un vector vacío para revisar el caso límite.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué ocurre con el coseno si se duplican todas las componentes de una ficha no nula y la consulta queda fija?",
+      "options": [
+        "Se conserva",
+        "Se divide entre dos",
+        "Se duplica"
+      ],
+      "correct": 0,
+      "hint": "Revisa cómo cambian el numerador y la longitud de la ficha.",
+      "explanation": "El producto escalar y la longitud de la ficha se duplican por igual. Su razón conserva el valor."
+    },
+    "sources": [
+      {
+        "name": "IBM · Similitud del coseno",
+        "url": "https://www.ibm.com/es-es/think/topics/cosine-similarity"
+      },
+      {
+        "name": "Google · Recomendación · Filtrado basado en contenido",
+        "url": "https://developers.google.com/machine-learning/recommendation/content-based/basics?hl=es-419"
+      },
+      {
+        "name": "IBM · Bolsa de palabras",
+        "url": "https://www.ibm.com/es-es/think/topics/bag-of-words"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Qué similitud del coseno tienen (1, 0) y (3, 4)?",
+        "answers": [
+          "0,6",
+          "0.6",
+          "3/5"
+        ],
+        "explanation": "El producto escalar vale 3 y las longitudes valen 1 y 5. El cociente es 3/5.",
+        "hint": "El primer vector tiene longitud uno. Calcula el producto y la otra longitud."
+      },
+      {
+        "type": "choice",
+        "q": "Una ficha no contiene ningún término del vocabulario y su vector es cero. ¿Cómo tratarla al aplicar la fórmula?",
+        "options": [
+          "Asignarle similitud perfecta con todas las consultas",
+          "Identificar la indefinición y aplicar una regla documentada",
+          "Dividir el producto escalar entre cero como de costumbre"
+        ],
+        "correct": 1,
+        "hint": "Comprueba el denominador de la fórmula.",
+        "explanation": "La longitud nula anula el denominador. Por ejemplo, se puede informar que falta contenido representable y usar otra búsqueda."
+      }
+    ],
+    "diagram": {
+      "title": "Similitud del coseno en un catálogo",
+      "items": [
+        {
+          "label": "Consulta",
+          "detail": "Vector (3, 4) de longitud 5"
+        },
+        {
+          "label": "Ficha A",
+          "detail": "50 dividido entre 50 da 1"
+        },
+        {
+          "label": "Ficha B",
+          "detail": "20 dividido entre 25 da 0,8"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1026",
+    "grade": 5,
+    "subject": "Ciencia de datos",
+    "title": "Cambios de distribución al usar un modelo",
+    "intro": "Un modelo puede recibir en uso una mezcla de casos distinta de la que se observó al validarlo. Conviene separar los cambios en esa mezcla de las variaciones de desempeño dentro de cada grupo.",
+    "sections": [
+      {
+        "title": "Indicador agregado",
+        "text": "Para calcular una tasa global, multiplica la tasa de cada grupo por su proporción de casos y suma los aportes. Compara periodos con la misma definición de éxito y grupos que cubran todos los casos sin duplicarlos."
+      },
+      {
+        "title": "Comparación con pesos fijos",
+        "text": "Vuelve a calcular la tasa reciente usando las proporciones iniciales. Si las tasas internas están estables, esta comparación ayuda a reconocer cuánto del cambio agregado se explica por la mezcla. Las causas del cambio de mezcla requieren evidencia adicional."
+      }
+    ],
+    "problem": "Un buscador simulado resuelve 90 % de consultas breves y 60 % de extensas en ambos periodos. Las breves pasan de 80 % a 50 % del total. ¿Por qué varía el éxito agregado?",
+    "steps": [
+      "Al inicio pondera 0,8 × 90 % + 0,2 × 60 % = 84 %. Después pondera 0,5 × 90 % + 0,5 × 60 % = 75 %.",
+      "Aplica a las tasas recientes los pesos iniciales de 0,8 y 0,2. Se recupera 84 % porque las tasas internas son las mismas."
+    ],
+    "answer": "La caída global de 9 puntos porcentuales se explica aquí por la mayor proporción de consultas extensas.",
+    "research": "Crea otro periodo simulado en el que también cambie una tasa interna. Compara el promedio observado con el recalculado usando los pesos iniciales.",
+    "prompt": "Dame dos tablas de resultados por tipo de consulta con tamaños distintos. Espera que compare tasas internas y pesos antes de interpretar el cambio agregado. Pídeme señalar qué causas faltan por investigar.",
+    "quiz": {
+      "type": "choice",
+      "q": "Si aumentan los casos del grupo con menor tasa de éxito y ambas tasas internas permanecen fijas y distintas, ¿qué pasa con el promedio de dos grupos?",
+      "options": [
+        "Permanece fijo",
+        "Disminuye",
+        "Aumenta"
+      ],
+      "correct": 1,
+      "hint": "Considera cuál de las dos tasas recibe ahora más peso.",
+      "explanation": "El promedio se desplaza hacia la tasa que gana participación. En este caso es la menor."
+    },
+    "sources": [
+      {
+        "name": "Google · Aprendizaje automático · Supervisión de sistemas en producción",
+        "url": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring?hl=es-419"
+      },
+      {
+        "name": "Google · Aprendizaje automático · Evaluación de sesgos",
+        "url": "https://developers.google.com/machine-learning/crash-course/fairness/evaluating-for-bias?hl=es-419"
+      },
+      {
+        "name": "Google · Aprendizaje automático · División de conjuntos de datos",
+        "url": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets?hl=es-419"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un grupo reúne 75 % de los casos con éxito de 80 % y el resto tiene éxito de 40 %. ¿Qué porcentaje global de éxito resulta?",
+        "answers": [
+          "70"
+        ],
+        "explanation": "Los aportes son 0,75 × 80 = 60 y 0,25 × 40 = 10. Sumados producen 70 %.",
+        "hint": "Pondera cada tasa por su fracción de casos."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué comparación aísla el cambio de tasas internas de una variación en la mezcla de grupos?",
+        "options": [
+          "Usar los mismos pesos en los dos periodos",
+          "Comparar únicamente los totales de éxitos",
+          "Descartar el grupo con menos casos"
+        ],
+        "correct": 0,
+        "hint": "Mantén constante la composición al recalcular ambos promedios.",
+        "explanation": "Con pesos comunes, cualquier diferencia del promedio ponderado procede de variaciones de las tasas internas consideradas."
+      }
+    ],
+    "diagram": {
+      "title": "Cambios de distribución al usar un modelo",
+      "items": [
+        {
+          "label": "Tasas internas",
+          "detail": "90 % en consultas breves y 60 % en extensas"
+        },
+        {
+          "label": "Cambio de mezcla",
+          "detail": "Las breves pasan de 80 % a 50 % del total"
+        },
+        {
+          "label": "Tasa global",
+          "detail": "El éxito pasa de 84 % a 75 %"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1027",
+    "grade": 6,
+    "subject": "Proyecto integrador",
+    "title": "Acta de constitución de un proyecto universitario",
+    "intro": "El acta autoriza el inicio y fija los límites de decisión. En estas prácticas puedes seguir un proyecto de préstamo de equipos para estudiantes.",
+    "sections": [
+      {
+        "title": "Justificación",
+        "text": "Resume la necesidad, a quién afecta y el beneficio esperado. Indica con qué evidencia podría verificarse."
+      },
+      {
+        "title": "Autoridad",
+        "text": "Registra quién patrocina, quién coordina, qué recursos están autorizados y qué decisiones requieren aprobación. Anota versión y fecha."
+      }
+    ],
+    "problem": "Caso simulado. Una facultad propone un piloto de préstamos por cuatro semanas. La coordinación puede usar hasta S/ 600. Un pedido de compra eleva el total a S/ 720. ¿Cómo actuar?",
+    "steps": [
+      "Contrasta el pedido acumulado con el tope autorizado y calcula la diferencia de S/ 120.",
+      "Presenta opciones al patrocinador antes de comprometer fondos. Registra si decide reducir el pedido o ampliar el presupuesto."
+    ],
+    "answer": "El equipo debe contar con autorización para superar el límite inicial.",
+    "research": "Redacta un acta de media página para un servicio ficticio de tu facultad. Indica una decisión que puedas tomar y otra que debas consultar.",
+    "prompt": "Propón otra situación de acta de constitución de un proyecto universitario. Pídeme justificar el primer paso y verifica mi respuesta con un contraejemplo.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué dato permite reconocer quién puede aprobar un aumento de recursos?",
+      "options": [
+        "La fecha del primer informe",
+        "La tipografía del acta",
+        "Las atribuciones del patrocinador"
+      ],
+      "correct": 2,
+      "hint": "Identifica quién tiene autoridad presupuestaria.",
+      "explanation": "El acta identifica el alcance de la autoridad de cada responsable."
+    },
+    "sources": [
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos 1.7 · Iniciación de proyectos",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.07%3A_Iniciaci%C3%B3n_de_Proyectos"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos 1.3 · Ciclo de vida del proyecto",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.03%3A_El_Ciclo_de_Vida_del_Proyecto_(Fases)"
+      },
+      {
+        "name": "UPC (2023) · Investigación Aplicada 1, II253",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/UUPC_2b7548d9f96f0b1ca867bceec1c52231"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "En un piloto simulado con S/ 800 autorizados y S/ 675 ya comprometidos, ¿cuántos soles pueden comprometerse aún?",
+        "answers": [
+          "125"
+        ],
+        "explanation": "Quedan 800 − 675 = S/ 125 disponibles bajo la autorización vigente.",
+        "hint": "Resta del límite lo ya comprometido."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué conviene registrar al aprobar el acta?",
+        "options": [
+          "Solo el nombre informal del grupo",
+          "La lista completa de correos privados",
+          "Versión, fecha y conformidad de quien autoriza"
+        ],
+        "correct": 2,
+        "hint": "Piensa en cómo reconocer el acuerdo vigente.",
+        "explanation": "La versión y la conformidad permiten reconstruir qué se autorizó."
+      }
+    ],
+    "diagram": {
+      "title": "Acta de constitución de un proyecto universitario",
+      "items": [
+        {
+          "label": "Necesidad",
+          "detail": "Préstamos con menor espera"
+        },
+        {
+          "label": "Límite",
+          "detail": "S/ 600 durante cuatro semanas"
+        },
+        {
+          "label": "Decisión",
+          "detail": "Solicitar aprobación por S/ 120 adicionales"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1028",
+    "grade": 6,
+    "subject": "Proyecto integrador",
+    "title": "Matriz de actores y participación",
+    "intro": "Quienes viven el problema y quienes deciden sobre el proyecto pueden tener perspectivas distintas. La planificación debe incluir a ambos grupos.",
+    "sections": [
+      {
+        "title": "Influencia e interés",
+        "text": "Distingue la capacidad de aprobar cambios del grado en que el proyecto afecta a cada grupo. Revisa las posiciones al cambiar de fase."
+      },
+      {
+        "title": "Participación",
+        "text": "Acuerda cómo escuchar, informar o solicitar decisiones. Facilita canales accesibles y devuelve al grupo un resumen de lo acordado."
+      }
+    ],
+    "problem": "Caso simulado. El consejo aprueba recursos y los estudiantes del turno noche enfrentan colas. El equipo solo puede reunirse por la mañana. ¿Cómo incluir ambas perspectivas?",
+    "steps": [
+      "Separa la autorización de recursos de la experiencia cotidiana de espera.",
+      "Prepara una solicitud para el consejo y un canal asincrónico accesible para el turno noche. Comparte lo recogido sin nombres."
+    ],
+    "answer": "Ambos grupos pueden influir en la propuesta desde funciones diferentes.",
+    "research": "Dibuja una matriz de interés e influencia para cuatro roles ficticios y justifica el canal de cada uno.",
+    "prompt": "Propón otra situación de matriz de actores y participación. Pídeme justificar el primer paso y verifica mi respuesta con un contraejemplo.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué indica un alto interés con poca influencia formal?",
+      "options": [
+        "Se puede excluir al grupo sin consultarlo",
+        "El grupo controla el presupuesto",
+        "Conviene facilitar un medio para participar"
+      ],
+      "correct": 2,
+      "hint": "Distingue efectos vividos y poder de decisión.",
+      "explanation": "Ser muy afectado justifica escuchar al grupo aun si carece de voto formal."
+    },
+    "sources": [
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.5 · Gestión de grupos de interés",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.05%3A_Gesti%C3%B3n_de_Stakeholders"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.15 · Planeación de la Comunicación",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.15%3A_Planeaci%C3%B3n_de_la_Comunicaci%C3%B3n"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos 1.6 · Cultura y gestión de proyectos",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.06%3A_Cultura_y_Gesti%C3%B3n_de_Proyectos"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si una matriz cruza dos niveles de interés con dos niveles de influencia, ¿cuántas combinaciones tiene?",
+        "answers": [
+          "4"
+        ],
+        "explanation": "Dos posibilidades por dos posibilidades producen cuatro combinaciones.",
+        "hint": "Combina cada nivel del primer eje con ambos del segundo."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué mejora el seguimiento de una consulta?",
+        "options": [
+          "Repetir solo la posición del equipo",
+          "Pedir documentos personales de todos",
+          "Comunicar cómo se usaron los aportes"
+        ],
+        "correct": 2,
+        "hint": "Busca cerrar el intercambio con los participantes.",
+        "explanation": "La devolución deja ver qué se aceptó y qué razones motivaron la decisión."
+      }
+    ],
+    "diagram": {
+      "title": "Matriz de actores y participación",
+      "items": [
+        {
+          "label": "Consejo",
+          "detail": "Autoriza los recursos"
+        },
+        {
+          "label": "Turno noche",
+          "detail": "Describe las barreras de uso"
+        },
+        {
+          "label": "Respuesta",
+          "detail": "Canal accesible y devolución de acuerdos"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1029",
+    "grade": 6,
+    "subject": "Proyecto integrador",
+    "title": "Selección ponderada de propuestas",
+    "intro": "Una tabla de decisión obliga a explicar qué criterio pesa más y a comprobar si una preferencia depende de ese peso.",
+    "sections": [
+      {
+        "title": "Escala común",
+        "text": "Define niveles observables. Convierte todos los criterios para que un valor alto represente una mejor respuesta, incluso al puntuar costos."
+      },
+      {
+        "title": "Puntaje ponderado",
+        "text": "Multiplica cada puntaje por su peso y suma los productos. Los pesos suman uno. Revisa primero los requisitos obligatorios."
+      }
+    ],
+    "problem": "Caso simulado. Para dos sistemas de reserva se ponderan accesibilidad con 60 % y facilidad de mantenimiento con 40 %. A obtiene 5 y 2, B obtiene 3 y 4, sobre cinco. Ambos cumplen los mínimos. ¿Cuál lidera?",
+    "steps": [
+      "Para A calcula 5 × 0,6 + 2 × 0,4 = 3,8.",
+      "Para B calcula 3 × 0,6 + 4 × 0,4 = 3,4. Compara en la misma escala."
+    ],
+    "answer": "A lidera por 0,4 puntos con esos pesos. Conviene probar otros pesos razonables.",
+    "research": "Recalcula el ejemplo si los pesos se intercambian y explica por qué cambia la recomendación.",
+    "prompt": "Propón otra situación de selección ponderada de propuestas. Pídeme justificar el primer paso y verifica mi respuesta con un contraejemplo.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué harías con una alternativa que incumple un requisito obligatorio?",
+      "options": [
+        "Excluirla hasta que cumpla el requisito",
+        "Compensarla con mejor puntaje de costo",
+        "Aumentar su peso tras ver el resultado"
+      ],
+      "correct": 0,
+      "hint": "Separa condiciones mínimas y preferencias.",
+      "explanation": "Un requisito obligatorio debe cumplirse antes de comparar preferencias."
+    },
+    "sources": [
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos 1.7 · Iniciación de proyectos",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.07%3A_Iniciaci%C3%B3n_de_Proyectos"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos 1.4 · Marco para la gestión de proyectos",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.04%3A_Marco_para_la_Gesti%C3%B3n_de_Proyectos"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.5 · Gestión de grupos de interés",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.05%3A_Gesti%C3%B3n_de_Stakeholders"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "En una matriz simulada, una alternativa recibe 4 con peso 75 % y 2 con peso 25 %. ¿Qué puntaje obtiene?",
+        "answers": [
+          "3,5"
+        ],
+        "explanation": "Se suman 4 × 0,75 y 2 × 0,25. El resultado es 3,5.",
+        "hint": "Multiplica cada nota por su peso."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué explora un análisis de sensibilidad de esta decisión?",
+        "options": [
+          "Si el orden cambia al variar los pesos",
+          "El nombre de los posibles usuarios",
+          "Cuántos colores tiene la matriz"
+        ],
+        "correct": 0,
+        "hint": "Repite la comparación bajo otros supuestos.",
+        "explanation": "Una pequeña variación que cambia el orden revela una preferencia frágil."
+      }
+    ],
+    "diagram": {
+      "title": "Selección ponderada de propuestas",
+      "items": [
+        {
+          "label": "Criterios",
+          "detail": "Acceso 60 % y mantenimiento 40 %"
+        },
+        {
+          "label": "Alternativas",
+          "detail": "A obtiene 3,8 y B obtiene 3,4"
+        },
+        {
+          "label": "Revisión",
+          "detail": "Probar la estabilidad de la selección"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1030",
+    "grade": 6,
+    "subject": "Proyecto integrador",
+    "title": "Desglose del trabajo por entregables",
+    "intro": "La estructura de desglose del trabajo, o EDT, divide el alcance en componentes que se pueden estimar, asignar y verificar.",
+    "sections": [
+      {
+        "title": "Cobertura",
+        "text": "Cada nivel debe cubrir todo el componente superior. Revisa elementos omitidos o repetidos y separa productos de fechas del calendario."
+      },
+      {
+        "title": "Paquete de trabajo",
+        "text": "En el último nivel identifica responsable, resultado, esfuerzo y condición de término. Describe el contenido en un diccionario adjunto."
+      }
+    ],
+    "problem": "Caso simulado. Un catálogo de préstamos requiere inventario validado, interfaz de consulta y guía accesible. Dos equipos cuentan la guía completa en su estimación. ¿Cómo corregirla?",
+    "steps": [
+      "Ubica la guía como paquete único y define el trabajo que comprende.",
+      "Identifica las contribuciones de ambos equipos dentro del paquete, estima el esfuerzo conjunto y fija una persona responsable de coordinarlo."
+    ],
+    "answer": "La guía se contabiliza una sola vez y conserva las dos contribuciones.",
+    "research": "Construye dos niveles de una EDT para un catálogo de libros y redacta el diccionario de uno de sus paquetes.",
+    "prompt": "Propón otra situación de desglose del trabajo por entregables. Pídeme justificar el primer paso y verifica mi respuesta con un contraejemplo.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué detalle permite dar por terminado un paquete?",
+      "options": [
+        "Preferencia de color del autor",
+        "Criterio observable de conformidad",
+        "Solo la fecha de una reunión"
+      ],
+      "correct": 1,
+      "hint": "Piensa en cómo comprobar la entrega.",
+      "explanation": "Un criterio verificable indica si el resultado alcanza lo acordado."
+    },
+    "sources": [
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.9 · Planeación de Alcance",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.09%3A_Planeaci%C3%B3n_de_Alcance"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.10 · Planeación del Horario del Proyecto",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.10%3A_Planeaci%C3%B3n_del_Horario_del_Proyecto"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos 1.4 · Marco para la gestión de proyectos",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.04%3A_Marco_para_la_Gesti%C3%B3n_de_Proyectos"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "En una EDT simulada hay tres ramas con 2, 3 y 4 paquetes finales distintos. ¿Cuántos paquetes hay en total?",
+        "answers": [
+          "9"
+        ],
+        "explanation": "Los paquetes finales son 2 + 3 + 4 = 9. Los niveles superiores los agrupan.",
+        "hint": "Cuenta únicamente los componentes del último nivel."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué riesgo aparece al estimar un paquete y sumar también todos sus componentes completos?",
+        "options": [
+          "Cambiar la unidad monetaria",
+          "Duplicar esfuerzo y presupuesto",
+          "Reducir a cero su duración"
+        ],
+        "correct": 1,
+        "hint": "Comprueba si el total superior ya incluye los componentes.",
+        "explanation": "El costo de los componentes forma parte del total del paquete."
+      }
+    ],
+    "diagram": {
+      "title": "Desglose del trabajo por entregables",
+      "items": [
+        {
+          "label": "Alcance",
+          "detail": "Catálogo de préstamos"
+        },
+        {
+          "label": "Desglose",
+          "detail": "Inventario, consulta y guía"
+        },
+        {
+          "label": "Control",
+          "detail": "Cada trabajo se cuenta una vez"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1031",
+    "grade": 6,
+    "subject": "Proyecto integrador",
+    "title": "Trazabilidad entre requisito, prueba y evidencia",
+    "intro": "Una matriz de trazabilidad permite seguir cada requisito hasta la prueba que lo verifica y el resultado que sustenta su aceptación.",
+    "sections": [
+      {
+        "title": "Identificadores",
+        "text": "Asigna códigos estables a requisitos, versiones y pruebas. Un requisito puede depender de varias pruebas y una prueba puede comprobar varias condiciones."
+      },
+      {
+        "title": "Cobertura",
+        "text": "Cuenta los requisitos con evidencia válida y divídelos entre el total aplicable. Distingue pruebas previstas, ejecutadas y aprobadas."
+      }
+    ],
+    "problem": "Caso simulado. El piloto tiene ocho requisitos. Seis tienen ensayos diseñados, pero solo cinco tienen evidencia aprobada para la versión vigente. ¿Qué proporción está validada?",
+    "steps": [
+      "Define como numerador los cinco requisitos con evidencia aprobada.",
+      "Divide 5 entre 8 y multiplica por 100. Distingue ese 62,5 % del 75 % que tiene ensayos diseñados."
+    ],
+    "answer": "Se ha validado el 62,5 %. Faltan evidencias conformes para tres requisitos.",
+    "research": "Crea una tabla con cuatro requisitos simulados y muestra cómo se detecta una prueba que quedó asociada a una versión anterior.",
+    "prompt": "Propón otra situación de trazabilidad entre requisito, prueba y evidencia. Pídeme justificar el primer paso y verifica mi respuesta con un contraejemplo.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué enlace permite auditar una condición de accesibilidad?",
+      "options": [
+        "Nombre del equipo y fecha de matrícula",
+        "Requisito, prueba, versión y resultado",
+        "Precio del dispositivo y número de reuniones"
+      ],
+      "correct": 1,
+      "hint": "Reconstruye la comprobación de principio a fin.",
+      "explanation": "La cadena permite identificar qué se probó, sobre qué versión y con qué evidencia."
+    },
+    "sources": [
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.9 · Planeación de Alcance",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.09%3A_Planeaci%C3%B3n_de_Alcance"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.14 · Planeación de la calidad",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.14%3A_Planeaci%C3%B3n_de_la_calidad"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.17 · Visión general de la implementación del proyecto",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.17%3A_Visi%C3%B3n_general_de_la_implementaci%C3%B3n_del_proyecto"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "En un ejercicio simulado se aprobaron 9 de 12 requisitos. ¿Qué porcentaje del total quedó validado?",
+        "answers": [
+          "75"
+        ],
+        "explanation": "La fracción 9/12 equivale a tres cuartos o 75 %.",
+        "hint": "Divide las aprobaciones entre el total y multiplica por cien."
+      },
+      {
+        "type": "choice",
+        "q": "Si un requisito crítico cambia, ¿qué se debe revisar primero?",
+        "options": [
+          "Solo la portada de la memoria",
+          "El orden alfabético del equipo",
+          "Las pruebas y evidencias vinculadas a ese requisito"
+        ],
+        "correct": 2,
+        "hint": "Usa la trazabilidad para localizar el impacto.",
+        "explanation": "Una modificación puede cambiar los resultados esperados y volver insuficiente la prueba anterior."
+      }
+    ],
+    "diagram": {
+      "title": "Trazabilidad entre requisito, prueba y evidencia",
+      "items": [
+        {
+          "label": "Inventario",
+          "detail": "Ocho requisitos vigentes"
+        },
+        {
+          "label": "Evidencia",
+          "detail": "Cinco aprobados"
+        },
+        {
+          "label": "Cobertura",
+          "detail": "Cinco de ocho equivalen al 62,5 %"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1032",
+    "grade": 6,
+    "subject": "Proyecto integrador",
+    "title": "Holgura de una actividad y margen de retraso",
+    "intro": "Una tarea puede admitir cierta demora sin cambiar la fecha final. Su holgura total expresa ese margen bajo las dependencias y duraciones vigentes.",
+    "sections": [
+      {
+        "title": "Fechas comparables",
+        "text": "Calcula el inicio más temprano y el más tardío compatibles con el fin previsto. Usa en ambos casos el mismo calendario de trabajo."
+      },
+      {
+        "title": "Holgura total",
+        "text": "Resta el inicio temprano del tardío. Un retraso que consume la holgura deja a la actividad sin margen. Recalcula la red cuando cambien las dependencias."
+      }
+    ],
+    "problem": "Caso simulado. La revisión del inventario puede comenzar al inicio del día 3. Debe terminar antes del día 10 y dura cuatro días corridos. ¿Cuánto puede moverse?",
+    "steps": [
+      "Al empezar el día 6 puede ocupar los días 6, 7, 8 y 9 y cumplir la entrega.",
+      "Compara inicio tardío 6 e inicio temprano 3. La diferencia es de tres días."
+    ],
+    "answer": "La tarea tiene tres días de holgura si el resto del plan permanece igual.",
+    "research": "Dibuja un calendario de diez días y colorea dos ubicaciones válidas para la misma tarea sin cambiar el plazo final.",
+    "prompt": "Propón otra situación de holgura de una actividad y margen de retraso. Pídeme justificar el primer paso y verifica mi respuesta con un contraejemplo.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué significa holgura total cero en el plan vigente?",
+      "options": [
+        "Un retraso sin compensación desplazaría el fin",
+        "La actividad no requiere trabajo",
+        "La actividad carece de responsable"
+      ],
+      "correct": 0,
+      "hint": "Distingue la duración de la flexibilidad del inicio.",
+      "explanation": "Con ambos inicios iguales se agotó el margen que protege el final."
+    },
+    "sources": [
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.10 · Planeación del Horario del Proyecto",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.10%3A_Planeaci%C3%B3n_del_Horario_del_Proyecto"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.11 · Planeación de Recursos",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.11%3A_Planeaci%C3%B3n_de_Recursos"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una revisión simulada tiene inicio temprano en el día 5 e inicio tardío en el 11. ¿Cuántos días de holgura tiene?",
+        "answers": [
+          "6"
+        ],
+        "explanation": "El inicio puede trasladarse de 5 a 11. Hay seis días de margen.",
+        "hint": "Resta las dos fechas de inicio."
+      },
+      {
+        "type": "choice",
+        "q": "¿Por qué debe revisarse la red tras usar parte de la holgura?",
+        "options": [
+          "El presupuesto siempre se duplica",
+          "Otras tareas de la rama pueden compartir ese margen",
+          "El calendario pierde todos sus días"
+        ],
+        "correct": 1,
+        "hint": "Piensa en actividades consecutivas.",
+        "explanation": "Una demora puede consumir tiempo disponible para tareas sucesoras."
+      }
+    ],
+    "diagram": {
+      "title": "Holgura de una actividad y margen de retraso",
+      "items": [
+        {
+          "label": "Inicio temprano",
+          "detail": "Día 3"
+        },
+        {
+          "label": "Inicio tardío",
+          "detail": "Día 6 para ocupar hasta el día 9"
+        },
+        {
+          "label": "Holgura",
+          "detail": "Tres días sin mover la entrega"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1033",
+    "grade": 6,
+    "subject": "Proyecto integrador",
+    "title": "Duración estimada con tres escenarios",
+    "intro": "Un equipo puede estimar una duración con un escenario optimista, uno más probable y otro pesimista. Los tres requieren supuestos explícitos sobre recursos y alcance.",
+    "sections": [
+      {
+        "title": "Escenarios",
+        "text": "Conserva el mismo trabajo al variar las condiciones. Indica qué podría acelerar la tarea y qué podría retrasarla."
+      },
+      {
+        "title": "Media ponderada",
+        "text": "En esta práctica se asignan pesos 1, 4 y 1 a las tres duraciones. Suma los productos de cada duración por su peso y divide entre seis."
+      }
+    ],
+    "problem": "Caso simulado. Digitalizar un inventario tomaría dos días en condiciones favorables, cinco en el escenario más probable y ocho con demoras. ¿Qué duración se estima?",
+    "steps": [
+      "El escenario central aporta 4 × 5 = 20. Suma 2 + 20 + 8 = 30.",
+      "El total de pesos es 1 + 4 + 1 = 6. Divide 30 entre 6."
+    ],
+    "answer": "La estimación es de cinco días. Los ocho días siguen siendo un escenario posible.",
+    "research": "Construye una estimación para una revisión por pares y analiza cuánto cambia la media si el escenario pesimista aumenta seis días.",
+    "prompt": "Propón otra situación de duración estimada con tres escenarios. Pídeme justificar el primer paso y verifica mi respuesta con un contraejemplo.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué condición mantiene comparables los tres escenarios?",
+      "options": [
+        "Quitar la mitad del alcance en el optimista",
+        "Medir unos en horas y otros en semanas sin conversión",
+        "Estimar el mismo entregable"
+      ],
+      "correct": 2,
+      "hint": "Mantén fijo lo que se debe terminar.",
+      "explanation": "La incertidumbre debe reflejar las condiciones de ejecución para un trabajo equivalente."
+    },
+    "sources": [
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.11 · Planeación de Recursos",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.11%3A_Planeaci%C3%B3n_de_Recursos"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.10 · Planeación del Horario del Proyecto",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.10%3A_Planeaci%C3%B3n_del_Horario_del_Proyecto"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.16 · Planeación de gestión de riesgos",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.16%3A_Planeaci%C3%B3n_de_gesti%C3%B3n_de_riesgos"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "En una simulación se estiman 3, 6 y 15 días. Con pesos 1, 4 y 1, ¿cuántos días da la media ponderada?",
+        "answers": [
+          "7"
+        ],
+        "explanation": "La suma es 3 + 24 + 15 = 42. Entre seis da siete días.",
+        "hint": "Multiplica el dato central por cuatro."
+      },
+      {
+        "type": "choice",
+        "q": "¿Por qué la media no garantiza una fecha?",
+        "options": [
+          "Persisten escenarios de demora",
+          "La tarea ya terminó",
+          "Todos los escenarios son idénticos"
+        ],
+        "correct": 0,
+        "hint": "Distingue un pronóstico de un registro de ejecución.",
+        "explanation": "La estimación resume posibilidades y la duración observada puede ser otra."
+      }
+    ],
+    "diagram": {
+      "title": "Duración estimada con tres escenarios",
+      "items": [
+        {
+          "label": "Escenarios",
+          "detail": "Dos, cinco y ocho días"
+        },
+        {
+          "label": "Ponderación",
+          "detail": "2 más 20 más 8 dan 30"
+        },
+        {
+          "label": "Estimación",
+          "detail": "30 entre seis son cinco días"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1034",
+    "grade": 6,
+    "subject": "Proyecto integrador",
+    "title": "Nivelación de un recurso compartido",
+    "intro": "Dos tareas compatibles por sus dependencias pueden competir por la misma persona, aula o computadora. La nivelación ajusta fechas a la capacidad disponible.",
+    "sections": [
+      {
+        "title": "Carga por periodo",
+        "text": "Suma la demanda simultánea de cada recurso y compárala con su disponibilidad. Anota qué actividades se pueden mover."
+      },
+      {
+        "title": "Ajuste del plan",
+        "text": "Traslada primero las tareas con margen suficiente y verifica sus sucesoras. Si la capacidad sigue sin alcanzar, revisa la fecha con el equipo."
+      }
+    ],
+    "problem": "Caso simulado. Hay un solo escáner. A lo necesita los días 1 y 2. B requiere dos días a partir del día 2 y puede terminar al cierre del día 4. ¿Es posible atender ambos?",
+    "steps": [
+      "El plan que empieza B el día 2 exige usar el escáner dos veces ese día.",
+      "Reserva el escáner a A los días 1 y 2. Traslada B a los días 3 y 4."
+    ],
+    "answer": "Ambas tareas caben en el plazo y se elimina el conflicto del segundo día.",
+    "research": "Construye un cuadro de carga para dos equipos y tres tareas. Señala cuándo el calendario tendría que extenderse.",
+    "prompt": "Propón otra situación de nivelación de un recurso compartido. Pídeme justificar el primer paso y verifica mi respuesta con un contraejemplo.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué revela una demanda de 12 horas frente a 8 horas disponibles?",
+      "options": [
+        "Cuatro horas ociosas",
+        "Ocho horas de holgura",
+        "Sobrecarga de cuatro horas"
+      ],
+      "correct": 2,
+      "hint": "Resta capacidad a demanda.",
+      "explanation": "Las tareas requieren cuatro horas más de las que el recurso ofrece."
+    },
+    "sources": [
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.11 · Planeación de Recursos",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.11%3A_Planeaci%C3%B3n_de_Recursos"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.10 · Planeación del Horario del Proyecto",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.10%3A_Planeaci%C3%B3n_del_Horario_del_Proyecto"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "En un turno simulado, tres tareas necesitan 2, 5 y 4 horas de una sola persona. Si dispone de 8 horas, ¿cuántas faltan?",
+        "answers": [
+          "3"
+        ],
+        "explanation": "Se requieren 11 horas y solo hay 8. La brecha es de tres.",
+        "hint": "Suma las demandas del turno."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué verificar tras cambiar el turno de una actividad?",
+        "options": [
+          "Si sus sucesoras aún pueden iniciar a tiempo",
+          "Solo la fecha original de creación",
+          "El color de fondo del cronograma"
+        ],
+        "correct": 0,
+        "hint": "Sigue las dependencias afectadas.",
+        "explanation": "Mover una tarea puede alterar las condiciones de inicio de la siguiente."
+      }
+    ],
+    "diagram": {
+      "title": "Nivelación de un recurso compartido",
+      "items": [
+        {
+          "label": "Recurso",
+          "detail": "Un escáner para dos tareas"
+        },
+        {
+          "label": "Conflicto",
+          "detail": "Dos usos en el día 2"
+        },
+        {
+          "label": "Ajuste",
+          "detail": "A ocupa 1 y 2. B ocupa 3 y 4"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1035",
+    "grade": 6,
+    "subject": "Proyecto integrador",
+    "title": "Exposición monetaria y respuesta ante riesgos",
+    "intro": "Un riesgo es un evento incierto que puede afectar el objetivo. Cuando se puede estimar su probabilidad y pérdida, el costo esperado ayuda a comparar respuestas.",
+    "sections": [
+      {
+        "title": "Exposición esperada",
+        "text": "En un modelo de dos resultados, la exposición es la probabilidad del incidente multiplicada por su costo adicional. Si no ocurre, la pérdida del modelo es cero."
+      },
+      {
+        "title": "Respuesta",
+        "text": "Compara el costo de prevenir más la exposición restante con la exposición original. Considera también privacidad, seguridad y obligaciones que deben cumplirse en todo escenario."
+      }
+    ],
+    "problem": "Caso simulado. Un retraso del proveedor podría costar S/ 500 con probabilidad de 30 %. Una medida de S/ 60 baja la probabilidad a 10 % y mantiene el impacto. ¿Cómo cambia el costo esperado?",
+    "steps": [
+      "Sin medida, 0,30 × 500 = S/ 150. Con medida queda una exposición de 0,10 × 500 = S/ 50.",
+      "Agrega los S/ 60 de prevención. El nuevo costo esperado total es S/ 110."
+    ],
+    "answer": "La reducción esperada neta es S/ 40. El retraso aún puede ocurrir.",
+    "research": "Redacta un registro de dos riesgos de logística con señal de alerta, responsable y medida de respuesta.",
+    "prompt": "Propón otra situación de exposición monetaria y respuesta ante riesgos. Pídeme justificar el primer paso y verifica mi respuesta con un contraejemplo.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué diferencia hay entre un riesgo y un incidente ya observado?",
+      "options": [
+        "Todo riesgo ocurrió ayer",
+        "El riesgo conserva incertidumbre sobre su ocurrencia",
+        "Un incidente depende de una probabilidad futura para existir"
+      ],
+      "correct": 1,
+      "hint": "Ubica el hecho en el tiempo.",
+      "explanation": "Cuando el evento ya ocurrió, el equipo gestiona el problema y sus consecuencias."
+    },
+    "sources": [
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.16 · Planeación de gestión de riesgos",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.16%3A_Planeaci%C3%B3n_de_gesti%C3%B3n_de_riesgos"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.12 · Planeación Presupuestaria",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.12%3A_Planeaci%C3%B3n_Presupuestaria"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "En una simulación, una demora tiene 20 % de probabilidad y costaría S/ 350. ¿Cuántos soles representa su exposición esperada?",
+        "answers": [
+          "70"
+        ],
+        "explanation": "El producto 0,20 × 350 da S/ 70 de exposición esperada.",
+        "hint": "Convierte el porcentaje a 0,20."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué conviene registrar después de aplicar una medida preventiva?",
+        "options": [
+          "Solo el importe inicial del proyecto",
+          "El riesgo que permanece y quién lo vigila",
+          "La eliminación automática de toda incertidumbre"
+        ],
+        "correct": 1,
+        "hint": "Revisa si el evento sigue siendo posible.",
+        "explanation": "La respuesta puede reducir la probabilidad sin eliminarla y hace falta seguimiento."
+      }
+    ],
+    "diagram": {
+      "title": "Exposición monetaria y respuesta ante riesgos",
+      "items": [
+        {
+          "label": "Antes",
+          "detail": "S/ 150 esperados"
+        },
+        {
+          "label": "Después",
+          "detail": "S/ 60 de medida y S/ 50 de exposición"
+        },
+        {
+          "label": "Balance",
+          "detail": "S/ 40 de reducción esperada"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1036",
+    "grade": 6,
+    "subject": "Proyecto integrador",
+    "title": "Valor ganado y avance físico verificable",
+    "intro": "El valor ganado expresa el trabajo realizado al valor presupuestado para ese trabajo. Se necesita una regla previa para reconocer el avance.",
+    "sections": [
+      {
+        "title": "Presupuesto por componente",
+        "text": "Distribuye el presupuesto entre los paquetes de trabajo. Los paquetes de mayor valor pesan más en el avance agregado."
+      },
+      {
+        "title": "Regla de reconocimiento",
+        "text": "En la regla de cero o cien se acredita todo el valor de un paquete cuando cumple la aceptación, y cero mientras siga pendiente. El desembolso se mide por separado."
+      }
+    ],
+    "problem": "Caso simulado. Un catálogo tiene un inventario presupuestado en S/ 300, una interfaz en S/ 500 y una guía en S/ 200. Se han aceptado inventario y guía. ¿Cuánto valor se reconoce con cero o cien?",
+    "steps": [
+      "Suma el presupuesto de los dos paquetes aceptados. Dan S/ 500.",
+      "Compara S/ 500 con el presupuesto total de S/ 1000. La interfaz pendiente todavía aporta cero."
+    ],
+    "answer": "El valor ganado es S/ 500, equivalente al 50 % del presupuesto, aunque se hayan aceptado dos de tres paquetes.",
+    "research": "Propón cuatro hitos verificables con pesos diferentes y calcula el valor ganado si solo se aprueban el primero y el último.",
+    "prompt": "Propón otra situación de valor ganado y avance físico verificable. Pídeme justificar el primer paso y verifica mi respuesta con un contraejemplo.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué evidencia justifica reconocer un paquete bajo la regla de cero o cien?",
+      "options": [
+        "Conformidad del entregable",
+        "Pago de un adelanto",
+        "Inicio de una reunión de coordinación"
+      ],
+      "correct": 0,
+      "hint": "Piensa qué cambia el estado del paquete.",
+      "explanation": "La condición de reconocimiento se activa cuando se verifica la aceptación."
+    },
+    "sources": [
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.12 · Planeación Presupuestaria",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.12%3A_Planeaci%C3%B3n_Presupuestaria"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.14 · Planeación de la calidad",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.14%3A_Planeaci%C3%B3n_de_la_calidad"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.9 · Planeación de Alcance",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.09%3A_Planeaci%C3%B3n_de_Alcance"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "En un piloto simulado se aceptaron dos paquetes de S/ 450 y S/ 250 presupuestados. Un tercero de S/ 400 sigue en curso. Con cero o cien, ¿cuántos soles de valor se reconocen?",
+        "answers": [
+          "700"
+        ],
+        "explanation": "El valor ganado suma 450 + 250 = S/ 700.",
+        "hint": "Incluye únicamente los paquetes aceptados."
+      },
+      {
+        "type": "choice",
+        "q": "¿Por qué contar tareas puede dar una idea equivocada del avance?",
+        "options": [
+          "El gasto real nunca se registra",
+          "Toda tarea tiene idéntico presupuesto",
+          "Cada tarea puede representar un valor distinto"
+        ],
+        "correct": 2,
+        "hint": "Contrasta tareas breves con trabajos complejos.",
+        "explanation": "Una tarea de gran peso pendiente puede representar más trabajo que varias pequeñas completadas."
+      }
+    ],
+    "diagram": {
+      "title": "Valor ganado y avance físico verificable",
+      "items": [
+        {
+          "label": "Inventario",
+          "detail": "S/ 300 aceptados"
+        },
+        {
+          "label": "Guía",
+          "detail": "S/ 200 aceptados"
+        },
+        {
+          "label": "Avance",
+          "detail": "S/ 500 de S/ 1000"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1037",
+    "grade": 6,
+    "subject": "Proyecto integrador",
+    "title": "Desempeño del costo y del cronograma",
+    "intro": "En una misma fecha de corte compara el trabajo realizado con lo gastado y con el avance previsto. Los dos cocientes responden preguntas diferentes.",
+    "sections": [
+      {
+        "title": "Eficiencia del costo",
+        "text": "Divide el valor ganado entre el costo real positivo. Un resultado menor que uno indica que lo logrado al precio presupuestado vale menos que lo gastado."
+      },
+      {
+        "title": "Avance relativo",
+        "text": "Divide el valor ganado entre el valor planificado positivo. Un resultado menor que uno indica trabajo pendiente frente al plan y requiere revisar las tareas."
+      }
+    ],
+    "problem": "Caso simulado. A la fecha se planificaron S/ 1200 de trabajo. Se ganaron S/ 900 y se gastaron S/ 1000. ¿Qué indican los dos índices?",
+    "steps": [
+      "Divide 900 entre 1000. La eficiencia del costo es 0,90.",
+      "Divide 900 entre 1200. El índice de avance frente al plan es 0,75."
+    ],
+    "answer": "Se gastó más que el valor ganado y se logró menos trabajo del previsto. Revisa costos y dependencias por separado.",
+    "research": "Arma un caso que vaya adelantado en trabajo y tenga sobrecostos. Explica cómo pueden coincidir los dos resultados.",
+    "prompt": "Propón otra situación de desempeño del costo y del cronograma. Pídeme justificar el primer paso y verifica mi respuesta con un contraejemplo.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué cociente responde cuánto valor presupuestado se obtuvo por sol gastado?",
+      "options": [
+        "Presupuesto total entre horas del equipo",
+        "Costo real entre valor planificado",
+        "Valor ganado entre costo real"
+      ],
+      "correct": 2,
+      "hint": "Identifica la cantidad que corresponde a un sol de gasto.",
+      "explanation": "El denominador es el costo real del trabajo realizado a la fecha."
+    },
+    "sources": [
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.12 · Planeación Presupuestaria",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.12%3A_Planeaci%C3%B3n_Presupuestaria"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.10 · Planeación del Horario del Proyecto",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.10%3A_Planeaci%C3%B3n_del_Horario_del_Proyecto"
+      },
+      {
+        "name": "UPC (2023) · Investigación Aplicada 1, II253",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/UUPC_2b7548d9f96f0b1ca867bceec1c52231"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un piloto simulado registra S/ 800 de valor ganado y S/ 1000 de valor planificado. ¿Qué índice de avance tiene, expresado como cociente?",
+        "answers": [
+          "0,8"
+        ],
+        "explanation": "El avance relativo se obtiene al dividir 800 entre 1000 y resulta 0,8.",
+        "hint": "Usa como denominador el valor planificado."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué impide expresar directamente el índice de avance en días de atraso?",
+        "options": [
+          "El indicador usa decimales",
+          "La carga de trabajo puede variar entre periodos",
+          "Una semana siempre tiene siete días"
+        ],
+        "correct": 1,
+        "hint": "Para estimar días revisa el calendario y la secuencia.",
+        "explanation": "El cociente representa valor de trabajo. Convertirlo en fechas requiere conocer su distribución temporal."
+      }
+    ],
+    "diagram": {
+      "title": "Desempeño del costo y del cronograma",
+      "items": [
+        {
+          "label": "Valor ganado",
+          "detail": "S/ 900 de trabajo realizado"
+        },
+        {
+          "label": "Costo",
+          "detail": "900 entre 1000 dan 0,90"
+        },
+        {
+          "label": "Plan",
+          "detail": "900 entre 1200 dan 0,75"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1038",
+    "grade": 6,
+    "subject": "Proyecto integrador",
+    "title": "Control documentado de cambios",
+    "intro": "Una solicitud de cambio propone modificar lo acordado. Un registro de decisiones protege al equipo de instrucciones contradictorias.",
+    "sections": [
+      {
+        "title": "Evaluación de impacto",
+        "text": "Describe la necesidad, los entregables afectados, el costo, el plazo y las alternativas. Revisa también privacidad y accesibilidad."
+      },
+      {
+        "title": "Decisión y versión",
+        "text": "Remite el análisis a quien tiene autoridad. Si aprueba, actualiza el plan, las pruebas y la versión vigente. Si rechaza, documenta el motivo."
+      }
+    ],
+    "problem": "Caso simulado. Piden agregar una reserva por teléfono al catálogo. Diseñar la opción toma dos días y probarla toma uno más. El lanzamiento está a dos días, las tareas son consecutivas y no pueden adelantarse. ¿Qué comunicar?",
+    "steps": [
+      "La modificación necesita tres días. Con dos disponibles falta un día.",
+      "Compara aplazar la nueva función con mover la fecha de entrega. Solicita una decisión y registra su impacto."
+    ],
+    "answer": "El equipo mantiene el plan vigente hasta recibir aprobación del cambio.",
+    "research": "Prepara una solicitud de una página con dos opciones y un campo para registrar la decisión y su fecha.",
+    "prompt": "Propón otra situación de control documentado de cambios. Pídeme justificar el primer paso y verifica mi respuesta con un contraejemplo.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué antecede a modificar el alcance aprobado?",
+      "options": [
+        "Análisis de impacto y decisión autorizada",
+        "Anunciar una fecha sin revisar recursos",
+        "Borrar las pruebas anteriores"
+      ],
+      "correct": 0,
+      "hint": "Recuerda quién tiene atribuciones para cambiar el plan.",
+      "explanation": "La decisión debe apoyarse en las consecuencias y quedar respaldada por la autoridad correspondiente."
+    },
+    "sources": [
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.17 · Visión general de la implementación del proyecto",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.17%3A_Visi%C3%B3n_general_de_la_implementaci%C3%B3n_del_proyecto"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.9 · Planeación de Alcance",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.09%3A_Planeaci%C3%B3n_de_Alcance"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.12 · Planeación Presupuestaria",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.12%3A_Planeaci%C3%B3n_Presupuestaria"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "En un ejemplo simulado se requieren seis jornadas consecutivas para incorporar un ajuste. Hay cuatro disponibles. ¿Cuántas jornadas adicionales se necesitan?",
+        "answers": [
+          "2"
+        ],
+        "explanation": "El trabajo demanda seis jornadas y hay cuatro. Faltan dos.",
+        "hint": "Compara la duración mínima con el tiempo disponible."
+      },
+      {
+        "type": "choice",
+        "q": "Si se rechaza una modificación, ¿qué conviene conservar?",
+        "options": [
+          "Solicitud, motivos y decisión fechada",
+          "Una copia del plan con cambios asumidos",
+          "Solo los archivos modificados sin aprobación"
+        ],
+        "correct": 0,
+        "hint": "Piensa en la revisión de futuras solicitudes.",
+        "explanation": "El registro explica por qué sigue vigente el alcance anterior."
+      }
+    ],
+    "diagram": {
+      "title": "Control documentado de cambios",
+      "items": [
+        {
+          "label": "Solicitud",
+          "detail": "Reserva por teléfono"
+        },
+        {
+          "label": "Impacto",
+          "detail": "Tres días de trabajo con dos disponibles"
+        },
+        {
+          "label": "Resolución",
+          "detail": "Aprobar, posponer o rechazar y registrar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1039",
+    "grade": 6,
+    "subject": "Proyecto integrador",
+    "title": "Plan de comunicación y escalamiento",
+    "intro": "Un plan de comunicación asigna un mensaje a un destinatario, un canal, una frecuencia y una persona responsable. Una alerta urgente puede requerir otro recorrido.",
+    "sections": [
+      {
+        "title": "Comunicación periódica",
+        "text": "Resume el estado según la decisión que deba tomar cada audiencia. Usa cifras agregadas y un formato accesible."
+      },
+      {
+        "title": "Escalamiento",
+        "text": "Cuando un obstáculo excede la autoridad del equipo, indica quién debe decidir, en qué plazo y cómo confirmar la recepción."
+      }
+    ],
+    "problem": "Caso simulado. Una falla impide registrar devoluciones. El informe ordinario se envía el viernes, pero el servicio se reanuda mañana. ¿Qué ruta conviene usar?",
+    "steps": [
+      "Describe el efecto sobre el servicio y la decisión que se necesita antes de reabrir. Omite datos de estudiantes.",
+      "Envía la alerta por el canal acordado al responsable de guardia, confirma recepción y comunica una alternativa operativa a los usuarios."
+    ],
+    "answer": "La decisión urgente se atiende antes de la apertura y su resultado se incorpora al siguiente resumen.",
+    "research": "Diseña dos mensajes sobre el mismo retraso, uno para la coordinación y otro para estudiantes. Señala qué información necesita cada grupo.",
+    "prompt": "Propón otra situación de plan de comunicación y escalamiento. Pídeme justificar el primer paso y verifica mi respuesta con un contraejemplo.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué debe incluir una alerta dirigida a quien puede resolver un bloqueo?",
+      "options": [
+        "Solo el porcentaje total de avance",
+        "Efecto, decisión solicitada y plazo",
+        "La lista de datos personales de usuarios"
+      ],
+      "correct": 1,
+      "hint": "Piensa en la actuación que se espera.",
+      "explanation": "Una alerta útil permite entender la consecuencia, decidir y actuar a tiempo."
+    },
+    "sources": [
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.15 · Planeación de la Comunicación",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.15%3A_Planeaci%C3%B3n_de_la_Comunicaci%C3%B3n"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.5 · Gestión de grupos de interés",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.05%3A_Gesti%C3%B3n_de_Stakeholders"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos 1.6 · Cultura y gestión de proyectos",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.06%3A_Cultura_y_Gesti%C3%B3n_de_Proyectos"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "En una práctica simulada se fijan avisos cada dos horas desde las 8 hasta las 14, incluidos ambos extremos. ¿Cuántos avisos corresponden?",
+        "answers": [
+          "4"
+        ],
+        "explanation": "Los avisos se realizan a las 8, 10, 12 y 14 horas. En total son cuatro.",
+        "hint": "Cuenta también el aviso inicial."
+      },
+      {
+        "type": "choice",
+        "q": "¿Cómo comprobar que el mensaje crítico llegó a la persona adecuada?",
+        "options": [
+          "Reenviarlo a una lista pública",
+          "Contar los correos de toda la semana",
+          "Solicitar confirmación y registrar la respuesta"
+        ],
+        "correct": 2,
+        "hint": "Distingue envío y recepción.",
+        "explanation": "Confirmar la recepción reduce la incertidumbre y permite activar el canal alterno si hace falta."
+      }
+    ],
+    "diagram": {
+      "title": "Plan de comunicación y escalamiento",
+      "items": [
+        {
+          "label": "Situación",
+          "detail": "Registro de devoluciones interrumpido"
+        },
+        {
+          "label": "Acción",
+          "detail": "Alerta al responsable con plazo de decisión"
+        },
+        {
+          "label": "Seguimiento",
+          "detail": "Confirmación y aviso de la alternativa"
+        }
+      ]
+    }
+  },
+  {
+    "id": "u1040",
+    "grade": 6,
+    "subject": "Proyecto integrador",
+    "title": "Lecciones aprendidas y mejora comprobable",
+    "intro": "Una lección aprendida relaciona una observación con una decisión de mejora que otro equipo puede aplicar y evaluar.",
+    "sections": [
+      {
+        "title": "Observación y explicación",
+        "text": "Describe qué ocurrió y bajo qué condiciones. Separa la evidencia de una posible explicación y evita atribuir responsabilidades personales sin sustento."
+      },
+      {
+        "title": "Próximo ensayo",
+        "text": "Propón una acción específica, un responsable por rol y un indicador de verificación. Consigna las limitaciones de la comparación."
+      }
+    ],
+    "problem": "Caso simulado. En una prueba, 12 de 60 préstamos exigieron correcciones. Tras simplificar el formulario, fueron 6 de 50. ¿Qué se puede aprender?",
+    "steps": [
+      "La primera proporción es 12/60 = 20 %. La segunda es 6/50 = 12 %.",
+      "La diferencia es de ocho puntos porcentuales. Comprueba si cambiaron los turnos, el personal o la definición de corrección."
+    ],
+    "answer": "Se observó una reducción. Conviene repetir la medición en condiciones comparables antes de atribuirla al formulario.",
+    "research": "Escribe una lección aprendida para el siguiente equipo con indicador, acción, límites de la evidencia y fecha de revisión.",
+    "prompt": "Propón otra situación de lecciones aprendidas y mejora comprobable. Pídeme justificar el primer paso y verifica mi respuesta con un contraejemplo.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Cuál es una recomendación que puede ponerse a prueba?",
+      "options": [
+        "Confiar en que el próximo turno tenga suerte",
+        "Pedir que todo salga mucho mejor",
+        "Validar el código antes del envío y medir correcciones por cada cien préstamos"
+      ],
+      "correct": 2,
+      "hint": "Busca una acción y una medida verificable.",
+      "explanation": "La validación se puede aplicar y su resultado se puede medir con una tasa."
+    },
+    "sources": [
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.18 · Finalización del Proyecto",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.18%3A_Finalizaci%C3%B3n_del_Proyecto"
+      },
+      {
+        "name": "LibreTexts · Watt · Gestión de proyectos · 1.14 · Planeación de la calidad",
+        "url": "https://espanol.libretexts.org/Bookshelves/Negocio/Gerencia/Libro%3A_Gesti%C3%B3n_de_Proyectos_(Watt)/01%3A_Cap%C3%ADtulos/1.14%3A_Planeaci%C3%B3n_de_la_calidad"
+      },
+      {
+        "name": "UNAP Puno (2023) · Estadística Descriptiva con R",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/RNAP_7af309725a63ba89617c36ab25bf6897"
+      }
+    ],
+    "extras": [
+      {
+        "type": "number",
+        "q": "En un piloto simulado la tasa de correcciones baja de 18 % a 11 %. ¿Cuántos puntos porcentuales disminuye?",
+        "answers": [
+          "7"
+        ],
+        "explanation": "La diferencia absoluta entre 18 y 11 es de siete puntos porcentuales.",
+        "hint": "Resta ambos porcentajes sin dividir."
+      },
+      {
+        "type": "choice",
+        "q": "¿Por qué registrar el turno y la versión del formulario?",
+        "options": [
+          "Para evaluar si las condiciones son comparables",
+          "Para identificar públicamente a cada participante",
+          "Para eliminar todos los datos del indicador"
+        ],
+        "correct": 0,
+        "hint": "Considera explicaciones alternativas del cambio observado.",
+        "explanation": "Diferencias de contexto pueden influir en la tasa y limitar la generalización."
+      }
+    ],
+    "diagram": {
+      "title": "Lecciones aprendidas y mejora comprobable",
+      "items": [
+        {
+          "label": "Antes",
+          "detail": "12 de 60 equivalen al 20 %"
+        },
+        {
+          "label": "Después",
+          "detail": "6 de 50 equivalen al 12 %"
+        },
+        {
+          "label": "Próximo paso",
+          "detail": "Repetir la medición en condiciones comparables"
+        }
+      ]
+    }
   }
 ]
