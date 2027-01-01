@@ -38,6 +38,6 @@ def audio_examples(school):
   k=d['id'];known.add(k)
   if k.startswith('g01inv'):
    phrases[k]=[r['label'] for r in d['diagram']['items']]
-  if d["grade"]<=10:assert k in phrases,k
+  assert k in phrases,k
  assert not phrases.keys()-known,phrases.keys()-known
  return phrases

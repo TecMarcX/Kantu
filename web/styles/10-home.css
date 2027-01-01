@@ -44,7 +44,7 @@
 .list-row b{line-height:1.34;font-weight:700;letter-spacing:-.01em}
 .list-icon,.num,.round-score,.monogram{display:inline-flex;align-items:center;justify-content:center;font-weight:800;background:var(--soft);color:var(--accent);border-radius:14px;width:44px;height:44px;flex:none;font-size:.91rem}
 .list-row .list-thumb{width:72px;height:57px;border-radius:10px;flex:0 0 auto}
-.monogram{font-family:var(--headline);letter-spacing:-.04em;width:68px;min-height:48px;height:auto;font-size:.79rem;padding:7px 4px;word-break:normal;text-align:center}
+.monogram{font-family:var(--headline);letter-spacing:-.04em;width:68px;min-height:48px;height:auto;font-size:.79rem;padding:7px 4px;word-break:normal;overflow-wrap:anywhere;text-align:center}
 .featured{background:var(--shade);border-radius:17px;padding:16px 13px;border:none}
 .featured .monogram{background:var(--soft)}
 .carry{margin:14px 0}
@@ -118,3 +118,7 @@
 .details+.details{margin:0}
 .legal{white-space:pre-wrap;font-size:.79rem}
 
+.admision-conteos{font-size:.91rem;margin:14px 0}
+.admision-conteos>div{display:flex;justify-content:space-between;gap:12px;padding:8px 12px;border-radius:8px}
+.admision-conteos>div:nth-child(odd){background:var(--soft)}
+.admision-conteos dd{margin:0;font-weight:800;font-variant-numeric:tabular-nums}

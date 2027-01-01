@@ -117,8 +117,9 @@ function seleccionarPreguntas(r){
  let z=r.zone;
  if(z==='A'){
    let coleccion=r.ids?r.ids.map(id=>preguntas.get(id)).filter(Boolean):D.bank;
-   let u=db.get(r.univ);
-   return coleccion.filter(q=>cursoEnPractica(q.subject,r.subject)&&(!r.subject||q.subject===r.subject)&&(!r.level||q.level===r.level)&&(!u||r.subject||r.ids||u.subjects.includes(q.subject)));
+   const u=db.get(r.univ),grupos=distribucionElegida(r);
+   const materias=grupos?new Set(grupos.reduce((a,g)=>a.concat(g.subjects),[])):null;
+   return coleccion.filter(q=>cursoEnPractica(q.subject,r.subject)&&(!r.subject||q.subject===r.subject)&&(!r.level||q.level===r.level)&&(materias?materias.has(q.subject):!u||r.subject||r.ids||!u.subjects.length||u.subjects.includes(q.subject)));
  }
  let elementos=z==='C'?D.school.filter(d=>d.grade===r.grade&&(materiaActiva(d)||r.subject===d.subject)):D.college.filter(d=>!r.major||(db.get(r.major)||{courses:[]}).courses.includes(d.subject));
  let todos=[];
@@ -131,10 +132,15 @@ function completarOpciones(r,valores){Object.assign(r,valores);actualizarVista()
 function vistaConfiguracion(){
  const r=vistaActual,z=r.zone;let seleccionar='';
  if(z==='C')seleccionar+=eleccionGrado(r.grade,g=>completarOpciones(r,{grade:g,subject:'',format:''}));
- if(z==='A'&&!r.ids&&!r.subject)seleccionar+=selector('Universidad',[['','Todas las materias'],...D.schools.map(d=>[d.id,d.short+' · '+d.city])],r.univ,v=>completarOpciones(r,{univ:v}),'config-univ');
+ if(z==='A'&&!r.ids&&!r.subject)seleccionar+=selector('Universidad',[['','Todas las materias'],...D.schools.map(d=>[d.id,d.short+' · '+d.city])],r.univ,v=>completarOpciones(r,{univ:v,track:''}),'config-univ');
+ const grupos=distribucionElegida(r);
+ const uni=z==='A'&&!r.ids&&!r.subject?db.get(r.univ):null;
+ if(uni?.distribution)seleccionar+=selectorDeArea(uni,r.track,v=>completarOpciones(r,{track:v}));
  if(z==='U')seleccionar+=selector('Carrera',[['','Todos los cursos'],...D.majors.map(m=>[m.id,m.name])],r.major,v=>completarOpciones(r,{major:v,subject:''}),'config-major');
  const materias=z==='C'?sinRepetidos([...clasesDelGrado(r.grade),...r.subject?[r.subject]:[]]):z==='A'?areasPractica:(db.get(r.major)||{courses:cursosUniversidad}).courses.filter(c=>cursosUniversidad.includes(c));
- if(!r.ids)seleccionar+=selector('Curso',[['',z==='A'&&r.univ?'Combinación sugerida':'Todos los cursos'],...materias.map(t=>[t,t])],r.subject,v=>completarOpciones(r,{subject:v,format:''}),'config-sub');
+ const general=z==='A'&&r.univ&&!db.get(r.univ)?.subjects.length;
+ const mixto=grupos?'Según el área elegida':general?'Práctica general':z==='A'&&r.univ?'Combinación sugerida':'Todos los cursos';
+ if(!r.ids)seleccionar+=selector('Curso',[['',mixto],...materias.map(t=>[t,t])],r.subject,v=>completarOpciones(r,{subject:v,format:'',track:''}),'config-sub');
  else seleccionar+=`<p class="small">Práctica en la selección del banco de preguntas.</p>`;
  if(z==='A'){
    seleccionar+=selector('Dificultad',[[0,'Mixta'],[1,'Básica'],[2,'Intermedia'],[3,'Avanzada']],r.level,v=>completarOpciones(r,{level:+v}),'config-level');
@@ -144,6 +150,7 @@ function vistaConfiguracion(){
    if(!formatos.includes(r.format))r.format='';
    seleccionar+=selector('Tipo de pregunta',[['','Práctica variada'],...formatos.map(t=>[t,nombres[t]])],r.format,v=>completarOpciones(r,{format:v}),'config-format');
  }
+ if(grupos)seleccionar+='<p class="fine">Las proporciones se adaptan a la cantidad y la dificultad elegidas. Los puntajes son de práctica.</p>';
  let banco=seleccionarPreguntas(r);let limiteSuperior=Math.min(banco.length,100);
  const tamanos=sinRepetidos([5,10,20,30,50,100,limiteSuperior]).filter(n=>n>0&&n<=limiteSuperior);
  let elegido=Math.min(limiteSuperior,r.size);
@@ -155,11 +162,11 @@ function vistaConfiguracion(){
  ${seleccionar}<span class="select-label">Cantidad de preguntas</span>
  ${grupoFiltros(tamanos.map(n=>[n,n]),elegido,n=>completarOpciones(r,{size:n,mins:r.mins?Math.ceil(n*1.5):0}),'numeric')}
  ${modalidad?selector('Duración',sinRepetidos([0,5,10,15,20,30,45,60,90,120,180,r.mins]).sort((a,b)=>a-b).map(m=>[m,m?m+' minutos':'Sin cronómetro']),r.mins,v=>completarOpciones(r,{mins:+v}),'timer-select'):''}
- <p class="fine">${banco.length?contar(banco.length,'pregunta disponible','preguntas disponibles')+' en esta selección.':'No hay preguntas para esta combinación. Prueba otra dificultad.'} ${z==='A'?'Son ejercicios originales. La distribución y la puntuación son orientativas.':''}</p>
+ <p class="fine">${banco.length?contar(banco.length,'pregunta disponible','preguntas disponibles')+' en esta selección.':'No hay preguntas para esta combinación. Prueba otra dificultad.'} ${z==='A'?'Son ejercicios originales. La distribución y la puntuación son orientativas. Inglés solo se incluye si eliges ese curso.':''}</p>
  ${modalidad&&r.mins?aviso('El tiempo sigue corriendo si sales. Al agotarse, se corrigen tus respuestas guardadas.','timer'):''}
  ${crearBoton(crearIcono('play',19)+'Empezar'+(elegido?' ('+elegido+')':''),()=>{
      if(!elegido)return;
-     const identificadores=elegirMuestra(banco,elegido,z==='A'&&!r.subject&&!r.ids?db.get(r.univ):null,r.mode==='learn');
+     const identificadores=grupos?muestraPorArea(banco,elegido,grupos,r.mode==='learn'):elegirMuestra(banco,elegido,z==='A'&&!r.subject&&!r.ids?db.get(r.univ):null,r.mode==='learn');
      if(z==='C'){S.grade=r.grade;S[r.grade<7?'primary':'secondary']=r.grade;}
      if(z==='A'&&r.univ&&!r.ids&&!r.subject)S.univ=r.univ;
      iniciarPrueba(identificadores,tituloVisible,z,r.mode,modalidad?r.mins:0);
@@ -171,6 +178,8 @@ function nombrePrueba(r){
  if(r.zone==='C')return 'Repaso de '+nombreGrado(r.grade);
  if(r.zone==='U')return (db.get(r.major)||{name:'Repaso universitario'}).name;
  if(r.ids)return 'Selección de admisión';
+ if(distribucionElegida(r))return db.get(r.univ).short+' · '+r.track;
+ if(r.univ&&db.get(r.univ)?.subjects.length===0)return 'Práctica general · '+db.get(r.univ).short;
  return 'Admisión'+(r.univ&&db.has(r.univ)?' · '+db.get(r.univ).short:'');
 }
 function elegirMuestra(banco,n,universidad=null,adaptativo=false,aleatorio=Math.random){

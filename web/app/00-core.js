@@ -79,6 +79,7 @@ for(let claseRecurso of Object.keys(D.detailFields)){
  modelos[claseRecurso]=modelo;
 }
 function textoAdicional(d){
+ if(d.kind==='schools')return normalizar([d.description,d.short,d.city,d.province,d.region,d.type].join(' '));
  if(d.kind==='shelf')return normalizar([d.group,d.org,d.type,d.subjects].join(' '));
  if(d.kind==='school'||d.kind==='college'||d.kind==='readings'){
    if(!indiceTexto){

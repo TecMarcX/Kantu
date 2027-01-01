@@ -73,6 +73,12 @@ class SVG:
  def out(self):return '<svg xmlns="http://www.w3.org/2000/svg" width="720" height="344" viewBox="0 0 720 344">'+''.join(self.it)+'</svg>'
 def sizeoffset(sz):return sz*.33
 def math1(d,fig):
+ if fig.startswith('evalua11 '):
+  from evaluacion_secundaria_cinco import evaluacion_cinco
+  return evaluacion_cinco(fig.split()[1])
+ if fig.startswith('taller11 '):
+  from procesos_secundaria_cinco import taller11
+  return taller11(fig.split()[1])
  if fig.startswith('participa11 '):
   from participacion_secundaria_cinco import participa11
   return participa11(fig.split()[1])

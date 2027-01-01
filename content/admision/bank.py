@@ -29,6 +29,8 @@ BACKGROUND = dict(zip(SUBJECTS, (
 QUESTIONS=[]
 COUNT=Counter()
 STEMS=set()
+# Para las lecturas que se publicaron antes de incorporarlas al generador.
+CLAVES_PUBLICADAS=set()
 
 # Una referencia @g08hsa01.3 enlaza la ficha de Colegio y copia su tercera fuente.
 # Una referencia @u005 o @c0712 sin número solo vincula la ficha para el repaso.
@@ -154,11 +156,16 @@ def read_set(filename):
             assert code in SUBJECTS
             continue
         parts=line.split('|')
+        posicion=None
         if obra:
             numero,separador,pasaje=parts.pop().partition(':')
             parte=int(numero)
             assert separador and len(pasaje.strip())>=4,(filename,line_no)
             assert parte>=1,(filename,line_no)
+            if len(parts)==13:
+                letra=parts.pop()
+                assert re.fullmatch('[A-E]',letra),(filename,line_no)
+                posicion='ABCDE'.index(letra)
         assert len(parts)==12,(filename,line_no,parts)
         level,topic,stem,*rest=parts
         options=rest[:5];s1,s2,explanation,refs=rest[5:]
@@ -169,13 +176,21 @@ def read_set(filename):
         if obra:
             # Mantener los códigos estables aunque se amplíe el temario general.
             nro=len(QUESTIONS)-desde_obra
-            QUESTIONS[-1].update(id=f'a_{obra}_{nro}',readingId=obra,parteObra=parte,pasajeObra=pasaje)
+            pregunta=QUESTIONS[-1]
+            pregunta.update(id=f'a_{obra}_{nro}',readingId=obra,parteObra=parte,pasajeObra=pasaje)
+            if posicion is not None:
+                # La opción correcta abre la fila y las demás conservan su orden.
+                # Los intentos guardados en el dispositivo contienen el índice.
+                originales=options[1:]
+                originales.insert(posicion,options[0])
+                pregunta.update(options=originales,correct=posicion)
+                CLAVES_PUBLICADAS.add(pregunta['id'])
     if obra:assert len(QUESTIONS)-desde_obra==3,(filename,obra)
     if lectura:assert len(QUESTIONS)-inicio==5,(filename,lectura[0])
 
 def save():
     assert len(QUESTIONS)==len({item['id'] for item in QUESTIONS})
-    data=sorted(QUESTIONS,key=lambda q:q['id'])
+    data=sorted(QUESTIONS,key=lambda q:'~' if q['id'] in CLAVES_PUBLICADAS else q['id'])
     temp=ROOT/'.questions.tmp'
     temp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
     temp.replace(ROOT/'questions.json')

@@ -1,5 +1,6 @@
 const paginas={
  graficador:tallerCurvas,
+ prototipo:tallerPrototipo,
  alimentos:alimentosDelPeru,buscarAlimento,
  indiceObra,autores:vistaAutores,autor:vistaAutor,
  cronologia:elegirCronologia,sucesos:rondaCronologica,

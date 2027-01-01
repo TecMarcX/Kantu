@@ -17,6 +17,10 @@ import zipfile
 RAIZ = Path(__file__).resolve().parents[1]
 DESTINO = RAIZ / 'out/assets'
 INDICE = RAIZ / 'content/materiales.json'
+# El paquete histórico es inmutable. Los dos suplementos del repositorio
+# conservan por separado las pistas y videoclases añadidas durante quinto.
+BASE_QUINTO = '01fc07f3c0c592d9a2e7a7a96e9035fb70d23763facf8cc10c8625cfdcc0f498'
+SUPLEMENTOS = ('Kantu-Materiales-Nuevos.zip', 'Kantu-Materiales-Cierre-5to.zip')
 CARPETAS = {
     'archivo': {'.pdf'}, 'atlas': {'.jpg', '.jpeg', '.png', '.webp'},
     'cuadernos': {'.pdf'}, 'libros': {'.pdf'}, 'laminas': {'.pdf', '.png', '.jpg'},
@@ -89,19 +93,55 @@ def reponer(archivo, ruta, nombre, tamano, suma):
     finally:
         destino.unlink(missing_ok=True)
 
+def origenes(archivo, indice, pila):
+    inicial = pila.enter_context(zipfile.ZipFile(archivo))
+    esperadas = {'assets/' + nombre for nombre in indice}
+    presentes = {f.filename for f in inicial.infolist() if not f.is_dir()}
+    if esperadas <= presentes:
+        # Un APK completo también incluye la interfaz, fichas y otros archivos.
+        return dict.fromkeys(esperadas, inicial)
+    if huella(Path(archivo)) != BASE_QUINTO:
+        raise ValueError('El paquete está incompleto y no corresponde al respaldo de avance-5to.')
+    if 'content/materiales.json' in presentes:
+        previo = json.loads(inicial.read('content/materiales.json'))
+        presentes.remove('content/materiales.json')
+        if presentes != {'assets/' + nombre for nombre in previo} or any(
+            indice.get(nombre) != datos for nombre, datos in previo.items()
+        ):
+            raise ValueError('El inventario de avance-5to no coincide con los recursos reutilizados.')
+    fuentes = dict.fromkeys(presentes, inicial)
+    carpeta = RAIZ / 'docs/relevo/descargas'
+    sumas = {nombre: sha for sha, nombre in (
+        fila.split() for fila in (carpeta / 'SHA256SUMS.txt').read_text().splitlines()
+    )}
+    for nombre in SUPLEMENTOS:
+        ruta = carpeta / nombre
+        if huella(ruta) != sumas[nombre]:
+            raise ValueError(f'La suma SHA-256 del suplemento {nombre} no coincide.')
+        suplemento = pila.enter_context(zipfile.ZipFile(ruta))
+        for entrada in suplemento.infolist():
+            if entrada.is_dir():
+                continue
+            if entrada.filename in fuentes:
+                raise ValueError(f'Material duplicado en los respaldos: {entrada.filename}')
+            fuentes[entrada.filename] = suplemento
+    if fuentes.keys() != esperadas:
+        raise ValueError('La base y los suplementos no cubren exactamente el inventario actual.')
+    return fuentes
+
 def verificar(archivo=None):
     indice = leer_indice()
     faltan = []
     with contextlib.ExitStack() as pila:
-        origen = pila.enter_context(zipfile.ZipFile(archivo)) if archivo else None
+        fuentes = origenes(archivo, indice, pila) if archivo else None
         for nombre, (tamano, suma) in indice.items():
             ruta = comprobar_nombre(nombre)
             if ruta.is_file() and ruta.stat().st_size == tamano and huella(ruta) == suma:
                 continue
-            if origen is None:
+            if fuentes is None:
                 faltan.append(nombre)
             else:
-                reponer(origen, ruta, nombre, tamano, suma)
+                reponer(fuentes['assets/' + nombre], ruta, nombre, tamano, suma)
     if faltan:
         raise SystemExit(f'Hay {len(faltan)} materiales pendientes. El primero es {faltan[0]}.\n'
                          'Ejecuta python tools/materiales.py --desde /ruta/al/archivo.apk')
@@ -112,7 +152,7 @@ def verificar(archivo=None):
 def principal():
     parser = argparse.ArgumentParser(description=__doc__)
     accion = parser.add_mutually_exclusive_group()
-    accion.add_argument('--desde', type=Path, help='APK o ZIP local de la misma edición')
+    accion.add_argument('--desde', type=Path, help='APK o ZIP completo de esta edición, o ZIP base de avance-5to con los suplementos del repositorio')
     accion.add_argument('--inventariar', action='store_true', help='Solo para preparar una edición nueva')
     accion.add_argument('--paquete', type=Path, help='Exportar una copia ZIP de los materiales inventariados')
     args = parser.parse_args()

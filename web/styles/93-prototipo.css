@@ -1,0 +1,30 @@
+.pr-taller{max-width:630px;margin-inline:auto}
+.pr-taller .title{font-size:1.42rem;line-height:1.26;margin:20px 0 10px}
+.pr-taller>p,.pr-cuenta p,.pr-pruebas p{line-height:1.48;margin:10px 0 16px}
+.pr-taller h2{font-size:1.09rem;margin:19px 0 8px}
+.pr-taller .fine{font-size:.89rem;color:var(--muted)}
+.pr-figura{border:1px solid var(--line);border-radius:18px;background:#f0f8f6;overflow:hidden}
+.pr-figura svg{display:block;width:100%;height:auto;max-height:284px;margin:auto}
+.pr-vistas{margin:8px 0}
+.pr-medidas{margin:8px 0 14px}
+.pr-medida,.pr-medida>div,.pr-pareja{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.pr-medida{padding:5px 0;border-bottom:1px solid var(--line)}
+.pr-medida>div{margin-left:auto;flex-wrap:nowrap}
+.pr-medida b{font-weight:650;font-size:.96rem}
+.pr-medida output{font-size:.97rem;font-variant-numeric:tabular-nums;text-align:center;min-width:4em}
+.pr-ajuste{display:grid;place-items:center;width:44px;height:44px;font-size:1.4rem;border-radius:13px;background:var(--soft);color:var(--accent);font-weight:700}
+.pr-ajuste:disabled{opacity:.4}
+.pr-resultado{padding:14px 16px;background:var(--soft);border-radius:16px;line-height:1.5}
+.pr-resultado strong{display:block;color:var(--accent);font:750 1.12rem/1.4 var(--headline);margin-bottom:3px}
+.pr-compara{margin:9px 0 0}
+.pr-cuenta summary{color:var(--accent);font-weight:700;padding:14px 0;cursor:pointer}
+.pr-pareja{gap:10px;margin-top:6px;align-items:stretch}
+.pr-pareja button{flex:1 1 7rem;min-height:46px;padding:9px;line-height:1.25}
+.pr-medida+.seg{margin-top:12px}
+.pr-regla{background:var(--shade);padding:12px;font-size:.95rem;border-radius:12px;font-weight:650}
+.pr-pruebas table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums;table-layout:fixed;font-size:.91rem}
+.pr-pruebas caption{text-align:left;font-weight:750;font-size:1.05rem;margin:22px 0 6px}
+.pr-pruebas td,.pr-pruebas th{border-bottom:1px solid var(--line);padding:9px 4px;overflow-wrap:anywhere;line-height:1.35}
+.pr-pruebas tr.pr-error{color:var(--bad);background:var(--bad-bg)}
+.pr-error td:first-of-type{font-weight:750;text-decoration:underline}
+.pr-taller #pr-reinicio{display:flex;gap:6px;align-items:center;justify-content:center;margin-top:12px}

@@ -8,7 +8,7 @@ def load(f):return json.loads(f.read_text(encoding='utf-8')) if f.is_file() else
 def js(d):return json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('\u2028','\\u2028').replace('\u2029','\\u2029')
 content={
  'school':'colegio/lessons','extra':'peru/ampliacion','college':'universidad/lessons','majors':'universidad/careers',
- 'bank':'admision/questions','schools':'admision/universities','exams':'admision/exams','standards':'colegio/competencias',
+ 'bank':'admision/questions','schools':'admision/universities','sunedu':'admision/sunedu','exams':'admision/exams','standards':'colegio/competencias',
  'books':'biblioteca/books','photos':'peru/atlas','readings':'peru/lecturas','peru':'peru/investigaciones','videos':'peru/videos',
  'forms':'peru/planillas','guides':'peru/cuadernos','resources':'peru/recursos','math':'peru/matematica','map':'peru/ilustraciones',
  'paths':'peru/rutas','pdfindex':'peru/pdfindex','experiments':'peru/experimentos','printed':'peru/laminas','downloads':'peru/descargas'
@@ -68,7 +68,8 @@ por_obra={d['id']:d for d in data['readings']}
 for ejercicio in data['bank']:
     for codigo in ejercicio.get('repasar',[]):
         ficha=temas_por_id[codigo]
-        assert ficha.get('problem') and ficha['subject']!='Inglés',ejercicio['id']
+        assert ficha.get('problem'),ejercicio['id']
+        assert (ficha['subject']=='Inglés')==(ejercicio['subject']=='Inglés'),ejercicio['id']
         ficha.setdefault('retosAdmision',[]).append(ejercicio['id'])
     if not ejercicio.get('readingId'):continue
     libro=por_obra[ejercicio['readingId']]

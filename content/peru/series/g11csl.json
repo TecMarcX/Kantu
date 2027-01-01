@@ -1,0 +1,1773 @@
+[
+  {
+    "id": "g11csl01",
+    "grade": 11,
+    "subject": "Castellano como segunda lengua",
+    "competency": "Lee diversos tipos de textos escritos en castellano como segunda lengua",
+    "unit": "Leer documentos y datos de distintas partes",
+    "title": "Una tabla con dos unidades de recuento",
+    "intro": "Leer una tabla exige combinar título, encabezado de columna y categoría de fila. La lámina de la Biblioteca Nacional distingue los préstamos efectivos de las consultas realizadas para distintos tipos de ejemplar.",
+    "sections": [
+      {
+        "title": "Cruzar fila y columna",
+        "text": "En la fila «Mapa» se consignan 27 préstamos efectivos y 35 consultas realizadas. En «Manuscrito» aparecen 280 y 324, respectivamente. «Respectivamente» mantiene la correspondencia con el orden en que se nombraron las columnas."
+      },
+      {
+        "title": "Precisar el alcance",
+        "text": "Una consulta y un préstamo son operaciones distintas. El cuadro no permite identificar a cada persona. Tampoco asegura que cada préstamo proceda de una de las consultas que se contabilizaron en esa fila."
+      }
+    ],
+    "problem": "Un borrador ficticio afirma «Treinta y cinco personas retiraron mapas». ¿Cómo corregirlo con la lámina?",
+    "steps": [
+      "Busca el valor 35 en la fila de mapas y sigue su columna hasta el encabezado.",
+      "Distingue la acción registrada y evita convertir el recuento de operaciones en personas únicas."
+    ],
+    "answer": "Una lectura apoyada en la tabla es «Se registraron 35 consultas de mapas». La columna de préstamos efectivos marca 27 para esa categoría.",
+    "research": "Elige otra fila de la lámina. Escribe una frase con dos cifras y «respectivamente». Comprueba si otra persona puede reconstruir los encabezados en el orden correcto.",
+    "prompt": "Dame una tabla inventada de dos columnas con consultas y préstamos. Pídeme interpretar una cifra y corregir una afirmación que confunda operaciones y personas. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿A qué corresponde el valor 324 en la fila de manuscritos?",
+      "options": [
+        "A ejemplares únicos adquiridos.",
+        "A préstamos efectivos.",
+        "A consultas realizadas."
+      ],
+      "correct": 2,
+      "hint": "Sigue la segunda cifra hasta el encabezado correspondiente.",
+      "explanation": "El orden señalado es préstamos y consultas. La segunda cifra de manuscritos corresponde a consultas realizadas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En la fila de mapas, ¿cuántas consultas más que préstamos efectivos se registraron?",
+        "answers": [
+          "8"
+        ],
+        "explanation": "Se contaron 35 consultas y 27 préstamos. La diferencia de los registros es ocho operaciones.",
+        "hint": "Resta el menor de los dos registros de esa fila."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué expresa «respectivamente» al comparar dos categorías y dos cifras?",
+        "options": [
+          "Que cada cifra se empareja con la categoría situada en el mismo orden.",
+          "Que las dos cifras deben sumarse siempre.",
+          "Que los valores proceden de una sola persona."
+        ],
+        "correct": 0,
+        "hint": "Relaciona la primera categoría con el primer valor.",
+        "explanation": "Respectivamente distribuye los valores en correspondencia con el orden de los elementos antes mencionados."
+      }
+    ],
+    "diagram": {
+      "title": "Una tabla con dos unidades de recuento",
+      "items": [
+        {
+          "label": "Fila",
+          "detail": "Tipo de ejemplar"
+        },
+        {
+          "label": "Columna",
+          "detail": "Operación registrada"
+        },
+        {
+          "label": "Lectura",
+          "detail": "Cantidad y unidad"
+        }
+      ]
+    },
+    "iconos": [
+      "📊",
+      "📚",
+      "🔍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 11",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=87"
+      },
+      {
+        "name": "MINEDU · Castellano como segunda lengua, 5.º de secundaria (p. digital 122)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Comunicación en castellano como segunda lengua para secundaria (2018, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_e5205220a895e347714391512cc39832"
+      },
+      {
+        "name": "Biblioteca Nacional del Perú · Consultas y préstamos por tipo de ejemplar (p. digital 3)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10819040/8736910-infografia-estadistica-dapi-3er-trimestre-2026.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "id": "g11csl02",
+    "grade": 11,
+    "subject": "Castellano como segunda lengua",
+    "competency": "Lee diversos tipos de textos escritos en castellano como segunda lengua",
+    "unit": "Leer documentos y datos de distintas partes",
+    "title": "Una fecha en la noticia y otra en la historia",
+    "intro": "La fecha que encabeza una publicación puede ser distinta de las fechas de los hechos narrados. La historia de la Estación Desamparados publicada por la Casa de la Literatura en 2019 relaciona acontecimientos de periodos diferentes.",
+    "sections": [
+      {
+        "title": "Construir una cronología",
+        "text": "La reseña informa la apertura de la estación en 1912 y su declaración como monumento nacional en 1972. Las fechas cumplen funciones distintas. Asigna a cada una el verbo o acontecimiento que introduce."
+      },
+      {
+        "title": "Relacionar secciones alejadas",
+        "text": "Hacia el final se menciona la creación de la Casa de la Literatura Peruana en 2008. Para explicar la transformación del edificio hay que conectar esta parte con el uso ferroviario presentado al inicio."
+      }
+    ],
+    "problem": "Un comentario inventado sitúa en 2019 la creación de la Casa de la Literatura porque esa fecha encabeza la página. ¿Dónde está la confusión?",
+    "steps": [
+      "Identifica 2019 como el año de publicación de la reseña.",
+      "Localiza el pasaje sobre el decreto de creación y diferencia 2008 de la fecha editorial."
+    ],
+    "answer": "La institución fue creada en 2008 según la reseña. La página que relata esa historia se publicó en 2019.",
+    "research": "Prepara tres tarjetas con los años 1912, 1972 y 2008. Anota qué cambia en la función o el reconocimiento del edificio y agrega fuera de la serie la fecha de publicación.",
+    "prompt": "Muéstrame una reseña ficticia con fecha editorial y tres fechas internas. Pídeme ordenar los hechos y distinguir cuándo se publicó el relato. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Cuál es el vínculo entre la apertura de la estación y la creación del espacio literario?",
+      "options": [
+        "Son momentos distintos de la historia de un mismo edificio.",
+        "Los dos hechos corresponden a la declaración como monumento de 1972.",
+        "Son dos nombres de una inauguración ocurrida en 2019."
+      ],
+      "correct": 0,
+      "hint": "Sigue el referente físico a través de los cambios de uso.",
+      "explanation": "El edificio utilizado como estación pasó a albergar la Casa de la Literatura en una etapa posterior."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Qué año indica la reseña para la declaración de la estación como monumento nacional?",
+        "answers": [
+          "1972"
+        ],
+        "explanation": "La reseña sitúa el reconocimiento como monumento nacional en diciembre de 1972.",
+        "hint": "Distingue el reconocimiento patrimonial de la creación del espacio literario."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué par de datos conviene incluir para citar la noticia y mencionar la apertura de la estación sin confundirlas?",
+        "options": [
+          "Publicación de 1912 y apertura de 2019.",
+          "Publicación de 1972 y apertura de 2008.",
+          "Publicación de 2019 y apertura de 1912."
+        ],
+        "correct": 2,
+        "hint": "Distingue el texto actual del hecho que recupera.",
+        "explanation": "La fecha del documento permite localizarlo y la del acontecimiento ubica el hecho en su propio periodo."
+      }
+    ],
+    "diagram": {
+      "title": "Una fecha en la noticia y otra en la historia",
+      "items": [
+        {
+          "label": "Documento",
+          "detail": "Publicación de 2019"
+        },
+        {
+          "label": "Acontecimiento",
+          "detail": "Apertura de 1912"
+        },
+        {
+          "label": "Proceso",
+          "detail": "Cambio de función"
+        }
+      ]
+    },
+    "iconos": [
+      "📰",
+      "🚉",
+      "🗓️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 11",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=87"
+      },
+      {
+        "name": "MINEDU · Castellano como segunda lengua, 5.º de secundaria (p. digital 122)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=122"
+      },
+      {
+        "name": "Casa de la Literatura Peruana · Historia de la antigua estación de Desamparados",
+        "url": "https://www.casadelaliteratura.gob.pe/estacion-desamparados-viaje-historia/"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario panhispánico de dudas · fecha",
+        "url": "https://www.rae.es/dpd/fecha"
+      },
+      {
+        "name": "MINEDU · Comunicación en castellano como segunda lengua para secundaria (2018, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_e5205220a895e347714391512cc39832"
+      }
+    ]
+  },
+  {
+    "id": "g11csl03",
+    "grade": 11,
+    "subject": "Castellano como segunda lengua",
+    "competency": "Lee diversos tipos de textos escritos en castellano como segunda lengua",
+    "unit": "Leer documentos y datos de distintas partes",
+    "title": "Leer la cara y el reverso de una pieza",
+    "intro": "La lámina del catálogo del Museo de Artes y Tradiciones Populares registra el frente y el reverso de un táwash o tocado achuar. Los subtítulos ayudan a atribuir cada material a la parte que corresponde y a distinguir los objetos próximos.",
+    "sections": [
+      {
+        "title": "Seguir un referente",
+        "text": "La descripción del reverso menciona hilo de algodón nativo entrelazado y decorado. A continuación, «sobre esta base» retoma el soporte recién descrito y explica la sujeción de las plumas."
+      },
+      {
+        "title": "Distinguir una ficha vecina",
+        "text": "En la página también figura un ukuntai, adorno para las patillas. El inicio de un nuevo nombre y su descripción advierten que cambia el referente. Evita trasladar los materiales de esa pieza a la anterior."
+      }
+    ],
+    "problem": "Una cartela inventada atribuye al reverso del táwash todos los materiales del ukuntai. ¿Cómo comprobar qué corresponde a cada objeto?",
+    "steps": [
+      "Separa los textos con ayuda de los nombres de pieza y los rótulos frente y reverso.",
+      "Regresa al párrafo que describe la base donde se sujetan las plumas."
+    ],
+    "answer": "El reverso del táwash se describe con hilo de algodón nativo entrelazado. El ukuntai tiene ficha propia y se presenta como complemento del tocado.",
+    "research": "Lee la página del museo. Dibuja llaves que agrupen los términos de cada pieza y redacta una leyenda de dos frases que respete las denominaciones achuar del catálogo.",
+    "prompt": "Presenta una página imaginaria con dos fichas contiguas. Pídeme resolver a qué objeto se refiere una expresión y justificarlo con los subtítulos. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué retoma «esta base» en la descripción del reverso?",
+      "options": [
+        "El conjunto de títulos de las piezas vecinas.",
+        "El soporte de hilos entrelazados sobre el que se sujetan las plumas.",
+        "La página siguiente del catálogo del museo."
+      ],
+      "correct": 1,
+      "hint": "Busca el elemento físico descrito inmediatamente antes.",
+      "explanation": "La expresión retoma el soporte trabajado con hilo de algodón al que se fijan las plumas."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Según la ficha del museo, ¿qué fibra nativa se menciona en el reverso del táwash?",
+        "answers": [
+          "algodón",
+          "algodón nativo",
+          "hilo de algodón",
+          "hilo de algodón nativo",
+          "el algodón"
+        ],
+        "explanation": "Se identifica hilo de algodón nativo en la base del tocado. Las plumas se sujetan sobre esa estructura.",
+        "hint": "Revisa la descripción del soporte entrelazado."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué señal textual evita confundir el ukuntai con el reverso del tocado?",
+        "options": [
+          "La coincidencia aproximada de fechas entre ambas piezas.",
+          "La aparición de otro nombre de pieza seguido de su propia descripción.",
+          "La presencia de plumas en más de un objeto."
+        ],
+        "correct": 1,
+        "hint": "Reconoce la organización de un catálogo en entradas.",
+        "explanation": "El nombre nuevo delimita una entrada distinta, aunque los objetos compartan época o materiales."
+      }
+    ],
+    "diagram": {
+      "title": "Leer la cara y el reverso de una pieza",
+      "items": [
+        {
+          "label": "Frente",
+          "detail": "Plumas de colores"
+        },
+        {
+          "label": "Reverso",
+          "detail": "Base de algodón"
+        },
+        {
+          "label": "Otra entrada",
+          "detail": "Adorno complementario"
+        }
+      ]
+    },
+    "iconos": [
+      "🖼️",
+      "🧵",
+      "🔍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 11",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=87"
+      },
+      {
+        "name": "MINEDU · Castellano como segunda lengua, 5.º de secundaria (p. digital 122)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=122"
+      },
+      {
+        "name": "Museo de Artes y Tradiciones Populares · PUCP · Táwash achuar, frente y reverso (p. digital 31)",
+        "url": "https://ira.pucp.edu.pe/wp-content/uploads/2026/09/CATALOGO-AJB.pdf#page=31"
+      },
+      {
+        "name": "MINEDU · Comunicación en castellano como segunda lengua para secundaria (2018, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_e5205220a895e347714391512cc39832"
+      },
+      {
+        "name": "Universidad Peruana de Ciencias Aplicadas · Manual de estilo (2017, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/UUPC_1c8577166bc422f759748a17f2ad3ef6"
+      }
+    ]
+  },
+  {
+    "id": "g11csl04",
+    "grade": 11,
+    "subject": "Castellano como segunda lengua",
+    "competency": "Lee diversos tipos de textos escritos en castellano como segunda lengua",
+    "unit": "Leer documentos y datos de distintas partes",
+    "title": "Interpretar casillas vacías en un registro",
+    "intro": "Una ficha de observación meteorológica incluye campos para horas, temperatura, precipitación y estado del tiempo. Leerla supone distinguir una medida de una casilla sin dato y reconocer las unidades empleadas.",
+    "sections": [
+      {
+        "title": "Seguir la convención",
+        "text": "En un ejemplo inventado, la leyenda indica que una raya significa «sin registro» y el cero corresponde a una medición de cero milímetros. Esa convención pertenece al ejemplo. Antes de leer otro cuadro hay que consultar su propia leyenda."
+      },
+      {
+        "title": "Determinar qué se puede calcular",
+        "text": "Un valor faltante impide tratar el conjunto como una serie completa. Puedes calcular el subtotal de los intervalos conocidos si no se solapan, pero debes explicar que el total de todo el periodo sigue indeterminado."
+      }
+    ],
+    "problem": "En tres intervalos consecutivos ficticios se registran 2 mm, una raya y 3 mm. Un titular afirma que el total exacto fue de 5 mm. ¿Qué debe cambiar?",
+    "steps": [
+      "Interpreta la raya según la leyenda y separa el intervalo sin medición.",
+      "Suma 2 + 3 para los dos intervalos con información y revisa el alcance del titular."
+    ],
+    "answer": "El subtotal conocido es de 5 mm. No se puede indicar el total exacto de los tres intervalos sin el dato faltante.",
+    "research": "Consulta las láminas de instrumentos y registro. Diseña una leyenda para una tabla inventada y formula una conclusión en la que una ausencia de datos cambie el alcance.",
+    "prompt": "Crea un cuadro de lluvia ficticio con un cero y una casilla sin medición. Pídeme distinguir sus sentidos antes de escribir un titular. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué consecuencia tendría sustituir la raya por un cero sin consultar la leyenda?",
+      "options": [
+        "Se afirmaría una medición que no está documentada.",
+        "Se demostraría que llovió en el intervalo faltante.",
+        "Se conservaría necesariamente el sentido de la tabla."
+      ],
+      "correct": 0,
+      "hint": "Distingue desconocimiento de ausencia medida.",
+      "explanation": "Asignar cero transforma una ausencia de registro en un valor observado sin evidencia que lo respalde."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Según la lámina de instrumentos, ¿cómo se llama el que mide la precipitación?",
+        "answers": [
+          "pluviómetro",
+          "el pluviómetro",
+          "un pluviómetro"
+        ],
+        "explanation": "El pluviómetro mide la cantidad de precipitación. El termómetro corresponde a la temperatura.",
+        "hint": "Relaciona el instrumento con el registro de lluvia en milímetros."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué título presenta el alcance correcto de un registro incompleto?",
+        "options": [
+          "Ausencia de lluvia comprobada en cada intervalo sin datos.",
+          "Precipitación de los intervalos con medición disponible.",
+          "Precipitación exacta de todos los intervalos del día."
+        ],
+        "correct": 1,
+        "hint": "Limita la afirmación al conjunto que sí se observó.",
+        "explanation": "El título precisa que solo se informan intervalos medidos y evita presentar el registro parcial como total."
+      }
+    ],
+    "diagram": {
+      "title": "Interpretar casillas vacías en un registro",
+      "items": [
+        {
+          "label": "Convención",
+          "detail": "Raya sin registro"
+        },
+        {
+          "label": "Medida",
+          "detail": "Cero observado"
+        },
+        {
+          "label": "Conclusión",
+          "detail": "Subtotal conocido"
+        }
+      ]
+    },
+    "iconos": [
+      "🌦️",
+      "📝",
+      "🔎"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 11",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=87"
+      },
+      {
+        "name": "MINEDU · Castellano como segunda lengua, 5.º de secundaria (p. digital 122)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=122"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Instrumentos de una estación meteorológica (p. digital 4)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674102/7177207-cuaderno-de-campo-copal-sacha.pdf#page=4"
+      },
+      {
+        "name": "Senamhi · Servicio Nacional de Meteorología e Hidrología del Perú · Mi registro de observaciones meteorológicas (p. digital 6)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8674102/7177207-cuaderno-de-campo-copal-sacha.pdf#page=6"
+      },
+      {
+        "name": "MINEDU · Comunicación en castellano como segunda lengua para secundaria (2018, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_e5205220a895e347714391512cc39832"
+      }
+    ]
+  },
+  {
+    "id": "g11csl05",
+    "grade": 11,
+    "subject": "Castellano como segunda lengua",
+    "competency": "Lee diversos tipos de textos escritos en castellano como segunda lengua",
+    "unit": "Inferir entre significados posibles",
+    "title": "El sentido de banco en un relato",
+    "intro": "Una palabra polisémica admite varios significados. Para escoger el sentido pertinente, comprueba qué acciones ocurren alrededor y qué sustantivos acompañan a la palabra en cada parte del relato.",
+    "sections": [
+      {
+        "title": "Fragmento original de práctica",
+        "text": "«Antes de que abrieran el banco, Teresa dejó el sobre con su compañera. Tendrían que depositar lo recaudado para el viaje. Mientras esperaban, se sentaron en un banco de madera frente a la plaza»."
+      },
+      {
+        "title": "Dos redes de palabras",
+        "text": "«Depositar», «lo recaudado» y el horario de apertura orientan hacia una entidad financiera. «Se sentaron» y «de madera» remiten a un asiento. La repetición de la forma no exige mantener un mismo referente."
+      }
+    ],
+    "problem": "Una traducción de práctica emplea la misma palabra para «banco» en sus dos apariciones. ¿Qué condición tendría que cumplir para conservar el sentido?",
+    "steps": [
+      "Identifica qué representa cada aparición según las pistas del relato.",
+      "Comprueba si la palabra elegida admite ambos usos en los contextos de destino y si la oración queda clara."
+    ],
+    "answer": "Si la lengua de destino usa términos distintos, conviene elegir uno para la entidad y otro para el asiento. La prioridad es conservar el sentido del pasaje.",
+    "research": "Escribe un breve relato con dos sentidos de «planta». Incluye dos pistas para cada uso y pide a otra persona que explique qué interpretación descarta.",
+    "prompt": "Dame tres oraciones ficticias en las que una misma palabra cambie de sentido. Pídeme marcar las pistas que justifican cada interpretación. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué expresión confirma mejor el sentido financiero de la primera aparición?",
+      "options": [
+        "Con su compañera.",
+        "Depositar lo recaudado.",
+        "Frente a la plaza."
+      ],
+      "correct": 1,
+      "hint": "Busca una acción propia de una operación con dinero.",
+      "explanation": "La combinación de depositar con una suma recaudada proporciona el contexto financiero indispensable."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué sustantivo del fragmento nombra el material del segundo banco?",
+        "answers": [
+          "madera",
+          "la madera"
+        ],
+        "explanation": "Madera nombra el material del asiento y ayuda a diferenciarlo de la institución financiera.",
+        "hint": "Observa el complemento introducido por «de»."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué ocurre si se reemplaza la segunda aparición de «banco» por «asiento»?",
+        "options": [
+          "Se conserva el referente y se hace explícito el sentido correspondiente.",
+          "Se elimina la espera entre las dos acciones.",
+          "Se atribuye la operación financiera a la plaza."
+        ],
+        "correct": 0,
+        "hint": "Comprueba qué objeto puede usarse para sentarse.",
+        "explanation": "Asiento recoge el sentido activado por la acción de sentarse y la descripción del material."
+      }
+    ],
+    "diagram": {
+      "title": "El sentido de banco en un relato",
+      "items": [
+        {
+          "label": "Primera pista",
+          "detail": "Depositar dinero"
+        },
+        {
+          "label": "Segunda pista",
+          "detail": "Sentarse en madera"
+        },
+        {
+          "label": "Decisión",
+          "detail": "Sentido según contexto"
+        }
+      ]
+    },
+    "iconos": [
+      "📖",
+      "🪑",
+      "🔍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 11",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=87"
+      },
+      {
+        "name": "MINEDU · Castellano como segunda lengua, 5.º de secundaria (p. digital 122)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Comunicación en castellano como segunda lengua para secundaria (2018, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_e5205220a895e347714391512cc39832"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario panhispánico de dudas · que",
+        "url": "https://www.rae.es/dpd/que"
+      }
+    ]
+  },
+  {
+    "id": "g11csl06",
+    "grade": 11,
+    "subject": "Castellano como segunda lengua",
+    "competency": "Lee diversos tipos de textos escritos en castellano como segunda lengua",
+    "unit": "Inferir entre significados posibles",
+    "title": "El pronombre que deja dos lecturas",
+    "intro": "Un pronombre evita repetir un nombre cuando el contexto identifica a su referente. Si varias personas cumplen las mismas condiciones gramaticales, la oración puede admitir interpretaciones diferentes.",
+    "sections": [
+      {
+        "title": "Mensaje ficticio",
+        "text": "«Clara llamó a Luisa al salir de la biblioteca. Ella llevaría el catálogo al taller». La segunda oración puede referirse a Clara o a Luisa. Compartir el género y el número no basta para decidir entre los dos nombres."
+      },
+      {
+        "title": "Buscar una confirmación",
+        "text": "Una nota posterior aclara «Luisa se encargará del traslado del catálogo». Esta evidencia permite resolver la ambigüedad. Resiste la tentación de elegir siempre el nombre que está más cerca del pronombre."
+      }
+    ],
+    "problem": "Una persona resume «Clara llevará el catálogo porque aparece al comienzo». ¿Qué cambia después de leer la nota adicional?",
+    "steps": [
+      "Sustituye «ella» por cada nombre y verifica que ambos encajan en la primera versión.",
+      "Contrasta las versiones con la aclaración que atribuye el traslado directamente a Luisa."
+    ],
+    "answer": "La segunda nota identifica a Luisa. Se puede reescribir «Luisa llevará el catálogo al taller» para que no queden dos lecturas.",
+    "research": "Redacta un mensaje inventado con dos posibles antecedentes de «ellos». Crea dos continuaciones que resuelvan la referencia de maneras distintas y explica el cambio.",
+    "prompt": "Dame un mensaje breve con un pronombre ambiguo y una aclaración posterior. Pídeme justificar el referente con el nuevo dato y reescribir la frase. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Por qué «ella» no identifica por sí sola a la persona encargada en la primera versión?",
+      "options": [
+        "La forma «ella» solo puede anticipar un nombre nuevo.",
+        "El pronombre necesariamente designa a quien realizó la llamada.",
+        "Ambos nombres son compatibles con el género y el número del pronombre."
+      ],
+      "correct": 2,
+      "hint": "Prueba la sustitución por cada una de las personas nombradas.",
+      "explanation": "Las dos sustituciones son posibles desde la gramática. Hace falta información adicional para decidir quién llevará el catálogo."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué nombre debe sustituir a «ella» si se incorpora la aclaración posterior sobre el traslado?",
+        "answers": [
+          "Luisa"
+        ],
+        "explanation": "La aclaración nombra expresamente a Luisa como responsable de trasladar el catálogo.",
+        "hint": "Busca a quién se atribuye la responsabilidad en la segunda nota."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué modificación elimina la ambigüedad sin cambiar la responsabilidad asignada?",
+        "options": [
+          "«Clara llamó a Luisa. Clara llevará el catálogo».",
+          "«Clara llamó a Luisa. Ella lo llevará».",
+          "«Clara llamó a Luisa. Luisa llevará el catálogo»."
+        ],
+        "correct": 2,
+        "hint": "Conserva a la persona identificada por la segunda nota.",
+        "explanation": "Repetir el nombre Luisa evita la doble interpretación y respeta la información confirmada."
+      }
+    ],
+    "diagram": {
+      "title": "El pronombre que deja dos lecturas",
+      "items": [
+        {
+          "label": "Pronombre",
+          "detail": "Ella"
+        },
+        {
+          "label": "Candidatas",
+          "detail": "Clara o Luisa"
+        },
+        {
+          "label": "Aclaración",
+          "detail": "Luisa lo llevará"
+        }
+      ]
+    },
+    "iconos": [
+      "✉️",
+      "👥",
+      "✍️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 11",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=87"
+      },
+      {
+        "name": "MINEDU · Castellano como segunda lengua, 5.º de secundaria (p. digital 122)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=122"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario panhispánico de dudas · que",
+        "url": "https://www.rae.es/dpd/que"
+      },
+      {
+        "name": "RAE y ASALE · Diccionario panhispánico de dudas · pronombres personales átonos",
+        "url": "https://www.rae.es/dpd/pronombres personales átonos"
+      },
+      {
+        "name": "MINEDU · Comunicación en castellano como segunda lengua para secundaria (2018, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_e5205220a895e347714391512cc39832"
+      }
+    ]
+  },
+  {
+    "id": "g11csl07",
+    "grade": 11,
+    "subject": "Castellano como segunda lengua",
+    "competency": "Lee diversos tipos de textos escritos en castellano como segunda lengua",
+    "unit": "Inferir entre significados posibles",
+    "title": "Humor por un cambio de marco",
+    "intro": "En un relato humorístico, el lector puede empezar con una interpretación y tener que cambiarla al leer el desenlace. Busca la palabra que permite ambas lecturas y la pista que activa el segundo sentido.",
+    "sections": [
+      {
+        "title": "Microcuento original",
+        "text": "«La profesora pidió una conclusión con peso. A la mañana siguiente, Julián entró con una balanza bajo el brazo. Su conclusión seguía sin argumentos, pero ya sabía que la hoja pesaba tres gramos»."
+      },
+      {
+        "title": "Releer el comienzo",
+        "text": "En una discusión, «con peso» puede significar «con razones convincentes». Julián interpreta la expresión como una propiedad física medible. El desenlace reúne el lenguaje de la argumentación y el de la medición."
+      }
+    ],
+    "problem": "Una reseña ficticia afirma que la profesora quería conocer la masa del papel. ¿Qué parte del relato pone en duda esa lectura?",
+    "steps": [
+      "Recupera el contexto de una tarea que requiere una conclusión.",
+      "Relaciona «seguía sin argumentos» con el contraste final entre razones y gramos."
+    ],
+    "answer": "La falta de argumentos explica qué necesitaba la conclusión. La balanza introduce una lectura literal que produce el efecto humorístico.",
+    "research": "Inventa otro desenlace humorístico para la indicación «Hay que pulir el texto». Separa el sentido habitual en escritura del sentido material que activa tu personaje.",
+    "prompt": "Dame una expresión figurada en una situación académica. Pídeme crear una lectura literal inesperada y explicar qué palabra produce el humor. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué significa que la conclusión tenga peso para la profesora?",
+      "options": [
+        "Que esté respaldada por razones convincentes.",
+        "Que se imprima en un papel de mayor gramaje.",
+        "Que se presente con un instrumento de medición."
+      ],
+      "correct": 0,
+      "hint": "Relaciona la petición inicial con la observación sobre los argumentos.",
+      "explanation": "La profesora se refiere a la fuerza del razonamiento. El estudiante cambia esa interpretación por una medida física."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué objeto del microcuento anuncia que Julián interpreta la expresión de forma literal?",
+        "answers": [
+          "balanza",
+          "la balanza",
+          "una balanza"
+        ],
+        "explanation": "La balanza permite estimar la masa y anticipa el desplazamiento de la argumentación hacia la medida física.",
+        "hint": "Busca lo que lleva bajo el brazo al día siguiente."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué aporta la palabra «pero» en la oración final?",
+        "options": [
+          "Anuncia dos respuestas equivalentes a una misma pregunta.",
+          "Contrasta la tarea pendiente con el dato distinto que Julián sí obtuvo.",
+          "Indica que el peso del papel causó la falta de argumentos."
+        ],
+        "correct": 1,
+        "hint": "Observa qué sigue faltando y qué se logró averiguar.",
+        "explanation": "El conector contrapone la carencia de argumentos al conocimiento de la masa del papel y refuerza el humor."
+      }
+    ],
+    "diagram": {
+      "title": "Humor por un cambio de marco",
+      "items": [
+        {
+          "label": "Expectativa",
+          "detail": "Razones convincentes"
+        },
+        {
+          "label": "Giro",
+          "detail": "Una balanza"
+        },
+        {
+          "label": "Desenlace",
+          "detail": "Gramos sin argumentos"
+        }
+      ]
+    },
+    "iconos": [
+      "📚",
+      "🎭",
+      "💬"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 11",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=87"
+      },
+      {
+        "name": "MINEDU · Castellano como segunda lengua, 5.º de secundaria (p. digital 122)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Comunicación en castellano como segunda lengua para secundaria (2018, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_e5205220a895e347714391512cc39832"
+      },
+      {
+        "name": "Universidad Peruana de Ciencias Aplicadas · Manual de estilo (2017, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/UUPC_1c8577166bc422f759748a17f2ad3ef6"
+      }
+    ]
+  },
+  {
+    "id": "g11csl08",
+    "grade": 11,
+    "subject": "Castellano como segunda lengua",
+    "competency": "Lee diversos tipos de textos escritos en castellano como segunda lengua",
+    "unit": "Inferir entre significados posibles",
+    "title": "La ironía de una invitación inaccesible",
+    "intro": "La ironía escrita puede apoyarse en una contradicción entre una valoración y los hechos narrados. Para justificar la intención del autor, reúne pistas del texto incluso si no escuchas su entonación.",
+    "sections": [
+      {
+        "title": "Crónica escolar ficticia",
+        "text": "«El comité nos regaló una magnífica lección de claridad. Envió la hora del encuentro en letras diminutas y distinguió las salas únicamente con dos tonos de verde. Al comenzar, la mitad de los grupos seguía preguntando dónde reunirse»."
+      },
+      {
+        "title": "Contrastar lenguaje y resultado",
+        "text": "El elogio inicial permite anticipar una orientación eficaz. El tamaño de las letras, el uso exclusivo del color y las preguntas pendientes contradicen esa expectativa. El efecto puede leerse como una crítica a la organización del aviso."
+      }
+    ],
+    "problem": "En un resumen de la crónica, alguien escribe «La autora felicita al comité por la claridad del mensaje». ¿Qué elementos omite?",
+    "steps": [
+      "Contrasta el elogio con las barreras descritas en la segunda frase.",
+      "Relaciona las dificultades de lectura con las dudas que persisten al inicio de la reunión."
+    ],
+    "answer": "El comentario inicial es irónico. La autora señala problemas de legibilidad y orientación que el comité debería revisar.",
+    "research": "Usa las recomendaciones de la lámina sobre el color para reescribir el aviso ficticio. Después transforma la crítica irónica en una recomendación directa y respetuosa.",
+    "prompt": "Muéstrame una crítica escrita que empiece con un elogio aparente. Pídeme reunir dos evidencias de ironía y redactarla en un tono directo. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué frase confirma el efecto del mensaje en quienes debían orientarse?",
+      "options": [
+        "El comité nos regaló una magnífica lección.",
+        "La mitad de los grupos seguía preguntando dónde reunirse.",
+        "El comité envió la hora del encuentro."
+      ],
+      "correct": 1,
+      "hint": "Busca la reacción del público después de leer el aviso.",
+      "explanation": "Las preguntas pendientes muestran una dificultad de orientación y ayudan a interpretar críticamente el elogio inicial."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué adjetivo del primer enunciado intensifica el elogio aparente a la lección de claridad?",
+        "answers": [
+          "magnífica",
+          "Magnífica",
+          "MAGNÍFICA"
+        ],
+        "explanation": "Magnífica presenta una valoración muy positiva que entra en tensión con las barreras descritas después.",
+        "hint": "Es la palabra que califica a «lección» y lleva tilde.",
+        "strict": true
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué propuesta responde directamente a los dos problemas visuales de la crónica?",
+        "options": [
+          "Sustituir una de las tonalidades por otra sin incorporar referencias adicionales.",
+          "Reenviar sin cambios el mismo aviso al terminar la reunión.",
+          "Aumentar la legibilidad del texto e identificar cada sala con palabras y símbolos además del color."
+        ],
+        "correct": 2,
+        "hint": "Comprueba qué ocurre con el tamaño de letra y con la identificación de salas.",
+        "explanation": "Las letras legibles y los signos que no dependen solo del color responden a las dos dificultades descritas."
+      }
+    ],
+    "diagram": {
+      "title": "La ironía de una invitación inaccesible",
+      "items": [
+        {
+          "label": "Elogio",
+          "detail": "Magnífica claridad"
+        },
+        {
+          "label": "Contradicción",
+          "detail": "Aviso difícil de leer"
+        },
+        {
+          "label": "Sentido",
+          "detail": "Crítica a la orientación"
+        }
+      ]
+    },
+    "iconos": [
+      "🎟️",
+      "📄",
+      "👀"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 11",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=87"
+      },
+      {
+        "name": "MINEDU · Castellano como segunda lengua, 5.º de secundaria (p. digital 122)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Comunicación en castellano como segunda lengua para secundaria (2018, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_e5205220a895e347714391512cc39832"
+      },
+      {
+        "name": "Presidencia del Consejo de Ministros · El color como única señal de un error (p. digital 17)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10527457/8532007-criterio-1_implementacion-de-accesibilidad-desde-diseno-ux-ui.pdf?v=1787929477#page=17"
+      },
+      {
+        "name": "Conadis · Contraste, encabezados y accesibilidad en pantalla (p. digital 114)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6942232/5990061-guia-grafica-de-fiscalizacion-en-materia-de-accesibilidad-del-consejo-nacional-para-la-integracion-de-la-persona-con-discapacidad-conadis.pdf?v=1726496538#page=114"
+      }
+    ]
+  },
+  {
+    "id": "g11csl09",
+    "grade": 11,
+    "subject": "Castellano como segunda lengua",
+    "competency": "Lee diversos tipos de textos escritos en castellano como segunda lengua",
+    "unit": "Contrastar géneros y puntos de vista",
+    "title": "Una noticia y un pie de foto sobre fauna",
+    "intro": "Una noticia del Serfor explica la presencia temporal de gaviotas de Franklin en el río Ica. Una lámina del Sernanp identifica una taricaya acompañada de mariposas en la cocha Yarana. Los dos documentos tratan de fauna y cumplen funciones distintas.",
+    "sections": [
+      {
+        "title": "Reconocer la función del género",
+        "text": "El pie de foto vincula una imagen con un lugar, una especie y una acción. La nota pública añade contexto a un hecho de interés ciudadano y puede incluir recomendaciones. Compara qué información necesita el lector de cada género."
+      },
+      {
+        "title": "Evitar cruces de información",
+        "text": "Si dos textos mencionan agua y animales, no se deduce que describan el mismo lugar. Construye una pareja de especie y lugar por documento antes de formular una idea que los reúna."
+      }
+    ],
+    "problem": "Una ficha ficticia une «Gaviotas de Franklin en la cocha Yarana» con una foto de la taricaya. ¿Qué se mezcló?",
+    "steps": [
+      "Localiza la pareja del Serfor, gaviotas y río Ica, y la pareja correspondiente a la lámina, taricaya y cocha Yarana.",
+      "Revisa qué evidencia visual y textual corresponde a cada pareja."
+    ],
+    "answer": "La ficha cruzó la especie de la noticia con el lugar de otra imagen. El pie de la lámina debe identificar la taricaya y la cocha Yarana.",
+    "research": "Escribe un pie de foto a partir de la lámina y un resumen de la noticia del Serfor. Subraya una información que pertenezca a un solo documento y explica su función.",
+    "prompt": "Proporciona dos textos ficticios de fauna de lugares diferentes. Pídeme detectar un pie de foto que mezcle datos y corregirlo conservando la atribución. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué información responde específicamente al propósito de la nota del Serfor?",
+      "options": [
+        "El nombre del fotógrafo de la taricaya.",
+        "La posición de las mariposas en la lámina del Sernanp.",
+        "La explicación de la presencia temporal de las gaviotas en el río Ica."
+      ],
+      "correct": 2,
+      "hint": "Distingue la explicación pública de la identificación de otra escena.",
+      "explanation": "La nota informa sobre un fenómeno temporal observado en Ica. El otro documento identifica una escena diferente."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué nombre propio completa el lugar de la taricaya en el pie de foto, «cocha ___»?",
+        "answers": [
+          "Yarana"
+        ],
+        "explanation": "La descripción sitúa la escena de la taricaya en la cocha Yarana, dentro del contexto que presenta la lámina.",
+        "hint": "Busca el nombre de la cocha en la lámina del Sernanp."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué título puede reunir ambos documentos sin confundir sus lugares?",
+        "options": [
+          "Dos formas de informar sobre la fauna en ambientes acuáticos del Perú.",
+          "Las mismas especies observadas el mismo día en Ica.",
+          "Una sola colonia de aves en la cocha Yarana."
+        ],
+        "correct": 0,
+        "hint": "Formula una coincidencia que los dos documentos permitan sostener.",
+        "explanation": "El tema amplio coincide en la fauna y en la presencia de agua, conservando las diferencias de especie, lugar y género."
+      }
+    ],
+    "diagram": {
+      "title": "Una noticia y un pie de foto sobre fauna",
+      "items": [
+        {
+          "label": "Noticia",
+          "detail": "Gaviotas en Ica"
+        },
+        {
+          "label": "Lámina",
+          "detail": "Taricaya en Yarana"
+        },
+        {
+          "label": "Síntesis",
+          "detail": "Fauna y comunicación"
+        }
+      ]
+    },
+    "iconos": [
+      "📰",
+      "🐦",
+      "📷"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 11",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=87"
+      },
+      {
+        "name": "MINEDU · Castellano como segunda lengua, 5.º de secundaria (p. digital 122)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=122"
+      },
+      {
+        "name": "Serfor · Gaviotas de Franklin en el río Ica (noviembre de 2026)",
+        "url": "https://www.gob.pe/institucion/serfor/noticias/1472085-serfor-gaviotas-de-franklin-son-aves-migratorias-que-estan-de-forma-temporal-en-el-rio-ica"
+      },
+      {
+        "name": "Ministerio del Ambiente del Perú · La taricaya y las mariposas (p. digital 14)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10196689/8292609-refugios-de-vida-minam-1.pdf#page=14"
+      },
+      {
+        "name": "MINEDU · Comunicación en castellano como segunda lengua para secundaria (2018, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_e5205220a895e347714391512cc39832"
+      }
+    ]
+  },
+  {
+    "id": "g11csl10",
+    "grade": 11,
+    "subject": "Castellano como segunda lengua",
+    "competency": "Lee diversos tipos de textos escritos en castellano como segunda lengua",
+    "unit": "Contrastar géneros y puntos de vista",
+    "title": "Dos miradas sobre una canasta de Ica",
+    "intro": "Un catálogo de museo documenta materiales, procedencia y usos. Un texto comercial puede seleccionar solo los rasgos que presentan favorablemente un producto. Para contrastarlos identifica el propósito y las pruebas que ofrece cada uno.",
+    "sections": [
+      {
+        "title": "Ficha del museo",
+        "text": "La página sobre cestería de Ica vincula la producción local con la disponibilidad de fibras vegetales como junco, totora y caña. El texto explica la especialización en relación con esos materiales."
+      },
+      {
+        "title": "Anuncio ficticio",
+        "text": "«Lleve la mejor canasta del país. Nuestra tapa combina belleza y comodidad como ninguna otra». Los superlativos y las comparaciones amplias buscan persuadir. Para justificar superioridad nacional faltan criterios, una muestra y resultados."
+      }
+    ],
+    "problem": "Una reseña escolar inventada cita al museo como prueba de que la canasta anunciada es superior a todas. ¿Qué relación entre los textos puede sostenerse?",
+    "steps": [
+      "Separa la afirmación del catálogo sobre la cestería de Ica de la frase comercial sobre una canasta particular.",
+      "Busca en el catálogo una comparación nacional con criterios explícitos y verifica si identifica el producto anunciado."
+    ],
+    "answer": "El catálogo aporta contexto sobre materiales y usos en Ica. La superioridad proclamada por el aviso permanece sin demostración.",
+    "research": "Redacta un anuncio ficticio de dos líneas y una descripción museográfica de la misma canasta. Señala qué palabras cambias para pasar de convencer a informar.",
+    "prompt": "Propón un anuncio de artesanía con un superlativo. Pídeme contrastarlo con una ficha descriptiva y precisar qué evidencia exigiría el anuncio. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué expresión del anuncio revela con mayor claridad una valoración de superioridad?",
+      "options": [
+        "«Nuestra tapa».",
+        "«Lleve».",
+        "«La mejor canasta del país»."
+      ],
+      "correct": 2,
+      "hint": "Busca la comparación que sitúa a un artículo por encima de todos.",
+      "explanation": "Mejor junto con el alcance «del país» establece una comparación general que necesitaría evidencia para sostenerse."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿En qué departamento sitúa la lámina la producción de cestería que se analiza?",
+        "answers": [
+          "Ica",
+          "departamento de Ica",
+          "el departamento de Ica"
+        ],
+        "explanation": "La página del catálogo examinada identifica a Ica como zona de especialización en cestería de fibra vegetal.",
+        "hint": "Busca el lugar asociado al junco, la totora y la caña en la ficha."
+      },
+      {
+        "type": "choice",
+        "q": "¿Cuál es una descripción adecuada para un catálogo con los datos disponibles?",
+        "options": [
+          "«En la cestería de Ica se emplean fibras vegetales disponibles en la zona».",
+          "«La visita al museo garantiza que este producto es el más cómodo».",
+          "«Cada canasta de esta tienda dura más que cualquier otra»."
+        ],
+        "correct": 0,
+        "hint": "Conserva los datos de procedencia y material que documenta la fuente.",
+        "explanation": "La descripción se limita al ámbito local y los materiales documentados, sin atribuir al museo una preferencia comercial."
+      }
+    ],
+    "diagram": {
+      "title": "Dos miradas sobre una canasta de Ica",
+      "items": [
+        {
+          "label": "Catálogo",
+          "detail": "Material y contexto"
+        },
+        {
+          "label": "Anuncio",
+          "detail": "Valoración persuasiva"
+        },
+        {
+          "label": "Contraste",
+          "detail": "Buscar criterios"
+        }
+      ]
+    },
+    "iconos": [
+      "🧺",
+      "🌿",
+      "📰"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 11",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=87"
+      },
+      {
+        "name": "MINEDU · Castellano como segunda lengua, 5.º de secundaria (p. digital 122)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=122"
+      },
+      {
+        "name": "Museo de Artes y Tradiciones Populares · PUCP · Junco y cestería de Ica (p. digital 12)",
+        "url": "https://ira.pucp.edu.pe/wp-content/uploads/2025/10/CUADERNOS-DEL-MUSEO-2-CESTERIA.pdf#page=12"
+      },
+      {
+        "name": "Universidad Peruana de Ciencias Aplicadas · Manual de estilo (2017, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/UUPC_1c8577166bc422f759748a17f2ad3ef6"
+      },
+      {
+        "name": "MINEDU · Comunicación en castellano como segunda lengua para secundaria (2018, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_e5205220a895e347714391512cc39832"
+      }
+    ]
+  },
+  {
+    "id": "g11csl11",
+    "grade": 11,
+    "subject": "Castellano como segunda lengua",
+    "competency": "Lee diversos tipos de textos escritos en castellano como segunda lengua",
+    "unit": "Contrastar géneros y puntos de vista",
+    "title": "La voz de una abeja en un texto de divulgación",
+    "intro": "En una narración informativa para público infantil, algunos insectos hablan en primera persona. Reconocer la personificación permite separar los recursos del narrador de la información sobre el ambiente.",
+    "sections": [
+      {
+        "title": "El recurso narrativo",
+        "text": "En la página digital 5 las abejas explican la recolección de néctar. En la página 11 un saludo y un agradecimiento acompañan el regreso de los polinizadores. El recurso atribuye lenguaje humano a los personajes para favorecer cercanía con el lector."
+      },
+      {
+        "title": "El contenido que permanece",
+        "text": "Al pasar a una ficha informativa, puede conservarse la referencia a la presencia de abejorros, mariposas y moscas además de abejas. Atribuye el episodio al cuento y evita presentarlo como recuento científico de una población."
+      }
+    ],
+    "problem": "Un comentario ficticio usa el saludo de los insectos como si fuera una entrevista científica. ¿Qué error de lectura hay?",
+    "steps": [
+      "Identifica quién construye las intervenciones de los personajes y a qué público se dirige la narración.",
+      "Separa el diálogo inventado de la información sobre los insectos que el material presenta."
+    ],
+    "answer": "El saludo es un recurso narrativo. Una versión informativa puede señalar que el relato presenta el retorno de insectos polinizadores sin atribuirles una entrevista humana.",
+    "research": "Compara las dos láminas y transforma una intervención de un personaje en una oración explicativa en tercera persona. Anota qué cambia en el tono y qué información se mantiene.",
+    "prompt": "Crea un fragmento de divulgación donde un elemento natural hable. Pídeme identificar la personificación y reformular el dato sin convertir la ficción en testimonio. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué efecto busca la intervención de los insectos en primera persona?",
+      "options": [
+        "Acercar la explicación a lectores que siguen el relato de los personajes.",
+        "Certificar que se grabó una conversación real con insectos.",
+        "Proporcionar la cantidad exacta de polinizadores de toda la región."
+      ],
+      "correct": 0,
+      "hint": "Piensa cómo actúa la voz del personaje en un relato infantil.",
+      "explanation": "Dar una voz humana a los insectos acerca el tema al público infantil y organiza la explicación dentro de la historia."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué recurso literario consiste en atribuir la capacidad humana de hablar a los insectos de la narración?",
+        "answers": [
+          "personificación",
+          "la personificación",
+          "prosopopeya",
+          "la prosopopeya"
+        ],
+        "explanation": "La personificación o prosopopeya atribuye a seres no humanos rasgos como el habla y el agradecimiento verbal.",
+        "hint": "También se conoce con el nombre de prosopopeya."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué versión conserva el alcance de lo presentado en el desenlace?",
+        "options": [
+          "«Solo las abejas aparecen como polinizadores en la historia».",
+          "«La totalidad de los insectos de la región fue censada en esa jornada».",
+          "«En el relato vuelven las abejas junto con otros insectos polinizadores»."
+        ],
+        "correct": 2,
+        "hint": "Revisa la página final y evita convertirla en un registro estadístico.",
+        "explanation": "El desenlace menciona diferentes insectos dentro de una historia. El enunciado respeta ese marco narrativo."
+      }
+    ],
+    "diagram": {
+      "title": "La voz de una abeja en un texto de divulgación",
+      "items": [
+        {
+          "label": "Voz narrativa",
+          "detail": "Insectos que hablan"
+        },
+        {
+          "label": "Función",
+          "detail": "Crear cercanía"
+        },
+        {
+          "label": "Reformulación",
+          "detail": "Explicar en tercera persona"
+        }
+      ]
+    },
+    "iconos": [
+      "🐝",
+      "🌼",
+      "📖"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 11",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=87"
+      },
+      {
+        "name": "MINEDU · Castellano como segunda lengua, 5.º de secundaria (p. digital 122)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=122"
+      },
+      {
+        "name": "Ministerio del Ambiente del Perú · Flores, néctar y polinizadores (p. digital 5)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8894684/7332009-bd-polinizadores_final_web.pdf#page=5"
+      },
+      {
+        "name": "Ministerio del Ambiente del Perú · Los polinizadores que volvieron al bosque (p. digital 11)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8894684/7332009-bd-polinizadores_final_web.pdf#page=11"
+      },
+      {
+        "name": "MINEDU · Comunicación en castellano como segunda lengua para secundaria (2018, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_e5205220a895e347714391512cc39832"
+      }
+    ]
+  },
+  {
+    "id": "g11csl12",
+    "grade": 11,
+    "subject": "Castellano como segunda lengua",
+    "competency": "Lee diversos tipos de textos escritos en castellano como segunda lengua",
+    "unit": "Contrastar géneros y puntos de vista",
+    "title": "Reconocer una generalización sobre las lenguas",
+    "intro": "Un estereotipo atribuye a todas las personas de un grupo un mismo rasgo y puede convertir una diferencia lingüística en un juicio injustificado sobre sus capacidades. Dos fragmentos ficticios permiten revisar esa inferencia.",
+    "sections": [
+      {
+        "title": "Primera voz",
+        "text": "«Durante la exposición hubo varias pausas. Quienes usan dos lenguas nunca dominan un tema técnico». La voz pasa de una observación puntual a una afirmación absoluta. No presenta evidencias sobre el dominio del tema."
+      },
+      {
+        "title": "Segunda voz",
+        "text": "«La ponente buscó cómo expresar dos términos en castellano, consultó su esquema y explicó con precisión las relaciones del gráfico». Este fragmento diferencia la elección de palabras de la comprensión del contenido."
+      }
+    ],
+    "problem": "Una reseña adopta la conclusión de la primera voz sin revisar la segunda. ¿Qué evidencia se pierde?",
+    "steps": [
+      "Ubica la palabra que convierte la observación en una afirmación sin excepciones.",
+      "Contrasta las pausas con la precisión de la explicación que describe el segundo fragmento."
+    ],
+    "answer": "La reseña omite una evidencia de comprensión y atribuye a todo un grupo un juicio que las pausas no sustentan.",
+    "research": "Construye una respuesta breve a la primera voz con un hecho admitido por ambos fragmentos, una limitación y un criterio justo para valorar una exposición técnica en castellano.",
+    "prompt": "Presenta una opinión ficticia que confunda el acento de una persona con la calidad de su argumento. Pídeme separar observación y prejuicio y proponer un criterio pertinente. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué evidencia resulta más pertinente para evaluar el dominio del gráfico?",
+      "options": [
+        "La cantidad de momentos de silencio considerada de forma aislada.",
+        "La explicación de las relaciones entre sus datos.",
+        "La lengua que la expositora aprendió primero."
+      ],
+      "correct": 1,
+      "hint": "Relaciona el criterio con la tarea de interpretar un gráfico.",
+      "explanation": "Explicar correctamente las relaciones del gráfico muestra comprensión del contenido. Las pausas admiten causas diferentes."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué adverbio de la primera voz convierte su juicio en una negación absoluta de la capacidad del grupo?",
+        "answers": [
+          "nunca"
+        ],
+        "explanation": "Nunca extiende una conclusión negativa a todas las ocasiones sin la evidencia necesaria.",
+        "hint": "Busca la expresión que no admite excepciones en el tiempo."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué síntesis evita el estereotipo y conserva los hechos del caso?",
+        "options": [
+          "«Como la explicación fue precisa, no pudo haber pausas».",
+          "«Hubo pausas al elegir términos y la explicación de las relaciones fue precisa».",
+          "«Las pausas demuestran que quienes usan dos lenguas desconocen la ciencia»."
+        ],
+        "correct": 1,
+        "hint": "Considera si ambos datos son compatibles.",
+        "explanation": "Una explicación puede ser precisa aunque haya pausas para seleccionar el vocabulario. Ambos rasgos pueden coexistir."
+      }
+    ],
+    "diagram": {
+      "title": "Reconocer una generalización sobre las lenguas",
+      "items": [
+        {
+          "label": "Observación",
+          "detail": "Pausas al expresarse"
+        },
+        {
+          "label": "Sesgo",
+          "detail": "Juicio sobre todo un grupo"
+        },
+        {
+          "label": "Evidencia",
+          "detail": "Calidad de la explicación"
+        }
+      ]
+    },
+    "iconos": [
+      "🗣️",
+      "📚",
+      "⚖️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 11",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=87"
+      },
+      {
+        "name": "MINEDU · Castellano como segunda lengua, 5.º de secundaria (p. digital 122)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Comunicación en castellano como segunda lengua para secundaria (2018, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_e5205220a895e347714391512cc39832"
+      },
+      {
+        "name": "Ministerio de Cultura · Prevención de la discriminación en Lambayeque (2026)",
+        "url": "https://www.gob.pe/institucion/cultura/noticias/1400476-mincul-impulsa-mas-de-20-acciones-en-lambayeque-para-mejorar-la-atencion-del-estado-y-prevenir-la-discriminacion"
+      },
+      {
+        "name": "Universidad Peruana de Ciencias Aplicadas · Manual de estilo (2017, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/UUPC_1c8577166bc422f759748a17f2ad3ef6"
+      }
+    ]
+  },
+  {
+    "id": "g11csl13",
+    "grade": 11,
+    "subject": "Castellano como segunda lengua",
+    "competency": "Lee diversos tipos de textos escritos en castellano como segunda lengua",
+    "unit": "Formular una posición a partir de fuentes",
+    "title": "Una declaratoria y la memoria de un traje",
+    "intro": "Una nota del Ministerio de Cultura informa sobre la declaratoria de la Chonguinada de Junín como Patrimonio Cultural de la Nación. Otra fuente, un catálogo de trajes, presenta una pieza asociada a las Coyas de Sapallanga. Compartir un departamento no vuelve idénticas esas manifestaciones.",
+    "sections": [
+      {
+        "title": "Distinguir la unidad descrita",
+        "text": "La noticia se refiere a una danza y comenta sus personajes y contextos. El catálogo presenta un traje que perteneció a Alicia Maguiña y explica su relación con el baile de Coyas de la Virgen de Cocharcas en Sapallanga."
+      },
+      {
+        "title": "Construir una comparación",
+        "text": "Elige un eje pertinente para ambos documentos. Puedes examinar cómo se transmite la memoria de una práctica mediante el reconocimiento público y la documentación de un objeto. Conserva en cada caso el nombre específico."
+      }
+    ],
+    "problem": "En un panel ficticio se presenta el traje de Coya de Sapallanga como si fuera un personaje de la Chonguinada por su procedencia regional. ¿Cómo corregir el panel?",
+    "steps": [
+      "Vuelve al título de la declaratoria y al nombre de la pieza en el catálogo.",
+      "Atribuye el traje a las Coyas de Sapallanga y explica por qué las dos fuentes aparecen en el mismo panel."
+    ],
+    "answer": "Un eje apropiado sería «Dos registros de la diversidad cultural de Junín». Cada leyenda debe identificar su propia manifestación y fuente.",
+    "research": "Escribe un párrafo de contraste sobre los dos documentos. Usa «mientras que» para distinguir qué registra cada uno y cierra con una coincidencia debidamente delimitada.",
+    "prompt": "Presenta dos referencias culturales inventadas de la misma región. Pídeme distinguir qué datos no se pueden transferir de una manifestación a otra. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué dato pertenece específicamente al catálogo del traje?",
+      "options": [
+        "La relación de la pieza de Sapallanga con Alicia Maguiña.",
+        "La declaratoria de la Chonguinada como patrimonio nacional.",
+        "El listado de personajes básicos de la Chonguinada."
+      ],
+      "correct": 0,
+      "hint": "Distingue la historia de una pieza de la descripción de una danza.",
+      "explanation": "La ficha del museo identifica a la persona que usó el traje de Coya. La nota institucional se ocupa de otra manifestación."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué danza de Junín es el objeto de la declaratoria presentada en la nota del Ministerio de Cultura?",
+        "answers": [
+          "Chonguinada",
+          "la Chonguinada",
+          "Chonguinada de Junín",
+          "la Chonguinada de Junín"
+        ],
+        "explanation": "La nota de Cultura informa del reconocimiento de la Chonguinada del departamento de Junín.",
+        "hint": "Consulta el título de la noticia sobre patrimonio."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué eje comparativo se sostiene con ambas fuentes?",
+        "options": [
+          "Una sola biografía escrita por la misma persona en ambas publicaciones.",
+          "Distintas formas de documentar manifestaciones culturales de Junín.",
+          "Pruebas de que las dos manifestaciones tienen idénticos personajes."
+        ],
+        "correct": 1,
+        "hint": "Elige una relación que conserve las diferencias documentadas.",
+        "explanation": "La noticia y el catálogo preservan información sobre prácticas regionales mediante géneros y objetos distintos."
+      }
+    ],
+    "diagram": {
+      "title": "Una declaratoria y la memoria de un traje",
+      "items": [
+        {
+          "label": "Nota",
+          "detail": "Chonguinada de Junín"
+        },
+        {
+          "label": "Catálogo",
+          "detail": "Coya de Sapallanga"
+        },
+        {
+          "label": "Posición",
+          "detail": "Reconocer la diversidad"
+        }
+      ]
+    },
+    "iconos": [
+      "🎭",
+      "📰",
+      "🧵"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 11",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=87"
+      },
+      {
+        "name": "MINEDU · Castellano como segunda lengua, 5.º de secundaria (p. digital 122)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=122"
+      },
+      {
+        "name": "Ministerio de Cultura · La chonguinada, Patrimonio Cultural de la Nación",
+        "url": "https://www.gob.pe/institucion/cultura/noticias/598831-ministerio-de-cultura-declara-patrimonio-cultural-de-la-nacion-a-la-chonguinada-de-junin"
+      },
+      {
+        "name": "Museo de Artes y Tradiciones Populares · PUCP · El traje de Coya de Sapallanga (p. digital 22)",
+        "url": "https://ira.pucp.edu.pe/wp-content/uploads/2026/02/CUADERNOS-DEL-MUSEO-3-MASCARAS-E-INDUMENTARIA.pdf#page=22"
+      },
+      {
+        "name": "MINEDU · Comunicación en castellano como segunda lengua para secundaria (2018, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_e5205220a895e347714391512cc39832"
+      }
+    ]
+  },
+  {
+    "id": "g11csl14",
+    "grade": 11,
+    "subject": "Castellano como segunda lengua",
+    "competency": "Lee diversos tipos de textos escritos en castellano como segunda lengua",
+    "unit": "Formular una posición a partir de fuentes",
+    "title": "Lo que una encuesta de teatro permite concluir",
+    "intro": "En su estudio sobre asistencia al teatro, el Ministerio de Cultura presenta razones de no asistencia. Para 2024, el texto informa un 50,5 % por falta de interés y un 24,6 % por falta de tiempo. Leer el encabezado permite ubicar la población a la que se refiere la pregunta.",
+    "sections": [
+      {
+        "title": "Detectar un cambio de base",
+        "text": "Una cifra referida a motivos de no asistencia no describe por sí sola a toda la población. Antes de usarla comprueba la población estudiada, la pregunta y el periodo. Conserva la expresión «entre los motivos de no asistencia»."
+      },
+      {
+        "title": "Diferenciar porcentaje y puntos",
+        "text": "Para comparar dos porcentajes de la misma base, calcula la diferencia en puntos porcentuales. Una comparación relativa requeriría indicar qué cifra se toma como referencia."
+      }
+    ],
+    "problem": "Un titular ficticio dice «La mitad de toda la población rechaza el teatro». ¿Qué cambios hacen falta para ajustarlo a la fuente?",
+    "steps": [
+      "Identifica el universo al que se refiere el apartado y la categoría «falta de interés».",
+      "Distingue declarar una razón de no asistencia de rechazar una actividad en general."
+    ],
+    "answer": "Una versión precisa es «En 2024, la falta de interés fue el motivo de no asistencia al teatro más señalado en el estudio». La cifra se debe presentar junto con su base.",
+    "research": "Lee el título y las categorías de la lámina y redacta dos titulares. Explica cuál delimita mejor la población estudiada y evita exagerar el sentido de la respuesta.",
+    "prompt": "Dame un titular que generalice una encuesta a un grupo más amplio del estudiado. Pídeme localizar el cambio de base y corregirlo sin perder el hallazgo. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué cambio de sentido introduce el titular «rechaza el teatro»?",
+      "options": [
+        "Describe literalmente todas las respuestas sobre la falta de tiempo.",
+        "Convierte una razón de no asistencia en una valoración negativa más intensa.",
+        "Reproduce la pregunta y la población del apartado con precisión."
+      ],
+      "correct": 1,
+      "hint": "Compara la fuerza de «falta de interés» y «rechazo».",
+      "explanation": "Una persona puede citar falta de interés en la asistencia sin expresar un rechazo general al teatro."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos puntos porcentuales separan la falta de interés y la falta de tiempo en los datos de 2024 citados?",
+        "answers": [
+          "25,9"
+        ],
+        "explanation": "La diferencia es 50,5 − 24,6 = 25,9 puntos porcentuales, al comparar dos porcentajes de la misma base.",
+        "hint": "Resta 24,6 de 50,5 y conserva una cifra decimal."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué información permite evaluar si el dato se puede aplicar a una localidad específica?",
+        "options": [
+          "La cobertura geográfica y la población representada por el estudio.",
+          "La cantidad de categorías de respuesta sin consultar la muestra.",
+          "El porcentaje mayor sin revisar a quién se encuestó."
+        ],
+        "correct": 0,
+        "hint": "Comprueba si el estudio representa a esa población.",
+        "explanation": "El alcance territorial y el grupo investigado delimitan a qué poblaciones se puede referir el resultado."
+      }
+    ],
+    "diagram": {
+      "title": "Lo que una encuesta de teatro permite concluir",
+      "items": [
+        {
+          "label": "Pregunta",
+          "detail": "Razón de no asistencia"
+        },
+        {
+          "label": "Alcance",
+          "detail": "Población y periodo"
+        },
+        {
+          "label": "Titular",
+          "detail": "Evitar exageraciones"
+        }
+      ]
+    },
+    "iconos": [
+      "🎭",
+      "📈",
+      "📰"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 11",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=87"
+      },
+      {
+        "name": "MINEDU · Castellano como segunda lengua, 5.º de secundaria (p. digital 122)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=122"
+      },
+      {
+        "name": "Ministerio de Cultura · Razones para no asistir a una función de teatro (p. digital 17)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10380635/8428573-reporte-teatro.pdf?v=1789136152#page=17"
+      },
+      {
+        "name": "MINEDU · Comunicación en castellano como segunda lengua para secundaria (2018, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_e5205220a895e347714391512cc39832"
+      },
+      {
+        "name": "Universidad Peruana de Ciencias Aplicadas · Manual de estilo (2017, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/UUPC_1c8577166bc422f759748a17f2ad3ef6"
+      }
+    ]
+  },
+  {
+    "id": "g11csl15",
+    "grade": 11,
+    "subject": "Castellano como segunda lengua",
+    "competency": "Lee diversos tipos de textos escritos en castellano como segunda lengua",
+    "unit": "Formular una posición a partir de fuentes",
+    "title": "Distinguir una hipótesis de un hallazgo",
+    "intro": "El vocabulario de una investigación puede indicar si se plantea una pregunta, se informa un resultado o se reconoce un límite. Palabras como «podría» y «se observó» no expresan el mismo grado de certeza.",
+    "sections": [
+      {
+        "title": "Resumen simulado",
+        "text": "«En tres terrazas de un modelo escolar se observó una diferencia de pendiente. Esa variación podría influir en la velocidad del agua. El equipo aún no ha medido la velocidad». El caso está inspirado en el interés por estudiar andenes y usa datos inventados."
+      },
+      {
+        "title": "Ubicar el verbo decisivo",
+        "text": "«Se observó» atribuye al equipo una constatación sobre la pendiente. El condicional «podría» introduce una relación que queda por estudiar. La última oración confirma la falta de una medición para el segundo aspecto."
+      }
+    ],
+    "problem": "Una portada ficticia afirma «Se comprobó que la pendiente aceleró el agua». ¿Qué salto hizo al resumir el texto?",
+    "steps": [
+      "Identifica qué variable se observó y cuál quedó sin medición.",
+      "Sustituye la relación causal afirmada por una pregunta o una hipótesis que mantenga el alcance del resumen."
+    ],
+    "answer": "«El equipo plantea estudiar la relación entre la pendiente y la velocidad del agua» conserva el carácter provisional de la propuesta.",
+    "research": "Compara el título del registro de la UPC sobre andenes de Chinchero con el resumen inventado. Anota qué tema comparten y por qué las cifras del ejemplo no pueden atribuirse al estudio real.",
+    "prompt": "Dame un resumen científico ficticio con un hecho y una hipótesis. Pídeme elegir los verbos apropiados para un titular que respete sus grados de certeza. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Cuál es el hallazgo comunicado en el resumen escolar?",
+      "options": [
+        "Se midió cuánto aumentó la velocidad del agua.",
+        "Se comprobó la misma causa en todos los andenes de Chinchero.",
+        "Se identificó una diferencia de pendiente en el modelo."
+      ],
+      "correct": 2,
+      "hint": "Relaciona la afirmación con el verbo «se observó».",
+      "explanation": "La diferencia de pendiente es el dato que se presenta como observado en el modelo. La velocidad sigue pendiente de medición."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Escribe la forma verbal en condicional que mantiene abierta la relación propuesta en el texto simulado.",
+        "answers": [
+          "podría",
+          "Podría",
+          "PODRÍA"
+        ],
+        "explanation": "Podría presenta la relación como posible y lleva tilde en la í para marcar el hiato.",
+        "hint": "Localiza el verbo que antecede a «influir».",
+        "strict": true
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué dato adicional sería necesario para evaluar la hipótesis del ejemplo?",
+        "options": [
+          "El número de veces que se compartió la portada escolar.",
+          "Un nuevo título que sustituya «podría» por «demuestra».",
+          "Medidas comparables de velocidad bajo pendientes definidas y otras condiciones controladas."
+        ],
+        "correct": 2,
+        "hint": "La hipótesis relaciona dos variables y solo una fue observada.",
+        "explanation": "Medir la velocidad en condiciones comparables permitiría examinar la relación propuesta con la pendiente."
+      }
+    ],
+    "diagram": {
+      "title": "Distinguir una hipótesis de un hallazgo",
+      "items": [
+        {
+          "label": "Observación",
+          "detail": "Pendientes distintas"
+        },
+        {
+          "label": "Hipótesis",
+          "detail": "Posible influencia"
+        },
+        {
+          "label": "Límite",
+          "detail": "Velocidad sin medir"
+        }
+      ]
+    },
+    "iconos": [
+      "🔍",
+      "📰",
+      "🗺️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 11",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=87"
+      },
+      {
+        "name": "MINEDU · Castellano como segunda lengua, 5.º de secundaria (p. digital 122)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Comunicación en castellano como segunda lengua para secundaria (2018, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_e5205220a895e347714391512cc39832"
+      },
+      {
+        "name": "UPC (2023) · Configuraciones de andenes en Chinchero",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/UUPC_7ec8d6cbebd193dcd4366b53ddcb4692?sid=26389595"
+      },
+      {
+        "name": "Universidad Peruana de Ciencias Aplicadas · Manual de estilo (2017, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/UUPC_1c8577166bc422f759748a17f2ad3ef6"
+      }
+    ]
+  },
+  {
+    "id": "g11csl16",
+    "grade": 11,
+    "subject": "Castellano como segunda lengua",
+    "competency": "Lee diversos tipos de textos escritos en castellano como segunda lengua",
+    "unit": "Formular una posición a partir de fuentes",
+    "title": "Responder a dos posiciones sobre un servicio",
+    "intro": "Una reseña crítica integra lo que afirman los textos, la evidencia que ofrecen y una conclusión propia. Dos escritos simulados sobre una biblioteca discrepan en el formato que conviene priorizar.",
+    "sections": [
+      {
+        "title": "Carta de una usuaria",
+        "text": "«Solicito conservar los materiales impresos. En el viaje de regreso hay tramos sin conexión y necesito revisar las lecturas». Esta experiencia identifica un problema de acceso que un promedio general podría ocultar."
+      },
+      {
+        "title": "Informe del equipo",
+        "text": "«El envío digital redujo el tiempo de distribución en nuestra prueba. No consultamos si los textos se pudieron abrir fuera del local». El informe se ocupa de la rapidez y reconoce que falta observar el uso posterior."
+      }
+    ],
+    "problem": "La dirección ficticia concluye que la rapidez del envío basta para retirar todos los ejemplares impresos. ¿Cómo formular una posición que considere los dos textos?",
+    "steps": [
+      "Explica que rapidez de distribución y acceso a la lectura son criterios diferentes.",
+      "Conserva la ventaja digital y plantea una forma de atender la necesidad señalada por la usuaria."
+    ],
+    "answer": "Conviene ensayar formatos que funcionen sin conexión y mantener una alternativa impresa cuando sea necesaria. Antes de decidir, comprueba el acceso efectivo fuera del local.",
+    "research": "Redacta una respuesta de cinco oraciones a la dirección. Atribuye una idea a cada texto, reconoce una limitación y propone un criterio para evaluar la decisión.",
+    "prompt": "Presenta dos fuentes ficticias que evalúen un servicio con criterios distintos. Pídeme justificar una decisión que atienda ambos sin inventar resultados. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué pregunta responde el informe y deja abierta la carta?",
+      "options": [
+        "Qué formato necesita la autora de la carta durante su regreso.",
+        "En qué tramos del viaje falta conexión.",
+        "Cómo cambió el tiempo de distribución en la prueba."
+      ],
+      "correct": 2,
+      "hint": "Identifica qué variable midió el equipo de distribución.",
+      "explanation": "El informe trata del tiempo de entrega. La carta aporta la experiencia de acceso durante el traslado."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué sustantivo completa la expresión que describe la barrera técnica durante el viaje, «tramos sin ___»?",
+        "answers": [
+          "conexión"
+        ],
+        "explanation": "La falta de conexión durante ciertos tramos limita el acceso a contenidos que dependen de una red.",
+        "hint": "Recupera la expresión precisa de la carta de la usuaria."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué argumento integra ambas fuentes con una limitación explícita?",
+        "options": [
+          "Una carta basta para asegurar que ninguna persona puede usar archivos digitales.",
+          "Como el envío fue rápido, todos los textos se leyeron fuera del local.",
+          "El envío fue más rápido, pero falta comprobar si los materiales se pueden leer durante el traslado."
+        ],
+        "correct": 2,
+        "hint": "Respeta lo que cada fuente midió y lo que dejó sin verificar.",
+        "explanation": "La postura reconoce el resultado sobre distribución y conserva como pregunta el acceso fuera de la biblioteca."
+      }
+    ],
+    "diagram": {
+      "title": "Responder a dos posiciones sobre un servicio",
+      "items": [
+        {
+          "label": "Carta",
+          "detail": "Barrera en el viaje"
+        },
+        {
+          "label": "Informe",
+          "detail": "Velocidad de entrega"
+        },
+        {
+          "label": "Decisión",
+          "detail": "Probar el acceso real"
+        }
+      ]
+    },
+    "iconos": [
+      "📝",
+      "💬",
+      "📚"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 11",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=87"
+      },
+      {
+        "name": "MINEDU · Castellano como segunda lengua, 5.º de secundaria (p. digital 122)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=122"
+      },
+      {
+        "name": "MINEDU · Comunicación en castellano como segunda lengua para secundaria (2018, ALICIA)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/MIIN_e5205220a895e347714391512cc39832"
+      },
+      {
+        "name": "Presidencia del Consejo de Ministros · Comentarios recibidos y mejoras de un prototipo (p. digital 107)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6982385/6020576-toolkit-de-innovacion.pdf?v=1727112379#page=107"
+      },
+      {
+        "name": "Biblioteca Nacional del Perú · Productos adaptados e impresiones en braille (p. digital 5)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10819281/8737071-infografia-estadistica-gbpl-ebp-2026t2.pdf#page=5"
+      }
+    ]
+  }
+]

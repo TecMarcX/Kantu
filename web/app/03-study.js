@@ -76,6 +76,10 @@ function recursosDestacados(d){
  let video=listaRelacionada(d,D.videos,6)[0],foto=db.get(d.photo)||listaRelacionada(d,D.photos,4)[0],elemento=temasDeLibros(d)[0],publicacion=db.get(d.document);
  if(publicacion&&d.zone==='C'&&laminasDelTema(d).some(l=>l.booklet===publicacion.ref&&(l.page===d.docPage||(l.hojas||[]).includes(d.docPage))))publicacion=null;
  let tiras=d.zone==='C'&&d.grade>=4&&d.subject==='Matemática'&&/fraccion|denominador|numerador|partes iguales/.test(normalizar(d.title+' '+(d.unit||'')))?filaConEnlace('Tiras de fracciones','Pinta, compara y calcula','ruler',()=>mostrar('strips',{grade:d.grade,zone:'C'})):'';
+ if(/^g11tra0[4-5]$/.test(d.id))tiras+=enlaceMeta(d.grade,d.subject);
+ if(d.id==='g11tra01')tiras+=filaConEnlace('Directorio de universidades','Consulta convocatorias y fuentes de admisión','library',()=>mostrar('schools',{zone:'A'}));
+ if(/^g11tra1[5-6]$/.test(d.id))tiras+=filaConEnlace('Carreras universitarias','Explora los cursos y sus proyectos','book-open-text',()=>mostrar('majors',{zone:'U'}));
+ if(/^g11trd(09|1[0-6])$/.test(d.id)||d.zone==='U'&&d.subject==='Diseño arquitectónico'&&/planta|secci[oó]n|volumen|maqueta/i.test(d.title))tiras+=enlacePrototipo(d);
  if(d.zone==='C'&&/chasqui|programo|direccion|recorrido|algoritmo|repeticion|bucle|coordenada|plano cuadriculado/.test(normalizar(d.title))&&['Competencias transversales','Matemática','Personal Social'].includes(d.subject))tiras+=enlaceRuta(d.grade);
  if(d.zone==='C'&&d.grade>=4&&/ahorro|^g05pse|presupuesto|ingresos y gastos/.test(d.id+' '+normalizar(d.title)))tiras+=enlaceAhorro(d.grade);
  if(d.zone==='C'&&d.grade>=4&&d.subject==='Arte y Cultura'&&/afiche|cartel|tipograf|contraste|volante|anuncio|invitacion|composicion visual|diagramacion/.test(normalizar(d.title)))tiras+=enlaceAfiche(d.grade);
@@ -231,8 +235,9 @@ function vistaBanco(){
    const renglones=filtrarPor(banco,vistaActual.query,q=>[q.topic,q.q,q.subject].join(' '));
    const grupos=agrupar(renglones,q=>q.subject+'#'+q.topic);
    let primeros=Array.from(grupos.values());
+   const seleccion=t||(renglones.length&&renglones.every(q=>q.subject==='Inglés')?'Inglés':'');
    return `${encabezado(contar(primeros.length,'tema'),crearEtiqueta(contar(renglones.length,'pregunta')))}
-    ${renglones.length?crearBoton(crearIcono('target',19)+'Practicar selección',()=>configurarPrueba('A',{subject:t,level:dificultad,ids:renglones.map(x=>x.id)}),'solid wide practice-selection'):''}
+    ${renglones.length?crearBoton(crearIcono('target',19)+'Practicar selección',()=>configurarPrueba('A',{subject:seleccion,level:dificultad,ids:renglones.map(x=>x.id)}),'solid wide practice-selection'):''}
     ${paginar(primeros,agrupacion=>{
        let q=agrupacion[0];
        return filaConEnlace(q.topic,(t?'':q.subject+' · ')+contar(agrupacion.length,'ejercicio'),categoriaDe(q.subject)[2],()=>mostrar('questions',{zone:'A',topic:q.topic,subject:q.subject,ids:agrupacion.map(k=>k.id)}));

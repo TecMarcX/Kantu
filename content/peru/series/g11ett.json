@@ -1,0 +1,1750 @@
+[
+  {
+    "id": "g11ett01",
+    "grade": 11,
+    "subject": "Educación para el Trabajo",
+    "competency": "Gestiona proyectos de emprendimiento económico o social",
+    "unit": "Compras y compromisos comprobables",
+    "title": "Fijar la hora límite de llegada según el uso",
+    "intro": "Un grupo de Puno prepara muestras de cartulina para un taller escolar. Dos proveedores ofrecen entregar el mismo día de la actividad. Antes de usar el material, falta cotejar medidas, separar piezas y preparar paquetes. La hora prometida del proveedor debe dejar tiempo para terminar estos pasos.",
+    "sections": [
+      {
+        "title": "Trabajar hacia atrás desde el compromiso",
+        "text": "Empieza por la hora en que deben estar listas las piezas. Resta tiempos de revisión y preparación, y deja visibles las pausas o restricciones acordadas. Solo cuenta dos tareas como simultáneas si pueden realizarse con recursos distintos y sin esperar el resultado de la otra."
+      },
+      {
+        "title": "Pedir una confirmación que se pueda verificar",
+        "text": "Para comparar cotizaciones, usa una hora o intervalo de llegada y una condición de aceptación. Un mensaje de despacho informa que el pedido salió, sin demostrar cuándo llegará ni que cumpla la especificación. La decisión adopta la alternativa que cubre toda la secuencia y conserva margen para imprevistos."
+      }
+    ],
+    "problem": "Caso simulado. La entrega a participantes es el jueves a las 15:00. Se necesitan dos horas de revisión y una de preparación posterior, sin superponerlas. A ofrece entregar a las 13:00 por S/ 85. B ofrece a las 10:00 por S/ 94. Las condiciones de calidad son iguales en el supuesto. ¿Qué oferta respeta el plan de trabajo?",
+    "steps": [
+      "Resta una hora de preparación y dos de revisión a las 15:00. Las piezas deben llegar a las 12:00 o antes.",
+      "Con A quedarían listas a las 16:00. Con B estarían listas a las 13:00, si empiezan al llegar.",
+      "Compara el costo de las opciones que cumplen. B cuesta S/ 9 más y deja dos horas antes de la entrega. Confirma su hora y el procedimiento si el lote tiene observaciones."
+    ],
+    "answer": "B cumple el plazo con los tiempos simulados. El criterio de compra es la fecha de disponibilidad para el taller después de las comprobaciones, no la llegada del paquete por sí sola.",
+    "research": "Crea un caso de compra con una revisión que deba terminar antes de armar los paquetes. Calcula la última hora de llegada y fija qué confirmación pedirías si el proveedor solo anuncia un envío.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame dos cotizaciones simuladas para entregar útiles escolares sin datos reales. Pídeme retroceder desde la hora de uso y justificar cuánto margen queda después de revisar y preparar. Usa datos simulados y fuentes oficiales. Conserva el trato respetuoso y la privacidad de las personas. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Cuál comprobación permite decidir si un proveedor llega a tiempo?",
+      "options": [
+        "Comparar la hora confirmada de llegada con la última hora calculada después de restar revisión y preparación.",
+        "Tomar el aviso de despacho como comprobación de que el material ya está listo en el taller.",
+        "Escoger la fecha igual a la de la feria aunque todavía falten horas de trabajo."
+      ],
+      "correct": 0,
+      "type": "choice",
+      "hint": "Distingue envío, recepción y disponibilidad de uso.",
+      "explanation": "La compra debe permitir completar los pasos a cargo del equipo además de la entrega del proveedor."
+    },
+    "extras": [
+      {
+        "q": "¿Hasta qué hora puede llegar un pedido que debe quedar listo a las 15:00 y requiere tres horas de trabajo secuencial? Escribe la hora en formato de 24 horas sin minutos.",
+        "type": "number",
+        "answers": [
+          "12"
+        ],
+        "hint": "Resta tres horas al momento de uso.",
+        "explanation": "Quince menos tres da doce. Si llega más tarde, ese plan no termina a las quince."
+      },
+      {
+        "q": "¿Qué dato permite contar revisión y preparación a la vez en una nueva planificación?",
+        "options": [
+          "Cada grupo puede empezar de forma independiente y tiene espacio y materiales propios para su parte.",
+          "La misma persona puede figurar simultáneamente en ambos puestos de trabajo.",
+          "Se asignan dos nombres a una tarea que necesita el resultado de la otra."
+        ],
+        "correct": 0,
+        "type": "choice",
+        "hint": "Revisa si una tarea espera la salida de la otra o comparte el mismo recurso.",
+        "explanation": "La simultaneidad exige independencia y recursos disponibles. Dos nombres en una lista no eliminan una dependencia."
+      }
+    ],
+    "diagram": {
+      "title": "La llegada se calcula desde el uso",
+      "items": [
+        {
+          "label": "Entrega final",
+          "detail": "Jueves a las 15:00."
+        },
+        {
+          "label": "Trabajo previo",
+          "detail": "Tres horas en secuencia."
+        },
+        {
+          "label": "Hora límite de llegada",
+          "detail": "Jueves a las 12:00."
+        }
+      ]
+    },
+    "iconos": [
+      "📦",
+      "📅",
+      "🔎"
+    ],
+    "fig": "taller11 01",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 27",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=150"
+      },
+      {
+        "name": "MINEDU · Educación para el Trabajo, 5.º de secundaria (p. digital 201)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=201"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 12)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=12"
+      },
+      {
+        "name": "INACAL · Criterios de calidad de útiles escolares (2026)",
+        "url": "https://www.gob.pe/institucion/inacal/noticias/1357035-utiles-escolares-de-calidad-como-identificarlos"
+      }
+    ]
+  },
+  {
+    "id": "g11ett02",
+    "grade": 11,
+    "subject": "Educación para el Trabajo",
+    "competency": "Gestiona proyectos de emprendimiento económico o social",
+    "unit": "Compras y compromisos comprobables",
+    "title": "Comparar ofertas con el costo de corregir a tiempo",
+    "intro": "Una feria escolar de Huánuco debe adquirir cien fundas de papel con el mismo tamaño. Un precio atractivo puede perder su ventaja si aparece una observación y el cambio llega después del evento. Para decidir se compara cuánto cuesta cubrir el faltante en condiciones de aceptación equivalentes.",
+    "sections": [
+      {
+        "title": "Revisar quién asume el ajuste",
+        "text": "Confirma qué partes se reemplazan, qué gasto adicional quedaría a cargo del equipo y en qué plazo llegaría el reemplazo. Un cambio posterior a la entrega final puede ser útil en otra actividad, pero no cubre el compromiso actual. La prueba de compra tiene que comparar cien unidades conformes antes de la misma hora."
+      },
+      {
+        "title": "Comparar escenarios sin presentar una pérdida como certera",
+        "text": "Calcula un escenario base y otro con observaciones, usando supuestos explícitos. Si el número de piezas observadas procede de una muestra, describe lo que queda por comprobar en el lote completo. Una decisión responsable registra cuándo la alternativa barata perdería su ventaja y cómo se comprobaría ese caso."
+      }
+    ],
+    "problem": "Caso simulado. A cobra S/ 130 al entregar cien fundas. Si ocho no son conformes, solo ofrece cambiarlas después de la feria. En ese supuesto, un respaldo confirmado ofrece ocho a tiempo por S/ 4 cada una. B cobra S/ 154 e incluye cambiar hasta ocho unidades antes del plazo del evento. Ambas ofertas pueden cumplir los requisitos técnicos. ¿Qué opción cuesta menos en cada escenario?",
+    "steps": [
+      "Sin observaciones, A cuesta S/ 130 y B S/ 154. La diferencia favorable a A es S/ 24.",
+      "Con ocho observadas, A requiere S/ 32 adicionales para cumplir ahora y suma S/ 162. B mantiene S/ 154 con su cambio a tiempo.",
+      "Compara bajo el objetivo igual de obtener cien fundas conformes. En el escenario con ocho observadas B cuesta S/ 8 menos, si el cambio incluido se confirma en las condiciones del caso."
+    ],
+    "answer": "A cuesta menos en el escenario sin observaciones. B cuesta menos ante ocho observadas y un respaldo externo de S/ 4 por unidad. Falta conocer el lote real para atribuir una probabilidad al escenario.",
+    "research": "Esboza un cuadro de compras simuladas con precio, unidades conformes y fecha de cambio. Calcula desde cuántas observaciones cambia la decisión y qué evidencia pedirías al recibir.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame dos cotizaciones ficticias con distintas condiciones de cambio. Pídeme comparar el costo cuando todo cumple y cuando falta una cantidad concreta antes de una fecha de uso. Usa datos simulados y fuentes oficiales. Conserva el trato respetuoso y la privacidad de las personas. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué costo se agrega a A en el escenario con observaciones?",
+      "options": [
+        "El precio de un cambio que ocurrirá gratuitamente después de que concluya el evento.",
+        "La compra adicional que cubre las unidades faltantes antes de la feria.",
+        "La suma de todos los otros materiales que el taller necesita aunque elija cualquiera."
+      ],
+      "correct": 1,
+      "type": "choice",
+      "hint": "Considera qué desembolso permite obtener la misma cantidad conforme a tiempo.",
+      "explanation": "El reemplazo urgente hace comparable la prestación actual. Los costos iguales en las dos alternativas no modifican su diferencia."
+    },
+    "extras": [
+      {
+        "q": "Si ocho reemplazos cuestan S/ 4 cada uno, ¿cuántos soles se suman al pedido original? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "32"
+        ],
+        "hint": "Multiplica la cantidad de piezas por su costo unitario.",
+        "explanation": "Ocho por cuatro son treinta y dos soles."
+      },
+      {
+        "q": "¿Qué condición sostiene la comparación cuando B incluye reposición?",
+        "options": [
+          "Que el comprobante indique cambio, aunque el nuevo lote se despache después del evento.",
+          "Que el reemplazo cubra el número observado y esté disponible antes de revisar y preparar el pedido.",
+          "Que el precio se mantenga aunque falten más piezas de las que cubre el acuerdo."
+        ],
+        "correct": 1,
+        "type": "choice",
+        "hint": "Verifica tanto cantidad cubierta como momento de uso.",
+        "explanation": "La reposición incluida solo mantiene la comparación si deja listas las unidades conformes dentro del plazo."
+      }
+    ],
+    "diagram": {
+      "title": "Un costo depende de qué tan pronto se repone",
+      "items": [
+        {
+          "label": "A sin observaciones",
+          "detail": "S/ 130."
+        },
+        {
+          "label": "A con ocho urgentes",
+          "detail": "S/ 162."
+        },
+        {
+          "label": "B en el escenario",
+          "detail": "S/ 154 con cambio oportuno."
+        }
+      ]
+    },
+    "iconos": [
+      "📦",
+      "🧮",
+      "✅"
+    ],
+    "fig": "taller11 02",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 27",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=150"
+      },
+      {
+        "name": "MINEDU · Educación para el Trabajo, 5.º de secundaria (p. digital 201)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=201"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 12)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=12"
+      },
+      {
+        "name": "INACAL · Criterios de calidad de útiles escolares (2026)",
+        "url": "https://www.gob.pe/institucion/inacal/noticias/1357035-utiles-escolares-de-calidad-como-identificarlos"
+      },
+      {
+        "name": "ITP · Cálculo de costos con artesanas textiles de Juli",
+        "url": "https://www.gob.pe/institucion/itp/noticias/1493423-mas-de-30-artesanas-textiles-de-juli-conocieron-como-calcular-costos-y-mejorar-la-calidad-de-sus-bayetas-bordadas"
+      }
+    ]
+  },
+  {
+    "id": "g11ett03",
+    "grade": 11,
+    "subject": "Educación para el Trabajo",
+    "competency": "Gestiona proyectos de emprendimiento económico o social",
+    "unit": "Compras y compromisos comprobables",
+    "title": "Asegurar entregas parciales que cubran cada hito",
+    "intro": "Un taller de Huancavelica entrega carpetas escolares en dos fechas. Un proveedor ofrece la cantidad total, pero la mayor parte llegaría después del primer hito. El encargo se evalúa por cuántas unidades conformes necesita en cada jornada, además de cuántas tendrá al final.",
+    "sections": [
+      {
+        "title": "Usar cantidades acumuladas por fecha",
+        "text": "Anota en cada fecha el total que debe estar disponible desde el inicio del proyecto. Registra por separado lo que se recibe y lo que pasa el control. Una entrega posterior puede completar el total final sin corregir una falta en el primer compromiso."
+      },
+      {
+        "title": "Separar lotes y margen de recuperación",
+        "text": "Un lote que llega después puede requerir nueva revisión. Conservar su identificación ayuda a decidir si una observación se limita a una parte o afecta a todas las entregas. El plan puede asignar un respaldo pequeño al primer hito y revisarlo cuando se confirma la recepción inicial."
+      }
+    ],
+    "problem": "Caso simulado. Se requieren 40 carpetas conformes el martes y 90 acumuladas el jueves. A confirma 35 revisadas el martes y 55 más el jueves. B confirma 10 revisadas el martes y 15 más el jueves. El equipo tiene presupuesto para complementar a A con 5 de B cualquiera de los dos días, pero no para tomar todas las unidades de B. ¿En qué momento conviene usar las cinco?",
+    "steps": [
+      "Calcula que A alcanza 90 acumuladas el jueves, pero el martes todavía le faltan 5.",
+      "Ubica las cinco de B en el martes, pues alcanza a confirmar diez revisadas ese día. No necesitas tomar de B las diez.",
+      "El martes se cumplen 35 + 5 = 40 y el jueves habrá 95 acumuladas si llega todo lo previsto. Documenta cómo conservar las cinco excedentes para una entrega posterior."
+    ],
+    "answer": "El respaldo cubre el primer hito si las cinco de B se usan el martes. Encargar las mismas cinco para el jueves no corrige el incumplimiento anterior.",
+    "research": "Diseña una tabla para tres fechas de entrega que diferencie cantidad recibida de cantidad revisada. Ubica un respaldo limitado en el primer hito sin suficiente cobertura.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame dos calendarios ficticios de abastecimiento con un monto total suficiente y una falta temprana. Pídeme cubrir el primer incumplimiento con el menor número de piezas verificadas de respaldo. Usa datos simulados y fuentes oficiales. Conserva el trato respetuoso y la privacidad de las personas. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Cuándo se evalúa un lote para decidir si cubre un hito?",
+      "options": [
+        "Cuando está conforme y disponible dentro de la fecha requerida.",
+        "Cuando hay un mensaje de salida aunque todavía no concluyó la revisión.",
+        "Cuando se anuncia que llegará al final del proyecto sin importar la primera fecha."
+      ],
+      "correct": 0,
+      "type": "choice",
+      "hint": "Relaciona el estado del material con la fecha del compromiso.",
+      "explanation": "Un hito exige disponibilidad verificada a tiempo. El total que se alcanzará después no lo reemplaza."
+    },
+    "extras": [
+      {
+        "q": "Si el martes se necesitan 40 piezas y están conformes 35, ¿cuántas piezas de respaldo hacen falta ese día? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "5"
+        ],
+        "hint": "Resta las disponibles al objetivo del martes.",
+        "explanation": "Cuarenta menos treinta y cinco son cinco."
+      },
+      {
+        "q": "¿Qué registro facilita aislar un problema de calce en la segunda entrega?",
+        "options": [
+          "Marcar qué piezas corresponden a cada lote antes de integrarlas al inventario.",
+          "Guardar todas las piezas juntas y anotar solo el total comprado.",
+          "Suponer que las primeras piezas tienen el mismo problema sin revisar su lote."
+        ],
+        "correct": 0,
+        "type": "choice",
+        "hint": "Conserva un vínculo entre el resultado observado y el grupo de origen.",
+        "explanation": "La identificación de lotes permite comparar resultados y separar qué piezas deben revisarse de nuevo."
+      }
+    ],
+    "diagram": {
+      "title": "El acumulado se revisa en cada fecha",
+      "items": [
+        {
+          "label": "Martes con A",
+          "detail": "35 conformes, se requieren 40."
+        },
+        {
+          "label": "Respaldo",
+          "detail": "5 de B para el martes."
+        },
+        {
+          "label": "Jueves",
+          "detail": "A completa 90, más lo complementado."
+        }
+      ]
+    },
+    "iconos": [
+      "📦",
+      "📋",
+      "📅"
+    ],
+    "fig": "taller11 03",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 27",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=150"
+      },
+      {
+        "name": "MINEDU · Educación para el Trabajo, 5.º de secundaria (p. digital 201)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=201"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 12)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=12"
+      },
+      {
+        "name": "Agroideas · Planes de negocio para el aguaje (p. digital 103)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9195374/7549244-7506939-pauta-metodologica-para-la-elaboracion-de-planes-de-negocio-en-la-cadena-productiva-del-aguaje-en-el-marco-de-la-ley-procompite-2.pdf?v=1766506630#page=103"
+      }
+    ]
+  },
+  {
+    "id": "g11ett04",
+    "grade": 11,
+    "subject": "Educación para el Trabajo",
+    "competency": "Gestiona proyectos de emprendimiento económico o social",
+    "unit": "Compras y compromisos comprobables",
+    "title": "Reservar una cantidad extra con una decisión programada",
+    "intro": "Un proyecto escolar de Ayacucho confecciona separadores de papel para una feria. Cuarenta pedidos tienen confirmación y hasta veinte más se decidirán después de mostrar un prototipo. Comprar todas las unidades al inicio y reservar las adicionales tienen costos que dependen de qué pase con la demanda.",
+    "sections": [
+      {
+        "title": "Reconocer el precio de mantener una opción",
+        "text": "Una reserva puede dejar abierta la compra hasta una fecha con un pago por ese derecho. Anota si el costo se acredita a la compra o se paga aparte. Compárala con el costo de tener material sin uso si las unidades extra no se requieren. La reserva no reemplaza una confirmación de la cantidad ni del plazo."
+      },
+      {
+        "title": "Usar un momento de decisión y un límite de gasto",
+        "text": "Define qué evidencia se tendrá al cerrar la decisión y quién confirma el cambio. Una opción es útil si el equipo puede ejercerla a tiempo con el presupuesto disponible. Compara el escenario de demanda confirmada y el máximo escenario admisible sin suponer una probabilidad que no se conoce."
+      }
+    ],
+    "problem": "Caso simulado. El taller compra cuarenta unidades por S/ 80 en cualquier alternativa. Puede adquirir veinte adicionales hoy por S/ 40, o pagar S/ 6 por reservarlas y pagar otros S/ 44 si confirma que las quiere. En ambos casos se cumplen las fechas. El presupuesto máximo es S/ 135. ¿Qué cuesta cada opción si los veinte pedidos extra se confirman o si no se solicitan?",
+    "steps": [
+      "Si compra todo hoy, paga S/ 120 en cualquiera de los dos escenarios y conserva veinte sin destino inmediato si no se solicitan.",
+      "Si reserva, paga S/ 86 si no confirma extras. Si confirma los veinte, paga S/ 80 + 6 + 44 = S/ 130, dentro del presupuesto.",
+      "Compara el intercambio. La reserva evita S/ 34 de gasto si no hay demanda extra y cuesta S/ 10 más que la compra completa si la demanda se confirma."
+    ],
+    "answer": "La reserva permite decidir más tarde y ambos escenarios caben en S/ 135. La compra completa cuesta menos cuando se usan los veinte extras. Registra la fecha de confirmación y no confundas los pedidos posibles con los firmes.",
+    "research": "Simula una reserva de material con dos escalas de demanda. Escribe qué confirmación usarías para activarla y qué monto máximo te permite pagar por la opción sin exceder el presupuesto.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame un costo base, una compra temprana y una reserva que se paga aparte. Hazme calcular el gasto en ambos escenarios y decidir qué información haría válida una elección. Usa datos simulados y fuentes oficiales. Conserva el trato respetuoso y la privacidad de las personas. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué permite verificar que la reserva protege el plazo?",
+      "options": [
+        "La suposición de que una cotización implica entrega automática de toda la cantidad.",
+        "La fecha de activación y disponibilidad de las unidades confirmadas en un acuerdo verificable.",
+        "El precio del lote inicial aunque no se indique cuándo podrían llegar las piezas extra."
+      ],
+      "correct": 1,
+      "type": "choice",
+      "hint": "Relaciona poder decidir después con cuándo se recibiría el pedido complementario.",
+      "explanation": "La reserva solo cubre una contingencia de fecha si puede ejercerse y entregarse antes del momento de uso."
+    },
+    "extras": [
+      {
+        "q": "¿Cuánto cuesta en soles la opción de reserva si se confirman los extras, con S/ 80 de compra base, S/ 6 de derecho y S/ 44 de pedido extra? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "130"
+        ],
+        "hint": "No olvides incluir el pago de la reserva aunque se active.",
+        "explanation": "Ochenta más seis más cuarenta y cuatro son ciento treinta soles."
+      },
+      {
+        "q": "¿Qué dato falta si alguien dice que la reserva siempre resulta más barata?",
+        "options": [
+          "El costo de la compra original, que se aplica igual en las dos alternativas.",
+          "La cantidad de materiales ya entregados al iniciar la muestra, aunque no cambie el pedido.",
+          "Qué demanda adicional se confirma y en qué escenario se incurre en la compra extra."
+        ],
+        "correct": 2,
+        "type": "choice",
+        "hint": "Compara los resultados en los dos escenarios contemplados.",
+        "explanation": "La reserva cuesta menos cuando no se compra el extra. Con los veinte confirmados cuesta más, así que su ventaja depende del resultado."
+      }
+    ],
+    "diagram": {
+      "title": "Mantener abierta una compra tiene precio",
+      "items": [
+        {
+          "label": "Compra completa",
+          "detail": "S/ 120 en los dos escenarios."
+        },
+        {
+          "label": "Reserva sin activar",
+          "detail": "S/ 86."
+        },
+        {
+          "label": "Reserva activada",
+          "detail": "S/ 130, dentro del presupuesto."
+        }
+      ]
+    },
+    "iconos": [
+      "📅",
+      "🧮",
+      "📦"
+    ],
+    "fig": "taller11 04",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 27",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=150"
+      },
+      {
+        "name": "MINEDU · Educación para el Trabajo, 5.º de secundaria (p. digital 201)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=201"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 12)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=12"
+      },
+      {
+        "name": "ITP · Cálculo de costos con artesanas textiles de Juli",
+        "url": "https://www.gob.pe/institucion/itp/noticias/1493423-mas-de-30-artesanas-textiles-de-juli-conocieron-como-calcular-costos-y-mejorar-la-calidad-de-sus-bayetas-bordadas"
+      }
+    ]
+  },
+  {
+    "id": "g11ett05",
+    "grade": 11,
+    "subject": "Educación para el Trabajo",
+    "competency": "Gestiona proyectos de emprendimiento económico o social",
+    "unit": "Capacidad del taller y contingencias",
+    "title": "Planificar con el tiempo útil de un puesto",
+    "intro": "Un emprendimiento simulado de Cajamarca exhibe tarjetas de lectura. La mesa de revisión abre dos horas. El calendario incluye preparar la pauta, descansar y ordenar el espacio. Si se usa el tiempo de apertura como tiempo de revisión, se promete una cantidad que el puesto no podrá comprobar.",
+    "sections": [
+      {
+        "title": "Distinguir disponibilidad, operación y pausas",
+        "text": "La capacidad efectiva se estima con el tiempo en que un recurso puede realizar la tarea con condiciones normales de seguridad y calidad. Descuenta preparaciones, cierres y pausas que no se pueden superponer. Si existe variación entre tarjetas, usa una duración de prueba indicada de manera explícita y compara con un siguiente ensayo."
+      },
+      {
+        "title": "Convertir tiempo en cantidad completa",
+        "text": "Divide los minutos netos disponibles entre los minutos por unidad conforme. Si solo cuentan tarjetas terminadas, redondea hacia abajo. El resto de minutos puede servir para ordenar registros, pero no se transforma en una revisión completa. Revisa el límite de tiempo antes de tomar pedidos adicionales."
+      }
+    ],
+    "problem": "Caso simulado. El puesto tiene 120 minutos de apertura. Preparar la pauta toma 18, las pausas suman 12 y el cierre toma 10. Estos bloques no se superponen con la revisión. Cada tarjeta requiere 5 minutos completos y se trabaja en serie. ¿Cuántas puede revisar el equipo y cuántas deberá reprogramar si hay 19?",
+    "steps": [
+      "Suma las partes del calendario que no son revisión, 18 + 12 + 10 = 40 minutos.",
+      "Resta 40 de 120 para obtener 80 minutos útiles. A cinco minutos por tarjeta, la capacidad es 16.",
+      "Compara 16 con 19. Quedan tres tarjetas para otro turno o un puesto adicional confirmado. Conserva las condiciones de revisión y descanso."
+    ],
+    "answer": "El máximo del modelo es 16 tarjetas y hay que reprogramar tres. Verifica este cálculo con una tanda de prueba antes de comprometer otras entregas.",
+    "research": "Crea un plan de una mesa escolar con preparación, pausa y cierre. Estima cuántos resultados completos caben y explica por qué una cantidad fraccionaria no puede prometerse como entrega.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame la apertura de un puesto, tres bloques no superpuestos y un tiempo unitario. Hazme calcular capacidad efectiva y proponer una forma segura de atender el exceso de pedidos. Usa datos simulados y fuentes oficiales. Conserva el trato respetuoso y la privacidad de las personas. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué operación estima la capacidad de una mesa con tiempos de preparación y cierre?",
+      "options": [
+        "Dividir por la duración de revisión sin descontar ninguna actividad del turno.",
+        "Restar los intervalos sin operación y dividir los minutos útiles por la duración de cada revisión.",
+        "Sumar las pausas al tiempo útil para aumentar el número máximo de tarjetas."
+      ],
+      "correct": 1,
+      "type": "choice",
+      "hint": "Identifica qué minutos realmente están disponibles para revisar.",
+      "explanation": "Solo el tiempo operativo permite completar el proceso. Las actividades necesarias del calendario consumen parte de la apertura."
+    },
+    "extras": [
+      {
+        "q": "Si quedan 80 minutos útiles y cada tarjeta necesita 5, ¿cuántas revisiones completas caben? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "16"
+        ],
+        "hint": "Divide el tiempo útil entre el requerido por unidad.",
+        "explanation": "Ochenta entre cinco son dieciséis revisiones."
+      },
+      {
+        "q": "¿Qué debe hacerse si la estimación da 16,6 revisiones completas en un solo turno?",
+        "options": [
+          "Eliminar parte de la comprobación para que la última revisión cuente como completa.",
+          "Prometer 17 porque el decimal supera medio.",
+          "Planificar hasta 16 y comprobar una alternativa para el resto del encargo."
+        ],
+        "correct": 2,
+        "type": "choice",
+        "hint": "Se cuentan unidades que terminan toda la operación.",
+        "explanation": "Una fracción de revisión no cumple el criterio final. Se redondea hacia abajo si el resto no alcanza para otra unidad."
+      }
+    ],
+    "diagram": {
+      "title": "Ochenta minutos efectivos de revisión",
+      "items": [
+        {
+          "label": "Apertura",
+          "detail": "120 minutos."
+        },
+        {
+          "label": "Preparación, pausas y cierre",
+          "detail": "40 minutos en total."
+        },
+        {
+          "label": "Capacidad",
+          "detail": "16 revisiones de 5 minutos."
+        }
+      ]
+    },
+    "iconos": [
+      "⏱️",
+      "📋",
+      "📦"
+    ],
+    "fig": "taller11 05",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 27",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=150"
+      },
+      {
+        "name": "MINEDU · Educación para el Trabajo, 5.º de secundaria (p. digital 201)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=201"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 11)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=11"
+      },
+      {
+        "name": "Sunafil · Pausas y bienestar en el trabajo (2026)",
+        "url": "https://www.gob.pe/institucion/sunafil/noticias/1376452-sunafil-empresas-deben-implementar-pausas-activas-y-gimnasia-laboral-para-el-bienestar-de-sus-trabajadores"
+      }
+    ]
+  },
+  {
+    "id": "g11ett06",
+    "grade": 11,
+    "subject": "Educación para el Trabajo",
+    "competency": "Gestiona proyectos de emprendimiento económico o social",
+    "unit": "Capacidad del taller y contingencias",
+    "title": "Un cuello de botella puede cambiar después de intervenir",
+    "intro": "En Huancavelica, un taller simulado arma fichas dobladas, las revisa y prepara la entrega. El equipo piensa que agregar doce lugares al puesto más lento permitirá entregar doce fichas más. Sin embargo, otro paso puede convertirse en el nuevo límite.",
+    "sections": [
+      {
+        "title": "Reconocer la capacidad del sistema",
+        "text": "En un flujo en serie, cada unidad debe pasar por todas las etapas. Con abastecimiento suficiente y tiempos de transferencia ya contemplados, el máximo del conjunto queda limitado por la menor capacidad entre etapas. Un puesto puede tener holgura mientras otro acumula trabajo."
+      },
+      {
+        "title": "Comprobar el nuevo límite tras mejorar",
+        "text": "Compara las capacidades iniciales con el escenario alternativo. Recalcula el menor valor; no sumes automáticamente toda la mejora local a la entrega final. Revisa qué tareas deben mantener sus controles y tiempos normales. El objetivo es aumentar unidades conformes, sin apurar una comprobación necesaria."
+      }
+    ],
+    "problem": "Caso simulado. Durante el turno, armado puede atender 42 fichas, revisión 30 y preparación final 38. Supón un flujo estable, con material disponible para mover continuamente entre etapas. Una redistribución de recursos aumenta revisión a 42 sin afectar los otros puestos. ¿Cuánto crece la entrega máxima y cuál es el límite nuevo?",
+    "steps": [
+      "Antes del cambio, toma el mínimo entre 42, 30 y 38. La entrega máxima es 30 y el límite está en revisión.",
+      "Después, toma el mínimo entre 42, 42 y 38. La entrega máxima es 38, limitada por la preparación final.",
+      "Calcula el incremento del conjunto, 38 − 30 = 8. Repite una jornada con el plan nuevo y mide las fichas que efectivamente salen conformes."
+    ],
+    "answer": "La capacidad máxima aumenta de 30 a 38 fichas. Aumentar revisión en doce permite entregar ocho más en el escenario y desplaza el límite a preparación final.",
+    "research": "Simula un flujo de tres etapas con capacidades distintas. Mejora solo una y comprueba dónde queda el límite. Plantea otra prueba que permita medir los traslados entre puestos en lugar de darlos por resueltos.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame tres capacidades de un taller ficticio en serie. Aumenta una de ellas y hazme recalcular el máximo total, justificar el cuello de botella nuevo y separar capacidad de desempeño observado. Usa datos simulados y fuentes oficiales. Conserva el trato respetuoso y la privacidad de las personas. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué explica que una mejora de doce en revisión solo incremente ocho unidades la entrega?",
+      "options": [
+        "La mejora de revisión obliga a restar cuatro fichas de toda jornada aunque se cambie el flujo.",
+        "Cada proceso realiza una tarea distinta, así que sus capacidades siempre se suman.",
+        "Otra etapa queda con una capacidad inferior a la nueva capacidad de revisión."
+      ],
+      "correct": 2,
+      "type": "choice",
+      "hint": "Cada ficha necesita pasar también por los demás puestos.",
+      "explanation": "Al pasar revisión de 30 a 42, la preparación final limita el flujo a 38. Se ganan ocho unidades respecto de treinta."
+    },
+    "extras": [
+      {
+        "q": "Si la capacidad global pasa de 30 a 38 fichas, ¿cuántas unidades adicionales permite el modelo? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "8"
+        ],
+        "hint": "Resta el valor inicial al nuevo máximo.",
+        "explanation": "Treinta y ocho menos treinta son ocho fichas adicionales."
+      },
+      {
+        "q": "¿Qué dato debe revisar el equipo antes de prometer las 38 unidades en cualquier jornada?",
+        "options": [
+          "Solo cuánto aumentó revisión sin probar si los demás pasos pueden seguirla.",
+          "Si la preparación final y los traslados sostienen en la prueba 38 entregas conformes.",
+          "Cuántas sillas quedaron vacías al calcular la capacidad teórica de revisión."
+        ],
+        "correct": 1,
+        "type": "choice",
+        "hint": "Confirma la prestación completa, incluidos sus pasos de salida.",
+        "explanation": "La capacidad calculada depende de supuestos de flujo y de controles. Una prueba del conjunto permite comprobarlos."
+      }
+    ],
+    "diagram": {
+      "title": "El límite pasa a otra etapa",
+      "items": [
+        {
+          "label": "Antes",
+          "detail": "42, 30 y 38. Máximo total de 30."
+        },
+        {
+          "label": "Después",
+          "detail": "42, 42 y 38. Máximo total de 38."
+        },
+        {
+          "label": "Incremento",
+          "detail": "8 fichas por turno en el modelo."
+        }
+      ]
+    },
+    "iconos": [
+      "📦",
+      "🔄",
+      "📊"
+    ],
+    "fig": "taller11 06",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 27",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=150"
+      },
+      {
+        "name": "MINEDU · Educación para el Trabajo, 5.º de secundaria (p. digital 201)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=201"
+      },
+      {
+        "name": "Agroideas · Planes de negocio para el aguaje (p. digital 103)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9195374/7549244-7506939-pauta-metodologica-para-la-elaboracion-de-planes-de-negocio-en-la-cadena-productiva-del-aguaje-en-el-marco-de-la-ley-procompite-2.pdf?v=1766506630#page=103"
+      },
+      {
+        "name": "PRODUCE · Manual de transición circular (p. digital 27)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10762511/8698722-anexo-r-m-n-00349-2026-produce.pdf?v=1791557804#page=27"
+      }
+    ]
+  },
+  {
+    "id": "g11ett07",
+    "grade": 11,
+    "subject": "Educación para el Trabajo",
+    "competency": "Gestiona proyectos de emprendimiento económico o social",
+    "unit": "Capacidad del taller y contingencias",
+    "title": "Programar un recurso compartido según el tramo que bloquea",
+    "intro": "Dos encargos escolares de Arequipa comparten una mesa de cotejo. Cada uno llega a la mesa en una hora distinta y debe pasar por un empaque posterior. El orden de llegada es útil como referencia, aunque la hora límite de liberación puede exigir otro orden si hay varias tareas preparadas.",
+    "sections": [
+      {
+        "title": "Identificar la ventana de cada trabajo",
+        "text": "Para un encargo, la hora inicial más temprana corresponde a cuando están preparados sus materiales. El límite de salida de la mesa se obtiene restando al vencimiento el tiempo posterior de empaque. La mesa solo admite un encargo a la vez y la ocupación debe anotarse en intervalos sin traslape."
+      },
+      {
+        "title": "Verificar factibilidad en una agenda completa",
+        "text": "Dibuja varias secuencias y comprueba qué opción conserva cada fecha y cada tarea. Una actividad que no usa la mesa puede avanzar en paralelo si cuenta con su propio puesto. No prometas una actividad paralela si requiere la misma persona que aún está ocupada en revisión."
+      }
+    ],
+    "problem": "Caso simulado. El encargo A está listo a las 14:10, usa la mesa 35 minutos y debe entregarse a las 15:15, con 15 minutos de empaque en otro puesto. B está listo a las 14:00, ocupa la mesa 25 minutos y vence a las 14:50, con 10 minutos de empaque en otro puesto. ¿Qué horario cumple ambos compromisos?",
+    "steps": [
+      "A debe salir de la mesa a las 15:00 a más tardar. B tiene como límite las 14:40, después de descontar sus tiempos de empaque.",
+      "Coteja B de 14:00 a 14:25. Su empaque termina a las 14:35 y no utiliza la mesa de cotejo.",
+      "Coteja A de 14:25 a 15:00, luego empácalo hasta las 15:15. Se cumplen las dos entregas con la mesa compartida."
+    ],
+    "answer": "B se coteja primero. Si A ocupara la mesa de 14:10 a 14:45, B no lograría salir del cotejo antes de las 14:40. La decisión depende del plazo de salida del recurso compartido.",
+    "research": "Propón dos encargos ficticios y un recurso compartido. Dibuja sus horas más tempranas y sus límites. Cambia un tiempo de empaque y prueba si aún es posible usar la primera agenda.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame dos pedidos ficticios con horas de disponibilidad, cotejo y empaque en puestos distintos. Pídeme resolver el uso de una mesa y detectar si hay un traslape o una fecha incumplida. Usa datos simulados y fuentes oficiales. Conserva el trato respetuoso y la privacidad de las personas. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Cuál fecha orienta el último momento que A puede ocupar la mesa?",
+      "options": [
+        "Las 15:00, porque debe quedar tiempo para quince minutos de empaque.",
+        "Las 14:10, porque es cuando A está listo para empezar.",
+        "Las 15:15, porque esa es la hora final de entrega del paquete."
+      ],
+      "correct": 0,
+      "type": "choice",
+      "hint": "Separa la salida de la mesa de la entrega completa.",
+      "explanation": "El empaque ocurre después del cotejo. Al restar sus quince minutos de las 15:15 se obtiene 15:00."
+    },
+    "extras": [
+      {
+        "q": "¿Cuántos minutos pasan de las 14:25 a las 15:00? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "35"
+        ],
+        "hint": "De 14:25 a 15:00 falta lo que queda de la hora.",
+        "explanation": "Entre los minutos 25 y 60 transcurren treinta y cinco minutos."
+      },
+      {
+        "q": "¿Qué debe comprobarse para que el empaque de B avance mientras se coteja A?",
+        "options": [
+          "Que ambos pedidos estén sobre la misma mesa sin organizar cuál se revisa primero.",
+          "Que use otro puesto y haya una persona habilitada para empacar sin abandonar el cotejo.",
+          "Que la agenda declare dos tareas al mismo tiempo aunque usen el mismo puesto."
+        ],
+        "correct": 1,
+        "type": "choice",
+        "hint": "Identifica los recursos que deben estar disponibles al mismo tiempo.",
+        "explanation": "Dos tareas pueden avanzar a la vez si tienen lugares y personas disponibles. La coincidencia de horarios no basta."
+      }
+    ],
+    "diagram": {
+      "title": "Las dos entregas conservan su fecha",
+      "items": [
+        {
+          "label": "Cotejo B",
+          "detail": "14:00 a 14:25, entrega a las 14:35."
+        },
+        {
+          "label": "Cotejo A",
+          "detail": "14:25 a 15:00, entrega a las 15:15."
+        },
+        {
+          "label": "Empaque",
+          "detail": "Puesto aparte con responsable disponible."
+        }
+      ]
+    },
+    "iconos": [
+      "📅",
+      "📋",
+      "⏱️"
+    ],
+    "fig": "taller11 07",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 27",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=150"
+      },
+      {
+        "name": "MINEDU · Educación para el Trabajo, 5.º de secundaria (p. digital 201)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=201"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 11)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=11"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 12)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "id": "g11ett08",
+    "grade": 11,
+    "subject": "Educación para el Trabajo",
+    "competency": "Gestiona proyectos de emprendimiento económico o social",
+    "unit": "Capacidad del taller y contingencias",
+    "title": "Activar una contingencia antes de que falten piezas confirmadas",
+    "intro": "Un grupo de San Martín prepara cartillas de papel para una demostración. Queda una hora para entregar. Algunas cartillas están confirmadas y otras siguen por revisar. El plan alterno solo sirve si se activa con tiempo para incorporar sus piezas sin saltar el control.",
+    "sections": [
+      {
+        "title": "Definir una señal que obligue a decidir",
+        "text": "Una contingencia necesita una condición observable, no solo la impresión de que la jornada está atrasada. Compara las unidades pendientes con la capacidad restante y el mínimo comprometido. Si el máximo posible con el plan normal queda por debajo del mínimo, una acción de respaldo debe examinarse en ese momento."
+      },
+      {
+        "title": "Cuidar la continuidad y la evidencia",
+        "text": "Registra quién debe activar el respaldo, qué unidades puede aportar y cómo se verificará su calidad. Reserva un tiempo para recepción y control. Si el plan alternativo depende del mismo puesto saturado, cuenta primero su carga y evita asumir que una demanda adicional puede entrar sin demoras."
+      }
+    ],
+    "problem": "Caso simulado. A las 11:00 hay 30 cartillas conformes para una entrega mínima de 45 al mediodía. Quedan 20 por revisar. El puesto habitual puede verificar hasta 12 adicionales en la hora. Una segunda mesa, con personal y medios propios, puede incorporar 5 cartillas de respaldo ya revisadas y cotejarlas con el pedido a las 11:20. ¿Cuándo activas el respaldo y por qué?",
+    "steps": [
+      "Calcula el máximo del plan habitual, 30 + 12 = 42. Faltan por lo menos tres aunque haya veinte cartillas pendientes.",
+      "Activa el respaldo a las 11:00 ante la proyección insuficiente. Cinco conformes adicionales permitirían llegar a 47 en el escenario.",
+      "Verifica a las 11:20 que coincidan con la versión solicitada y registra cómo se comprobará la cantidad final. Si el plan habitual no logra sus doce, vuelve a comparar con el mínimo."
+    ],
+    "answer": "El respaldo debe activarse cuando se observa que 42 no alcanza el mínimo de 45. Los cinco adicionales crean un margen de dos cartillas si el resto de la proyección se cumple.",
+    "research": "Dibuja el aviso de activación para una contingencia simulada. Incluye condición de cantidad o tiempo, responsable, recursos propios del respaldo y dato para cerrar el seguimiento.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame un escenario con unidades conformes, pendientes y capacidad residual. Hazme definir cuándo activar una alternativa y comprobar si puede funcionar sin ocupar el mismo recurso saturado. Usa datos simulados y fuentes oficiales. Conserva el trato respetuoso y la privacidad de las personas. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué justifica activar el respaldo en la situación descrita?",
+      "options": [
+        "La existencia de veinte pendientes garantiza por sí sola la entrega.",
+        "La opción de respaldo cuesta tiempo, así que conviene esperar a que empiece la entrega.",
+        "La proyección máxima del puesto habitual es 42, inferior al mínimo de 45."
+      ],
+      "correct": 2,
+      "type": "choice",
+      "hint": "Evalúa qué cantidad puede terminarse con la capacidad observada.",
+      "explanation": "Las unidades pendientes aún no cuentan como entrega. Al sumar el máximo que se puede revisar se comprueba el faltante."
+    },
+    "extras": [
+      {
+        "q": "Si el máximo habitual es 42 y el mínimo pedido 45, ¿cuántas unidades conformes adicionales hacen falta al menos? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "3"
+        ],
+        "hint": "Resta el máximo sin respaldo de la meta comprometida.",
+        "explanation": "Cuarenta y cinco menos cuarenta y dos son tres unidades."
+      },
+      {
+        "q": "¿Qué evidencia confirma que las cinco cartillas de respaldo pueden sumarse a la entrega?",
+        "options": [
+          "Coinciden con el pedido, están cotejadas y listas dentro del horario.",
+          "El equipo anterior dijo que el material saldría de su taller después del mediodía.",
+          "Hay cinco cartillas físicamente presentes aunque no se conozca su versión."
+        ],
+        "correct": 0,
+        "type": "choice",
+        "hint": "Una cantidad disponible debe cumplir tanto versión como plazo.",
+        "explanation": "Las unidades se suman pues satisfacen las condiciones de uso y la fecha. Su mera existencia no prueba conformidad."
+      }
+    ],
+    "diagram": {
+      "title": "La proyección activa la contingencia",
+      "items": [
+        {
+          "label": "A las 11:00",
+          "detail": "30 conformes y un máximo de 12 más."
+        },
+        {
+          "label": "Meta",
+          "detail": "45 al mediodía; la proyección llega a 42."
+        },
+        {
+          "label": "Respaldo",
+          "detail": "5 adicionales cotejados en otra mesa."
+        }
+      ]
+    },
+    "iconos": [
+      "📋",
+      "⏱️",
+      "✅"
+    ],
+    "fig": "taller11 08",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 27",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=150"
+      },
+      {
+        "name": "MINEDU · Educación para el Trabajo, 5.º de secundaria (p. digital 201)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=201"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 12)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=12"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 13)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "id": "g11ett09",
+    "grade": 11,
+    "subject": "Educación para el Trabajo",
+    "competency": "Gestiona proyectos de emprendimiento económico o social",
+    "unit": "Procesos seguros y ecoeficientes",
+    "title": "Registrar el material nuevo que realmente se evitó",
+    "intro": "Un taller escolar de Cusco transforma recortes limpios en sobres para tarjetas. Encontrar piezas aprovechables no equivale a usarlas en la entrega. Algunas no tienen el tamaño adecuado o requieren rehacer un sobre. El balance debe seguir los materiales hasta el servicio que cumple los requisitos.",
+    "sections": [
+      {
+        "title": "Separar recuperado, usado y pendiente",
+        "text": "Mide qué cantidad se clasificó como aprovechable y cuál se incorporó al lote conforme. Registra lo que sobró, lo que se utilizó durante una corrección y lo que quedó descartado. Así puedes estimar qué material nuevo se dejó de usar para producir el mismo resultado."
+      },
+      {
+        "title": "Comparar procesos por entrega conformada",
+        "text": "Usa el mismo número de sobres aceptados, con dimensiones y funcionamiento iguales. Incluye las hojas nuevas de corrección en ambos procesos. El ahorro registrado demuestra una reducción en el consumo de ese material en la prueba. Otros impactos requieren datos adicionales."
+      }
+    ],
+    "problem": "Caso simulado. Dos métodos entregaron 36 sobres conformes con la misma pauta. El primero usó 42 hojas nuevas al preparar y 6 al corregir. El segundo, con recortes verificados, usó 20 hojas nuevas al preparar y 10 al corregir. Además clasificó 12 recortes que quedaron en reserva. ¿Cuántas hojas nuevas se evitaron y qué cantidad no se suma a ese ahorro?",
+    "steps": [
+      "Suma el consumo de preparación y corrección. El primer método usó 48 hojas nuevas y el segundo usó 30.",
+      "Resta 30 de 48. Se usaron 18 hojas nuevas menos para los mismos 36 sobres conformes.",
+      "Mantén los doce recortes en reserva como un saldo pendiente de uso. No sumes ese recuento a la reducción observada de hojas nuevas."
+    ],
+    "answer": "El segundo proceso empleó 18 hojas nuevas menos en la entrega simulada. Los doce recortes reservados pueden usarse en otra ronda, pero no se contabilizan como sustitución en la primera.",
+    "research": "Plantea un inventario ficticio de recortes recuperados, usados y pendientes. Describe qué comprobación evitaría que un lote de sobres ahorre papel a costa de un encaje inadecuado.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame datos simulados de preparación, corrección y saldo de recortes para dos lotes equivalentes. Pídeme medir consumo nuevo y evitar contar como ahorro las piezas que todavía están en el almacén. Usa datos simulados y fuentes oficiales. Conserva el trato respetuoso y la privacidad de las personas. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Cuándo se puede contar un recorte clasificado como reemplazo de material nuevo?",
+      "options": [
+        "Cuando se separa en un cajón para una actividad que aún no se realizó.",
+        "Cuando se incorpora en una entrega conforme que habría requerido material nuevo comparable.",
+        "Cuando se anota la cantidad obtenida sin medir qué uso tuvo."
+      ],
+      "correct": 1,
+      "type": "choice",
+      "hint": "Revisa qué parte del proceso demuestra la sustitución.",
+      "explanation": "El material se consideró sustituto al usarse para prestar un servicio equivalente. Reservarlo no acredita que se haya evitado una compra."
+    },
+    "extras": [
+      {
+        "q": "¿Cuántas hojas nuevas se usan menos al pasar de 48 a 30 para la misma entrega? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "18"
+        ],
+        "hint": "Resta el consumo nuevo de ambos métodos.",
+        "explanation": "Cuarenta y ocho menos treinta son dieciocho hojas."
+      },
+      {
+        "q": "¿Qué conclusión respeta el alcance de la prueba?",
+        "options": [
+          "El taller eliminó cualquier impacto ambiental de su operación.",
+          "Todas las hojas recuperadas reemplazaron material nuevo aunque doce quedaron en reserva.",
+          "El segundo método usó menos hojas nuevas en el lote conforme comparado."
+        ],
+        "correct": 2,
+        "type": "choice",
+        "hint": "Distingue el indicador registrado de efectos que no se midieron.",
+        "explanation": "El registro documenta un consumo menor en ese lote. No recoge todos los efectos ambientales ni afirma el uso de lo que quedó sin incorporar."
+      }
+    ],
+    "diagram": {
+      "title": "El material de corrección también cuenta",
+      "items": [
+        {
+          "label": "Método anterior",
+          "detail": "42 + 6 = 48 hojas nuevas."
+        },
+        {
+          "label": "Método con recortes",
+          "detail": "20 + 10 = 30 hojas nuevas."
+        },
+        {
+          "label": "Reducción observada",
+          "detail": "18 hojas para una entrega equivalente."
+        }
+      ]
+    },
+    "iconos": [
+      "♻️",
+      "📋",
+      "📦"
+    ],
+    "fig": "taller11 09",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 27",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=150"
+      },
+      {
+        "name": "MINEDU · Educación para el Trabajo, 5.º de secundaria (p. digital 201)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=201"
+      },
+      {
+        "name": "PRODUCE · Manual de transición circular (p. digital 27)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10762511/8698722-anexo-r-m-n-00349-2026-produce.pdf?v=1791557804#page=27"
+      },
+      {
+        "name": "PRODUCE · Guía de economía circular textil (p. digital 29)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9663553/7909962-guia-ec-ind-textiles.pdf#page=29"
+      },
+      {
+        "name": "MINEDU · Manejo de residuos en la escuela (p. digital 45)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2026/guias/publicacio%CC%81n-mares-dep-legal-2026-09528.pdf#page=45"
+      }
+    ]
+  },
+  {
+    "id": "g11ett10",
+    "grade": 11,
+    "subject": "Educación para el Trabajo",
+    "competency": "Gestiona proyectos de emprendimiento económico o social",
+    "unit": "Procesos seguros y ecoeficientes",
+    "title": "Una corrección cuenta con tiempo y verificación final",
+    "intro": "Dos equipos de una feria escolar comparan cómo preparan carteles de papel. Uno obtiene más resultados listos en una primera ronda, aunque se apura al proponer el tiempo total. Interesa saber cuántos carteles quedan utilizables al cerrar la jornada y cuánto tiempo incluyeron las correcciones y el cotejo posterior.",
+    "sections": [
+      {
+        "title": "Distinguir conformidad a la primera y conformidad al cierre",
+        "text": "Una unidad que cumple sin retoques se registra en el primer paso. Otra puede llegar a cumplir después de una corrección, si pasa nuevamente el control. No se suma la misma pieza dos veces. La proporción a la primera ayuda a detectar desperdicio de tiempo aunque el lote termine bien."
+      },
+      {
+        "title": "Contar el trabajo adicional y su efecto",
+        "text": "Incluye el tiempo de rehacer y comprobar de nuevo. Si ambos métodos entregan cantidades distintas, usa una tasa por unidad o repite con objetivos iguales. Una corrección solo se considera útil si tu registro identifica cuál era el defecto y cómo se verificó que desapareció."
+      }
+    ],
+    "problem": "Caso simulado. A procesa 30 carteles en 30 minutos. Aprueba 24 a la primera y recupera 4 de los otros 6 mediante 8 minutos de corrección y control. B prepara 28 carteles en 31 minutos, aprueba 27 a la primera y recupera el último en 3 minutos. ¿Qué proceso entrega los 28 conformes en menos tiempo y qué diferencia hay en primera revisión?",
+    "steps": [
+      "Suma carteles únicos conformes. A obtiene 24 + 4 = 28 y B 27 + 1 = 28.",
+      "Incluye las correcciones. A tarda 30 + 8 = 38 minutos y B, 31 + 3 = 34.",
+      "B logra 27/28 a la primera, aproximadamente 96 %, y A, 24/30 = 80 %. Compara la ventaja de cuatro minutos para la misma entrega."
+    ],
+    "answer": "B cumple el objetivo en 34 minutos, cuatro menos que A. La medición de la primera revisión ayuda a entender por qué un primer bloque un poco más lento puede completar antes el encargo.",
+    "research": "Propón una tabla de pruebas con entradas, aprobaciones iniciales y recuperaciones verificadas. Explica cómo contarías el tiempo si una misma pieza vuelve dos veces a revisión.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame datos ficticios de una preparación y su corrección. Pídeme diferenciar piezas conformes finales de resultados contados dos veces y comparar el tiempo para la misma calidad. Usa datos simulados y fuentes oficiales. Conserva el trato respetuoso y la privacidad de las personas. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué debe registrarse antes de declarar conforme una pieza que falló en el primer control?",
+      "options": [
+        "El resultado de la verificación tras corregir el defecto identificado.",
+        "El tiempo de reparación aunque la pieza no pueda usarse.",
+        "La cantidad de intentos, aunque aún no se examine si se corrigió."
+      ],
+      "correct": 0,
+      "type": "choice",
+      "hint": "Busca la prueba de que la pieza satisface su requisito final.",
+      "explanation": "La revisión posterior confirma que la corrección funciona y evita sumar un arreglo que no recuperó la pieza."
+    },
+    "extras": [
+      {
+        "q": "¿Cuántos minutos menos usa B si termina en 34 minutos y A en 38 para la misma entrega? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "4"
+        ],
+        "hint": "Compara ambos tiempos completos, con corrección incluida.",
+        "explanation": "Treinta y ocho menos treinta y cuatro da cuatro minutos."
+      },
+      {
+        "q": "¿Qué dato ayuda a reconocer si los errores se concentran en la primera ronda?",
+        "options": [
+          "El total de minutos de apertura sin separar ninguna etapa.",
+          "Solo el número de piezas apiladas después de todas las correcciones.",
+          "La proporción de piezas conformes a la primera sobre las entradas de cada método."
+        ],
+        "correct": 2,
+        "type": "choice",
+        "hint": "Fija un indicador sobre el primer control, no sobre el saldo final.",
+        "explanation": "La proporción inicial muestra cuántas unidades avanzan sin correcciones y ayuda a investigar el proceso."
+      }
+    ],
+    "diagram": {
+      "title": "La salida final incluye el control de la corrección",
+      "items": [
+        {
+          "label": "A",
+          "detail": "24 conformes a la primera, 28 en 38 min."
+        },
+        {
+          "label": "B",
+          "detail": "27 a la primera, 28 en 34 min."
+        },
+        {
+          "label": "Comparación",
+          "detail": "4 min menos para 28 carteles conformes."
+        }
+      ]
+    },
+    "iconos": [
+      "⏱️",
+      "🔎",
+      "✅"
+    ],
+    "fig": "taller11 10",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 27",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=150"
+      },
+      {
+        "name": "MINEDU · Educación para el Trabajo, 5.º de secundaria (p. digital 201)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=201"
+      },
+      {
+        "name": "PRODUCE · Manual de transición circular (p. digital 27)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10762511/8698722-anexo-r-m-n-00349-2026-produce.pdf?v=1791557804#page=27"
+      },
+      {
+        "name": "INACAL · Criterios de calidad de útiles escolares (2026)",
+        "url": "https://www.gob.pe/institucion/inacal/noticias/1357035-utiles-escolares-de-calidad-como-identificarlos"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 12)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "id": "g11ett11",
+    "grade": 11,
+    "subject": "Educación para el Trabajo",
+    "competency": "Gestiona proyectos de emprendimiento económico o social",
+    "unit": "Procesos seguros y ecoeficientes",
+    "title": "Sostener una entrega sin omitir una condición de seguridad",
+    "intro": "Una feria simulada de Lambayeque usa una sala escolar para preparar cartillas. Al llegar, el equipo encuentra la zona de circulación ocupada con cajas. No hay que improvisar una maniobra ni aceptar el obstáculo para cumplir la meta. Hace falta detener el uso de la sala y comunicarlo a la persona adulta responsable.",
+    "sections": [
+      {
+        "title": "Separar una condición de inicio de una meta de entrega",
+        "text": "Una actividad se inicia cuando se cumplen sus condiciones de seguridad. Si una condición cambia, detener el paso afectado protege a quienes usan el espacio. La persona encargada de la escuela decide cuándo un lugar cumple las condiciones de uso. Un pedido urgente no garantiza que se pueda retomar."
+      },
+      {
+        "title": "Conservar trabajo independiente autorizado",
+        "text": "Identifica qué tareas con papel o registro pueden continuar en un espacio ya habilitado, con supervisión y recursos propios. Comprueba que el cambio no traslade el obstáculo a otro lugar y que el trabajo alternativo mantenga el control de calidad. Registra el nuevo volumen posible y comunica a tiempo cualquier retraso."
+      }
+    ],
+    "problem": "Caso simulado. Se necesitan 30 cartillas, de las cuales 18 ya están listas. El puesto original se suspende hasta que la escuela verifique su seguridad. En un aula ya habilitada se pueden comprobar 8 cartillas más durante el turno, usando material de reserva y el mismo control. ¿Qué trabajo se puede ofrecer y qué falta informar?",
+    "steps": [
+      "Mantén suspendido el puesto original y avisa a la persona adulta responsable. No des por habilitada la sala hasta que lo indique la escuela.",
+      "Verifica que la actividad alternativa efectivamente tenga materiales, apoyo y control. Se completan hasta 18 + 8 = 26 cartillas.",
+      "Comunica la capacidad ajustada y la diferencia de cuatro con la meta. Define con responsables cómo reprogramar el faltante sin relajar la verificación."
+    ],
+    "answer": "El equipo puede entregar hasta 26 con el puesto alternativo del caso. Quedan cuatro para reprogramar. El plan mantiene la condición de seguridad y evita que la presión por cumplir traslade el problema.",
+    "research": "Escribe una tarjeta de decisión para una contingencia escolar ficticia. Indica qué palabra inicia la pausa, a quién avisarás y qué trabajo independiente podría continuar en un ambiente autorizado.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame un escenario de taller escolar en que una condición de inicio deja de cumplirse. Pídeme reconocer la pausa, explicar qué control se mantiene y recalcular la cantidad disponible con un espacio ya habilitado. Usa datos simulados y fuentes oficiales. Conserva el trato respetuoso y la privacidad de las personas. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué acción conserva la seguridad y permite avanzar en el caso simulado?",
+      "options": [
+        "Retomar la sala porque solo faltan unas pocas cartillas y el plazo es corto.",
+        "Trasladar las cajas al espacio alternativo sin comprobar el paso de las personas.",
+        "Avisar, pausar el puesto afectado y continuar solo tareas autorizadas en el aula alternativa."
+      ],
+      "correct": 2,
+      "type": "choice",
+      "hint": "Separa la decisión de seguridad de cuánto material exige el encargo.",
+      "explanation": "La pausa se mantiene en el espacio afectado. Las tareas independientes pueden continuar donde ya se confirmó el uso seguro."
+    },
+    "extras": [
+      {
+        "q": "Si están listas 18 cartillas y se comprueban 8 más, ¿cuántas quedan listas en el supuesto? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "26"
+        ],
+        "hint": "Suma lo disponible a lo que puede terminarse en el espacio autorizado.",
+        "explanation": "Dieciocho más ocho da veintiséis cartillas."
+      },
+      {
+        "q": "¿Quién puede confirmar que el lugar suspendido vuelve a cumplir las condiciones del plan escolar?",
+        "options": [
+          "La primera persona que termina de contar sus cartillas.",
+          "La persona adulta responsable, de acuerdo con las reglas de uso del centro.",
+          "Quien necesita que el pedido se entregue sin recalcular nada."
+        ],
+        "correct": 1,
+        "type": "choice",
+        "hint": "Identifica quién tiene autoridad sobre el espacio de trabajo.",
+        "explanation": "Las reglas de la escuela determinan quién puede revisar y autorizar el uso. La prisa no sustituye esa comprobación."
+      }
+    ],
+    "diagram": {
+      "title": "La seguridad orienta qué puede continuar",
+      "items": [
+        {
+          "label": "Puesto original",
+          "detail": "Suspenso hasta revisión responsable."
+        },
+        {
+          "label": "Aula alternativa",
+          "detail": "Ocho cartillas más con el mismo control."
+        },
+        {
+          "label": "Entrega factible",
+          "detail": "26 listas y cuatro por reprogramar."
+        }
+      ]
+    },
+    "iconos": [
+      "🛑",
+      "📦",
+      "📋"
+    ],
+    "fig": "taller11 11",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 27",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=150"
+      },
+      {
+        "name": "MINEDU · Educación para el Trabajo, 5.º de secundaria (p. digital 201)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=201"
+      },
+      {
+        "name": "MINEDU · Seguridad integral escolar (2026)",
+        "url": "https://www.gob.pe/institucion/minedu/noticias/1436246-minedu-y-paises-andinos-fortalecen-la-seguridad-integral-escolar"
+      },
+      {
+        "name": "Sunafil · Asistencia técnica en seguridad laboral (2026)",
+        "url": "https://www.gob.pe/institucion/sunafil/noticias/1443833-sunafil-asistencias-tecnicas-se-centraron-en-condiciones-de-seguridad-en-el-centro-de-trabajo-en-los-primeros-ocho-meses-del-ano"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 12)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "id": "g11ett12",
+    "grade": 11,
+    "subject": "Educación para el Trabajo",
+    "competency": "Gestiona proyectos de emprendimiento económico o social",
+    "unit": "Procesos seguros y ecoeficientes",
+    "title": "Contar los ciclos completos antes de afirmar una ventaja de reuso",
+    "intro": "Un proyecto escolar de Tumbes compara dos protectores para devolver tarjetas de una feria. La opción reutilizable exige más cartón al fabricarse y un recambio pequeño en cada ciclo. Su ventaja depende de cuántas veces complete el mismo servicio con la protección verificada.",
+    "sections": [
+      {
+        "title": "Usar el ciclo conforme como unidad",
+        "text": "Un ciclo se completa cuando la tarjeta queda protegida, se entrega y el equipo recupera el protector en las condiciones previstas. Si la devolución falla, el protector podría requerir otro cuerpo. Cuenta materiales en todo el periodo con supuestos expresos sobre duración y retorno."
+      },
+      {
+        "title": "Calcular cuándo se compensa la inversión de material",
+        "text": "Representa el consumo inicial y el consumo por ciclo de cada diseño. Halla cuándo coinciden y qué alternativa usa menos después de ese punto. La comparación en gramos no garantiza menor impacto ambiental total. Registra también si los materiales se pueden separar y si el proceso mantiene la calidad."
+      }
+    ],
+    "problem": "Caso simulado. Un sistema de uso único necesita 8 g de cartón en cada ciclo. Uno reusable requiere 25 g para el cuerpo y un recambio de 3 g para cada ciclo, incluido el primero. El cuerpo regresa en buen estado en todos los ciclos simulados. ¿En qué ciclo empatan y desde cuál usa menos cartón el reutilizable?",
+    "steps": [
+      "Para 5 ciclos, el uso único ocupa 5 × 8 = 40 g. El cuerpo reusable con sus recambios ocupa 25 + 5 × 3 = 40 g.",
+      "En el ciclo 6, el primero suma 48 g y el segundo 43 g. El ahorro marginal es de 8 − 3 = 5 g por ciclo para cubrir la diferencia inicial de 25 g.",
+      "Verifica que se completaron los retornos y la protección. Si hay que reemplazar el cuerpo antes de tiempo, vuelve a calcular con ese consumo adicional."
+    ],
+    "answer": "Empatan al quinto ciclo. Desde el sexto el reutilizable usa menos cartón bajo los supuestos del caso. La condición decisiva es que se mantenga el cuerpo en servicio.",
+    "research": "Propón una tabla de ocho ciclos de préstamo simulados. Introduce un retorno fallido y agrega el material de reposición. Explica cómo cambia la ventaja en gramos en ese escenario.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame dos sistemas con distinta masa inicial y por ciclo. Pídeme comparar su consumo, hallar el primer ciclo con ventaja y probar el efecto de que una pieza no vuelva. Usa datos simulados y fuentes oficiales. Conserva el trato respetuoso y la privacidad de las personas. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Cuándo se puede usar la comparación de gramos por ciclo propuesta?",
+      "options": [
+        "Cuando el reusable queda fuera de uso y se sigue contando como si protegiera en cada turno.",
+        "Cuando ambos sistemas cumplen la misma protección y se cuentan los recambios necesarios.",
+        "Cuando solo se mide el cuerpo original y se omiten los módulos de cada servicio."
+      ],
+      "correct": 1,
+      "type": "choice",
+      "hint": "Compara el mismo resultado de trabajo para los dos sistemas.",
+      "explanation": "Se necesitan ciclos conformes equivalentes y todos los consumos atribuibles durante esos ciclos."
+    },
+    "extras": [
+      {
+        "q": "¿Cuántos gramos utiliza el reusable tras seis ciclos con un cuerpo de 25 g y recambios de 3 g cada vez? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "43"
+        ],
+        "hint": "Suma el cuerpo inicial y seis recambios.",
+        "explanation": "Veinticinco más dieciocho son cuarenta y tres gramos."
+      },
+      {
+        "q": "¿Qué dato puede cambiar el punto a partir del cual conviene en masa el reusable?",
+        "options": [
+          "Cuántos cuerpos deben reemplazarse si alguno no completa el periodo previsto.",
+          "Cuántos dibujos acompañan el informe aunque el protector funcione igual.",
+          "Cuántas veces se menciona la palabra reuso en la descripción del evento."
+        ],
+        "correct": 0,
+        "type": "choice",
+        "hint": "Busca una variable que cambie cuánto cartón debe incorporarse.",
+        "explanation": "Un cuerpo adicional aumenta el consumo acumulado y puede retrasar el punto de ventaja."
+      }
+    ],
+    "diagram": {
+      "title": "El reuso se mide por ciclos conformes",
+      "items": [
+        {
+          "label": "Cinco ciclos",
+          "detail": "40 g con cualquiera de las opciones."
+        },
+        {
+          "label": "Seis ciclos de uso único",
+          "detail": "48 g."
+        },
+        {
+          "label": "Seis ciclos reusables",
+          "detail": "43 g con el mismo cuerpo."
+        }
+      ]
+    },
+    "iconos": [
+      "♻️",
+      "🧮",
+      "📦"
+    ],
+    "fig": "taller11 12",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 27",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=150"
+      },
+      {
+        "name": "MINEDU · Educación para el Trabajo, 5.º de secundaria (p. digital 201)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=201"
+      },
+      {
+        "name": "PRODUCE · Guía de economía circular textil (p. digital 37)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9663553/7909962-guia-ec-ind-textiles.pdf#page=37"
+      },
+      {
+        "name": "MINAM · Reporte de ecoeficiencia (p. digital 7)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10425834/8460366-reporte-de-ecoeficiencia-al-i-semestre-de-2026-fp-r.pdf?v=1786393516#page=7"
+      },
+      {
+        "name": "PRODUCE · Manual de transición circular (p. digital 30)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10762511/8698722-anexo-r-m-n-00349-2026-produce.pdf?v=1791557804#page=30"
+      }
+    ]
+  },
+  {
+    "id": "g11ett13",
+    "grade": 11,
+    "subject": "Educación para el Trabajo",
+    "competency": "Gestiona proyectos de emprendimiento económico o social",
+    "unit": "Responsabilidad compartida en el taller",
+    "title": "Rotar funciones sin perder el estado de los pedidos",
+    "intro": "Un relevo permite cambiar de función sin perder el trabajo ya realizado. En un puesto escolar de préstamo de mapas, el registro debe mostrar qué materiales salieron, cuáles volvieron y cuáles esperan revisión. Quien recibe el turno contrasta el registro con el recuento y pregunta por las diferencias.",
+    "sections": [
+      {
+        "title": "Preparar una entrega comprobable",
+        "text": "Identifiquen los mapas con códigos de inventario y omitan los nombres de quienes los consultan en la práctica. Cada mapa debe figurar en una sola categoría. Cuenten los disponibles, los que siguen prestados y los que esperan revisión. Su suma debe coincidir con el total al inicio del turno si no hubo altas ni bajas."
+      },
+      {
+        "title": "Dar autonomía a quien recibe",
+        "text": "Quien entrega explica una excepción y demuestra cómo registrarla. Quien recibe repite el procedimiento con un caso nuevo, identifica la siguiente tarea y anota la hora de la próxima revisión. Un recuento correcto por sí solo no comprueba que se pueda continuar la atención."
+      }
+    ],
+    "problem": "Caso simulado. Hay 32 mapas. Al relevar el puesto se cuentan 17 disponibles y 6 en revisión. El registro muestra 8 prestados y un último préstamo pendiente de anotar. ¿Se puede cerrar el relevo y cómo se comprueba el aprendizaje?",
+    "steps": [
+      "La cuenta inicial da 17 + 6 + 8 = 31. Falta explicar un mapa antes de conformar el recuento.",
+      "Coteja el código del comprobante pendiente. Al confirmar que no está contado, se anotan 9 prestados y las tres categorías suman 32.",
+      "Pide a quien recibe registrar una devolución simulada para revisión. Debe bajar los prestados a 8 y aumentar los de revisión a 7, sin alterar los 17 disponibles."
+    ],
+    "answer": "El relevo puede cerrarse al confirmar el comprobante y registrar los 32 mapas. La devolución de prueba permite observar el manejo de dos cambios simultáneos.",
+    "research": "Prepara cuatro tarjetas de estado para un préstamo ficticio. Intercambia roles con un compañero y ensaya una devolución que ya figura en el registro. Expliquen cómo evitaron contarla dos veces.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Preséntame un relevo de inventario con una discrepancia. Deja que solicite un comprobante y que explique qué verificaría al cambiar de rol. Usa datos simulados y fuentes oficiales. Conserva el trato respetuoso y la privacidad de las personas. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué evidencia permite saber si el segundo equipo puede llevar el puesto sin ayuda?",
+      "options": [
+        "Copia el saldo que escribió el equipo anterior.",
+        "Registra un movimiento nuevo y consigue que coincidan todas las categorías.",
+        "Repite de memoria el nombre de cada columna del registro."
+      ],
+      "correct": 1,
+      "type": "choice",
+      "hint": "Observa si puede aplicar el criterio ante un cambio.",
+      "explanation": "Resolver una operación nueva permite comprobar si comprende cómo se modifican los saldos y si sabe verificarlos."
+    },
+    "extras": [
+      {
+        "q": "Un turno recibe 41 mapas sin altas ni bajas, con 19 disponibles y 7 en revisión. ¿Cuántos siguen prestados si todos están clasificados una sola vez? Escribe el número.",
+        "type": "number",
+        "answers": [
+          "15"
+        ],
+        "hint": "Descuenta las dos categorías conocidas.",
+        "explanation": "Los 26 mapas que permanecen en el puesto dejan 41 − 26 = 15 prestados."
+      },
+      {
+        "q": "En el ensayo, un mapa pasa de revisión a disponible. ¿Qué cambio conserva el inventario?",
+        "options": [
+          "Registrar el mapa como alta nueva y descontar un préstamo.",
+          "Aumentar disponibles y dejar el mapa en revisión hasta el cierre.",
+          "Reducir revisión en uno y aumentar disponibles en uno."
+        ],
+        "correct": 2,
+        "type": "choice",
+        "hint": "El mapa ya formaba parte del total.",
+        "explanation": "Mover una unidad entre dos categorías conserva el total y evita duplicar el ejemplar."
+      }
+    ],
+    "diagram": {
+      "title": "Un préstamo pendiente explica la diferencia",
+      "items": [
+        {
+          "label": "Antes",
+          "detail": "31 mapas registrados de 32."
+        },
+        {
+          "label": "Comprobante",
+          "detail": "Un préstamo por anotar."
+        },
+        {
+          "label": "Después",
+          "detail": "17 + 6 + 9 = 32 mapas."
+        }
+      ]
+    },
+    "iconos": [
+      "📋",
+      "🔄",
+      "✅"
+    ],
+    "fig": "taller11 13",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 27",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=150"
+      },
+      {
+        "name": "MINEDU · Educación para el Trabajo, 5.º de secundaria (p. digital 201)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=201"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 12)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=12"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 13)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "id": "g11ett14",
+    "grade": 11,
+    "subject": "Educación para el Trabajo",
+    "competency": "Gestiona proyectos de emprendimiento económico o social",
+    "unit": "Responsabilidad compartida en el taller",
+    "title": "Medir el efecto de una indicación entre dos ensayos",
+    "intro": "En la feria de proyectos se prepara una mesa de orientación. Decir que la explicación debe mejorar deja al equipo sin una acción concreta. Una devolución útil describe qué se observó, recuerda el criterio y propone un cambio que pueda probarse en el siguiente ensayo.",
+    "sections": [
+      {
+        "title": "Acordar qué se observará",
+        "text": "En cada orientación se espera que la persona encuentre el siguiente puesto sin otras pistas. Registra el logro una vez por participante. Explica en privado en qué paso se interrumpió el recorrido y acuerda ensayar una indicación más precisa, por ejemplo mencionar el color y el número del puesto."
+      },
+      {
+        "title": "Contrastar ensayos de tamaño diferente",
+        "text": "Calcula la proporción de personas que completan la tarea en cada ensayo. Para expresar la distancia entre porcentajes usa puntos porcentuales. Mantén el mismo destino y la misma regla de ayuda. Si cambiaron las características del grupo o hubo aprendizaje previo, explica los límites de la comparación."
+      }
+    ],
+    "problem": "Caso simulado. En el primer ensayo, 9 de 15 visitantes llegan sin ayuda. Tras ajustar la indicación, lo consiguen 16 de 20 visitantes nuevos, con la misma ruta y consigna. La meta es 75 %. ¿Qué avance se observó y qué decisión tomarías?",
+    "steps": [
+      "Divide los aciertos entre quienes participaron en cada ronda. Se obtiene 9/15 = 60 % y 16/20 = 80 %.",
+      "La diferencia es 80 − 60 = 20 puntos porcentuales. El segundo ensayo supera la meta por 5 puntos.",
+      "Revisa en qué tramo se perdieron las cuatro personas del segundo grupo. Repite con otra muestra comparable antes de atribuir toda la mejora al cambio."
+    ],
+    "answer": "El avance observado es de 20 puntos porcentuales. Se puede conservar la indicación en una nueva prueba y seguir observando dónde hace falta ayuda.",
+    "research": "Escribe una retroalimentación de dos oraciones para una demora ficticia. Define qué se cambiará, qué mantendrás constante y cómo compararás el trabajo de dos turnos de tamaño distinto.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame dos ensayos de orientación de distinta duración. Pídeme decidir si son comparables y convertir una crítica imprecisa en un ajuste observable. Usa datos simulados y fuentes oficiales. Conserva el trato respetuoso y la privacidad de las personas. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué comentario ayuda a ensayar un cambio concreto?",
+      "options": [
+        "Al indicar la salida faltó el piso. Inclúyelo y registra quién llega sin pedir otra pista.",
+        "El segundo grupo tuvo más aciertos, por eso ya podemos omitir las observaciones.",
+        "La atención podría ser mejor, procura que todos salgan conformes."
+      ],
+      "correct": 0,
+      "type": "choice",
+      "hint": "Busca una acción que se pueda repetir y medir.",
+      "explanation": "Nombrar el punto omitido y observar si se necesita otra pista conecta la indicación con el logro de la tarea."
+    },
+    "extras": [
+      {
+        "q": "De 12 respuestas correctas en 20 intentos se pasa a 18 en 24. ¿En cuántos puntos porcentuales crece la proporción de aciertos?",
+        "type": "number",
+        "answers": [
+          "15"
+        ],
+        "hint": "Convierte cada fracción a porcentaje antes de restar.",
+        "explanation": "Los porcentajes son 60 % y 75 %. La diferencia es de 15 puntos porcentuales."
+      },
+      {
+        "q": "¿Qué cambio dificulta evaluar el efecto de una nueva indicación?",
+        "options": [
+          "Acortar también la ruta en el segundo intento.",
+          "Usar la misma definición de llegada sin ayuda en ambas rondas.",
+          "Comparar porcentajes cuando los tamaños del grupo difieren."
+        ],
+        "correct": 0,
+        "type": "choice",
+        "hint": "Busca otra causa que pueda facilitar la tarea.",
+        "explanation": "Una ruta más corta modifica la dificultad y puede explicar parte de la diferencia observada."
+      }
+    ],
+    "diagram": {
+      "title": "Comparar resultados con una meta común",
+      "items": [
+        {
+          "label": "Primer ensayo",
+          "detail": "9 de 15 llegan sin ayuda."
+        },
+        {
+          "label": "Meta",
+          "detail": "75 % de llegadas sin ayuda."
+        },
+        {
+          "label": "Segundo ensayo",
+          "detail": "16 de 20 completan el recorrido."
+        }
+      ]
+    },
+    "iconos": [
+      "🔎",
+      "📋",
+      "📈"
+    ],
+    "fig": "taller11 14",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 27",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=150"
+      },
+      {
+        "name": "MINEDU · Educación para el Trabajo, 5.º de secundaria (p. digital 201)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=201"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 12)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=12"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 13)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "id": "g11ett15",
+    "grade": 11,
+    "subject": "Educación para el Trabajo",
+    "competency": "Gestiona proyectos de emprendimiento económico o social",
+    "unit": "Responsabilidad compartida en el taller",
+    "title": "Acordar el uso de un recurso cuando cambia un plazo",
+    "intro": "Un desacuerdo por usar la única impresora de una muestra puede esconder dos necesidades distintas. El equipo de señalización necesita sus carteles antes de abrir. El equipo de invitaciones necesita llevar las suyas a la siguiente aula. Un acuerdo debe reconocer ambos plazos y el tiempo de cambiar la configuración.",
+    "sections": [
+      {
+        "title": "Distinguir exigencias y preferencias",
+        "text": "Escucha el motivo de cada solicitud y anota la hora límite real. Averigua si el trabajo se puede dividir sin afectar la legibilidad ni consumir material adicional. Acuerden dar prioridad a una restricción comprobable y explicar por qué se conserva el turno de la otra tarea."
+      },
+      {
+        "title": "Calcular y comunicar los efectos",
+        "text": "Dibuja una línea de tiempo para cada orden posible. Suma la duración del primer encargo, la preparación del siguiente y el segundo encargo. Compara cada hora de cierre con su límite. Si ambos órdenes fallan, vuelve a negociar alcance o plazo con las personas afectadas."
+      }
+    ],
+    "problem": "Caso simulado. A las 9:00 empieza el turno. Un aviso debe quedar listo a las 9:12 y tarda 10 minutos. Un lote de invitaciones necesita 14 minutos y se entrega a las 9:30. Cambiar de tarea demora 3 minutos. ¿Cómo se resuelve el conflicto si ambos equipos solicitan el primer turno?",
+    "steps": [
+      "Con el aviso primero, se acaba a las 9:10. Tras el cambio, las invitaciones van de las 9:13 a las 9:27.",
+      "Con las invitaciones primero se termina a las 9:14, se cambia hasta las 9:17 y el aviso queda listo a las 9:27, quince minutos tarde.",
+      "Comparte los dos cálculos. Registra los horarios acordados, el responsable de confirmar la salida del aviso y el momento de alertar ante un retraso."
+    ],
+    "answer": "Imprimir el aviso primero permite cumplir ambas entregas. Quedan dos minutos de margen para el aviso y tres para el lote si se mantiene la secuencia calculada.",
+    "research": "Inventa un retraso de cuatro minutos al iniciar el turno. Recalcula ambos plazos y escribe una propuesta de diálogo que incluya una alternativa verificable y respete la decisión del usuario.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Actúa como mediador de dos grupos que comparten un recurso. Presenta sus plazos y permite que yo proponga un criterio basado en el tiempo de entrega y en los efectos del atraso. Usa datos simulados y fuentes oficiales. Conserva el trato respetuoso y la privacidad de las personas. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué pregunta ayuda a pasar de reclamar el primer turno a comparar necesidades?",
+      "options": [
+        "¿A qué hora debe estar disponible cada producto y qué pasa si se retrasa?",
+        "¿Cuántos integrantes tiene el grupo que quiere abrir el turno?",
+        "¿Qué equipo hizo primero su reclamo esta semana?"
+      ],
+      "correct": 0,
+      "type": "choice",
+      "hint": "Busca el criterio que afecta la entrega comprometida.",
+      "explanation": "Los plazos y sus consecuencias permiten comparar soluciones sin premiar la insistencia ni el tamaño de un grupo."
+    },
+    "extras": [
+      {
+        "q": "Una tanda tarda 8 minutos, cambiar de tarea requiere 4 y la otra tanda dura 13. Si hay 30 minutos en total, ¿cuántos minutos de margen quedan al final?",
+        "type": "number",
+        "answers": [
+          "5"
+        ],
+        "hint": "Incluye el intervalo de cambio.",
+        "explanation": "Las dos tandas y el cambio ocupan 8 + 4 + 13 = 25 minutos. Quedan 5 de los 30 disponibles."
+      },
+      {
+        "q": "Una demora vuelve inviables las dos secuencias. ¿Qué acuerdo cuida a los dos equipos?",
+        "options": [
+          "Anunciar el horario original aunque ya se comprobó que no se cumplirá.",
+          "Consultar si se acepta entregar una parte primero y fijar la nueva hora del resto.",
+          "Reducir sin avisar el tamaño del texto hasta que todo quepa en una hoja."
+        ],
+        "correct": 1,
+        "type": "choice",
+        "hint": "Distingue negociar un cambio de decidirlo unilateralmente.",
+        "explanation": "Un acuerdo válido actualiza el compromiso con quienes reciben el servicio y mantiene las condiciones de lectura."
+      }
+    ],
+    "diagram": {
+      "title": "Una secuencia que respeta dos entregas",
+      "items": [
+        {
+          "label": "Aviso",
+          "detail": "De 9:00 a 9:10."
+        },
+        {
+          "label": "Preparación",
+          "detail": "De 9:10 a 9:13."
+        },
+        {
+          "label": "Invitaciones",
+          "detail": "De 9:13 a 9:27."
+        }
+      ]
+    },
+    "iconos": [
+      "⏱️",
+      "🤝",
+      "📅"
+    ],
+    "fig": "taller11 15",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 27",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=150"
+      },
+      {
+        "name": "MINEDU · Educación para el Trabajo, 5.º de secundaria (p. digital 201)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=201"
+      },
+      {
+        "name": "MIMP · Cómo afrontar conflictos en la comunidad (p. digital 10)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8681438/7184183-manejo-de-conflictos.pdf?v=1762398298#page=10"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 12)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "id": "g11ett16",
+    "grade": 11,
+    "subject": "Educación para el Trabajo",
+    "competency": "Gestiona proyectos de emprendimiento económico o social",
+    "unit": "Responsabilidad compartida en el taller",
+    "title": "Decidir si el servicio puede continuar al cambiar de turno",
+    "intro": "Un módulo de orientación necesita un criterio para abrir, otro para evaluar la atención y otro para detectar si el equipo puede sostener la tarea al rotar. Un promedio de satisfacción alto puede ocultar que una condición indispensable sigue pendiente.",
+    "sections": [
+      {
+        "title": "Establecer condiciones de apertura",
+        "text": "Acuerda con el personal responsable del colegio qué debe estar verificado antes de iniciar. Si una condición de seguridad falla, detén la apertura y comunícalo al adulto encargado. Reanuda solo cuando autorice la corrección. Registra la decisión sin incluir datos personales."
+      },
+      {
+        "title": "Observar el servicio y el relevo",
+        "text": "Una vez autorizado el módulo, mide cuántas consultas se resuelven durante el turno y cuántos relevos incluyen la demostración acordada. Define metas separadas para detectar si hace falta ajustar la atención o la formación de quienes asumen el puesto."
+      }
+    ],
+    "problem": "Caso simulado. El responsable escolar informa que el paso de acceso está obstruido. En el turno anterior se resolvieron 27 de 30 consultas y se completaron 3 de 4 relevos demostrados. Las metas son 85 % de consultas resueltas y todos los relevos demostrados. ¿Qué corresponde hacer antes de abrir y qué se debe mejorar?",
+    "steps": [
+      "Aplaza la apertura. Solicita intervención del personal responsable y espera su confirmación de que el acceso está libre y autorizado.",
+      "Se resolvió el 90 % de consultas, cinco puntos sobre la meta. Los relevos completos llegan al 75 %, por debajo del 100 % acordado.",
+      "Programa una demostración acompañada antes del próximo cambio de rol. Asigna quién observará el procedimiento y verificará el cierre."
+    ],
+    "answer": "La apertura requiere la autorización de seguridad. El servicio superó su meta de atención, pero aún falta demostrar un relevo de cada cuatro en el periodo observado.",
+    "research": "Diseña un tablero para una mesa de informes ficticia con una condición previa y dos metas de desempeño. Simula cuatro turnos y escribe qué decisión cambia ante un incumplimiento.",
+    "prompt": "Soy estudiante de 5.º de secundaria del Perú. Dame un reporte anónimo con un requisito previo pendiente y dos indicadores de servicio. Pídeme justificar el orden de decisiones y proponer una comprobación para el siguiente turno. Usa datos simulados y fuentes oficiales. Conserva el trato respetuoso y la privacidad de las personas. Espera mi propuesta antes de dar una solución.",
+    "quiz": {
+      "q": "¿Qué condición debe resolverse antes de abrir el módulo del caso?",
+      "options": [
+        "Que se haya elegido el equipo con más consultas resueltas.",
+        "Que la satisfacción media supere el resultado de la semana anterior.",
+        "Que el personal responsable verifique el acceso seguro y autorice su uso."
+      ],
+      "correct": 2,
+      "type": "choice",
+      "hint": "Identifica qué condición impide iniciar la atención.",
+      "explanation": "La autorización de uso del espacio es previa. Un buen indicador de rendimiento no la reemplaza."
+    },
+    "extras": [
+      {
+        "q": "Si se resolvieron 34 de 40 solicitudes ficticias, ¿qué porcentaje se atendió con éxito? Escribe el número sin el signo de porcentaje.",
+        "type": "number",
+        "answers": [
+          "85"
+        ],
+        "hint": "Divide los casos resueltos entre el total y multiplica por cien.",
+        "explanation": "La fracción 34/40 equivale a 0,85 y representa el 85 % de solicitudes."
+      },
+      {
+        "q": "Todos los turnos alcanzan la meta de atención, pero faltan dos demostraciones de relevo. ¿En qué conviene intervenir?",
+        "options": [
+          "En calcular un promedio entre consultas y demostraciones para cerrar el informe.",
+          "En aumentar únicamente el número de consultas que acepta cada persona.",
+          "En acompañar y observar la transferencia de funciones con una pauta común."
+        ],
+        "correct": 2,
+        "type": "choice",
+        "hint": "Ubica el indicador que sigue por debajo de su meta.",
+        "explanation": "El seguimiento de la transferencia atiende la brecha registrada y permite observar los dos relevos pendientes."
+      }
+    ],
+    "diagram": {
+      "title": "Tres controles para sostener la atención",
+      "items": [
+        {
+          "label": "Habilitación",
+          "detail": "Esperar la autorización escolar."
+        },
+        {
+          "label": "Servicio",
+          "detail": "27 de 30 consultas resueltas."
+        },
+        {
+          "label": "Relevo",
+          "detail": "3 de 4 cambios demostrados."
+        }
+      ]
+    },
+    "iconos": [
+      "✅",
+      "📋",
+      "🤝"
+    ],
+    "fig": "taller11 16",
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 27",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=150"
+      },
+      {
+        "name": "MINEDU · Educación para el Trabajo, 5.º de secundaria (p. digital 201)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=201"
+      },
+      {
+        "name": "MINEDU · Crea y Emprende 2026, cartilla orientadora (p. digital 13)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10028060/64639-orientaciones-2026.pdf#page=13"
+      },
+      {
+        "name": "MINEDU · Seguridad integral escolar (2026)",
+        "url": "https://www.gob.pe/institucion/minedu/noticias/1436246-minedu-y-paises-andinos-fortalecen-la-seguridad-integral-escolar"
+      }
+    ]
+  }
+]

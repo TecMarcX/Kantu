@@ -1,0 +1,1316 @@
+[
+  {
+    "id": "g11efs01",
+    "grade": 11,
+    "subject": "Educación Física",
+    "competency": "Asume una vida saludable",
+    "unit": "Planificar el bienestar y revisar avances",
+    "title": "Leer una guía según la edad y el contexto",
+    "intro": "La guía del Minsa de 2025 señala para niñas, niños y adolescentes al menos 60 minutos diarios de actividad física que pueden distribuirse durante el día. Es una referencia poblacional que debe adaptarse a las características y apoyos de cada estudiante.",
+    "sections": [
+      {
+        "title": "Ubicar el grupo antes de aplicar la cifra",
+        "text": "Identifica la sección por edad y revisa qué tipo de actividad considera. Una recomendación de duración y otra de intensidad responden a preguntas distintas. El registro de minutos, por sí solo, no permite evaluar todas las condiciones."
+      },
+      {
+        "title": "Proponer opciones posibles",
+        "text": "Con el docente, analiza qué actividades agradables y seguras podrían integrarse a los horarios habituales. Considera accesibilidad, descansos y orientaciones personales de salud. Un día distinto al previsto sirve para revisar el contexto sin imponer una compensación."
+      }
+    ],
+    "problem": "Una agenda ficticia suma 15 minutos de juego, 20 de una práctica adaptada y 25 de otra actividad. ¿Qué puede afirmarse del tiempo registrado?",
+    "steps": [
+      "Verifica que los tres intervalos correspondan a actividad y que no se superpongan.",
+      "Suma 15 + 20 + 25 = 60 minutos y contrasta esa duración con la referencia para el grupo de edad."
+    ],
+    "answer": "Los tramos alcanzan la duración indicada en el ejemplo. Para juzgar la adecuación se necesita conocer también tipo, intensidad y situación individual.",
+    "research": "Diseña una agenda simulada con dos opciones de actividad adaptada para un mismo día. Señala qué condiciones debe revisar el docente antes de llevarlas a la práctica.",
+    "prompt": "Muéstrame una agenda inventada y pídeme separar los tiempos que se solapan antes de comparar la duración con una guía. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Por qué identificar la edad a la que se dirige una recomendación?",
+      "options": [
+        "Porque una misma cifra obliga por igual a todas las personas.",
+        "Porque las orientaciones dependen del momento de la vida.",
+        "Porque conocer la edad sustituye toda evaluación individual."
+      ],
+      "correct": 1,
+      "hint": "Revisa cómo organiza la guía sus apartados.",
+      "explanation": "El documento distingue grupos de edad y propone actividades acordes con sus características."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Dos registros de actividad de 35 y 30 minutos comparten 10 minutos del mismo intervalo. ¿Cuántos minutos distintos abarcan?",
+        "answers": [
+          "55"
+        ],
+        "explanation": "35 + 30 − 10 = 55 minutos sin duplicar el tiempo común.",
+        "hint": "Descuenta una vez el intervalo repetido."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué dato falta si una agenda solo muestra minutos?",
+        "options": [
+          "La suma de minutos, que siempre debe ocultarse.",
+          "El tipo de actividad y las condiciones en que se realiza.",
+          "El orden de mérito de los compañeros."
+        ],
+        "correct": 1,
+        "hint": "Distingue cuánto tiempo de qué actividad.",
+        "explanation": "La duración registrada no indica la intensidad, la accesibilidad ni el modo de participación."
+      }
+    ],
+    "diagram": {
+      "title": "Leer una guía según la edad y el contexto",
+      "items": [
+        {
+          "label": "Guía",
+          "detail": "Identificar grupo de edad"
+        },
+        {
+          "label": "Registro",
+          "detail": "Evitar contar dos veces"
+        },
+        {
+          "label": "Decisión",
+          "detail": "Adaptar con orientación"
+        }
+      ]
+    },
+    "iconos": [
+      "📚",
+      "🗓️",
+      "🚶"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 3",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=55"
+      },
+      {
+        "name": "MINEDU · Educación Física, 5.º de secundaria (p. digital 72)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=72"
+      },
+      {
+        "name": "Ministerio de Salud · Guía de actividad física según curso de vida · 2025 (p. digital 14)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/7797279/6582293-resolucion-ministerial-n-181-2025-minsa.pdf#page=14"
+      },
+      {
+        "name": "Ministerio de Salud · Guía de actividad física según curso de vida · 2025 (p. digital 23)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/7797279/6582293-resolucion-ministerial-n-181-2025-minsa.pdf#page=23"
+      }
+    ]
+  },
+  {
+    "id": "g11efs02",
+    "grade": 11,
+    "subject": "Educación Física",
+    "competency": "Asume una vida saludable",
+    "unit": "Planificar el bienestar y revisar avances",
+    "title": "Distinguir una meta de un indicador",
+    "intro": "Una meta expresa un cambio deseado. El indicador muestra con qué observación se revisará el avance. Para sostener la actividad, considera tanto la participación como la experiencia de bienestar.",
+    "sections": [
+      {
+        "title": "Una meta que se pueda revisar",
+        "text": "En un plan ficticio, organizar dos oportunidades semanales de recreación accesible es una meta de organización. Para verificarla registra cuántas se ofrecieron, cuántas pudieron realizarse y qué barrera apareció."
+      },
+      {
+        "title": "Incluir la experiencia",
+        "text": "Añade una consulta voluntaria y privada sobre disfrute o comodidad. Si aumenta la participación, pero se informa incomodidad, revisa el entorno y la tarea con el docente. Una cifra favorable no sustituye el cuidado."
+      }
+    ],
+    "problem": "Durante cuatro semanas se programan dos oportunidades semanales y se realizan seis en total. ¿Qué proporción del plan se llevó a cabo?",
+    "steps": [
+      "Calcula la meta del periodo multiplicando dos por cuatro.",
+      "Divide seis oportunidades realizadas entre ocho previstas y convierte el resultado a porcentaje."
+    ],
+    "answer": "Se realizó el 75 % de las oportunidades. Investiga qué impidió las otras dos antes de revisar el plan.",
+    "research": "Crea un tablero ficticio con un indicador de participación y otro de experiencia. Escribe una decisión para el caso de que las dos señales evolucionen en sentidos distintos.",
+    "prompt": "Dame una meta de recreación muy general y pídeme proponer dos indicadores diferentes, uno de ellos sobre bienestar. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Cuál es un indicador observable de continuidad de una actividad escolar?",
+      "options": [
+        "Deseamos que la recreación sea agradable.",
+        "La convivencia importa mucho.",
+        "Sesiones realizadas respecto de las previstas."
+      ],
+      "correct": 2,
+      "hint": "Busca una relación que pueda registrarse.",
+      "explanation": "El cociente entre sesiones realizadas y programadas permite valorar la ejecución del plan."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "De quince oportunidades programadas se realizaron doce. ¿Qué porcentaje del plan se cumplió?",
+        "answers": [
+          "80"
+        ],
+        "explanation": "La proporción es 12/15 = 0,8, equivalente al 80 %.",
+        "hint": "Divide doce entre quince y expresa el resultado sobre cien."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué medida complementa la asistencia con una perspectiva de bienestar?",
+        "options": [
+          "Una lista pública de características corporales.",
+          "El número de carteles pegados en el patio.",
+          "Una consulta voluntaria sobre comodidad y disfrute."
+        ],
+        "correct": 2,
+        "hint": "Piensa en cómo se vive la actividad.",
+        "explanation": "La consulta voluntaria aporta información sobre la experiencia sin exigir revelar datos personales."
+      }
+    ],
+    "diagram": {
+      "title": "Distinguir una meta de un indicador",
+      "items": [
+        {
+          "label": "Meta",
+          "detail": "Cambio esperado"
+        },
+        {
+          "label": "Indicador",
+          "detail": "Cómo registrarlo"
+        },
+        {
+          "label": "Decisión",
+          "detail": "Revisar una barrera"
+        }
+      ]
+    },
+    "iconos": [
+      "🎯",
+      "📋",
+      "📅"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 3",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=55"
+      },
+      {
+        "name": "MINEDU · Educación Física, 5.º de secundaria (p. digital 72)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=72"
+      },
+      {
+        "name": "Ministerio de Salud · Guía de actividad física según curso de vida · 2025 (p. digital 23)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/7797279/6582293-resolucion-ministerial-n-181-2025-minsa.pdf#page=23"
+      },
+      {
+        "name": "Ministerio de Salud · Dirección de Salud Mental · Hablemos sobre salud mental · Rotafolio 1 de 2 (2025) (p. digital 8)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9099161/7469911-rotafolio-sobre-salud-mental-y-autocuidado-parte-1.pdf?v=1764797186#page=8"
+      }
+    ]
+  },
+  {
+    "id": "g11efs03",
+    "grade": 11,
+    "subject": "Educación Física",
+    "competency": "Asume una vida saludable",
+    "unit": "Planificar el bienestar y revisar avances",
+    "title": "Interpretar una prueba de aptitud sin etiquetar",
+    "intro": "Una prueba de aptitud describe una respuesta a una tarea en condiciones definidas. La interpretación responsable considera la consigna, el ambiente, los apoyos y la experiencia previa. El resultado aislado no constituye un diagnóstico.",
+    "sections": [
+      {
+        "title": "Comparar el mismo procedimiento",
+        "text": "Trabaja con datos simulados de una prueba supervisada. Verifica si se usó la misma duración y la misma definición de una acción completa. Si un ajuste mejora el acceso, se conserva y se documenta su efecto sobre la comparación."
+      },
+      {
+        "title": "Tomar una decisión educativa",
+        "text": "En lugar de clasificar personas, identifica una habilidad que pueda trabajarse con orientación. El docente interpreta el proceso, y las dudas sobre salud corresponden al personal competente. No repitas una prueba para sobreponerte al dolor o al agotamiento."
+      }
+    ],
+    "problem": "En dos registros ficticios se completaron 12 acciones en dos minutos y 15 en tres. ¿La mayor cantidad total permite afirmar que subió el ritmo?",
+    "steps": [
+      "Divide 12 entre 2 y 15 entre 3 para describir el promedio de acciones por minuto.",
+      "Compara seis y cinco por minuto. Además, la duración de la prueba cambió y pudo influir."
+    ],
+    "answer": "El segundo registro tiene más acciones totales y un ritmo medio menor. No basta para determinar que cambió la aptitud de la persona.",
+    "research": "Compara dos tablas hipotéticas de desempeño. Señala un cambio de procedimiento que limite la interpretación y propón una pregunta para el docente.",
+    "prompt": "Dame resultados inventados con tiempos distintos y pídeme explicar por qué no deben convertirse en un diagnóstico. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué información es necesaria para interpretar un conteo de acciones completas?",
+      "options": [
+        "El tiempo de observación y la regla de conteo.",
+        "El apodo de cada participante.",
+        "El prestigio del grupo que realizó la prueba."
+      ],
+      "correct": 0,
+      "hint": "Busca las condiciones del procedimiento.",
+      "explanation": "La duración y la definición de una acción completa determinan qué representa el total."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un registro ficticio cuenta 28 acciones en cuatro minutos. ¿Cuál es el promedio por minuto?",
+        "answers": [
+          "7"
+        ],
+        "explanation": "Veintiocho entre cuatro equivale a siete acciones por minuto.",
+        "hint": "Divide el total entre la duración."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué uso protege mejor la privacidad del resultado de una prueba?",
+        "options": [
+          "Revisarlo en privado con el docente y acordar apoyos pertinentes.",
+          "Compartirlo con nombres en una red social.",
+          "Usarlo para decidir qué cuerpos encajan en el grupo."
+        ],
+        "correct": 0,
+        "hint": "Distingue orientación educativa de exposición pública.",
+        "explanation": "Una revisión privada permite adaptar la tarea sin exponer ni etiquetar a la persona."
+      }
+    ],
+    "diagram": {
+      "title": "Interpretar una prueba de aptitud sin etiquetar",
+      "items": [
+        {
+          "label": "Prueba",
+          "detail": "Tarea y duración"
+        },
+        {
+          "label": "Comparación",
+          "detail": "Mismo procedimiento"
+        },
+        {
+          "label": "Uso",
+          "detail": "Orientación privada"
+        }
+      ]
+    },
+    "iconos": [
+      "📊",
+      "📝",
+      "🤝"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 3",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=55"
+      },
+      {
+        "name": "MINEDU · Educación Física, 5.º de secundaria (p. digital 72)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=72"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · La educación física en el Centro de Educación Básica Especial (CEBE) de orientaciones (p. digital 32)",
+        "url": "https://www.minedu.gob.pe/educacionbasicaespecial/pdf/la-educacion-fisica.pdf#page=32"
+      },
+      {
+        "name": "Ministerio de Salud · Guía de actividad física según curso de vida · 2025 (p. digital 24)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/7797279/6582293-resolucion-ministerial-n-181-2025-minsa.pdf#page=24"
+      }
+    ]
+  },
+  {
+    "id": "g11efs04",
+    "grade": 11,
+    "subject": "Educación Física",
+    "competency": "Asume una vida saludable",
+    "unit": "Planificar el bienestar y revisar avances",
+    "title": "Revisar una semana de descanso y recreación",
+    "intro": "El bienestar integra actividad física, descanso, vínculos y experiencias recreativas. Una planificación que solo ordena tareas puede dejar fuera ocasiones de recuperación y convivencia.",
+    "sections": [
+      {
+        "title": "Reconocer el contexto",
+        "text": "En una agenda simulada identifica qué actividades son fijas, cuáles admiten cambios y qué oportunidades de descanso se conservan. Evita convertir el sueño en tiempo disponible para añadir obligaciones."
+      },
+      {
+        "title": "Acordar una revisión",
+        "text": "Incluye una conversación voluntaria con una persona adulta de confianza cuando la carga se vuelve difícil de manejar. Registrar el disfrute y el cansancio de manera privada puede orientar cambios, sin convertir el registro en una evaluación clínica."
+      }
+    ],
+    "problem": "En una semana ficticia se superponen el ensayo escolar y el único momento de recreación con amistades. ¿Cómo buscar un ajuste sin reducir el descanso nocturno?",
+    "steps": [
+      "Distingue las obligaciones que pueden moverse y conserva el tiempo de descanso.",
+      "Consulta una franja alternativa para el encuentro o un ajuste acordado de la actividad escolar."
+    ],
+    "answer": "El plan debe proteger el descanso y recuperar una oportunidad recreativa viable. Revísalo después con quienes participan.",
+    "research": "Dibuja dos versiones de una semana imaginaria. Explica qué espacio protege cada una para descanso, movimiento agradable y conversación.",
+    "prompt": "Plantea una agenda ficticia que se sobrecarga y pregúntame qué acuerdo ayudaría a equilibrarla sin recortar el descanso. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué señal invita a revisar un plan aunque todas las sesiones se hayan cumplido?",
+      "options": [
+        "Malestar persistente o cansancio que dificulta las actividades habituales.",
+        "Que las tarjetas de la agenda cambien de color.",
+        "Que existan varias opciones de recreación voluntaria."
+      ],
+      "correct": 0,
+      "hint": "Considera la experiencia de bienestar, además de los registros.",
+      "explanation": "El malestar merece atención y conversación con un adulto responsable, aun cuando se cumpla la programación."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En una agenda simulada hay 50 minutos libres. Una tarea reprogramada ocupa 20 y un traslado ocupa 12 sin solaparse. ¿Cuántos minutos quedan sin asignar?",
+        "answers": [
+          "18"
+        ],
+        "explanation": "50 − 20 − 12 = 18 minutos todavía sin asignar.",
+        "hint": "Descuenta ambos intervalos de la franja libre."
+      },
+      {
+        "type": "choice",
+        "q": "¿Cuál es un ejemplo de ajuste que protege el descanso?",
+        "options": [
+          "Negociar un horario alternativo para una reunión que termina muy tarde.",
+          "Sustituir cada momento libre por otra obligación.",
+          "Reducir el sueño para completar más tareas."
+        ],
+        "correct": 0,
+        "hint": "Busca qué puede reorganizarse sin quitar tiempo de recuperación.",
+        "explanation": "Modificar el horario de la reunión permite preservar el descanso y la participación."
+      }
+    ],
+    "diagram": {
+      "title": "Revisar una semana de descanso y recreación",
+      "items": [
+        {
+          "label": "Agenda",
+          "detail": "Compromisos reales"
+        },
+        {
+          "label": "Bienestar",
+          "detail": "Descanso y vínculos"
+        },
+        {
+          "label": "Revisión",
+          "detail": "Ajustes acordados"
+        }
+      ]
+    },
+    "iconos": [
+      "🌙",
+      "🗓️",
+      "💬"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 3",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=55"
+      },
+      {
+        "name": "MINEDU · Educación Física, 5.º de secundaria (p. digital 72)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=72"
+      },
+      {
+        "name": "Ministerio de Salud · Dirección de Salud Mental · Hablemos sobre salud mental · Rotafolio 1 de 2 (2025) (p. digital 8)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9099161/7469911-rotafolio-sobre-salud-mental-y-autocuidado-parte-1.pdf?v=1764797186#page=8"
+      },
+      {
+        "name": "MINEDU · Activa los 10 minutos · Cartilla de aula (p. digital 6)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10333435/8398619-cartilla%282%29.pdf?v=1784911730#page=6"
+      }
+    ]
+  },
+  {
+    "id": "g11efs05",
+    "grade": 11,
+    "subject": "Educación Física",
+    "competency": "Asume una vida saludable",
+    "unit": "Alimentación, actividad y cuidado del ambiente",
+    "title": "Leer kilocalorías y distinguir porciones",
+    "intro": "La energía de los alimentos puede expresarse en kilocalorías, abreviadas kcal. Para interpretar dos rótulos averigua primero si la información corresponde a cien gramos, a una porción o a todo el envase.",
+    "sections": [
+      {
+        "title": "Igualar las referencias",
+        "text": "Imagina una etiqueta con 240 kcal por cada 100 g. Si el envase tiene 50 g del mismo producto, contiene la mitad de la energía indicada. La comparación entre cantidades solo funciona si respetas las unidades."
+      },
+      {
+        "title": "Interpretar el resultado",
+        "text": "Las necesidades de energía dependen de factores como la edad y la actividad. Un valor del envase no indica cuánto necesita comer una persona ni la calidad de toda su alimentación. Las decisiones individuales corresponden a una orientación profesional."
+      }
+    ],
+    "problem": "En dos rótulos ficticios, A indica 200 kcal por 100 g y B declara 90 kcal por 50 g. ¿Cómo expresar los dos datos por 100 g?",
+    "steps": [
+      "Conserva el dato de A porque ya emplea la masa elegida.",
+      "Multiplica por dos las 90 kcal de B al pasar de 50 a 100 gramos."
+    ],
+    "answer": "A declara 200 y B equivale a 180 kcal por 100 g. La diferencia de 20 kcal para igual masa solo informa sobre el aporte energético.",
+    "research": "Dibuja un rótulo ficticio con masa por porción y número de porciones. Intercámbialo y pide distinguir el valor de una porción del valor del contenido total.",
+    "prompt": "Dame dos etiquetas simuladas con masas distintas y pídeme convertir los datos a cien gramos. Pregúntame qué conclusiones admite la comparación. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Por qué es incorrecto comparar directamente 120 kcal por porción con 180 kcal por envase?",
+      "options": [
+        "Un envase siempre contiene el doble de una porción.",
+        "La unidad kcal solo sirve para bebidas.",
+        "Se desconoce si ambas cantidades representan la misma masa."
+      ],
+      "correct": 2,
+      "hint": "Examina a qué cantidad corresponde cada cifra.",
+      "explanation": "Un envase puede contener varias porciones y una porción puede variar entre productos. Se requiere una referencia común."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un rótulo simulado declara 150 kcal por 60 g de producto. ¿Cuántas kcal corresponden a 40 g del mismo producto homogéneo?",
+        "answers": [
+          "100"
+        ],
+        "explanation": "Multiplica 150 por 40/60. La cantidad de 40 g aporta 100 kcal según ese rótulo.",
+        "hint": "Cuarenta gramos equivalen a dos tercios de sesenta."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué conclusión se sostiene al conocer solo el aporte energético de un refrigerio?",
+        "options": [
+          "Se conoce la necesidad diaria de quien lo consume.",
+          "Se conoce toda su composición nutricional.",
+          "Es posible calcular las kcal de una cantidad conocida."
+        ],
+        "correct": 2,
+        "hint": "Separa información del alimento y características personales.",
+        "explanation": "El rótulo permite una conversión de cantidades. Para valorar la alimentación hacen falta otros datos y contexto."
+      }
+    ],
+    "diagram": {
+      "title": "Leer kilocalorías y distinguir porciones",
+      "items": [
+        {
+          "label": "Unidad",
+          "detail": "Kilocalorías"
+        },
+        {
+          "label": "Base",
+          "detail": "Porción o cien gramos"
+        },
+        {
+          "label": "Alcance",
+          "detail": "Un dato del alimento"
+        }
+      ]
+    },
+    "iconos": [
+      "🔍",
+      "🍎",
+      "🧮"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 3",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=55"
+      },
+      {
+        "name": "MINEDU · Educación Física, 5.º de secundaria (p. digital 72)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=72"
+      },
+      {
+        "name": "Instituto Nacional de Salud · Refrigerios escolares saludables para el nivel secundario (p. digital 5)",
+        "url": "https://repositorio.ins.gob.pe/bitstreams/636f0721-3575-472d-8d9b-4be392981f03/download#page=5"
+      },
+      {
+        "name": "Instituto Nacional de Salud · Refrigerios escolares saludables para el nivel secundario (p. digital 7)",
+        "url": "https://repositorio.ins.gob.pe/bitstreams/636f0721-3575-472d-8d9b-4be392981f03/download#page=7"
+      }
+    ]
+  },
+  {
+    "id": "g11efs06",
+    "grade": 11,
+    "subject": "Educación Física",
+    "competency": "Asume una vida saludable",
+    "unit": "Alimentación, actividad y cuidado del ambiente",
+    "title": "Combinar productos locales con un presupuesto",
+    "intro": "Las guías alimentarias peruanas proponen combinar menestras con cereales y aprovechar la variedad de frutas y verduras. Para preparar una propuesta de aula importa también qué productos hay en la comunidad y cómo se conservan.",
+    "sections": [
+      {
+        "title": "Justificar una sustitución",
+        "text": "En una carta simulada, las lentejas son una menestra y el arroz cumple la función de cereal. Si escasean las lentejas, los frejoles ofrecen otra menestra. El cambio conserva esa parte de la combinación, aunque los alimentos tienen características propias."
+      },
+      {
+        "title": "Valorar disponibilidad y acceso",
+        "text": "Compara costos para el mismo número de personas. Añade alimentos frescos disponibles y agua segura. Una propuesta escolar debe respetar prácticas culturales, restricciones de salud, preferencias y condiciones de preparación higiénica."
+      }
+    ],
+    "problem": "En una feria ficticia hay S/ 18 para tres grupos de productos. Una menestra cuesta S/ 7, el cereal S/ 5 y las frutas S/ 8 o S/ 6 para igual número de participantes. ¿Qué compra se ajusta al monto?",
+    "steps": [
+      "Reserva S/ 12 para la menestra y el cereal. Calcula el saldo.",
+      "El saldo es S/ 6. Comprueba que la segunda alternativa de frutas conserve la cantidad requerida y esté en buenas condiciones."
+    ],
+    "answer": "La combinación de S/ 7, S/ 5 y S/ 6 cubre los tres grupos con S/ 18. Aún se deben revisar higiene y necesidades de acceso.",
+    "research": "Propón dos combinaciones con una menestra, un cereal y una fruta disponibles en una localidad elegida. Con precios inventados compara las alternativas y justifica una sustitución.",
+    "prompt": "Ofréceme una lista de productos de una localidad imaginaria con precios. Pídeme combinar grupos, respetar el presupuesto y justificar un cambio por temporada. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "Si se agota la lenteja, ¿qué sustitución mantiene una menestra junto al arroz?",
+      "options": [
+        "Camote.",
+        "Frejoles.",
+        "Mandarina."
+      ],
+      "correct": 1,
+      "hint": "Busca otra legumbre de la lista.",
+      "explanation": "Los frejoles y las lentejas son menestras. El camote es un tubérculo y la mandarina es una fruta."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "En una combinación de garbanzos, arroz y naranja, ¿qué ingrediente corresponde al cereal?",
+        "answers": [
+          "arroz",
+          "el arroz"
+        ],
+        "explanation": "El arroz es el cereal. Los garbanzos son menestras y la naranja es una fruta.",
+        "hint": "Distingue el grano del grupo de las menestras y de la fruta."
+      },
+      {
+        "type": "choice",
+        "q": "¿Cuál es un criterio suficiente para descartar una opción económica en la feria?",
+        "options": [
+          "Otra mesa presenta la misma fruta.",
+          "No se puede asegurar su conservación higiénica.",
+          "Es un producto local de temporada."
+        ],
+        "correct": 1,
+        "hint": "Prioriza la inocuidad de lo que se ofrece.",
+        "explanation": "La seguridad del alimento condiciona su uso, incluso cuando el precio es favorable."
+      }
+    ],
+    "diagram": {
+      "title": "Combinar productos locales con un presupuesto",
+      "items": [
+        {
+          "label": "Menestra",
+          "detail": "Lentejas o frejoles"
+        },
+        {
+          "label": "Cereal",
+          "detail": "Arroz o quinua"
+        },
+        {
+          "label": "Decisión",
+          "detail": "Acceso, higiene y costo"
+        }
+      ]
+    },
+    "iconos": [
+      "🌽",
+      "🥕",
+      "🛒"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 3",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=55"
+      },
+      {
+        "name": "MINEDU · Educación Física, 5.º de secundaria (p. digital 72)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=72"
+      },
+      {
+        "name": "Ministerio de Salud e Instituto Nacional de Salud · Guías alimentarias para la población peruana · 2019 (p. digital 31)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/382657/Gu%C3%ADas_alimentarias_para_la_poblaci%C3%B3n_peruana20191011-25586-aziozx.pdf?v=1605196509#page=31"
+      },
+      {
+        "name": "Ministerio de Salud e Instituto Nacional de Salud · Guías alimentarias para la población peruana · 2019 (p. digital 29)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/382657/Gu%C3%ADas_alimentarias_para_la_poblaci%C3%B3n_peruana20191011-25586-aziozx.pdf?v=1605196509#page=29"
+      },
+      {
+        "name": "Ministerio de Salud e Instituto Nacional de Salud · Alimentos del Perú en doce mensajes (p. digital 38)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/382657/Gu%C3%ADas_alimentarias_para_la_poblaci%C3%B3n_peruana20191011-25586-aziozx.pdf?v=1605196509#page=38"
+      },
+      {
+        "name": "Instituto Nacional de Salud · Siete grupos de alimentos en el refrigerio escolar (p. digital 6)",
+        "url": "https://repositorio.ins.gob.pe/bitstreams/636f0721-3575-472d-8d9b-4be392981f03/download#page=6"
+      }
+    ]
+  },
+  {
+    "id": "g11efs07",
+    "grade": 11,
+    "subject": "Educación Física",
+    "competency": "Asume una vida saludable",
+    "unit": "Alimentación, actividad y cuidado del ambiente",
+    "title": "Planear una jornada ante calor y radiación solar",
+    "intro": "El calor intenso y la radiación ultravioleta requieren medidas de prevención. El Minsa advierte que la nubosidad tampoco garantiza protección ante la radiación. La decisión sobre una actividad escolar debe considerar las alertas oficiales.",
+    "sections": [
+      {
+        "title": "Consultar antes de salir",
+        "text": "Con el docente revisa los avisos del Senamhi y las indicaciones de la institución. Comprueba si hay un ambiente protegido y ventilado, agua segura y opciones de descanso. Ante una alerta, la escuela puede suspender o reprogramar la actividad."
+      },
+      {
+        "title": "Diseñar una alternativa",
+        "text": "Una sesión de análisis de tácticas con fichas puede reemplazar la práctica en el patio cuando las condiciones son desfavorables. Si alguien presenta malestar, interrumpe la actividad, avisa a la persona adulta responsable y solicita atención."
+      }
+    ],
+    "problem": "En un caso simulado se anuncia una ola de calor. Solo hay un patio sin protección para reunir al grado al mediodía. ¿Cómo mantener el propósito educativo?",
+    "steps": [
+      "Identifica la indicación del Minedu para evitar concentraciones en espacios abiertos sin protección.",
+      "Comunica la situación al docente y prepara una alternativa de análisis en un ambiente seguro o un cambio de fecha."
+    ],
+    "answer": "Corresponde suspender el encuentro en el patio desprotegido. La revisión de estrategias puede continuar en condiciones aprobadas por la institución.",
+    "research": "Prepara dos versiones de una jornada ficticia con el mismo objetivo de aprendizaje. Indica quién consulta las alertas, cuándo se decide y cómo se comunica el cambio.",
+    "prompt": "Presenta una jornada al aire libre con una alerta oficial ficticia. Pídeme elegir una alternativa protegida y explicar qué persona debe aprobarla. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué dato conviene priorizar para revisar una salida escolar ante temperaturas extremas?",
+      "options": [
+        "El aviso oficial vigente para la localidad y las indicaciones de la escuela.",
+        "El resultado del partido de la semana pasada.",
+        "La temperatura habitual de otra región."
+      ],
+      "correct": 0,
+      "hint": "Considera lugar, fecha y autoridad competente.",
+      "explanation": "Las condiciones cambian en el tiempo y entre localidades. Un aviso pertinente orienta las decisiones de protección."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué sigla de dos letras identifica la radiación ultravioleta en el índice que se consulta para protegerse del sol?",
+        "answers": [
+          "UV",
+          "U.V."
+        ],
+        "explanation": "UV identifica la radiación ultravioleta. La cantidad de nubes visibles no basta para estimar la exposición.",
+        "hint": "Usa las letras iniciales de ultra y violeta."
+      },
+      {
+        "type": "choice",
+        "q": "Se ha nublado el cielo antes de la jornada. ¿Qué decisión concuerda con el aviso del Minsa?",
+        "options": [
+          "Eliminar la protección por el cambio de cielo.",
+          "Prolongar la actividad para compensar la falta de sol.",
+          "Mantener la protección y revisar las condiciones actualizadas."
+        ],
+        "correct": 2,
+        "hint": "La radiación puede alcanzar la superficie con nubosidad.",
+        "explanation": "El Minsa advierte que en días nublados sigue siendo necesaria la protección frente a los rayos UV."
+      }
+    ],
+    "diagram": {
+      "title": "Planear una jornada ante calor y radiación solar",
+      "items": [
+        {
+          "label": "Información",
+          "detail": "Aviso oficial local"
+        },
+        {
+          "label": "Protección",
+          "detail": "Agua y espacio seguro"
+        },
+        {
+          "label": "Alternativa",
+          "detail": "Cambiar lugar o fecha"
+        }
+      ]
+    },
+    "iconos": [
+      "☀️",
+      "🌡️",
+      "💧"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 3",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=55"
+      },
+      {
+        "name": "MINEDU · Educación Física, 5.º de secundaria (p. digital 72)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=72"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Una ola de calor en la escuela (p. digital 2)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2024/cartilla-informativa-docentes-ola-calor.pdf#page=2"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Olas de calor en la escuela (p. digital 4)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2024/cartilla-informativa-docentes-ola-calor.pdf#page=4"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Protegernos de la radiación solar (p. digital 1)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2024/orientaciones-estudiantes.pdf#page=1"
+      },
+      {
+        "name": "MINSA · Protección solar, 3 jun. 2026",
+        "url": "https://www.gob.pe/institucion/minsa/noticias/1401029-minsa-recomienda-no-descuidar-la-proteccion-solar-en-dias-con-poca-presencia-de-sol"
+      }
+    ]
+  },
+  {
+    "id": "g11efs08",
+    "grade": 11,
+    "subject": "Educación Física",
+    "competency": "Asume una vida saludable",
+    "unit": "Alimentación, actividad y cuidado del ambiente",
+    "title": "Preparar un punto de agua y reducir residuos",
+    "intro": "El acceso a agua segura es parte de una actividad saludable. En una jornada escolar se puede cuidar también el entorno mediante recipientes personales limpios y una forma de contar los residuos que se generan.",
+    "sections": [
+      {
+        "title": "Dibujar el recorrido",
+        "text": "En un plano ficticio sitúa el punto de agua, una ruta accesible para llegar y un lugar para la higiene de manos. Prevé una solución higiénica para quien carezca de recipiente. Coordina el abastecimiento con el personal responsable."
+      },
+      {
+        "title": "Comparar residuos por asistencia",
+        "text": "Elige una sola unidad de registro. Si dos jornadas tienen distinta asistencia, divide la cantidad de vasos descartados entre participantes. Es una forma de observar residuos por persona sin registrar nombres ni limitar el acceso al agua."
+      }
+    ],
+    "problem": "En una simulación se descartan 60 vasos para 30 asistentes y luego 54 para 36. ¿Cuánto cambia el indicador?",
+    "steps": [
+      "Calcula los valores por participante, 60/30 = 2 y 54/36 = 1,5 vasos.",
+      "Resta 1,5 de 2 y comprueba si se conservó la disponibilidad de agua segura."
+    ],
+    "answer": "El promedio baja en 0,5 vasos por participante. El dato solo es favorable para la jornada si la hidratación y la higiene siguieron protegidas.",
+    "research": "Haz un mapa de un punto de agua imaginario y define un indicador de acceso junto a uno de reducción de residuos. Explica qué harías si ambos empeoran.",
+    "prompt": "Da dos registros inventados de vasos desechados y asistencia. Pídeme calcular una tasa comparable y sugerir una mejora que preserve la higiene. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Por qué dividir los vasos descartados entre asistentes?",
+      "options": [
+        "Para saber con precisión cuánto bebió cada asistente.",
+        "Para comparar jornadas con cantidades distintas de personas.",
+        "Para determinar una cuota fija de agua para todo el grado."
+      ],
+      "correct": 1,
+      "hint": "Distingue un registro ambiental de un registro de consumo.",
+      "explanation": "El indicador ajusta por la cantidad de asistentes y describe residuos. No representa la hidratación de cada persona."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Se recogieron 45 vasos descartados después de una jornada de 30 participantes. ¿Cuál fue el promedio de vasos por participante?",
+        "answers": [
+          "1,5"
+        ],
+        "explanation": "Al dividir 45 entre 30 se obtiene 1,5 vasos por participante.",
+        "hint": "Usa la asistencia como denominador."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué medida conserva acceso e higiene si una persona llega sin botella?",
+        "options": [
+          "Pedirle que espere hasta llegar a casa.",
+          "Ofrecer una alternativa individual limpia prevista por la organización.",
+          "Compartir una botella que ya fue utilizada por otras personas."
+        ],
+        "correct": 1,
+        "hint": "Combina disponibilidad y cuidado del recipiente.",
+        "explanation": "Una alternativa individual limpia mantiene el acceso al agua segura sin compartir recipientes usados."
+      }
+    ],
+    "diagram": {
+      "title": "Preparar un punto de agua y reducir residuos",
+      "items": [
+        {
+          "label": "Acceso",
+          "detail": "Ruta y agua segura"
+        },
+        {
+          "label": "Higiene",
+          "detail": "Recipiente individual"
+        },
+        {
+          "label": "Residuos",
+          "detail": "Vasos por participante"
+        }
+      ]
+    },
+    "iconos": [
+      "🚰",
+      "🧼",
+      "♻️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 3",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=55"
+      },
+      {
+        "name": "MINEDU · Educación Física, 5.º de secundaria (p. digital 72)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=72"
+      },
+      {
+        "name": "Ministerio de Salud e Instituto Nacional de Salud · Guías alimentarias para la población peruana · 2019 (p. digital 35)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/382657/Gu%C3%ADas_alimentarias_para_la_poblaci%C3%B3n_peruana20191011-25586-aziozx.pdf?v=1605196509#page=35"
+      },
+      {
+        "name": "Instituto Nacional de Salud · Refrigerios escolares saludables para el nivel secundario (p. digital 8)",
+        "url": "https://repositorio.ins.gob.pe/bitstreams/636f0721-3575-472d-8d9b-4be392981f03/download#page=8"
+      },
+      {
+        "name": "Ministerio del Ambiente · Tipos de residuos en la sede de Magdalena del Mar (p. digital 13)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10425834/8460366-reporte-de-ecoeficiencia-al-i-semestre-de-2026-fp-r.pdf?v=1786393516#page=13"
+      },
+      {
+        "name": "Ministerio de Educación del Perú · Protegernos de la radiación solar (p. digital 1)",
+        "url": "https://www.minedu.gob.pe/educacion-ambiental/pdf/2024/orientaciones-estudiantes.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "g11efs09",
+    "grade": 11,
+    "subject": "Educación Física",
+    "competency": "Asume una vida saludable",
+    "unit": "Campaña escolar de bienestar",
+    "title": "Pasar de una barrera a una propuesta de campaña",
+    "intro": "Una campaña de actividad física tiene más posibilidades de ser útil si parte de una barrera identificada. Puede faltar espacio accesible, tiempo compartido o información sobre las opciones disponibles.",
+    "sections": [
+      {
+        "title": "Separar observación y causa",
+        "text": "Que un taller tenga poca asistencia es un dato. Atribuirlo a falta de interés es una hipótesis. Examina horarios, acceso al ambiente y difusión antes de elegir tu mensaje."
+      },
+      {
+        "title": "Consultar sin identificar",
+        "text": "Una consulta voluntaria puede pedir marcar una barrera o proponer otra. Resume las respuestas en grupos amplios y evita pedir características de salud. Aclara a quiénes representan los resultados."
+      }
+    ],
+    "problem": "En una consulta ficticia de respuesta única, 12 de 20 fichas señalan un cruce de horarios, cinco falta de espacio y tres otra razón. ¿Conviene empezar por más afiches?",
+    "steps": [
+      "Calcula la frecuencia relativa de la dificultad más mencionada, 12/20 = 60 %.",
+      "Contrasta la opción de difundir más con ofrecer una segunda franja que evite el cruce."
+    ],
+    "answer": "Se puede ensayar otra franja y comunicarla. El 60 % describe las fichas recibidas y por sí solo no explica la experiencia de todo el colegio.",
+    "research": "Crea un mapa de barreras de un patio imaginario con una ruta interrumpida y dos horarios superpuestos. Elige un problema y justifica el primer cambio.",
+    "prompt": "Dame cinco respuestas anónimas simuladas sobre participación. Pídeme distinguir el problema observado de una causa que aún hay que investigar. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué evidencia apoya mejor la hipótesis de una barrera de acceso físico?",
+      "options": [
+        "El afiche de convocatoria se difundió con tres días de anticipación.",
+        "El taller coincide con otra actividad opcional.",
+        "El único itinerario habilitado incluye una escalera sin ruta accesible alternativa."
+      ],
+      "correct": 2,
+      "hint": "Identifica qué dato describe el recorrido.",
+      "explanation": "Una ruta que obliga a usar escaleras puede impedir el acceso. La difusión y los horarios corresponden a barreras distintas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Si 18 de 24 respuestas señalan el horario como dificultad, ¿qué porcentaje representan entre quienes respondieron?",
+        "answers": [
+          "75"
+        ],
+        "explanation": "Dieciocho equivale a tres cuartas partes de veinticuatro, es decir, al 75 %.",
+        "hint": "Calcula la proporción de respuestas y multiplícala por cien."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué pregunta permite detectar un obstáculo sin exigir información médica?",
+        "options": [
+          "¿Qué cambio de espacio u horario facilitaría la participación?",
+          "¿Qué diagnóstico le impide asistir a cada integrante?",
+          "¿Quién debería justificar su ausencia ante todo el grupo?"
+        ],
+        "correct": 0,
+        "hint": "Enfoca la consulta en condiciones modificables del entorno.",
+        "explanation": "Preguntar por ajustes de espacio u horario aporta información pertinente sin identificar diagnósticos ni exponer ausencias."
+      }
+    ],
+    "diagram": {
+      "title": "Pasar de una barrera a una propuesta de campaña",
+      "items": [
+        {
+          "label": "Hecho",
+          "detail": "Poca asistencia"
+        },
+        {
+          "label": "Hipótesis",
+          "detail": "Dificultad de acceso"
+        },
+        {
+          "label": "Acción",
+          "detail": "Consultar y probar"
+        }
+      ]
+    },
+    "iconos": [
+      "📊",
+      "🗺️",
+      "💬"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 3",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=55"
+      },
+      {
+        "name": "MINEDU · Educación Física, 5.º de secundaria (p. digital 72)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=72"
+      },
+      {
+        "name": "Ministerio de Educación · Qué dificulta la práctica de actividad física (p. digital 12)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10417662/8455133-resumen-ejecutivo.pdf?v=1786133365#page=12"
+      },
+      {
+        "name": "Ministerio de Salud · Guía de actividad física según curso de vida · 2025 (p. digital 24)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/7797279/6582293-resolucion-ministerial-n-181-2025-minsa.pdf#page=24"
+      },
+      {
+        "name": "Conadis · Accesos con barreras y sin ellas (p. digital 80)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6942232/5990061-guia-grafica-de-fiscalizacion-en-materia-de-accesibilidad-del-consejo-nacional-para-la-integracion-de-la-persona-con-discapacidad-conadis.pdf?v=1726496538#page=80"
+      }
+    ]
+  },
+  {
+    "id": "g11efs10",
+    "grade": 11,
+    "subject": "Educación Física",
+    "competency": "Asume una vida saludable",
+    "unit": "Campaña escolar de bienestar",
+    "title": "Invitar sin prometer curas ni imponer metas",
+    "intro": "La recreación compartida y la actividad física pueden apoyar el bienestar emocional. Una campaña escolar comunica oportunidades y rutas de ayuda, evitando promesas clínicas y presiones sobre el rendimiento.",
+    "sections": [
+      {
+        "title": "Redactar una invitación",
+        "text": "Nombra una experiencia concreta, el lugar, el horario y la posibilidad de elegir una variante. Ofrece una forma de consultar al equipo docente. Un mensaje útil dice qué se puede hacer y con qué apoyos."
+      },
+      {
+        "title": "Cuidar el alcance",
+        "text": "Distingue entre una práctica que puede contribuir al bienestar y la garantía de resolver malestares. Si una dificultad persiste, es importante conversar con una persona adulta de confianza y buscar apoyo profesional según corresponda."
+      }
+    ],
+    "problem": "Un anuncio ficticio dice «Diez minutos de juego eliminan la ansiedad en todos». ¿Cómo convertirlo en una invitación responsable?",
+    "steps": [
+      "Identifica la promesa absoluta y la ausencia de información práctica.",
+      "Reemplaza la promesa por un propósito recreativo e incorpora elección, horario y apoyo."
+    ],
+    "answer": "Una opción es «El martes en el recreo, acompáñanos en la sala multiuso para compartir una pausa. Elige cómo participar y consulta tus dudas con el docente».",
+    "research": "Redacta una invitación de hasta cuarenta palabras para un recreo activo simulado. Subraya dónde indicas una opción adaptada y encierra la forma de pedir apoyo.",
+    "prompt": "Muéstrame un anuncio que exagere un beneficio del juego y espera que lo reescriba como invitación con horario, opciones de participación y apoyo. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué verbo expresa mejor un beneficio posible sin presentarlo como garantía?",
+      "options": [
+        "Garantizar.",
+        "Curar.",
+        "Contribuir."
+      ],
+      "correct": 2,
+      "hint": "Considera la diferencia entre apoyar un proceso y asegurar su desenlace.",
+      "explanation": "Contribuir expresa un aporte posible al bienestar. El resultado de salud depende de muchos factores."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "En «La pausa siempre resuelve cualquier preocupación», ¿qué adverbio de frecuencia introduce una garantía injustificada?",
+        "answers": [
+          "siempre"
+        ],
+        "explanation": "Siempre presenta el efecto como inevitable en cualquier momento. Una invitación responsable evita asegurar un resultado emocional.",
+        "hint": "Localiza la palabra que extiende la afirmación a toda ocasión."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué información falta en «Este viernes tendremos un recreo activo en el patio a las diez» para hacer explícita la inclusión?",
+        "options": [
+          "Qué día de la semana se realizará.",
+          "En qué ambiente se reunirán.",
+          "Qué variantes se pueden elegir y dónde consultar apoyos."
+        ],
+        "correct": 2,
+        "hint": "Revisa qué elementos ya están en la oración.",
+        "explanation": "Ya se comunica cuándo y dónde. Señalar variantes y contactos de apoyo ayuda a decidir cómo participar."
+      }
+    ],
+    "diagram": {
+      "title": "Invitar sin prometer curas ni imponer metas",
+      "items": [
+        {
+          "label": "Mensaje",
+          "detail": "Acción concreta"
+        },
+        {
+          "label": "Alcance",
+          "detail": "Beneficio posible"
+        },
+        {
+          "label": "Cuidado",
+          "detail": "Apoyo y elección"
+        }
+      ]
+    },
+    "iconos": [
+      "📣",
+      "🧠",
+      "🤝"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 3",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=55"
+      },
+      {
+        "name": "MINEDU · Educación Física, 5.º de secundaria (p. digital 72)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=72"
+      },
+      {
+        "name": "Ministerio de Salud · Dirección de Salud Mental · Hablemos sobre salud mental · Rotafolio 1 de 2 (2025) (p. digital 10)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9099161/7469911-rotafolio-sobre-salud-mental-y-autocuidado-parte-1.pdf?v=1764797186#page=10"
+      },
+      {
+        "name": "Ministerio de Salud · Dirección de Salud Mental · Factores que protegen la salud mental (p. digital 9)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9099161/7469911-rotafolio-sobre-salud-mental-y-autocuidado-parte-1.pdf?v=1764797186#page=9"
+      },
+      {
+        "name": "MINEDU · Activa los 10 minutos · Cartilla de aula (p. digital 6)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10333435/8398619-cartilla%282%29.pdf?v=1784911730#page=6"
+      }
+    ]
+  },
+  {
+    "id": "g11efs11",
+    "grade": 11,
+    "subject": "Educación Física",
+    "competency": "Asume una vida saludable",
+    "unit": "Campaña escolar de bienestar",
+    "title": "Coordinar una pausa con variaciones y cierre",
+    "intro": "La propuesta del Minedu «Activa los 10 minutos» contempla adaptar la actividad al espacio y concluir con una vuelta a la calma. Una campaña puede ensayar este formato con orientación docente y opciones de participación.",
+    "sections": [
+      {
+        "title": "Asignar funciones",
+        "text": "Antes de comenzar, una persona explica la secuencia y otra demuestra una variante accesible. El equipo docente comprueba condiciones y supervisa. Acordar una señal para detenerse hace posible pedir una pausa sin dar explicaciones al grupo."
+      },
+      {
+        "title": "Preservar el cierre",
+        "text": "Divide el tiempo entre inicio, actividad y vuelta a la calma. Si el inicio requiere más tiempo, ajusta el bloque central. En cualquier momento se puede interrumpir la participación ante malestar y avisar al docente."
+      }
+    ],
+    "problem": "Un ensayo ficticio dispone de diez minutos. Se requieren tres para organizar el espacio y dos para el cierre. ¿Cómo repartir el tiempo restante entre dos secuencias iguales?",
+    "steps": [
+      "Descuenta tres y dos de diez. Quedan cinco minutos con las transiciones ya incluidas en la organización.",
+      "Pasa los cinco minutos a 300 segundos y divide entre dos."
+    ],
+    "answer": "Cada secuencia puede durar dos minutos y medio. El reparto es una propuesta de organización que el docente adapta según las condiciones.",
+    "research": "Escribe una pauta breve para dirigir una pausa ficticia en un espacio pequeño. Incluye una variante desde una silla estable, una señal de interrupción y una comprobación final.",
+    "prompt": "Preséntame una pausa escolar que se ha retrasado. Pídeme reajustar los intervalos respetando la vuelta a la calma, el espacio y la libertad de detenerse. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué decisión responde mejor a la reducción del espacio disponible?",
+      "options": [
+        "Proponer movimientos en el propio lugar con una variante sentada supervisada.",
+        "Mantener desplazamientos amplios y reducir la separación.",
+        "Aumentar la velocidad para salir antes del ambiente."
+      ],
+      "correct": 0,
+      "hint": "Adapta el recorrido al área libre de obstáculos.",
+      "explanation": "Una actividad en el sitio reduce la necesidad de desplazarse y permite acordar una variante compatible con el espacio."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Dos secuencias de 90 segundos y una transición de 30 ocupan parte de un bloque de cinco minutos. ¿Cuántos segundos quedan en ese bloque?",
+        "answers": [
+          "90"
+        ],
+        "explanation": "El bloque tiene 300 segundos. Al retirar 180 y 30 quedan 90 segundos.",
+        "hint": "Convierte cinco minutos a segundos antes de restar."
+      },
+      {
+        "type": "choice",
+        "q": "Si la explicación inicial se prolonga, ¿qué ajuste conserva el propósito del cierre?",
+        "options": [
+          "Eliminar el cierre y repetir la serie prevista.",
+          "Acortar una serie central y mantener la vuelta a la calma.",
+          "Retirar la explicación de la señal de pausa."
+        ],
+        "correct": 1,
+        "hint": "Reconoce qué parte admite reducir repeticiones.",
+        "explanation": "El bloque central se puede ajustar para conservar una explicación comprensible y el tiempo de recuperación."
+      }
+    ],
+    "diagram": {
+      "title": "Coordinar una pausa con variaciones y cierre",
+      "items": [
+        {
+          "label": "Inicio",
+          "detail": "Opciones y señal"
+        },
+        {
+          "label": "Actividad",
+          "detail": "Variantes supervisadas"
+        },
+        {
+          "label": "Cierre",
+          "detail": "Vuelta a la calma"
+        }
+      ]
+    },
+    "iconos": [
+      "🕒",
+      "✋",
+      "🪑"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 3",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=55"
+      },
+      {
+        "name": "MINEDU · Educación Física, 5.º de secundaria (p. digital 72)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=72"
+      },
+      {
+        "name": "MINEDU · Activa los 10 minutos · Cartilla de aula (p. digital 4)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10333435/8398619-cartilla%282%29.pdf?v=1784911730#page=4"
+      },
+      {
+        "name": "MINEDU · Activa los 10 minutos · Cartilla de aula (p. digital 5)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10333435/8398619-cartilla%282%29.pdf?v=1784911730#page=5"
+      },
+      {
+        "name": "MINEDU · Activa los 10 minutos · Cartilla de aula (p. digital 6)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10333435/8398619-cartilla%282%29.pdf?v=1784911730#page=6"
+      }
+    ]
+  },
+  {
+    "id": "g11efs12",
+    "grade": 11,
+    "subject": "Educación Física",
+    "competency": "Asume una vida saludable",
+    "unit": "Campaña escolar de bienestar",
+    "title": "Evaluar el alcance y escuchar a quienes faltaron",
+    "intro": "El alcance de una campaña puede medirse por personas distintas que participaron. El total de asistencias cuenta también las repeticiones. Para mejorar una propuesta conviene diferenciar esas cantidades y revisar cómo se vivió la actividad.",
+    "sections": [
+      {
+        "title": "Contar sin duplicar",
+        "text": "Un resumen agregado puede indicar cuántas personas acudieron una vez y cuántas repitieron. Quienes participaron en dos jornadas aportan dos asistencias y una persona al alcance. Evita distribuir listas nominales."
+      },
+      {
+        "title": "Interpretar el silencio",
+        "text": "Si la opinión final solo se recogió en el patio, queda fuera quien no pudo llegar. Habilita un canal voluntario accesible en el aula y compara sugerencias antes de elegir el cambio siguiente."
+      }
+    ],
+    "problem": "En una campaña ficticia, 18 personas acuden el lunes y 16 el jueves. Se sabe que seis estuvieron ambos días. ¿Cuál es el alcance en un grupo de 40?",
+    "steps": [
+      "Suma las 34 asistencias y descuenta una vez las seis personas que repitieron.",
+      "Divide las 28 personas distintas entre las 40 del grupo invitado."
+    ],
+    "answer": "El alcance es del 70 %. Indaga qué barreras enfrentó el resto sin atribuir motivos a quienes no participaron.",
+    "research": "Dibuja dos círculos que representen jornadas con asistencia parcialmente común. Prepara una conclusión sobre alcance y una pregunta abierta para evaluar la experiencia.",
+    "prompt": "Construye un informe ficticio que confunda visitas con personas distintas. Pídeme corregirlo y decir a quién convendría escuchar antes de repetir la campaña. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "Un informe registra 60 asistencias de 42 participantes distintos. ¿Qué representan las 18 restantes?",
+      "options": [
+        "Necesariamente 18 participantes nuevos.",
+        "Visitas adicionales después de contar la primera de cada persona.",
+        "Personas que fueron invitadas y faltaron."
+      ],
+      "correct": 1,
+      "hint": "Cada asistente aporta al menos una visita.",
+      "explanation": "La diferencia entre los registros totales y las personas distintas mide visitas adicionales, sin identificar cuántas veces repitió cada una."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En dos fechas de una campaña se cuentan 24 y 21 participantes. Si el alcance fue de 36 personas distintas, ¿cuántas asistieron ambas veces?",
+        "answers": [
+          "9"
+        ],
+        "explanation": "24 + 21 − 36 = 9 personas se contaron en las dos fechas.",
+        "hint": "Busca la diferencia entre la suma de las asistencias y el alcance."
+      },
+      {
+        "type": "choice",
+        "q": "¿Por qué incluir una consulta voluntaria fuera del lugar de la campaña?",
+        "options": [
+          "Permite conocer barreras de quienes no lograron asistir.",
+          "Convierte automáticamente todas las respuestas en representativas.",
+          "Comprueba por sí sola que hubo una mejora de salud."
+        ],
+        "correct": 0,
+        "hint": "Piensa en quién quedó fuera de la primera consulta.",
+        "explanation": "Otro espacio de consulta puede recoger experiencias ausentes. Aun así corresponde informar quiénes respondieron y los límites del registro."
+      }
+    ],
+    "diagram": {
+      "title": "Evaluar el alcance y escuchar a quienes faltaron",
+      "items": [
+        {
+          "label": "Asistencias",
+          "detail": "Visitas registradas"
+        },
+        {
+          "label": "Alcance",
+          "detail": "Personas distintas"
+        },
+        {
+          "label": "Mejora",
+          "detail": "Escuchar otras voces"
+        }
+      ]
+    },
+    "iconos": [
+      "📋",
+      "📈",
+      "🔎"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 3",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=55"
+      },
+      {
+        "name": "MINEDU · Educación Física, 5.º de secundaria (p. digital 72)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=72"
+      },
+      {
+        "name": "Ministerio de Educación · Qué dificulta la práctica de actividad física (p. digital 12)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10417662/8455133-resumen-ejecutivo.pdf?v=1786133365#page=12"
+      },
+      {
+        "name": "Ministerio de Salud · Dirección de Salud Mental · Hablemos sobre salud mental · Rotafolio 1 de 2 (2025) (p. digital 8)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9099161/7469911-rotafolio-sobre-salud-mental-y-autocuidado-parte-1.pdf?v=1764797186#page=8"
+      },
+      {
+        "name": "MINEDU · Participación democrática en las escuelas (2026)",
+        "url": "https://www.gob.pe/institucion/minedu/noticias/1405171-minedu-juramenta-a-49-lideres-estudiantiles-de-lima-metropolitana-para-fortalecer-la-participacion-democratica-en-las-escuelas"
+      }
+    ]
+  }
+]

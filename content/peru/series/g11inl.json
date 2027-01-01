@@ -1,0 +1,1698 @@
+[
+  {
+    "id": "g11inl01",
+    "grade": 11,
+    "subject": "Inglés",
+    "competency": "Lee diversos tipos de textos escritos en inglés como lengua extranjera",
+    "unit": "Relacionar avisos, horarios y condiciones",
+    "title": "Contrastar un aviso inicial con una actualización",
+    "intro": "Dos notas sobre una actividad pueden ser correctas en fechas distintas. Ubica la publicación más reciente y revisa qué dato cambió y qué condiciones siguen vigentes.",
+    "sections": [
+      {
+        "title": "Texto para contrastar",
+        "text": "Monday notice: The reading club will meet in Room Four on Friday. Wednesday update: The meeting has moved to the library. The starting time is still three o'clock."
+      },
+      {
+        "title": "Marcas de continuidad y cambio",
+        "text": "Has moved indica un cambio con efecto en el presente. Still conserva una información previa. La fecha de publicación de la actualización y el día del encuentro cumplen funciones distintas."
+      }
+    ],
+    "problem": "Un cartel dice «The workshop starts at ten in the yard». Una actualización indica «Same time, new location: the hall». ¿Qué aviso breve reúne los datos vigentes?",
+    "steps": [
+      "Conserva las diez porque same time ratifica el horario.",
+      "Sustituye el patio por el salón que aparece en la actualización."
+    ],
+    "answer": "«The workshop starts at ten in the hall.»",
+    "research": "Prepara dos carteles ficticios separados por una semana. Modifica un solo dato y pide a un compañero reconstruir el aviso actualizado.",
+    "prompt": "Dame dos avisos sucesivos y espera que justifique qué dato cambió y cuál sigue vigente. Usa ejemplos ficticios en inglés. Espera mi intento y explica en castellano qué efecto produce mi elección.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Dónde y cuándo se reúne finalmente el club de lectura?",
+      "options": [
+        "En la biblioteca el lunes.",
+        "En el aula cuatro el miércoles.",
+        "En la biblioteca el viernes."
+      ],
+      "correct": 2,
+      "hint": "Distingue la fecha del aviso y la del encuentro.",
+      "explanation": "La actualización cambia el espacio. La reunión del viernes mantiene el horario."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué palabra del último aviso indica que la hora permanece igual?",
+        "answers": [
+          "still"
+        ],
+        "explanation": "Still marca la continuidad de las tres como hora de inicio.",
+        "hint": "Aparece junto al verbo is."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué pregunta queda abierta después de ambos avisos?",
+        "options": [
+          "What time will it start?",
+          "How long will the meeting last?",
+          "Where will the club meet?"
+        ],
+        "correct": 1,
+        "hint": "Separa el inicio de la duración.",
+        "explanation": "Los avisos indican el lugar y el comienzo, pero dejan sin especificar la hora de cierre."
+      }
+    ],
+    "diagram": {
+      "title": "Contrastar un aviso inicial con una actualización",
+      "items": [
+        {
+          "label": "Primera sede",
+          "detail": "Room Four"
+        },
+        {
+          "label": "Nueva sede",
+          "detail": "The library"
+        },
+        {
+          "label": "Hora vigente",
+          "detail": "Three o'clock"
+        }
+      ]
+    },
+    "iconos": [
+      "📅",
+      "📌",
+      "🔎"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 14",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=98"
+      },
+      {
+        "name": "MINEDU · Inglés, 5.º de secundaria (p. digital 141)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=141"
+      },
+      {
+        "name": "British Council · Lectura B1",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b1"
+      },
+      {
+        "name": "British Council · Gramática B1 Y B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      }
+    ]
+  },
+  {
+    "id": "g11inl02",
+    "grade": 11,
+    "subject": "Inglés",
+    "competency": "Lee diversos tipos de textos escritos en inglés como lengua extranjera",
+    "unit": "Relacionar avisos, horarios y condiciones",
+    "title": "Leer una condición necesaria en una convocatoria",
+    "intro": "Las bases de un concurso suelen combinar requisitos de participación con recomendaciones. Identificar la fuerza de cada verbo evita excluir propuestas por un detalle opcional.",
+    "sections": [
+      {
+        "title": "Texto para contrastar",
+        "text": "Entries must include an original illustration. A short description is welcome but not required. Only entries received by noon on Friday will be considered."
+      },
+      {
+        "title": "Obligación y sugerencia",
+        "text": "Must señala un requisito. Is welcome invita a añadir algo. Not required elimina la obligación de hacerlo. Received by noon fija la recepción como referencia, de modo que importa cuándo llega el envío."
+      }
+    ],
+    "problem": "Las bases dicen «Applicants must submit one photo. A title is optional». Llega una foto sin título. ¿Falta un requisito de los mencionados?",
+    "steps": [
+      "Identifica la obligación expresada por must y verifica si se entregó la foto.",
+      "Busca qué modifica optional y distingue el título de la fotografía."
+    ],
+    "answer": "Se cumple lo indicado. El título queda a criterio de quien postula.",
+    "research": "Redacta una convocatoria ficticia para una galería de aula con dos requisitos, una sugerencia y una fecha límite. Señala qué envíos quedarían fuera y por qué.",
+    "prompt": "Escribe bases breves para una muestra ficticia y deja que clasifique cada condición por su obligatoriedad. Usa ejemplos ficticios en inglés. Espera mi intento y explica en castellano qué efecto produce mi elección.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué envío cumple las tres instrucciones del concurso de ilustración?",
+      "options": [
+        "Descripción sin ilustración recibida el jueves.",
+        "Dibujo original recibido el viernes a las once, sin descripción.",
+        "Dibujo original recibido el viernes a la una de la tarde."
+      ],
+      "correct": 1,
+      "hint": "Combina el contenido indispensable y la hora de recepción.",
+      "explanation": "La ilustración es obligatoria y llega antes del mediodía. La descripción es opcional."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Recupera el verbo modal que exige una ilustración en las bases.",
+        "answers": [
+          "must"
+        ],
+        "explanation": "Must introduce la obligación de incluir la obra.",
+        "hint": "Está delante de include."
+      },
+      {
+        "type": "choice",
+        "q": "Si el mensaje se envía antes del mediodía y llega a las doce y diez, ¿qué término explica la decisión?",
+        "options": [
+          "Original",
+          "Welcome",
+          "Received"
+        ],
+        "correct": 2,
+        "hint": "Identifica la acción que se asocia al plazo.",
+        "explanation": "Received indica que cuenta la recepción efectiva, que en este ejemplo ocurrió tarde."
+      }
+    ],
+    "diagram": {
+      "title": "Leer una condición necesaria en una convocatoria",
+      "items": [
+        {
+          "label": "Requisito",
+          "detail": "Original illustration"
+        },
+        {
+          "label": "Opcional",
+          "detail": "Short description"
+        },
+        {
+          "label": "Límite",
+          "detail": "Received by noon"
+        }
+      ]
+    },
+    "iconos": [
+      "📄",
+      "📝",
+      "⏳"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 14",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=98"
+      },
+      {
+        "name": "MINEDU · Inglés, 5.º de secundaria (p. digital 141)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=141"
+      },
+      {
+        "name": "British Council · Lectura B1",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b1"
+      },
+      {
+        "name": "British Council · Gramática B1 Y B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      }
+    ]
+  },
+  {
+    "id": "g11inl03",
+    "grade": 11,
+    "subject": "Inglés",
+    "competency": "Lee diversos tipos de textos escritos en inglés como lengua extranjera",
+    "unit": "Relacionar avisos, horarios y condiciones",
+    "title": "Reconocer a qué se refiere un pronombre",
+    "intro": "Un pronombre puede recuperar un referente que aparece varias palabras antes. Revisa número, función y sentido de la acción. El sustantivo más cercano no siempre es el referente.",
+    "sections": [
+      {
+        "title": "Texto para contrastar",
+        "text": "The editors sent the stories to the reviewers. After reading them, the reviewers added short notes. These helped the editors choose a title."
+      },
+      {
+        "title": "Seguir la cadena de referencias",
+        "text": "Them funciona como objeto de reading. Estos textos se enviaron para leerlos. These recoge un sustantivo plural y lo convierte en sujeto de helped. Sustituye cada pronombre por el candidato y comprueba la relación causal."
+      }
+    ],
+    "problem": "«The club printed two maps and gave them to the guides. They thanked the club». ¿Qué recuperan them y they?",
+    "steps": [
+      "Lo que se entrega debe coincidir con lo que se imprimió, los dos mapas.",
+      "Quienes pueden agradecer son las personas que recibieron los materiales."
+    ],
+    "answer": "Them recupera maps. They recupera the guides.",
+    "research": "Escribe un párrafo de tres oraciones con dos grupos y un objeto plural. Sustituye los pronombres por sus referentes y corrige cualquier ambigüedad.",
+    "prompt": "Crea un párrafo con tres sustantivos plurales y pídeme comprobar dos referentes mediante sustitución. Usa ejemplos ficticios en inglés. Espera mi intento y explica en castellano qué efecto produce mi elección.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué leyeron quienes revisaron los textos en el primer pasaje?",
+      "options": [
+        "The stories.",
+        "The editors.",
+        "The titles."
+      ],
+      "correct": 0,
+      "hint": "Localiza el objeto del envío inicial.",
+      "explanation": "Them recupera los relatos remitidos para su lectura, antes de que existan las notas."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Copia el sustantivo plural al que se refiere These en la última oración del texto de los editores.",
+        "answers": [
+          "notes"
+        ],
+        "explanation": "Las notas cortas sirven como ayuda para escoger el título.",
+        "hint": "Busca el resultado de la revisión."
+      },
+      {
+        "type": "choice",
+        "q": "En «I lent Ana my camera because hers was broken», ¿qué reemplaza hers?",
+        "options": [
+          "Ana's camera",
+          "Ana's photograph",
+          "My camera"
+        ],
+        "correct": 0,
+        "hint": "Determina de quién es el objeto averiado.",
+        "explanation": "El posesivo independiente hers recupera la cámara de Ana, por eso se le presta otra."
+      }
+    ],
+    "diagram": {
+      "title": "Reconocer a qué se refiere un pronombre",
+      "items": [
+        {
+          "label": "Envío",
+          "detail": "The stories"
+        },
+        {
+          "label": "Lectura",
+          "detail": "Reading them"
+        },
+        {
+          "label": "Apoyo",
+          "detail": "These short notes"
+        }
+      ]
+    },
+    "iconos": [
+      "📚",
+      "🔎",
+      "🔗"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 14",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=98"
+      },
+      {
+        "name": "MINEDU · Inglés, 5.º de secundaria (p. digital 141)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=141"
+      },
+      {
+        "name": "British Council · Lectura B1",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b1"
+      },
+      {
+        "name": "British Council · Gramática B1 Y B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      }
+    ]
+  },
+  {
+    "id": "g11inl04",
+    "grade": 11,
+    "subject": "Inglés",
+    "competency": "Lee diversos tipos de textos escritos en inglés como lengua extranjera",
+    "unit": "Relacionar avisos, horarios y condiciones",
+    "title": "Detectar la excepción de una regla general",
+    "intro": "Una expresión de excepción reduce el alcance de una regla. Para aplicar un horario, identifica primero los días cubiertos y luego los casos especiales que modifican la atención.",
+    "sections": [
+      {
+        "title": "Texto para contrastar",
+        "text": "The study room opens at eight on weekdays except Wednesday. On Wednesdays it opens at ten for cleaning reasons. The return box is available every day."
+      },
+      {
+        "title": "Del servicio completo a una parte",
+        "text": "Except Wednesday retira un día del horario habitual, pero la frase siguiente explica su horario propio. Every day pertenece al buzón. Aplicar esa disponibilidad a toda la sala añadiría una condición que el texto no ofrece."
+      }
+    ],
+    "problem": "«The desk closes at five every weekday except Friday, when it closes at two». ¿Se puede hacer una consulta presencial el viernes a las tres?",
+    "steps": [
+      "Busca el cierre específico del viernes en la cláusula introducida por when.",
+      "Compara las tres de la tarde con las dos, sin usar el horario del resto de la semana."
+    ],
+    "answer": "La consulta llega una hora después del cierre del viernes.",
+    "research": "Construye una tabla para tres días y dos servicios con horarios distintos. Redacta una pregunta que exija aplicar una excepción.",
+    "prompt": "Dame el horario ficticio de un centro cultural con una excepción y pregúntame qué servicio está disponible en un caso límite. Usa ejemplos ficticios en inglés. Espera mi intento y explica en castellano qué efecto produce mi elección.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué se puede usar el miércoles a las nueve según el aviso de la sala?",
+      "options": [
+        "Ambos servicios dentro de la sala.",
+        "La sala de estudio ya abierta.",
+        "El buzón de devoluciones."
+      ],
+      "correct": 2,
+      "hint": "Compara la apertura especial con la disponibilidad del buzón.",
+      "explanation": "La sala se abre a las diez ese día y el buzón se mantiene disponible."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué palabra introduce el día excluido del horario habitual en la primera oración?",
+        "answers": [
+          "except"
+        ],
+        "explanation": "Except aparta el miércoles del horario común de los días laborables.",
+        "hint": "Precede a Wednesday."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué afirmación sobre el fin de semana está sustentada por el aviso?",
+        "options": [
+          "The room opens at eight on Sunday.",
+          "The return box is available on Sunday.",
+          "Cleaning takes place every Saturday."
+        ],
+        "correct": 1,
+        "hint": "Busca qué servicio incluye every day.",
+        "explanation": "El buzón tiene disponibilidad diaria. La regla de weekdays no determina el horario de la sala en domingo."
+      }
+    ],
+    "diagram": {
+      "title": "Detectar la excepción de una regla general",
+      "items": [
+        {
+          "label": "Regla",
+          "detail": "Weekdays at eight"
+        },
+        {
+          "label": "Excepción",
+          "detail": "Wednesday at ten"
+        },
+        {
+          "label": "Otro servicio",
+          "detail": "The return box"
+        }
+      ]
+    },
+    "iconos": [
+      "📆",
+      "🚪",
+      "🕒"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 14",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=98"
+      },
+      {
+        "name": "MINEDU · Inglés, 5.º de secundaria (p. digital 141)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=141"
+      },
+      {
+        "name": "British Council · Lectura B1",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b1"
+      },
+      {
+        "name": "British Council · Gramática B1 Y B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      }
+    ]
+  },
+  {
+    "id": "g11inl05",
+    "grade": 11,
+    "subject": "Inglés",
+    "competency": "Lee diversos tipos de textos escritos en inglés como lengua extranjera",
+    "unit": "Intenciones en relatos y reseñas",
+    "title": "Inferir una emoción con indicios convergentes",
+    "intro": "Los relatos pueden sugerir una emoción mediante actos y objetos. Una inferencia sólida integra varias señales y distingue lo probable de lo que se dice literalmente.",
+    "sections": [
+      {
+        "title": "Texto para contrastar",
+        "text": "Before stepping onto the stage, Leo checked his first line again. His hands shook as he unfolded the page. When the audience smiled, he finally took a deep breath."
+      },
+      {
+        "title": "Indicios que se apoyan",
+        "text": "Checked again puede indicar atención o inseguridad. Hands shook añade una señal física. El cambio después de la sonrisa del público permite proponer una interpretación prudente sin diagnosticar al personaje."
+      }
+    ],
+    "problem": "«Nora kept looking at the clock. When the bus appeared, she stopped pacing». ¿Qué emoción resulta probable antes de ver el bus?",
+    "steps": [
+      "Relaciona la mirada repetida al reloj con el hecho de caminar de un lado a otro.",
+      "Observa que la caminata termina al aparecer el bus. La escena sugiere inquietud durante la espera."
+    ],
+    "answer": "Nora parece preocupada por la llegada del bus. No sabemos si llegó tarde.",
+    "research": "Inventa una escena donde un personaje pasa de la duda a la calma sin nombrar emociones. Pide a otra persona dos pistas que respalden su interpretación.",
+    "prompt": "Escribe una escena breve y espera que distinga dos hechos narrados de una emoción que solo puedo inferir. Usa ejemplos ficticios en inglés. Espera mi intento y explica en castellano qué efecto produce mi elección.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué lectura del pasaje sobre Leo se apoya en más de una pista?",
+      "options": [
+        "Decide retirarse del escenario.",
+        "Parece nervioso antes de presentarse.",
+        "Está molesto porque perdió la página."
+      ],
+      "correct": 1,
+      "hint": "Combina la revisión de la frase y el movimiento de las manos.",
+      "explanation": "La revisión repetida y el temblor apoyan la inferencia de nervios. El texto no informa que abandone la presentación."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Copia el verbo en pasado que describe el movimiento de las manos de Leo.",
+        "answers": [
+          "shook"
+        ],
+        "explanation": "His hands shook indica que las manos le temblaban.",
+        "hint": "Es el pasado de shake."
+      },
+      {
+        "type": "choice",
+        "q": "¿Cuál de estas afirmaciones es explícita en la escena del escenario?",
+        "options": [
+          "Leo won a prize.",
+          "Leo had never performed before.",
+          "The audience smiled."
+        ],
+        "correct": 2,
+        "hint": "Busca una acción narrada directamente.",
+        "explanation": "La sonrisa aparece en el relato. Se desconoce la experiencia previa y el desenlace del evento."
+      }
+    ],
+    "diagram": {
+      "title": "Inferir una emoción con indicios convergentes",
+      "items": [
+        {
+          "label": "Acción",
+          "detail": "Checked his line again"
+        },
+        {
+          "label": "Gesto",
+          "detail": "His hands shook."
+        },
+        {
+          "label": "Cambio",
+          "detail": "A deep breath"
+        }
+      ]
+    },
+    "iconos": [
+      "📖",
+      "💭",
+      "🎤"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 14",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=98"
+      },
+      {
+        "name": "MINEDU · Inglés, 5.º de secundaria (p. digital 141)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=141"
+      },
+      {
+        "name": "British Council · Lectura B1",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b1"
+      },
+      {
+        "name": "British Council · Gramática B1 Y B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      }
+    ]
+  },
+  {
+    "id": "g11inl06",
+    "grade": 11,
+    "subject": "Inglés",
+    "competency": "Lee diversos tipos de textos escritos en inglés como lengua extranjera",
+    "unit": "Intenciones en relatos y reseñas",
+    "title": "Distinguir una reseña de una sinopsis",
+    "intro": "Una sinopsis presenta el contenido de una obra. Una reseña puede incluir ese resumen y además valorar decisiones del autor para orientar al lector. Busca expresiones que dependan del criterio de quien escribe.",
+    "sections": [
+      {
+        "title": "Texto para contrastar",
+        "text": "The novel follows two sisters who travel across the Andes. Its short chapters make the journey easy to follow. However, the final chapter feels rushed."
+      },
+      {
+        "title": "La valoración y su alcance",
+        "text": "La travesía pertenece a la trama. Easy to follow evalúa el efecto de los capítulos y feels rushed juzga el ritmo del desenlace. However marca una reserva dentro de una valoración que incluye un aspecto favorable."
+      }
+    ],
+    "problem": "«The story takes place in Cusco. Its dialogue sounds natural, although the opening is slow». ¿Qué parte conservarías para una sinopsis neutral?",
+    "steps": [
+      "Separa la ubicación narrada de los juicios sobre diálogo y ritmo.",
+      "Retira las dos valoraciones para no presentar una impresión personal como parte de la trama."
+    ],
+    "answer": "«The story takes place in Cusco.»",
+    "research": "Crea para un cuento imaginario una sinopsis de dos oraciones y una reseña de tres. Subraya el criterio que respalda tu valoración.",
+    "prompt": "Muéstrame una reseña de ficción y pídeme extraer únicamente la información que usaría una sinopsis. Usa ejemplos ficticios en inglés. Espera mi intento y explica en castellano qué efecto produce mi elección.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué ventaja atribuye la reseña de las hermanas a los capítulos breves?",
+      "options": [
+        "El viaje resulta fácil de seguir.",
+        "La trama incluye más personajes.",
+        "El final resulta más extenso."
+      ],
+      "correct": 0,
+      "hint": "Fíjate en la estructura make the journey…",
+      "explanation": "Easy to follow señala la facilidad para seguir la historia."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Recupera el conector que introduce la crítica al capítulo final.",
+        "answers": [
+          "however"
+        ],
+        "explanation": "However anuncia un contraste con el elogio anterior.",
+        "hint": "Es la primera palabra de la última oración."
+      },
+      {
+        "type": "choice",
+        "q": "¿Para qué lector sería más útil la reserva final de la reseña?",
+        "options": [
+          "Para quien valora un desenlace desarrollado con calma.",
+          "Para quien busca el precio de la edición.",
+          "Para quien necesita el nombre de la editorial."
+        ],
+        "correct": 0,
+        "hint": "Piensa en el sentido de rushed.",
+        "explanation": "La observación se refiere a la rapidez del cierre, un criterio de ritmo narrativo."
+      }
+    ],
+    "diagram": {
+      "title": "Distinguir una reseña de una sinopsis",
+      "items": [
+        {
+          "label": "Trama",
+          "detail": "Two sisters travel."
+        },
+        {
+          "label": "Ventaja",
+          "detail": "Easy to follow"
+        },
+        {
+          "label": "Reserva",
+          "detail": "The ending feels rushed."
+        }
+      ]
+    },
+    "iconos": [
+      "📘",
+      "⭐",
+      "✍️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 14",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=98"
+      },
+      {
+        "name": "MINEDU · Inglés, 5.º de secundaria (p. digital 141)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=141"
+      },
+      {
+        "name": "British Council · Lectura B1",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b1"
+      },
+      {
+        "name": "British Council · Gramática B1 Y B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      }
+    ]
+  },
+  {
+    "id": "g11inl07",
+    "grade": 11,
+    "subject": "Inglés",
+    "competency": "Lee diversos tipos de textos escritos en inglés como lengua extranjera",
+    "unit": "Intenciones en relatos y reseñas",
+    "title": "Deducir el sentido de una palabra por contraste",
+    "intro": "Un adjetivo desconocido puede aclararse por una comparación cercana. Prueba un significado provisional y verifica que funcione en las demás oraciones antes de consultarlo en un diccionario.",
+    "sections": [
+      {
+        "title": "Texto para contrastar",
+        "text": "Unlike the lush valley below, the hillside was bare. Only a few plants grew between the rocks. The photographer chose the contrast for the cover."
+      },
+      {
+        "title": "Dos pistas para bare",
+        "text": "Unlike enfrenta dos paisajes. La frase only a few plants reduce la cantidad de vegetación de la ladera. En este contexto, bare comunica que hay poca cobertura vegetal. En otro texto podría referirse a una pared sin adornos."
+      }
+    ],
+    "problem": "«The first room was crowded, whereas the second was nearly empty». ¿Cómo explicarías crowded a partir de la segunda parte?",
+    "steps": [
+      "Reconoce que whereas contrasta las dos salas.",
+      "Invierte la baja ocupación de nearly empty para interpretar el estado de la primera."
+    ],
+    "answer": "Crowded indica que había mucha gente en la primera sala.",
+    "research": "Escribe un paisaje de dos oraciones que permita deducir un adjetivo sin traducción. Pide al lector que justifique su hipótesis con dos pistas.",
+    "prompt": "Dame un contraste entre dos lugares y deja que proponga el significado de una palabra desconocida. Usa ejemplos ficticios en inglés. Espera mi intento y explica en castellano qué efecto produce mi elección.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué sentido de bare concuerda con la foto de la ladera?",
+      "options": [
+        "Con neblina espesa.",
+        "Con muchas plantas altas.",
+        "Con escasa vegetación."
+      ],
+      "correct": 2,
+      "hint": "Localiza la cantidad de plantas mencionada.",
+      "explanation": "Only a few plants explica qué rasgo de la ladera contrasta con el valle frondoso."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Copia la primera palabra que introduce el contraste entre valle y ladera.",
+        "answers": [
+          "unlike"
+        ],
+        "explanation": "Unlike anuncia que se compararán paisajes de características distintas.",
+        "hint": "Significa a diferencia de."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué frase usa bare con un sentido diferente del de la ladera?",
+        "options": [
+          "Almost no grass grew on the bare ground.",
+          "Only rocks covered the bare hill.",
+          "The walls were bare after we removed the posters."
+        ],
+        "correct": 2,
+        "hint": "Determina qué elemento falta en cada caso.",
+        "explanation": "En la pared faltan adornos. En los otros casos se habla de cobertura vegetal."
+      }
+    ],
+    "diagram": {
+      "title": "Deducir el sentido de una palabra por contraste",
+      "items": [
+        {
+          "label": "Señal",
+          "detail": "Unlike"
+        },
+        {
+          "label": "Pista",
+          "detail": "Only a few plants"
+        },
+        {
+          "label": "Sentido",
+          "detail": "Almost no vegetation"
+        }
+      ]
+    },
+    "iconos": [
+      "📚",
+      "🌱",
+      "🌧️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 14",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=98"
+      },
+      {
+        "name": "MINEDU · Inglés, 5.º de secundaria (p. digital 141)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=141"
+      },
+      {
+        "name": "British Council · Lectura B1",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b1"
+      },
+      {
+        "name": "British Council · Gramática B1 Y B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      }
+    ]
+  },
+  {
+    "id": "g11inl08",
+    "grade": 11,
+    "subject": "Inglés",
+    "competency": "Lee diversos tipos de textos escritos en inglés como lengua extranjera",
+    "unit": "Intenciones en relatos y reseñas",
+    "title": "Evaluar el punto de vista de quien narra",
+    "intro": "Un narrador en primera persona puede informar de lo que ve y contar sus propias conjeturas. Expresiones como I assumed avisan que una explicación pertenece al punto de vista del narrador.",
+    "sections": [
+      {
+        "title": "Texto para contrastar",
+        "text": "I saw Rosa leave the meeting early. I assumed she disliked our plan. Later I found a note saying she had a medical appointment."
+      },
+      {
+        "title": "Una inferencia que necesita revisión",
+        "text": "I saw registra la salida. I assumed introduce un motivo supuesto. La nota aporta otra explicación. Aun con la nota, desconocemos la opinión de Rosa sobre el plan porque ninguna frase la expresa."
+      }
+    ],
+    "problem": "«I thought he ignored my invitation. Then I learnt the letter had never arrived». ¿Qué juicio revisarías?",
+    "steps": [
+      "Identifica la intención de ignorar como una interpretación del narrador.",
+      "Relaciona la falta de entrega con la posibilidad de que el destinatario nunca conociera la invitación."
+    ],
+    "answer": "Conviene retirar la afirmación de que la ignoró deliberadamente. El texto solo confirma un problema de entrega.",
+    "research": "Cuenta una escena ficticia desde dos voces con información desigual. Distingue en cada relato una observación y una suposición.",
+    "prompt": "Escribe un breve relato en primera persona y revela después un dato que me obligue a reconsiderar mi interpretación. Usa ejemplos ficticios en inglés. Espera mi intento y explica en castellano qué efecto produce mi elección.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué sigue sin conocerse sobre Rosa?",
+      "options": [
+        "El hecho de que salió temprano.",
+        "Su valoración del plan.",
+        "La existencia de una nota."
+      ],
+      "correct": 1,
+      "hint": "Separa lo observado de la intención atribuida.",
+      "explanation": "La nota menciona una cita y no ofrece una evaluación del plan."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué verbo en pasado introduce la suposición del narrador sobre Rosa?",
+        "answers": [
+          "assumed"
+        ],
+        "explanation": "Assumed marca el paso de una observación a una hipótesis personal.",
+        "hint": "Sigue a I en la segunda oración."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué frase informa únicamente de lo que se vio en la reunión?",
+        "options": [
+          "Rosa thought the plan was unfair.",
+          "Rosa left early.",
+          "Rosa wanted to stop the project."
+        ],
+        "correct": 1,
+        "hint": "Evita atribuir un pensamiento que nadie expresó.",
+        "explanation": "La salida temprana fue observada. Los motivos adicionales serían interpretaciones."
+      }
+    ],
+    "diagram": {
+      "title": "Evaluar el punto de vista de quien narra",
+      "items": [
+        {
+          "label": "Hecho",
+          "detail": "She left early."
+        },
+        {
+          "label": "Suposición",
+          "detail": "I assumed…"
+        },
+        {
+          "label": "Nueva pista",
+          "detail": "A note about an appointment"
+        }
+      ]
+    },
+    "iconos": [
+      "📖",
+      "👁️",
+      "✉️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 14",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=98"
+      },
+      {
+        "name": "MINEDU · Inglés, 5.º de secundaria (p. digital 141)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=141"
+      },
+      {
+        "name": "British Council · Lectura B1",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b1"
+      },
+      {
+        "name": "British Council · Gramática B1 Y B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      }
+    ]
+  },
+  {
+    "id": "g11inl09",
+    "grade": 11,
+    "subject": "Inglés",
+    "competency": "Lee diversos tipos de textos escritos en inglés como lengua extranjera",
+    "unit": "Leer noticias y comparar evidencias",
+    "title": "Contrastar un titular con el alcance de una muestra",
+    "intro": "Un titular puede extender un resultado a un grupo mayor del estudiado. Identifica a quiénes se preguntó, cuántos respondieron y qué eligieron antes de aceptar una generalización.",
+    "sections": [
+      {
+        "title": "Texto para contrastar",
+        "text": "Headline: Teenagers prefer digital books. Report: Eighteen of the thirty students in one reading club chose digital copies. The survey took place online."
+      },
+      {
+        "title": "Quiénes sostienen la afirmación",
+        "text": "El titular nombra a adolescentes en general. El cuerpo delimita un club y una forma de consulta que podría favorecer a lectores conectados. La mayoría dentro de esa muestra no establece una preferencia entre todos los adolescentes."
+      }
+    ],
+    "problem": "«All students cycle to school», afirma un titular. La nota informa que doce miembros de un club ciclista van en bicicleta. ¿Cómo ajustarías el titular?",
+    "steps": [
+      "Retira all students porque el informe menciona solo miembros de un club.",
+      "Conserva el número observado junto con el modo de transporte."
+    ],
+    "answer": "«Twelve cycling club members ride to school.»",
+    "research": "Inventa un sondeo con doce respuestas. Escribe un titular que exagere y otro que respete la muestra. Explica qué palabra produce la diferencia.",
+    "prompt": "Muéstrame el titular de una encuesta ficticia y sus datos para que limite la afirmación al grupo que respondió. Usa ejemplos ficticios en inglés. Espera mi intento y explica en castellano qué efecto produce mi elección.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué titular se sostiene con los datos del club de lectura?",
+      "options": [
+        "Most respondents in one club chose digital copies.",
+        "All young readers prefer printed books.",
+        "Digital books are cheaper for every school."
+      ],
+      "correct": 0,
+      "hint": "Compara el grupo nombrado con el que respondió.",
+      "explanation": "Dieciocho de treinta son mayoría en ese grupo. No se midieron costos ni preferencias de todas las escuelas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Qué porcentaje del grupo encuestado eligió copias digitales? Escribe solo el número.",
+        "answers": [
+          "60"
+        ],
+        "explanation": "18/30 equivale a seis décimos, es decir, 60 %.",
+        "hint": "Divide dieciocho entre treinta y multiplica por cien."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué limitación podría derivarse de la modalidad del sondeo?",
+        "options": [
+          "Students with limited internet access may be underrepresented.",
+          "The report measured the price of each copy.",
+          "Every student in the country took part."
+        ],
+        "correct": 0,
+        "hint": "Piensa quién podría tener dificultad para participar.",
+        "explanation": "Una encuesta en línea puede representar menos a personas con acceso limitado. Es una posibilidad que se debe verificar."
+      }
+    ],
+    "diagram": {
+      "title": "Contrastar un titular con el alcance de una muestra",
+      "items": [
+        {
+          "label": "Titular",
+          "detail": "Teenagers"
+        },
+        {
+          "label": "Grupo real",
+          "detail": "One reading club"
+        },
+        {
+          "label": "Resultado",
+          "detail": "18 out of 30"
+        }
+      ]
+    },
+    "iconos": [
+      "📰",
+      "📊",
+      "🔍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 14",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=98"
+      },
+      {
+        "name": "MINEDU · Inglés, 5.º de secundaria (p. digital 141)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=141"
+      },
+      {
+        "name": "British Council · Lectura B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b2"
+      },
+      {
+        "name": "British Council · Gramática B1 Y B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      }
+    ]
+  },
+  {
+    "id": "g11inl10",
+    "grade": 11,
+    "subject": "Inglés",
+    "competency": "Lee diversos tipos de textos escritos en inglés como lengua extranjera",
+    "unit": "Leer noticias y comparar evidencias",
+    "title": "Ordenar hechos anteriores a una noticia",
+    "intro": "En una crónica, el pasado perfecto sitúa un hecho antes de otro punto del pasado. El orden en que se cuentan los sucesos puede diferir del orden en que ocurrieron.",
+    "sections": [
+      {
+        "title": "Texto para contrastar",
+        "text": "When the reporter reached the station, the last train had already left. She interviewed two passengers who had missed it. Her report aired that evening."
+      },
+      {
+        "title": "Reconstrucción temporal",
+        "text": "Had already left ubica la partida antes de la llegada de la reportera. Interviewed ocurre después de llegar y aired that evening lleva al cierre del día. No deduzcas una hora exacta a partir de already."
+      }
+    ],
+    "problem": "«The hall had closed when we arrived, so we spoke to the guide outside». ¿Qué pasó primero y por qué hablaron afuera?",
+    "steps": [
+      "Ubica had closed antes de arrived.",
+      "Relaciona so con la consecuencia disponible al encontrar cerrado el local."
+    ],
+    "answer": "La sala cerró antes de que llegaran. Por ello hablaron con la guía afuera.",
+    "research": "Reordena un relato ficticio de tres momentos para comenzar por el último. Marca qué tiempos verbales permiten recuperar el orden real.",
+    "prompt": "Crea una crónica en la que un hecho anterior se mencione al final y espera que reconstruya su secuencia. Usa ejemplos ficticios en inglés. Espera mi intento y explica en castellano qué efecto produce mi elección.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué había ocurrido al llegar la reportera a la estación?",
+      "options": [
+        "La entrevista ya había terminado.",
+        "El informe ya se había emitido.",
+        "El último tren ya había partido."
+      ],
+      "correct": 2,
+      "hint": "Busca el pasado perfecto de la primera oración.",
+      "explanation": "Had already left sitúa la partida antes de la llegada."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Copia el participio del verbo leave que aparece en la noticia.",
+        "answers": [
+          "left"
+        ],
+        "explanation": "Left funciona como participio de leave en had left.",
+        "hint": "Aparece después de already."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué secuencia respeta el relato de la estación?",
+        "options": [
+          "Interview, broadcast, departure.",
+          "Departure, interview, broadcast.",
+          "Broadcast, departure, interview."
+        ],
+        "correct": 1,
+        "hint": "El informe se emitió esa noche.",
+        "explanation": "La partida antecede a la entrevista y esta aporta información para la emisión posterior."
+      }
+    ],
+    "diagram": {
+      "title": "Ordenar hechos anteriores a una noticia",
+      "items": [
+        {
+          "label": "Antes",
+          "detail": "The train had left."
+        },
+        {
+          "label": "Después",
+          "detail": "She interviewed passengers."
+        },
+        {
+          "label": "Cierre",
+          "detail": "The report aired."
+        }
+      ]
+    },
+    "iconos": [
+      "🕒",
+      "📰",
+      "🚉"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 14",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=98"
+      },
+      {
+        "name": "MINEDU · Inglés, 5.º de secundaria (p. digital 141)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=141"
+      },
+      {
+        "name": "British Council · Lectura B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b2"
+      },
+      {
+        "name": "British Council · Gramática B1 Y B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      }
+    ]
+  },
+  {
+    "id": "g11inl11",
+    "grade": 11,
+    "subject": "Inglés",
+    "competency": "Lee diversos tipos de textos escritos en inglés como lengua extranjera",
+    "unit": "Leer noticias y comparar evidencias",
+    "title": "Diferenciar causa, coincidencia y duda en una noticia",
+    "intro": "Que un resultado aumente después de una intervención permite ordenar los hechos. Para atribuirle el cambio, examina también qué más ocurrió y cómo expresa la fuente su grado de certeza.",
+    "sections": [
+      {
+        "title": "Texto para contrastar",
+        "text": "Library visits rose after a new mural was unveiled. The library also extended its opening hours that week. The director said the mural might have attracted new visitors."
+      },
+      {
+        "title": "El alcance de might have",
+        "text": "After señala secuencia temporal. Also incorpora un segundo cambio que puede influir. Might have attracted formula una explicación posible de un resultado pasado. Sustituirlo por caused aumentaría la certeza sin nueva evidencia."
+      }
+    ],
+    "problem": "«Sales increased after the redesign. Prices also fell». ¿Qué limitación añadirías a una nota sobre el éxito del diseño?",
+    "steps": [
+      "Reconoce que cambiaron tanto el diseño como los precios.",
+      "Formula la explicación alternativa con may have y el participio affected."
+    ],
+    "answer": "«Lower prices may have affected sales too.»",
+    "research": "Redacta una noticia ficticia con dos cambios simultáneos y un efecto. Reescríbela sustituyendo una atribución absoluta por una hipótesis y explica la diferencia.",
+    "prompt": "Preséntame un dato escolar inventado con dos causas posibles y deja que señale las palabras que expresan incertidumbre. Usa ejemplos ficticios en inglés. Espera mi intento y explica en castellano qué efecto produce mi elección.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué otra explicación de las visitas se menciona además del mural?",
+      "options": [
+        "El horario se amplió.",
+        "Se regalaron libros ese día.",
+        "La biblioteca cobró una tarifa nueva."
+      ],
+      "correct": 0,
+      "hint": "Localiza el segundo cambio de esa semana.",
+      "explanation": "Extended its opening hours indica que hubo más tiempo para visitar el local."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Recupera el modal que limita la certeza de la directora antes de have attracted.",
+        "answers": [
+          "might"
+        ],
+        "explanation": "Might have introduce una explicación posible para el incremento observado.",
+        "hint": "Aparece en la última oración."
+      },
+      {
+        "type": "choice",
+        "q": "¿Cuál sería una conclusión excesiva al resumir esta noticia?",
+        "options": [
+          "Visits rose that week.",
+          "Opening hours changed as well.",
+          "The mural alone caused the increase."
+        ],
+        "correct": 2,
+        "hint": "Busca una causa única presentada como segura.",
+        "explanation": "Alone excluye la intervención del horario sin contar con una prueba que la descarte."
+      }
+    ],
+    "diagram": {
+      "title": "Diferenciar causa, coincidencia y duda en una noticia",
+      "items": [
+        {
+          "label": "Observación",
+          "detail": "Visits rose."
+        },
+        {
+          "label": "Otra variable",
+          "detail": "Longer opening hours"
+        },
+        {
+          "label": "Hipótesis",
+          "detail": "Might have attracted visitors"
+        }
+      ]
+    },
+    "iconos": [
+      "📈",
+      "📰",
+      "☁️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 14",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=98"
+      },
+      {
+        "name": "MINEDU · Inglés, 5.º de secundaria (p. digital 141)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=141"
+      },
+      {
+        "name": "British Council · Lectura B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b2"
+      },
+      {
+        "name": "British Council · Gramática B1 Y B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      }
+    ]
+  },
+  {
+    "id": "g11inl12",
+    "grade": 11,
+    "subject": "Inglés",
+    "competency": "Lee diversos tipos de textos escritos en inglés como lengua extranjera",
+    "unit": "Leer noticias y comparar evidencias",
+    "title": "Relacionar un anuncio con una prueba independiente",
+    "intro": "Un anuncio suele destacar el mejor resultado posible. Lee las condiciones pequeñas y compáralas con la forma en que una prueba independiente midió el desempeño.",
+    "sections": [
+      {
+        "title": "Texto para contrastar",
+        "text": "Advertisement: The lamp runs for up to ten hours on a full charge. School trial: At maximum brightness, it lasted six hours. The advertisement does not specify the brightness setting."
+      },
+      {
+        "title": "Límite anunciado y dato observado",
+        "text": "Up to marca un máximo anunciado. No garantiza diez horas en todos los modos. At maximum brightness delimita el ensayo escolar. Compara carga, intensidad y duración antes de declarar que ambas fuentes se contradicen."
+      }
+    ],
+    "problem": "Una botella se anuncia con «Keeps drinks cool for up to eight hours». Un ensayo al sol reporta cinco. ¿Qué preguntarías antes de comparar?",
+    "steps": [
+      "Determina si los ocho corresponden a un límite y no a una duración fija.",
+      "Pide información sobre la temperatura y la exposición en el ensayo original."
+    ],
+    "answer": "«At what temperature was the bottle tested? Was it kept in the shade?»",
+    "research": "Crea una ficha de lectura para un producto imaginario con una promesa, dos condiciones de prueba y un resultado observado. Marca los datos faltantes.",
+    "prompt": "Inventa un anuncio con up to y una reseña con un dato inferior. Pídeme comparar las condiciones. Usa ejemplos ficticios en inglés. Espera mi intento y explica en castellano qué efecto produce mi elección.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué resultado se observó con el brillo máximo?",
+      "options": [
+        "Fourteen hours.",
+        "Six hours.",
+        "Ten hours."
+      ],
+      "correct": 1,
+      "hint": "Busca el dato de la prueba de la escuela.",
+      "explanation": "El ensayo escolar obtuvo seis horas bajo una condición concreta de brillo."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Completa la expresión del anuncio que señala un máximo. «Up ___ ten hours».",
+        "answers": [
+          "to"
+        ],
+        "explanation": "Up to establece un límite anunciado.",
+        "hint": "Se requiere la preposición posterior a up."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué comparación ayudaría a valorar la afirmación del anuncio?",
+        "options": [
+          "Repeat both tests at the same brightness with fully charged lamps.",
+          "Compare lamps of different sizes without recording the settings.",
+          "Assume every lamp must last exactly ten hours."
+        ],
+        "correct": 0,
+        "hint": "Busca las condiciones que deben coincidir.",
+        "explanation": "Fijar brillo y carga inicial vuelve más informativa la comparación entre las duraciones."
+      }
+    ],
+    "diagram": {
+      "title": "Relacionar un anuncio con una prueba independiente",
+      "items": [
+        {
+          "label": "Anuncio",
+          "detail": "Up to ten hours"
+        },
+        {
+          "label": "Prueba",
+          "detail": "Six hours"
+        },
+        {
+          "label": "Condición",
+          "detail": "Maximum brightness"
+        }
+      ]
+    },
+    "iconos": [
+      "💡",
+      "🔍",
+      "📝"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 14",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=98"
+      },
+      {
+        "name": "MINEDU · Inglés, 5.º de secundaria (p. digital 141)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=141"
+      },
+      {
+        "name": "British Council · Lectura B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b2"
+      },
+      {
+        "name": "British Council · Gramática B1 Y B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      }
+    ]
+  },
+  {
+    "id": "g11inl13",
+    "grade": 11,
+    "subject": "Inglés",
+    "competency": "Lee diversos tipos de textos escritos en inglés como lengua extranjera",
+    "unit": "Leer con una decisión en mente",
+    "title": "Descifrar un verbo frasal a partir de sus efectos",
+    "intro": "Un verbo frasal combina un verbo con una o más partículas. Su significado puede cambiar mucho según el contexto. Busca una consecuencia que permita descartar las interpretaciones que no encajan.",
+    "sections": [
+      {
+        "title": "Texto para contrastar",
+        "text": "The organisers put off the book exchange because of heavy rain. They asked us to keep our tickets for the following Saturday. No new registration is needed."
+      },
+      {
+        "title": "Pruebas para interpretar put off",
+        "text": "La mención del siguiente sábado y la validez de los boletos muestran que la actividad se aplaza. Put off puede tener otro sentido si su objeto es una persona que pierde el interés. Observa qué se modifica en cada caso."
+      }
+    ],
+    "problem": "«They called off the trip. Everyone received a full refund, and there will be no new date». ¿Qué diferencia hay con put off en la lectura?",
+    "steps": [
+      "Identifica la devolución total y la ausencia de otra fecha.",
+      "Contrasta esas pistas con la vigencia de los boletos para el intercambio."
+    ],
+    "answer": "Called off significa que la salida se canceló. El intercambio se pospuso.",
+    "research": "Redacta dos mensajes sobre un evento ficticio, uno de cancelación y otro de aplazamiento. Agrega una consecuencia distinta para quien tenía un boleto.",
+    "prompt": "Escribe dos avisos con verbos frasales y deja que deduzca la acción a partir de los efectos para los asistentes. Usa ejemplos ficticios en inglés. Espera mi intento y explica en castellano qué efecto produce mi elección.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué debe conservar quien ya se inscribió en el intercambio?",
+      "options": [
+        "The original ticket.",
+        "A refund receipt.",
+        "A new registration form."
+      ],
+      "correct": 0,
+      "hint": "Busca la instrucción que sigue a keep.",
+      "explanation": "Se pide mantener el boleto para el siguiente sábado sin otra inscripción."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Copia la partícula que completa put ___ con el sentido de aplazar en el texto.",
+        "answers": [
+          "off"
+        ],
+        "explanation": "Put off junto al nombre de una actividad indica un cambio a una fecha posterior.",
+        "hint": "Sigue al verbo put."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué aviso confirma una cancelación definitiva?",
+        "options": [
+          "The same tickets will be valid next month.",
+          "The event will not take place and all fees will be refunded.",
+          "The organisers will announce the new date soon."
+        ],
+        "correct": 1,
+        "hint": "Busca información sobre la continuidad del evento.",
+        "explanation": "La ausencia de evento y el reembolso distinguen este caso del simple cambio de fecha."
+      }
+    ],
+    "diagram": {
+      "title": "Descifrar un verbo frasal a partir de sus efectos",
+      "items": [
+        {
+          "label": "Motivo",
+          "detail": "Heavy rain"
+        },
+        {
+          "label": "Decisión",
+          "detail": "Put off the exchange"
+        },
+        {
+          "label": "Efecto",
+          "detail": "Keep your tickets"
+        }
+      ]
+    },
+    "iconos": [
+      "📅",
+      "📧",
+      "🔁"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 14",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=98"
+      },
+      {
+        "name": "MINEDU · Inglés, 5.º de secundaria (p. digital 141)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=141"
+      },
+      {
+        "name": "British Council · Lectura B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b2"
+      },
+      {
+        "name": "British Council · Gramática B1 Y B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      }
+    ]
+  },
+  {
+    "id": "g11inl14",
+    "grade": 11,
+    "subject": "Inglés",
+    "competency": "Lee diversos tipos de textos escritos en inglés como lengua extranjera",
+    "unit": "Leer con una decisión en mente",
+    "title": "Comparar requisitos de dos oportunidades",
+    "intro": "Al contrastar convocatorias, identifica los requisitos compartidos, los exclusivos y los que solo otorgan una ventaja. Una preferencia publicada no siempre excluye a quien carece de esa característica.",
+    "sections": [
+      {
+        "title": "Texto para contrastar",
+        "text": "The museum needs guides who can work on Saturdays. Previous experience is desirable but not essential. The archive needs volunteers on weekdays and requires basic computer skills."
+      },
+      {
+        "title": "Qué condición afecta a cada puesto",
+        "text": "Desirable expresa preferencia y not essential aclara su alcance. Requires introduce una condición del archivo. Evalúa cada perfil por separado antes de recomendar un puesto y limita tu respuesta a los datos publicados."
+      }
+    ],
+    "problem": "Una persona ficticia puede asistir de lunes a viernes y sabe manejar una computadora. Nunca ha guiado una visita. ¿Qué puesto coincide con su disponibilidad?",
+    "steps": [
+      "Compara weekdays con Saturdays para ubicar la coincidencia horaria.",
+      "Verifica el requisito técnico del archivo y distingue la experiencia previa opcional del museo."
+    ],
+    "answer": "El archivo es compatible con el horario y la habilidad declarados. Eso permite considerar la postulación, sin garantizar la selección.",
+    "research": "Elabora una matriz con dos voluntariados simulados y tres perfiles sin datos personales. Señala qué requisito falta comprobar en cada caso.",
+    "prompt": "Dame dos oportunidades ficticias con un requisito y una preferencia. Pídeme recomendar una a partir de un perfil. Usa ejemplos ficticios en inglés. Espera mi intento y explica en castellano qué efecto produce mi elección.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Puede considerar el puesto de guía alguien disponible los sábados y sin experiencia?",
+      "options": [
+        "Solo si puede trabajar de lunes a viernes.",
+        "No, se exige experiencia previa en el archivo.",
+        "Sí, la experiencia es deseable pero prescindible."
+      ],
+      "correct": 2,
+      "hint": "Identifica qué condición aparece como not essential.",
+      "explanation": "Se cumple el horario y el anuncio descarta que la experiencia sea imprescindible."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "¿Qué adjetivo de la convocatoria del museo significa deseable?",
+        "answers": [
+          "desirable"
+        ],
+        "explanation": "Desirable expresa una preferencia que se valora al evaluar perfiles.",
+        "hint": "Busca la palabra anterior a but not essential."
+      },
+      {
+        "type": "choice",
+        "q": "¿Cuál es una afirmación respaldada por el aviso del archivo?",
+        "options": [
+          "Basic computer skills are required.",
+          "Only experienced museum guides can apply.",
+          "All applicants must work on Saturdays."
+        ],
+        "correct": 0,
+        "hint": "Identifica el complemento de requires.",
+        "explanation": "El archivo pide conocimientos básicos de computación y disponibilidad entre semana."
+      }
+    ],
+    "diagram": {
+      "title": "Comparar requisitos de dos oportunidades",
+      "items": [
+        {
+          "label": "Museo",
+          "detail": "Saturday availability"
+        },
+        {
+          "label": "Preferencia",
+          "detail": "Previous experience"
+        },
+        {
+          "label": "Archivo",
+          "detail": "Weekdays and computer skills"
+        }
+      ]
+    },
+    "iconos": [
+      "📝",
+      "💻",
+      "🤝"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 14",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=98"
+      },
+      {
+        "name": "MINEDU · Inglés, 5.º de secundaria (p. digital 141)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=141"
+      },
+      {
+        "name": "British Council · Lectura B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b2"
+      },
+      {
+        "name": "British Council · Gramática B1 Y B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      }
+    ]
+  },
+  {
+    "id": "g11inl15",
+    "grade": 11,
+    "subject": "Inglés",
+    "competency": "Lee diversos tipos de textos escritos en inglés como lengua extranjera",
+    "unit": "Leer con una decisión en mente",
+    "title": "Evaluar un texto que intenta persuadir",
+    "intro": "Un llamado a la acción puede combinar una causa valiosa con una afirmación difícil de comprobar. Analiza quién intenta convencerte, qué conducta busca y con qué evidencia sostiene su promesa.",
+    "sections": [
+      {
+        "title": "Texto para contrastar",
+        "text": "Join our refill project and bring your own bottle. Together we can make our school waste-free in one week. Last month, our class used thirty fewer disposable cups."
+      },
+      {
+        "title": "De una evidencia parcial a una promesa total",
+        "text": "Join y bring apelan directamente al lector. Thirty fewer cups compara una categoría específica y un grupo. Waste-free amplía el resultado a todos los residuos de la escuela. La magnitud de esa promesa exige más datos."
+      }
+    ],
+    "problem": "Una campaña dice «Our class reused twenty boxes, so the whole town is now waste-free». ¿Qué parte conservarías para un informe?",
+    "steps": [
+      "Localiza la acción que se puede contar y la unidad de observación.",
+      "Separa la conclusión sobre el pueblo de lo que hizo la clase."
+    ],
+    "answer": "«Our class reused twenty boxes.» El dato respalda un logro del aula y no permite describir todos los residuos del pueblo.",
+    "research": "Transforma un lema ambiental inventado en una invitación que mantenga el entusiasmo y mencione un indicador que el aula sí pueda observar.",
+    "prompt": "Crea una campaña ficticia que combine una buena idea con una conclusión exagerada y pídeme revisarla. Usa ejemplos ficticios en inglés. Espera mi intento y explica en castellano qué efecto produce mi elección.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué conducta busca principalmente la campaña del texto?",
+      "options": [
+        "Publicar datos de cada estudiante.",
+        "Llevar una botella para volver a llenarla.",
+        "Comprar más vasos descartables."
+      ],
+      "correct": 1,
+      "hint": "Observa los imperativos del inicio.",
+      "explanation": "Join y bring presentan la invitación a participar llevando una botella propia."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Cuántos vasos descartables menos usó el aula en el periodo informado? Escribe la cantidad en cifras.",
+        "answers": [
+          "30"
+        ],
+        "explanation": "Thirty indica treinta y fewer expresa una disminución respecto a una referencia.",
+        "hint": "Traduce thirty fewer cups a una diferencia."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué dato ayudaría a evaluar la promesa para toda la escuela?",
+        "options": [
+          "The number of colours on the campaign poster.",
+          "The favourite bottle design of one participant.",
+          "The amount of each kind of waste before and after the project."
+        ],
+        "correct": 2,
+        "hint": "Piensa en la amplitud de waste-free.",
+        "explanation": "El peso o cantidad de todos los tipos de residuos permitiría evaluar una afirmación que abarca al colegio."
+      }
+    ],
+    "diagram": {
+      "title": "Evaluar un texto que intenta persuadir",
+      "items": [
+        {
+          "label": "Llamado",
+          "detail": "Bring your own bottle."
+        },
+        {
+          "label": "Dato",
+          "detail": "Thirty fewer cups"
+        },
+        {
+          "label": "Promesa",
+          "detail": "A waste-free school"
+        }
+      ]
+    },
+    "iconos": [
+      "📣",
+      "♻️",
+      "📊"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 14",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=98"
+      },
+      {
+        "name": "MINEDU · Inglés, 5.º de secundaria (p. digital 141)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=141"
+      },
+      {
+        "name": "British Council · Lectura B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b2"
+      },
+      {
+        "name": "British Council · Gramática B1 Y B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      }
+    ]
+  },
+  {
+    "id": "g11inl16",
+    "grade": 11,
+    "subject": "Inglés",
+    "competency": "Lee diversos tipos de textos escritos en inglés como lengua extranjera",
+    "unit": "Leer con una decisión en mente",
+    "title": "Integrar dos perspectivas antes de recomendar",
+    "intro": "Dos fuentes pueden valorar de manera distinta un mismo servicio porque se fijan en necesidades diferentes. Una recomendación útil identifica al usuario, combina lo compatible y señala qué debe comprobar todavía.",
+    "sections": [
+      {
+        "title": "Texto para contrastar",
+        "text": "Museum guide: An accessible route connects the entrance to all ground-floor galleries. Visitor review: I enjoyed the ground floor, but the lift was out of service on Tuesday. The temporary exhibition is upstairs."
+      },
+      {
+        "title": "Alcance espacial y temporal",
+        "text": "Ground-floor delimita la ruta informada. Upstairs indica otra planta. On Tuesday limita el testimonio a un día. Ambas fuentes pueden ser veraces y aun así dejar sin respuesta una pregunta sobre el acceso actual a la muestra temporal."
+      }
+    ],
+    "problem": "Alguien necesita un recorrido sin escaleras y quiere ver la muestra temporal el viernes. ¿Qué consulta conviene hacer antes de ir?",
+    "steps": [
+      "Relaciona la ubicación de la exposición con el alcance de la ruta de la planta baja.",
+      "Pregunta por el funcionamiento actual del ascensor o una alternativa accesible para el viernes."
+    ],
+    "answer": "«Will the lift be working on Friday, or is there another step-free route to the exhibition?»",
+    "research": "Prepara una recomendación para una visita simulada a un museo peruano. Usa dos reseñas ficticias con fechas y servicios distintos, y conserva una pregunta pendiente.",
+    "prompt": "Dame dos testimonios de fechas distintas sobre un espacio cultural. Espera que distinga los datos compatibles de los que necesitan actualización. Usa ejemplos ficticios en inglés. Espera mi intento y explica en castellano qué efecto produce mi elección.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué recorrido confirma la guía del museo?",
+      "options": [
+        "Desde la biblioteca hasta la exposición del piso superior.",
+        "Por todas las salas mediante ascensor en cualquier fecha.",
+        "Desde la entrada a las salas de la planta baja."
+      ],
+      "correct": 2,
+      "hint": "Revisa la expresión que modifica galleries.",
+      "explanation": "All ground-floor galleries incluye las salas del primer nivel y no las de la planta superior."
+    },
+    "extras": [
+      {
+        "type": "word",
+        "q": "Copia la palabra que indica que la muestra temporal está en un piso superior.",
+        "answers": [
+          "upstairs"
+        ],
+        "explanation": "Upstairs señala una planta más alta en el edificio.",
+        "hint": "Aparece al final de la tercera oración."
+      },
+      {
+        "type": "choice",
+        "q": "¿Por qué la reseña del martes no basta para planificar el viernes?",
+        "options": [
+          "The lift may have been repaired since then.",
+          "The review says the exhibition has closed.",
+          "The guide states that every route uses stairs."
+        ],
+        "correct": 0,
+        "hint": "Atiende a la fecha de la experiencia.",
+        "explanation": "El testimonio es válido para el martes, pero el estado del ascensor puede cambiar."
+      }
+    ],
+    "diagram": {
+      "title": "Integrar dos perspectivas antes de recomendar",
+      "items": [
+        {
+          "label": "Acceso descrito",
+          "detail": "Ground-floor galleries"
+        },
+        {
+          "label": "Experiencia",
+          "detail": "Out of service on Tuesday"
+        },
+        {
+          "label": "Duda",
+          "detail": "A step-free route on Friday"
+        }
+      ]
+    },
+    "iconos": [
+      "🏛️",
+      "🗺️",
+      "📝"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 14",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=98"
+      },
+      {
+        "name": "MINEDU · Inglés, 5.º de secundaria (p. digital 141)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=141"
+      },
+      {
+        "name": "British Council · Lectura B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b2"
+      },
+      {
+        "name": "British Council · Gramática B1 Y B2",
+        "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      }
+    ]
+  }
+]

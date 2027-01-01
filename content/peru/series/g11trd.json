@@ -1,0 +1,1770 @@
+[
+  {
+    "id": "g11trd01",
+    "grade": 11,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Administrar una comunidad de aprendizaje",
+    "title": "Dos equipos, un mismo archivo de trabajo",
+    "intro": "Configurar un entorno digital empieza por precisar qué debe poder hacer el equipo con sus dispositivos, aun cuando cambie la conexión. Una prueba completa incluye guardar, volver a abrir y reconocer la versión vigente.",
+    "sections": [
+      {
+        "title": "Compatibilidad y recursos",
+        "text": "Un archivo puede abrirse en el celular y perder fórmulas al exportarlo. Prueba con dos filas ficticias. Cambia una cantidad, verifica el total y comprueba qué se conserva al abrirlo en la segunda aplicación."
+      },
+      {
+        "title": "Evitar copias en conflicto",
+        "text": "Si solo hay conexión por turnos, acuerden quién modifica el original y cuándo entrega la siguiente versión. Guarden una copia fechada, un breve registro del cambio y una versión ligera para lectura. Cierren la sesión en equipos compartidos."
+      }
+    ],
+    "problem": "Una biblioteca simulada tiene una tableta sin conexión por la tarde y una computadora con conexión por la mañana. Dos grupos cambiaron por separado el inventario del lunes. ¿Cómo reunirlo?",
+    "steps": [
+      "Recupera la copia común del lunes y compara los cambios de cada grupo por código de libro, incluso los que afectan la misma fila.",
+      "Pide al responsable resolver diferencias antes de consolidar y abre el resultado en ambos equipos. Registra versión y turno."
+    ],
+    "answer": "Deja un original conciliado para el siguiente turno y copias identificadas para consulta. Conservar solo el último archivo recibido podría borrar el trabajo del otro grupo.",
+    "research": "Simula dos ediciones en papel con cinco libros ficticios. Diseña una prueba que descubra la pérdida de una suma al cambiar de dispositivo.",
+    "prompt": "Ponme ante dos versiones de un catálogo que comparten una fila modificada. Ayúdame a decidir qué comparar antes de sincronizar. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué prueba confirma que un total sigue calculándose después de transferir una hoja?",
+      "options": [
+        "Comparar los totales visibles antes de modificar los datos.",
+        "Variar una entrada y comprobar que el resultado cambia en la cantidad prevista.",
+        "Comprobar que se mantuvieron la letra y el nombre de la hoja."
+      ],
+      "correct": 1,
+      "hint": "Una cifra fija puede parecer una fórmula.",
+      "explanation": "Al editar un valor conocido y anticipar el nuevo total se distingue la fórmula activa de una copia estática."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En un ensayo, el inventario común tiene 45 ejemplares. Un turno agrega 6 y otro registra la salida de 4 distintos. ¿Qué total debe mostrar la versión conciliada?",
+        "answers": [
+          "47"
+        ],
+        "explanation": "Los dos movimientos son independientes. Con 45 + 6 − 4 quedan 47 ejemplares.",
+        "hint": "Aplica ambos cambios al original una sola vez."
+      },
+      {
+        "type": "choice",
+        "q": "¿Cómo evitar que dos turnos sin conexión editen simultáneamente el original?",
+        "options": [
+          "Marcar ambas copias como definitivas y usar la de mayor tamaño.",
+          "Dar permiso de edición a cada lector y guardar al final del día.",
+          "Acordar un responsable de edición por turno con entrega confirmada y copias de consulta."
+        ],
+        "correct": 2,
+        "hint": "Considera quién conserva el control del original en cada momento.",
+        "explanation": "El relevo confirmado deja una sola versión en edición y permite consultar las demás sin alterar el trabajo pendiente."
+      }
+    ],
+    "diagram": {
+      "title": "Dos equipos, un mismo archivo de trabajo",
+      "items": [
+        {
+          "label": "Equipo",
+          "detail": "Probar el formato"
+        },
+        {
+          "label": "Turno",
+          "detail": "Identificar la versión"
+        },
+        {
+          "label": "Relevo",
+          "detail": "Conciliar y verificar"
+        }
+      ]
+    },
+    "iconos": [
+      "💻",
+      "📁",
+      "🔄"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 28",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales, 5.º de secundaria (p. digital 219)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=219"
+      },
+      {
+        "name": "MINEDU · La plataforma educativa PerúEduca",
+        "url": "https://www.gob.pe/institucion/minedu/noticias/1242110-plataforma-perueduca-del-minedu-se-consolida-como-herramienta-clave-para-conectar-a-mas-docentes-y-estudiantes-con-la-educacion"
+      },
+      {
+        "name": "MINEDU · Competencias digitales en el colegio",
+        "url": "https://www.gob.pe/institucion/minedu/noticias/1299782-minedu-y-junior-achievement-fortaleceran-competencias-digitales-de-escolares"
+      },
+      {
+        "name": "ANPD · Material sobre protección de datos personales durante las clases (2026)",
+        "url": "https://www.gob.pe/institucion/anpd/informes-publicaciones/7913680-proteccion-de-datos-personales-durante-las-clases-escolares"
+      }
+    ]
+  },
+  {
+    "id": "g11trd02",
+    "grade": 11,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Administrar una comunidad de aprendizaje",
+    "title": "La identidad que revela una publicación",
+    "intro": "La identidad digital se construye también con datos que otras personas pueden relacionar. Una foto sin nombres puede revelar el colegio por el escudo, la ubicación por el fondo y el turno por un horario visible.",
+    "sections": [
+      {
+        "title": "Auditar el contenido",
+        "text": "Revisa imagen, pie de foto, nombre de archivo, comentarios y datos de ubicación. Pregunta cuáles necesita realmente la audiencia. Para mostrar el mecanismo de una maqueta suele bastar una ilustración propia del objeto."
+      },
+      {
+        "title": "Controlar el alcance",
+        "text": "Distingue el espacio de coordinación escolar y la muestra abierta. Comprueba con el docente los permisos y las autorizaciones. Ensaya con una vista de visitante antes de difundir. Un enlace reenviado puede ampliar la audiencia."
+      }
+    ],
+    "problem": "Para una feria ficticia se prepara una imagen con iniciales en los mandiles, lista de asistencia al fondo y un mapa del trayecto. Se quiere explicar cómo encajan dos piezas. ¿Qué publicar?",
+    "steps": [
+      "Describe el objetivo y separa los datos necesarios para comprender el encaje de los que identifican a estudiantes.",
+      "Elabora un esquema del ensamble, elimina los datos personales de los créditos públicos y comprueba la vista final con el docente."
+    ],
+    "answer": "Un dibujo propio con dos piezas rotuladas y crédito colectivo permite explicar el ensamble sin exponer la lista, la ruta ni los mandiles.",
+    "research": "Dibuja una pantalla ficticia de entrega de trabajos. Marca qué datos retirarías para convertirla en un ejemplo público y explica por qué.",
+    "prompt": "Dame una leyenda inventada que revele indirectamente una identidad. Invítame a reformularla para una muestra pública. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Por qué reemplazar un nombre por iniciales puede resultar insuficiente?",
+      "options": [
+        "El horario, la foto y el grupo podrían identificar a la misma persona.",
+        "Las iniciales impiden verificar la resolución de la imagen.",
+        "Las iniciales eliminan los datos de ubicación al exportar."
+      ],
+      "correct": 0,
+      "hint": "Imagina lo que puede inferir alguien que conoce el colegio.",
+      "explanation": "Varios datos indirectos pueden señalar a una persona cuando se consideran juntos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una ficha de prueba contiene ocho campos. Solo hacen falta título, material y función para el catálogo público. ¿Cuántos campos conviene omitir en esa versión?",
+        "answers": [
+          "5"
+        ],
+        "explanation": "Se conservan tres de ocho. Los otros cinco no son necesarios para explicar el objeto.",
+        "hint": "Cuenta los campos justificados por la finalidad."
+      },
+      {
+        "type": "choice",
+        "q": "La miniatura está revisada pero el enlace abre la carpeta entera. ¿Cómo corregir la publicación?",
+        "options": [
+          "Cambiar el nombre de la carpeta y conservar el permiso general.",
+          "Compartir únicamente la copia aprobada y verificar lo que puede abrir un visitante.",
+          "Reducir el tamaño de la miniatura y conservar el mismo enlace."
+        ],
+        "correct": 1,
+        "hint": "Distingue la imagen visible de los archivos a los que conduce.",
+        "explanation": "Restringir el destino a la copia aprobada reduce la exposición de borradores y datos internos."
+      }
+    ],
+    "diagram": {
+      "title": "La identidad que revela una publicación",
+      "items": [
+        {
+          "label": "Finalidad",
+          "detail": "Explicar el objeto"
+        },
+        {
+          "label": "Identidad",
+          "detail": "Revisar pistas indirectas"
+        },
+        {
+          "label": "Alcance",
+          "detail": "Probar como visitante"
+        }
+      ]
+    },
+    "iconos": [
+      "🔍",
+      "🖼️",
+      "🔒"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 28",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales, 5.º de secundaria (p. digital 219)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=219"
+      },
+      {
+        "name": "ANPD · Material sobre protección de datos personales durante las clases (2026)",
+        "url": "https://www.gob.pe/institucion/anpd/informes-publicaciones/7913680-proteccion-de-datos-personales-durante-las-clases-escolares"
+      },
+      {
+        "name": "MINJUSDH · Protección de datos personales de niñas y niños (2025)",
+        "url": "https://www.gob.pe/institucion/minjus/noticias/1095043-vacaciones-2025-minjusdh-te-aconseja-como-proteger-los-datos-personales-de-ninas-ninos-y-adolescentes"
+      },
+      {
+        "name": "MINJUSDH · Prevención del acoso en internet",
+        "url": "https://www.gob.pe/institucion/minjus/noticias/1132798-minjusdh-brinda-recomendaciones-para-prevenir-el-acoso-cibernetico-a-escolares-y-proteger-sus-datos-personales"
+      }
+    ]
+  },
+  {
+    "id": "g11trd03",
+    "grade": 11,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Administrar una comunidad de aprendizaje",
+    "title": "Permisos y moderación en una muestra virtual",
+    "intro": "En una comunidad virtual, un rol reúne tareas y permisos. La persona que revisa puede necesitar comentar, quien edita necesita cambiar el original y quien modera atiende los intercambios según acuerdos conocidos.",
+    "sections": [
+      {
+        "title": "Diseñar el relevo",
+        "text": "Traza una matriz con tareas por fila y roles por columna. Señala quién realiza la tarea y quién da conformidad. Al cerrar una ronda, retira los permisos temporales de quienes ya terminaron y conserva el registro de decisiones."
+      },
+      {
+        "title": "Moderar con criterios",
+        "text": "Una objeción al método merece respuesta con evidencia. Ante una agresión, detén la difusión según el protocolo escolar y avisa a un adulto responsable por el canal protegido. Evita exponer más a la persona afectada."
+      }
+    ],
+    "problem": "En un foro simulado una persona cuestiona el recuento de votos y otra publica una burla con una foto ajena. ¿Deben tratarse igual?",
+    "steps": [
+      "Distingue la pregunta sobre el procedimiento de la exposición de otra persona.",
+      "Pide a quien verificó el recuento explicar la regla. Para la foto, limita su visibilidad y comunícalo al docente por la vía acordada."
+    ],
+    "answer": "La crítica al procedimiento conserva su espacio. La agresión requiere protección y atención sin volver a publicar la imagen.",
+    "research": "Crea una matriz de permisos para tres roles de una exposición ficticia. Simula el fin del proyecto y marca los permisos que ya sobran.",
+    "prompt": "Propón una discrepancia de método y una infracción de convivencia en un foro ficticio. Hazme justificar decisiones diferentes. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué permiso basta para un jurado invitado que debe anotar observaciones sobre el borrador sin alterar el texto?",
+      "options": [
+        "Edición de toda la colección de originales.",
+        "Solo lectura del índice sin acceso al borrador.",
+        "Lectura con comentarios sobre el borrador asignado."
+      ],
+      "correct": 2,
+      "hint": "Compara lo que debe hacer el jurado con lo que podría cambiar.",
+      "explanation": "Comentar el documento permite señalar observaciones y deja la edición del original al equipo encargado."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En un simulacro hay doce cuentas con permiso de edición. Al cerrar la muestra solo deben conservarlo tres responsables. ¿A cuántas cuentas hay que retirar ese permiso?",
+        "answers": [
+          "9"
+        ],
+        "explanation": "Se retira el permiso a 12 − 3 = 9 cuentas. Pueden conservar otros accesos justificados.",
+        "hint": "Resta las cuentas que todavía lo necesitan."
+      },
+      {
+        "type": "choice",
+        "q": "Un mensaje respetuoso cuestiona cómo se contó a quienes votaron dos veces. ¿Qué respuesta favorece la colaboración?",
+        "options": [
+          "Mostrar el criterio para duplicados y revisar el cálculo si se detecta un caso omitido.",
+          "Ocultar la pregunta hasta que termine la votación para evitar debate.",
+          "Dar permisos administrativos al autor para que cambie el resultado."
+        ],
+        "correct": 0,
+        "hint": "La duda se refiere a un procedimiento verificable.",
+        "explanation": "Explicitar el criterio y revisar su aplicación permite corregir una falla sin entregar el control de todo el sistema."
+      }
+    ],
+    "diagram": {
+      "title": "Permisos y moderación en una muestra virtual",
+      "items": [
+        {
+          "label": "Rol",
+          "detail": "Delimitar la tarea"
+        },
+        {
+          "label": "Acceso",
+          "detail": "Dar el permiso necesario"
+        },
+        {
+          "label": "Moderación",
+          "detail": "Distinguir crítica y daño"
+        }
+      ]
+    },
+    "iconos": [
+      "👥",
+      "💬",
+      "🗂️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 28",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales, 5.º de secundaria (p. digital 219)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=219"
+      },
+      {
+        "name": "MINEDU · Ideas en Acción (2026)",
+        "url": "https://www.gob.pe/institucion/minedu/campa%C3%B1as/99930-concurso-ideas-en-accion-2026"
+      },
+      {
+        "name": "MINEDU · La plataforma educativa PerúEduca",
+        "url": "https://www.gob.pe/institucion/minedu/noticias/1242110-plataforma-perueduca-del-minedu-se-consolida-como-herramienta-clave-para-conectar-a-mas-docentes-y-estudiantes-con-la-educacion"
+      },
+      {
+        "name": "MINJUSDH · Prevención del acoso en internet",
+        "url": "https://www.gob.pe/institucion/minjus/noticias/1132798-minjusdh-brinda-recomendaciones-para-prevenir-el-acoso-cibernetico-a-escolares-y-proteger-sus-datos-personales"
+      }
+    ]
+  },
+  {
+    "id": "g11trd04",
+    "grade": 11,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Administrar una comunidad de aprendizaje",
+    "title": "Una convocatoria que se puede leer y corregir",
+    "intro": "Un servicio digital es más accesible si se entiende con distintos dispositivos y formas de percibir. Un aviso verde y uno rojo pierden su diferencia para parte de la audiencia cuando el color es la única señal.",
+    "sections": [
+      {
+        "title": "Ofrecer otra señal",
+        "text": "Acompaña cada estado con texto, por ejemplo «Recibido» o «Falta el título». Usa encabezados descriptivos y etiquetas visibles. Conserva el significado al ampliar la letra o al recorrer los campos con el teclado."
+      },
+      {
+        "title": "Explicar la corrección",
+        "text": "Indica el campo, el motivo y una acción posible junto al problema. Permite revisar lo ya ingresado. Para comparar diseños usa el mismo caso de prueba y registra cuántos participantes logran corregirlo sin ayuda."
+      }
+    ],
+    "problem": "En una convocatoria ficticia el botón de envío queda inactivo y el recuadro del resumen cambia de color al pasar de 80 palabras. Un equipo escribe 92. ¿Qué cambiar?",
+    "steps": [
+      "Calcula cuánto excede el máximo e identifica el campo que detiene el envío.",
+      "Añade un aviso legible junto al resumen y conserva el texto para que pueda editarse."
+    ],
+    "answer": "«Resumen de 92 palabras. El máximo es 80. Reduce al menos 12 palabras para continuar». La corrección sigue siendo comprensible sin color.",
+    "research": "Prepara dos mensajes de error para un formulario en papel. Oculta los colores y pide a un compañero que explique qué debe corregir en cada caso.",
+    "prompt": "Muéstrame un aviso ambiguo sobre un archivo. Pídeme redactar una indicación con campo, límite y acción. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué cambio permite reconocer una entrega pendiente en una impresión en escala de grises?",
+      "options": [
+        "Usar verde más intenso en los trabajos recibidos.",
+        "Escribir «Pendiente» junto al icono que indica el estado.",
+        "Cambiar el tono de los dos fondos conservando el mismo símbolo."
+      ],
+      "correct": 1,
+      "hint": "Piensa en qué información permanece sin el código de color.",
+      "explanation": "El texto expresa el estado de forma explícita y acompaña a la señal gráfica."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una reseña simulada contiene 137 palabras y se permiten hasta 110. ¿Cuántas palabras debe pedir retirar como mínimo el mensaje de ayuda?",
+        "answers": [
+          "27"
+        ],
+        "explanation": "Al retirar 137 − 110 = 27 palabras, la reseña cumple exactamente el límite.",
+        "hint": "Calcula el exceso sobre el máximo."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué observación da evidencia directa de que mejoró la explicación de un error de formato?",
+        "options": [
+          "Aumentan las visitas a la portada de la convocatoria.",
+          "Se registra un mayor número de formularios abiertos.",
+          "Más participantes pueden corregir el mismo archivo de prueba sin pedir indicaciones."
+        ],
+        "correct": 2,
+        "hint": "La tarea evaluada es corregir un archivo específico.",
+        "explanation": "La resolución independiente de la misma dificultad permite valorar si el nuevo mensaje guía mejor la corrección."
+      }
+    ],
+    "diagram": {
+      "title": "Una convocatoria que se puede leer y corregir",
+      "items": [
+        {
+          "label": "Señal",
+          "detail": "Añadir texto al color"
+        },
+        {
+          "label": "Mensaje",
+          "detail": "Explicar qué cambiar"
+        },
+        {
+          "label": "Prueba",
+          "detail": "Corregir sin ayuda"
+        }
+      ]
+    },
+    "iconos": [
+      "📱",
+      "📝",
+      "👁️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 28",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales, 5.º de secundaria (p. digital 219)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=219"
+      },
+      {
+        "name": "Presidencia del Consejo de Ministros · El color como única señal de un error (p. digital 17)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10527457/8532007-criterio-1_implementacion-de-accesibilidad-desde-diseno-ux-ui.pdf?v=1787929477#page=17"
+      },
+      {
+        "name": "Presidencia del Consejo de Ministros · Mensajes que permiten corregir un campo (p. digital 24)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10527457/8532007-criterio-1_implementacion-de-accesibilidad-desde-diseno-ux-ui.pdf?v=1787929477#page=24"
+      },
+      {
+        "name": "PCM y Conadis · Acceso a los servicios digitales",
+        "url": "https://www.gob.pe/institucion/pcm/noticias/984394-pcm-y-conadis-mejoraran-accesibilidad-de-personas-con-discapacidad-a-servicios-digitales"
+      },
+      {
+        "name": "Conadis · Avances en accesibilidad digital (2025)",
+        "url": "https://www.gob.pe/institucion/conadis/noticias/1203447-estado-peruano-fortalece-la-accesibilidad-digital-para-personas-con-discapacidad"
+      }
+    ]
+  },
+  {
+    "id": "g11trd05",
+    "grade": 11,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Consultar datos y comprobar fuentes",
+    "title": "Una hoja de cálculo con registros que se pueden filtrar",
+    "intro": "Una base ordenada distingue la unidad de observación, el dato que se mide y su unidad de medida. Una clave identifica cada registro. En un resumen mensual por sede y tipo de residuo, el mismo mes puede aparecer en varias filas.",
+    "sections": [
+      {
+        "title": "Pasar de columnas a filas",
+        "text": "Para consultar varios locales, registra año, mes, sede, tipo de residuo, unidad y cantidad. Si hay un solo total por mes, sede, tipo y año, esos cuatro campos juntos distinguen cada fila. Los meses de años distintos deben mantenerse separados."
+      },
+      {
+        "title": "Distinguir cero y ausencia",
+        "text": "Un cero confirmado significa que se midió y no se registró cantidad. Una celda vacía puede significar que aún no hay reporte. Consulta la nota de la fuente antes de calcular promedios o completar fechas."
+      }
+    ],
+    "problem": "El reporte del MINAM de su sede central presenta 189 kg de papel y cartones en abril, 120 en mayo y 145 en junio de 2026. ¿Cómo consultar el segundo trimestre?",
+    "steps": [
+      "Selecciona la sede y el tipo de residuo. Filtra 2026 y los meses 4, 5 y 6. Comprueba que las tres cantidades estén en kilogramos.",
+      "Suma los valores seleccionados. Deja fuera los totales que ya agrupan meses y cualquier columna medida en unidades."
+    ],
+    "answer": "El trimestre reúne 454 kg de papel y cartones en esa sede. Es un subtotal calculado a partir de tres registros mensuales.",
+    "research": "Convierte dos filas de la lámina en registros separados por tipo de residuo. Marca los campos que usarías para encontrar duplicados y conserva los vacíos sin asignarles un valor.",
+    "prompt": "Preséntame una tabla de dos sedes con meses que se repiten. Pídeme diseñar una clave compuesta y detectar una fila duplicada. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué combinación distingue cada total mensual por sede y material si se reúnen tres años?",
+      "options": [
+        "Mes, sede y material.",
+        "Año, material y cantidad.",
+        "Año, mes, sede y material."
+      ],
+      "correct": 2,
+      "hint": "Dos sedes podrían registrar la misma cantidad y el mismo mes se repite cada año.",
+      "explanation": "La clave debe conservar las cuatro dimensiones que definen un total y puede mantenerse aunque se corrija la cantidad."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En una tabla simulada, cada uno de cuatro locales presenta un total mensual para cada uno de tres materiales durante dos meses. ¿Cuántos registros completos se esperan?",
+        "answers": [
+          "24"
+        ],
+        "explanation": "Se esperan 4 × 3 × 2 = 24 filas, una por combinación.",
+        "hint": "Cuenta todas las combinaciones de local, material y mes."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué decisión protege el cálculo cuando falta el dato de junio?",
+        "options": [
+          "Informar la cobertura disponible y consultar si la celda corresponde a un mes sin reporte.",
+          "Registrar cero y publicar el promedio como si se hubieran recibido todos los datos.",
+          "Copiar la cifra de mayo porque es la más reciente."
+        ],
+        "correct": 0,
+        "hint": "Comprueba si existe una medición confirmada.",
+        "explanation": "Aclarar el significado de la ausencia evita transformar un dato desconocido en una observación inventada."
+      }
+    ],
+    "diagram": {
+      "title": "Una hoja de cálculo con registros que se pueden filtrar",
+      "items": [
+        {
+          "label": "Registro",
+          "detail": "Un total mensual"
+        },
+        {
+          "label": "Clave",
+          "detail": "Año, mes, sede y tipo"
+        },
+        {
+          "label": "Cantidad",
+          "detail": "Unidad y cobertura"
+        }
+      ]
+    },
+    "iconos": [
+      "📋",
+      "📊",
+      "🗂️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 28",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales, 5.º de secundaria (p. digital 219)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=219"
+      },
+      {
+        "name": "Ministerio del Ambiente · Tipos de residuos en la sede de Magdalena del Mar (p. digital 13)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10425834/8460366-reporte-de-ecoeficiencia-al-i-semestre-de-2026-fp-r.pdf?v=1786393516#page=13"
+      },
+      {
+        "name": "PCM · Plataforma Nacional de Datos Abiertos (2026)",
+        "url": "https://www.gob.pe/institucion/pcm/noticias/1362816-pcm-mas-de-1-2-millones-de-peruanos-utilizan-la-plataforma-nacional-de-datos-abiertos-para-investigar-innovar-y-crear-soluciones-digitales"
+      }
+    ]
+  },
+  {
+    "id": "g11trd06",
+    "grade": 11,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Consultar datos y comprobar fuentes",
+    "title": "Cruzar criterios sin perder registros",
+    "intro": "Una búsqueda avanzada relaciona campos. El catálogo ALICIA del Concytec permite pedir que coincidan todos los términos, cualquiera de ellos o ninguno. Agrupar condiciones cambia qué documentos entran en el resultado.",
+    "sections": [
+      {
+        "title": "Elegir el campo",
+        "text": "Un apellido en el campo de autor busca una responsabilidad distinta de una mención en el título. Para ubicar un informe concreto, recupera su tipo, año y autor institucional. Después consulta el documento para confirmar qué sostiene."
+      },
+      {
+        "title": "Agrupar los criterios",
+        "text": "Si interesan dos asuntos posibles y una misma fecha, reúne los asuntos en un grupo con la opción de cualquiera y exige además la fecha. Ensaya un registro que cumpla uno de los asuntos pero falle en la fecha para detectar errores."
+      }
+    ],
+    "problem": "En ALICIA figuran una inspección del glaciar Paria de 2003 y «Retroceso glaciar», parte de un libro de 2015. Entre estos dos registros, ¿cuál cumple «informe» y «anterior a 2010»?",
+    "steps": [
+      "Comprueba en cada ficha los campos tipo de publicación y año, sin guiarte solo por palabras del título.",
+      "La inspección figura como informe de 2003. La otra entrada es parte de libro y se publicó en 2015."
+    ],
+    "answer": "La inspección del Paria satisface las dos condiciones. Su fecha de publicación aún debe distinguirse de las fechas de las observaciones del informe.",
+    "research": "Construye cuatro fichas ficticias que permitan diferenciar «mapas o fotografías de 2025» de «todos los mapas más las fotografías de 2025». Dibuja los dos grupos de resultados.",
+    "prompt": "Dame cinco registros bibliográficos con tipos y años distintos. Pídeme ajustar una consulta para admitir dos tipos y exigir el mismo año. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué criterio encuentra documentos de 2024 sobre al menos uno de dos asuntos, costa o sierra?",
+      "options": [
+        "Exigir 2024 y agrupar costa o sierra como opciones.",
+        "Exigir costa y 2024, o aceptar cualquier documento sobre sierra.",
+        "Exigir 2024, costa y sierra en todos los registros."
+      ],
+      "correct": 0,
+      "hint": "Prueba un registro sobre la sierra publicado en 2019 y otro solo sobre costa en 2024.",
+      "explanation": "El año rige para ambos asuntos y basta que aparezca uno. La agrupación conserva los dos requisitos."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En un catálogo simulado hay 18 registros con mapas, 12 con fotografías y 5 con ambos recursos. ¿Cuántos registros distintos contienen al menos uno de los dos?",
+        "answers": [
+          "25"
+        ],
+        "explanation": "La unión contiene 18 + 12 − 5 = 25 documentos distintos.",
+        "hint": "Corrige el doble recuento de la intersección."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué permite confirmar que un documento realmente respalda una afirmación sobre un glaciar?",
+        "options": [
+          "Verificar la palabra glaciar en el título del registro.",
+          "Consultar el método, el periodo observado y los resultados en el texto enlazado.",
+          "Comprobar que la búsqueda lo ordenó como el resultado más relevante."
+        ],
+        "correct": 1,
+        "hint": "La ficha bibliográfica permite localizar el documento.",
+        "explanation": "La afirmación exige comparar mediciones y alcance del estudio con lo que se pretende sostener."
+      }
+    ],
+    "diagram": {
+      "title": "Cruzar criterios sin perder registros",
+      "items": [
+        {
+          "label": "Campo",
+          "detail": "Autor, título o tipo"
+        },
+        {
+          "label": "Grupo",
+          "detail": "Cualquiera de dos asuntos"
+        },
+        {
+          "label": "Condición",
+          "detail": "La fecha se exige a ambos"
+        }
+      ]
+    },
+    "iconos": [
+      "🔎",
+      "📚",
+      "🧩"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 28",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales, 5.º de secundaria (p. digital 219)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=219"
+      },
+      {
+        "name": "Concytec · Ayuda de búsqueda avanzada en ALICIA",
+        "url": "https://alicia.concytec.gob.pe/vufind/Help/advsearch"
+      },
+      {
+        "name": "Concytec · Catálogo de ALICIA, búsqueda de glaciares",
+        "url": "https://alicia.concytec.gob.pe/vufind/Search/Results?lookfor=glaciares&type=AllFields"
+      },
+      {
+        "name": "Concytec · ALICIA · Inspección del glaciar Paria",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/ANAI_68e953000e43d1aa5b6fe0d1bcaa8ba4"
+      },
+      {
+        "name": "Concytec · ALICIA · Retroceso glaciar, parte de libro (2015)",
+        "url": "https://alicia.concytec.gob.pe/vufind/Record/RPUC_a392fdc445b2c2f452ad40842b5395c4"
+      }
+    ]
+  },
+  {
+    "id": "g11trd07",
+    "grade": 11,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Consultar datos y comprobar fuentes",
+    "title": "Relacionar tablas sin multiplicar préstamos",
+    "intro": "Relacionar dos tablas permite añadir información sin escribirla cada vez. En un catálogo de ejemplares cada código identifica una sola copia. En el registro de préstamos el mismo código puede aparecer en fechas distintas.",
+    "sections": [
+      {
+        "title": "Una clave que se repite",
+        "text": "Si cada préstamo señala un ejemplar y este tiene una sola categoría, unir por código debe conservar el número de préstamos. Usa un identificador propio para cada operación. Dos libros con el mismo título pueden ser ejemplares diferentes."
+      },
+      {
+        "title": "Revisar las excepciones",
+        "text": "Cuenta las filas antes y después de unir. Busca por separado los códigos sin correspondencia y los que tienen varias. Los dos problemas pueden compensarse y dejar el mismo total aparente. Un resumen por categorías debe explicar las filas sin clasificar."
+      }
+    ],
+    "problem": "Un registro simulado contiene tres préstamos de B1, dos de B2 y uno de B3. El catálogo incluye una vez B1, dos veces B2 y omite B3. ¿Qué ocurre al conservar solo coincidencias?",
+    "steps": [
+      "Cada operación de B1 genera una fila. Cada operación de B2 encuentra dos fichas y se repite. B3 queda sin pareja.",
+      "Suma las filas de salida y contrasta cada identificador de préstamo con el registro inicial."
+    ],
+    "answer": "Aparecen 3 + 4 = 7 filas para seis préstamos. Hay que resolver el duplicado de B2 y recuperar B3 antes de resumir por categoría.",
+    "research": "Prepara dos tablas de papel con códigos inventados. Haz que un préstamo se pierda y otro se duplique. Comprueba por qué el número final de filas puede engañar.",
+    "prompt": "Invéntame dos tablas pequeñas para enlazar por código. Hazme predecir el número de coincidencias por operación antes de calcular los totales. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué campo conviene usar para relacionar un préstamo con la copia exacta de una novela?",
+      "options": [
+        "El título de la obra.",
+        "El mes en que se prestó.",
+        "El código único del ejemplar."
+      ],
+      "correct": 2,
+      "hint": "Piensa en dos copias compradas el mismo día.",
+      "explanation": "El código distingue objetos que comparten título y fechas. El catálogo debe asignar una sola fila a cada código."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En una simulación, cuatro préstamos de un libro encuentran tres filas cada uno por un código triplicado. ¿Cuántas filas de resultado producen esos cuatro préstamos?",
+        "answers": [
+          "12"
+        ],
+        "explanation": "Cuatro operaciones con tres coincidencias cada una producen doce filas al unir todas las coincidencias.",
+        "hint": "Multiplica operaciones por coincidencias de cada una."
+      },
+      {
+        "type": "choice",
+        "q": "Una unión conserva 50 filas de 50 préstamos. ¿Qué revisión adicional confirma que ninguno se perdió o se duplicó?",
+        "options": [
+          "Ordenar el resultado por título y verificar el primer registro.",
+          "Comparar únicamente el total de libros del catálogo con el de filas.",
+          "Comparar los identificadores de operación y exigir una sola aparición de cada original."
+        ],
+        "correct": 2,
+        "hint": "Un exceso puede ocultar una ausencia.",
+        "explanation": "Contar cada identificador permite detectar a la vez préstamos omitidos y repetidos aunque coincida el total."
+      }
+    ],
+    "diagram": {
+      "title": "Relacionar tablas sin multiplicar préstamos",
+      "items": [
+        {
+          "label": "Catálogo",
+          "detail": "Una fila por ejemplar"
+        },
+        {
+          "label": "Operación",
+          "detail": "Una clave por préstamo"
+        },
+        {
+          "label": "Control",
+          "detail": "Una coincidencia por clave"
+        }
+      ]
+    },
+    "iconos": [
+      "📚",
+      "🔗",
+      "📋"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 28",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales, 5.º de secundaria (p. digital 219)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=219"
+      },
+      {
+        "name": "Microsoft · Consultas de combinación",
+        "url": "https://learn.microsoft.com/es-es/power-query/merge-queries-overview"
+      },
+      {
+        "name": "Microsoft · Combinación interna de tablas",
+        "url": "https://learn.microsoft.com/es-es/power-query/merge-queries-inner"
+      },
+      {
+        "name": "PCM · Plataforma Nacional de Datos Abiertos (2026)",
+        "url": "https://www.gob.pe/institucion/pcm/noticias/1362816-pcm-mas-de-1-2-millones-de-peruanos-utilizan-la-plataforma-nacional-de-datos-abiertos-para-investigar-innovar-y-crear-soluciones-digitales"
+      }
+    ]
+  },
+  {
+    "id": "g11trd08",
+    "grade": 11,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Consultar datos y comprobar fuentes",
+    "title": "Del reporte al indicador comparable",
+    "intro": "Un informe útil explica qué se contó, durante qué periodo y respecto de qué total. El consumo de papel en kilogramos y el consumo por colaborador responden a preguntas diferentes. Una reducción en uno puede coexistir con un aumento en el otro.",
+    "sections": [
+      {
+        "title": "Calcular antes de redondear",
+        "text": "En febrero de 2026, la tabla del MINAM registra 285 kg de papel bond y 729 colaboradores. La razón es 285 ÷ 729, cerca de 0,39 kg por colaborador. Conserva los valores originales para el cálculo y redondea al presentar."
+      },
+      {
+        "title": "Cuidar la base",
+        "text": "Para dos locales sin personal compartido, divide la suma de los kilogramos entre la suma de las personas del mismo periodo. Promediar directamente las dos razones asignaría el mismo peso a locales de tamaños diferentes."
+      }
+    ],
+    "problem": "En una simulación, el local A usó 60 kg entre 100 personas y B usó 60 kg entre 300. ¿Qué valor representa a toda la organización ese mes?",
+    "steps": [
+      "Calcula los consumos por persona de cada local. Resultan 0,6 y 0,2 kg. Comprueba que los grupos tienen tamaños distintos.",
+      "Reúne 120 kg y 400 personas sin duplicados. Divide el total de papel por el total de personas."
+    ],
+    "answer": "El indicador conjunto es 0,3 kg por persona. El promedio simple de 0,4 daría al local pequeño tanto peso como al grande.",
+    "research": "Redacta dos titulares sobre el ejemplo del MINAM. Uno debe indicar el consumo total y otro la cantidad por colaborador. Añade el periodo y una limitación para comparar meses.",
+    "prompt": "Crea dos sedes ficticias con consumos distintos. Pídeme decidir qué denominador usar y explicar el efecto de redondear antes de combinar. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "Un local duplicó su consumo total mientras se triplicó el personal. ¿Qué pasó con el consumo por persona?",
+      "options": [
+        "Se multiplicó por seis.",
+        "Quedó en dos tercios del valor anterior.",
+        "Aumentó a tres medios del valor anterior."
+      ],
+      "correct": 1,
+      "hint": "Compara el factor que cambia el numerador con el del denominador.",
+      "explanation": "La razón nueva equivale a dos veces el consumo inicial dividido entre tres veces el personal inicial."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Dos talleres simulados usaron 18 y 42 kg de papel entre 10 y 20 participantes distintos en un mes. ¿Cuántos kilogramos por participante corresponden al conjunto?",
+        "answers": [
+          "2"
+        ],
+        "explanation": "Los 60 kg se reparten entre 30 participantes. La razón global es 2 kg por participante.",
+        "hint": "Suma por separado el papel y las personas."
+      },
+      {
+        "type": "choice",
+        "q": "¿Cuándo resulta engañoso concluir que un local ahorró papel a partir de un menor total mensual?",
+        "options": [
+          "Cuando se compara el mismo tipo de papel en la misma unidad.",
+          "Cuando se afirma que cada persona redujo su consumo sin revisar cuántas trabajaron ese mes.",
+          "Cuando se indica el periodo y se aclara que la variación se refiere al total."
+        ],
+        "correct": 1,
+        "hint": "Un cambio del tamaño del grupo puede explicar el total.",
+        "explanation": "El menor total no permite deducir por sí solo un menor consumo individual, y un promedio tampoco describe a cada persona."
+      }
+    ],
+    "diagram": {
+      "title": "Del reporte al indicador comparable",
+      "items": [
+        {
+          "label": "Total",
+          "detail": "Kilogramos del mes"
+        },
+        {
+          "label": "Base",
+          "detail": "Personas incluidas"
+        },
+        {
+          "label": "Razón",
+          "detail": "Kilogramos por persona"
+        }
+      ]
+    },
+    "iconos": [
+      "📊",
+      "🧮",
+      "📝"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 28",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales, 5.º de secundaria (p. digital 219)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=219"
+      },
+      {
+        "name": "Ministerio del Ambiente · Papel, cartuchos y costo por colaborador (p. digital 9)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10425834/8460366-reporte-de-ecoeficiencia-al-i-semestre-de-2026-fp-r.pdf?v=1786393516#page=9"
+      },
+      {
+        "name": "MIMP · Comité Consultivo de Inclusión Financiera para Mujeres · Cobertura distrital de puntos de atención financiera (p. digital 25)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9849521/8047126-reporte-02-indicadores-de-inclusion-financiera-de-las-mujeres.pdf?v=1776873446#page=25"
+      },
+      {
+        "name": "MINAM · Indicadores por temática ambiental",
+        "url": "https://sinia.minam.gob.pe/indicadores-inicio-tematicas"
+      }
+    ]
+  },
+  {
+    "id": "g11trd09",
+    "grade": 11,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Modelar un producto para la biblioteca",
+    "title": "Del pedido de la biblioteca a los parámetros de diseño",
+    "intro": "Un parámetro es una cantidad que puedes cambiar en el modelo. Un requisito es una condición para aceptarlo. En el Taller de prototipos, largo, ancho, alto y espesor controlan una bandeja abierta para organizar separadores.",
+    "sections": [
+      {
+        "title": "Dos límites diferentes",
+        "text": "El estante limita el tamaño exterior. Los objetos que se guardarán exigen un espacio interior mínimo. Para piezas alineadas, compara cada dimensión útil con su requisito. Una capacidad grande por sí sola no garantiza que quepa una pieza larga."
+      },
+      {
+        "title": "Definir una prueba de aceptación",
+        "text": "En un encargo simulado, la bandeja debe caber en una base de 13 por 9 cm y recibir un separador de 10 cm paralelo al largo. Fija por anticipado si el ajuste exacto se acepta y si el diseño requiere holgura."
+      }
+    ],
+    "problem": "Prueba la bandeja inicial del taller, de 12 por 8 por 5 cm con espesor de 1 cm. El separador es estrecho y basta que encaje justo. ¿Cumple el encargo?",
+    "steps": [
+      "Compara las medidas exteriores con la base del estante. Sobran 1 cm de largo y 1 cm de ancho en total.",
+      "Descuenta las dos paredes de los extremos. Los 12 cm exteriores dejan 10 cm útiles."
+    ],
+    "answer": "Cumple ambos límites en el modelo. Si se pidiera espacio adicional para retirar la pieza habría que revisar el largo útil.",
+    "research": "Formula un nuevo encargo con una restricción de estante y otra de uso. Configura en el taller un modelo que cumpla solo una y otro que satisfaga ambas. Registra la diferencia.",
+    "prompt": "Simula el pedido de una biblioteca. Ayúdame a distinguir los parámetros que puedo modificar de las condiciones que debo respetar. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "Una bandeja de 14 cm de largo exterior tiene paredes de 2 cm. ¿Qué requisito cumple si el separador debe ir alineado?",
+      "options": [
+        "Recibir una pieza de 10 cm sin holgura.",
+        "Recibir una pieza de 12 cm sin holgura.",
+        "Recibir una pieza de 11 cm con 1 cm libre."
+      ],
+      "correct": 0,
+      "hint": "Resta las paredes de ambos extremos.",
+      "explanation": "El largo útil es 14 − 4 = 10 cm. Una pieza de esa medida aprovecha todo el largo."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "¿Qué largo exterior mínimo en centímetros permite alojar una pieza de 11 cm con 1 cm libre en total y dos paredes de 1 cm?",
+        "answers": [
+          "14"
+        ],
+        "explanation": "Se necesitan 11 + 1 + 2 = 14 cm en el exterior.",
+        "hint": "Suma la pieza, la holgura total y las dos paredes."
+      },
+      {
+        "type": "choice",
+        "q": "¿Por qué comparar solo el volumen de dos diseños no resuelve si cabe un separador recto alineado?",
+        "options": [
+          "Dos bandejas de igual capacidad pueden tener largos útiles diferentes.",
+          "A igual capacidad corresponde siempre el mismo espesor.",
+          "El volumen útil coincide siempre con el largo del borde."
+        ],
+        "correct": 0,
+        "hint": "Piensa en una caja alta y corta y otra baja y larga.",
+        "explanation": "El volumen es un producto de tres medidas. Mantenerlo no fija la longitud que necesita el objeto."
+      }
+    ],
+    "diagram": {
+      "title": "Del pedido de la biblioteca a los parámetros de diseño",
+      "items": [
+        {
+          "label": "Pedido",
+          "detail": "Lo que debe caber"
+        },
+        {
+          "label": "Parámetro",
+          "detail": "Medida modificable"
+        },
+        {
+          "label": "Prueba",
+          "detail": "Verificar ambos límites"
+        }
+      ]
+    },
+    "iconos": [
+      "📚",
+      "📐",
+      "💻"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 28",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales, 5.º de secundaria (p. digital 219)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=219"
+      },
+      {
+        "name": "Presidencia del Consejo de Ministros · Dos lados de una propuesta de valor (p. digital 95)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6982385/6020576-toolkit-de-innovacion.pdf?v=1727112379#page=95"
+      },
+      {
+        "name": "Presidencia del Consejo de Ministros · El recorrido de quien usa un servicio (p. digital 55)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6982385/6020576-toolkit-de-innovacion.pdf?v=1727112379#page=55"
+      },
+      {
+        "name": "MINEDU · Emprendimientos escolares de Junín, Lima y Moquegua",
+        "url": "https://www.gob.pe/institucion/minedu/noticias/1475330-escolares-de-junin-lima-metropolitana-y-moquegua-ganan-concurso-nacional-crea-y-emprende-del-minedu"
+      },
+      {
+        "name": "SketchUp · Modelar con precisión mediante mediciones",
+        "url": "https://help.sketchup.com/es/sketchup/measuring-angles-and-distances-model-precisely"
+      }
+    ]
+  },
+  {
+    "id": "g11trd10",
+    "grade": 11,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Modelar un producto para la biblioteca",
+    "title": "Del bloque macizo a la bandeja abierta",
+    "intro": "En un modelo tridimensional, dar altura a una cara plana produce un volumen. Para representar un recipiente, imagina un bloque y luego un vaciado que se detiene antes de llegar a la base. El hueco determina la capacidad.",
+    "sections": [
+      {
+        "title": "Definir el contorno interior",
+        "text": "En el Taller de prototipos, al espesor uniforme le corresponde un borde en cada extremo. Para hallar el largo y el ancho del hueco, descuenta dos espesores en cada dirección."
+      },
+      {
+        "title": "Conservar el fondo",
+        "text": "La bandeja no lleva tapa. Solo se descuenta un espesor de la altura exterior. Multiplica las tres dimensiones interiores para obtener la capacidad en centímetros cúbicos. Si se vacía hasta atravesar la base, el modelo deja de representar una bandeja."
+      }
+    ],
+    "problem": "Configura 14 cm de largo, 9 de ancho, 6 de alto y espesor de 2 cm. ¿Qué volumen queda libre y qué volumen ocupa el material ideal?",
+    "steps": [
+      "Calcula el hueco, de 14 − 4 = 10 cm por 9 − 4 = 5 cm y profundidad 6 − 2 = 4 cm. Multiplica para obtener 200 cm³.",
+      "Calcula el bloque exterior, 14 × 9 × 6 = 756 cm³. Resta el espacio libre una vez."
+    ],
+    "answer": "La capacidad es 200 cm³ y el material del modelo ocupa 556 cm³. La resta evita contar dos veces las esquinas.",
+    "research": "Configura una bandeja de 15 por 10 por 5 cm con espesor de 1 cm. Dibuja el rectángulo que vaciarías y calcula su profundidad antes de abrir «Ver el cálculo».",
+    "prompt": "Preséntame un bloque y un vaciado que deja un fondo. Pídeme calcular por separado espacio disponible y material. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Cómo se modela una bandeja de 6 cm de alto con fondo de 1 cm?",
+      "options": [
+        "Se vacía 4 cm porque se descuentan dos fondos.",
+        "Se vacía 6 cm y se conserva únicamente el borde lateral.",
+        "Se vacía 5 cm desde la cara superior y se conserva el borde lateral."
+      ],
+      "correct": 2,
+      "hint": "Cuenta las caras cerradas que limitan la altura.",
+      "explanation": "El vaciado se detiene a un centímetro de la base. Se obtiene una cavidad de 5 cm de profundidad."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En una bandeja abierta de 13 por 8 por 4 cm y espesor de 1 cm, ¿cuántos centímetros cúbicos caben en el interior?",
+        "answers": [
+          "198"
+        ],
+        "explanation": "La altura útil es 4 − 1 = 3 cm. La capacidad es 11 × 6 × 3 = 198 cm³.",
+        "hint": "El hueco mide 11 por 6 cm en la base y tiene un fondo."
+      },
+      {
+        "type": "choice",
+        "q": "Una maqueta ocupa un bloque exterior de 480 cm³ y su cavidad mide 240 cm³. ¿Qué representa la diferencia?",
+        "options": [
+          "El volumen de las paredes y el fondo juntos.",
+          "El área de las cuatro paredes exteriores.",
+          "El espacio disponible para los objetos."
+        ],
+        "correct": 0,
+        "hint": "Ambas cantidades son volúmenes y el hueco está contenido en el bloque.",
+        "explanation": "Al quitar del bloque exterior la cavidad queda la parte material de la bandeja, medida en centímetros cúbicos."
+      }
+    ],
+    "diagram": {
+      "title": "Del bloque macizo a la bandeja abierta",
+      "items": [
+        {
+          "label": "Bloque",
+          "detail": "Tres medidas exteriores"
+        },
+        {
+          "label": "Vaciado",
+          "detail": "Un fondo y cuatro paredes"
+        },
+        {
+          "label": "Capacidad",
+          "detail": "Producto de medidas útiles"
+        }
+      ]
+    },
+    "iconos": [
+      "📦",
+      "📏",
+      "💻"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 28",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales, 5.º de secundaria (p. digital 219)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=219"
+      },
+      {
+        "name": "SketchUp · Empujar y tirar de formas a 3D",
+        "url": "https://help.sketchup.com/es/sketchup/pushing-and-pulling-shapes-3d"
+      },
+      {
+        "name": "SketchUp · Modelar con precisión mediante mediciones",
+        "url": "https://help.sketchup.com/es/sketchup/measuring-angles-and-distances-model-precisely"
+      },
+      {
+        "name": "Concytec · Catálogo ALICIA sobre modelado 3D",
+        "url": "https://alicia.concytec.gob.pe/vufind/Search/Results?lookfor=modelado+3D&type=AllFields"
+      }
+    ]
+  },
+  {
+    "id": "g11trd11",
+    "grade": 11,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Modelar un producto para la biblioteca",
+    "title": "Planta, frente y vista tridimensional",
+    "intro": "Varias vistas describen el mismo objeto. En proyección ortogonal, cada vista conserva dos direcciones y oculta la tercera. Una vista tridimensional ayuda a imaginar el conjunto, pero para leer medidas conviene usar las cotas indicadas.",
+    "sections": [
+      {
+        "title": "Mirar desde arriba",
+        "text": "En el Taller de prototipos, la planta muestra largo y ancho, contorno exterior y abertura. Dos bandejas con la misma planta y el mismo borde pueden diferir en su profundidad."
+      },
+      {
+        "title": "Mirar de frente",
+        "text": "El frente muestra largo y altura. La línea discontinua señala el límite oculto del interior. El largo compartido permite comprobar que planta y frente corresponden a la misma versión del diseño."
+      }
+    ],
+    "problem": "Una planta simulada marca 15 por 9 cm y una abertura de 11 por 5 cm. El frente mide 15 por 7 cm. Si el espesor es uniforme, ¿qué profundidad tiene el hueco?",
+    "steps": [
+      "La diferencia entre los largos es 4 cm. Repartida entre ambas paredes da 2 cm. Los anchos confirman el mismo espesor.",
+      "El frente indica 7 cm de altura exterior. Descuenta los 2 cm del fondo."
+    ],
+    "answer": "La profundidad interior es 5 cm. Compruébalo en el taller al pasar de Planta a Frente y luego a 3D.",
+    "research": "Cambia únicamente la altura del modelo. Anota qué líneas permanecen iguales en la planta y dónde aparece el cambio en el frente. Explica qué se pierde al conservar una sola captura.",
+    "prompt": "Dame dos pares de vistas con dimensiones anotadas. Hazme encontrar el par incompatible y justificarlo mediante una medida común. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué modificación conserva idéntica la planta de una bandeja abierta de espesor uniforme?",
+      "options": [
+        "Aumentar solo la altura exterior.",
+        "Aumentar el espesor con largo y ancho fijos.",
+        "Aumentar solo el ancho exterior."
+      ],
+      "correct": 0,
+      "hint": "Identifica la dimensión perpendicular a la planta.",
+      "explanation": "La altura no altera el contorno ni la abertura vistos desde arriba si el resto de medidas se mantiene."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Una planta muestra 12 cm de ancho exterior y 8 de ancho libre. Si las dos paredes laterales son iguales, ¿cuántos centímetros mide cada una?",
+        "answers": [
+          "2"
+        ],
+        "explanation": "La diferencia de 4 cm incluye dos paredes iguales. Cada una mide 2 cm.",
+        "hint": "Reparte la diferencia entre ambos lados."
+      },
+      {
+        "type": "choice",
+        "q": "El frente indica un largo de 13 cm. La planta rotulada con la misma orientación señala 15 cm de largo. ¿Qué conviene revisar primero?",
+        "options": [
+          "La profundidad del fondo, que cambia el largo exterior al mirar de frente.",
+          "La versión del diseño y las cotas de la dimensión compartida.",
+          "El color asignado a la abertura en la vista tridimensional."
+        ],
+        "correct": 1,
+        "hint": "Las cotas indican medidas del objeto aunque cambie la escala del dibujo.",
+        "explanation": "Ambas vistas deben informar el mismo largo exterior. La contradicción puede deberse a versiones o rótulos distintos."
+      }
+    ],
+    "diagram": {
+      "title": "Planta, frente y vista tridimensional",
+      "items": [
+        {
+          "label": "Planta",
+          "detail": "Largo y ancho"
+        },
+        {
+          "label": "Frente",
+          "detail": "Largo y altura"
+        },
+        {
+          "label": "Vista 3D",
+          "detail": "Relación de las caras"
+        }
+      ]
+    },
+    "iconos": [
+      "📐",
+      "🖥️",
+      "👁️"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 28",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales, 5.º de secundaria (p. digital 219)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=219"
+      },
+      {
+        "name": "SketchUp · Visualizar un modelo",
+        "url": "https://help.sketchup.com/es/sketchup/viewing-model"
+      },
+      {
+        "name": "SketchUp · Modelar con precisión mediante mediciones",
+        "url": "https://help.sketchup.com/es/sketchup/measuring-angles-and-distances-model-precisely"
+      }
+    ]
+  },
+  {
+    "id": "g11trd12",
+    "grade": 11,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Modelar un producto para la biblioteca",
+    "title": "Cuánto espacio cuesta engrosar una pared",
+    "intro": "En una comparación controlada se cambia un parámetro y se mantienen los demás. Si el exterior de la bandeja permanece fijo, aumentar el espesor reduce a la vez largo, ancho y altura útiles. El cambio de capacidad no es proporcional al espesor.",
+    "sections": [
+      {
+        "title": "Guardar una referencia",
+        "text": "Restablece el Taller de prototipos. En la bandeja de 12 por 8 por 5 cm y espesor de 1 cm, pulsa «Comparar cambios». Conserva el dato inicial antes de subir el espesor a 2 cm."
+      },
+      {
+        "title": "Medir una pérdida relativa",
+        "text": "Resta la capacidad final de la inicial para hallar la pérdida absoluta. Divídela entre la inicial y multiplica por 100. Si el encargo exige una capacidad mínima, verifica también esa condición antes de recomendar un diseño."
+      }
+    ],
+    "problem": "Un equipo simulado necesita al menos 150 cm³ y propone engrosar las paredes del modelo inicial del taller. ¿Qué consecuencia tiene pasar de 1 a 2 cm?",
+    "steps": [
+      "La capacidad inicial es 10 × 6 × 4 = 240 cm³. Con 2 cm de espesor pasa a 8 × 4 × 3 = 96 cm³.",
+      "La disminución es 144 cm³. Respecto de 240 equivale a 144 ÷ 240 × 100 = 60 %."
+    ],
+    "answer": "La segunda versión queda 54 cm³ por debajo del mínimo. Habría que cambiar alguna medida o revisar el espesor. El taller solo permite comprobar la geometría.",
+    "research": "Prueba si aumentar exclusivamente la altura del segundo modelo hasta 7 cm recupera el mínimo. Documenta la nueva capacidad y el espacio que exigiría al estante.",
+    "prompt": "Propón una comparación de espesores con un requisito mínimo. Pregúntame qué mantuve fijo y cómo calculé la pérdida porcentual. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué comparación aísla el efecto del espesor sobre la capacidad?",
+      "options": [
+        "Una bandeja con tapa y otra abierta de igual ancho.",
+        "Dos bandejas con las tres medidas exteriores iguales y paredes de distinto espesor.",
+        "Dos bandejas de igual largo y diferente altura y espesor."
+      ],
+      "correct": 1,
+      "hint": "Modifica una sola propiedad del diseño.",
+      "explanation": "Mantener el exterior y la forma permite atribuir el cambio de capacidad al nuevo espesor."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un prototipo simulado pasa de 300 a 225 cm³ de capacidad. ¿Qué porcentaje de la capacidad inicial perdió?",
+        "answers": [
+          "25"
+        ],
+        "explanation": "Se pierden 75 cm³. La pérdida relativa es 75 ÷ 300 × 100 = 25 %.",
+        "hint": "Divide la diferencia entre la capacidad de partida y multiplica por cien."
+      },
+      {
+        "type": "choice",
+        "q": "Si un diseño supera el volumen exigido, ¿qué afirmación todavía necesita una prueba diferente?",
+        "options": [
+          "Que su capacidad calculada alcanza el mínimo fijado.",
+          "Que el modelo virtual permite leer las dimensiones configuradas.",
+          "Que las paredes resistirán el uso repetido en la biblioteca."
+        ],
+        "correct": 2,
+        "hint": "Distingue una propiedad del material de una medida geométrica.",
+        "explanation": "Para evaluar duración se requieren datos del material y pruebas de uso. La geometría permite estimar el espacio disponible."
+      }
+    ],
+    "diagram": {
+      "title": "Cuánto espacio cuesta engrosar una pared",
+      "items": [
+        {
+          "label": "Referencia",
+          "detail": "Capacidad inicial"
+        },
+        {
+          "label": "Cambio",
+          "detail": "Un parámetro a la vez"
+        },
+        {
+          "label": "Evaluación",
+          "detail": "Pérdida y requisito"
+        }
+      ]
+    },
+    "iconos": [
+      "📦",
+      "📊",
+      "📏"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 28",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales, 5.º de secundaria (p. digital 219)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=219"
+      },
+      {
+        "name": "SketchUp · Escalar un modelo",
+        "url": "https://help.sketchup.com/es/sketchup/scaling-your-model-or-parts-your-model"
+      },
+      {
+        "name": "SketchUp · Modelar con precisión mediante mediciones",
+        "url": "https://help.sketchup.com/es/sketchup/measuring-angles-and-distances-model-precisely"
+      },
+      {
+        "name": "Presidencia del Consejo de Ministros · Comentarios recibidos y mejoras de un prototipo (p. digital 107)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6982385/6020576-toolkit-de-innovacion.pdf?v=1727112379#page=107"
+      }
+    ]
+  },
+  {
+    "id": "g11trd13",
+    "grade": 11,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Programar, comprobar y compartir un prototipo",
+    "title": "Del sensor al movimiento de un clasificador",
+    "intro": "Un prototipo robótico relaciona una entrada, una decisión y una acción sobre el entorno. En el Taller de prototipos, el sensor virtual mide el largo de un separador. El programa elige un destino. Imagina una compuerta que lo dirige a la bandeja o a otra caja.",
+    "sections": [
+      {
+        "title": "Hacer compatibles las unidades",
+        "text": "El modelo de la bandeja está en centímetros y la lectura se expresa en milímetros. Convierte el largo útil a la unidad del sensor. Las piezas simuladas se alinean con el lado largo y se procesan de una en una."
+      },
+      {
+        "title": "Representar la salida",
+        "text": "Una compuerta sería el actuador, la parte que ejecuta el movimiento. En la simulación, la tabla muestra la orden que recibiría. Una orden correcta todavía requiere verificar el movimiento en una prueba física supervisada."
+      }
+    ],
+    "problem": "En el taller inicial el largo exterior es 12 cm y las dos paredes miden 1 cm cada una. El sensor entrega 99 mm. ¿Qué orden debe producirse?",
+    "steps": [
+      "Calcula 12 − 2 = 10 cm útiles. Un centímetro equivale a diez milímetros, de modo que el límite es 100 mm.",
+      "Compara la entrada con el límite. Como 99 es menor que 100, el separador cabe a lo largo."
+    ],
+    "answer": "La orden debe ser «Bandeja». Pulsa «Paso a paso» para observar la primera decisión y compárala con tu predicción.",
+    "research": "Representa el sistema con tarjetas de entrada, decisión y movimiento. Prueba tres largos con un compañero que haga de compuerta y compara la secuencia con la simulación.",
+    "prompt": "Dame medidas en dos unidades de un clasificador simulado. Hazme localizar entrada, regla y acción antes de convertir las medidas. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué componente ejecutaría el cambio físico de trayectoria en el prototipo descrito?",
+      "options": [
+        "La tabla que guarda el resultado.",
+        "La compuerta accionada por un motor.",
+        "El sensor que mide el largo."
+      ],
+      "correct": 1,
+      "hint": "Distingue medir, ordenar y actuar sobre la pieza.",
+      "explanation": "La compuerta accionada transforma la orden en movimiento. El sensor aporta la medida y la tabla deja registro."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En una bandeja de 16 cm de largo exterior con dos paredes de 2 cm cada una, ¿qué largo útil en milímetros debe conocer el programa?",
+        "answers": [
+          "120"
+        ],
+        "explanation": "Se dispone de 16 − 4 = 12 cm útiles, equivalentes a 120 mm.",
+        "hint": "Descuenta las paredes antes de convertir centímetros a milímetros."
+      },
+      {
+        "type": "choice",
+        "q": "El programa elige el destino previsto, pero una maqueta de papel envía la pieza a la otra caja. ¿Qué relación conviene revisar?",
+        "options": [
+          "La correspondencia entre la orden y el sentido de apertura de la compuerta.",
+          "La cantidad de decimales con que se rotula la capacidad.",
+          "El año de creación de la tabla de medidas."
+        ],
+        "correct": 0,
+        "hint": "La decisión registrada ya coincide con la esperada.",
+        "explanation": "Una orden correcta puede traducirse en el movimiento opuesto si se intercambian los destinos en la representación."
+      }
+    ],
+    "diagram": {
+      "title": "Del sensor al movimiento de un clasificador",
+      "items": [
+        {
+          "label": "Entrada",
+          "detail": "Largo medido en mm"
+        },
+        {
+          "label": "Control",
+          "detail": "Contrastar con el límite"
+        },
+        {
+          "label": "Salida",
+          "detail": "Dirigir la pieza"
+        }
+      ]
+    },
+    "iconos": [
+      "🤖",
+      "📏",
+      "📦"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 28",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales, 5.º de secundaria (p. digital 219)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=219"
+      },
+      {
+        "name": "Micro:bit Educational Foundation · Resumen",
+        "url": "https://microbit.org/es-es/get-started/features/overview/"
+      },
+      {
+        "name": "Micro:bit Educational Foundation · ¿Qué es micro:bit?",
+        "url": "https://microbit.org/es-es/get-started/what-is-the-microbit/"
+      },
+      {
+        "name": "Concytec · Catálogo ALICIA sobre robótica educativa",
+        "url": "https://alicia.concytec.gob.pe/vufind/Search/Results?lookfor=rob%C3%B3tica+educativa&type=AllFields"
+      }
+    ]
+  },
+  {
+    "id": "g11trd14",
+    "grade": 11,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Programar, comprobar y compartir un prototipo",
+    "title": "El separador que mide justo el límite",
+    "intro": "Una condición estricta excluye la igualdad. Una condición inclusiva la admite. El criterio de la biblioteca acepta el separador que encaja justo. Para verificar la regla hay que probar el propio límite, además de un valor a cada lado.",
+    "sections": [
+      {
+        "title": "Predecir antes de ejecutar",
+        "text": "Restablece el Taller de prototipos y abre Clasificador. El largo útil es 100 mm. Con «Menor», la regla envía a la bandeja 99 mm y rechaza tanto 100 como 101 mm. Compara cada decisión con el criterio de uso."
+      },
+      {
+        "title": "Corregir la causa",
+        "text": "Si falla solo el valor exacto, conserva la medida real del límite y prueba «Menor o igual». Cambiar el tamaño del recipiente ocultaría la falla. Vuelve a probar toda la serie para comprobar que las demás decisiones se mantienen."
+      }
+    ],
+    "problem": "La bandeja admite hasta 90 mm. Un programa envía 89 a la bandeja, 90 y 91 a otra caja. ¿Qué cambio concuerda con el pedido?",
+    "steps": [
+      "El caso 89 confirma que pasan valores menores y 91 confirma que se rechaza una pieza demasiado larga.",
+      "El valor 90 cabe exactamente, pero la regla lo rechaza. Mantén 90 mm como límite y admite también la igualdad."
+    ],
+    "answer": "Con «Menor o igual» pasan 89 y 90 mm, y 91 se desvía. Cambia la regla en el taller y usa «Probar todo» para contrastarla.",
+    "research": "Crea una bandeja con 11 cm útiles. Anticipa las tres decisiones con lectura válida para ambas reglas y anota la única diferencia esperada si ajustaste bien el límite.",
+    "prompt": "Proponme una condición estricta para un límite inclusivo. Pídeme construir el caso que revela la falla antes de corregirla. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué entrada distingue «menor que 130» de «menor o igual que 130» en el clasificador?",
+      "options": [
+        "Una lectura de 130 mm.",
+        "Una lectura de 131 mm.",
+        "Una lectura de 129 mm."
+      ],
+      "correct": 0,
+      "hint": "Busca el punto donde cambia el tratamiento de la igualdad.",
+      "explanation": "Solo 130 mm es aceptado por la regla inclusiva y rechazado por la estricta con ese mismo límite."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Con límite de 80 mm y la condición «Menor o igual», ¿cuántas de estas cinco piezas van a la bandeja al probarlas por separado, 78, 79, 80, 81 y 82 mm?",
+        "answers": [
+          "3"
+        ],
+        "explanation": "Pasan 78, 79 y 80 mm. Las otras dos piezas superan el largo útil.",
+        "hint": "Incluye la lectura que coincide exactamente con el límite."
+      },
+      {
+        "type": "choice",
+        "q": "El programa admite una pieza de 101 mm en una bandeja que permite hasta 100 mm. ¿Qué problema podría explicar el resultado?",
+        "options": [
+          "Se cambió «Menor o igual» por «Menor» con el límite en 100 mm.",
+          "Se añadió una prueba con una pieza de 99 mm sin alterar la regla.",
+          "Se dejó configurado un límite de 110 mm."
+        ],
+        "correct": 2,
+        "hint": "Rechazar la igualdad solo afecta al valor exacto.",
+        "explanation": "Con 110 mm como límite, 101 pasa aun siendo demasiado largo. Hay que comparar el límite programado con el físico."
+      }
+    ],
+    "diagram": {
+      "title": "El separador que mide justo el límite",
+      "items": [
+        {
+          "label": "Menor",
+          "detail": "Entra una pieza corta"
+        },
+        {
+          "label": "Igual",
+          "detail": "Decide qué regla usar"
+        },
+        {
+          "label": "Mayor",
+          "detail": "Derivar a otra caja"
+        }
+      ]
+    },
+    "iconos": [
+      "📏",
+      "🤖",
+      "✅"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 28",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales, 5.º de secundaria (p. digital 219)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=219"
+      },
+      {
+        "name": "Micro:bit Educational Foundation · Alarma de luz",
+        "url": "https://microbit.org/es-es/projects/make-it-code-it/light-alarm/"
+      },
+      {
+        "name": "Micro:bit Educational Foundation · Resumen",
+        "url": "https://microbit.org/es-es/get-started/features/overview/"
+      }
+    ]
+  },
+  {
+    "id": "g11trd15",
+    "grade": 11,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Programar, comprobar y compartir un prototipo",
+    "title": "Una lectura ausente y una regla desactualizada",
+    "intro": "Un programa puede equivocarse aun con una comparación correcta. La entrada puede faltar o el límite puede pertenecer a una versión anterior. Diseña una respuesta para cada situación y conserva una prueba que permita repetirla.",
+    "sections": [
+      {
+        "title": "Comprobar la entrada",
+        "text": "En el clasificador del taller, «Sin dato» indica que el sensor no entregó longitud. Asignarle cero enviaría la pieza a la bandeja sin fundamento. El programa detiene esa decisión y muestra «Revisar»."
+      },
+      {
+        "title": "Volver a probar tras un cambio",
+        "text": "Cada vez que cambia el largo o el espesor, recalcula el límite en milímetros. El taller conserva la regla programada para que puedas detectar un desajuste. Repite la prueba con el nuevo límite y compara la salida con el destino esperado."
+      }
+    ],
+    "problem": "Parte del modelo inicial con «Menor o igual» y 100 mm. Cambia el espesor a 2 cm. ¿Qué falla predices si conservas el límite anterior?",
+    "steps": [
+      "El largo útil baja de 10 a 8 cm. La bandeja solo admite hasta 80 mm, pero el programa aún acepta piezas de hasta 100.",
+      "Prueba 79, 80, 81 mm y «Sin dato». La pieza de 81 mm iría indebidamente a la bandeja. La lectura ausente debe seguir en revisión."
+    ],
+    "answer": "Ajusta el límite a 80 mm y conserva «Menor o igual». Repite las cuatro pruebas para verificar la corrección.",
+    "research": "Simula una nueva medida de bandeja. Deja la regla antigua y registra entradas, resultados y destinos esperados. Corrige el parámetro y compara ambas tablas.",
+    "prompt": "Inventa una prueba donde fallen dos decisiones por un límite antiguo. Pídeme distinguir ese error de una lectura ausente. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Por qué conviene enviar a revisión una pieza cuando el sensor no devuelve longitud?",
+      "options": [
+        "La ausencia garantiza que la pieza supera el límite.",
+        "La ausencia demuestra que el largo es cero.",
+        "Falta la evidencia necesaria para decidir si cabe."
+      ],
+      "correct": 2,
+      "hint": "Distingue falta de medida de una medida específica.",
+      "explanation": "Sin lectura se desconoce el largo. La revisión evita convertir ese desconocimiento en una decisión automática."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "Un clasificador admite hasta 120 mm aunque el nuevo largo útil es de 100 mm. Entre 99, 100, 101, 119 y 121 mm, ¿cuántas piezas enviaría por error a la bandeja?",
+        "answers": [
+          "2"
+        ],
+        "explanation": "Se aceptarían indebidamente 101 y 119 mm. La de 121 mm sí se deriva a otra caja.",
+        "hint": "Busca las que exceden 100 sin pasar de 120."
+      },
+      {
+        "type": "choice",
+        "q": "¿Qué conjunto de pruebas detecta tanto un fallo en la igualdad como una respuesta incorrecta a la falta de datos?",
+        "options": [
+          "Cuatro valores distintos muy inferiores al límite.",
+          "El límite exacto, un valor vecino a cada lado y una lectura ausente.",
+          "Dos valores inferiores y dos superiores, todos con medida."
+        ],
+        "correct": 1,
+        "hint": "Incluye situaciones que activan decisiones diferentes.",
+        "explanation": "La frontera comprueba la igualdad y la entrada ausente activa la revisión. Los vecinos vigilan que el cambio respete el resto de la regla."
+      }
+    ],
+    "diagram": {
+      "title": "Una lectura ausente y una regla desactualizada",
+      "items": [
+        {
+          "label": "Entrada",
+          "detail": "¿Hay una lectura?"
+        },
+        {
+          "label": "Parámetro",
+          "detail": "¿Sigue vigente el límite?"
+        },
+        {
+          "label": "Prueba",
+          "detail": "Comparar cuatro salidas"
+        }
+      ]
+    },
+    "iconos": [
+      "🧩",
+      "🤖",
+      "🔍"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 28",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales, 5.º de secundaria (p. digital 219)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=219"
+      },
+      {
+        "name": "Micro:bit Educational Foundation · Alarma de luz",
+        "url": "https://microbit.org/es-es/projects/make-it-code-it/light-alarm/"
+      },
+      {
+        "name": "Micro:bit Educational Foundation · ¿Qué es micro:bit?",
+        "url": "https://microbit.org/es-es/get-started/what-is-the-microbit/"
+      },
+      {
+        "name": "Presidencia del Consejo de Ministros · Comentarios recibidos y mejoras de un prototipo (p. digital 107)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6982385/6020576-toolkit-de-innovacion.pdf?v=1727112379#page=107"
+      }
+    ]
+  },
+  {
+    "id": "g11trd16",
+    "grade": 11,
+    "subject": "Competencias transversales",
+    "competency": "Se desenvuelve en los entornos virtuales generados por las TIC",
+    "unit": "Programar, comprobar y compartir un prototipo",
+    "title": "Publicar un prototipo que otros puedan poner a prueba",
+    "intro": "Un informe de prototipo debe permitir que otro equipo reproduzca la prueba. Una demostración para visitantes explica el propósito y el resultado. La ficha técnica conserva las medidas, la regla, las entradas y los cambios entre versiones.",
+    "sections": [
+      {
+        "title": "Preparar dos formatos",
+        "text": "Para la muestra de la biblioteca, acompaña una vista de la bandeja con una explicación breve y accesible. En la ficha técnica incluye la versión, las unidades, la capacidad y una tabla de resultados esperados y observados. Usa datos simulados y créditos autorizados."
+      },
+      {
+        "title": "Abrir una revisión",
+        "text": "Pide al otro equipo una observación concreta que pueda comprobarse. Registra el hallazgo, la decisión, el motivo y el resultado al repetir la prueba. Explica qué aspectos del modelo siguen pendientes antes de pensar en su uso real."
+      }
+    ],
+    "problem": "Un equipo ficticio anuncia «Funciona siempre» tras acertar cuatro pruebas del taller. ¿Cómo convertirlo en una invitación verificable?",
+    "steps": [
+      "Acota la conclusión a la versión y a las cuatro entradas. Identifica el largo útil y la regla que se probaron.",
+      "Entrega el registro de los destinos. Propón al otro grupo cambiar el espesor, ajustar la regla y repetir el ensayo."
+    ],
+    "answer": "«La versión 2 acertó las cuatro pruebas simuladas con 100 mm y aceptación de la igualdad. ¿Qué ocurre al reducir el largo útil a 80 mm?». Falta probar el mecanismo físico.",
+    "research": "Prepara una ficha técnica y un anuncio de tres líneas usando el taller. Intercambia solo documentos ficticios en el aula. Solicita una comprobación y deja registro del cambio que aceptarías.",
+    "prompt": "Dame una afirmación exagerada sobre un prototipo escolar. Hazme redactar una conclusión acotada y una pregunta que otra persona pueda ensayar. Usa un caso ficticio, espera mi propuesta y ayúdame a comprobarla sin pedirme datos personales.",
+    "quiz": {
+      "type": "choice",
+      "q": "¿Qué contenido permite reproducir una prueba del clasificador en otro equipo?",
+      "options": [
+        "El promedio de satisfacción y el nombre del proyecto.",
+        "Las dimensiones, la regla programada, las entradas y las salidas de la versión probada.",
+        "La foto de portada con el número de visitas a la feria."
+      ],
+      "correct": 1,
+      "hint": "Piensa qué hace falta para repetir las decisiones paso a paso.",
+      "explanation": "Las condiciones iniciales y los registros permiten repetir el ensayo y contrastar las salidas obtenidas."
+    },
+    "extras": [
+      {
+        "type": "number",
+        "q": "En una revisión simulada, 9 de 12 ensayos coinciden con lo esperado. ¿Qué porcentaje de esos ensayos fue satisfactorio?",
+        "answers": [
+          "75"
+        ],
+        "explanation": "La proporción es 9 ÷ 12 = 0,75. El 75 % corresponde a esa serie de ensayos.",
+        "hint": "Divide los aciertos entre las pruebas realizadas y multiplica por cien."
+      },
+      {
+        "type": "choice",
+        "q": "¿Cuál de estos comentarios facilita una nueva revisión del modelo?",
+        "options": [
+          "«La maqueta debería parecerse más a la que presentaron antes».",
+          "«Sería bueno cambiar varios detalles para que quede mejor».",
+          "«Con 8 cm útiles y límite de 100 mm, una pieza de 81 mm fue aceptada. Revisen el parámetro»."
+        ],
+        "correct": 2,
+        "hint": "Busca condiciones y un fallo que pueda repetirse.",
+        "explanation": "El comentario con medidas y resultado permite reconstruir el caso, corregir el límite y verificar la mejora."
+      }
+    ],
+    "diagram": {
+      "title": "Publicar un prototipo que otros puedan poner a prueba",
+      "items": [
+        {
+          "label": "Muestra",
+          "detail": "Propósito y resultado"
+        },
+        {
+          "label": "Ficha técnica",
+          "detail": "Prueba reproducible"
+        },
+        {
+          "label": "Diálogo",
+          "detail": "Repetir tras el cambio"
+        }
+      ]
+    },
+    "iconos": [
+      "📢",
+      "📊",
+      "💬"
+    ],
+    "sources": [
+      {
+        "name": "MINEDU · Programa de Educación Secundaria (ficha de 2025)",
+        "url": "https://www.gob.pe/institucion/minedu/informes-publicaciones/6791708-programa-curricular-de-educacion-secundaria"
+      },
+      {
+        "name": "Currículo Nacional · Referencia de aprendizaje 28",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/curriculo-nacional-de-la-educacion-basica.pdf#page=153"
+      },
+      {
+        "name": "MINEDU · Competencias transversales, 5.º de secundaria (p. digital 219)",
+        "url": "https://www.minedu.gob.pe/curriculo/pdf/programa-curricular-educacion-secundaria.pdf#page=219"
+      },
+      {
+        "name": "Concytec · Integridad en la investigación científica",
+        "url": "https://www.gob.pe/institucion/concytec/noticias/1012004-presidente-del-concytec-la-integridad-cientifica-permite-el-desarrollo-de-soluciones-confiables-para-el-bienestar-de-la-ciudadania"
+      },
+      {
+        "name": "Concytec · Mejora Continua: Clubes de Ciencia y Tecnología del Concytec reciben reconocimiento en el Premio de Buenas Prácticas en Gestión Pública 2026",
+        "url": "https://www.gob.pe/institucion/concytec/noticias/1472104-mejora-continua-clubes-de-ciencia-y-tecnologia-del-concytec-reciben-reconocimiento-en-el-premio-de-buenas-practicas-en-gestion-publica-2026"
+      },
+      {
+        "name": "ANPD · Material sobre protección de datos personales durante las clases (2026)",
+        "url": "https://www.gob.pe/institucion/anpd/informes-publicaciones/7913680-proteccion-de-datos-personales-durante-las-clases-escolares"
+      },
+      {
+        "name": "Presidencia del Consejo de Ministros · Comentarios recibidos y mejoras de un prototipo (p. digital 107)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6982385/6020576-toolkit-de-innovacion.pdf?v=1727112379#page=107"
+      },
+      {
+        "name": "Presidencia del Consejo de Ministros · El color como única señal de un error (p. digital 17)",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/10527457/8532007-criterio-1_implementacion-de-accesibilidad-desde-diseno-ux-ui.pdf?v=1787929477#page=17"
+      }
+    ]
+  }
+]

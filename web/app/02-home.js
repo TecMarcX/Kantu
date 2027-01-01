@@ -138,32 +138,49 @@ function listaCarreras(){
  let renglones=filtrarPor(D.majors.filter(d=>!area||d.area===area),vistaActual.query,d=>[d.name,d.area,d.courses.join(' ')].join(' '));
  return encabezado(contar(renglones.length,'carrera'))+paginar(renglones,c=>filaCarrera(c));})}`};
 }
+function fechaDirectorio(iso){
+ return iso.split('-').reverse().join('/');
+}
 function listaUniversidades(){
- const claseRecurso=vistaActual.kind||'';
- return {bar:barraInterior('Universidades'),body:`${campoBusqueda('Nombre, sigla o ciudad')}
- ${grupoFiltros([['','Todas'],['Pública','Públicas'],['Privada','Privadas']],claseRecurso,v=>{vistaActual.kind=v;actualizarVista()})}
+ const tipo=vistaActual.kind||'',region=vistaActual.region||'';
+ const regiones=sinRepetidos(D.schools.map(d=>d.region)).sort((a,b)=>a.localeCompare(b,'es'));
+ const cambiar=filtro=>{Object.assign(vistaActual,filtro,{take:36});actualizarVista()};
+ const filtrar=lista=>filtrarPor(lista.filter(d=>(!tipo||d.type===tipo)&&(!region||d.region===region)),vistaActual.query,d=>[d.name,d.short,d.city,d.province,d.region,d.type].join(' '));
+ return {bar:barraInterior('Universidades'),body:`${campoBusqueda('Nombre, sigla, ciudad o región')}
+ ${grupoFiltros([['','Todas'],['Pública','Públicas'],['Privada','Privadas']],tipo,v=>cambiar({kind:v}))}
+ ${selector('Región de la sede',[['','Todas las regiones'],...regiones.map(r=>[r,r])],region,v=>cambiar({region:v}),'schools-region')}
+ <p class="fine">Directorio de SUNEDU al ${fechaDirectorio(D.sunedu.asOf)}. Consulta las filiales y las convocatorias vigentes en cada universidad.</p>
  ${zonaFiltrada(()=>{
- const elementos=filtrarPor(D.schools.filter(d=>!claseRecurso||d.type===claseRecurso),vistaActual.query,d=>[d.name,d.short,d.city,d.type].join(' '));
- return encabezado(contar(elementos.length,'universidad','universidades'))+paginar(elementos,c=>filaUniversidad(c));
- })}`};
+ const elementos=filtrar(D.schools),posgrado=filtrar(D.sunedu.postgraduate);
+ const otras=posgrado.length?`<details class="details" ${elementos.length?'':'open'}><summary>${crearIcono('graduation-cap',21)} Escuelas de posgrado (${posgrado.length})${crearIcono('chevron-down',19)}</summary>
+ <div class="lines">${posgrado.map(d=>enlaceExterno(d.name,d.resolution,d.region+' · Licenciamiento del '+fechaDirectorio(d.licensed))).join('')}</div></details>`:'';
+ return encabezado(contar(elementos.length,'universidad','universidades'))+((elementos.length||!posgrado.length)?paginar(elementos,c=>filaUniversidad(c)):'')+otras;
+ })}
+ <div class="lines">${enlaceExterno('Directorio de SUNEDU',D.sunedu.source,'Verificar licenciamiento y actualizaciones')}</div>`};
 }
 function detalleUniversidad(){
  const d=db.get(vistaActual.id);
  const preferido=S.univ===d.id;
  const pertinentes=D.exams.filter(e=>e.university===d.short||e.university===d.id);
- const asuntos=sinRepetidos(d.subjects).filter(t=>areasPractica.includes(t));
+ const general=!d.subjects.length;
+ const asuntos=general?areasPractica:sinRepetidos(d.subjects).filter(t=>areasPractica.includes(t));
+ const sede=d.region===d.province?d.region:d.province+', '+d.region;
  return {bar:barraInterior(d.short,botonGuardar(d.id)),body:`<article>
  ${crearEtiqueta(d.type+' · '+d.city,'map-pin')}<h1 class="title">${escapar(d.name)}</h1>
+ <p class="fine">Sede en ${escapar(sede)} · Licenciamiento del ${fechaDirectorio(d.licensed)}</p>
  <p>${escapar(d.description)}</p>
  <div class="button-stack">
- ${crearBoton(crearIcono('timer',21)+'Configurar simulacro',()=>{S.univ=d.id;guardarProgreso();configurarPrueba('A',{univ:d.id})},'solid wide')}
+ ${crearBoton(crearIcono('timer',21)+(general?'Configurar práctica general':'Configurar simulacro'),()=>{S.univ=d.id;guardarProgreso();configurarPrueba('A',{univ:d.id})},'solid wide')}
  ${crearBoton(crearIcono(preferido?'circle-check':'landmark',19)+(preferido?'Mi universidad':'Elegir como mi universidad'),()=>{S.univ=d.id;guardarProgreso();actualizarVista();mensajeCorto('Universidad elegida')},'outline wide',`aria-pressed="${preferido}"`)}
  </div>
- ${aviso('Esta práctica es orientativa. Verifica el temario, la modalidad y las reglas de puntuación de tu convocatoria en la página oficial.')}
+ ${aviso((general?'La práctica general combina materias del banco sin asignarles pesos propios de la universidad.':'Esta práctica es orientativa.')+' Verifica el temario, la modalidad y las reglas de puntuación de tu convocatoria en la página oficial.')}
+ ${cuadroDeAdmision(d)}
  ${encabezado('Documentos y enlaces')}
- <div class="lines">${enlaceExterno('Portal oficial de '+d.short,d.url)}
- ${pertinentes.length?filaConEnlace('Material de admisión',contar(pertinentes.length,'recurso en línea','recursos en línea'),'files',()=>mostrar('exams',{zone:'A',university:d.short})):''}</div>
- ${encabezado('Materias para practicar')}
+ <div class="lines">${d.url!==D.sunedu.source?enlaceExterno('Portal oficial de '+d.short,d.url):''}
+ ${pertinentes.length?filaConEnlace('Material de admisión',contar(pertinentes.length,'recurso en línea','recursos en línea'),'files',()=>mostrar('exams',{zone:'A',university:d.short})):''}
+ ${enlaceExterno('Resolución de licenciamiento',d.resolution)}
+ ${enlaceExterno('Directorio de SUNEDU',D.sunedu.source,'Información al '+fechaDirectorio(D.sunedu.asOf))}</div>
+ ${encabezado(general?'Materias del banco general':'Materias para practicar')}
  <div class="link-grid">${asuntos.map(t=>filaConEnlace(t,contar(D.bank.filter(q=>q.subject===t).length,'pregunta'),categoriaDe(t)[2],()=>mostrar('bank',{zone:'A',subject:t}))).join('')}</div>
  </article>`,cls:'article'};
 }
