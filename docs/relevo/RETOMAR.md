@@ -1,51 +1,74 @@
-# Kantu · Retomar 5.º de secundaria
+# Kantu · Relevo de quinto de secundaria
 
-## Avance en `/workspace/yachay`
+El proyecto queda listo para continuar en `TecMarcX/Kantu`, rama y etiqueta `avance-5to-relevo`. Lee [las reglas del repositorio](../../AGENTS.md) y [la pauta editorial](../../METODO.md). Mantén el español peruano y da avances breves.
 
-Se recuperaron y cotejaron los dos ZIP de `avance-5to`. Los 8.026 materiales de ese corte conservan sus huellas. El inventario actual contiene 8.328 recursos, incluidas las 296 locuciones recuperadas y tres videoclases con sus portadas.
+## Punto exacto de continuación
 
-Comunicación de 5.º ya tiene 184 fichas y 552 preguntas. Oralidad tiene 60 fichas, Lectura y Literatura 64 y Escritura 60. Se preservaron las fichas 01–48 de cada frente, con el ajuste previsto en la tercera pregunta de la ficha 42 de Escritura. Las notas de cada frente permanecen en `tmp/colegio`, `tmp/admision` y `tmp/universidad`.
+| Curso | Fichas integradas | Preguntas | Estado |
+| --- | ---: | ---: | --- |
+| Matemática | 284 | 852 | Conservada del corte `avance-5to`. |
+| Comunicación | 184 | 552 | Curso verificado. Incluye las 296 locuciones recuperadas. |
+| Ciencia y Tecnología | 96 | 288 | Curso verificado con 480 páginas y 506 citas. |
+| Ciencias Sociales | 62 | 186 | Curso verificado. Los saltos al lector pasaron la prueba de 195 vínculos. |
+| Desarrollo Personal, Ciudadanía y Cívica | 48 | 144 | Curso verificado con los bancos definitivos, 240 páginas y 266 citas. |
 
-Pasó `qa/probar-curso.sh 11 'Comunicación'` con 184 temas abiertos en Chromium, 920 páginas de fichas y 1.213 citas. Pasó también `python qa/narraciones.py --completo` con 675 lecturas y 2.906 dictados. Los tres casos de Lectura con dos localizadores de una misma obra muestran las dos partes en la ficha. El TSV del frente conserva ambas y el catálogo global ofrece un salto directo por obra.
+Hay **674 fichas y 2.022 preguntas integradas en quinto**. Los demás grados, Admisión y Universidad se conservaron. El inventario vigente incluye 8.336 materiales, de los cuales 8.026 ya estaban en el respaldo original.
 
-El APK local está en `dist/Kantu-Prueba.apk`, con su huella en `dist/Kantu-Prueba.sha256`. Pasaron la firma v2 y v3, `qa/apk.py dist/Kantu-Prueba.apk --primaria` y `sha256sum -c`. Se verificaron los 8.328 materiales dentro del APK. Durante el armado se detectó un aviso de atributos SVG en la ficha preexistente `g08arv38` de Arte y Cultura. El APK usa la firma local de pruebas. Las comprobaciones del curso usaron Chromium y el APK no se instaló en un dispositivo Android.
+**Retoma Educación para el Trabajo en `g11ett13`.** Usa la página digital 201 del programa curricular. Los tres frentes dejaron este corte.
 
-El cotejo externo sigue pendiente para 27 páginas de 16 PDF de Oralidad. El proxy devolvió 403 al recuperar los originales. El detalle está en `tmp/colegio/g11coo_qa.log`. Lectura conserva cuatro URL pendientes de revalidación en `tmp/admision/col11/validacion_contenido.log`. Tras aplicar los dominios del borrador, recupera los PDF citados, conserva sus huellas y repite solo el cotejo pendiente. Se continuó con el currículo y las fuentes del respaldo.
-
-Ciencia y Tecnología quedó integrada con 96 fichas, 288 preguntas y dos videoclases. Pasó `qa/probar-curso.sh 11 'Ciencia y Tecnología'` con 480 páginas y 506 citas. Los cuatro bloques cubren indagación, física, seres vivos y diseño tecnológico. La fuente de física y sus referencias cotejadas quedan en `tmp/quinto`; los otros tres frentes conservaron sus generadores y pruebas en sus carpetas de relevo. Se corrigió también el atributo inválido del marco en el SVG preexistente de `g08arv38`.
-
-Ciencias Sociales pasó la prueba integrada con 62 fichas, 186 preguntas, 310 páginas y 326 citas. Incluye Historia del Perú, Historia mundial, Geografía y Economía. Se añadió una videoclase y quedaron registradas las láminas y los tres saltos al lector de Historia del Perú.
-
-Desarrollo Personal, Ciudadanía y Cívica pasó con 48 fichas, 144 preguntas, 240 páginas y 266 citas. Los bloques trabajan identidad, convivencia y participación. Se añadió una videoclase sobre participación accesible y se incorporaron las láminas verificadas contra el catálogo. Sigue Educación para el Trabajo.
-
-Para la entrega de GitHub Releases, hacen falta los cursos restantes y la clave de firma del entorno original. La clave local de pruebas de esta máquina tiene otro certificado. La publicación de la versión 0.0.1 debe conservar las publicaciones previas y permitir actualizar el APK estable.
-
-## Corte original `avance-5to`
-
-Corte del 1 de enero de 2027. El desarrollo está en pausa. [Descargar los archivos del avance](https://github.com/TecMarcX/Kantu/releases/tag/avance-5to) · [Prompt para copiar](https://github.com/TecMarcX/Kantu/releases/download/avance-5to/Prompt.txt).
-
-## Cómo continuar
-
-Si ya existe el proyecto con sus borradores en el espacio de trabajo, conserva el directorio y revisa los cambios antes de escribir. En el espacio original está en `/workspace/yachay`. Comprueba las sesiones y evita duplicar agentes. Si abres otro espacio, usa estos pasos en un directorio vacío.
-
-1. Descarga `Kantu-avance-5to.zip`, `Kantu-Materiales.zip` y `SHA256SUMS.txt` de la publicación. En Linux comprueba las copias con `sha256sum -c SHA256SUMS.txt --ignore-missing`.
-2. Extrae solo `Kantu-avance-5to.zip` en una carpeta nueva, por ejemplo `yachay`. Entra en ella. El ZIP de avance contiene también los borradores y sus guías en `tmp`. El ZIP automático de código fuente de GitHub contiene únicamente el proyecto integrado.
-3. Prepara Python y Node según el primer apartado de `COMPILAR.md`, omitiendo los pasos de clonar y cambiar de versión. Activa el entorno virtual y ejecuta `python tools/materiales.py --desde ../Kantu-Materiales.zip`. Debe verificar 8 026 recursos. Los PDF externos de consulta permanecen en sus fuentes originales.
-
-## Punto de partida
-
-Primaria completa, de 1.º a 4.º de secundaria validados por curso y Matemática de 5.º terminada con 284 temas. En total hay 12 658 temas escolares integrados. Admisión tiene 2 676 preguntas, 33 universidades y 130 documentos. Universidad tiene 31 carreras y 556 lecciones. Las 101 obras de lectura incluyen 303 preguntas con pasajes de consulta.
-
-En Comunicación de 5.º, grado interno 11, hay **144 fichas en borrador**. Revisa la última ficha de cada bloque antes de empezar la 49. Distribuye el trabajo entre tres agentes.
-
-| Bloque | Avance | Nota de trabajo |
+| Bloque | Avance | Relevo |
 | --- | --- | --- |
-| Oralidad | 48 de 60 | `tmp/colegio/RETOMAR-g11coo.md` |
-| Lectura y literatura | 48 de 64 | `tmp/admision/RETOMAR-g11col.md` |
-| Escritura | 48 de 60 | `tmp/universidad/RETOMAR-g11coe.md` |
+| `g11etc` · propuesta de valor | 16 fichas y 48 ejercicios. Pasaron el corrector, los SVG y 80 páginas PDF. | `tmp/colegio/RETOMAR-g11etc.md` |
+| `g11ete` · evaluación | 16 fichas y 48 ejercicios. Pasaron el corrector, los SVG y 80 páginas PDF. | `tmp/admision/ete11/RETOMAR.md` |
+| `g11ett` · procesos y trabajo en equipo | 12 de 16 fichas escritas. Pasaron 36 ejercicios en la verificación parcial. Quedan las fichas 13–16 y la salida final. | `tmp/universidad/RETOMAR-g11ett.md` |
 
-La coordinación integra gráficos, láminas, pasajes, videos y los 296 audios ya generados. El cotejo de voz quedó en 290 de 296. Consulta `tmp/retomar-tecnico.md` cuando haga falta. Lee `METODO.md` y `tmp/nuevo_curso.md`. Usa el currículo del Minedu como referencia y fuentes peruanas. Kantu es una app independiente. Mantén el español peruano, con inglés solo en su curso, ejercicios resueltos y láminas reales donde correspondan.
+Los bancos terminados de los dos primeros bloques están en `tmp/quinto/et/series`. El módulo de evaluación está en `tmp/quinto/et/tools` y el registro de rutas de figuras en `tmp/quinto/et/figures.patch`. La autoría de `g11ett` sigue en `tmp/universidad/g11ett.txt`. Completa rotación de funciones, retroalimentación y resolución de conflictos. Emite `g11ett.json` y el módulo `procesos_secundaria_cinco.py` con `taller11(codigo)`. Integra los dos bancos terminados, aplica las rutas al catálogo y agrega solo las láminas y localizadores cotejados. El guion `tmp/quinto/video-et.txt` está listo para asociar a una ficha apropiada cuando se cierre el curso.
 
-Ejecuta `qa/probar-curso.sh 11 'Comunicación'` y resuelve los fallos antes de pasar al siguiente curso. Continúa por `ct, hs, dp, et, in, ar, ef, er, cs, tr`. Para ver el plan de cada curso usa `python tools/plan.py 11 CODIGO`.
+Ejecuta `qa/probar-curso.sh 11 'Educación para el Trabajo'`. Registra el resultado del curso reunido. Luego avanza en este orden.
 
-Al terminar todos los cursos, prueba y publica un único `Kantu.apk` versión 0.0.1 desde `main` en GitHub Releases y verifica la descarga. La clave privada se conserva fuera de los respaldos. Actualizar la instalación anterior requiere la misma firma. El [APK estable](https://github.com/TecMarcX/Kantu/releases/download/0.0.1%2B3/Kantu.apk) pertenece al corte anterior.
+| Curso | Código | Páginas digitales del programa curricular en `tmp/malla/ocr` |
+| --- | --- | --- |
+| Inglés | `in` | 136, 141 y 146 |
+| Arte y Cultura | `ar` | 84 y 89 |
+| Educación Física | `ef` | 67, 72 y 77 |
+| Educación Religiosa | `er` | 208 y 213 |
+| Castellano como segunda lengua | `cs` | 117, 122 y 127 |
+| Competencias transversales | `tr` | 219 y 226 |
+
+## Recuperar los archivos
+
+Si ya tienes `/workspace/yachay`, conserva esa copia y revisa sus cambios. En un espacio nuevo, clona la rama del relevo en un directorio vacío. Los dos ZIP nuevos están en [descargas](descargas) junto con sus huellas. El ZIP de borradores repone `tmp` y conserva los archivos locales que tengan cambios. El ZIP de materiales nuevos complementa el material original sin duplicarlo.
+
+```bash
+git clone --branch avance-5to-relevo --single-branch https://github.com/TecMarcX/Kantu.git /workspace/yachay
+cd /workspace/yachay
+mkdir -p /workspace/scratch/kantu-base
+gh release download avance-5to --repo TecMarcX/Kantu --dir /workspace/scratch/kantu-base --pattern Kantu-Materiales.zip --skip-existing
+python3 docs/relevo/recuperar.py /workspace/scratch/kantu-base/Kantu-Materiales.zip
+bash tmp/preparar-nube.sh
+source .venv/bin/activate
+export KANTU_SDK="$PWD/.toolchain"
+source qa/android/env.sh
+```
+
+La recuperación comprueba las huellas de ambos ZIP del relevo y la del ZIP original. Verifica los **8.336 materiales** contra `content/materiales.json`. El instalador prepara Python 3.12, Node, SDK 35 y Build Tools 35.0.0. Si usas otra máquina, comprueba Java 21, Chromium y las fuentes DejaVu antes de probar los cursos. El [corte anterior](https://github.com/TecMarcX/Kantu/releases/tag/avance-5to) conserva además el ZIP original de código y borradores.
+
+## Audio, videos y comprobaciones
+
+- Las pistas existentes se conservan por huella. Los archivos de locución y el cotejo están en el inventario y en `tmp/escuchar`. El publicador de voz castellana recompone el catálogo a partir de los textos del curso y de las pistas.
+- Para audios nuevos, el emisor de `tmp/quinto/voz/emitir.py` fue probado en inglés y castellano. Usa los perfiles de voz que ya emplea Kantu. Desde la raíz, instala `piper-tts==1.4.2` y `soundfile==0.14.0` en la venv. Descarga los archivos oficiales que verifica el emisor con el comando siguiente. Genera solo las pistas nuevas. Para castellano ejecuta también `python tools/voz_castellana.py --publicar`. Prueba `qa/locuciones.py --completo` y `qa/narraciones.py --completo` según el curso.
+- Al añadir videoclases, conserva la numeración de `content/peru/guiones/sec11.txt`, actualiza `temas_videos.tsv` y usa el generador sin `--force`. Actualiza el inventario después de integrar recursos. Sigue [COMPILAR.md](../../COMPILAR.md) para los pasos completos.
+- Los cotejos de fuentes externas con 403 quedaron registrados en las notas de cada bloque. Pronabec también requiere acceso para la prueba de cuadernillos. La navegación de los cursos se comprobó con Chromium. La instalación nativa de una compilación actual quedó por validar.
+
+```bash
+source .venv/bin/activate
+python -m pip install 'piper-tts==1.4.2' 'soundfile==0.14.0'
+gh release download model-files-v1.0 --repo thewh1teagle/kokoro-onnx --dir tmp/quinto/voz --pattern kokoro-v1.0.int8.onnx --pattern voices-v1.0.bin --skip-existing
+python tmp/quinto/voz/emitir.py en
+```
+
+## Entrega final
+
+Completa y prueba todos los cursos de quinto. Ejecuta `qa/ensamblar.sh --final` y `qa/verificar-interfaz.sh`. Revisa el inventario y que `Kantu.apk` pese menos de 2 GiB. Conserva `versionName` 0.0.1 y elige un `versionCode` superior al de la edición estable al preparar su actualización. El flujo [.github/workflows/adjuntar.yml](../../.github/workflows/adjuntar.yml) verifica la firma original y recibe un APK ya firmado. Recupera la firma desde el entorno autorizado y conserva la clave fuera del respaldo. La compilación de desarrollo de este entorno utilizó otra identidad de firma.
+
+Una vez verificado el paquete final, publica **Kantu.apk** y su **Kantu.sha256** en GitHub Releases desde la revisión final de `main`. Conserva las publicaciones anteriores. Comprueba que el archivo se pueda descargar, que su SHA-256 coincida y que tenga el certificado de la edición estable. El [APK estable disponible](https://github.com/TecMarcX/Kantu/releases/download/0.0.1%2B3/Kantu.apk) corresponde al corte anterior.
