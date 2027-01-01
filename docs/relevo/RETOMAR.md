@@ -14,7 +14,9 @@ El cotejo externo sigue pendiente para 27 páginas de 16 PDF de Oralidad. El pro
 
 Ciencia y Tecnología quedó integrada con 96 fichas, 288 preguntas y dos videoclases. Pasó `qa/probar-curso.sh 11 'Ciencia y Tecnología'` con 480 páginas y 506 citas. Los cuatro bloques cubren indagación, física, seres vivos y diseño tecnológico. La fuente de física y sus referencias cotejadas quedan en `tmp/quinto`; los otros tres frentes conservaron sus generadores y pruebas en sus carpetas de relevo. Se corrigió también el atributo inválido del marco en el SVG preexistente de `g08arv38`.
 
-Ciencias Sociales pasó la prueba integrada con 62 fichas, 186 preguntas, 310 páginas y 326 citas. Incluye Historia del Perú, Historia mundial, Geografía y Economía. Se añadió una videoclase y quedaron registradas las láminas y los tres saltos al lector de Historia del Perú. Sigue Desarrollo Personal, Ciudadanía y Cívica.
+Ciencias Sociales pasó la prueba integrada con 62 fichas, 186 preguntas, 310 páginas y 326 citas. Incluye Historia del Perú, Historia mundial, Geografía y Economía. Se añadió una videoclase y quedaron registradas las láminas y los tres saltos al lector de Historia del Perú.
+
+Desarrollo Personal, Ciudadanía y Cívica pasó con 48 fichas, 144 preguntas, 240 páginas y 266 citas. Los bloques trabajan identidad, convivencia y participación. Se añadió una videoclase sobre participación accesible y se incorporaron las láminas verificadas contra el catálogo. Sigue Educación para el Trabajo.
 
 Para la entrega de GitHub Releases, hacen falta los cursos restantes y la clave de firma del entorno original. La clave local de pruebas de esta máquina tiene otro certificado. La publicación de la versión 0.0.1 debe conservar las publicaciones previas y permitir actualizar el APK estable.
 
