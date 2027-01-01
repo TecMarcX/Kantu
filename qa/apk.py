@@ -134,6 +134,28 @@ with zipfile.ZipFile(path) as z:
    assert len(data['photos'])>=530
    assert len(data['majors'])>=31 and len(set(d['subject']for d in data['college']))>=52
    assert len(data['college'])>=259
+   if strict:
+    # El catálogo final debe cubrir todos los cursos, incluso si alguno no
+    # aparece en la primera carrera de la aplicación.
+    por_curso=Counter(d['subject'] for d in data['college'])
+    por_materia=Counter(d['subject'] for d in data['bank'])
+    pendientes={k:n for k,n in por_curso.items() if n<20}
+    assert not pendientes,('Cursos con menos de 20 temas',pendientes)
+    assert len(por_materia)>=19 and min(por_materia.values())>=150,por_materia
+    assert por_materia['Inglés']>=150 and len(data['schools'])>=105
+    assert len({d['q'].strip() for d in data['bank']})==len(data['bank']),'Enunciados repetidos en Admisión'
+    vistas=set()
+    for tema in data['college']:
+     preguntas=[tema['quiz'],*tema['extras']]
+     assert len(tema['sources'])>=2 and len(tema['steps'])>=2,tema['id']
+     assert len(tema['_tests'])==len(preguntas),tema['id']
+     assert any(p.get('type','choice')=='choice' for p in preguntas),tema['id']
+     assert any(p.get('type','choice')!='choice' for p in preguntas),tema['id']
+     for pregunta in preguntas:
+      enunciado=pregunta['q'].strip()
+      assert enunciado not in vistas,('Enunciado universitario repetido',tema['id'],enunciado)
+      vistas.add(enunciado)
+    print('Cobertura final comprobada en Universidad y Admisión.',len(vistas),'ejercicios universitarios distintos.')
    for clave in ['intro','problem','research','prompt']:
     repetidos=[t[:70]for t,n in Counter(d[clave].strip() for d in data['school']).items() if n>1]
     assert not repetidos,(clave,repetidos[:3])

@@ -4,13 +4,13 @@ App para aprender muchas más cosas gratis.
 
 **Kantu Perú** reúne Colegio, Admisión y Universidad en una sola aplicación para Android. La interfaz está en español del Perú. Los estudiantes pueden practicar sin crear una cuenta.
 
-[Descargar Kantu.apk](https://github.com/TecMarcX/Kantu/releases/download/0.0.1%2B3/Kantu.apk) · [Ver la versión 0.0.1](https://github.com/TecMarcX/Kantu/releases/tag/0.0.1%2B3) · [Temas y preguntas por grado](COBERTURA.md) · [Cómo compilar](COMPILAR.md)
+[Descargar la edición estable anterior (Kantu.apk)](https://github.com/TecMarcX/Kantu/releases/download/0.0.1%2B3/Kantu.apk) · [Ver la versión 0.0.1](https://github.com/TecMarcX/Kantu/releases/tag/0.0.1%2B3) · [Temas y preguntas por grado](COBERTURA.md) · [Cómo compilar](COMPILAR.md)
 
 ## Contenido de la rama principal
 
 - **Quinto de secundaria** ya reúne los 12 cursos, con 958 fichas y 2874 ejercicios. El total de Colegio es de 13 332 fichas.
-- **Admisión** cuenta con 3140 preguntas en 19 materias, entre ellas 150 de Inglés opcional. El directorio incluye 105 universidades y 186 documentos de 42 instituciones. Las 16 configuraciones de simulacro con distribución documentada corresponden a seis universidades. Consulta las convocatorias oficiales para comprobar cambios.
-- **Universidad** ofrece 31 rutas de carrera y 52 cursos. Cada ficha incluye un caso resuelto, tres ejercicios y fuentes para profundizar.
+- **Admisión** cuenta con 3140 preguntas en 19 materias, entre ellas 150 de Inglés opcional. El directorio incluye 105 universidades del listado de SUNEDU del 25 de agosto de 2026, además de dos escuelas de posgrado en una lista separada. Hay 186 documentos de 42 instituciones. Las 16 configuraciones de simulacro con distribución documentada corresponden a seis universidades. Consulta las convocatorias oficiales para comprobar cambios.
+- **Universidad** ofrece 31 rutas de carrera y 52 cursos de 20 temas cada uno. Las 1040 fichas reúnen 3120 ejercicios con pistas y soluciones, además de casos resueltos y fuentes para profundizar.
 
 Consulta la [guía de compilación](COMPILAR.md) para crear una instalación de prueba independiente. Las capturas y la descripción que siguen corresponden al APK anterior `0.0.1+3`. El [relevo histórico](docs/relevo/RETOMAR.md) conserva los pasos y respaldos del avance de quinto.
 

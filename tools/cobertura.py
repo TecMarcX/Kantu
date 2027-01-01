@@ -6,8 +6,13 @@ from plan import areas
 import argparse
 import json
 import zipfile
+import unicodedata
 
 RAIZ=Path(__file__).resolve().parents[1]
+
+def orden_alfabetico(fila):
+    nombre=unicodedata.normalize('NFD',fila[0].casefold())
+    return ''.join(c for c in nombre if not unicodedata.combining(c))
 
 def contar_en(archivo,primaria=False,hasta_segundo=False):
     with zipfile.ZipFile(archivo) as zip_apk:
@@ -48,10 +53,22 @@ def contar_en(archivo,primaria=False,hasta_segundo=False):
         f"- {total('books')} libros universitarios en español, {total('guides')} cuadernos y {total('readings')} lecturas.",
         f"- {total('shelf')} referencias del estante peruano. Hay {sum('pdf' in f for f in catalogo['shelf'])} PDF de este estante incluidos y los demás se solicitan a la fuente al abrirlos.",
         f"- {sum(v.endswith('.pdf') for v in archivos)} archivos PDF integrados, incluidas las fichas de estudio.",
-        '','## Admisión y Universidad','',
+        '','## Admisión','',
         f"- {total('schools')} instituciones o perfiles de admisión y {total('exams')} referencias de exámenes y orientación.",
         f"- {total('bank')} preguntas de práctica en {len(set(v['subject'] for v in catalogo['bank']))} áreas. El banco de práctica y los documentos oficiales se identifican por separado.",
-        f"- {total('majors')} rutas de carreras y {total('college')} temas repartidos entre {len(set(v['subject'] for v in catalogo['college']))} cursos con lecciones. Las rutas son orientativas y se amplían por etapas.",
+        '', '| Materia | Preguntas |','| :--- | ---: |']
+    materias=Counter(v['subject'] for v in catalogo['bank'])
+    salida.extend(f'| {nombre} | {n} |' for nombre,n in sorted(materias.items(),key=orden_alfabetico))
+    salida.extend([f"| **Total** | **{sum(materias.values())}** |",'','## Universidad',''])
+    cursos=Counter(t['subject'] for t in catalogo['college'])
+    evaluaciones=Counter()
+    for t in catalogo['college']:
+        evaluaciones[t['subject']]+=len(t['_tests'])
+    salida.extend([
+        f"Las {total('majors')} rutas orientativas comparten {len(cursos)} cursos. Cada tema se cuenta una sola vez, aunque se estudie en varias carreras.",
+        '', '| Curso | Temas | Ejercicios |','| :--- | ---: | ---: |'])
+    salida.extend(f'| {nombre} | {n} | {evaluaciones[nombre]} |' for nombre,n in sorted(cursos.items(),key=orden_alfabetico))
+    salida+=[f"| **Total** | **{sum(cursos.values())}** | **{sum(evaluaciones.values())}** |",
         '','La distribución por tema es una adaptación educativa independiente. Las competencias y desempeños de referencia se consultan en los programas curriculares del MINEDU enlazados en las fichas.']
     return '\n'.join(salida)+'\n'
 
