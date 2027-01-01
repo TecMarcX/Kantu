@@ -2,6 +2,7 @@
 
 import argparse
 import hashlib
+import json
 from pathlib import Path, PurePosixPath
 import stat
 import sys
@@ -65,6 +66,15 @@ def restaurar_materiales(base, altas):
     with ZipFile(base) as inicial, ZipFile(altas) as extras:
         originales = {i.filename for i in inicial.infolist() if not i.is_dir()}
         nuevas = {i.filename for i in extras.infolist() if not i.is_dir()}
+        nombre_indice = "content/materiales.json"
+        if nombre_indice in originales:
+            previo = json.loads(inicial.read(nombre_indice))
+            originales.remove(nombre_indice)
+            if (
+                originales != {"assets/" + nombre for nombre in previo}
+                or any(indice.get(nombre) != ficha for nombre, ficha in previo.items())
+            ):
+                raise ValueError("El inventario original no coincide con los materiales reutilizados")
         esperadas = {"assets/" + nombre for nombre in indice}
         if (originales & nuevas) or (originales | nuevas) != esperadas:
             raise ValueError("Los dos ZIP deben coincidir con el inventario de esta revisión")
