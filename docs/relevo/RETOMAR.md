@@ -1,6 +1,10 @@
 # Kantu · Relevo de quinto de secundaria
 
-El proyecto queda listo para continuar en `TecMarcX/Kantu`, rama y etiqueta `avance-5to-relevo`. Lee [las reglas del repositorio](../../AGENTS.md) y [la pauta editorial](../../METODO.md). Mantén el español peruano y da avances breves.
+**Estado actual de `main`.** Los 12 cursos de quinto están integrados y verificados, con 958 fichas y 2874 preguntas. Los bancos definitivos se encuentran en `content/peru/series/`. Para compilar sigue [COMPILAR.md](../../COMPILAR.md) desde esta rama. El inventario vigente contiene 8594 materiales, incluidos los dos suplementos de esta carpeta. El procedimiento siguiente corresponde al corte histórico y solo es necesario para recuperar borradores antiguos.
+
+## Archivo del relevo
+
+El proyecto quedó listo para continuar en `TecMarcX/Kantu`, rama y etiqueta `avance-5to-relevo`. Lee [las reglas del repositorio](../../AGENTS.md) y [la pauta editorial](../../METODO.md). Mantén el español peruano y da avances breves.
 
 ## Punto exacto de continuación
 

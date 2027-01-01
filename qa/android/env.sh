@@ -2,7 +2,7 @@
 export PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 if [[ -n "${KANTU_SDK:-}" ]];then
     export ANDROID_HOME="$KANTU_SDK"
-elif [[ -d "$PROJECT_ROOT/.toolchain/android-35" ]];then
+elif [[ -f "$PROJECT_ROOT/.toolchain/platforms/android-35/android.jar" ]];then
     export ANDROID_HOME="$PROJECT_ROOT/.toolchain"
 else
     export ANDROID_HOME="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$HOME/Android/Sdk}}"

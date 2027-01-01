@@ -9,8 +9,17 @@ case "${1:-}" in
     ""|--primaria) ;;
     --hasta-segundo) verificar=("--hasta-segundo") ;;
     --final) verificar=("--final") ;;
-    *) echo "Uso: $0 [--prueba|--primaria|--hasta-segundo|--final]" >&2; exit 2 ;;
+    *) echo "Uso: $0 [--prueba|--primaria|--hasta-segundo|--final] [--paralela]" >&2; exit 2 ;;
 esac
+opciones=()
+if [[ $# -gt 1 ]]; then
+    if [[ $# -ne 2 || "$2" != --paralela ]]; then
+        echo "Uso: $0 [--prueba|--primaria|--hasta-segundo|--final] [--paralela]" >&2
+        exit 2
+    fi
+    opciones=(--paralela)
+    nombre="dist/Kantu-Prueba.apk"
+fi
 mkdir -p tmp dist
 python tools/materiales.py
 python tools/series.py
@@ -18,5 +27,5 @@ python tools/fichas.py
 python tools/literatura_pdf.py
 python qa/literatura.py
 python tools/web.py
-tools/build.sh "$nombre"
+tools/build.sh "$nombre" "${opciones[@]}"
 python qa/apk.py "$nombre" "${verificar[@]}"

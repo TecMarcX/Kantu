@@ -9,11 +9,36 @@ done
 BUILD="$PWD/out/build"
 DEST="${1:-dist/Kantu.apk}"
 export LC_ALL=C.UTF-8
-mkdir -p "$BUILD" .secrets "$(dirname "$DEST")"
+if [[ $# -gt 2 || $# -eq 2 && "${2:-}" != --paralela ]]; then
+    echo "Uso: $0 [ruta-del-APK] [--paralela]" >&2
+    exit 2
+fi
+mkdir -p "$BUILD" "$(dirname "$DEST")"
+firma=.secrets
+manifest=android/AndroidManifest.xml
+opciones=()
+if [[ "${2:-}" == --paralela ]]; then
+    # La instalación con otra firma conserva separados los datos de la edición estable.
+    firma=.secrets/prueba
+    manifest="$BUILD/AndroidManifest.xml"
+    opciones=(--rename-manifest-package pe.kantu.aprende.prueba)
+    python3 - "$manifest" <<'PY'
+from xml.etree import ElementTree as ET
+import sys
+ns='http://schemas.android.com/apk/res/android'
+ET.register_namespace('android',ns)
+doc=ET.parse('android/AndroidManifest.xml')
+for elemento,clave in ((doc.getroot(),'versionName'),(doc.find('application'),'label')):
+    atributo='{'+ns+'}'+clave
+    sufijo='-prueba' if clave=='versionName' else ' (prueba)'
+    elemento.set(atributo,elemento.attrib[atributo]+sufijo)
+doc.write(sys.argv[1],encoding='utf-8',xml_declaration=True)
+PY
+fi
 rm -rf -- "$BUILD/generated" "$BUILD/classes" "$BUILD/dex"
 mkdir -p "$BUILD"/{generated,classes,dex}
 aapt2 compile --dir android/res -o "$BUILD/res.zip"
-aapt2 link --manifest android/AndroidManifest.xml --min-sdk-version 26 --target-sdk-version 35 -I "$JAR" --java "$BUILD/generated" -o "$BUILD/base.apk" "$BUILD/res.zip"
+aapt2 link --manifest "$manifest" "${opciones[@]}" --min-sdk-version 26 --target-sdk-version 35 -I "$JAR" --java "$BUILD/generated" -o "$BUILD/base.apk" "$BUILD/res.zip"
 java -m jdk.compiler/com.sun.tools.javac.Main -g:none -encoding UTF-8 -source 8 -target 8 -bootclasspath "$KANTU_HERRAMIENTAS/core-lambda-stubs.jar:$JAR" -d "$BUILD/classes" $(find android/src "$BUILD/generated" -name '*.java')
 d8 --min-api 26 --release --lib "$JAR" --output "$BUILD/dex" $(find "$BUILD/classes" -name '*.class')
 python3 - "$BUILD" <<'PY'
@@ -33,13 +58,19 @@ with zipfile.ZipFile(b/'base.apk','a') as z:
 PY
 zipalign -P 16 -f 4 "$BUILD/base.apk" "$BUILD/aligned.apk"
 umask 077
-if [ ! -f .secrets/kantu.p12 ]; then
-    python3 -c 'import secrets; print(secrets.token_urlsafe(32))' > .secrets/key.pass
-    keytool -genkeypair -keystore .secrets/kantu.p12 -storetype PKCS12 -alias kantu -dname 'CN=Kantu Peru, OU=Educacion independiente, C=PE' -keyalg RSA -keysize 3072 -validity 10000 -storepass:file .secrets/key.pass -noprompt
+mkdir -p "$firma"
+if [ ! -f "$firma/kantu.p12" ]; then
+    python3 -c 'import secrets; print(secrets.token_urlsafe(32))' > "$firma/key.pass"
+    keytool -genkeypair -keystore "$firma/kantu.p12" -storetype PKCS12 -alias kantu -dname 'CN=Kantu Peru, OU=Educacion independiente, C=PE' -keyalg RSA -keysize 3072 -validity 10000 -storepass:file "$firma/key.pass" -noprompt
 fi
-apksigner sign --ks .secrets/kantu.p12 --ks-pass file:.secrets/key.pass --ks-key-alias kantu --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true --v4-signing-enabled false --out "$DEST" "$BUILD/aligned.apk"
+apksigner sign --ks "$firma/kantu.p12" --ks-pass file:"$firma/key.pass" --ks-key-alias kantu --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true --v4-signing-enabled false --out "$DEST" "$BUILD/aligned.apk"
 chmod 644 "$DEST"
 zipalign -c -P 16 4 "$DEST"
 apksigner verify --verbose --print-certs "$DEST" | head -14
-aapt dump badging "$DEST" | grep -E '^(package|sdkVersion|targetSdkVersion|application-label:|launchable-activity|uses-permission)'
+aapt dump badging "$DEST" >"$BUILD/datos-apk.txt"
+if [[ "${2:-}" == --paralela ]]; then
+    grep -qF "package: name='pe.kantu.aprende.prueba'" "$BUILD/datos-apk.txt"
+    grep -qF "launchable-activity: name='pe.kantu.aprende.MainActivity'" "$BUILD/datos-apk.txt"
+fi
+grep -E '^(package|sdkVersion|targetSdkVersion|application-label:|launchable-activity|uses-permission)' "$BUILD/datos-apk.txt"
 ls -lh "$DEST"

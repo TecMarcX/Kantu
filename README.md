@@ -6,9 +6,13 @@ App para aprender muchas más cosas gratis.
 
 [Descargar Kantu.apk](https://github.com/TecMarcX/Kantu/releases/download/0.0.1%2B3/Kantu.apk) · [Ver la versión 0.0.1](https://github.com/TecMarcX/Kantu/releases/tag/0.0.1%2B3) · [Temas y preguntas por grado](COBERTURA.md) · [Cómo compilar](COMPILAR.md)
 
-**Avance de 5.º de secundaria** · [Prompt para continuar](docs/relevo/Prompt.txt) · [Resumen y pasos de recuperación](docs/relevo/RETOMAR.md) · [Código, borradores y materiales](https://github.com/TecMarcX/Kantu/releases/tag/avance-5to)
+## Contenido de la rama principal
 
-El avance está en pausa. Las cifras y capturas de la edición instalable corresponden al APK 0.0.1+3.
+- **Quinto de secundaria** ya reúne los 12 cursos, con 958 fichas y 2874 ejercicios. El total de Colegio es de 13 332 fichas.
+- **Admisión** cuenta con 3140 preguntas en 19 materias, entre ellas 150 de Inglés opcional. El directorio incluye 105 universidades y 186 documentos de 42 instituciones. Las 16 configuraciones de simulacro con distribución documentada corresponden a seis universidades. Consulta las convocatorias oficiales para comprobar cambios.
+- **Universidad** ofrece 31 rutas de carrera y 52 cursos. Cada ficha incluye un caso resuelto, tres ejercicios y fuentes para profundizar.
+
+Consulta la [guía de compilación](COMPILAR.md) para crear una instalación de prueba independiente. Las capturas y la descripción que siguen corresponden al APK anterior `0.0.1+3`. El [relevo histórico](docs/relevo/RETOMAR.md) conserva los pasos y respaldos del avance de quinto.
 
 <p align="center">
   <img src="docs/colegio.png" width="23%" alt="Inicio de Colegio y selección de grado">
@@ -17,7 +21,7 @@ El avance está en pausa. Las cifras y capturas de la edición instalable corres
   <img src="docs/universidad.png" width="23%" alt="Carreras, cursos y libros de Universidad">
 </p>
 
-## Qué incluye esta edición
+## Qué incluye la edición 0.0.1+3
 
 - **Colegio.** Esta edición desarrolla los seis grados de primaria. Elige el nivel, el grado, el curso y luego el tema. En primaria, puedes activar Inglés o Castellano de apoyo dentro de los cursos opcionales del grado. En 1.º de secundaria se ampliaron Matemática, Comunicación, Ciencia y Tecnología, Ciencias Sociales, Desarrollo Personal, Ciudadanía y Cívica, y Educación para el Trabajo. El resto de 1.º y los 32 temas iniciales de 2.º son un avance.
 - **Lecturas.** La biblioteca incluye 101 lecturas con PDF, entre ellas *Paco Yunque*, *Trilce* y *Aves sin nido*. También da acceso a 15 bibliotecas y repositorios en línea.

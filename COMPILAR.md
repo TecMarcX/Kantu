@@ -11,46 +11,48 @@ Instala Android SDK desde [Android Developers](https://developer.android.com/too
 ```bash
 export KANTU_SDK="$HOME/Android/Sdk"
 sdkmanager --sdk_root="$KANTU_SDK" "platform-tools" "platforms;android-35" "build-tools;35.0.0"
-git clone https://github.com/TecMarcX/Kantu.git
+git clone --branch main https://github.com/TecMarcX/Kantu.git
 cd Kantu
-git checkout 0.0.1+3
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 npm ci
 ```
 
-Los scripts también reconocen `ANDROID_HOME` y `ANDROID_SDK_ROOT`. El proyecto genera múltiples archivos temporales. Deja varios GB disponibles en el equipo de desarrollo.
+Los scripts también reconocen `ANDROID_HOME` y `ANDROID_SDK_ROOT`. En el entorno en la nube, usa el repositorio existente y activa `.venv`. Si el SDK está en `.toolchain` se detecta automáticamente. Reserva espacio para la colección, los PDF, el APK y las copias intermedias.
 
 ## 2. Reponer los materiales de la edición
 
-El repositorio conserva en `content/materiales.json` la ruta, el tamaño y la huella SHA-256 de cada recurso multimedia de la distribución. Los libros, fotos, publicaciones, cuadernos y videos de gran tamaño viajan en el APK de la versión correspondiente. Los archivos que se descargan bajo demanda en la app se mantienen en sus sitios de origen.
+Las fuentes de `main` incluyen los dos suplementos de quinto de secundaria en `docs/relevo/descargas/`. Para restaurar la colección completa descarga una sola vez el paquete base de `avance-5to`. El instalador coteja su inventario con `content/materiales.json`, verifica las sumas de los suplementos y comprueba el tamaño y la huella de cada recurso.
 
 ```bash
 mkdir -p tmp/origen
-curl -fL --retry 3 https://github.com/TecMarcX/Kantu/releases/download/0.0.1%2B3/Kantu.apk -o tmp/origen/Kantu.apk
-curl -fL --retry 3 https://github.com/TecMarcX/Kantu/releases/download/0.0.1%2B3/Kantu.sha256 -o tmp/origen/Kantu.sha256
-(cd tmp/origen && sha256sum -c Kantu.sha256)
-python tools/materiales.py --desde tmp/origen/Kantu.apk
+curl -fL --retry 3 https://github.com/TecMarcX/Kantu/releases/download/avance-5to/Kantu-Materiales.zip -o tmp/origen/Kantu-Materiales.zip
+(cd tmp/origen && echo '01fc07f3c0c592d9a2e7a7a96e9035fb70d23763facf8cc10c8625cfdcc0f498  Kantu-Materiales.zip' | sha256sum -c -)
+python tools/materiales.py --desde tmp/origen/Kantu-Materiales.zip
 python tools/materiales.py
 ```
 
-La recuperación lee el APK como un archivo ZIP. Solo copia los materiales que constan en el inventario. Comprueba el tamaño y la huella antes de guardar cada recurso. El código de la aplicación, los índices de navegación y las fichas se vuelven a generar desde las fuentes del proyecto. Para desarrollar sin volver a descargar el APK puedes exportar la colección validada con `python tools/materiales.py --paquete tmp/Materiales.zip` y usar ese ZIP con `--desde`.
+Si el último comando confirma los 8594 materiales en tu entorno, puedes pasar a la compilación. Para guardar una copia completa usa `python tools/materiales.py --paquete tmp/Materiales.zip`. En otro equipo puedes restaurarla con `python tools/materiales.py --desde tmp/Materiales.zip`. Los libros y documentos de consulta bajo demanda permanecen en sus portales de origen.
 
 ## 3. Crear y verificar el APK
 
+Para probar las fichas actuales junto a una instalación previa, usa la variante paralela. El ensamblado regenera los índices, fichas y pantallas antes de firmar y verificar el contenido del archivo.
+
 ```bash
-qa/ensamblar.sh --primaria
+qa/ensamblar.sh --final --paralela
 source qa/android/env.sh
-apksigner verify --verbose --print-certs dist/Kantu.apk
-aapt dump badging dist/Kantu.apk | head -n 4
-(cd dist && sha256sum -c Kantu.sha256)
-python tools/cobertura.py dist/Kantu.apk
+apksigner verify --verbose --print-certs dist/Kantu-Prueba.apk
+aapt dump badging dist/Kantu-Prueba.apk | head -n 4
+(cd dist && sha256sum -c Kantu-Prueba.sha256)
+python tools/cobertura.py dist/Kantu-Prueba.apk
 ```
 
-Se crea `dist/Kantu.apk` con identificador `pe.kantu.aprende`. El script crea una clave privada local en `.secrets/` al compilar por primera vez. Guarda una copia privada si vas a distribuir tus propias actualizaciones. Los certificados de compilaciones independientes serán distintos. Android exige el mismo certificado y una versión interna compatible para actualizar una instalación existente. Las huellas del APK que generes serán distintas a las del APK publicado.
+**Kantu Perú (prueba)** usa `pe.kantu.aprende.prueba` y guarda su progreso por separado. Puedes mantener la edición estable instalada. Esta variante crea su propia firma local en `.secrets/prueba/`. Para actualizar la misma instalación de prueba, conserva una copia privada de su clave y contraseña. Nunca las incluyas en Git, respaldos compartidos ni publicaciones.
 
-`--primaria` comprueba los seis grados completos junto con el resto de recursos disponibles. `--final` exige también la cobertura de secundaria y de cada curso asignado a una carrera. `--prueba` permite validar contenido parcial con otro nombre de archivo. Una compilación de control sigue comprobando la integridad de los PDF, las referencias internas y la estructura de las preguntas.
+La distribución habitual se crea con `qa/ensamblar.sh --final` y genera `dist/Kantu.apk` y `dist/Kantu.sha256` para `pe.kantu.aprende`. Comprueba el certificado antes de distribuir una actualización. Android exige la firma original y un código de versión compatible. Si no hay una clave configurada en `.secrets/`, el proceso crea otra, que solo sirve para instalaciones independientes.
+
+`--final` comprueba primaria y secundaria, las rutas de Universidad y la integridad de los materiales. `--primaria` comprueba los seis primeros grados y `--prueba` permite validar un corte parcial con otro nombre de archivo. El segundo argumento `--paralela` elige el identificador y la firma independientes en cualquiera de los tres modos.
 
 ## 4. Pruebas y edición
 
